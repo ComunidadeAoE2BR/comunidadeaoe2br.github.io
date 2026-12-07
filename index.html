@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AoE2 BR · Comunidade brasileira de Age of Empires II</title>
+<meta name="description" content="Ranking BR e mundial de AoE2 ao vivo, brasileiros jogando agora, streamers BR, clãs, builds passo a passo e coach do Marcio_RTS.">
+<meta name="theme-color" content="#0c0b0a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="#inicio"><img src="img/selo.png" alt=""><span>AoE2 BR<small>comunidade · por MARCIO_RTS</small></span></a>
+  <nav>
+    <a href="#ranking">Ranking</a>
+    <a href="#jogando">Jogando agora</a>
+    <a href="#lives">Ao vivo</a>
+    <a href="#clas">Clãs</a>
+    <a href="#builds">Builds</a>
+    <a href="#patch">Patch</a>
+    <a href="#app">App</a>
+  </nav>
+</header>
+
+<section id="inicio" class="hero">
+  <div class="brasas" aria-hidden="true"></div>
+  <img class="hero-selo" src="img/selo.png" alt="Selo do Marcio_RTS">
+  <h1>Comunidade BR de<br>Age of Empires II</h1>
+  <p class="sub">Definitive Edition · por MARCIO_RTS</p>
+  <p class="hero-txt">O ranking dos brasileiros ao vivo, quem está jogando e quem está em live agora, os clãs e as builds passo a passo.</p>
+  <div class="botoes">
+    <a class="btn btn-ouro" href="#ranking">🏆 Ver o ranking BR</a>
+    <a class="btn btn-vinho js-discord" target="_blank" rel="noopener">💬 Entrar no Discord</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><span class="rot">Líder BR</span><b id="st-lider">…</b></div>
+    <div class="stat"><span class="rot">Rating do líder</span><b class="num" id="st-rating">0</b></div>
+    <div class="stat"><span class="rot">Brasileiros no ranking</span><b class="num" id="st-total">0</b></div>
+    <div class="stat stat-vivo"><span class="rot"><i class="ponto"></i> Jogando agora</span><b class="num" id="st-jogando">0</b></div>
+  </div>
+</section>
+
+<div class="ticker" aria-label="Últimas mudanças"><span class="ticker-rot">ÚLTIMAS MUDANÇAS</span><div class="ticker-trilho"><div class="ticker-fita" id="ticker">carregando…</div></div></div>
+
+<main>
+
+<section id="hoje" class="bloco">
+  <h2><span class="orn">⚜</span> Hoje no ranking BR</h2>
+  <p class="nota" id="hoje-nota">Comparando com a coleta mais perto de 24 horas atrás.</p>
+  <div class="hoje" id="hoje-cards"></div>
+</section>
+
+<section id="ranking" class="bloco">
+  <h2><span class="orn">⚜</span> Ranking 1v1 Random Map</h2>
+  <p class="eu-rank" id="eu-rank"></p>
+  <div class="podio" id="podio"></div>
+  <div class="abas" role="tablist">
+    <button class="aba ativa" data-rank="br">🇧🇷 Brasil</button>
+    <button class="aba" data-rank="mundo">🌍 Mundial</button>
+    <span class="periodos">
+      <button class="per ativo" data-per="24">24 h</button>
+      <button class="per" data-per="168">7 dias</button>
+      <button class="per" data-per="720">30 dias</button>
+    </span>
+  </div>
+  <div class="barra">
+    <input id="busca" type="search" placeholder="Procurar jogador ou clã…">
+    <span class="atualizado" id="rank-hora">carregando…</span>
+  </div>
+  <div class="tabela-wrap">
+    <table class="tabela" id="tab-rank">
+      <thead><tr><th>#</th><th class="col-var">±</th><th>Jogador</th><th>Clã</th><th>Rating</th><th class="col-var hide-sm">± ELO</th><th class="hide-sm">V / D</th><th class="hide-sm">Última</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <button class="btn btn-linha" id="mais-rank">Mostrar mais</button>
+</section>
+
+<section id="jogando" class="bloco">
+  <h2><span class="orn">⚜</span> Brasileiros jogando agora <i class="ponto"></i></h2>
+  <div class="abas">
+    <button class="aba ativa" data-modo="1v1">1v1</button>
+    <button class="aba" data-modo="team">Time</button>
+    <button class="aba" data-modo="outros">Outros</button>
+  </div>
+  <p class="nota" id="jogando-hora">procurando partidas…</p>
+  <div class="partidas" id="partidas"></div>
+  <button class="btn btn-linha" id="mais-partidas" hidden>Mostrar mais</button>
+</section>
+
+<section id="lives" class="bloco">
+  <h2><span class="orn">⚜</span> Streamers BR ao vivo</h2>
+  <p class="nota" id="lives-hora">verificando…</p>
+  <div id="lista-lives" class="lives"></div>
+  <details class="offline"><summary id="off-resumo">Offline agora</summary><div id="lista-off" class="lives mini"></div></details>
+</section>
+
+<section id="clas" class="bloco">
+  <h2><span class="orn">⚜</span> Clãs brasileiros ativos</h2>
+  <p class="nota" id="clas-nota"></p>
+  <div id="lista-clas" class="clas"></div>
+  <div id="detalhe-cla" class="detalhe" hidden></div>
+</section>
+
+<section id="builds" class="bloco">
+  <h2><span class="orn">⚜</span> Builds passo a passo</h2>
+  <p class="nota">Clica na build pra abrir o PDF: aldeão por aldeão, numa página só. Dá pra imprimir ou deixar aberto no celular do lado do PC.</p>
+  <div id="lista-builds" class="cartas-build"></div>
+  <div class="cta-faixa">
+    <p><strong>Tem mais build no Discord:</strong> Drush, Boom de 3 TCs, Skirmishers, mapa de água e builds com bônus de civ.</p>
+    <a class="btn btn-vinho js-discord" target="_blank" rel="noopener">💬 Ver no Discord</a>
+  </div>
+</section>
+
+<section id="patch" class="bloco">
+  <h2><span class="orn">⚜</span> Notas de atualização</h2>
+  <p class="nota">Direto do site oficial (em inglês).</p>
+  <ul id="lista-patch" class="patch"></ul>
+</section>
+
+<section id="app" class="bloco app">
+  <h2><span class="orn">⚜</span> Leve o site como aplicativo</h2>
+  <p>Ranking, quem está jogando e quem está em live, com um toque, no celular ou no computador. Não ocupa quase nada e não precisa de loja.</p>
+  <button class="btn btn-ouro" id="btn-instalar" hidden>📲 Instalar o app</button>
+  <div class="app-dicas">
+    <div><b>Android (Chrome)</b><span>Menu ⋮ → <em>Instalar app</em> ou <em>Adicionar à tela inicial</em>.</span></div>
+    <div><b>iPhone (Safari)</b><span>Botão Compartilhar → <em>Adicionar à Tela de Início</em>.</span></div>
+    <div><b>Computador (Chrome ou Edge)</b><span>Ícone de instalar na barra de endereço, ou Menu → <em>Instalar MARCIO_RTS</em>.</span></div>
+  </div>
+</section>
+
+</main>
+
+<button class="fab" id="abrir-coach" type="button"><img src="img/selo.png" alt=""><span>Coach com o Marcio</span></button>
+<div class="janela-fundo" id="janela-coach" hidden>
+  <div class="janela" role="dialog" aria-modal="true" aria-labelledby="coach-tit">
+    <button class="fechar" type="button" aria-label="Fechar">×</button>
+    <img class="selo" src="img/selo.png" alt="">
+    <h2 id="coach-tit">Coach de AoE2 com o Marcio</h2>
+    <p>Quer subir de elo? Aula ao vivo, olhando os seus jogos.</p>
+    <div id="precos" class="precos"></div>
+    <div class="acoes">
+      <a class="btn btn-zap" id="btn-zap" target="_blank" rel="noopener" hidden>🟢 Falar com o Marcio no WhatsApp</a>
+      <a class="btn btn-ouro js-discord" target="_blank" rel="noopener">💬 Ver a tabela no Discord</a>
+    </div>
+    <p class="miudo">Tabela completa no Discord, canal <strong id="coach-canal"></strong>.</p>
+  </div>
+</div>
+
+<footer class="rodape">
+  <img src="img/selo.png" alt="">
+  <p><a class="js-discord" target="_blank" rel="noopener">Discord</a> · <a class="js-twitch" target="_blank" rel="noopener">Twitch</a> · <a class="js-youtube" target="_blank" rel="noopener">YouTube</a></p>
+  <p class="miudo">Ranking e partidas: aoe2companion. Notas: ageofempires.com. Lives: Twitch via DecAPI.<br>
+  Site de fã. Age of Empires é marca da Microsoft; este site não tem ligação oficial com ela.</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="builds.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

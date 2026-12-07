@@ -1,0 +1,31 @@
+name: Coletar ranking BR
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # a cada 3 horas
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Foto do ranking
+        run: python coletar.py
+      - name: Salvar
+        run: |
+          git config user.name "coleta-bot"
+          git config user.email "coleta-bot@users.noreply.github.com"
+          git add dados
+          git diff --cached --quiet || git commit -m "dados: foto do ranking $(date -u +%Y-%m-%dT%H)"
+          git push

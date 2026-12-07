@@ -1,0 +1,42 @@
+// Tudo que o Marcio pode querer mudar sem mexer no resto do site.
+window.SITE = {
+  discord: "https://discord.gg/vmSQ2nBjBh",
+  twitch: "https://twitch.tv/marcio_rts",
+  youtube: "https://www.youtube.com/@marcio_rts",
+  // WhatsApp do coach: só números, com 55 + DDD (ex.: "5511999999999"). Vazio = botão some.
+  whatsapp: "",
+  whatsappMsg: "Oi Marcio! Vim pelo site da comunidade e quero saber dos planos de coach de AoE2.",
+  meuPerfil: 26479408,      // conta AoE2 do Marcio_RTS
+  meuClan: "GAX",
+
+  atualizarRankingMin: 5,   // ranking ao vivo
+  atualizarJogandoMin: 2,   // brasileiros em partida
+  atualizarLivesMin: 3,     // streamers
+
+  // Clã ativo: pelo menos este número de brasileiros que jogaram ranked 1v1 nos últimos N dias.
+  claMinAtivos: 3,
+  claDiasAtivo: 14,
+
+  // Streamers BR de AoE2 (lista do #cena-br do Discord). [nome, canal da Twitch]
+  // Fora a pedido do Marcio (07/12/2026): anikilatv (usa programa de terceiros). Não colocar de volta.
+  streamers: [
+    ["Marcio_RTS", "marcio_rts"], ["AnTiDeMoN", "antidemon_aoe"], ["BruH", "bruh_aoe"],
+    ["Dogao", "dogaoaoe"], ["F1Re", "f1reaoe"], ["Faraday", "faradayaoe"], ["FeAge", "feage_"],
+    ["Gabi", "gabiaoe_"], ["GoKu", "gokuaoe"], ["Kenshin", "kenshin_aoe"], ["Martinhs", "martinhsbr"],
+    ["Miguel", "miguelaoe"], ["OnLeKe", "onleke"], ["Paganini", "paganini_aoe2"], ["RiuT", "riut_aoe"],
+    ["St4rk", "st4rk_"], ["The Dodge", "thedodge_aoe"], ["GeneralEnk", "generalenktv"], ["Blink", "blinkaoe"],
+    ["Pituh", "pituhaoe"], ["RodrigoOBOMM", "rodrigoobomm"], ["Jubileu", "jubileuaoe"], ["Seggaty", "seggaty"],
+    ["GomesBRT", "gomesbrt"], ["ggui", "ggui___"], ["Nicolau Mendes", "nicolaumendes"],
+    ["SS_Acheroniano", "ss_acheroniano"], ["Pertubado", "pertubadoaoe"], ["ograndetv", "ograndetv"], ["Onimaru", "teamonimaru"]
+  ],
+
+  coach: {
+    canal: "coach-do-marcio",
+    precos: [
+      { nome: "Aula experimental", valor: "R$ 20" },
+      { nome: "Aula avulsa", valor: "R$ 50/h" },
+      { nome: "Planos de 5 h e 10 h", valor: "Tabela no Discord" },
+      { nome: "Mensal", valor: "Tabela no Discord" }
+    ]
+  }
+};
