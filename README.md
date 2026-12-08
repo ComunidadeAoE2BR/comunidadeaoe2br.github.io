@@ -13,3 +13,15 @@ streamers BR ao vivo, clãs ativos, builds passo a passo em PDF e notas de atual
 - O que muda sem mexer em código: `config.js` (links, streamers, coach, WhatsApp, regras dos clãs).
 
 Site de fã. Age of Empires é marca da Microsoft; este site não tem ligação oficial com ela.
+
+## Smurfs (uma conta por jogador)
+
+`coletar.py` grava `dados/contas.json` com os grupos de contas do mesmo jogador, tirados do campo
+`linkedProfiles` da aoe2companion (cada perfil é reconsultado a cada 7 dias, até 700 por rodada).
+O site mostra só a conta de maior rating de cada grupo e renumera as posições.
+Correções à mão em `config.js` → `contas`: `principal` força qual conta fica; `separadas` nunca esconde.
+
+## Logos dos clãs
+
+Logo oficial em `img/clas/` (quadrada, 256 px) + uma linha em `config.js` → `brasoes` (chave = tag do clã).
+Clã sem logo ganha um brasão desenhado a partir do nome.

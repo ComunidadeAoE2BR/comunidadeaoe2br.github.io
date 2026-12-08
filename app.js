@@ -97,7 +97,39 @@
       todos.push(...d.players);
       if (d.players.length < d.perPage) break;
     }
-    br = todos;
+    await carregarContas();
+    br = semSmurf(todos);
+    br.forEach((p, i) => { p.rankOriginal = p.rankCountry; p.rankCountry = i + 1; });
+  }
+
+  // ---------- smurfs: uma conta por jogador ----------
+  // grupos de contas do mesmo jogador (coleta a cada 3 h) + correções à mão do config.js
+  let grupoDe = null;                       // profileId -> id do grupo
+  const fixa = new Map();                   // profileId -> id da principal escolhida à mão
+  async function carregarContas() {
+    if (grupoDe) return;
+    grupoDe = new Map();
+    const sep = new Set((S.contas?.separadas || []).map(Number));
+    try {
+      const d = await pegar("dados/contas.json");
+      d.grupos.forEach((g, k) => g.forEach((id) => { if (!sep.has(id)) grupoDe.set(id, "g" + k); }));
+    } catch {}
+    for (const [prin, outras] of Object.entries(S.contas?.principal || {})) {
+      const g = grupoDe.get(Number(prin)) || "m" + prin;
+      [Number(prin), ...outras.map(Number)].forEach((id) => { grupoDe.set(id, g); fixa.set(g, Number(prin)); });
+    }
+  }
+  // fica a principal do grupo (a escolhida à mão, senão a de maior rating); a lista vem em ordem de posição
+  function semSmurf(lista, id = (p) => p.profileId, nota = (p) => p.rating) {
+    if (!grupoDe || !grupoDe.size) return lista;
+    const melhor = new Map();
+    for (const p of lista) {
+      const g = grupoDe.get(id(p)); if (!g) continue;
+      const atual = melhor.get(g);
+      if (fixa.has(g)) { if (id(p) === fixa.get(g)) melhor.set(g, p); }
+      else if (!atual || nota(p) > nota(atual)) melhor.set(g, p);
+    }
+    return lista.filter((p) => { const g = grupoDe.get(id(p)); return !g || melhor.get(g) === p; });
   }
   async function carregarMundo(pag) {
     const d = await pegar(`${API}/leaderboards/rm_1v1?page=${pag}`);
@@ -107,7 +139,9 @@
   async function recarregarMundo() {
     const n = Math.max(mundoPag, 1), novo = [];
     for (let p = 1; p <= n; p++) novo.push(...(await carregarMundo(p)));
-    mundo = novo; mundoPag = n;
+    await carregarContas();
+    mundo = semSmurf(novo); mundoPag = n;
+    mundo.forEach((p, i) => { p.rankOriginal = p.rank; p.rank = i + 1; });
   }
 
   // fotos do ranking (dados/snap), tiradas a cada 3 h pela coleta
@@ -125,7 +159,9 @@
       }
       if (!melhor || dist > folga) return null;
       const d = await pegar(`dados/snap/${melhor}.json`);
-      fotos[horas] = { t: d.t, mapa: new Map(d.p.map((x) => [x[0], [x[3], x[4]]])) };
+      await carregarContas();
+      const linhas = semSmurf(d.p.slice().sort((a, b) => a[4] - b[4]), (x) => x[0], (x) => x[3]);
+      fotos[horas] = { t: d.t, mapa: new Map(linhas.map((x, i) => [x[0], [x[3], i + 1]])) };
     } catch { fotos[horas] = null; }
     return fotos[horas];
   }
@@ -262,7 +298,10 @@
     mostrar += 50;
     if (aba === "mundo" && mundo.length < mostrar && mundo.length < mundoTotal) {
       mundoPag++;
-      try { mundo.push(...(await carregarMundo(mundoPag))); } catch { mundoPag--; }
+      try {
+        mundo = semSmurf([...mundo, ...(await carregarMundo(mundoPag))]);
+        mundo.forEach((p, i) => { p.rankOriginal ??= p.rank; p.rank = i + 1; });
+      } catch { mundoPag--; }
     }
     desenharRanking();
   });
@@ -362,7 +401,7 @@
   const METAL = ["#dfbe7a", "#ece6d6"];
   function hashNome(t) { let h = 2166136261; for (const ch of t) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
   function brasao(nome, tam = 48) {
-    if (S.brasoes && S.brasoes[nome]) return `<img class="brasao" src="${esc(S.brasoes[nome])}" width="${tam}" height="${Math.round(tam * 1.15)}" alt="">`;
+    if (S.brasoes && S.brasoes[nome]) return `<img class="brasao logo-cla" src="${esc(S.brasoes[nome])}" width="${tam}" height="${tam}" alt="Logo do clã ${esc(nome)}">`;
     const h = hashNome(nome);
     const a = TINTA[h % TINTA.length], m = METAL[(h >>> 4) % 2], b = TINTA[((h >>> 7) % (TINTA.length - 1) + 1 + (h % TINTA.length)) % TINTA.length];
     const esc2 = "M5 5h90v45c0 30-22 48-45 60C27 98 5 80 5 50z";

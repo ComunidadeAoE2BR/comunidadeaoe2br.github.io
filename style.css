@@ -362,3 +362,5 @@ tr.eu .av { border-color: var(--vinho); box-shadow: 0 0 0 2px var(--ouro); }
 .ov-previa { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; border: 2px solid var(--ouro-escuro);
   background: repeating-conic-gradient(#2a2a2a 0 25%, #333 0 50%) 0 0 / 24px 24px; }
 .ov-previa iframe { position: absolute; top: 0; left: 0; width: 1920px; height: 1080px; border: 0; transform-origin: 0 0; }
+
+.logo-cla { border-radius: 10px; object-fit: contain; background: #0c0b0a; box-shadow: 0 0 0 2px var(--ouro-escuro), 0 3px 8px rgba(0,0,0,.4); }

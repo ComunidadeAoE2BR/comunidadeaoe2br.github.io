@@ -17,7 +17,30 @@ window.SITE = {
   claMinAtivos: 3,
   claDiasAtivo: 14,
   // Brasão de verdade de um clã: põe a imagem em img/clas/ e liga aqui. Ex.: "GAX": "img/clas/gax.png"
-  brasoes: {},
+  // logo oficial do clã (chave = tag do clã como vem do jogo). Clã sem logo aqui ganha um brasão desenhado.
+  // Pra pôr mais uma: salvar a logo quadrada em img/clas/ e acrescentar a linha.
+  // Smurfs: o site junta as contas do mesmo jogador (dados/contas.json, vem do linkedProfiles da aoe2companion)
+  // e mostra só a de maior rating. Aqui dá pra corrigir à mão:
+  //   principal: { idDaPrincipal: [ids das outras contas] }  -> força qual conta fica (mesmo com rating menor)
+  //   separadas: [ids]                                        -> contas que nunca devem ser escondidas
+  contas: {
+    principal: {
+      26479408: [26367434, 26400530],   // GAX | Marcio_RTS; Voren (antiga) e Prof. Marcio (série) ficam de fora
+    },
+    separadas: [],
+  },
+  brasoes: {
+    GAX: "img/clas/gax.png",
+    RAIZ: "img/clas/raizada.png",
+    FeSG: "img/clas/fesg.png",        // FellowSheep Gaming (ícone do servidor do clã no Discord)
+    VkA: "img/clas/vka.png",
+    DRKT: "img/clas/drkt.png",        // Dark Knight Templarios
+    Onima: "img/clas/onimaru.png",    // Onimaru Brasil
+    SSx: "img/clas/ssx.png",          // servidor "SS - Só Soco"
+    PNLIN: "img/clas/pnlin.png",      // clã do Paganini: logo do Paganini's Coaching
+    LCDR: "img/clas/lcdr.png",        // clã do Pitu (pedido do dono): logo do PituhAoe
+    TMZ: "img/clas/tmz.png",          // sem servidor/logo achado: brasão com as letras, feito pro site
+  },
 
   // Streamers BR de AoE2 (lista do #cena-br do Discord). [nome, canal da Twitch]
   // Fora a pedido do Marcio (07/12/2026): anikilatv (usa programa de terceiros). Não colocar de volta.
