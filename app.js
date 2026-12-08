@@ -600,12 +600,24 @@
         <span class="bp-grande">${p.ic || "•"}</span>
         <span class="bp-q">${esc(p.q)}</span>
         <span class="bp-t">${esc(p.t)}</span></div>`;
+    const temEco = b.passos.filter((x) => x.d || x.v).length >= 2;
+    $(".bp-contas").classList.toggle("so-eras", !temEco);
+    if (!temEco) {
+      // build de dicas por etapa (sem conta de aldeões): trilha das eras + progresso
+      const eras = ["dark", "feudal", "castle", "imperial"], ate = eras.indexOf(p.e);
+      const usadas = new Set(b.passos.map((x) => x.e));
+      $("#bp-recs").innerHTML = `<div class="bp-trilha">${eras.filter((e) => usadas.has(e) || eras.indexOf(e) <= ate).map((e) =>
+        `<div class="bp-etapa ${e === p.e ? "agora" : eras.indexOf(e) < ate ? "feita" : ""}" style="--c:${COR[e]}"><i></i><span>${NOME_ERA[e]}</span></div>`).join("")}</div>
+        <div class="bp-prog"><i style="width:${((passo + 1) / b.passos.length) * 100}%"></i></div>
+        <div class="bp-prog-tx">${t("Passo {a} de {b}", { a: passo + 1, b: b.passos.length })}</div>`;
+    } else {
     conta($("#bp-pop"), v ? v + 1 : 1);
     $("#bp-recs").innerHTML = RECS.filter(([k]) => k !== "obra" || r.obra > 0 || antes.obra > 0).map(([k, ic, nome]) => {
       const n = r[k] || 0, dif = n - (antes[k] || 0);
       const bonecos = Array.from({ length: Math.min(n, 24) }, (_, j) => `<i class="${j >= n - Math.max(dif, 0) ? "novo" : ""}" style="animation-delay:${(j - (n - Math.max(dif, 0))) * 70}ms">🧑‍🌾</i>`).join("");
       return `<div class="bp-rec ${dif > 0 ? "sobe" : dif < 0 ? "desce" : ""}"><span class="bp-rec-ic">${ic}</span><span class="bp-rec-n">${n}${dif ? `<sup>${dif > 0 ? "+" : ""}${dif}</sup>` : ""}</span><span class="bp-rec-nome">${nome}</span><span class="bp-bonecos">${bonecos}${n > 24 ? `<em>+${n - 24}</em>` : ""}</span></div>`;
     }).join("");
+    }
     $$("#bp-pontos button").forEach((d, j) => d.classList.toggle("feito", j <= passo));
     $$("#bp-lista li").forEach((li, j) => { li.classList.toggle("atual", j === passo); li.classList.toggle("feito", j < passo); });
     $("#bp-ant").disabled = passo === 0;
