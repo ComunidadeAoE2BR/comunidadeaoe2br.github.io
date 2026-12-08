@@ -583,3 +583,8 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
   .calc-dir { position: static; }
   .calc-dir .calc-lista { max-height: none; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
 }
+@media (max-width: 960px) {
+  .calc-esq, .calc-dir { display: contents; }
+  .calc-esq > .painel:nth-child(3) { order: 5; }
+  .calc-dir .calc-aviso { order: 6; }
+}
