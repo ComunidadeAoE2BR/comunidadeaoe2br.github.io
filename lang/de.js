@@ -548,5 +548,6 @@ window.I18N = {
 "b.italians.p2.t": "Alle Dock-Upgrades (25% günstiger) und über das Wasser hinwegwalzen.",
 "b.italians.p3.q": "Wasser gewonnen",
 "b.italians.p3.t": "Transport mit 5 oder 6 Dorfbewohnern, TC am anderen Ufer und Condottieri gegen Pulver.",
-"b.italians.d0": "Bonus: Zeitalterwechsel 15% günstiger; Fishing Ship 15%; Dock- und University-Technologien 25%."
+"b.italians.d0": "Bonus: Zeitalterwechsel 15% günstiger; Fishing Ship 15%; Dock- und University-Technologien 25%.",
+"{n}º do mundo": "Nr. {n} der Welt"
 };

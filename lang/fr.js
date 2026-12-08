@@ -534,5 +534,6 @@ window.I18N = {
 "b.italians.p2.t": "Toutes les améliorations de Dock (25 % moins chères) et écrase l'adversaire sur l'eau.",
 "b.italians.p3.q": "Eau gagnée",
 "b.italians.p3.t": "Transport avec 5 ou 6 villageois, TC sur l'autre rive et Condottieri contre la poudre.",
-"b.italians.d0": "Bonus : changer d'âge coûte 15 % de moins ; Fishing Ship 15 % ; technologies de Dock et de University 25 %."
+"b.italians.d0": "Bonus : changer d'âge coûte 15 % de moins ; Fishing Ship 15 % ; technologies de Dock et de University 25 %.",
+"{n}º do mundo": "{n}e mondial"
 };

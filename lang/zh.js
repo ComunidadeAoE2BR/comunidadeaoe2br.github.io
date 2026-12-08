@@ -557,5 +557,6 @@ window.I18N = {
 "b.italians.p2.t": "所有 Dock 升级（便宜 25%），在水面上碾压对手。",
 "b.italians.p3.q": "赢下水面",
 "b.italians.p3.t": "运输船载 5 或 6 个村民，在对岸建 TC，并用 Condottieri 对付火药单位。",
-"b.italians.d0": "加成：升级时代便宜 15%；Fishing Ship 便宜 15%；Dock 和 University 的科技便宜 25%。"
+"b.italians.d0": "加成：升级时代便宜 15%；Fishing Ship 便宜 15%；Dock 和 University 的科技便宜 25%。",
+"{n}º do mundo": "世界第 {n} 名"
 };

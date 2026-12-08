@@ -212,21 +212,29 @@
     $$("#tab-rank .col-var").forEach((c) => (c.style.display = aba === "br" ? "" : "none"));
     $("#mais-rank").hidden = !(lista.length > mostrar || (aba === "mundo" && !busca && mundo.length < mundoTotal));
     carregarAvatares();
+    if (podioDe !== aba) podio();
   }
 
+  // pódio acompanha a aba: top 3 do Brasil ou do mundo (foto da Steam guardada pra não buscar de novo)
+  let podioDe = "", fotoPodio = {};
   async function podio() {
-    const top = br.slice(0, 3);
+    const qual = aba, base = qual === "mundo" ? mundo : br;
+    if (!base.length) return;
+    podioDe = qual;
+    const top = base.slice(0, 3);
     const ordem = [top[1], top[0], top[2]].filter(Boolean);
     const avatares = await Promise.all(ordem.map(async (p) => {
-      try { const d = await pegar(`${API}/profiles/${p.profileId}`); return d.avatarhash ? `https://avatars.akamai.steamstatic.com/${d.avatarhash}_full.jpg` : ""; }
+      if (p.profileId in fotoPodio) return fotoPodio[p.profileId];
+      try { const d = await pegar(`${API}/profiles/${p.profileId}`); return (fotoPodio[p.profileId] = d.avatarhash ? `https://avatars.akamai.steamstatic.com/${d.avatarhash}_full.jpg` : ""); }
       catch { return ""; }
     }));
+    if (aba !== qual) return;   // trocou de aba enquanto buscava as fotos
     $("#podio").innerHTML = ordem.map((p, i) => {
-      const lugar = p.rankCountry;
+      const lugar = qual === "mundo" ? p.rank : p.rankCountry;
       const img = avatares[i] ? `<img src="${esc(avatares[i])}" alt="" loading="lazy">` : `<span class="ini">${esc(p.name.slice(0, 2))}</span>`;
       return `<div class="degrau p${lugar}"><a href="${perfil(p.profileId)}" target="_blank" rel="noopener">
         ${lugar === 1 ? '<span class="coroa">👑</span>' : ""}${img}
-        <span class="nome">${esc(p.name)}</span><span class="r">${p.rating}</span><br><span class="lugar">${t("{n}º do Brasil", { n: lugar })}</span></a></div>`;
+        <span class="nome">${qual === "mundo" ? bandeira(p.country) + " " : ""}${esc(p.name)}</span><span class="r">${p.rating}</span><br><span class="lugar">${qual === "mundo" ? t("{n}º do mundo", { n: lugar }) : t("{n}º do Brasil", { n: lugar })}</span></a></div>`;
     }).join("");
   }
 
