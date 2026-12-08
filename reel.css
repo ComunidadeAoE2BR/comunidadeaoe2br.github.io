@@ -141,3 +141,19 @@ main { max-width: none; padding: 0; }
 .giro-seta:last-child { margin-right: 8px; }
 @media (max-width: 720px) { .giro-seta { display: none; } .giro .ticker-rot { padding: 7px 12px; font-size: 11px; } }
 .giro .ticker-fita span { margin-right: 0; } .giro .ticker-fita .gchip { margin-right: 10px; }
+
+/* borda da fita (08/12, pedido do dono: o zigue-zague branco entre duas faixas escuras ficou feio):
+   fio duplo dourado em cima e embaixo, com um losango no meio, como a moldura de um estandarte */
+.giro { position: relative; padding: 14px 0; overflow: visible; }
+.giro::before, .giro::after { content: ""; position: absolute; left: 0; right: 0; height: 7px; pointer-events: none; z-index: 2;
+  background:
+    linear-gradient(90deg, transparent, #8c6e36 12%, #f0dfba 50%, #8c6e36 88%, transparent) top / 100% 2px no-repeat,
+    linear-gradient(90deg, transparent, rgba(140,110,54,.6) 20%, rgba(223,190,122,.8) 50%, rgba(140,110,54,.6) 80%, transparent) bottom / 100% 1px no-repeat; }
+.giro::before { top: 0; } .giro::after { bottom: 0; transform: scaleY(-1); }
+.giro .ticker-trilho { position: relative; }
+.giro > .ticker-rot { margin-left: 0; }
+.giro-losango { position: absolute; left: 50%; width: 12px; height: 12px; margin-left: -6px; background: #dfbe7a; transform: rotate(45deg); z-index: 3;
+  box-shadow: 0 0 0 3px var(--faixa-vinho2), 0 0 0 4px #8c6e36; }
+.giro-losango.cima { top: -5px; } .giro-losango.baixo { bottom: -5px; }
+#hoje::after { display: none; }
+.hero-reel { padding-bottom: 46px; }
