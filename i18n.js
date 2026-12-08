@@ -47,8 +47,9 @@
         var v = el.getAttribute(a); if (v && D[v]) el.setAttribute(a, D[v]);
       });
     });
-    if (D["__titulo"]) document.title = D["__titulo"];
-    var md = document.querySelector('meta[name="description"]'); if (md && D["__descricao"]) md.setAttribute("content", D["__descricao"]);
+    var pg = document.body.dataset.pagina ? "_" + document.body.dataset.pagina : "";
+    if (D["__titulo" + pg]) document.title = D["__titulo" + pg];
+    var md = document.querySelector('meta[name="description"]'); if (md && D["__descricao" + pg]) md.setAttribute("content", D["__descricao" + pg]);
   };
 
   // Builds: chaves "b.<id>.nome", "b.<id>.p<i>.t" etc. (geradas por lang/extrair.py)

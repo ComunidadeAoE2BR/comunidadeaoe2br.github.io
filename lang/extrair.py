@@ -27,9 +27,12 @@ html = ler("index.html")
 corpo = html[html.index("<body"):]
 P().feed(corpo)
 m = re.search(r"<title>(.*?)</title>", html); textos["__titulo"] = m.group(1)
+pg = ler("aldeoes.html"); P().feed(pg[pg.index("<body"):])
+m = re.search(r"<title>(.*?)</title>", pg); textos["__titulo_aldeoes"] = m.group(1)
+m = re.search(r'name="description" content="(.*?)"', pg); textos["__descricao_aldeoes"] = m.group(1)
 m = re.search(r'name="description" content="(.*?)"', html); textos["__descricao"] = m.group(1)
 
-app = ler("app.js") + ler("reel.js") + ler("i18n.js")
+app = ler("app.js") + ler("reel.js") + ler("i18n.js") + ler("calc/calc.js")
 for m in re.finditer(r'\bt\(\s*"((?:[^"\\]|\\.)*)"', app): textos[json.loads('"' + m.group(1) + '"')] = "app"
 textos["Todas"] = "app"
 cfg = ler("config.js")

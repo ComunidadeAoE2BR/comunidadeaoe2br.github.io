@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de aldeões · AoE2 BR</title>
+<meta name="description" content="Quantos aldeões em cada recurso pra produzir sem parar: escolhe a civ, a era, as melhorias e as unidades do Age of Empires II.">
+<meta name="theme-color" content="#0d0e12">
+<script>(function(){try{var t=localStorage.getItem("tema");}catch(e){}if(t!=="claro"&&t!=="escuro")t=matchMedia("(prefers-color-scheme: light)").matches?"claro":"escuro";document.documentElement.dataset.tema=t;})();</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<script src="i18n.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="pro.css">
+</head>
+<body data-pagina="aldeoes">
+
+<header class="topo">
+  <a class="marca" href="index.html"><img src="img/jogo/icone-aoe2.png" alt=""><span>AoE2 BR<small>comunidade brasileira de Age of Empires II</small></span></a>
+  <div class="topo-dir">
+  <nav>
+    <a href="index.html">← Início</a>
+    <a href="index.html#ranking">Ranking</a>
+    <a href="index.html#builds">Builds</a>
+    <a href="aldeoes.html" aria-current="page">Aldeões</a>
+  </nav>
+  <div id="idioma" class="idioma"></div>
+  <button class="tema-bt" id="tema-bt" type="button" aria-label="Trocar entre tema escuro e claro" title="Tema escuro / claro"><span class="lua">☾</span><span class="sol">☀</span></button>
+  </div>
+</header>
+
+<main>
+<section id="aldeoes" class="bloco pagina-calc">
+  <p class="olho">Calculadora · Age of Empires II</p>
+  <h1>Quantos aldeões pra produzir sem parar?</h1>
+  <p class="nota">Escolhe a civ, a era, as melhorias e o que você quer fazer sem parar. A conta mostra quantos aldeões precisa em cada recurso.</p>
+  <div id="calc" class="calc"></div>
+</section>
+<section class="bloco">
+  <h2><span class="orn">⚜</span> Como a conta funciona</h2>
+  <p class="nota">Cada prédio produzindo sem parar gasta o custo da unidade a cada tempo de treino. Aldeões num recurso = custo ÷ (coleta por segundo × tempo de treino), vezes o número de prédios. Exemplo: um Stable fazendo Knight (60 comida, 30 s) com fazendeiro sem melhoria (0,34 por segundo) pede 60 ÷ (0,34 × 30) ≈ 6 aldeões na comida.</p>
+  <p class="nota">A conta não inclui os aldeões que constroem, os que trocam de recurso nem os que você ainda vai fazer. Use como meta: se tem menos que isso, o prédio vai parar.</p>
+  <div class="cta-faixa">
+    <p><strong>Quer treinar a economia?</strong> As builds passo a passo mostram onde vai cada aldeão.</p>
+    <a class="btn btn-ouro" href="index.html#builds">Ver as builds grátis</a>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <img class="rodape-logo" src="img/logo-aoe2.webp" alt="Age of Empires II">
+  <p class="miudo">Taxas de coleta: AoE2 DE Tools (Survivalist) · custos e tempos: dados do jogo.<br>
+  Projeto de fãs, feito pela comunidade. Age of Empires é marca da Microsoft; sem vínculo oficial.</p>
+</footer>
+
+<script>traduzirPagina();</script>
+<script src="calc/dados.js"></script>
+<script src="calc/calc.js"></script>
+<script src="reel.js"></script>
+</body>
+</html>

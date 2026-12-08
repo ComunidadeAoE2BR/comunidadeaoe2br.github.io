@@ -1,6 +1,6 @@
 // App offline mínimo: guarda a "casca" do site; dados sempre da rede.
-const CACHE = "aoe2br-v4";
-const CASCA = ["./", "index.html", "pro.css", "app.js", "reel.js", "config.js", "builds.js", "img/jogo/icone-aoe2.png", "img/logo-aoe2.webp", "img/icon-192.png"];
+const CACHE = "aoe2br-v5";
+const CASCA = ["./", "index.html", "aldeoes.html", "pro.css", "app.js", "reel.js", "config.js", "builds.js", "calc/dados.js", "calc/calc.js", "img/jogo/icone-aoe2.png", "img/logo-aoe2.webp", "img/icon-192.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CASCA))); self.skipWaiting(); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k))))); self.clients.claim(); });
 self.addEventListener("fetch", (e) => {

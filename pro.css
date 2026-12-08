@@ -446,3 +446,46 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
 .idioma-lista li:hover, .idioma-lista li:focus-visible { background: var(--hv); color: var(--tx); outline: none; }
 .idioma-lista li[aria-selected] { color: var(--tx); font-weight: 600; background: var(--ac-suave); }
 .degrau .nome .flag, .degrau.p1 .nome .flag { width: 20px; height: 14px; border-radius: 2px; border: 0; display: inline-block; vertical-align: -2px; margin-right: 4px; background: none; }
+
+/* ---------- calculadora de aldeões ---------- */
+.calc { margin-top: 18px; display: grid; gap: 14px; }
+.calc select { font: 500 13.5px Inter, system-ui, sans-serif; color: var(--tx); background: var(--sup); border: 1px solid var(--linha); border-radius: 10px; padding: 8px 10px; max-width: 100%; }
+.calc-ctl { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.calc-civ { display: flex; align-items: center; gap: 8px; }
+.calc-civ img { width: 46px; height: 46px; object-fit: contain; padding: 4px; border-radius: 12px; background: #ece6d8; border: 1px solid var(--linha); }
+.calc-niveis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.calc-niveis label { display: grid; gap: 5px; font-size: 12px; font-weight: 600; color: var(--tx3); text-transform: uppercase; letter-spacing: .05em; }
+.calc-niveis label[hidden] { display: none; }
+.calc-add { display: flex; gap: 8px; flex-wrap: wrap; }
+.calc-add select { flex: 1; min-width: 200px; }
+.calc-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.calc-unid { padding: 12px; border-radius: 14px; background: var(--sup); border: 1px solid var(--linha); }
+.calc-unid.fora { opacity: .55; }
+.calc-unid .cu-top { display: flex; justify-content: space-between; align-items: start; gap: 6px; }
+.calc-unid b { font-size: 14.5px; }
+.calc-unid small { display: block; margin-top: 2px; font-size: 12px; color: var(--tx3); }
+.cu-x { border: 0; background: none; color: var(--tx3); font-size: 18px; line-height: 1; cursor: pointer; padding: 0 2px; }
+.cu-parte { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--tx2); }
+.calc-unid .ct { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.calc-unid .ct button { width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--linha); background: var(--campo); color: var(--tx); font-size: 16px; cursor: pointer; }
+.calc-res { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.calc-r { padding: 14px; border-radius: 14px; background: var(--sup); border: 1px solid var(--linha); }
+.calc-r small { font-size: 11.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--tx3); }
+.calc-r b { display: block; margin: 8px 0 4px; font-size: 34px; font-weight: 750; line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.calc-r span { font-size: 12px; color: var(--tx3); }
+.calc-tot { grid-column: 1 / -1; padding: 12px 16px; border-radius: 12px; background: var(--ac-suave); font-size: 15px; }
+.calc-tot b { color: var(--ac); }
+.calc-aviso { font-size: 12.5px; }
+@media (max-width: 720px) { .calc-res { grid-template-columns: repeat(2, 1fr); } }
+.pagina-calc { padding-top: 40px; }
+.pagina-calc .olho { margin: 0 0 8px; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ac); }
+.pagina-calc h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 42px); font-weight: 800; letter-spacing: -.03em; line-height: 1.08; }
+.topo nav a[aria-current="page"] { color: var(--tx); font-weight: 600; }
+.calc-chamada { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding: 20px; border-radius: 16px; text-decoration: none;
+  background: var(--sup); border: 1px solid var(--linha); color: var(--tx); transition: border-color .2s; }
+.bloco a.calc-chamada { color: var(--tx); }
+.calc-chamada:hover { border-color: var(--ac); }
+.calc-chamada .cc-ic { font-size: 34px; }
+.calc-chamada > span:nth-child(2) { flex: 1; min-width: 220px; }
+.calc-chamada b { display: block; font-size: 18px; font-weight: 750; }
+.calc-chamada small { display: block; margin-top: 3px; font-size: 13.5px; color: var(--tx2); }
