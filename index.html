@@ -5,17 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AoE2 BR · Comunidade brasileira de Age of Empires II</title>
 <meta name="description" content="Ranking BR e mundial de AoE2 ao vivo, brasileiros jogando agora, streamers BR, clãs, builds passo a passo e coach do Marcio_RTS.">
-<meta name="theme-color" content="#0c0b0a">
+<meta name="theme-color" content="#0d0e12">
+<script>(function(){try{var t=localStorage.getItem("tema");}catch(e){}if(t!=="claro"&&t!=="escuro")t=matchMedia("(prefers-color-scheme: light)").matches?"claro":"escuro";document.documentElement.dataset.tema=t;})();</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/icon-192.png">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="reel.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="pro.css">
 </head>
 <body>
 
 <header class="topo">
-  <a class="marca" href="#inicio"><img src="img/selo.png" alt=""><span>AoE2 BR<small>comunidade brasileira · com Marcio_RTS</small></span></a>
+  <a class="marca" href="#inicio"><img src="img/jogo/icone-aoe2.png" alt=""><span>AoE2 BR<small>comunidade brasileira de Age of Empires II</small></span></a>
+  <div class="topo-dir">
   <nav>
     <a href="#ranking">Ranking</a>
     <a href="#jogando">Jogando agora</a>
@@ -26,36 +29,22 @@
     <a href="#overlay">Overlay</a>
     <a href="#app">Instalar</a>
   </nav>
+  <button class="tema-bt" id="tema-bt" type="button" aria-label="Trocar entre tema escuro e claro" title="Tema escuro / claro"><span class="lua">☾</span><span class="sol">☀</span></button>
+  </div>
 </header>
 
-<section id="inicio" class="hero hero-reel">
-  <div class="hero-palco" aria-hidden="true">
-    <div class="marca-gigante"><span>AOE2</span><img class="hero-selo-gigante hero-logo-aoe2" src="img/logo-aoe2.webp" alt=""><span>BR</span></div>
-    <img class="voa o1" src="img/obj/espada.svg" alt="" data-vel="-0.35" data-giro="-0.05">
-    <img class="voa o2" src="img/obj/moeda.svg" alt="" data-vel="0.45" data-giro="0.12">
-    <img class="voa o3" src="img/obj/frutinha.svg" alt="" data-vel="-0.2" data-giro="0.04">
-    <img class="voa o4" src="img/obj/escudo.svg" alt="" data-vel="0.3" data-giro="-0.04">
-    <img class="voa o5" src="img/obj/tronco.svg" alt="" data-vel="-0.45" data-giro="0.06">
-    <img class="voa o6" src="img/obj/pedra.svg" alt="" data-vel="0.55" data-giro="-0.08">
-    <img class="voa o7" src="img/obj/flecha.svg" alt="" data-vel="-0.6" data-giro="0.1">
-    <img class="voa o8" src="img/obj/elmo.svg" alt="" data-vel="0.25" data-giro="0.05">
-    <img class="voa o9" src="img/obj/moeda.svg" alt="" data-vel="-0.3" data-giro="-0.1">
-  </div>
-  <div class="hero-baixo">
+<section id="inicio" class="hero">
+  <div class="hero-banner">
     <div class="hero-col">
-      <span class="estandarte">⚔ Wololo, Brasil! ⚔</span>
-      <h1>Do Dark Age<br><em>ao GG</em></h1>
-      <p class="hero-txt">Ranking BR ao vivo, partida rolando, live dos streamers, clãs e build pra estudar. A comunidade brasileira de Age of Empires II, com Marcio_RTS.</p>
+      <span class="eyebrow">Comunidade brasileira · Age of Empires II: DE</span>
+      <h1>O ranking BR de Age of Empires II, ao vivo.</h1>
+      <p class="hero-txt">Ranking brasileiro e mundial, quem está jogando agora, lives da comunidade, clãs e builds passo a passo. Feito por fãs, pra quem joga.</p>
       <div class="botoes">
-        <a class="btn btn-ouro" href="#ranking">🏆 Bora pro ranking</a>
-        <a class="btn btn-vinho js-discord" target="_blank" rel="noopener">💬 Colar no Discord</a>
+        <a class="btn btn-ouro" href="#ranking">Ver o ranking</a>
+        <a class="btn btn-vinho js-discord" target="_blank" rel="noopener">Entrar no Discord</a>
       </div>
     </div>
-    <div class="selo-giro" aria-hidden="true">
-      <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
-        <text><textPath href="#circ">COMUNIDADE BRASILEIRA · AGE OF EMPIRES II · DEFINITIVE EDITION · </textPath></text></svg>
-      <img src="img/selo.png" alt="">
-    </div>
+    <img class="hero-logo" src="img/logo-aoe2.webp" alt="Age of Empires II: Definitive Edition">
   </div>
   <div class="stats">
     <div class="stat"><span class="rot">Topo BR</span><b id="st-lider">…</b></div>
@@ -63,10 +52,11 @@
     <div class="stat"><span class="rot">BRs no ranking</span><b class="num" id="st-total">0</b></div>
     <div class="stat stat-vivo"><span class="rot"><i class="ponto"></i> Em partida agora</span><b class="num" id="st-jogando">0</b></div>
   </div>
+  <div class="civs" aria-label="As 56 civilizações"><div class="civs-fita"><img src="img/civs/armenians.webp" alt="" title="Armenians" loading="lazy"><img src="img/civs/aztecs.webp" alt="" title="Aztecs" loading="lazy"><img src="img/civs/bengalis.webp" alt="" title="Bengalis" loading="lazy"><img src="img/civs/berbers.webp" alt="" title="Berbers" loading="lazy"><img src="img/civs/bohemians.webp" alt="" title="Bohemians" loading="lazy"><img src="img/civs/britons.webp" alt="" title="Britons" loading="lazy"><img src="img/civs/bulgarians.webp" alt="" title="Bulgarians" loading="lazy"><img src="img/civs/burgundians.webp" alt="" title="Burgundians" loading="lazy"><img src="img/civs/burmese.webp" alt="" title="Burmese" loading="lazy"><img src="img/civs/byzantines.webp" alt="" title="Byzantines" loading="lazy"><img src="img/civs/celts.webp" alt="" title="Celts" loading="lazy"><img src="img/civs/chinese.webp" alt="" title="Chinese" loading="lazy"><img src="img/civs/cumans.webp" alt="" title="Cumans" loading="lazy"><img src="img/civs/danes.webp" alt="" title="Danes" loading="lazy"><img src="img/civs/dravidians.webp" alt="" title="Dravidians" loading="lazy"><img src="img/civs/ethiopians.webp" alt="" title="Ethiopians" loading="lazy"><img src="img/civs/franks.webp" alt="" title="Franks" loading="lazy"><img src="img/civs/georgians.webp" alt="" title="Georgians" loading="lazy"><img src="img/civs/goths.webp" alt="" title="Goths" loading="lazy"><img src="img/civs/gurjaras.webp" alt="" title="Gurjaras" loading="lazy"><img src="img/civs/hindustanis.webp" alt="" title="Hindustanis" loading="lazy"><img src="img/civs/huns.webp" alt="" title="Huns" loading="lazy"><img src="img/civs/incas.webp" alt="" title="Incas" loading="lazy"><img src="img/civs/italians.webp" alt="" title="Italians" loading="lazy"><img src="img/civs/japanese.webp" alt="" title="Japanese" loading="lazy"><img src="img/civs/jurchens.webp" alt="" title="Jurchens" loading="lazy"><img src="img/civs/khitans.webp" alt="" title="Khitans" loading="lazy"><img src="img/civs/khmer.webp" alt="" title="Khmer" loading="lazy"><img src="img/civs/koreans.webp" alt="" title="Koreans" loading="lazy"><img src="img/civs/lithuanians.webp" alt="" title="Lithuanians" loading="lazy"><img src="img/civs/magyars.webp" alt="" title="Magyars" loading="lazy"><img src="img/civs/malay.webp" alt="" title="Malay" loading="lazy"><img src="img/civs/malians.webp" alt="" title="Malians" loading="lazy"><img src="img/civs/mapuche.webp" alt="" title="Mapuche" loading="lazy"><img src="img/civs/mayans.webp" alt="" title="Mayans" loading="lazy"><img src="img/civs/mongols.webp" alt="" title="Mongols" loading="lazy"><img src="img/civs/muisca.webp" alt="" title="Muisca" loading="lazy"><img src="img/civs/persians.webp" alt="" title="Persians" loading="lazy"><img src="img/civs/poles.webp" alt="" title="Poles" loading="lazy"><img src="img/civs/portuguese.webp" alt="" title="Portuguese" loading="lazy"><img src="img/civs/romans.webp" alt="" title="Romans" loading="lazy"><img src="img/civs/saracens.webp" alt="" title="Saracens" loading="lazy"><img src="img/civs/saxons.webp" alt="" title="Saxons" loading="lazy"><img src="img/civs/shu.webp" alt="" title="Shu" loading="lazy"><img src="img/civs/sicilians.webp" alt="" title="Sicilians" loading="lazy"><img src="img/civs/slavs.webp" alt="" title="Slavs" loading="lazy"><img src="img/civs/spanish.webp" alt="" title="Spanish" loading="lazy"><img src="img/civs/tatars.webp" alt="" title="Tatars" loading="lazy"><img src="img/civs/teutons.webp" alt="" title="Teutons" loading="lazy"><img src="img/civs/tupi.webp" alt="" title="Tupi" loading="lazy"><img src="img/civs/turks.webp" alt="" title="Turks" loading="lazy"><img src="img/civs/varangians.webp" alt="" title="Varangians" loading="lazy"><img src="img/civs/vietnamese.webp" alt="" title="Vietnamese" loading="lazy"><img src="img/civs/vikings.webp" alt="" title="Vikings" loading="lazy"><img src="img/civs/wei.webp" alt="" title="Wei" loading="lazy"><img src="img/civs/wu.webp" alt="" title="Wu" loading="lazy"><span aria-hidden="true"><img src="img/civs/armenians.webp" alt="" title="Armenians" loading="lazy"><img src="img/civs/aztecs.webp" alt="" title="Aztecs" loading="lazy"><img src="img/civs/bengalis.webp" alt="" title="Bengalis" loading="lazy"><img src="img/civs/berbers.webp" alt="" title="Berbers" loading="lazy"><img src="img/civs/bohemians.webp" alt="" title="Bohemians" loading="lazy"><img src="img/civs/britons.webp" alt="" title="Britons" loading="lazy"><img src="img/civs/bulgarians.webp" alt="" title="Bulgarians" loading="lazy"><img src="img/civs/burgundians.webp" alt="" title="Burgundians" loading="lazy"><img src="img/civs/burmese.webp" alt="" title="Burmese" loading="lazy"><img src="img/civs/byzantines.webp" alt="" title="Byzantines" loading="lazy"><img src="img/civs/celts.webp" alt="" title="Celts" loading="lazy"><img src="img/civs/chinese.webp" alt="" title="Chinese" loading="lazy"><img src="img/civs/cumans.webp" alt="" title="Cumans" loading="lazy"><img src="img/civs/danes.webp" alt="" title="Danes" loading="lazy"><img src="img/civs/dravidians.webp" alt="" title="Dravidians" loading="lazy"><img src="img/civs/ethiopians.webp" alt="" title="Ethiopians" loading="lazy"><img src="img/civs/franks.webp" alt="" title="Franks" loading="lazy"><img src="img/civs/georgians.webp" alt="" title="Georgians" loading="lazy"><img src="img/civs/goths.webp" alt="" title="Goths" loading="lazy"><img src="img/civs/gurjaras.webp" alt="" title="Gurjaras" loading="lazy"><img src="img/civs/hindustanis.webp" alt="" title="Hindustanis" loading="lazy"><img src="img/civs/huns.webp" alt="" title="Huns" loading="lazy"><img src="img/civs/incas.webp" alt="" title="Incas" loading="lazy"><img src="img/civs/italians.webp" alt="" title="Italians" loading="lazy"><img src="img/civs/japanese.webp" alt="" title="Japanese" loading="lazy"><img src="img/civs/jurchens.webp" alt="" title="Jurchens" loading="lazy"><img src="img/civs/khitans.webp" alt="" title="Khitans" loading="lazy"><img src="img/civs/khmer.webp" alt="" title="Khmer" loading="lazy"><img src="img/civs/koreans.webp" alt="" title="Koreans" loading="lazy"><img src="img/civs/lithuanians.webp" alt="" title="Lithuanians" loading="lazy"><img src="img/civs/magyars.webp" alt="" title="Magyars" loading="lazy"><img src="img/civs/malay.webp" alt="" title="Malay" loading="lazy"><img src="img/civs/malians.webp" alt="" title="Malians" loading="lazy"><img src="img/civs/mapuche.webp" alt="" title="Mapuche" loading="lazy"><img src="img/civs/mayans.webp" alt="" title="Mayans" loading="lazy"><img src="img/civs/mongols.webp" alt="" title="Mongols" loading="lazy"><img src="img/civs/muisca.webp" alt="" title="Muisca" loading="lazy"><img src="img/civs/persians.webp" alt="" title="Persians" loading="lazy"><img src="img/civs/poles.webp" alt="" title="Poles" loading="lazy"><img src="img/civs/portuguese.webp" alt="" title="Portuguese" loading="lazy"><img src="img/civs/romans.webp" alt="" title="Romans" loading="lazy"><img src="img/civs/saracens.webp" alt="" title="Saracens" loading="lazy"><img src="img/civs/saxons.webp" alt="" title="Saxons" loading="lazy"><img src="img/civs/shu.webp" alt="" title="Shu" loading="lazy"><img src="img/civs/sicilians.webp" alt="" title="Sicilians" loading="lazy"><img src="img/civs/slavs.webp" alt="" title="Slavs" loading="lazy"><img src="img/civs/spanish.webp" alt="" title="Spanish" loading="lazy"><img src="img/civs/tatars.webp" alt="" title="Tatars" loading="lazy"><img src="img/civs/teutons.webp" alt="" title="Teutons" loading="lazy"><img src="img/civs/tupi.webp" alt="" title="Tupi" loading="lazy"><img src="img/civs/turks.webp" alt="" title="Turks" loading="lazy"><img src="img/civs/varangians.webp" alt="" title="Varangians" loading="lazy"><img src="img/civs/vietnamese.webp" alt="" title="Vietnamese" loading="lazy"><img src="img/civs/vikings.webp" alt="" title="Vikings" loading="lazy"><img src="img/civs/wei.webp" alt="" title="Wei" loading="lazy"><img src="img/civs/wu.webp" alt="" title="Wu" loading="lazy"></span></div></div>
 </section>
 
 
-<div class="ticker giro" aria-label="Giro do ranking"><i class="giro-losango cima" aria-hidden="true"></i><i class="giro-losango baixo" aria-hidden="true"></i><span class="ticker-rot"><i class="ponto"></i> AO VIVO</span><button class="giro-seta" type="button" data-dir="-1" aria-label="Voltar">‹</button><div class="ticker-trilho" id="giro-trilho"><div class="ticker-fita" id="ticker">carregando…</div></div><button class="giro-seta" type="button" data-dir="1" aria-label="Avançar">›</button></div>
+<div class="ticker giro" aria-label="Giro do ranking"><span class="ticker-rot"><i class="ponto"></i> AO VIVO</span><button class="giro-seta" type="button" data-dir="-1" aria-label="Voltar">‹</button><div class="ticker-trilho" id="giro-trilho"><div class="ticker-fita" id="ticker">carregando…</div></div><button class="giro-seta" type="button" data-dir="1" aria-label="Avançar">›</button></div>
 
 <main>
 
@@ -180,7 +170,7 @@
 
 </main>
 
-<button class="fab" id="abrir-coach" type="button"><img src="img/selo.png" alt=""><span>Coach com o Marcio</span></button>
+<button class="fab" id="abrir-coach" type="button"><b aria-hidden="true">🎓</b><span>Coach de AoE2</span></button>
 <div class="janela-fundo" id="janela-coach" hidden>
   <div class="janela" role="dialog" aria-modal="true" aria-labelledby="coach-tit">
     <button class="fechar" type="button" aria-label="Fechar">×</button>
@@ -197,12 +187,10 @@
 </div>
 
 <footer class="rodape">
-  <div class="zigue zigue-topo" aria-hidden="true"></div>
-  <img src="img/selo.png" alt="">
+  <img class="rodape-logo" src="img/logo-aoe2.webp" alt="Age of Empires II">
   <p><a class="js-discord" target="_blank" rel="noopener">Discord</a> · <a class="js-twitch" target="_blank" rel="noopener">Twitch</a> · <a class="js-youtube" target="_blank" rel="noopener">YouTube</a></p>
   <p class="miudo">Ranking e partidas via aoe2companion · atualizações de ageofempires.com · lives consultadas na Twitch.<br>
   Projeto de fãs, feito pela comunidade. Age of Empires é marca da Microsoft; sem vínculo oficial.</p>
-  <div class="rodape-gigante" aria-hidden="true">AOE2 BR</div>
 </footer>
 
 <script src="config.js"></script>

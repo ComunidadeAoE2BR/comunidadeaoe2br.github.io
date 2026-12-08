@@ -49,3 +49,17 @@
     pausa(); voltaMeio(); t.scrollBy({ left: +b.dataset.dir * Math.max(240, t.clientWidth * 0.6), behavior: "smooth" });
   }));
 })();
+
+// Tema escuro / claro: o <head> já aplicou o salvo (ou o do sistema); aqui só a troca.
+(() => {
+  const bt = document.getElementById("tema-bt");
+  if (!bt) return;
+  const cor = () => document.querySelector('meta[name="theme-color"]')?.setAttribute("content", document.documentElement.dataset.tema === "claro" ? "#ffffff" : "#0d0e12");
+  cor();
+  bt.addEventListener("click", () => {
+    const t = document.documentElement.dataset.tema === "claro" ? "escuro" : "claro";
+    document.documentElement.dataset.tema = t;
+    try { localStorage.setItem("tema", t); } catch (e) {}
+    cor();
+  });
+})();

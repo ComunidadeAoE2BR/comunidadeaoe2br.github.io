@@ -178,15 +178,15 @@
   function htmlVar(v, tipo) {
     if (v === null || v === undefined) return '<span class="var n">–</span>';
     if (v === "novo") return '<span class="var novo">novo</span>';
-    if (v === 0) return '<span class="var n">=</span>';
+    if (v === 0) return '<span class="var n">–</span>';
     const s = v > 0;
-    return `<span class="var ${s ? "s" : "c"}">${s ? "▲" : "▼"}${tipo === "elo" ? (s ? "+" : "") + v : Math.abs(v)}</span>`;
+    return `<span class="var ${s ? "s" : "c"}" title="${tipo === "elo" ? "rating" : "posições"} no período">${s ? "+" : "−"}${Math.abs(v)}</span>`;
   }
 
   function linha(p, pos, f, i) {
     const cls = pos === 1 ? "ouro" : pos === 2 ? "prata" : pos === 3 ? "bronze" : "";
     const v = aba === "br" ? variacao(p, f) : { pos: null, elo: null };
-    const streak = p.streak >= 3 ? `<span class="streak-v" title="vitórias seguidas">🔥${p.streak}</span>` : p.streak <= -3 ? `<span class="streak-d" title="derrotas seguidas">❄️${-p.streak}</span>` : "";
+    const streak = p.streak >= 3 ? `<span class="streak-v" title="${p.streak} vitórias seguidas">${p.streak}V</span>` : p.streak <= -3 ? `<span class="streak-d" title="${-p.streak} derrotas seguidas">${-p.streak}D</span>` : "";
     const cla = p.clan ? `<span class="tag-cla" data-cla="${esc(p.clan.trim())}">${esc(p.clan)}</span>` : "";
     const flag = aba === "mundo" ? bandeira(p.country) + " " : "";
     return `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms">
@@ -242,24 +242,24 @@
       const card = (cls, tit, grande, x, det) => `<div class="card-hoje ${cls}"><div class="tit">${tit}</div><span class="grande">${grande}</span>
         <span class="quem">${esc(x.p.name)}</span><span class="det">${det.split(" → ").map((d) => `<b>${d}</b>`).join("→")}</span></div>`;
       cards.innerHTML =
-        card("alta", "Subiu mais posições", `▲${alta.v.pos}`, alta, `#${alta.p.rankCountry + alta.v.pos} → #${alta.p.rankCountry}`) +
-        card("queda", "Caiu mais posições", `▼${-queda.v.pos}`, queda, `#${queda.p.rankCountry + queda.v.pos} → #${queda.p.rankCountry}`) +
+        card("alta", "Subiu mais posições", `+${alta.v.pos}`, alta, `#${alta.p.rankCountry + alta.v.pos} → #${alta.p.rankCountry}`) +
+        card("queda", "Caiu mais posições", `−${-queda.v.pos}`, queda, `#${queda.p.rankCountry + queda.v.pos} → #${queda.p.rankCountry}`) +
         card("alta", "Ganhou mais rating", `+${ganhou.v.elo}`, ganhou, `${ganhou.p.rating - ganhou.v.elo} → ${ganhou.p.rating}`) +
         card("queda", "Perdeu mais rating", `${perdeu.v.elo}`, perdeu, `${perdeu.p.rating - perdeu.v.elo} → ${perdeu.p.rating}`);
       $("#hoje-nota").textContent = `Top 200 do Brasil, comparado com a coleta de ${new Date(f.t).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}.`;
       top.filter((x) => Math.abs(x.v.pos) >= 5).sort((a, b) => Math.abs(b.v.pos) - Math.abs(a.v.pos)).slice(0, 12).forEach((x) => {
         itens.push(x.v.pos > 0
-          ? chipGiro("u", `▲ ${x.v.pos}`, x.p, `subiu ${x.v.pos} posições`)
-          : chipGiro("d", `▼ ${-x.v.pos}`, x.p, `caiu ${-x.v.pos} posições`));
+          ? chipGiro("u", `+${x.v.pos}`, x.p, `subiu ${x.v.pos} posições`)
+          : chipGiro("d", `−${-x.v.pos}`, x.p, `caiu ${-x.v.pos} posições`));
       });
     } else {
       cards.innerHTML = '<div class="vazio">O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.</div>';
       $("#hoje-nota").textContent = "O site tira uma foto do ranking a cada 3 horas pra comparar.";
     }
     br.slice(0, 300).filter((p) => p.streak >= 5).sort((a, b) => b.streak - a.streak).slice(0, 8)
-      .forEach((p) => itens.push(chipGiro("s", `🔥 ${p.streak}`, p, `${p.streak} vitórias seguidas`)));
+      .forEach((p) => itens.push(chipGiro("s", `${p.streak}V`, p, `${p.streak} vitórias seguidas`)));
     const l = br[0];
-    if (l) itens.unshift(chipGiro("f", `👑 ${l.rating}`, l, `lidera o Brasil com ${l.rating}`));
+    if (l) itens.unshift(chipGiro("f", `1º · ${l.rating}`, l, `lidera o Brasil com ${l.rating}`));
     const fita = itens.join("") || '<span class="gchip">Ranking BR ao vivo</span>';
     // duas cópias: a rolagem automática volta pro começo sem pulo (reel.js)
     $("#ticker").innerHTML = fita + `<span class="giro-copia" aria-hidden="true">${fita}</span>`;
@@ -281,7 +281,7 @@
       if (eu) {
         let m = "";
         try { const d = await pegar(`${API}/leaderboards/rm_1v1?search=${encodeURIComponent(eu.name)}`); const x = d.players.find((p) => p.profileId === EU); if (x) m = ` · #${nf(x.rank)} no mundo`; } catch {}
-        $("#eu-rank").innerHTML = `⚔️ <b>MARCIO_RTS</b> agora: <b>#${eu.rankCountry}</b> no Brasil · <b>${eu.rating}</b> de rating${m}`;
+        $("#eu-rank").innerHTML = `<b>Marcio_RTS</b> agora: <b>#${eu.rankCountry}</b> no Brasil · <b>${eu.rating}</b> de rating${m}`;
       }
       $("#rank-hora").textContent = `Ao vivo · atualizado às ${hora()} · nova olhada a cada ${S.atualizarRankingMin} min`;
       await desenharRanking();
@@ -479,7 +479,7 @@
       </button>` : `
       <button class="cla ${c.nome === S.meuClan ? "meu" : ""} ${c.nome === claAberto ? "ativo" : ""}" data-cla="${esc(c.nome)}" style="animation-delay:${Math.min(i, 20) * 30}ms">
         <span class="crista">${brasao(c.nome, 46)}<span class="pos-cla">${i + 1}</span></span>
-        <span class="nome">${esc(c.nome)}${c.nome === S.meuClan ? " ⚔️" : ""}</span>
+        <span class="nome">${esc(c.nome)}</span>
         <span class="info">${c.cidade ? "📍 " + esc(c.cidade) + " · " : ""}${c.membros.length} ativos · média ${c.media}</span>
         <span class="info">⭐ ${esc(c.melhor.name)} (${c.melhor.rating})</span>
         <span class="barra-cla"><i style="width:${Math.round((c.membros.length / max) * 100)}%"></i></span>
