@@ -46,7 +46,7 @@ window.SITE = {
   // Clãs fixos: aparecem sempre na lista, mesmo sem 3 ativos no ranked 1v1 (jogam mais em time/lobby).
   // membros: [id da aoe2companion, nick]. Pedido do Marcio em 08/12/2026.
   clasFixos: {
-    CSAJU: { cidade: "Aracaju", membros: [[11864852, "aragas'"], [2276762, "Floki"], [2283579, "dUdUPitBuLL"]] },
+    CSAJU: { cidade: "Aracaju", membros: [[11864852, "aragas'"], [2276762, "Floki"], [2283579, "dUdUPitBuLL"], [6879043, "Ry4n"], [24920575, "digitallimao"]] },  // Ry4n e digitallimao: sem tag no jogo, dono confirmou 08/12
   },
 
   // Streamers BR de AoE2 (lista do #cena-br do Discord). [nome, canal da Twitch]
