@@ -68,8 +68,8 @@ nav a:hover { color: var(--tx); }
 .civs { margin: 18px 0 0; overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
 .civs-fita { display: inline-flex; align-items: center; gap: 22px; white-space: nowrap; animation: civs 90s linear infinite; }
 .civs-fita span { display: inline-flex; align-items: center; gap: 22px; }
-.civs img { height: 40px; width: auto; opacity: .85; filter: saturate(.8); transition: opacity .3s, filter .3s; }
-.civs img:hover { opacity: 1; filter: none; }
+.civs img { height: 42px; width: auto; opacity: .92; transition: opacity .3s, transform .3s; }
+.civs img:hover { opacity: 1; transform: scale(1.12); }
 .civs:hover .civs-fita { animation-play-state: paused; }
 @keyframes civs { to { transform: translateX(-50%); } }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: 18px; border-radius: 14px; overflow: hidden;
@@ -495,7 +495,7 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
   background: var(--sup); border: 1px solid var(--linha); color: var(--tx); font: 650 15px Inter, system-ui, sans-serif; }
 .calc-civ-bt:hover { border-color: var(--ac); }
 .calc-civ-bt i { font-style: normal; color: var(--tx3); font-size: 12px; }
-.calc .esc { width: 34px; height: 34px; object-fit: contain; padding: 3px; border-radius: 9px; background: #ece6d8; flex: none; }
+.calc .esc { width: 34px; height: 34px; object-fit: contain; flex: none; }
 .calc-civ-bt .esc { width: 40px; height: 40px; }
 .calc-civ-lista { position: absolute; z-index: 30; top: calc(100% + 6px); left: 0; width: min(640px, 92vw); max-height: 380px; overflow: auto;
   display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 4px; padding: 8px; border-radius: 14px;
