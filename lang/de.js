@@ -560,8 +560,6 @@ window.I18N = {
 "Frutas": "Beeren",
 "Civilização": "Zivilisation",
 "Comida de": "Nahrung aus",
-"Unidade": "Einheit",
-"+ Adicionar": "+ Hinzufügen",
 "Custo e tempo de treino padrão, sem desconto de civ ou tecnologia (Conscription, Britons, Huns...). O bônus da civ entra só na coleta.": "Standardkosten und -ausbildungszeit, ohne Rabatt durch Zivilisation oder Technologie (Conscription, Britons, Huns...). Der Zivilisationsbonus wirkt nur beim Sammeln.",
 "Taxas de coleta:": "Sammelraten:",
 "Custos e tempos: dados do jogo.": "Kosten und Zeiten: Spieldaten.",
@@ -583,5 +581,6 @@ window.I18N = {
 "Ver as builds grátis": "Gratis-Builds ansehen",
 "Taxas de coleta: AoE2 DE Tools (Survivalist) · custos e tempos: dados do jogo.": "Sammelraten: AoE2 DE Tools (Survivalist) · Kosten und Zeiten: Spieldaten.",
 "__titulo_aldeoes": "Dorfbewohner-Rechner · AoE2 BR",
-"__descricao_aldeoes": "Wie viele Dorfbewohner pro Ressource für Dauerproduktion: Wähle Zivilisation, Zeitalter, Upgrades und Einheiten in Age of Empires II."
+"__descricao_aldeoes": "Wie viele Dorfbewohner pro Ressource für Dauerproduktion: Wähle Zivilisation, Zeitalter, Upgrades und Einheiten in Age of Empires II.",
+"Toque numa unidade pra adicionar": "Tippe auf eine Einheit, um sie hinzuzufügen"
 };

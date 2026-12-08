@@ -562,8 +562,6 @@ window.I18N = {
 "Frutas": "Meyve",
 "Civilização": "Medeniyet",
 "Comida de": "Yiyecek kaynağı",
-"Unidade": "Birim",
-"+ Adicionar": "+ Ekle",
 "Custo e tempo de treino padrão, sem desconto de civ ou tecnologia (Conscription, Britons, Huns...). O bônus da civ entra só na coleta.": "Standart maliyet ve üretim süresi; civ ya da teknoloji indirimi yok (Conscription, Britons, Huns...). Civ bonusu sadece toplamayı etkiler.",
 "Taxas de coleta:": "Toplama hızları:",
 "Custos e tempos: dados do jogo.": "Maliyet ve süreler: oyun verisi.",
@@ -585,5 +583,6 @@ window.I18N = {
 "Ver as builds grátis": "Ücretsiz build'lere bak",
 "Taxas de coleta: AoE2 DE Tools (Survivalist) · custos e tempos: dados do jogo.": "Toplama hızları: AoE2 DE Tools (Survivalist) · maliyet ve süreler: oyun verisi.",
 "__titulo_aldeoes": "Villager hesaplayıcı · AoE2 BR",
-"__descricao_aldeoes": "Durmadan üretim için her kaynakta kaç villager: Age of Empires II'de civ, çağ, geliştirme ve birimleri seç."
+"__descricao_aldeoes": "Durmadan üretim için her kaynakta kaç villager: Age of Empires II'de civ, çağ, geliştirme ve birimleri seç.",
+"Toque numa unidade pra adicionar": "Eklemek için bir birime dokun"
 };

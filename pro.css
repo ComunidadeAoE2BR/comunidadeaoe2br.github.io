@@ -452,12 +452,9 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
 .calc select { font: 500 13.5px Inter, system-ui, sans-serif; color: var(--tx); background: var(--sup); border: 1px solid var(--linha); border-radius: 10px; padding: 8px 10px; max-width: 100%; }
 .calc-ctl { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .calc-civ { display: flex; align-items: center; gap: 8px; }
-.calc-civ img { width: 46px; height: 46px; object-fit: contain; padding: 4px; border-radius: 12px; background: #ece6d8; border: 1px solid var(--linha); }
 .calc-niveis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
 .calc-niveis label { display: grid; gap: 5px; font-size: 12px; font-weight: 600; color: var(--tx3); text-transform: uppercase; letter-spacing: .05em; }
 .calc-niveis label[hidden] { display: none; }
-.calc-add { display: flex; gap: 8px; flex-wrap: wrap; }
-.calc-add select { flex: 1; min-width: 200px; }
 .calc-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
 .calc-unid { padding: 12px; border-radius: 14px; background: var(--sup); border: 1px solid var(--linha); }
 .calc-unid.fora { opacity: .55; }
@@ -489,3 +486,38 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
 .calc-chamada > span:nth-child(2) { flex: 1; min-width: 220px; }
 .calc-chamada b { display: block; font-size: 18px; font-weight: 750; }
 .calc-chamada small { display: block; margin-top: 3px; font-size: 13.5px; color: var(--tx2); }
+/* calculadora: ícones do jogo */
+.calc .ri { width: 18px; height: 18px; vertical-align: -4px; }
+.calc-r small .ri { width: 20px; height: 20px; }
+.calc-niveis label span { display: inline-flex; align-items: center; gap: 5px; }
+.calc-civ { position: relative; }
+.calc-civ-bt { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 6px; border-radius: 12px; cursor: pointer;
+  background: var(--sup); border: 1px solid var(--linha); color: var(--tx); font: 650 15px Inter, system-ui, sans-serif; }
+.calc-civ-bt:hover { border-color: var(--ac); }
+.calc-civ-bt i { font-style: normal; color: var(--tx3); font-size: 12px; }
+.calc .esc { width: 34px; height: 34px; object-fit: contain; padding: 3px; border-radius: 9px; background: #ece6d8; flex: none; }
+.calc-civ-bt .esc { width: 40px; height: 40px; }
+.calc-civ-lista { position: absolute; z-index: 30; top: calc(100% + 6px); left: 0; width: min(640px, 92vw); max-height: 380px; overflow: auto;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 4px; padding: 8px; border-radius: 14px;
+  background: var(--sup); border: 1px solid var(--linha2); box-shadow: var(--sombra); }
+.calc-civ-lista[hidden] { display: none; }
+.calc-civ-lista button { display: flex; align-items: center; gap: 8px; padding: 5px; border: 0; border-radius: 10px; background: none; color: var(--tx); font: 500 13.5px Inter, system-ui, sans-serif; cursor: pointer; text-align: left; }
+.calc-civ-lista button:hover { background: var(--hv); }
+.calc-civ-lista button[aria-selected="true"] { background: var(--ac-suave); font-weight: 650; }
+.calc-add { border: 1px solid var(--linha); border-radius: 14px; background: var(--sup); padding: 4px 14px 12px; }
+.calc-add summary { cursor: pointer; padding: 8px 0; font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--tx3); }
+.calc-unid-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px 18px; }
+.cg-t { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 650; margin-bottom: 6px; }
+.calc .ib { width: 22px; height: 22px; border-radius: 5px; vertical-align: -6px; }
+.cg-t .ib { width: 26px; height: 26px; }
+.cg-u { display: flex; flex-wrap: wrap; gap: 6px; }
+.cu-add { display: flex; align-items: center; gap: 7px; padding: 4px 10px 4px 4px; border-radius: 10px; cursor: pointer;
+  background: var(--campo); border: 1px solid var(--linha); color: var(--tx); font: 500 12.5px Inter, system-ui, sans-serif; transition: border-color .15s, transform .15s; }
+.cu-add:hover { border-color: var(--ac); transform: translateY(-1px); }
+.calc .iu { width: 34px; height: 34px; border-radius: 7px; flex: none; }
+.calc-unid .cu-top { align-items: center; gap: 10px; }
+.calc-unid .cu-top .iu { width: 48px; height: 48px; border-radius: 10px; border: 1px solid var(--linha2); }
+.cu-nome { flex: 1; min-width: 0; }
+.cu-nome small { display: flex; align-items: center; gap: 5px; }
+.calc-unid .cu-custo { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin-top: 8px; }
+.cu-parte span { display: inline-flex; align-items: center; gap: 4px; }

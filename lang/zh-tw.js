@@ -563,8 +563,6 @@ window.I18N = {
 "Frutas": "漿果",
 "Civilização": "文明",
 "Comida de": "食物來源",
-"Unidade": "單位",
-"+ Adicionar": "+ 新增",
 "Custo e tempo de treino padrão, sem desconto de civ ou tecnologia (Conscription, Britons, Huns...). O bônus da civ entra só na coleta.": "使用標準造價和訓練時間，不含文明或科技折扣（Conscription、Britons、Huns 等）。文明加成只影響採集。",
 "Taxas de coleta:": "採集速率：",
 "Custos e tempos: dados do jogo.": "造價和時間：遊戲資料。",
@@ -586,5 +584,6 @@ window.I18N = {
 "Ver as builds grátis": "查看免費 builds",
 "Taxas de coleta: AoE2 DE Tools (Survivalist) · custos e tempos: dados do jogo.": "採集速率：AoE2 DE Tools (Survivalist) · 造價和時間：遊戲資料。",
 "__titulo_aldeoes": "村民計算器 · AoE2 BR",
-"__descricao_aldeoes": "持續生產時每種資源需要多少村民：在 Age of Empires II 中選擇文明、時代、升級和單位。"
+"__descricao_aldeoes": "持續生產時每種資源需要多少村民：在 Age of Empires II 中選擇文明、時代、升級和單位。",
+"Toque numa unidade pra adicionar": "點擊單位即可新增"
 };

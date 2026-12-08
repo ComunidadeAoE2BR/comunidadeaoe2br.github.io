@@ -544,8 +544,6 @@ window.I18N = {
 "Frutas": "Berries",
 "Civilização": "Civilization",
 "Comida de": "Food from",
-"Unidade": "Unit",
-"+ Adicionar": "+ Add",
 "Custo e tempo de treino padrão, sem desconto de civ ou tecnologia (Conscription, Britons, Huns...). O bônus da civ entra só na coleta.": "Standard cost and training time, no civ or tech discount (Conscription, Britons, Huns...). The civ bonus only affects gathering.",
 "Taxas de coleta:": "Gather rates:",
 "Custos e tempos: dados do jogo.": "Costs and times: game data.",
@@ -567,5 +565,6 @@ window.I18N = {
 "Ver as builds grátis": "See the free builds",
 "Taxas de coleta: AoE2 DE Tools (Survivalist) · custos e tempos: dados do jogo.": "Gather rates: AoE2 DE Tools (Survivalist) · costs and times: game data.",
 "__titulo_aldeoes": "Villager calculator · AoE2 BR",
-"__descricao_aldeoes": "How many villagers on each resource to produce non-stop: pick the civ, the age, the upgrades and the units in Age of Empires II."
+"__descricao_aldeoes": "How many villagers on each resource to produce non-stop: pick the civ, the age, the upgrades and the units in Age of Empires II.",
+"Toque numa unidade pra adicionar": "Tap a unit to add it"
 };
