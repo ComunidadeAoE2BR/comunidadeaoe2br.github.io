@@ -43,6 +43,31 @@ window.SITE = {
     TMZ: "img/clas/tmz.png",          // sem servidor/logo achado: brasão com as letras, feito pro site
   },
 
+  // Membros de um clã pela lista do próprio clã (contam mesmo com outra tag ou sem tag no jogo). [id, nick]
+  // FeSG: lista do clã FS mandada pelo Marcio em 08/12/2026 (sem o exFs.NegoDrama).
+  clasMembros: {
+    FeSG: [
+      [2861438, "Fs.FASTTURTLE"], [1629889, "Fs.Alive"], [1612939, "Fs.General Enk"], [284552, "Fs.Jubileu"],
+      [10952501, "Fs.Kawan"], [3095989, "Fs.Beringela"], [2609872, "Fs.Floripa"], [6008539, "Fs.guischmitt"],
+      [22248711, "Fs.Blink"], [910031, "Fs.SaNgar"], [12465063, "Fs.MK"], [417910, "Fs.mano do age"],
+      [1692250, "Fs.Petry"], [1636695, "Fs.ShaDoWn"], [6326360, "Fs.Reap3r"], [4218368, "Fs.Eduardo R."],
+      [14450594, "Fs.JonyBravo"], [6170464, "Fs.TchachaBr"], [1596766, "Fs.ChuracoRS"], [1363742, "Fs.Marques"],
+      [5765011, "Fs.Khronos_wR"], [10833849, "Fs.Carniça"], [12241418, "Fs.katega"], [1881852, "Fs.Nx Imperial"],
+      [9509227, "Fs.Black_"], [811733, "Fs.Gobbo"], [2460005, "Fs.Costinha"], [2294644, "Fs.Nicolau Mendes"],
+      [5281267, "Fs.vitorluzpoiato"], [6426073, "Fs.Seggaty"], [10975290, "Fs.TheVilly"], [6238615, "Fs.MaRcOs.BoMbEirO"],
+      [2259036, "Fs.SlicKs"], [11493774, "Fs.Mtx"], [1521490, "Fs.Hitshangui"], [1297115, "Fs.7mendes"],
+      [2178179, "Fs.Gutera"], [5301298, "Fs.zWilly"], [276889, "Fs.Aquiles"], [254049, "Fs.Andre_Lgc"],
+      [3130252, "Fs.zanatta"], [2465080, "Fs.Pedrocxm"], [2869032, "Fs.Xefres"], [2324516, "Fs.Maju"],
+      [6430587, "Fs.Khan"], [4839710, "Fs.JADSON"], [1346854, "Fs.Ebenato"], [9900750, "Fs.Caboclo"],
+      [14332838, "Fs.Du"], [278650, "Fs.TomaHawk"], [620649, "Fs.PoeiraCósmica"], [8990857, "Fs.hiGhly_"],
+      [6742585, "Fs.Ricfuria"], [4008113, "Fs.Jean"], [3393751, "Fs.Sirius"], [628948, "Fs.AgeOfTheKing"],
+      [1868119, "Fs.Minduca"], [4466223, "Fs.Emmanuel"], [2853675, "Fs.Cavalo"], [5845487, "Fs.Powerstone"],
+      [3369632, "Fs.Palada"], [5634777, "Fs.Glauco"], [454166, "Fs.Blinhão"], [9754717, "Fs.Motta"],
+      [220940, "Fs.Avozinho"], [4967114, "Fs.Ô FOKA"], [222736, "Fs.MortelentaBr"], [14853534, "Fs.DEDE"],
+      [4166548, "Fs.DrCovid"], [2060448, "Fs.Rair"], [5419774, "Fs.dWuino"]
+    ],
+  },
+
   // Clãs fixos: aparecem sempre na lista, mesmo sem 3 ativos no ranked 1v1 (jogam mais em time/lobby).
   // membros: [id da aoe2companion, nick]. Pedido do Marcio em 08/12/2026.
   clasFixos: {

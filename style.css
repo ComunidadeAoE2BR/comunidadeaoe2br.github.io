@@ -461,3 +461,4 @@ footer { position: relative; }
 /* clãs fixos (08/12/2026) */
 .membros-fixos { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 18px; padding: 0; margin: 10px 0 0; }
 .membros-fixos li { display: flex; align-items: center; gap: 8px; }
+.outros-membros { margin: 12px 0 0; line-height: 1.9; font-size: .92em; }

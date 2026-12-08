@@ -438,8 +438,10 @@
   function desenharClas() {
     const limite = Date.now() - S.claDiasAtivo * 86400000;
     const grupos = new Map();
+    const claDe = new Map();   // lista de membros do próprio clã (config) vale mais que a tag do jogo
+    for (const [cla, lista] of Object.entries(S.clasMembros || {})) for (const [id] of lista) claDe.set(id, cla);
     for (const p of br) {
-      const nome = (p.clan || "").trim();
+      const nome = (claDe.get(p.profileId) || p.clan || "").trim();
       if (!nome) continue;
       if (!grupos.has(nome)) grupos.set(nome, { todos: 0, ativos: [] });
       const g = grupos.get(nome); g.todos++;
@@ -494,13 +496,17 @@
       return;
     }
     if (!c) { box.innerHTML = `<p>O clã <b>${esc(nome)}</b> não tem ${S.claMinAtivos} brasileiros ativos nos últimos ${S.claDiasAtivo} dias.</p>`; return; }
-    box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)} · ${c.membros.length} ativos de ${c.todos} no ranking · média ${c.media}</span></h3>
+    const lista = (S.clasMembros || {})[c.nome];
+    const naTela = new Set(c.membros.map((p) => p.profileId));
+    const nomesNaTela = new Set(c.membros.map((p) => p.name.trim().toLowerCase()));   // outra conta do mesmo jogador já na tabela
+    const outros = lista ? lista.filter(([id, n]) => !naTela.has(id) && !nomesNaTela.has(n.trim().toLowerCase())) : [];
+    box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)} · ${c.membros.length} ativos de ${lista ? lista.length + " membros" : c.todos + " no ranking"} · média ${c.media}</span></h3>
       <div class="tabela-wrap"><table class="tabela"><thead><tr><th>BR</th><th>Jogador</th><th>Rating</th><th class="hide-sm">Pico</th><th class="hide-sm">V / D</th><th class="hide-sm">Última</th></tr></thead><tbody>
       ${c.membros.map((p, i) => `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms"><td class="pos">${p.rankCountry}</td>
         <td class="jogador">${avatar(p.profileId, p.name)}<a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a></td>
         <td class="rating">${p.rating}</td><td class="hide-sm">${p.maxRating ?? ""}</td>
         <td class="hide-sm">${p.wins} / ${p.losses}</td><td class="hide-sm">${quando(p.lastMatchTime)}</td></tr>`).join("")}
-      </tbody></table></div>`;
+      </tbody></table></div>${outros.length ? `<p class="outros-membros"><b>Demais membros:</b> ${outros.map(([id, n]) => `<a href="${perfil(id)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" · ")}</p>` : ""}`;
     carregarAvatares();
     if (!silencioso) box.scrollIntoView({ block: "nearest", behavior: "smooth" });
   }
