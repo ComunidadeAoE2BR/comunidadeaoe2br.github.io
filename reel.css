@@ -177,3 +177,13 @@ main { max-width: none; padding: 0; }
 .card-hoje.alta, .card-hoje.queda { background: #24070f; }
 .card-hoje.alta .tit, .card-hoje.queda .tit { color: var(--ouro); }
 .card-hoje.alta .det, .card-hoje.queda .det { color: #cbb990; }
+
+/* ---------- todas as divisões entre faixas: fio dourado duplo + losango (08/12, igual à da fita) ---------- */
+.bloco::after, .rodape .zigue-topo { content: ""; position: absolute; left: 0; right: 0; top: -11px; height: 22px; z-index: 2; pointer-events: none;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect x='4.5' y='4.5' width='13' height='13' transform='rotate(45 11 11)' fill='%233d0c19' stroke='%238c6e36'/%3E%3Crect x='7' y='7' width='8' height='8' transform='rotate(45 11 11)' fill='%23dfbe7a'/%3E%3C/svg%3E") center / 22px 22px no-repeat,
+    linear-gradient(90deg, transparent, #8c6e36 12%, #f0dfba 50%, #8c6e36 88%, transparent) center 8px / 100% 2px no-repeat,
+    linear-gradient(90deg, transparent, rgba(140,110,54,.6) 20%, rgba(223,190,122,.8) 50%, rgba(140,110,54,.6) 80%, transparent) center 13px / 100% 1px no-repeat; }
+.bloco:first-of-type::after, #hoje::after { display: none; }
+.rodape .zigue-topo { top: -1px; }
+
