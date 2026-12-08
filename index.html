@@ -10,6 +10,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/icon-192.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reel.css">
 </head>
 <body>
 
@@ -27,16 +28,34 @@
   </nav>
 </header>
 
-<section id="inicio" class="hero">
-  <div class="brasas" aria-hidden="true"></div>
-  <img class="hero-selo" src="img/selo.png" alt="Selo do Marcio_RTS">
-  <span class="estandarte">⚔ Wololo, Brasil! ⚔</span>
-  <h1>Comunidade BR de<br>Age of Empires II</h1>
-  <p class="sub">Definitive Edition · feita pela comunidade, com Marcio_RTS</p>
-  <p class="hero-txt">Ranking BR ao vivo, partida rolando, live dos streamers, clãs e build pra estudar. Do Dark Age ao GG, cola com a gente.</p>
-  <div class="botoes">
-    <a class="btn btn-ouro" href="#ranking">🏆 Bora pro ranking</a>
-    <a class="btn btn-vinho js-discord" target="_blank" rel="noopener">💬 Colar no Discord</a>
+<section id="inicio" class="hero hero-reel">
+  <div class="hero-palco" aria-hidden="true">
+    <div class="marca-gigante"><span>AOE2</span><img class="hero-selo-gigante" src="img/selo-grande.webp" alt="" data-vel="0.18" data-giro="0.02"><span>BR</span></div>
+    <img class="voa o1" src="img/obj/espada.svg" alt="" data-vel="-0.35" data-giro="-0.05">
+    <img class="voa o2" src="img/obj/moeda.svg" alt="" data-vel="0.45" data-giro="0.12">
+    <img class="voa o3" src="img/obj/frutinha.svg" alt="" data-vel="-0.2" data-giro="0.04">
+    <img class="voa o4" src="img/obj/escudo.svg" alt="" data-vel="0.3" data-giro="-0.04">
+    <img class="voa o5" src="img/obj/tronco.svg" alt="" data-vel="-0.45" data-giro="0.06">
+    <img class="voa o6" src="img/obj/pedra.svg" alt="" data-vel="0.55" data-giro="-0.08">
+    <img class="voa o7" src="img/obj/flecha.svg" alt="" data-vel="-0.6" data-giro="0.1">
+    <img class="voa o8" src="img/obj/elmo.svg" alt="" data-vel="0.25" data-giro="0.05">
+    <img class="voa o9" src="img/obj/moeda.svg" alt="" data-vel="-0.3" data-giro="-0.1">
+  </div>
+  <div class="hero-baixo">
+    <div class="hero-col">
+      <span class="estandarte">⚔ Wololo, Brasil! ⚔</span>
+      <h1>Do Dark Age<br><em>ao GG</em></h1>
+      <p class="hero-txt">Ranking BR ao vivo, partida rolando, live dos streamers, clãs e build pra estudar. A comunidade brasileira de Age of Empires II, com Marcio_RTS.</p>
+      <div class="botoes">
+        <a class="btn btn-ouro" href="#ranking">🏆 Bora pro ranking</a>
+        <a class="btn btn-vinho js-discord" target="_blank" rel="noopener">💬 Colar no Discord</a>
+      </div>
+    </div>
+    <div class="selo-giro" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+        <text><textPath href="#circ">COMUNIDADE BRASILEIRA · AGE OF EMPIRES II · DEFINITIVE EDITION · </textPath></text></svg>
+      <img src="img/selo.png" alt="">
+    </div>
   </div>
   <div class="stats">
     <div class="stat"><span class="rot">Topo BR</span><b id="st-lider">…</b></div>
@@ -45,6 +64,7 @@
     <div class="stat stat-vivo"><span class="rot"><i class="ponto"></i> Em partida agora</span><b class="num" id="st-jogando">0</b></div>
   </div>
 </section>
+<div class="zigue zigue-vinho" aria-hidden="true"></div>
 
 <div class="ticker" aria-label="Giro do ranking"><span class="ticker-rot">GIRO DO RANKING</span><div class="ticker-trilho"><div class="ticker-fita" id="ticker">carregando…</div></div></div>
 
@@ -177,14 +197,17 @@
 </div>
 
 <footer class="rodape">
+  <div class="zigue zigue-topo" aria-hidden="true"></div>
   <img src="img/selo.png" alt="">
   <p><a class="js-discord" target="_blank" rel="noopener">Discord</a> · <a class="js-twitch" target="_blank" rel="noopener">Twitch</a> · <a class="js-youtube" target="_blank" rel="noopener">YouTube</a></p>
   <p class="miudo">Ranking e partidas via aoe2companion · atualizações de ageofempires.com · lives consultadas na Twitch.<br>
   Projeto de fãs, feito pela comunidade. Age of Empires é marca da Microsoft; sem vínculo oficial.</p>
+  <div class="rodape-gigante" aria-hidden="true">AOE2 BR</div>
 </footer>
 
 <script src="config.js"></script>
 <script src="builds.js"></script>
 <script src="app.js"></script>
+<script src="reel.js"></script>
 </body>
 </html>

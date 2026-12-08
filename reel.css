@@ -1,0 +1,114 @@
+/* =====================================================================
+   ESTILO "REEL" (prévia 08/12/2026): faixas inteiras alternando vinho e
+   pergaminho, borda em zigue-zague, marca gigante, objetos voando ao rolar.
+   Só CSS por cima do style.css: apagar este arquivo volta o visual antigo.
+   ===================================================================== */
+:root { --faixa-vinho: #5a1426; --faixa-vinho2: #3d0c19; --faixa-clara: #f3eee3; --faixa-creme: #fbf7ee; }
+body { background: var(--faixa-vinho2); }
+
+/* ---------- capa ---------- */
+.hero-reel { padding: 0 0 40px; text-align: left; overflow: hidden;
+  background: radial-gradient(ellipse at 50% 35%, #7d1f36 0%, var(--faixa-vinho) 45%, var(--faixa-vinho2) 100%); }
+.hero-palco { position: relative; height: clamp(320px, 52vw, 640px); }
+.marca-gigante { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 0;
+  font: 800 clamp(80px, 16vw, 260px)/1 "Cinzel", serif; letter-spacing: -.02em; color: var(--ouro-claro);
+  text-shadow: 0 .04em 0 #8c6e36, 0 .08em 0 rgba(0,0,0,.35); user-select: none; }
+.marca-gigante span { display: inline-block; animation: letreiro 1s cubic-bezier(.2,1.4,.4,1) both; }
+.marca-gigante span:last-child { animation-delay: .15s; color: var(--ouro); }
+@keyframes letreiro { from { opacity: 0; transform: translateY(40%) scale(.9); } }
+.hero-selo-gigante { position: relative; z-index: 1; flex: none; width: clamp(200px, 30vw, 470px); margin: 0 -2.2vw;
+  filter: drop-shadow(0 24px 30px rgba(0,0,0,.55)) drop-shadow(0 0 40px rgba(223,190,122,.3)); animation: cai-selo 1.1s .25s cubic-bezier(.2,1.5,.4,1) both; will-change: transform; }
+@keyframes cai-selo { from { opacity: 0; transform: translateY(-60%) rotate(-25deg) scale(.6); } }
+.voa { position: absolute; width: clamp(44px, 7vw, 110px); filter: drop-shadow(0 10px 12px rgba(0,0,0,.45)); will-change: transform; animation: aparece .8s both; }
+.voa.o1 { left: 6%; top: 8%; animation-delay: .5s; }   .voa.o2 { left: 22%; top: 70%; animation-delay: .6s; }
+.voa.o3 { left: 76%; top: 6%; animation-delay: .7s; }  .voa.o4 { left: 86%; top: 58%; animation-delay: .8s; width: clamp(50px, 8vw, 120px); }
+.voa.o5 { left: 2%; top: 56%; animation-delay: .9s; }  .voa.o6 { left: 66%; top: 78%; animation-delay: 1s; width: clamp(36px, 5vw, 80px); }
+.voa.o7 { left: 36%; top: 2%; animation-delay: 1.1s; } .voa.o8 { left: 92%; top: 18%; animation-delay: 1.2s; width: clamp(40px, 6vw, 90px); }
+.voa.o9 { left: 58%; top: 4%; animation-delay: 1.3s; width: clamp(30px, 4vw, 64px); }
+@keyframes aparece { from { opacity: 0; scale: .3; } }
+.hero-baixo { position: relative; z-index: 2; max-width: 1120px; margin: 0 auto; padding: 0 20px; display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; }
+.hero-reel .estandarte { margin: 0 0 10px; display: inline-block; }
+.hero-reel h1 { margin: 0; font-size: clamp(36px, 5.4vw, 68px); line-height: 1.02; letter-spacing: 0; text-transform: uppercase;
+  background: none; color: var(--ouro-claro); -webkit-text-fill-color: currentColor; animation: none; filter: none; text-shadow: 0 3px 0 rgba(0,0,0,.4); }
+.hero-reel h1 em { font-style: normal; color: var(--ouro); }
+.hero-reel .hero-txt { margin: 14px 0 20px; max-width: 560px; color: #ead9bd; }
+.hero-reel .botoes { justify-content: flex-start; }
+.selo-giro { position: relative; width: 190px; height: 190px; }
+.selo-giro svg { position: absolute; inset: 0; animation: gira 22s linear infinite; }
+.selo-giro text { font: 800 13.5px "Cinzel", serif; letter-spacing: 2.4px; fill: var(--ouro-claro); }
+.selo-giro img { position: absolute; left: 50%; top: 50%; width: 96px; margin: -48px 0 0 -48px; }
+@keyframes gira { to { transform: rotate(360deg); } }
+.hero-reel .stats { position: relative; z-index: 2; max-width: 1120px; padding: 0 20px; margin-top: 30px; }
+.hero-reel .stat { background: rgba(0,0,0,.25); border-color: rgba(223,190,122,.45); border-radius: 14px; }
+
+/* ---------- zigue-zague ---------- */
+.zigue { height: 22px; background: conic-gradient(from 135deg at 50% 0, var(--z) 90deg, transparent 0) 0 0 / 28px 22px repeat-x; }
+.zigue-vinho { --z: var(--faixa-vinho2); background-color: var(--faixa-clara); }
+.ticker { border: 0; background: var(--faixa-clara); color: var(--tinta); }
+.ticker-rot { background: var(--vinho-escuro); color: var(--ouro-claro); }
+
+/* ---------- faixas ---------- */
+main { max-width: none; padding: 0; }
+.bloco { margin: 0; border: 0; outline: 0; border-radius: 0; box-shadow: none; background: var(--faixa-clara);
+  padding: 74px max(18px, calc((100% - 1120px) / 2)) 64px; }
+.bloco:nth-of-type(even) { background: var(--faixa-creme); }
+/* borda de dentes no alto de cada faixa, na cor dela */
+.bloco::after { content: ""; position: absolute; left: 0; right: 0; top: -21px; height: 22px; z-index: 1; pointer-events: none;
+  background: conic-gradient(from -45deg at 50% 100%, var(--cor-faixa, var(--faixa-clara)) 90deg, transparent 0) 0 0 / 28px 22px repeat-x; }
+.bloco:nth-of-type(even) { --cor-faixa: var(--faixa-creme); }
+.bloco:first-of-type::after { display: none; }
+.bloco h2 { font-size: clamp(30px, 5vw, 58px); line-height: 1.05; text-transform: uppercase; letter-spacing: .01em; margin-bottom: 6px; }
+.bloco h2 .orn { display: none; }
+.bloco h2::after { width: 0 !important; }
+.bloco > .nota:first-of-type { font: italic 17px Georgia, serif; color: var(--vinho); margin-bottom: 22px; }
+.bloco::before { width: 150px; height: 150px; right: max(18px, calc((100% - 1120px) / 2)); top: 40px; opacity: .06; }
+
+/* faixa vinho (Sobe e desce) */
+#hoje { --cor-faixa: var(--faixa-vinho); background: radial-gradient(ellipse at 80% 0, #7d1f36, var(--faixa-vinho) 60%); color: var(--ouro-claro); }
+#hoje h2 { background: none; -webkit-text-fill-color: currentColor; color: var(--ouro-claro); animation: none; text-shadow: 0 3px 0 rgba(0,0,0,.35); }
+#hoje > .nota:first-of-type { color: #e8b9c4; }
+#hoje::before { filter: none; opacity: .1; }
+/* cards de cor chapada, como no cardápio do Reel */
+.hoje { gap: 16px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.card-hoje { border: 0; border-radius: 18px; padding: 22px 14px 18px; box-shadow: 0 14px 28px rgba(0,0,0,.35); transition: transform .3s cubic-bezier(.2,1.4,.4,1); }
+.card-hoje:hover { transform: translateY(-8px) rotate(-1.5deg); }
+.card-hoje.alta { background: linear-gradient(160deg, #3f8a46, #24592b); }
+.card-hoje.queda { background: linear-gradient(160deg, #c8304a, #7e1528); }
+.card-hoje:not(.alta):not(.queda) { background: linear-gradient(160deg, #e7b95a, #b4863a); color: var(--tinta); }
+.card-hoje:not(.alta):not(.queda) .tit, .card-hoje:not(.alta):not(.queda) .det { color: #4a3517; }
+.card-hoje .tit { color: rgba(255,255,255,.8); font-weight: 800; }
+.card-hoje .det { color: rgba(255,255,255,.85); }
+.card-hoje.alta .grande, .card-hoje.queda .grande { color: #fff; background: rgba(0,0,0,.18); font-size: 38px; }
+
+/* ranking: pódio de cards coloridos */
+.degrau { border: 0; border-radius: 20px; background: linear-gradient(170deg, #6e1a2e, #3d0c19); box-shadow: 0 16px 30px rgba(61,12,25,.35); }
+.degrau.p1 { background: linear-gradient(170deg, #f0cf7d, #b4863a); color: var(--tinta); box-shadow: 0 18px 34px rgba(140,110,54,.45); }
+.degrau.p1 .r, .degrau.p1 .lugar { color: var(--vinho-escuro); }
+.degrau.p3 { background: linear-gradient(170deg, #2f5f9a, #183a66); }
+.tabela th { background: var(--vinho-escuro); }
+.aba, .per { border-radius: 999px; }
+
+/* ---------- rodapé com marca gigante ---------- */
+.rodape { position: relative; border: 0; background: var(--faixa-vinho2); padding: 50px 16px 0; overflow: hidden; }
+.rodape .zigue-topo { position: absolute; left: 0; right: 0; top: 0; height: 22px;
+  background: conic-gradient(from 135deg at 50% 0, var(--faixa-creme) 90deg, transparent 0) 0 0 / 28px 22px repeat-x; }
+.rodape-gigante { font: 800 clamp(70px, 19vw, 300px)/.8 "Cinzel", serif; color: var(--ouro-claro); letter-spacing: -.02em; white-space: nowrap;
+  margin: 30px 0 -.12em; text-shadow: 0 .04em 0 #8c6e36; opacity: .95; }
+
+/* ---------- entrada das faixas ---------- */
+.revela { transform: translateY(60px); }
+.revela h2 { display: inline-block; transform: translateX(-40px); opacity: 0; transition: transform .8s .15s cubic-bezier(.2,1.3,.4,1), opacity .6s .15s; }
+.revela.visivel h2 { transform: none; opacity: 1; }
+
+@media (max-width: 720px) {
+  .hero-baixo { grid-template-columns: 1fr; text-align: center; }
+  .hero-reel .botoes { justify-content: center; }
+  .hero-reel .hero-txt { margin-left: auto; margin-right: auto; }
+  .selo-giro { display: none; }
+  .marca-gigante { font-size: 14.5vw; } .hero-selo-gigante { width: 30vw; margin: 0 -2.5vw; } .hero-palco { height: 300px; }
+  .bloco { padding-top: 56px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .voa, .hero-selo-gigante { transform: none !important; }
+  .revela h2 { transform: none; opacity: 1; }
+}
