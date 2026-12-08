@@ -4,7 +4,7 @@ window.SITE = {
   twitch: "https://twitch.tv/marcio_rts",
   youtube: "https://www.youtube.com/@marcio_rts",
   // WhatsApp do coach: só números, com 55 + DDD (ex.: "5511999999999"). Vazio = botão some.
-  whatsapp: "",
+  whatsapp: "5511980444059",   // número do coach (dono passou em 07/12/2026); aparece no botão do site
   whatsappMsg: "Oi Marcio! Vim pelo site da comunidade e quero saber dos planos de coach de AoE2.",
   meuPerfil: 26479408,      // conta AoE2 do Marcio_RTS
   meuClan: "GAX",
