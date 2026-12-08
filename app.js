@@ -240,7 +240,7 @@
       const ganhou = [...top].sort((a, b) => b.v.elo - a.v.elo)[0];
       const perdeu = [...top].sort((a, b) => a.v.elo - b.v.elo)[0];
       const card = (cls, tit, grande, x, det) => `<div class="card-hoje ${cls}"><div class="tit">${tit}</div><span class="grande">${grande}</span>
-        <span class="quem">${esc(x.p.name)}</span><span class="det">${det}</span></div>`;
+        <span class="quem">${esc(x.p.name)}</span><span class="det">${det.split(" → ").map((d) => `<b>${d}</b>`).join("→")}</span></div>`;
       cards.innerHTML =
         card("alta", "Subiu mais posições", `▲${alta.v.pos}`, alta, `#${alta.p.rankCountry + alta.v.pos} → #${alta.p.rankCountry}`) +
         card("queda", "Caiu mais posições", `▼${-queda.v.pos}`, queda, `#${queda.p.rankCountry + queda.v.pos} → #${queda.p.rankCountry}`) +
