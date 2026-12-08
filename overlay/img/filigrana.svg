@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="o" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3cf"/>
+      <stop offset=".35" stop-color="#dfbe7a"/>
+      <stop offset=".7" stop-color="#8c6e36"/>
+      <stop offset="1" stop-color="#dfbe7a"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#o)" stroke-linecap="round">
+    <!-- cantoneira -->
+    <path d="M10 92 V22 Q10 10 22 10 H92" stroke-width="5"/>
+    <path d="M18 92 V28 Q18 18 28 18 H92" stroke-width="1.6"/>
+    <!-- volutas -->
+    <path d="M22 60 C34 58 36 44 28 40 C22 37 18 44 23 47" stroke-width="2.4"/>
+    <path d="M60 22 C58 34 44 36 40 28 C37 22 44 18 47 23" stroke-width="2.4"/>
+    <path d="M28 28 C40 34 46 46 40 56" stroke-width="1.6"/>
+    <path d="M28 28 C34 40 46 46 56 40" stroke-width="1.6"/>
+  </g>
+  <!-- losango e contas -->
+  <path d="M10 10 L19 2 L28 10 L19 18 Z" transform="translate(-4 -1)" fill="url(#o)" stroke="#3a2a10" stroke-width="1"/>
+  <circle cx="10" cy="92" r="3.2" fill="url(#o)"/>
+  <circle cx="92" cy="10" r="3.2" fill="url(#o)"/>
+  <circle cx="30" cy="30" r="3.6" fill="#9e2a44" stroke="url(#o)" stroke-width="1.6"/>
+</svg>

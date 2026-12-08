@@ -1,0 +1,160 @@
+/* Temas do overlay. Sem ?tema= na URL vale o Selo Real (overlay.css).
+   ?tema=pergaminho | pedra | estandarte | madeira | wololo                */
+
+/* ======================================================================
+   1) PERGAMINHO: papel de briefing de campanha, tinta e lacre vermelho
+   ====================================================================== */
+.tema-pergaminho {
+  --ouro-claro: #2b1d0e; --ouro: #6b4a1f; --ouro-velho: #4a2f12; --ouro-escuro: #8a6a3a;
+  --verde: #2f6b2a; --vermelho: #9b2230;
+}
+.tema-pergaminho .cartao, .tema-pergaminho .barra {
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(255,250,230,.55), transparent 70%),
+    repeating-radial-gradient(circle at 20% 30%, rgba(120,80,30,.05) 0 2px, transparent 2px 9px),
+    linear-gradient(180deg, #ecdcb0, #d9c08a);
+  border: 3px double #5b3a1a; border-radius: 10px 14px 9px 13px;
+  box-shadow: inset 0 0 40px rgba(110,60,15,.55), inset 0 0 6px rgba(80,40,10,.6), 0 14px 40px rgba(0,0,0,.7);
+}
+.tema-pergaminho .nome, .tema-pergaminho .vs, .tema-pergaminho .tg-nome, .tema-pergaminho .b-nome { text-shadow: none; }
+.tema-pergaminho .faixa-topo {
+  background: radial-gradient(circle at 50% 40%, #b0283a, #7a1220); color: #f6e3c0;
+  border: 0; border-radius: 4px; box-shadow: 0 3px 8px rgba(60,10,10,.6), inset 0 -3px 6px rgba(0,0,0,.35);
+}
+.tema-pergaminho .cla { background: #7a1220; color: #f6e3c0; }
+.tema-pergaminho .meio .selo { filter: sepia(.6) drop-shadow(0 2px 3px rgba(60,30,0,.6)); }
+.tema-pergaminho .civ img, .tema-pergaminho .tg-civ { filter: drop-shadow(0 2px 3px rgba(60,30,0,.6)); }
+.tema-pergaminho .tg-linha { background: rgba(110,70,20,.08); }
+.tema-pergaminho .tg-linha.eu { border-color: #7a1220; background: rgba(122,18,32,.08); }
+.tema-pergaminho .b-meio { background: radial-gradient(circle, #b0283a, #7a1220); }
+.tema-pergaminho .b-meio span { color: #f6e3c0; }
+.tema-pergaminho .b-mapa { background: #d9c08a; border-color: #5b3a1a; }
+.tema-pergaminho .tg-media { border-color: #8a6a3a; }
+
+/* ======================================================================
+   2) PEDRA E FERRO: a moldura do HUD do jogo, pedra e rebites
+   ====================================================================== */
+.tema-pedra {
+  --ouro-claro: #f4ead0; --ouro: #e3c35a; --ouro-velho: #c9a646; --ouro-escuro: #77705f;
+}
+.tema-pedra .cartao, .tema-pedra .barra {
+  background:
+    repeating-linear-gradient(0deg, rgba(0,0,0,.12) 0 1px, transparent 1px 38px),
+    repeating-linear-gradient(90deg, rgba(0,0,0,.10) 0 1px, transparent 1px 76px),
+    radial-gradient(ellipse at 30% 20%, #5d5850, transparent 60%),
+    linear-gradient(180deg, #4a463f, #2e2b27);
+  border: 4px solid transparent; border-radius: 3px;
+  border-image: linear-gradient(180deg, #e4dcc5, #8f887a 30%, #4b463e 60%, #c7bea6) 1;
+  box-shadow: 0 0 0 2px #111, 0 14px 40px rgba(0,0,0,.75);
+}
+.tema-pedra .cartao::before, .tema-pedra .cartao::after {
+  content: ""; position: absolute; top: 10px; width: 14px; height: 14px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #eee, #888 45%, #333);
+  box-shadow: 0 0 0 2px #222, 0 1px 3px #000;
+}
+.tema-pedra .cartao::before { left: 10px; } .tema-pedra .cartao::after { right: 10px; }
+.tema-pedra .faixa-topo {
+  background: linear-gradient(#3a3631, #1f1d1a); color: #e3c35a;
+  border: 2px solid #9a927f; box-shadow: inset 0 1px 0 #6b655a, 0 3px 6px #000;
+}
+.tema-pedra .cla { background: #2563c9; color: #fff; }
+.tema-pedra .rating { background: linear-gradient(#fff3c4, #e3c35a 60%, #a8862c); -webkit-background-clip: text; background-clip: text; }
+.tema-pedra .b-meio { background: linear-gradient(#3a3631, #1f1d1a); border-color: #9a927f; }
+.tema-pedra .tg-linha { background: rgba(0,0,0,.22); border-color: rgba(255,255,255,.06); }
+.tema-pedra .tg-linha.eu { border-color: #e3c35a; }
+.tema-pedra .b-mapa { background: #2e2b27; border-color: #9a927f; color: #e3c35a; }
+
+/* ======================================================================
+   3) ESTANDARTE: cada lado com a cor do jogador na partida, como bandeira
+   ====================================================================== */
+.tema-estandarte {
+  --ouro-claro: #fbf3dc; --ouro: #e6c886; --ouro-velho: #c9a35a;
+}
+.tema-estandarte .cartao {
+  background: linear-gradient(180deg, #17130f, #0b0a09);
+  border: 2px solid #c9a35a; border-radius: 2px;
+}
+.tema-estandarte .faixa-topo { background: #0b0a09; border-color: #c9a35a; }
+.tema-estandarte .cartao-corpo { padding-top: 40px; }
+.tema-estandarte:not(.tg) .lado {
+  position: relative; padding: 26px 22px 40px; margin-top: -20px;
+  background: linear-gradient(180deg, var(--cor-a), var(--cor-b) 75%, transparent);
+  border-top: 8px solid var(--cor);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 88%, 0 100%);
+}
+.tema-estandarte .tg-linha { background: linear-gradient(90deg, var(--cor-a), transparent 80%); border-left: 6px solid var(--cor); border-radius: 0; }
+.tema-estandarte .direita .tg-linha { background: linear-gradient(270deg, var(--cor-a), transparent 80%); border-left: 0; border-right: 6px solid var(--cor); }
+.tema-estandarte .tg-linha.eu { outline: 1px solid #e6c886; }
+.tema-estandarte .barra { background: #0b0a09; border-color: #c9a35a; }
+.tema-estandarte:not(.tg) .b-lado { height: 100%; background: linear-gradient(90deg, var(--cor-a), transparent); border-left: 5px solid var(--cor); }
+.tema-estandarte:not(.tg) .b-lado.direita { background: linear-gradient(270deg, var(--cor-a), transparent); border-left: 0; border-right: 5px solid var(--cor); }
+.tema-estandarte .bt-linha { border-left: 4px solid var(--cor); padding-left: 4px; }
+.tema-estandarte .b-lado.direita .bt-linha { border-left: 0; border-right: 4px solid var(--cor); padding: 0 4px 0 0; }
+.tema-estandarte .b-meio { background: #0b0a09; }
+
+/* ======================================================================
+   4) MADEIRA: tábuas de carvalho com cintas de ferro, placa de taverna
+   ====================================================================== */
+.tema-madeira {
+  --ouro-claro: #fbeccc; --ouro: #efc072; --ouro-velho: #d39a45; --ouro-escuro: #3a2412;
+}
+.tema-madeira .cartao, .tema-madeira .barra {
+  background:
+    linear-gradient(180deg, #2b2b2b 0 14px, #4a4a4a 14px 16px, transparent 16px calc(100% - 16px), #4a4a4a calc(100% - 16px) calc(100% - 14px), #2b2b2b calc(100% - 14px)),
+    repeating-linear-gradient(180deg, transparent 0 58px, rgba(0,0,0,.45) 58px 60px),
+    repeating-linear-gradient(92deg, rgba(255,220,170,.05) 0 3px, transparent 3px 17px, rgba(0,0,0,.08) 17px 19px, transparent 19px 41px),
+    linear-gradient(180deg, #7a4b24, #5c3519 50%, #4a2a13);
+  border: 3px solid #1f140a; border-radius: 6px;
+  box-shadow: inset 0 0 30px rgba(0,0,0,.55), 0 14px 40px rgba(0,0,0,.75);
+}
+.tema-madeira .barra { background:
+    repeating-linear-gradient(92deg, rgba(255,220,170,.05) 0 3px, transparent 3px 17px, rgba(0,0,0,.08) 17px 19px, transparent 19px 41px),
+    linear-gradient(180deg, #7a4b24, #4a2a13); }
+.tema-madeira .faixa-topo {
+  background: linear-gradient(#3b3b3b, #1d1d1d); color: #efc072; border: 2px solid #111;
+  box-shadow: inset 0 1px 0 #666, 0 3px 6px #000;
+}
+.tema-madeira .faixa-topo::before, .tema-madeira .faixa-topo::after {
+  content: ""; position: absolute; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ddd, #555);
+}
+.tema-madeira .faixa-topo::before { left: 7px; } .tema-madeira .faixa-topo::after { right: 7px; }
+.tema-madeira .nome, .tema-madeira .tg-nome { text-shadow: 0 2px 0 #1f140a, 0 0 6px rgba(0,0,0,.8); }
+.tema-madeira .cla { background: #efc072; color: #2a170a; }
+.tema-madeira .tg-linha { background: rgba(0,0,0,.25); }
+.tema-madeira .tg-linha.eu { border-color: #efc072; }
+.tema-madeira .b-meio { background: linear-gradient(#3b3b3b, #1d1d1d); border-color: #111; }
+.tema-madeira .b-mapa { background: #2b2b2b; border-color: #111; color: #efc072; }
+
+/* ======================================================================
+   5) WOLOLO: tema do Monge, roxo de conversão e brilho no selo
+   ====================================================================== */
+.tema-wololo {
+  --ouro-claro: #f6ecff; --ouro: #e9c96f; --ouro-velho: #c9a24a; --ouro-escuro: #6c4aa0;
+  --vinho: #6b2fa8; --vinho-escuro: #3f1a6e;
+}
+.tema-wololo .cartao, .tema-wololo .barra {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(160,100,255,.35), transparent 55%),
+    radial-gradient(ellipse at 50% 120%, rgba(80,200,255,.18), transparent 60%),
+    linear-gradient(180deg, #24163f, #120b22);
+  border: 2px solid #c9a24a; border-radius: 8px;
+  box-shadow: 0 0 0 1px #000, 0 0 30px rgba(150,90,255,.45), 0 14px 40px rgba(0,0,0,.7);
+}
+.tema-wololo .faixa-topo { background: linear-gradient(#7a3cc0, #3f1a6e); }
+.tema-wololo .meio .selo { animation: wololo 2.4s ease-in-out infinite; }
+@keyframes wololo {
+  0%, 100% { filter: drop-shadow(0 0 8px rgba(170,110,255,.5)); }
+  50% { filter: drop-shadow(0 0 26px rgba(120,220,255,.95)) hue-rotate(-20deg); }
+}
+.tema-wololo:not(.tg) .vs::after {
+  content: "wololo"; display: block; font-size: 15px; letter-spacing: 6px; color: #b99cf0; margin-top: -2px;
+}
+.tema-wololo .cla { background: #e9c96f; color: #24163f; }
+.tema-wololo .tg-linha { background: rgba(150,100,255,.08); }
+.tema-wololo .tg-linha.eu { border-color: #e9c96f; box-shadow: 0 0 12px rgba(150,90,255,.5); }
+.tema-wololo .b-meio { background: linear-gradient(#7a3cc0, #3f1a6e); }
+.tema-wololo .b-mapa { background: #120b22; border-color: #6c4aa0; }
+.tema-estandarte:not(.tg) .cartao-corpo { align-items: stretch; }
+.tema-estandarte:not(.tg) .vd { white-space: nowrap; }
+.tema-estandarte:not(.tg) .meio { align-self: center; }

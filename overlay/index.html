@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <title>Overlay de partida · Marcio_RTS</title>
 <link rel="stylesheet" href="overlay.css">
+<link rel="stylesheet" href="capricho.css">
+<link rel="stylesheet" href="temas.css">
 </head>
 <body>
 <!-- Overlay de partida pro OBS (Browser Source 1920x1080, fundo transparente).
@@ -11,7 +13,9 @@
 
 <!-- cartão grande: aparece no começo da partida -->
 <section id="cartao" class="cartao escondido" aria-live="polite">
-  <div class="faixa-topo"><span id="c-status">AO VIVO</span> · <span id="c-fila">RANKED 1V1</span></div>
+  <canvas id="brasas"></canvas>
+  <span class="canto se"></span><span class="canto sd"></span><span class="canto ie"></span><span class="canto id"></span>
+  <div class="faixa-topo"><span id="c-status">AO VIVO</span> · <span id="c-fila">RANQUEADA 1V1</span></div>
   <div class="cartao-corpo">
     <div class="lado" id="c-eu"></div>
     <div class="meio">
@@ -31,7 +35,7 @@
 <section id="barra" class="barra escondido">
   <div class="b-lado" id="b-eu"></div>
   <div class="b-meio">
-    <img src="img/selo.png" alt="">
+    <img id="b-mapa-img" src="img/selo.png" alt="">
     <span id="b-h2h"></span>
   </div>
   <div class="b-lado direita" id="b-ele"></div>

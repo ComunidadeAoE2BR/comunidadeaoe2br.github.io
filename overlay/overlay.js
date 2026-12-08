@@ -2,20 +2,28 @@
   "use strict";
   // ---------- parâmetros (?nome=valor na URL) ----------
   const P = new URLSearchParams(location.search);
-  const EU = Number(P.get("id") || 26479408);            // conta do Marcio_RTS
+  // contas acompanhadas: GAX | Marcio_RTS (26479408) e Prof. Marcio (26400530); mostra a que estiver jogando
+  const CONTAS = String(P.get("id") || "26479408,26400530").split(",").map(Number).filter(Boolean);
+  let EU = CONTAS[0];
   const CARTAO_S = P.get("cartao") ?? "25";               // segundos do cartão grande; "sempre" ou "0"
   const BARRA = P.get("barra") || "topo";                 // topo | direita | nao
   const ENTRE = P.get("entre") || "esconder";             // entre partidas: esconder | ultima
-  const DEMO = P.get("demo") === "1";                     // mostra a última partida como se fosse agora
+  const DEMO = P.get("demo") === "1";
+  const ICONE = P.get("icone") || "unidade";               // unidade (retrato da unidade única) | brasao                     // mostra a última partida como se fosse agora
   const INTERVALO = 12000;                                // checa a API a cada 12 s
   if (P.get("fundo")) { document.body.classList.add("com-fundo"); document.body.style.backgroundImage = `url("${P.get("fundo")}")`; }
   if (BARRA === "direita") document.body.classList.add("barra-direita");
+  if (P.get("anim") === "nao") document.body.classList.add("sem-anim");
+  if (P.get("borda") === "nova") document.body.classList.add("borda-nova");   // anel do medalhão do co-capitão   // print/teste: tudo parado
+  // tema visual: ?tema=pergaminho | pedra | estandarte | madeira | wololo (sem nada = Selo Real)
+  const TEMA = (P.get("tema") || "").toLowerCase().replace(/[^a-z]/g, "");
+  if (TEMA) document.body.classList.add(`tema-${TEMA}`);
 
   const API = "https://data.aoe2companion.com/api";
   const $ = (q) => document.querySelector(q);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const bandeira = (cc) => /^[a-z]{2}$/i.test(cc || "") ? `<img class="flag" src="https://flagcdn.com/w40/${cc.toLowerCase()}.png" alt="${esc(cc)}">` : "";
-  const FILAS = { rm_1v1: "RANKED 1V1", ew_1v1: "EMPIRE WARS 1V1", rm_team: "RANKED EM TIME", unranked: "PARTIDA SEM RANKING" };
+  const FILAS = { rm_1v1: "RANQUEADA 1V1", ew_1v1: "EMPIRE WARS 1V1", rm_team: "RANQUEADA TG", ew_team: "EMPIRE WARS TG", unranked: "PARTIDA SEM RANKING" };
 
   async function pegar(url) {
     const r = await fetch(url, { cache: "no-store" });
@@ -40,7 +48,7 @@
     return {
       id: p.profileId, nome: n.nome, cla: n.cla,
       pais: p.country || (lb && lb.country) || "",
-      civ: p.civName || p.civ, civImg: p.civImageUrl,
+      civ: p.civName || p.civ, civKey: String(p.civ || "").toLowerCase().replace(/[^a-z_]/g, ""), civImg: p.civImageUrl, cor: p.colorHex || "#888888",
       rating: (lb && lb.rating) || p.rating || null,
       rank: lb && lb.rank, rankPais: lb && lb.rankCountry,
       v: lb && lb.wins, d: lb && lb.losses, seq: lb && lb.streak,
@@ -63,6 +71,32 @@
   }
 
   // ---------- desenho ----------
+  // retrato da unidade única da civ (img/unidades/<civ>.jpg); se faltar, volta pro brasão
+  function imgCiv(j, cls) {
+    const uu = ICONE !== "brasao" && j.civKey;
+    const src = uu ? `img/unidades/${j.civKey}.jpg` : j.civImg;
+    return `<img class="${cls}${uu ? " uu" : ""}" src="${esc(src)}" data-alt="${esc(j.civImg)}" alt=""
+      onerror="this.onerror=null;this.classList.remove('uu');this.src=this.dataset.alt">`;
+  }
+  // medalhão: arte original do jogo (retrato da unidade única + escudo da civ) num anel de ouro
+  function medalhao(j, tam) {
+    const k = j.civKey;
+    const alt = esc(j.civImg);
+    const miolo = ICONE === "brasao" || !k
+      ? `<img class="med-foto med-so-escudo" src="${k ? `img/escudos/${k}.png` : alt}" data-alt="${alt}" alt="" onerror="this.onerror=null;this.src=this.dataset.alt">`
+      : `<img class="med-foto" src="img/unidades/${k}.jpg" data-alt="${alt}" alt="" onerror="this.onerror=null;this.classList.add('med-so-escudo');this.src=this.dataset.alt">`;
+    const selo = ICONE === "brasao" || !k ? "" :
+      `<img class="med-escudo" src="img/escudos/${k}.png" data-alt="${alt}" alt="" onerror="this.onerror=null;this.src=this.dataset.alt">`;
+    return `<div class="med ${tam}"><div class="med-anel"></div><div class="med-miolo">${miolo}</div><div class="med-luz"></div>${selo}</div>`;
+  }
+  const nanquim = (j) => j.civKey ? `<img class="nanquim" src="img/nanquim/${j.civKey}.png" alt="" onerror="this.remove()">` : "";
+  // cor do jogador no jogo (azul, vermelho...) pros temas que usam
+  function corVars(j) {
+    const h = /^#[0-9a-f]{6}$/i.test(j.cor) ? j.cor : "#888888";
+    const [r, g, b] = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+    return `--cor:${h};--cor-a:rgba(${r},${g},${b},.38);--cor-b:rgba(${r},${g},${b},.12)`;
+  }
+
   function htmlLado(j) {
     const vd = j.v != null
       ? `<span class="v">${j.v}V</span> · <span class="d">${j.d}D</span> · ${Math.round((100 * j.v) / Math.max(1, j.v + j.d))}%`
@@ -74,7 +108,7 @@
     ].join("");
     const diff = j.diff != null ? `<small>${j.diff > 0 ? "+" : ""}${j.diff}</small>` : "<small>ELO</small>";
     return `
-      <div class="civ"><img src="${esc(j.civImg)}" alt=""><span>${esc(j.civ)}</span></div>
+      ${nanquim(j)}<div class="civ">${medalhao(j, "m-grande")}<span>${esc(j.civ)}</span></div>
       <div>
         ${j.cla ? `<span class="cla">${esc(j.cla)}</span>` : ""}
         <div class="nome">${esc(j.nome)}</div>
@@ -86,47 +120,127 @@
 
   function htmlBarra(j) {
     const rank = j.rankPais ? `${bandeira(j.pais)} #${j.rankPais}` : bandeira(j.pais);
-    return `<img class="civ-mini" src="${esc(j.civImg)}" alt="">
+    return `${medalhao(j, "m-mini")}
       <div class="b-txt">
         <div class="b-nome">${j.cla ? `<span style="color:var(--ouro)">${esc(j.cla)}</span> ` : ""}${esc(j.nome)}</div>
         <div class="b-info"><b>${j.rating ?? "—"}</b> · ${rank}${j.rank ? ` · Mundo #${j.rank.toLocaleString("pt-BR")}` : ""}</div>
       </div>`;
   }
 
+  // brasas de ouro subindo dentro do cartão (só roda com o cartão na tela; ?brasas=nao desliga)
+  const brasas = (() => {
+    const cv = $("#brasas"), ctx = cv.getContext("2d");
+    let ps = [], rodando = false, ultimo = 0;
+    const nova = (w, h, comeco) => ({ x: Math.random() * w, y: comeco ? Math.random() * h : h + 10,
+      r: 0.8 + Math.random() * 2.2, v: 12 + Math.random() * 30, osc: Math.random() * 6.28, vida: 0.4 + Math.random() * 0.6 });
+    function quadro(t) {
+      if (!rodando) return;
+      const dt = Math.min(0.05, (t - (ultimo || t)) / 1000); ultimo = t;
+      const w = cv.width, h = cv.height;
+      ctx.clearRect(0, 0, w, h);
+      for (const p of ps) {
+        p.y -= p.v * dt; p.osc += dt * 1.6; p.x += Math.sin(p.osc) * 0.3;
+        if (p.y < -10) Object.assign(p, nova(w, h, false));
+        const a = p.vida * Math.min(1, p.y / (h * 0.35));
+        const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 4);
+        g.addColorStop(0, `rgba(255,236,190,${a})`); g.addColorStop(0.35, `rgba(223,170,90,${a * 0.6})`); g.addColorStop(1, "rgba(158,42,68,0)");
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, p.r * 4, 0, 6.283); ctx.fill();
+      }
+      if (P.get("anim") !== "nao") requestAnimationFrame(quadro);
+    }
+    return {
+      ligar() {
+        if (P.get("brasas") === "nao") return;
+        const c = $("#cartao"); cv.width = c.clientWidth; cv.height = c.clientHeight;
+        ps = Array.from({ length: 34 }, () => nova(cv.width, cv.height, true));
+        if (P.get("anim") === "nao") { rodando = true; quadro(0); rodando = false; return; }  // um quadro parado
+        if (!rodando) { rodando = true; ultimo = 0; requestAnimationFrame(quadro); }
+      },
+      desligar() { rodando = false; ctx.clearRect(0, 0, cv.width, cv.height); },
+    };
+  })();
+
   let atual = null;         // matchId mostrado
   let timerCartao = null;
 
-  function mostrar(m, eu, ele, h2h, aoVivo) {
+  // ---------- TG: uma linha por jogador ----------
+  const media = (time) => {
+    const r = time.map((j) => j.rating).filter(Boolean);
+    return r.length ? Math.round(r.reduce((a, b) => a + b, 0) / r.length) : null;
+  };
+
+  function htmlLinhaTG(j) {
+    const ranks = [
+      j.rankPais ? `${bandeira(j.pais)} <b>#${j.rankPais}</b>` : bandeira(j.pais),
+      j.rank ? `Mundo <b>#${j.rank.toLocaleString("pt-BR")}</b>` : "",
+    ].filter(Boolean).join(" · ");
+    const diff = j.diff != null ? `<small class="${j.diff > 0 ? "v" : "d"}">${j.diff > 0 ? "+" : ""}${j.diff}</small>` : "";
+    return `<div class="tg-linha${j.id === EU ? " eu" : ""}" style="${corVars(j)}">
+      ${medalhao(j, "m-tg")}
+      <div class="tg-txt">
+        <div class="tg-nome">${j.cla ? `<span class="cla">${esc(j.cla)}</span> ` : ""}${esc(j.nome)}</div>
+        <div class="tg-info">${esc(j.civ)}${ranks ? " · " + ranks : ""}</div>
+      </div>
+      <div class="tg-rating">${j.rating ?? "—"}${diff}</div>
+    </div>`;
+  }
+
+  function htmlBarraTG(j) {
+    return `<div class="bt-linha${j.id === EU ? " eu" : ""}" style="${corVars(j)}">${imgCiv(j, "bt-civ")}
+      <span class="bt-nome">${esc(j.nome)}</span><b>${j.rating ?? "—"}</b>${bandeira(j.pais)}</div>`;
+  }
+
+  function mostrar(m, meu, deles, h2h, aoVivo) {
     const mapa = m.mapName || "";
+    const tg = meu.length > 1 || deles.length > 1;
+    const eu = meu.find((j) => j.id === EU) || meu[0];
+    document.body.classList.toggle("tg", tg);
     $("#cartao").classList.toggle("ultima", !aoVivo);
     $("#c-status").textContent = aoVivo ? "AO VIVO" : (eu.venceu ? "ÚLTIMA PARTIDA · VITÓRIA" : eu.venceu === false ? "ÚLTIMA PARTIDA · DERROTA" : "ÚLTIMA PARTIDA");
-    $("#c-fila").textContent = FILAS[m.leaderboardId] || "PARTIDA";
-    $("#c-eu").innerHTML = htmlLado(eu);
-    $("#c-ele").innerHTML = htmlLado(ele);
+    $("#c-fila").textContent = tg ? `${FILAS[m.leaderboardId] || "PARTIDA"} · ${meu.length}V${deles.length}` : (FILAS[m.leaderboardId] || "PARTIDA");
     $("#c-mapa").textContent = mapa;
     $("#c-mapa-img").src = m.mapImageUrl || "";
-    const h = h2h && h2h.v + h2h.d > 0
-      ? `Confronto direto<b>${h2h.v} × ${h2h.d}</b>`
-      : h2h ? "Primeiro confronto" : "";
-    $("#c-h2h").innerHTML = h;
-    $("#b-eu").innerHTML = htmlBarra(eu);
-    $("#b-ele").innerHTML = htmlBarra(ele);
-    $("#b-h2h").textContent = h2h && h2h.v + h2h.d > 0 ? `${h2h.v}×${h2h.d}` : "";
     $("#b-mapa").textContent = mapa;
+    // centro da barra = minimapa do mapa da partida (pedido do dono); ?centro=selo volta a logo
+    $("#b-mapa-img").src = P.get("centro") !== "selo" && m.mapImageUrl ? m.mapImageUrl : "img/selo.png";
+    if (tg) {
+      ["#c-eu", "#c-ele", "#b-eu", "#b-ele"].forEach((q) => ($(q).style.cssText = ""));
+      $("#c-eu").innerHTML = `<div class="tg-media">Média <b>${media(meu) ?? "—"}</b></div>` + meu.map(htmlLinhaTG).join("");
+      $("#c-ele").innerHTML = `<div class="tg-media">Média <b>${media(deles) ?? "—"}</b></div>` + deles.map(htmlLinhaTG).join("");
+      $("#c-h2h").innerHTML = "";
+      $("#b-eu").innerHTML = meu.map(htmlBarraTG).join("");
+      $("#b-ele").innerHTML = deles.map(htmlBarraTG).join("");
+      $("#b-h2h").textContent = `${meu.length}v${deles.length}`;
+    } else {
+      const ele = deles[0];
+      $("#c-eu").innerHTML = htmlLado(eu);
+      $("#c-eu").style.cssText = corVars(eu); $("#c-ele").style.cssText = corVars(ele);
+      $("#b-eu").style.cssText = corVars(eu); $("#b-ele").style.cssText = corVars(ele);
+      $("#c-ele").innerHTML = htmlLado(ele);
+      $("#c-h2h").innerHTML = h2h && h2h.v + h2h.d > 0
+        ? `Confronto direto<b>${h2h.v} × ${h2h.d}</b>`
+        : h2h ? "Primeiro confronto" : "";
+      $("#b-eu").innerHTML = htmlBarra(eu);
+      $("#b-ele").innerHTML = htmlBarra(ele);
+      $("#b-h2h").textContent = h2h && h2h.v + h2h.d > 0 ? `${h2h.v}×${h2h.d}` : "";
+    }
 
     clearTimeout(timerCartao);
-    $("#cartao").classList.remove("escondido");
+    const c = $("#cartao");
+    c.classList.remove("entrando"); void c.offsetWidth; if (P.get("anim") !== "nao") c.classList.add("entrando");
+    c.classList.remove("escondido");
+    brasas.ligar();
     $("#barra").classList.add("escondido");
     if (CARTAO_S !== "sempre") {
       timerCartao = setTimeout(() => {
-        $("#cartao").classList.add("escondido");
+        $("#cartao").classList.add("escondido"); brasas.desligar();
         if (BARRA !== "nao") $("#barra").classList.remove("escondido");
       }, Number(CARTAO_S) * 1000);
     }
   }
 
   function esconder() {
-    clearTimeout(timerCartao);
+    clearTimeout(timerCartao); brasas.desligar();
     $("#cartao").classList.add("escondido");
     $("#barra").classList.add("escondido");
   }
@@ -134,25 +248,36 @@
   async function checar() {
     let m;
     try {
-      const d = await pegar(`${API}/matches?profile_ids=${EU}&count=1`);
-      m = (d.matches || [])[0];
+      // última partida de cada conta; a que está em andamento ganha, senão a mais recente
+      const ultimas = await Promise.all(CONTAS.map((id) =>
+        pegar(`${API}/matches?profile_ids=${id}&count=1`).then((d) => ((d.matches || [])[0] ? { id, m: d.matches[0] } : null)).catch(() => null)));
+      const ok = ultimas.filter(Boolean);
+      if (!ok.length) return;
+      ok.sort((a, b) => (!a.m.finished - !b.m.finished) * -1 || new Date(b.m.started) - new Date(a.m.started));
+      EU = ok[0].id; m = ok[0].m;
     } catch (e) { return; }                          // API fora: mantém o que está na tela
     if (!m) return;
-    const jogadores = m.teams.flatMap((t) => t.players);
-    const umContraUm = m.teams.length === 2 && jogadores.length === 2;
+    // X1 ou TG: precisa ter exatamente 2 times (FFA não aparece)
     const aoVivo = !m.finished;
-    const mostrarEsta = umContraUm && (aoVivo || DEMO || ENTRE === "ultima");
+    const meuTime = m.teams.find((t) => t.players.some((p) => p.profileId === EU));
+    const outro = m.teams.find((t) => t !== meuTime);
+    const valida = m.teams.length === 2 && meuTime && outro && outro.players.length > 0;
+    const mostrarEsta = valida && (aoVivo || DEMO || ENTRE === "ultima");
     if (!mostrarEsta) { if (atual !== null) { esconder(); atual = null; } return; }
     const chave = `${m.matchId}:${aoVivo}`;
     if (chave === atual) return;                     // nada mudou
-    const pEu = jogadores.find((p) => p.profileId === EU);
-    const pEle = jogadores.find((p) => p.profileId !== EU);
-    if (!pEu || !pEle) return;
-    const fila = m.leaderboardId || "rm_1v1";
-    const [eu, ele, h2h] = await Promise.all([dadosJogador(pEu, fila), dadosJogador(pEle, fila), confronto(EU, pEle.profileId, m.matchId)]);
-    if (!aoVivo && atual && atual.startsWith(`${m.matchId}:`) && !DEMO && ENTRE !== "ultima") { esconder(); atual = chave; return; }
+    const tg = meuTime.players.length + outro.players.length > 2;
+    // partida sem ranking: mostra o rating da fila ranqueada equivalente
+    let fila = m.leaderboardId || "";
+    if (!/^(rm|ew)_/.test(fila)) fila = tg ? "rm_team" : "rm_1v1";
+    const ordenar = (ps) => [...ps].sort((a, b) => (a.profileId === EU ? -1 : b.profileId === EU ? 1 : a.slot - b.slot));
+    const [meu, deles, h2h] = await Promise.all([
+      Promise.all(ordenar(meuTime.players).map((p) => dadosJogador(p, fila))),
+      Promise.all(ordenar(outro.players).map((p) => dadosJogador(p, fila))),
+      tg ? null : confronto(EU, outro.players[0].profileId, m.matchId),
+    ]);
     atual = chave;
-    mostrar(m, eu, ele, h2h, aoVivo);
+    mostrar(m, meu, deles, h2h, aoVivo);
   }
 
   checar();

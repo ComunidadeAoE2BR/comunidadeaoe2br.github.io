@@ -110,3 +110,48 @@ body.barra-direita .barra { left: auto; right: 6px; top: 700px; transform: none;
   padding: 1px 14px 3px; font-size: 13px; font-weight: 600; white-space: nowrap; color: var(--ouro-claro);
   background: rgba(12,11,10,.9); border: 1px solid var(--ouro-escuro); border-top: 0; border-radius: 0 0 4px 4px;
 }
+
+/* ---------------- TG (2v2 a 4v4) ---------------- */
+.tg .cartao { width: 1500px; }
+.tg .cartao-corpo { grid-template-columns: 1fr 240px 1fr; align-items: start; }
+.tg .lado, .tg .lado.direita { display: flex; flex-direction: column; align-items: stretch; gap: 8px; text-align: left; }
+.tg-media { font-size: 16px; font-weight: 600; color: var(--ouro); letter-spacing: 1px; padding: 0 4px 2px; border-bottom: 1px solid var(--ouro-escuro); }
+.tg-media b { font-size: 22px; color: var(--ouro-claro); margin-left: 6px; }
+.tg .direita .tg-media { text-align: right; }
+.tg-linha { display: grid; grid-template-columns: 56px 1fr auto; gap: 12px; align-items: center;
+  padding: 5px 10px; border-radius: 4px; background: rgba(255,255,255,.03); border: 1px solid transparent; }
+.tg-linha.eu { border-color: var(--ouro-velho); background: rgba(223,190,122,.08); }
+.tg .direita .tg-linha { grid-template-columns: auto 1fr 56px; }
+.tg .direita .tg-civ { order: 3; }
+.tg .direita .tg-txt { order: 2; text-align: right; }
+.tg .direita .tg-rating { order: 1; text-align: left; }
+.tg-civ { width: 56px; height: 56px; filter: drop-shadow(0 2px 4px rgba(0,0,0,.8)); }
+.tg-txt { min-width: 0; }
+.tg-nome { font-size: 21px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tg-nome .cla { font-size: 12px; padding: 0 6px; margin: 0 2px 0 0; vertical-align: 3px; }
+.tg-info { font-size: 14px; font-weight: 600; color: var(--ouro); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tg-info b { color: var(--ouro-claro); }
+.tg-rating { font-size: 28px; font-weight: 800; color: var(--ouro-claro); text-align: right; line-height: 1; }
+.tg-rating small { display: block; font-size: 14px; }
+.tg-rating .v, .tg-rating small.v { color: var(--verde); } .tg-rating small.d { color: var(--vermelho); }
+.tg .meio { padding-top: 20px; }
+
+.tg .barra { height: auto; grid-template-columns: 300px 70px 300px; align-items: stretch; }
+.tg .b-lado { flex-direction: column; align-items: stretch; gap: 1px; padding: 4px 8px; }
+.bt-linha { display: flex; align-items: center; gap: 6px; height: 22px; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.bt-linha img:first-child { width: 20px; height: 20px; flex: none; }
+.bt-linha img.flag { width: 21px; height: 14px; }
+.bt-nome { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.bt-linha b { color: var(--ouro-claro); }
+.bt-linha.eu .bt-nome { color: var(--ouro); }
+.tg .b-lado.direita .bt-linha { flex-direction: row-reverse; text-align: right; }
+.tg .b-meio img { width: 32px; height: 32px; }
+
+/* retrato da unidade única (padrão) em moldura dourada */
+img.uu { object-fit: cover; border-radius: 6px; filter: none;
+  border: 2px solid var(--ouro-velho); box-shadow: 0 0 0 1px #000, 0 4px 10px rgba(0,0,0,.7), inset 0 0 0 1px rgba(255,255,255,.15); }
+.civ img.uu { width: 116px; height: 116px; }
+.tg-civ.uu { width: 56px; height: 56px; border-width: 1px; border-radius: 4px; }
+.civ-mini.uu { width: 42px; height: 42px; border-width: 1px; border-radius: 3px; }
+.bt-linha img.bt-civ.uu { width: 20px; height: 20px; border-width: 1px; border-radius: 2px; box-shadow: none; }
+.tg-linha.eu .tg-civ.uu, .lado .civ img.uu { border-color: var(--ouro); }
