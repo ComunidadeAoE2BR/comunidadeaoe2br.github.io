@@ -1,4 +1,4 @@
-"""Copia da instalação do AoE2 DE os ícones das unidades e prédios usados na calculadora,
+"""Copia da instalação (precisa de pip install genieutils-py) do AoE2 DE os ícones das unidades e prédios usados na calculadora,
 convertendo DDS -> webp 64px. O número do ícone vem do "Picture Index" das árvores da instalação
 (resources/_common/dat/CivTechTrees), juntado pelo id numérico. Rodar: python calc/icones.py"""
 import json, io, os, re, glob
@@ -26,9 +26,16 @@ def arq(pasta, idx):
 os.makedirs(os.path.join(R, "img", "u"), exist_ok=True); os.makedirs(os.path.join(R, "img", "b"), exist_ok=True)
 def salvar(orig, dest):
     im = Image.open(orig).convert("RGBA").resize((64, 64), Image.LANCZOS); im.save(dest, "WEBP", quality=88)
+# número do ícone de cada unidade: IconID no .dat do jogo (o "Picture Index" das árvores NÃO é o arquivo)
+from genieutils.datfile import DatFile
+dat = DatFile.parse(G + "/resources/_common/dat/empires2_x2_p1.dat")
+def icone(u):
+    for civ in dat.civs:
+        x = civ.units[u] if u < len(civ.units) else None
+        if x is not None and x.icon_id >= 0: return x.icon_id
 falta = []
 for u in sorted(uids):
-    a = arq("units", pic_u[u]) if u in pic_u else None
+    i = icone(u); a = arq("units", i) if i is not None else None
     if a: salvar(a, os.path.join(R, "img", "u", f"{u}.webp"))
     else: falta.append(C["unidades"][str(u)]["n"])
 fb = []
