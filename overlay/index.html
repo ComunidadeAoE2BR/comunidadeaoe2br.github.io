@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Overlay de partida · Marcio_RTS</title>
+<link rel="stylesheet" href="overlay.css">
+</head>
+<body>
+<!-- Overlay de partida pro OBS (Browser Source 1920x1080, fundo transparente).
+     Parâmetros na URL: veja o LEIA-ME.md desta pasta. -->
+
+<!-- cartão grande: aparece no começo da partida -->
+<section id="cartao" class="cartao escondido" aria-live="polite">
+  <div class="faixa-topo"><span id="c-status">AO VIVO</span> · <span id="c-fila">RANKED 1V1</span></div>
+  <div class="cartao-corpo">
+    <div class="lado" id="c-eu"></div>
+    <div class="meio">
+      <img class="selo" src="img/selo.png" alt="">
+      <div class="vs">VS</div>
+      <div class="mapa">
+        <img id="c-mapa-img" alt="">
+        <span id="c-mapa"></span>
+      </div>
+      <div class="h2h" id="c-h2h"></div>
+    </div>
+    <div class="lado direita" id="c-ele"></div>
+  </div>
+</section>
+
+<!-- barra compacta: fica durante a partida -->
+<section id="barra" class="barra escondido">
+  <div class="b-lado" id="b-eu"></div>
+  <div class="b-meio">
+    <img src="img/selo.png" alt="">
+    <span id="b-h2h"></span>
+  </div>
+  <div class="b-lado direita" id="b-ele"></div>
+  <div class="b-mapa" id="b-mapa"></div>
+</section>
+
+<script src="overlay.js"></script>
+</body>
+</html>

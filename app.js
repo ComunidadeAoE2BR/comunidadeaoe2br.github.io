@@ -52,15 +52,41 @@
     return m === 1 ? "1 mês" : `${m} meses`;
   }
   function bandeira(cc) {
-    if (!/^[a-z]{2}$/i.test(cc || "")) return "🏳️";
-    return String.fromCodePoint(...cc.toUpperCase().split("").map((c) => 0x1f1a5 + c.charCodeAt(0)));
+    const c = String(cc || "").toLowerCase();
+    if (!/^[a-z]{2}$/.test(c)) return '<span class="flag flag-x" title="sem país">🏳</span>';
+    return `<img class="flag${c === "br" ? " flag-br" : ""}" src="https://flagcdn.com/w40/${c}.png" alt="${c.toUpperCase()}" title="${c.toUpperCase()}" loading="lazy">`;
+  }
+
+  // ---------- foto de cada jogador (a da Steam; sem foto = iniciais na cor do nome) ----------
+  const AVP = "avatares-steam-v1", PADRAO = "fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb";
+  let avs = {};
+  try { avs = JSON.parse(localStorage.getItem(AVP) || "{}"); } catch {}
+  const CORES_AV = ["#6e1a2e", "#2f5f9a", "#3f7a3a", "#5b2a6e", "#8c6e36", "#b4561f", "#1f6f6a"];
+  function avatar(id, nome) {
+    const h = avs[id] && avs[id].h;
+    if (h && h !== PADRAO) return `<img class="av" data-pid="${id}" src="https://avatars.akamai.steamstatic.com/${h}_medium.jpg" alt="" loading="lazy">`;
+    const ini = esc((String(nome).replace(/^[^|]*\|\s*/, "").replace(/[^\p{L}\p{N}]/gu, "").slice(0, 2) || "?").toUpperCase());
+    return `<span class="av av-ini" data-pid="${id}" style="background:${CORES_AV[hashNome(String(nome)) % CORES_AV.length]}">${ini}</span>`;
+  }
+  let fila = false;
+  async function carregarAvatares() {
+    if (fila) return; fila = true;
+    const agora = Date.now();
+    const ids = [...new Set($$(".av[data-pid]").map((e) => +e.dataset.pid))].filter((id) => !avs[id] || agora - avs[id].t > 3 * 86400000);
+    await emLotes(ids, 4, async (id) => {
+      try { const d = await pegar(`${API}/profiles/${id}`); avs[id] = { h: d.avatarhash || "", t: Date.now() }; }
+      catch { return; }
+      $$(`.av[data-pid="${id}"]`).forEach((el) => { const nome = el.closest("tr,.jog")?.querySelector("a")?.textContent || ""; el.outerHTML = avatar(id, nome); });
+    });
+    try { localStorage.setItem(AVP, JSON.stringify(avs)); } catch {}
+    fila = false;
   }
 
   // ======================================================================
   // RANKING
   // ======================================================================
   let br = [], mundo = [], mundoPag = 0, mundoTotal = Infinity;
-  let aba = "br", mostrar = 100, periodo = 24;
+  let aba = "br", mostrar = 50, periodo = 24;
   const fotos = {};
   let indice = null;
 
@@ -126,7 +152,7 @@
     return `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms">
       <td class="pos ${cls}">${pos}</td>
       <td class="col-var">${htmlVar(v.pos)}</td>
-      <td>${flag}<a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a> ${streak}</td>
+      <td class="jogador">${avatar(p.profileId, p.name)}${flag}<a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a> ${streak}</td>
       <td>${cla}</td>
       <td class="rating">${p.rating}</td>
       <td class="col-var hide-sm">${htmlVar(v.elo, "elo")}</td>
@@ -145,6 +171,7 @@
       : `<tr><td colspan="8">Ninguém encontrado${aba === "mundo" && busca ? " no que já foi carregado. Clica em “Mostrar mais”." : "."}</td></tr>`;
     $$("#tab-rank .col-var").forEach((c) => (c.style.display = aba === "br" ? "" : "none"));
     $("#mais-rank").hidden = !(lista.length > mostrar || (aba === "mundo" && !busca && mundo.length < mundoTotal));
+    carregarAvatares();
   }
 
   async function podio() {
@@ -221,7 +248,7 @@
 
   $$("#ranking .aba").forEach((b) => b.addEventListener("click", () => {
     $$("#ranking .aba").forEach((x) => x.classList.remove("ativa"));
-    b.classList.add("ativa"); aba = b.dataset.rank; mostrar = 100;
+    b.classList.add("ativa"); aba = b.dataset.rank; mostrar = 50;
     $(".periodos").style.visibility = aba === "br" ? "" : "hidden";
     desenharRanking();
   }));
@@ -230,9 +257,9 @@
     b.classList.add("ativo"); periodo = Number(b.dataset.per);
     desenharRanking();
   }));
-  $("#busca").addEventListener("input", () => { mostrar = 100; desenharRanking(); });
+  $("#busca").addEventListener("input", () => { mostrar = 50; desenharRanking(); });
   $("#mais-rank").addEventListener("click", async () => {
-    mostrar += 100;
+    mostrar += 50;
     if (aba === "mundo" && mundo.length < mostrar && mundo.length < mundoTotal) {
       mundoPag++;
       try { mundo.push(...(await carregarMundo(mundoPag))); } catch { mundoPag--; }
@@ -267,7 +294,8 @@
   }
   function htmlJog(p) {
     const civ = p.civImageUrl ? `<img src="${esc(p.civImageUrl)}" alt="${esc(p.civName)}" title="${esc(p.civName)}" loading="lazy">` : "";
-    return `<div class="jog ${p.country === "br" ? "br" : ""}">${civ}<span class="n">${bandeira(p.country)} <a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a></span><span class="rt">${p.rating ?? ""}</span></div>`;
+    const foto = p.avatarHash && p.avatarHash !== PADRAO ? `<img class="av" src="https://avatars.akamai.steamstatic.com/${esc(p.avatarHash)}_medium.jpg" alt="" loading="lazy">` : avatar(p.profileId, p.name).replace(' data-pid="' + p.profileId + '"', "");
+    return `<div class="jog ${p.country === "br" ? "br" : ""}">${civ}${foto}<span class="n">${bandeira(p.country)} <a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a></span><span class="rt">${p.rating ?? ""}</span></div>`;
   }
   function desenharJogando() {
     const lista = partidas.filter((m) => modoDe(m) === modo);
@@ -276,7 +304,7 @@
       m.players.forEach((p) => (times[p.team ?? p.slot] ||= []).push(p));
       const blocos = Object.values(times).map((t) => `<div class="time">${t.map(htmlJog).join("")}</div>`).join('<div class="vs">VS</div>');
       return `<div class="partida" style="animation-delay:${i * 40}ms">
-        <div class="cab"><span><b>${esc(m.mapName || "Mapa")}</b> · ${esc(m.leaderboardName || m.gameModeName || "")}</span><span>há ${quando(m.started)}</span></div>
+        <div class="cab"><span><b>${esc(m.mapName || "Mapa")}</b> · ${esc(m.leaderboardName || m.gameModeName || "")}</span><span>${Math.floor((Date.now() - new Date(m.started)) / 60000) < 1 ? "começou agora" : "há " + quando(m.started)}</span></div>
         ${blocos}
         <a class="ver" href="https://www.aoe2companion.com/matches/${m.matchId}" target="_blank" rel="noopener">👁 Ver a partida</a></div>`;
     }).join("") : '<div class="vazio">Nenhum brasileiro nesse modo agora.</div>';
@@ -293,8 +321,8 @@
   // ======================================================================
   const DEC = "https://decapi.me/twitch";
   const AV_KEY = "avatares-twitch-v1";
-  let avatar = {};
-  try { avatar = JSON.parse(localStorage.getItem(AV_KEY) || "{}"); } catch {}
+  let avTw = {};
+  try { avTw = JSON.parse(localStorage.getItem(AV_KEY) || "{}"); } catch {}
   async function texto(url) { const r = await fetch(url, { cache: "no-store" }); return (await r.text()).trim(); }
   async function emLotes(itens, n, fn) {
     const out = []; let i = 0;
@@ -307,17 +335,17 @@
       try {
         const up = await texto(`${DEC}/uptime/${c}`);
         const on = !!up && !/offline|not found|error|invalid/i.test(up);
-        if (!avatar[c]) { const a = await texto(`${DEC}/avatar/${c}`).catch(() => ""); if (/^https:\/\//.test(a)) avatar[c] = a; }
+        if (!avTw[c]) { const a = await texto(`${DEC}/avatar/${c}`).catch(() => ""); if (/^https:\/\//.test(a)) avTw[c] = a; }
         let titulo = "", jogo = "";
         if (on) [titulo, jogo] = await Promise.all([texto(`${DEC}/title/${c}`), texto(`${DEC}/game/${c}`)]);
         return { nome, c, on, titulo, jogo };
       } catch { return { nome, c, on: false }; }
     });
-    try { localStorage.setItem(AV_KEY, JSON.stringify(avatar)); } catch {}
+    try { localStorage.setItem(AV_KEY, JSON.stringify(avTw)); } catch {}
     const aoe = (r) => /age of empires ii/i.test(r.jogo || "") ? 1 : 0;
     const vivos = res.filter((r) => r.on).sort((a, b) => ((b.c === "marcio_rts") - (a.c === "marcio_rts")) || (aoe(b) - aoe(a)));
     const off = res.filter((r) => !r.on);
-    const img = (c) => esc(avatar[c] || "img/selo.png");
+    const img = (c) => esc(avTw[c] || "img/selo.png");
     $("#lives-hora").innerHTML = `${vivos.length ? `<i class="ponto"></i> ${vivos.length} ao vivo agora` : "Ninguém da lista ao vivo agora"} · conferido às ${hora()}, de ${S.atualizarLivesMin} em ${S.atualizarLivesMin} min`;
     $("#lista-lives").innerHTML = vivos.length ? vivos.map((r, i) => `
       <a class="live" style="animation-delay:${i * 60}ms" href="https://twitch.tv/${r.c}" target="_blank" rel="noopener">
@@ -327,6 +355,37 @@
       : '<div class="vazio">Ninguém ao vivo agora. Entra no Discord pra ser avisado quando alguém abrir live.</div>';
     $("#off-resumo").textContent = `Offline agora (${off.length})`;
     $("#lista-off").innerHTML = off.map((r) => `<a href="https://twitch.tv/${r.c}" target="_blank" rel="noopener"><img src="${img(r.c)}" alt="" loading="lazy">${esc(r.nome)}</a>`).join("");
+  }
+
+  // ---------- brasão de clã (gerado pelo nome; imagem própria em S.brasoes substitui) ----------
+  const TINTA = ["#9e2a44", "#2f5f9a", "#3f7a3a", "#1c1b1f", "#5b2a6e", "#b4561f"];
+  const METAL = ["#dfbe7a", "#ece6d6"];
+  function hashNome(t) { let h = 2166136261; for (const ch of t) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+  function brasao(nome, tam = 48) {
+    if (S.brasoes && S.brasoes[nome]) return `<img class="brasao" src="${esc(S.brasoes[nome])}" width="${tam}" height="${Math.round(tam * 1.15)}" alt="">`;
+    const h = hashNome(nome);
+    const a = TINTA[h % TINTA.length], m = METAL[(h >>> 4) % 2], b = TINTA[((h >>> 7) % (TINTA.length - 1) + 1 + (h % TINTA.length)) % TINTA.length];
+    const esc2 = "M5 5h90v45c0 30-22 48-45 60C27 98 5 80 5 50z";
+    const pad = [
+      "",
+      `<path d="M50 0h50v120H50z" fill="${m}"/>`,
+      `<path d="M0 0h100v52H0z" fill="${m}"/>`,
+      `<path d="M0 0L100 120H0z" fill="${m}"/>`,
+      `<path d="M0 80L50 30l50 50v40H0z" fill="${m}"/>`,
+      `<path d="M50 0h50v52H50zM0 52h50v68H0z" fill="${m}"/>`,
+      `<path d="M0 0l12 0 88 106v14H88L0 14zM100 0v14L12 120H0v-14L88 0z" fill="${m}"/>`,
+      `<path d="M0 44h100v18H0z" fill="${m}"/><path d="M41 0h18v120H41z" fill="${m}"/>`
+    ][(h >>> 10) % 8];
+    const sigla = esc(nome.replace(/[^\p{L}\p{N}]/gu, "").slice(0, 4).toUpperCase() || "?");
+    const fs = sigla.length <= 2 ? 22 : sigla.length === 3 ? 17 : 14;
+    const id = "e" + h.toString(36);
+    return `<svg class="brasao" viewBox="0 0 100 115" width="${tam}" height="${Math.round(tam * 1.15)}" aria-hidden="true">
+      <defs><clipPath id="${id}"><path d="${esc2}"/></clipPath><linearGradient id="${id}g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+      <g clip-path="url(#${id})"><rect width="100" height="120" fill="${a === b ? TINTA[(h >>> 3) % TINTA.length] : a}"/>${pad}<rect width="100" height="120" fill="url(#${id}g)"/></g>
+      <path d="${esc2}" fill="none" stroke="#dfbe7a" stroke-width="5"/>
+      <circle cx="50" cy="55" r="${fs + 9}" fill="#0c0b0a" stroke="#dfbe7a" stroke-width="2.5"/>
+      <text x="50" y="${55 + fs * 0.36}" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-weight="800" font-size="${fs}" fill="#f0dfba">${sigla}</text>
+    </svg>`;
   }
 
   // ======================================================================
@@ -353,7 +412,7 @@
     $("#clas-nota").textContent = `${clas.length} clãs com ${S.claMinAtivos} ou mais brasileiros que jogaram ranked 1v1 nos últimos ${S.claDiasAtivo} dias, do maior pro menor. Clica pra ver os membros.`;
     $("#lista-clas").innerHTML = clas.slice(0, mostrarClas).map((c, i) => `
       <button class="cla ${c.nome === S.meuClan ? "meu" : ""} ${c.nome === claAberto ? "ativo" : ""}" data-cla="${esc(c.nome)}" style="animation-delay:${Math.min(i, 20) * 30}ms">
-        <span class="pos-cla">${i + 1}</span>
+        <span class="crista">${brasao(c.nome, 46)}<span class="pos-cla">${i + 1}</span></span>
         <span class="nome">${esc(c.nome)}${c.nome === S.meuClan ? " ⚔️" : ""}</span>
         <span class="info">${c.membros.length} ativos · média ${c.media}</span>
         <span class="info">⭐ ${esc(c.melhor.name)} (${c.melhor.rating})</span>
@@ -370,31 +429,123 @@
     $$(".cla").forEach((b) => b.classList.toggle("ativo", b.dataset.cla === nome));
     box.hidden = false;
     if (!c) { box.innerHTML = `<p>O clã <b>${esc(nome)}</b> não tem ${S.claMinAtivos} brasileiros ativos nos últimos ${S.claDiasAtivo} dias.</p>`; return; }
-    box.innerHTML = `<h3>${esc(c.nome)} · ${c.membros.length} ativos de ${c.todos} no ranking · média ${c.media}</h3>
+    box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)} · ${c.membros.length} ativos de ${c.todos} no ranking · média ${c.media}</span></h3>
       <div class="tabela-wrap"><table class="tabela"><thead><tr><th>BR</th><th>Jogador</th><th>Rating</th><th class="hide-sm">Pico</th><th class="hide-sm">V / D</th><th class="hide-sm">Última</th></tr></thead><tbody>
       ${c.membros.map((p, i) => `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms"><td class="pos">${p.rankCountry}</td>
-        <td><a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a></td>
+        <td class="jogador">${avatar(p.profileId, p.name)}<a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a></td>
         <td class="rating">${p.rating}</td><td class="hide-sm">${p.maxRating ?? ""}</td>
         <td class="hide-sm">${p.wins} / ${p.losses}</td><td class="hide-sm">${quando(p.lastMatchTime)}</td></tr>`).join("")}
       </tbody></table></div>`;
+    carregarAvatares();
     if (!silencioso) box.scrollIntoView({ block: "nearest", behavior: "smooth" });
   }
   $("#lista-clas").addEventListener("click", (ev) => { const b = ev.target.closest(".cla"); if (b) abrirCla(b.dataset.cla); });
 
   // ======================================================================
-  // BUILDS (cada uma abre o PDF)
+  // BUILDS: cartas por categoria + passo a passo animado (e PDF)
   // ======================================================================
-  const COR = { dark: "var(--dark)", feudal: "var(--feudal)", castle: "var(--castle)" };
-  $("#lista-builds").innerHTML = window.BUILDS.map((b, i) => `
-    <a class="carta" href="pdf/${b.id}.pdf" target="_blank" rel="noopener" style="animation-delay:${i * 60}ms">
-      <span class="ic">${b.icone}</span>
-      <h3>${esc(b.nome)}</h3>
-      <span class="pop">${esc(b.pop)}</span>
-      <p>${esc(b.resumo)}</p>
-      <span class="eras">${[...new Set(b.passos.map((p) => p[0]))].map((e) => `<i style="background:${COR[e]}"></i>`).join("")}</span>
-      <span class="abrir">📄 Abrir o passo a passo (PDF)</span>
-      <span class="ref">Referência: ${esc(b.credito)}</span>
-    </a>`).join("");
+  const COR = { dark: "var(--dark)", feudal: "var(--feudal)", castle: "var(--castle)", imperial: "var(--imperial)" };
+  const NOME_ERA = { dark: "Dark Age", feudal: "Feudal Age", castle: "Castle Age", imperial: "Imperial Age" };
+  const RECS = [["comida", "🍖", "Comida"], ["madeira", "🌲", "Madeira"], ["ouro", "🪙", "Ouro"], ["pedra", "🪨", "Pedra"], ["obra", "🔨", "Construindo"]];
+  const B = window.BUILDS;
+  const cats = [...new Set(B.map((b) => b.cat))];
+  let catAtual = "Todas";
+  function desenharCartas() {
+    $("#cats-build").innerHTML = ["Todas", ...cats].map((c) => `<button class="per ${c === catAtual ? "ativo" : ""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+    $("#lista-builds").innerHTML = B.filter((b) => catAtual === "Todas" || b.cat === catAtual).map((b, i) => `
+      <button class="carta" data-build="${b.id}" style="animation-delay:${i * 40}ms">
+        <span class="ic">${b.icone}</span>
+        <h3>${esc(b.nome)}</h3>
+        <span class="pop">${esc(b.pop)}</span>
+        <p>${esc(b.resumo)}</p>
+        <span class="eras">${[...new Set(b.passos.map((p) => p.e))].map((e) => `<i style="background:${COR[e]}"></i>`).join("")}</span>
+        <span class="abrir">▶ Ver passo a passo</span>
+      </button>`).join("");
+  }
+  desenharCartas();
+  $("#cats-build").addEventListener("click", (e) => { const c = e.target.closest("[data-cat]"); if (c) { catAtual = c.dataset.cat; desenharCartas(); } });
+
+  let bAtual = null, passo = 0, auto = null;
+  function estado(b, ate) {
+    const r = { comida: 0, madeira: 0, ouro: 0, pedra: 0, obra: 0 }; let v = 0;
+    for (let i = 0; i <= ate; i++) {
+      const p = b.passos[i];
+      for (const [k, n] of Object.entries(p.d || {})) r[k] = Math.max(0, (r[k] || 0) + n);
+      if (p.v) v = p.v;
+    }
+    return { r, v };
+  }
+  function abrirBuild(id) {
+    bAtual = B.find((b) => b.id === id); if (!bAtual) return;
+    passo = 0; pararAuto();
+    const el = $("#build-player");
+    el.hidden = false;
+    el.innerHTML = `
+      <div class="bp-topo"><span class="bp-ic">${bAtual.icone}</span>
+        <div><h3>${esc(bAtual.nome)} <span class="pop">${esc(bAtual.pop)}</span></h3><span class="credito">Referência: ${esc(bAtual.credito)}</span></div>
+        <a class="btn btn-ouro bp-pdf" href="pdf/${bAtual.id}.pdf" target="_blank" rel="noopener">📄 PDF</a>
+        <button class="bp-x" type="button" aria-label="Fechar">×</button></div>
+      <div class="bp-palco">
+        <div class="bp-era" id="bp-era"></div>
+        <div class="bp-cartao" id="bp-cartao"></div>
+        <div class="bp-contas">
+          <div class="bp-pop"><span>População</span><b id="bp-pop">0</b></div>
+          <div class="bp-recs" id="bp-recs"></div>
+        </div>
+      </div>
+      <div class="bp-ctrl">
+        <button class="btn btn-linha" id="bp-ant" type="button">◀ Voltar</button>
+        <button class="btn btn-vinho" id="bp-auto" type="button">▶ Automático</button>
+        <button class="btn btn-ouro" id="bp-prox" type="button">Próximo ▶</button>
+      </div>
+      <div class="bp-pontos" id="bp-pontos">${bAtual.passos.map((p, i) => `<button type="button" data-i="${i}" style="--c:${COR[p.e]}" title="${esc(p.q)}"></button>`).join("")}</div>
+      <ol class="bp-lista" id="bp-lista">${bAtual.passos.map((p, i) => `<li data-i="${i}" style="--c:${COR[p.e]}"><span class="bp-li-ic">${p.ic || "•"}</span><b>${esc(p.q)}</b> ${esc(p.t)}</li>`).join("")}</ol>
+      ${bAtual.dicas && bAtual.dicas.length ? `<ul class="dicas">${bAtual.dicas.map((d) => `<li>💡 ${esc(d)}</li>`).join("")}</ul>` : ""}`;
+    el.querySelector(".bp-x").onclick = () => { el.hidden = true; pararAuto(); history.replaceState(null, "", "#builds"); };
+    $("#bp-ant").onclick = () => { pararAuto(); irPara(passo - 1); };
+    $("#bp-prox").onclick = () => { pararAuto(); irPara(passo + 1); };
+    $("#bp-auto").onclick = () => (auto ? pararAuto() : iniciarAuto());
+    $("#bp-pontos").onclick = (e) => { const d = e.target.closest("[data-i]"); if (d) { pararAuto(); irPara(+d.dataset.i); } };
+    $("#bp-lista").onclick = (e) => { const d = e.target.closest("[data-i]"); if (d) { pararAuto(); irPara(+d.dataset.i); } };
+    history.replaceState(null, "", `#build-${id}`);
+    irPara(0);
+    el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function irPara(i) {
+    const b = bAtual; if (!b) return;
+    passo = Math.max(0, Math.min(b.passos.length - 1, i));
+    const p = b.passos[passo], { r, v } = estado(b, passo), antes = passo > 0 ? estado(b, passo - 1).r : {};
+    const era = $("#bp-era");
+    era.textContent = NOME_ERA[p.e]; era.style.background = COR[p.e];
+    $("#bp-cartao").innerHTML = `<div class="bp-anim" style="--c:${COR[p.e]}">
+        <span class="bp-num">${passo + 1}/${b.passos.length}</span>
+        <span class="bp-grande">${p.ic || "•"}</span>
+        <span class="bp-q">${esc(p.q)}</span>
+        <span class="bp-t">${esc(p.t)}</span></div>`;
+    conta($("#bp-pop"), v ? v + 1 : 1);
+    $("#bp-recs").innerHTML = RECS.filter(([k]) => k !== "obra" || r.obra > 0 || antes.obra > 0).map(([k, ic, nome]) => {
+      const n = r[k] || 0, dif = n - (antes[k] || 0);
+      const bonecos = Array.from({ length: Math.min(n, 24) }, (_, j) => `<i class="${j >= n - Math.max(dif, 0) ? "novo" : ""}" style="animation-delay:${(j - (n - Math.max(dif, 0))) * 70}ms">🧑‍🌾</i>`).join("");
+      return `<div class="bp-rec ${dif > 0 ? "sobe" : dif < 0 ? "desce" : ""}"><span class="bp-rec-ic">${ic}</span><span class="bp-rec-n">${n}${dif ? `<sup>${dif > 0 ? "+" : ""}${dif}</sup>` : ""}</span><span class="bp-rec-nome">${nome}</span><span class="bp-bonecos">${bonecos}${n > 24 ? `<em>+${n - 24}</em>` : ""}</span></div>`;
+    }).join("");
+    $$("#bp-pontos button").forEach((d, j) => d.classList.toggle("feito", j <= passo));
+    $$("#bp-lista li").forEach((li, j) => { li.classList.toggle("atual", j === passo); li.classList.toggle("feito", j < passo); });
+    $("#bp-ant").disabled = passo === 0;
+    $("#bp-prox").textContent = passo === b.passos.length - 1 ? "Fim ✔" : "Próximo ▶";
+  }
+  function iniciarAuto() {
+    if (passo >= bAtual.passos.length - 1) irPara(0);
+    $("#bp-auto").textContent = "⏸ Pausar";
+    auto = setInterval(() => { if (passo >= bAtual.passos.length - 1) return pararAuto(); irPara(passo + 1); }, 3500);
+  }
+  function pararAuto() { if (auto) clearInterval(auto); auto = null; const a = $("#bp-auto"); if (a) a.textContent = "▶ Automático"; }
+  $("#lista-builds").addEventListener("click", (e) => { const c = e.target.closest(".carta"); if (c) abrirBuild(c.dataset.build); });
+  document.addEventListener("keydown", (e) => {
+    if (!bAtual || $("#build-player").hidden || /INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
+    if (e.key === "ArrowRight") { pararAuto(); irPara(passo + 1); }
+    if (e.key === "ArrowLeft") { pararAuto(); irPara(passo - 1); }
+  });
+  if (location.hash.startsWith("#build-")) abrirBuild(location.hash.slice(7));
 
   // ======================================================================
   // PATCH
@@ -416,6 +567,38 @@
       lista.innerHTML = '<li>Não consegui ler as notas agora. <a href="https://www.ageofempires.com/news/" target="_blank" rel="noopener">Abrir as notícias oficiais</a>.</li>';
     }
   }
+
+  // ======================================================================
+  // OVERLAY: acha o perfil e monta o link pro OBS
+  // ======================================================================
+  async function procurarOverlay() {
+    const q = $("#ov-busca").value.trim(); const box = $("#ov-res");
+    if (q.length < 2) { box.innerHTML = '<p class="nota">Digita pelo menos 2 letras do nick.</p>'; return; }
+    box.innerHTML = '<p class="nota">Procurando…</p>';
+    try {
+      const d = await pegar(`${API}/leaderboards/rm_1v1?search=${encodeURIComponent(q)}`);
+      const l = d.players.slice(0, 8);
+      box.innerHTML = l.length ? l.map((p) => `<button class="ov-op" type="button" data-id="${p.profileId}">${avatar(p.profileId, p.name)}${bandeira(p.country)} <b>${esc(p.name)}</b> <span>${p.rating} · #${nf(p.rank)} no mundo</span></button>`).join("")
+        : '<p class="nota">Não achei ninguém com esse nick no ranking 1v1. Confere a grafia (o nick do jogo, não o da Steam).</p>';
+      carregarAvatares();
+    } catch { box.innerHTML = '<p class="erro">Não consegui procurar agora. Tenta de novo daqui a pouco.</p>'; }
+  }
+  $("#ov-ir").addEventListener("click", procurarOverlay);
+  $("#ov-busca").addEventListener("keydown", (e) => { if (e.key === "Enter") procurarOverlay(); });
+  const escalar = () => { const f = $("#ov-frame"), w = f.parentElement.clientWidth; if (w) f.style.transform = `scale(${w / 1920})`; };
+  window.addEventListener("resize", escalar);
+  $("#ov-res").addEventListener("click", (e) => {
+    const b = e.target.closest(".ov-op"); if (!b) return;
+    $$(".ov-op").forEach((x) => x.classList.toggle("ativo", x === b));
+    const url = new URL(`overlay/?id=${b.dataset.id}`, location.href).href;
+    $("#ov-url").value = url; $("#ov-frame").src = url + "&demo=1&cartao=sempre"; $("#ov-link").hidden = false;
+    requestAnimationFrame(escalar);
+  });
+  $("#ov-copiar").addEventListener("click", async () => {
+    const i = $("#ov-url"); i.select();
+    try { await navigator.clipboard.writeText(i.value); } catch { document.execCommand("copy"); }
+    $("#ov-copiar").textContent = "Copiado ✔"; setTimeout(() => ($("#ov-copiar").textContent = "Copiar"), 2000);
+  });
 
   // ======================================================================
   // COACH (janela) e WhatsApp

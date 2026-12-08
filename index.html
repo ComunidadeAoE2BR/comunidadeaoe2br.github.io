@@ -22,6 +22,7 @@
     <a href="#clas">Clãs</a>
     <a href="#builds">Builds</a>
     <a href="#patch">Patch</a>
+    <a href="#overlay">Overlay</a>
     <a href="#app">App</a>
   </nav>
 </header>
@@ -59,7 +60,7 @@
   <p class="eu-rank" id="eu-rank"></p>
   <div class="podio" id="podio"></div>
   <div class="abas" role="tablist">
-    <button class="aba ativa" data-rank="br">🇧🇷 Brasil</button>
+    <button class="aba ativa" data-rank="br"><img class="flag" src="https://flagcdn.com/w40/br.png" alt=""> Brasil</button>
     <button class="aba" data-rank="mundo">🌍 Mundial</button>
     <span class="periodos">
       <button class="per ativo" data-per="24">24 h</button>
@@ -107,12 +108,14 @@
 </section>
 
 <section id="builds" class="bloco">
-  <h2><span class="orn">⚜</span> Builds passo a passo</h2>
-  <p class="nota">Clica na build pra abrir o PDF: aldeão por aldeão, numa página só. Dá pra imprimir ou deixar aberto no celular do lado do PC.</p>
+  <h2><span class="orn">⚜</span> Builds passo a passo <span class="gratis">grátis</span></h2>
+  <p class="nota">Aldeão por aldeão, com a população e quantos aldeões estão em cada recurso. Aperta “Próximo” (ou as setas do teclado) ou deixa no automático. Cada build tem PDF pra deixar aberto do lado do jogo.</p>
+  <div class="periodos cats" id="cats-build"></div>
   <div id="lista-builds" class="cartas-build"></div>
+  <article id="build-player" class="build-player" hidden></article>
   <div class="cta-faixa">
-    <p><strong>Tem mais build no Discord:</strong> Drush, Boom de 3 TCs, Skirmishers, mapa de água e builds com bônus de civ.</p>
-    <a class="btn btn-vinho js-discord" target="_blank" rel="noopener">💬 Ver no Discord</a>
+    <p><strong>Dúvida numa build?</strong> Pergunta no Discord da comunidade, manda o replay e a galera ajuda.</p>
+    <a class="btn btn-vinho js-discord" target="_blank" rel="noopener">💬 Entrar no Discord</a>
   </div>
 </section>
 
@@ -120,6 +123,27 @@
   <h2><span class="orn">⚜</span> Notas de atualização</h2>
   <p class="nota">Direto do site oficial (em inglês).</p>
   <ul id="lista-patch" class="patch"></ul>
+</section>
+
+<section id="overlay" class="bloco">
+  <h2><span class="orn">⚜</span> Overlay pra sua live <span class="gratis">grátis</span></h2>
+  <p class="nota">Mostra você × o adversário na tela da live (nome, bandeira, civ, rating e o histórico entre vocês), atualizando sozinho a cada partida. Procura o seu nick do AoE2, escolhe o perfil e cola o link no OBS.</p>
+  <div class="barra">
+    <input id="ov-busca" type="search" placeholder="Seu nick no AoE2 (ex.: Marcio_RTS)">
+    <button class="btn btn-vinho" id="ov-ir" type="button">Procurar</button>
+  </div>
+  <div id="ov-res" class="ov-res"></div>
+  <div id="ov-link" class="ov-link" hidden>
+    <label>Seu link do overlay</label>
+    <div class="ov-copia"><input id="ov-url" readonly><button class="btn btn-ouro" id="ov-copiar" type="button">Copiar</button></div>
+    <ol class="ov-passos">
+      <li>No OBS: <b>Fontes</b> → <b>+</b> → <b>Navegador</b> (Browser Source).</li>
+      <li>Cola o link em <b>URL</b>. Largura <b>1920</b>, altura <b>1080</b>.</li>
+      <li>Deixa a fonte por cima do jogo. Quando você entra numa ranked, ele aparece sozinho.</li>
+    </ol>
+    <p class="nota">Prévia com a sua última partida (no OBS ele só aparece quando você está jogando):</p>
+    <div class="ov-previa"><iframe id="ov-frame" title="Prévia do overlay"></iframe></div>
+  </div>
 </section>
 
 <section id="app" class="bloco app">

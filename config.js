@@ -16,6 +16,8 @@ window.SITE = {
   // Clã ativo: pelo menos este número de brasileiros que jogaram ranked 1v1 nos últimos N dias.
   claMinAtivos: 3,
   claDiasAtivo: 14,
+  // Brasão de verdade de um clã: põe a imagem em img/clas/ e liga aqui. Ex.: "GAX": "img/clas/gax.png"
+  brasoes: {},
 
   // Streamers BR de AoE2 (lista do #cena-br do Discord). [nome, canal da Twitch]
   // Fora a pedido do Marcio (07/12/2026): anikilatv (usa programa de terceiros). Não colocar de volta.
