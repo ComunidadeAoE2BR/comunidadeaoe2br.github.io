@@ -249,18 +249,25 @@
       $("#hoje-nota").textContent = `Top 200 do Brasil, comparado com a coleta de ${new Date(f.t).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}.`;
       top.filter((x) => Math.abs(x.v.pos) >= 5).sort((a, b) => Math.abs(b.v.pos) - Math.abs(a.v.pos)).slice(0, 12).forEach((x) => {
         itens.push(x.v.pos > 0
-          ? `<span class="sobe-txt">▲ ${esc(x.p.name)} subiu ${x.v.pos} posições, agora #${x.p.rankCountry}</span>`
-          : `<span class="cai-txt">▼ ${esc(x.p.name)} caiu ${-x.v.pos} posições, agora #${x.p.rankCountry}</span>`);
+          ? chipGiro("u", `▲ ${x.v.pos}`, x.p, `subiu ${x.v.pos} posições`)
+          : chipGiro("d", `▼ ${-x.v.pos}`, x.p, `caiu ${-x.v.pos} posições`));
       });
     } else {
       cards.innerHTML = '<div class="vazio">O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.</div>';
       $("#hoje-nota").textContent = "O site tira uma foto do ranking a cada 3 horas pra comparar.";
     }
     br.slice(0, 300).filter((p) => p.streak >= 5).sort((a, b) => b.streak - a.streak).slice(0, 8)
-      .forEach((p) => itens.push(`<span>🔥 ${esc(p.name)} (#${p.rankCountry}) está com ${p.streak} vitórias seguidas</span>`));
+      .forEach((p) => itens.push(chipGiro("s", `🔥 ${p.streak}`, p, `${p.streak} vitórias seguidas`)));
     const l = br[0];
-    if (l) itens.unshift(`<span>👑 ${esc(l.name)} lidera o Brasil com ${l.rating}</span>`);
-    $("#ticker").innerHTML = itens.join("") || "<span>Ranking BR ao vivo</span>";
+    if (l) itens.unshift(chipGiro("f", `👑 ${l.rating}`, l, `lidera o Brasil com ${l.rating}`));
+    const fita = itens.join("") || '<span class="gchip">Ranking BR ao vivo</span>';
+    // duas cópias: a rolagem automática volta pro começo sem pulo (reel.js)
+    $("#ticker").innerHTML = fita + `<span class="giro-copia" aria-hidden="true">${fita}</span>`;
+  }
+
+  // cartão do giro do ranking (opção B escolhida pelo dono em 08/12)
+  function chipGiro(tipo, selo, p, titulo) {
+    return `<span class="gchip" title="${esc(p.name)} ${titulo}"><b class="gbd ${tipo}">${selo}</b>${esc(p.name)}<i>#${p.rankCountry}</i></span>`;
   }
 
   async function atualizarRanking() {

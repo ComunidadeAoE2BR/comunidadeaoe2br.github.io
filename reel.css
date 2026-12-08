@@ -117,3 +117,27 @@ main { max-width: none; padding: 0; }
 .marca-gigante:has(.hero-logo-aoe2) { font-size: clamp(70px, 13vw, 215px); }
 .hero-logo-aoe2 { animation: none; transform: none !important; width: clamp(240px, 34vw, 560px); margin: 0 -.6vw; filter: drop-shadow(0 20px 26px rgba(0,0,0,.6)); }
 @media (max-width: 720px) { .hero-logo-aoe2 { width: 38vw; margin: 0 -1vw; } }
+
+/* ---------- giro do ranking: fita de cartões com rolagem (opção B, 08/12) ---------- */
+.giro { background: var(--faixa-vinho2); color: var(--ouro-claro); padding: 10px 0; gap: 6px; }
+.giro .ticker-rot { display: flex; align-items: center; gap: 7px; border-radius: 0 999px 999px 0; background: var(--ouro); color: var(--faixa-vinho2); padding: 8px 16px 8px 18px; }
+.giro .ticker-rot .ponto { width: 8px; height: 8px; border-radius: 50%; background: #b3263c; box-shadow: 0 0 0 0 rgba(179,38,60,.7); animation: pulsa 1.6s infinite; }
+@keyframes pulsa { 70% { box-shadow: 0 0 0 7px rgba(179,38,60,0); } 100% { box-shadow: 0 0 0 0 rgba(179,38,60,0); } }
+.giro .ticker-trilho { overflow-x: auto; scrollbar-width: none; cursor: grab; -webkit-mask: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); mask: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); }
+.giro .ticker-trilho::-webkit-scrollbar { display: none; }
+.giro .ticker-trilho.arrastando { cursor: grabbing; user-select: none; }
+.giro .ticker-fita { animation: none; padding: 0; display: inline-flex; }
+.giro-copia { display: inline-flex; }
+.gchip { display: inline-flex; align-items: center; gap: 8px; margin-right: 10px; padding: 5px 13px 5px 5px; border-radius: 999px; white-space: nowrap;
+  background: var(--faixa-vinho); border: 1px solid var(--ouro-escuro); font-size: 14px; transition: border-color .2s, transform .2s; }
+.gchip:hover { border-color: var(--ouro); transform: translateY(-1px); }
+.gchip i { font-style: normal; color: #cbb990; font-size: 13px; }
+.gbd { border-radius: 999px; padding: 2px 9px; font-size: 13px; }
+.gbd.u { background: #2e8b3a; color: #fff; } .gbd.d { background: #b3263c; color: #fff; }
+.gbd.f { background: var(--ouro); color: var(--faixa-vinho2); } .gbd.s { background: #e07a3f; color: #fff; }
+.giro-seta { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--ouro-escuro); background: var(--faixa-vinho); color: var(--ouro-claro);
+  font: 800 22px/1 Georgia, serif; cursor: pointer; padding: 0 0 3px; transition: background .2s; }
+.giro-seta:hover { background: var(--ouro); color: var(--faixa-vinho2); }
+.giro-seta:last-child { margin-right: 8px; }
+@media (max-width: 720px) { .giro-seta { display: none; } .giro .ticker-rot { padding: 7px 12px; font-size: 11px; } }
+.giro .ticker-fita span { margin-right: 0; } .giro .ticker-fita .gchip { margin-right: 10px; }
