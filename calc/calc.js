@@ -47,26 +47,41 @@
     return { f: comida, w: taxa(NIVEIS.wood[S.niv[1]][0], "wood"), g: taxa(NIVEIS.gold[S.niv[2]][0], "gold"), s: taxa(NIVEIS.stone[S.niv[3]][0], "stone") };
   }
 
+  const cab = (n, txt) => `<div class="painel-cab"><span class="num">${n}</span><h3>${txt}</h3></div>`;
   raiz.innerHTML = `
-    <div class="calc-ctl">
-      <div class="calc-civ">
-        <button type="button" id="calc-civ-bt" class="calc-civ-bt" aria-haspopup="listbox" aria-expanded="false" aria-label="${esc(t("Civilização"))}"></button>
-        <div id="calc-civ-lista" class="calc-civ-lista" role="listbox" hidden>${civs.map((c) => `<button type="button" role="option" data-civ="${c}">${escudo(c)}<span>${c}</span></button>`).join("")}</div>
-      </div>
-      <div class="periodos" id="calc-eras">${ERAS.map(([e, n]) => `<button class="per" data-era="${e}">${n}</button>`).join("")}</div>
+    <div class="calc-esq">
+      <section class="painel">${cab(1, t("Civilização e era"))}
+        <div class="calc-ctl">
+          <div class="calc-civ">
+            <button type="button" id="calc-civ-bt" class="calc-civ-bt" aria-haspopup="listbox" aria-expanded="false" aria-label="${esc(t("Civilização"))}"></button>
+            <div id="calc-civ-lista" class="calc-civ-lista" role="listbox" hidden>${civs.map((c) => `<button type="button" role="option" data-civ="${c}">${escudo(c)}<span>${c}</span></button>`).join("")}</div>
+          </div>
+          <div class="periodos" id="calc-eras">${ERAS.map(([e, n]) => `<button class="per" data-era="${e}">${n}</button>`).join("")}</div>
+        </div>
+      </section>
+      <section class="painel">${cab(2, t("Melhorias de coleta"))}
+        <div class="calc-niveis">
+          <label><span>${ri("food")} ${t("Comida de")}</span><select id="calc-fonte">${FONTES.map(([k, n]) => `<option value="${k}">${n}</option>`).join("")}</select></label>
+          <label id="calc-farm-l"><span>${ri("food")} ${t("Fazenda")}</span><select data-i="0">${NIVEIS.farm.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
+          <label><span>${ri("wood")} ${t("Madeira")}</span><select data-i="1">${NIVEIS.wood.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
+          <label><span>${ri("gold")} ${t("Ouro")}</span><select data-i="2">${NIVEIS.gold.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
+          <label><span>${ri("stone")} ${t("Pedra")}</span><select data-i="3">${NIVEIS.stone.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
+        </div>
+      </section>
+      <section class="painel">${cab(3, t("Toque numa unidade pra adicionar"))}
+        <div class="calc-add"><div id="calc-unid" class="calc-unid-grade"></div></div>
+      </section>
     </div>
-    <div class="calc-niveis">
-      <label><span>${ri("food")} ${t("Comida de")}</span><select id="calc-fonte">${FONTES.map(([k, n]) => `<option value="${k}">${n}</option>`).join("")}</select></label>
-      <label id="calc-farm-l"><span>${ri("food")} ${t("Fazenda")}</span><select data-i="0">${NIVEIS.farm.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
-      <label><span>${ri("wood")} ${t("Madeira")}</span><select data-i="1">${NIVEIS.wood.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
-      <label><span>${ri("gold")} ${t("Ouro")}</span><select data-i="2">${NIVEIS.gold.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
-      <label><span>${ri("stone")} ${t("Pedra")}</span><select data-i="3">${NIVEIS.stone.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
-    </div>
-    <details class="calc-add" open><summary>${t("Toque numa unidade pra adicionar")}</summary><div id="calc-unid" class="calc-unid-grade"></div></details>
-    <div id="calc-lista" class="calc-lista"></div>
-    <div id="calc-res" class="calc-res"></div>
-    <p class="nota calc-aviso">${t("Custo e tempo de treino padrão, sem desconto de civ ou tecnologia (Conscription, Britons, Huns...). O bônus da civ entra só na coleta.")}
-      ${t("Taxas de coleta:")} <a href="https://aoe2-de-tools.herokuapp.com/villagers-required/" target="_blank" rel="noopener">AoE2 DE Tools (Survivalist)</a>. ${t("Custos e tempos: dados do jogo.")}</p>`;
+    <aside class="calc-dir">
+      <section class="painel">${cab("✓", t("Resultado"))}
+        <div id="calc-res" class="calc-res"></div>
+      </section>
+      <section class="painel">${cab("⚑", t("Sua produção"))}
+        <div id="calc-lista" class="calc-lista"></div>
+      </section>
+      <p class="nota calc-aviso">${t("Custo e tempo de treino padrão, sem desconto de civ ou tecnologia (Conscription, Britons, Huns...). O bônus da civ entra só na coleta.")}
+        ${t("Taxas de coleta:")} <a href="https://aoe2-de-tools.herokuapp.com/villagers-required/" target="_blank" rel="noopener">AoE2 DE Tools (Survivalist)</a>. ${t("Custos e tempos: dados do jogo.")}</p>
+    </aside>`;
 
   const $ = (s) => raiz.querySelector(s);
 

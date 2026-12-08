@@ -521,3 +521,65 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
 .cu-nome small { display: flex; align-items: center; gap: 5px; }
 .calc-unid .cu-custo { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin-top: 8px; }
 .cu-parte span { display: inline-flex; align-items: center; gap: 4px; }
+
+/* =====================================================================
+   Molduras (acabamento): borda dupla + cantoneiras douradas, estilo janela do jogo
+   ===================================================================== */
+:root, [data-tema="escuro"] { --canto: rgba(212,176,106,.6); --fio: rgba(212,176,106,.13); }
+[data-tema="claro"] { --canto: rgba(158,42,68,.5); --fio: rgba(158,42,68,.1); }
+.card-hoje, .degrau, .partida, .live, .cla, .carta, .cta-faixa, .build-player, .app-dicas div, .preco,
+.calc-unid, .calc-r, .calc-chamada, .painel {
+  border-color: var(--linha2);
+  box-shadow: inset 0 0 0 4px var(--sup), inset 0 0 0 5px var(--fio);
+  background-image:
+    linear-gradient(var(--canto), var(--canto)), linear-gradient(var(--canto), var(--canto)),
+    linear-gradient(var(--canto), var(--canto)), linear-gradient(var(--canto), var(--canto)),
+    linear-gradient(var(--canto), var(--canto)), linear-gradient(var(--canto), var(--canto)),
+    linear-gradient(var(--canto), var(--canto)), linear-gradient(var(--canto), var(--canto));
+  background-repeat: no-repeat;
+  background-size: 14px 2px, 2px 14px, 14px 2px, 2px 14px, 14px 2px, 2px 14px, 14px 2px, 2px 14px;
+  background-position: left 7px top 7px, left 7px top 7px, right 7px top 7px, right 7px top 7px,
+    left 7px bottom 7px, left 7px bottom 7px, right 7px bottom 7px, right 7px bottom 7px;
+}
+.degrau.p1 { box-shadow: inset 0 0 0 4px var(--sup), inset 0 0 0 5px var(--canto); }
+.cla.ativo { box-shadow: inset 0 0 0 1px var(--ac), inset 0 0 0 5px var(--fio); }
+.tabela-wrap, .patch { border-color: var(--linha2); border-top: 2px solid var(--canto); }
+/* títulos de seção com filete */
+.bloco h2::after { content: ""; flex: 1 1 60px; height: 1px; margin-left: 6px; background: linear-gradient(90deg, var(--canto), transparent 85%); }
+.bloco h2 .orn { color: var(--ac); }
+
+/* ---------- página de aldeões: capa + painéis numerados ---------- */
+.calc-capa { position: relative; overflow: hidden; margin-top: 28px; padding: clamp(26px, 4vw, 44px); border-radius: 20px; color: #f4f1ea;
+  background: linear-gradient(90deg, rgba(8,9,12,.94) 0%, rgba(8,9,12,.8) 55%, rgba(8,9,12,.45) 100%), url("img/jogo/capa.webp") center 35% / cover no-repeat;
+  box-shadow: inset 0 0 0 1px rgba(212,176,106,.35), inset 0 0 0 6px rgba(8,9,12,.4), inset 0 0 0 7px rgba(212,176,106,.18); }
+.calc-capa .olho { color: #e2c27e !important; }
+.calc-capa h1 { color: #fff; max-width: 720px; }
+.calc-capa .nota { color: rgba(244,241,234,.78); max-width: 640px; margin: 0; }
+.calc-capa .capa-ic { display: flex; gap: 10px; margin-top: 18px; }
+.calc-capa .capa-ic img { width: 40px; height: 40px; filter: drop-shadow(0 4px 10px rgba(0,0,0,.5)); }
+.pagina-calc { padding-top: 0; border-bottom: 0; }
+.calc { grid-template-columns: minmax(0, 1fr) 380px; align-items: start; gap: 18px; margin-top: 22px; }
+.calc-esq, .calc-dir { display: grid; gap: 16px; min-width: 0; }
+.calc-dir { position: sticky; top: 76px; }
+.painel { position: relative; padding: 18px 20px 20px; border-radius: 16px; background-color: var(--sup); border: 1px solid var(--linha2); }
+.painel-cab { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; }
+.painel-cab h3 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: -.01em; }
+.painel-cab .num { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; font-size: 13px; font-weight: 750;
+  background: var(--ac); color: var(--ac-tx); box-shadow: 0 0 0 3px var(--ac-suave); }
+.painel-cab::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--linha2), transparent); }
+.painel .calc-ctl { justify-content: space-between; }
+.calc-add { border: 0; background: none; padding: 0; }
+.calc-add summary { display: none; }
+.calc-dir .calc-res { grid-template-columns: 1fr 1fr; }
+.calc-dir .calc-r { padding: 14px 16px; background-color: var(--campo); box-shadow: inset 0 0 0 4px var(--campo), inset 0 0 0 5px var(--fio); }
+.calc-dir .calc-r b { font-size: 36px; }
+.calc-dir .calc-lista { grid-template-columns: 1fr; max-height: 46vh; overflow: auto; padding-right: 2px; }
+.calc-dir .calc-unid { background-color: var(--campo); box-shadow: inset 0 0 0 4px var(--campo), inset 0 0 0 5px var(--fio); }
+.calc-dir .calc-aviso { margin: 0; }
+.calc-tot { text-align: center; border: 1px solid var(--canto); }
+.calc-tot b { font-size: 20px; }
+@media (max-width: 960px) {
+  .calc { grid-template-columns: 1fr; }
+  .calc-dir { position: static; }
+  .calc-dir .calc-lista { max-height: none; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+}

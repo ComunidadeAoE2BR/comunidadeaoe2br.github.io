@@ -591,5 +591,9 @@ window.I18N = {
 "Taxas de coleta: AoE2 DE Tools (Survivalist) · custos e tempos: dados do jogo.": "采集速率：AoE2 DE Tools (Survivalist) · 造价和时间：游戏数据。",
 "__titulo_aldeoes": "村民计算器 · AoE2 BR",
 "__descricao_aldeoes": "持续生产时每种资源需要多少村民：在 Age of Empires II 中选择文明、时代、升级和单位。",
-"Toque numa unidade pra adicionar": "点击单位即可添加"
+"Toque numa unidade pra adicionar": "点击单位即可添加",
+"Civilização e era": "文明与时代",
+"Melhorias de coleta": "采集升级",
+"Resultado": "结果",
+"Sua produção": "你的生产"
 };

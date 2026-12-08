@@ -582,5 +582,9 @@ window.I18N = {
 "Taxas de coleta: AoE2 DE Tools (Survivalist) · custos e tempos: dados do jogo.": "Sammelraten: AoE2 DE Tools (Survivalist) · Kosten und Zeiten: Spieldaten.",
 "__titulo_aldeoes": "Dorfbewohner-Rechner · AoE2 BR",
 "__descricao_aldeoes": "Wie viele Dorfbewohner pro Ressource für Dauerproduktion: Wähle Zivilisation, Zeitalter, Upgrades und Einheiten in Age of Empires II.",
-"Toque numa unidade pra adicionar": "Tippe auf eine Einheit, um sie hinzuzufügen"
+"Toque numa unidade pra adicionar": "Tippe auf eine Einheit, um sie hinzuzufügen",
+"Civilização e era": "Zivilisation und Zeitalter",
+"Melhorias de coleta": "Sammel-Upgrades",
+"Resultado": "Ergebnis",
+"Sua produção": "Deine Produktion"
 };
