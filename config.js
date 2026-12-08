@@ -43,6 +43,12 @@ window.SITE = {
     TMZ: "img/clas/tmz.png",          // sem servidor/logo achado: brasão com as letras, feito pro site
   },
 
+  // Clãs fixos: aparecem sempre na lista, mesmo sem 3 ativos no ranked 1v1 (jogam mais em time/lobby).
+  // membros: [id da aoe2companion, nick]. Pedido do Marcio em 08/12/2026.
+  clasFixos: {
+    CSAJU: { cidade: "Aracaju", membros: [[11864852, "aragas'"], [2276762, "Floki"], [2283579, "dUdUPitBuLL"]] },
+  },
+
   // Streamers BR de AoE2 (lista do #cena-br do Discord). [nome, canal da Twitch]
   // Fora a pedido do Marcio (07/12/2026): anikilatv (usa programa de terceiros). Não colocar de volta.
   streamers: [

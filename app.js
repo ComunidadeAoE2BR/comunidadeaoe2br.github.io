@@ -451,16 +451,30 @@
         return { nome, membros: m, todos: g.todos, melhor: m[0], media: Math.round(m.reduce((s, x) => s + x.rating, 0) / m.length) };
       })
       .sort((a, b) => b.membros.length - a.membros.length || b.media - a.media);
+    // clãs fixos (config): entram no fim se não passaram na regra dos ativos
+    for (const [nome, f] of Object.entries(S.clasFixos || {})) {
+      const c = clas.find((x) => x.nome === nome);
+      if (c) { c.cidade = f.cidade; continue; }
+      clas.push({ nome, fixo: true, cidade: f.cidade, lista: f.membros || [], membros: [], todos: (grupos.get(nome) || {}).todos || 0 });
+    }
     const max = clas[0] ? clas[0].membros.length : 1;
-    $("#clas-nota").textContent = `${clas.length} clãs com ${S.claMinAtivos} ou mais brasileiros que jogaram ranked 1v1 nos últimos ${S.claDiasAtivo} dias, do maior pro menor. Clica num clã pra ver os membros.`;
-    $("#lista-clas").innerHTML = clas.slice(0, mostrarClas).map((c, i) => `
+    const nAtivos = clas.filter((c) => !c.fixo).length;
+    $("#clas-nota").textContent = `${nAtivos} clãs com ${S.claMinAtivos} ou mais brasileiros que jogaram ranked 1v1 nos últimos ${S.claDiasAtivo} dias, do maior pro menor${clas.length > nAtivos ? ", e os clãs da comunidade no fim" : ""}. Clica num clã pra ver os membros.`;
+    $("#lista-clas").innerHTML = [...clas.filter((c) => !c.fixo).slice(0, mostrarClas), ...clas.filter((c) => c.fixo)].map((c, i) => c.fixo ? `
+      <button class="cla" data-cla="${esc(c.nome)}" style="animation-delay:${Math.min(i, 20) * 30}ms">
+        <span class="crista">${brasao(c.nome, 46)}<span class="pos-cla">${i + 1}</span></span>
+        <span class="nome">${esc(c.nome)}</span>
+        <span class="info">${c.cidade ? "📍 " + esc(c.cidade) + " · " : ""}clã da comunidade</span>
+        <span class="info">${c.lista.length} membros · joga mais em time</span>
+        <span class="barra-cla"><i style="width:0%"></i></span>
+      </button>` : `
       <button class="cla ${c.nome === S.meuClan ? "meu" : ""} ${c.nome === claAberto ? "ativo" : ""}" data-cla="${esc(c.nome)}" style="animation-delay:${Math.min(i, 20) * 30}ms">
         <span class="crista">${brasao(c.nome, 46)}<span class="pos-cla">${i + 1}</span></span>
         <span class="nome">${esc(c.nome)}${c.nome === S.meuClan ? " ⚔️" : ""}</span>
-        <span class="info">${c.membros.length} ativos · média ${c.media}</span>
+        <span class="info">${c.cidade ? "📍 " + esc(c.cidade) + " · " : ""}${c.membros.length} ativos · média ${c.media}</span>
         <span class="info">⭐ ${esc(c.melhor.name)} (${c.melhor.rating})</span>
         <span class="barra-cla"><i style="width:${Math.round((c.membros.length / max) * 100)}%"></i></span>
-      </button>`).join("") + (clas.length > mostrarClas ? `<button class="btn btn-linha" id="mais-clas" type="button">Ver os ${clas.length} clãs</button>` : "");
+      </button>`).join("") + (nAtivos > mostrarClas ? `<button class="btn btn-linha" id="mais-clas" type="button">Ver os ${nAtivos} clãs</button>` : "");
     const mais = $("#mais-clas");
     if (mais) mais.onclick = () => { mostrarClas = 999; desenharClas(); };
     if (claAberto) abrirCla(claAberto, true);
@@ -471,6 +485,14 @@
     const box = $("#detalhe-cla");
     $$(".cla").forEach((b) => b.classList.toggle("ativo", b.dataset.cla === nome));
     box.hidden = false;
+    if (c && c.fixo) {
+      box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)}${c.cidade ? " · " + esc(c.cidade) : ""} · clã da comunidade</span></h3>
+        <p>Joga mais em time e no lobby, por isso não entra na contagem do ranked 1v1. Membros:</p>
+        <ul class="membros-fixos">${c.lista.map(([id, n]) => `<li>${avatar(id, n)}<a href="${perfil(id)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("")}</ul>`;
+      carregarAvatares();
+      if (!silencioso) box.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      return;
+    }
     if (!c) { box.innerHTML = `<p>O clã <b>${esc(nome)}</b> não tem ${S.claMinAtivos} brasileiros ativos nos últimos ${S.claDiasAtivo} dias.</p>`; return; }
     box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)} · ${c.membros.length} ativos de ${c.todos} no ranking · média ${c.media}</span></h3>
       <div class="tabela-wrap"><table class="tabela"><thead><tr><th>BR</th><th>Jogador</th><th>Rating</th><th class="hide-sm">Pico</th><th class="hide-sm">V / D</th><th class="hide-sm">Última</th></tr></thead><tbody>

@@ -457,3 +457,7 @@ footer { position: relative; }
 .stat:hover { transform: translateY(-3px); border-color: var(--ouro); }
 .btn:focus-visible { outline: 3px solid var(--ouro-claro); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* clãs fixos (08/12/2026) */
+.membros-fixos { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 18px; padding: 0; margin: 10px 0 0; }
+.membros-fixos li { display: flex; align-items: center; gap: 8px; }
