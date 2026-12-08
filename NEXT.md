@@ -8,3 +8,10 @@
 - Falta: post de lançamento no Discord (texto pronto, só com ok dele).
 - AnikilaTV nunca volta pra lista de streamers.
 - 08/12: visual "estilo Reel" no ar (reel.css + reel.js por cima do style.css; objetos SVG próprios em img/obj/). Apagar os 2 arquivos e o link no index volta o visual antigo. Cache do app: aoe2br-v2.
+
+## Visual pro + idiomas (08/12/2026, branch visual-pro, ainda não publicado)
+- Visual: pro.css (substitui style.css + reel.css, que ficam no repo). Tema escuro/claro em <html data-tema>, botão ☾/☀.
+- Idiomas: i18n.js + lang/<código>.js (pt, en, es, de, fr, tr, zh, zh-tw). A frase em pt é a chave; o que faltar aparece em pt.
+  Mudou texto? `python lang/extrair.py` (gera lang/textos.json), traduzir as chaves novas em lang/<código>.json
+  (regras em lang/INSTRUCOES-TRADUCAO.md) e `python lang/montar.py` (confere e gera os .js).
+- Builds sem conta de aldeões (dicas por etapa) mostram trilha das eras + barra de progresso.
