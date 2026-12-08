@@ -39,6 +39,7 @@ window.SITE = {
     SSx: "img/clas/ssx.png",          // servidor "SS - Só Soco"
     PNLIN: "img/clas/pnlin.png",      // clã do Paganini: logo do Paganini's Coaching
     LCDR: "img/clas/lcdr.png",        // clã do Pitu (pedido do dono): logo do PituhAoe
+    GGBrT: "img/clas/ggbrt.png",      // GG Brothers AOE 2: usa a arte oficial do jogo (dono confirmou)
     TMZ: "img/clas/tmz.png",          // sem servidor/logo achado: brasão com as letras, feito pro site
   },
 
