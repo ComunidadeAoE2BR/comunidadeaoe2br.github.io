@@ -432,3 +432,16 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
   .tabela td, .tabela th { padding: 9px 8px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .revela { opacity: 1; transform: none; } html { scroll-behavior: auto; } }
+
+/* seletor de idioma (bandeira + nome) */
+.idioma { position: relative; }
+.idioma-bt { display: flex; align-items: center; gap: 7px; cursor: pointer; font: 600 12.5px Inter, system-ui, sans-serif; color: var(--tx); padding: 5px 10px 5px 7px;
+  border-radius: 999px; border: 1px solid var(--linha); background: var(--sup2); }
+.idioma-bt:hover { border-color: var(--linha2); }
+.idioma-bt::after { content: ""; width: 7px; height: 7px; border-right: 1.5px solid var(--tx3); border-bottom: 1.5px solid var(--tx3); transform: rotate(45deg) translate(-2px, -2px); margin-left: 2px; }
+.idioma img { width: 20px; height: 15px; border-radius: 3px; object-fit: cover; box-shadow: 0 0 0 1px rgba(0,0,0,.15); flex: none; }
+.idioma-lista { position: absolute; right: 0; top: calc(100% + 8px); z-index: 50; margin: 0; padding: 6px; list-style: none; min-width: 200px; max-height: 70vh; overflow: auto;
+  background: var(--bg); border: 1px solid var(--linha); border-radius: 14px; box-shadow: var(--sombra); }
+.idioma-lista li { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 9px; cursor: pointer; font-size: 14px; color: var(--tx2); }
+.idioma-lista li:hover, .idioma-lista li:focus-visible { background: var(--hv); color: var(--tx); outline: none; }
+.idioma-lista li[aria-selected] { color: var(--tx); font-weight: 600; background: var(--ac-suave); }

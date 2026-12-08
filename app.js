@@ -6,8 +6,8 @@
   const $ = (q) => document.querySelector(q);
   const $$ = (q) => [...document.querySelectorAll(q)];
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const hora = () => new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
-  const nf = (n) => Number(n).toLocaleString("pt-BR");
+  const hora = () => new Date().toLocaleTimeString(window.LOCALE || "pt-BR", { hour: "2-digit", minute: "2-digit" });
+  const nf = (n) => Number(n).toLocaleString(window.LOCALE || "pt-BR");
   const perfil = (id) => `https://www.aoe2companion.com/profile/${id}`;
   const visivel = () => document.visibilityState === "visible";
 
@@ -43,17 +43,17 @@
   function quando(iso) {
     if (!iso) return "";
     const min = Math.floor((Date.now() - new Date(iso)) / 60000);
-    if (min < 60) return `${Math.max(min, 0)} min`;
+    if (min < 60) return t("{n} min", { n: Math.max(min, 0) });
     const dias = Math.floor(min / 1440);
-    if (dias <= 0) return "hoje";
-    if (dias === 1) return "ontem";
-    if (dias < 30) return `${dias} dias`;
+    if (dias <= 0) return t("hoje");
+    if (dias === 1) return t("ontem");
+    if (dias < 30) return t("{n} dias", { n: dias });
     const m = Math.floor(dias / 30);
-    return m === 1 ? "1 mês" : `${m} meses`;
+    return m === 1 ? t("1 mês") : t("{n} meses", { n: m });
   }
   function bandeira(cc) {
     const c = String(cc || "").toLowerCase();
-    if (!/^[a-z]{2}$/.test(c)) return '<span class="flag flag-x" title="sem país">🏳</span>';
+    if (!/^[a-z]{2}$/.test(c)) return '<span class="flag flag-x" title="${t("sem país")}">🏳</span>';
     return `<img class="flag${c === "br" ? " flag-br" : ""}" src="https://flagcdn.com/w40/${c}.png" alt="${c.toUpperCase()}" title="${c.toUpperCase()}" loading="lazy">`;
   }
 
@@ -180,13 +180,13 @@
     if (v === "novo") return '<span class="var novo">novo</span>';
     if (v === 0) return '<span class="var n">–</span>';
     const s = v > 0;
-    return `<span class="var ${s ? "s" : "c"}" title="${tipo === "elo" ? "rating" : "posições"} no período">${s ? "+" : "−"}${Math.abs(v)}</span>`;
+    return `<span class="var ${s ? "s" : "c"}" title="${tipo === "elo" ? t("rating no período") : t("posições no período")}">${s ? "+" : "−"}${Math.abs(v)}</span>`;
   }
 
   function linha(p, pos, f, i) {
     const cls = pos === 1 ? "ouro" : pos === 2 ? "prata" : pos === 3 ? "bronze" : "";
     const v = aba === "br" ? variacao(p, f) : { pos: null, elo: null };
-    const streak = p.streak >= 3 ? `<span class="streak-v" title="${p.streak} vitórias seguidas">${p.streak}V</span>` : p.streak <= -3 ? `<span class="streak-d" title="${-p.streak} derrotas seguidas">${-p.streak}D</span>` : "";
+    const streak = p.streak >= 3 ? `<span class="streak-v" title="${t("{n} vitórias seguidas", { n: p.streak })}">${p.streak}${t("V")}</span>` : p.streak <= -3 ? `<span class="streak-d" title="${t("{n} derrotas seguidas", { n: -p.streak })}">${-p.streak}${t("D")}</span>` : "";
     const cla = p.clan ? `<span class="tag-cla" data-cla="${esc(p.clan.trim())}">${esc(p.clan)}</span>` : "";
     const flag = aba === "mundo" ? bandeira(p.country) + " " : "";
     return `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms">
@@ -208,7 +208,7 @@
     const corte = lista.slice(0, mostrar);
     $("#tab-rank tbody").innerHTML = corte.length
       ? corte.map(([p, pos], i) => linha(p, pos, f, i)).join("")
-      : `<tr><td colspan="8">Não achei ninguém por aqui${aba === "mundo" && busca ? ". No Mundial, carrega mais jogadores e tenta de novo." : "."}</td></tr>`;
+      : `<tr><td colspan="8">${aba === "mundo" && busca ? t("Não achei ninguém por aqui. No Mundial, carrega mais jogadores e tenta de novo.") : t("Não achei ninguém por aqui.")}</td></tr>`;
     $$("#tab-rank .col-var").forEach((c) => (c.style.display = aba === "br" ? "" : "none"));
     $("#mais-rank").hidden = !(lista.length > mostrar || (aba === "mundo" && !busca && mundo.length < mundoTotal));
     carregarAvatares();
@@ -226,7 +226,7 @@
       const img = avatares[i] ? `<img src="${esc(avatares[i])}" alt="" loading="lazy">` : `<span class="ini">${esc(p.name.slice(0, 2))}</span>`;
       return `<div class="degrau p${lugar}"><a href="${perfil(p.profileId)}" target="_blank" rel="noopener">
         ${lugar === 1 ? '<span class="coroa">👑</span>' : ""}${img}
-        <span class="nome">${esc(p.name)}</span><span class="r">${p.rating}</span><br><span class="lugar">${lugar}º do Brasil</span></a></div>`;
+        <span class="nome">${esc(p.name)}</span><span class="r">${p.rating}</span><br><span class="lugar">${t("{n}º do Brasil", { n: lugar })}</span></a></div>`;
     }).join("");
   }
 
@@ -242,24 +242,24 @@
       const card = (cls, tit, grande, x, det) => `<div class="card-hoje ${cls}"><div class="tit">${tit}</div><span class="grande">${grande}</span>
         <span class="quem">${esc(x.p.name)}</span><span class="det">${det.split(" → ").map((d) => `<b>${d}</b>`).join("→")}</span></div>`;
       cards.innerHTML =
-        card("alta", "Subiu mais posições", `+${alta.v.pos}`, alta, `#${alta.p.rankCountry + alta.v.pos} → #${alta.p.rankCountry}`) +
-        card("queda", "Caiu mais posições", `−${-queda.v.pos}`, queda, `#${queda.p.rankCountry + queda.v.pos} → #${queda.p.rankCountry}`) +
-        card("alta", "Ganhou mais rating", `+${ganhou.v.elo}`, ganhou, `${ganhou.p.rating - ganhou.v.elo} → ${ganhou.p.rating}`) +
-        card("queda", "Perdeu mais rating", `${perdeu.v.elo}`, perdeu, `${perdeu.p.rating - perdeu.v.elo} → ${perdeu.p.rating}`);
-      $("#hoje-nota").textContent = `Top 200 do Brasil, comparado com a coleta de ${new Date(f.t).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}.`;
+        card("alta", t("Subiu mais posições"), `+${alta.v.pos}`, alta, `#${alta.p.rankCountry + alta.v.pos} → #${alta.p.rankCountry}`) +
+        card("queda", t("Caiu mais posições"), `−${-queda.v.pos}`, queda, `#${queda.p.rankCountry + queda.v.pos} → #${queda.p.rankCountry}`) +
+        card("alta", t("Ganhou mais rating"), `+${ganhou.v.elo}`, ganhou, `${ganhou.p.rating - ganhou.v.elo} → ${ganhou.p.rating}`) +
+        card("queda", t("Perdeu mais rating"), `${perdeu.v.elo}`, perdeu, `${perdeu.p.rating - perdeu.v.elo} → ${perdeu.p.rating}`);
+      $("#hoje-nota").textContent = t("Top 200 do Brasil, comparado com a coleta de {d}.", { d: new Date(f.t).toLocaleString(window.LOCALE || "pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) });
       top.filter((x) => Math.abs(x.v.pos) >= 5).sort((a, b) => Math.abs(b.v.pos) - Math.abs(a.v.pos)).slice(0, 12).forEach((x) => {
         itens.push(x.v.pos > 0
-          ? chipGiro("u", `+${x.v.pos}`, x.p, `subiu ${x.v.pos} posições`)
-          : chipGiro("d", `−${-x.v.pos}`, x.p, `caiu ${-x.v.pos} posições`));
+          ? chipGiro("u", `+${x.v.pos}`, x.p, t("subiu {n} posições", { n: x.v.pos }))
+          : chipGiro("d", `−${-x.v.pos}`, x.p, t("caiu {n} posições", { n: -x.v.pos })));
       });
     } else {
-      cards.innerHTML = '<div class="vazio">O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.</div>';
-      $("#hoje-nota").textContent = "O site tira uma foto do ranking a cada 3 horas pra comparar.";
+      cards.innerHTML = `<div class="vazio">${t("O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.")}</div>`;
+      $("#hoje-nota").textContent = t("O site tira uma foto do ranking a cada 3 horas pra comparar.");
     }
     br.slice(0, 300).filter((p) => p.streak >= 5).sort((a, b) => b.streak - a.streak).slice(0, 8)
-      .forEach((p) => itens.push(chipGiro("s", `${p.streak}V`, p, `${p.streak} vitórias seguidas`)));
+      .forEach((p) => itens.push(chipGiro("s", `${p.streak}${t("V")}`, p, t("{n} vitórias seguidas", { n: p.streak }))));
     const l = br[0];
-    if (l) itens.unshift(chipGiro("f", `1º · ${l.rating}`, l, `lidera o Brasil com ${l.rating}`));
+    if (l) itens.unshift(chipGiro("f", `1º · ${l.rating}`, l, t("lidera o Brasil com {n}", { n: l.rating })));
     const fita = itens.join("") || '<span class="gchip">Ranking BR ao vivo</span>';
     // duas cópias: a rolagem automática volta pro começo sem pulo (reel.js)
     $("#ticker").innerHTML = fita + `<span class="giro-copia" aria-hidden="true">${fita}</span>`;
@@ -280,16 +280,16 @@
       const eu = br.find((p) => p.profileId === EU);
       if (eu) {
         let m = "";
-        try { const d = await pegar(`${API}/leaderboards/rm_1v1?search=${encodeURIComponent(eu.name)}`); const x = d.players.find((p) => p.profileId === EU); if (x) m = ` · #${nf(x.rank)} no mundo`; } catch {}
-        $("#eu-rank").innerHTML = `<b>Marcio_RTS</b> agora: <b>#${eu.rankCountry}</b> no Brasil · <b>${eu.rating}</b> de rating${m}`;
+        try { const d = await pegar(`${API}/leaderboards/rm_1v1?search=${encodeURIComponent(eu.name)}`); const x = d.players.find((p) => p.profileId === EU); if (x) m = " · " + t("#{n} no mundo", { n: nf(x.rank) }); } catch {}
+        $("#eu-rank").innerHTML = t("<b>Marcio_RTS</b> agora: <b>#{p}</b> no Brasil · <b>{r}</b> de rating", { p: eu.rankCountry, r: eu.rating }) + m;
       }
-      $("#rank-hora").textContent = `Ao vivo · atualizado às ${hora()} · nova olhada a cada ${S.atualizarRankingMin} min`;
+      $("#rank-hora").textContent = t("Ao vivo · atualizado às {h} · nova olhada a cada {n} min", { h: hora(), n: S.atualizarRankingMin });
       await desenharRanking();
       desenharClas();
       hojeETicker();
       if (!$("#podio").children.length) podio();
     } catch (e) {
-      $("#rank-hora").innerHTML = `<span class="erro">Não consegui carregar o ranking agora (${esc(e.message)}). Tento de novo em ${S.atualizarRankingMin} min.</span>`;
+      $("#rank-hora").innerHTML = `<span class="erro">${t("Não consegui carregar o ranking agora ({e}). Tento de novo em {n} min.", { e: esc(e.message), n: S.atualizarRankingMin })}</span>`;
     }
   }
 
@@ -336,10 +336,10 @@
         .sort((a, b) => b.melhorBR - a.melhorBR);
       const nBR = partidas.reduce((s, m) => s + m.players.filter((p) => p.country === "br").length, 0);
       conta($("#st-jogando"), nBR);
-      $("#jogando-hora").textContent = `${nBR} brasileiros em ${partidas.length} partidas · atualizado às ${hora()}, a cada ${S.atualizarJogandoMin} min`;
+      $("#jogando-hora").textContent = t("{b} brasileiros em {p} partidas · atualizado às {h}, a cada {n} min", { b: nBR, p: partidas.length, h: hora(), n: S.atualizarJogandoMin });
       desenharJogando();
     } catch {
-      $("#jogando-hora").innerHTML = '<span class="erro">Não consegui ver as partidas agora.</span>';
+      $("#jogando-hora").innerHTML = `<span class="erro">${t("Não consegui ver as partidas agora.")}</span>`;
     }
   }
   function htmlJog(p) {
@@ -354,9 +354,9 @@
       m.players.forEach((p) => (times[p.team ?? p.slot] ||= []).push(p));
       const blocos = Object.values(times).map((t) => `<div class="time">${t.map(htmlJog).join("")}</div>`).join('<div class="vs">VS</div>');
       return `<div class="partida" style="animation-delay:${i * 40}ms">
-        <div class="cab"><span><b>${esc(m.mapName || "Mapa")}</b> · ${esc(m.leaderboardName || m.gameModeName || "")}</span><span>${Math.floor((Date.now() - new Date(m.started)) / 60000) < 1 ? "começou agora" : "há " + quando(m.started)}</span></div>
+        <div class="cab"><span><b>${esc(m.mapName || t("Mapa"))}</b> · ${esc(m.leaderboardName || m.gameModeName || "")}</span><span>${Math.floor((Date.now() - new Date(m.started)) / 60000) < 1 ? t("começou agora") : t("há {t}", { t: quando(m.started) })}</span></div>
         ${blocos}
-        <a class="ver" href="https://www.aoe2companion.com/matches/${m.matchId}" target="_blank" rel="noopener">👁 Ver a partida</a></div>`;
+        <a class="ver" href="https://www.aoe2companion.com/matches/${m.matchId}" target="_blank" rel="noopener">👁 ${t("Ver a partida")}</a></div>`;
     }).join("") : '<div class="vazio">Nenhum BR nesse modo agora. Bora conferir outra aba.</div>';
     $("#mais-partidas").hidden = lista.length <= mostrarP;
   }
@@ -396,13 +396,13 @@
     const vivos = res.filter((r) => r.on).sort((a, b) => ((b.c === "marcio_rts") - (a.c === "marcio_rts")) || (aoe(b) - aoe(a)));
     const off = res.filter((r) => !r.on);
     const img = (c) => esc(avTw[c] || "img/selo.png");
-    $("#lives-hora").innerHTML = `${vivos.length ? `<i class="ponto"></i> ${vivos.length} ${vivos.length === 1 ? "canal" : "canais"} ao vivo agora` : "Ninguém da lista ao vivo agora"} · conferido às ${hora()}, a cada ${S.atualizarLivesMin} min`;
+    $("#lives-hora").innerHTML = `${vivos.length ? `<i class="ponto"></i> ${vivos.length === 1 ? t("1 canal ao vivo agora") : t("{n} canais ao vivo agora", { n: vivos.length })}` : t("Ninguém da lista ao vivo agora")} · ${t("conferido às {h}, a cada {n} min", { h: hora(), n: S.atualizarLivesMin })}`;
     $("#lista-lives").innerHTML = vivos.length ? vivos.map((r, i) => `
       <a class="live" style="animation-delay:${i * 60}ms" href="https://twitch.tv/${r.c}" target="_blank" rel="noopener">
         <img src="${img(r.c)}" alt="" loading="lazy">
         <div><span class="canal">${esc(r.nome)}<span class="badge-on">AO VIVO</span></span>
         <span class="titulo">${esc(r.jogo)} · ${esc(r.titulo)}</span></div></a>`).join("")
-      : '<div class="vazio">Ninguém da lista ao vivo por enquanto. Cola no Discord pra ser avisado quando alguém abrir live.</div>';
+      : `<div class="vazio">${t("Ninguém da lista ao vivo por enquanto. Cola no Discord pra ser avisado quando alguém abrir live.")}</div>`;
     $("#off-resumo").textContent = `Offline agora (${off.length})`;
     $("#lista-off").innerHTML = off.map((r) => `<a href="https://twitch.tv/${r.c}" target="_blank" rel="noopener"><img src="${img(r.c)}" alt="" loading="lazy">${esc(r.nome)}</a>`).join("");
   }
@@ -468,22 +468,22 @@
     }
     const max = clas[0] ? clas[0].membros.length : 1;
     const nAtivos = clas.filter((c) => !c.fixo).length;
-    $("#clas-nota").textContent = `${nAtivos} clãs com ${S.claMinAtivos} ou mais brasileiros que jogaram ranked 1v1 nos últimos ${S.claDiasAtivo} dias, do maior pro menor${clas.length > nAtivos ? ", e os clãs da comunidade no fim" : ""}. Clica num clã pra ver os membros.`;
+    $("#clas-nota").textContent = (clas.length > nAtivos ? t("{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.", { n: nAtivos, m: S.claMinAtivos, d: S.claDiasAtivo }) : t("{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.", { n: nAtivos, m: S.claMinAtivos, d: S.claDiasAtivo }));
     $("#lista-clas").innerHTML = [...clas.filter((c) => !c.fixo).slice(0, mostrarClas), ...clas.filter((c) => c.fixo)].map((c, i) => c.fixo ? `
       <button class="cla" data-cla="${esc(c.nome)}" style="animation-delay:${Math.min(i, 20) * 30}ms">
         <span class="crista">${brasao(c.nome, 46)}<span class="pos-cla">${i + 1}</span></span>
         <span class="nome">${esc(c.nome)}</span>
-        <span class="info">${c.cidade ? "📍 " + esc(c.cidade) + " · " : ""}clã da comunidade</span>
-        <span class="info">${c.lista.length} membros · joga mais em time</span>
+        <span class="info">${c.cidade ? "📍 " + esc(c.cidade) + " · " : ""}${t("clã da comunidade")}</span>
+        <span class="info">${t("{n} membros · joga mais em time", { n: c.lista.length })}</span>
         <span class="barra-cla"><i style="width:0%"></i></span>
       </button>` : `
       <button class="cla ${c.nome === S.meuClan ? "meu" : ""} ${c.nome === claAberto ? "ativo" : ""}" data-cla="${esc(c.nome)}" style="animation-delay:${Math.min(i, 20) * 30}ms">
         <span class="crista">${brasao(c.nome, 46)}<span class="pos-cla">${i + 1}</span></span>
         <span class="nome">${esc(c.nome)}</span>
-        <span class="info">${c.cidade ? "📍 " + esc(c.cidade) + " · " : ""}${c.membros.length} ativos · média ${c.media}</span>
+        <span class="info">${c.cidade ? "📍 " + esc(c.cidade) + " · " : ""}${t("{n} ativos · média {m}", { n: c.membros.length, m: c.media })}</span>
         <span class="info">⭐ ${esc(c.melhor.name)} (${c.melhor.rating})</span>
         <span class="barra-cla"><i style="width:${Math.round((c.membros.length / max) * 100)}%"></i></span>
-      </button>`).join("") + (nAtivos > mostrarClas ? `<button class="btn btn-linha" id="mais-clas" type="button">Ver os ${nAtivos} clãs</button>` : "");
+      </button>`).join("") + (nAtivos > mostrarClas ? `<button class="btn btn-linha" id="mais-clas" type="button">${t("Ver os {n} clãs", { n: nAtivos })}</button>` : "");
     const mais = $("#mais-clas");
     if (mais) mais.onclick = () => { mostrarClas = 999; desenharClas(); };
     if (claAberto) abrirCla(claAberto, true);
@@ -495,20 +495,20 @@
     $$(".cla").forEach((b) => b.classList.toggle("ativo", b.dataset.cla === nome));
     box.hidden = false;
     if (c && c.fixo) {
-      box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)}${c.cidade ? " · " + esc(c.cidade) : ""} · clã da comunidade</span></h3>
-        <p>Joga mais em time e no lobby, por isso não entra na contagem do ranked 1v1. Membros:</p>
+      box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)}${c.cidade ? " · " + esc(c.cidade) : ""} · ${t("clã da comunidade")}</span></h3>
+        <p>${t("Joga mais em time e no lobby, por isso não entra na contagem do ranked 1v1. Membros:")}</p>
         <ul class="membros-fixos">${c.lista.map(([id, n]) => `<li>${avatar(id, n)}<a href="${perfil(id)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("")}</ul>`;
       carregarAvatares();
       if (!silencioso) box.scrollIntoView({ block: "nearest", behavior: "smooth" });
       return;
     }
-    if (!c) { box.innerHTML = `<p>O clã <b>${esc(nome)}</b> não tem ${S.claMinAtivos} brasileiros ativos nos últimos ${S.claDiasAtivo} dias.</p>`; return; }
+    if (!c) { box.innerHTML = `<p>${t("O clã <b>{c}</b> não tem {m} brasileiros ativos nos últimos {d} dias.", { c: esc(nome), m: S.claMinAtivos, d: S.claDiasAtivo })}</p>`; return; }
     const lista = (S.clasMembros || {})[c.nome];
     const naTela = new Set(c.membros.map((p) => p.profileId));
     const nomesNaTela = new Set(c.membros.map((p) => p.name.trim().toLowerCase()));   // outra conta do mesmo jogador já na tabela
     const outros = lista ? lista.filter(([id, n]) => !naTela.has(id) && !nomesNaTela.has(n.trim().toLowerCase())) : [];
-    box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)} · ${c.membros.length} ativos de ${lista ? lista.length + " membros" : c.todos + " no ranking"} · média ${c.media}</span></h3>
-      <div class="tabela-wrap"><table class="tabela"><thead><tr><th>BR</th><th>Jogador</th><th>Rating</th><th class="hide-sm">Pico</th><th class="hide-sm">V / D</th><th class="hide-sm">Última</th></tr></thead><tbody>
+    box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)} · ${lista ? t("{a} ativos de {n} membros", { a: c.membros.length, n: lista.length }) : t("{a} ativos de {n} no ranking", { a: c.membros.length, n: c.todos })} · ${t("média {m}", { m: c.media })}</span></h3>
+      <div class="tabela-wrap"><table class="tabela"><thead><tr><th>BR</th><th>${t("Jogador")}</th><th>Rating</th><th class="hide-sm">${t("Pico")}</th><th class="hide-sm">${t("V / D")}</th><th class="hide-sm">${t("Última")}</th></tr></thead><tbody>
       ${c.membros.map((p, i) => `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms"><td class="pos">${p.rankCountry}</td>
         <td class="jogador">${avatar(p.profileId, p.name)}<a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a></td>
         <td class="rating">${p.rating}</td><td class="hide-sm">${p.maxRating ?? ""}</td>
@@ -524,12 +524,12 @@
   // ======================================================================
   const COR = { dark: "var(--dark)", feudal: "var(--feudal)", castle: "var(--castle)", imperial: "var(--imperial)" };
   const NOME_ERA = { dark: "Dark Age", feudal: "Feudal Age", castle: "Castle Age", imperial: "Imperial Age" };
-  const RECS = [["comida", "🍖", "Comida"], ["madeira", "🌲", "Madeira"], ["ouro", "🪙", "Ouro"], ["pedra", "🪨", "Pedra"], ["obra", "🔨", "Construindo"]];
+  const RECS = [["comida", "🍖", t("Comida")], ["madeira", "🌲", t("Madeira")], ["ouro", "🪙", t("Ouro")], ["pedra", "🪨", t("Pedra")], ["obra", "🔨", t("Construindo")]];
   const B = window.BUILDS;
   const cats = [...new Set(B.map((b) => b.cat))];
   let catAtual = "Todas";
   function desenharCartas() {
-    $("#cats-build").innerHTML = ["Todas", ...cats].map((c) => `<button class="per ${c === catAtual ? "ativo" : ""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+    $("#cats-build").innerHTML = ["Todas", ...cats].map((c) => `<button class="per ${c === catAtual ? "ativo" : ""}" data-cat="${esc(c)}">${esc(c === "Todas" ? t("Todas") : c)}</button>`).join("");
     $("#lista-builds").innerHTML = B.filter((b) => catAtual === "Todas" || b.cat === catAtual).map((b, i) => `
       <button class="carta" data-build="${b.id}" style="animation-delay:${i * 40}ms">
         <span class="ic">${b.icone}</span>
@@ -537,7 +537,7 @@
         <span class="pop">${esc(b.pop)}</span>
         <p>${esc(b.resumo)}</p>
         <span class="eras">${[...new Set(b.passos.map((p) => p.e))].map((e) => `<i style="background:${COR[e]}"></i>`).join("")}</span>
-        <span class="abrir">▶ Ver passo a passo</span>
+        <span class="abrir">▶ ${t("Ver passo a passo")}</span>
       </button>`).join("");
   }
   desenharCartas();
@@ -560,21 +560,21 @@
     el.hidden = false;
     el.innerHTML = `
       <div class="bp-topo"><span class="bp-ic">${bAtual.icone}</span>
-        <div><h3>${esc(bAtual.nome)} <span class="pop">${esc(bAtual.pop)}</span></h3><span class="credito">Referência: ${esc(bAtual.credito)}</span></div>
+        <div><h3>${esc(bAtual.nome)} <span class="pop">${esc(bAtual.pop)}</span></h3><span class="credito">${t("Referência:")} ${esc(bAtual.credito)}</span></div>
         <a class="btn btn-ouro bp-pdf" href="pdf/${bAtual.id}.pdf" target="_blank" rel="noopener">📄 PDF</a>
-        <button class="bp-x" type="button" aria-label="Fechar">×</button></div>
+        <button class="bp-x" type="button" aria-label="${t("Fechar")}">×</button></div>
       <div class="bp-palco">
         <div class="bp-era" id="bp-era"></div>
         <div class="bp-cartao" id="bp-cartao"></div>
         <div class="bp-contas">
-          <div class="bp-pop"><span>População</span><b id="bp-pop">0</b></div>
+          <div class="bp-pop"><span>${t("População")}</span><b id="bp-pop">0</b></div>
           <div class="bp-recs" id="bp-recs"></div>
         </div>
       </div>
       <div class="bp-ctrl">
-        <button class="btn btn-linha" id="bp-ant" type="button">◀ Voltar</button>
-        <button class="btn btn-vinho" id="bp-auto" type="button">▶ Automático</button>
-        <button class="btn btn-ouro" id="bp-prox" type="button">Próximo ▶</button>
+        <button class="btn btn-linha" id="bp-ant" type="button">◀ ${t("Voltar")}</button>
+        <button class="btn btn-vinho" id="bp-auto" type="button">▶ ${t("Automático")}</button>
+        <button class="btn btn-ouro" id="bp-prox" type="button">${t("Próximo")} ▶</button>
       </div>
       <div class="bp-pontos" id="bp-pontos">${bAtual.passos.map((p, i) => `<button type="button" data-i="${i}" style="--c:${COR[p.e]}" title="${esc(p.q)}"></button>`).join("")}</div>
       <ol class="bp-lista" id="bp-lista">${bAtual.passos.map((p, i) => `<li data-i="${i}" style="--c:${COR[p.e]}"><span class="bp-li-ic">${p.ic || "•"}</span><b>${esc(p.q)}</b> ${esc(p.t)}</li>`).join("")}</ol>
@@ -621,14 +621,14 @@
     $$("#bp-pontos button").forEach((d, j) => d.classList.toggle("feito", j <= passo));
     $$("#bp-lista li").forEach((li, j) => { li.classList.toggle("atual", j === passo); li.classList.toggle("feito", j < passo); });
     $("#bp-ant").disabled = passo === 0;
-    $("#bp-prox").textContent = passo === b.passos.length - 1 ? "Fim ✔" : "Próximo ▶";
+    $("#bp-prox").textContent = passo === b.passos.length - 1 ? t("Fim") + " ✔" : t("Próximo") + " ▶";
   }
   function iniciarAuto() {
     if (passo >= bAtual.passos.length - 1) irPara(0);
-    $("#bp-auto").textContent = "⏸ Pausar";
+    $("#bp-auto").textContent = "⏸ " + t("Pausar");
     auto = setInterval(() => { if (passo >= bAtual.passos.length - 1) return pararAuto(); irPara(passo + 1); }, 3500);
   }
-  function pararAuto() { if (auto) clearInterval(auto); auto = null; const a = $("#bp-auto"); if (a) a.textContent = "▶ Automático"; }
+  function pararAuto() { if (auto) clearInterval(auto); auto = null; const a = $("#bp-auto"); if (a) a.textContent = "▶ " + t("Automático"); }
   $("#lista-builds").addEventListener("click", (e) => { const c = e.target.closest(".carta"); if (c) abrirBuild(c.dataset.build); });
   document.addEventListener("keydown", (e) => {
     if (!bAtual || $("#build-player").hidden || /INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
@@ -651,10 +651,10 @@
       if (!aoe2.length) throw new Error("vazio");
       lista.innerHTML = aoe2.map((p) => {
         const novo = Date.now() - new Date(p.data) < 21 * 86400000 ? '<span class="novo">NOVO</span>' : "";
-        return `<li><span class="data">${new Date(p.data).toLocaleDateString("pt-BR")}</span><a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.titulo)}</a>${novo}</li>`;
+        return `<li><span class="data">${new Date(p.data).toLocaleDateString(window.LOCALE || "pt-BR")}</span><a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.titulo)}</a>${novo}</li>`;
       }).join("");
     } catch {
-      lista.innerHTML = '<li>As notas não carregaram agora. <a href="https://www.ageofempires.com/news/" target="_blank" rel="noopener">Abrir o site oficial</a>.</li>';
+      lista.innerHTML = `<li>${t("As notas não carregaram agora.")} <a href="https://www.ageofempires.com/news/" target="_blank" rel="noopener">${t("Abrir o site oficial")}</a>.</li>`;
     }
   }
 
@@ -669,9 +669,9 @@
       const d = await pegar(`${API}/leaderboards/rm_1v1?search=${encodeURIComponent(q)}`);
       const l = d.players.slice(0, 8);
       box.innerHTML = l.length ? l.map((p) => `<button class="ov-op" type="button" data-id="${p.profileId}">${avatar(p.profileId, p.name)}${bandeira(p.country)} <b>${esc(p.name)}</b> <span>${p.rating} · #${nf(p.rank)} no mundo</span></button>`).join("")
-        : '<p class="nota">Não achei esse nick no ranking 1v1. Confere a grafia do jogo, não a da Steam.</p>';
+        : `<p class="nota">${t("Não achei esse nick no ranking 1v1. Confere a grafia do jogo, não a da Steam.")}</p>`;
       carregarAvatares();
-    } catch { box.innerHTML = '<p class="erro">Não consegui procurar agora. Tenta de novo daqui a pouco.</p>'; }
+    } catch { box.innerHTML = `<p class="erro">${t("Não consegui procurar agora. Tenta de novo daqui a pouco.")}</p>`; }
   }
   $("#ov-ir").addEventListener("click", procurarOverlay);
   $("#ov-busca").addEventListener("keydown", (e) => { if (e.key === "Enter") procurarOverlay(); });
@@ -687,13 +687,13 @@
   $("#ov-copiar").addEventListener("click", async () => {
     const i = $("#ov-url"); i.select();
     try { await navigator.clipboard.writeText(i.value); } catch { document.execCommand("copy"); }
-    $("#ov-copiar").textContent = "Copiado ✔"; setTimeout(() => ($("#ov-copiar").textContent = "Copiar"), 2000);
+    $("#ov-copiar").textContent = t("Copiado") + " ✔"; setTimeout(() => ($("#ov-copiar").textContent = t("Copiar")), 2000);
   });
 
   // ======================================================================
   // COACH (janela) e WhatsApp
   // ======================================================================
-  $("#precos").innerHTML = S.coach.precos.map((p) => `<div class="preco"><b>${esc(p.nome)}</b><span>${esc(p.valor)}</span></div>`).join("");
+  $("#precos").innerHTML = S.coach.precos.map((p) => `<div class="preco"><b>${esc(t(p.nome))}</b><span>${esc(t(p.valor))}</span></div>`).join("");
   $("#coach-canal").textContent = "#" + S.coach.canal;
   const zap = String(S.whatsapp || "").replace(/\D/g, "");
   if (zap) { const b = $("#btn-zap"); b.href = `https://wa.me/${zap}?text=${encodeURIComponent(S.whatsappMsg)}`; b.hidden = false; }
