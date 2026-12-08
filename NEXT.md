@@ -7,3 +7,4 @@
 - Short de divulgação (Mangudai): C:\wikillm\extras\shorts\work\site-mangudai (montar.py), esperando aprovação do dono.
 - Falta: post de lançamento no Discord (texto pronto, só com ok dele).
 - AnikilaTV nunca volta pra lista de streamers.
+- 08/12: visual "estilo Reel" no ar (reel.css + reel.js por cima do style.css; objetos SVG próprios em img/obj/). Apagar os 2 arquivos e o link no index volta o visual antigo. Cache do app: aoe2br-v2.
