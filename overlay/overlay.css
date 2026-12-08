@@ -22,7 +22,7 @@ html, body {
 }
 body.com-fundo { background: center / cover no-repeat; }
 .escondido { opacity: 0; pointer-events: none; }
-img.flag { width: 30px; height: 20px; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.6); vertical-align: -3px; }
+img.flag { width: auto; height: 20px; object-fit: contain; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.6); vertical-align: -3px; }
 
 /* ---------------- cartão grande ---------------- */
 .cartao {
@@ -140,7 +140,7 @@ body.barra-direita .barra { left: auto; right: 6px; top: 700px; transform: none;
 .tg .b-lado { flex-direction: column; align-items: stretch; gap: 1px; padding: 4px 8px; }
 .bt-linha { display: flex; align-items: center; gap: 6px; height: 22px; font-size: 14px; font-weight: 600; white-space: nowrap; }
 .bt-linha img:first-child { width: 20px; height: 20px; flex: none; }
-.bt-linha img.flag { width: 21px; height: 14px; }
+.bt-linha img.flag { width: auto; height: 14px; }
 .bt-nome { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .bt-linha b { color: var(--ouro-claro); }
 .bt-linha.eu .bt-nome { color: var(--ouro); }

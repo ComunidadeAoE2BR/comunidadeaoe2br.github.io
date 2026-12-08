@@ -215,3 +215,68 @@
 .tg .b-meio img#b-mapa-img { width: 56px; height: 56px; }
 .tg .b-meio span { display: none; }
 .vd { white-space: nowrap; }
+
+/* A animação de entrada (fill both) não pode segurar o cartão visível depois de esconder (bug de 08/12). */
+.cartao.escondido { animation: none !important; }
+
+/* ?barra=relogio: barra compacta no vão preto do HUD entre o relógio e os botões da direita (x 1100-1570, y 0-56).
+   Só no X1; no TG a lista não cabe e fica a barra normal. */
+body.barra-relogio:not(.tg) .barra { left: 1104px; top: 3px; transform: none; height: 48px;
+  grid-template-columns: 200px 56px 200px; border-width: 1px; }
+body.barra-relogio:not(.tg) .b-lado { gap: 6px; padding: 0 6px; }
+body.barra-relogio:not(.tg) .med.m-mini { width: 38px; height: 38px; }
+body.barra-relogio:not(.tg) .b-nome { font-size: 14px; }
+body.barra-relogio:not(.tg) .b-info { font-size: 0; }                  /* esconde rank e mundo... */
+body.barra-relogio:not(.tg) .b-info b { font-size: 15px; margin-right: 4px; }   /* ...fica o rating */
+body.barra-relogio:not(.tg) .b-info img.flag { height: 14px; width: auto; vertical-align: -2px; }  /* e a bandeira */
+body.barra-relogio:not(.tg) .b-meio img#b-mapa-img { width: 42px; height: 42px; }
+body.barra-relogio:not(.tg) .b-mapa { display: none; }
+
+/* ---------------- abas de bônus (eco + militar) embaixo do cartão ----------------
+   embaixo e não nas laterais: à direita fica a webcam, à esquerda o livepix (pedido do dono, 08/12) */
+.bonus {
+  position: absolute; top: 600px; width: 612px; padding: 12px 16px 10px; overflow: hidden;
+  background: linear-gradient(180deg, rgba(110,26,46,.5), transparent 30%), linear-gradient(180deg, rgba(24,20,17,.95), rgba(12,11,10,.95));
+  border: 2px solid var(--ouro-velho); border-radius: 6px;
+  box-shadow: 0 0 0 1px #000, 0 0 0 4px rgba(12,11,10,.9), 0 0 0 5px var(--ouro-escuro), 0 14px 40px rgba(0,0,0,.7);
+  font-family: Georgia, "Times New Roman", serif; color: var(--ouro-claro);
+  /* saída: recolhe pra cima, pra dentro do cartão */
+  transition: transform .6s cubic-bezier(.6,0,.8,.3), opacity .6s ease, clip-path .6s cubic-bezier(.6,0,.8,.3), filter .6s ease;
+  clip-path: inset(0 0 0 0 round 6px);
+}
+.bonus.esq { left: calc(50% - 620px); }
+.bonus.dir { left: calc(50% + 8px); }
+.bonus:empty { display: none; }
+.bonus.escondido { transform: translateY(-40px) scale(.97); clip-path: inset(0 0 100% 0 round 6px); filter: blur(3px) brightness(2); opacity: 0; }
+/* entrada: desce de dentro do cartão e desenrola, com um flash dourado */
+.bonus.entra { animation: bnEntra 1s .55s cubic-bezier(.2,.8,.2,1) both; }
+.bonus.dir.entra { animation-delay: .7s; }
+@keyframes bnEntra {
+  0%   { transform: translateY(-50px); clip-path: inset(0 0 100% 0 round 6px); filter: brightness(2.2) blur(2px); opacity: 0; }
+  55%  { filter: brightness(1.5) blur(0); opacity: 1; }
+  100% { transform: none; clip-path: inset(0 0 0 0 round 6px); filter: none; opacity: 1; }
+}
+.bn-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.bn-cols > div + div { border-left: 1px solid rgba(140,110,54,.5); padding-left: 14px; }
+.bn-brilho { position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgba(240,223,186,.45) 50%, transparent 65%); transform: translateX(-120%); }
+.bonus.entra .bn-brilho { animation: bnVarre 1.1s 1.25s ease-out both; }
+@keyframes bnVarre  { from { transform: translateX(-120%); } to { transform: translateX(120%); } }
+@keyframes bnVarreD { from { transform: translateX(120%); }  to { transform: translateX(-120%); } }
+.bonus.entra li { animation: bnItem .5s both; }
+.bonus.entra li:nth-child(1) { animation-delay: 1.15s; } .bonus.entra li:nth-child(2) { animation-delay: 1.25s; }
+.bonus.entra li:nth-child(3) { animation-delay: 1.35s; } .bonus.entra li:nth-child(4) { animation-delay: 1.45s; }
+.bonus.entra li:nth-child(n+5) { animation-delay: 1.55s; }
+@keyframes bnItem { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+.bn-topo { display: flex; align-items: center; gap: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--ouro-escuro); }
+.bn-topo img { width: 42px; height: 42px; object-fit: contain; filter: drop-shadow(0 2px 4px #000); }
+.bn-topo b { display: block; font-family: "Cinzel", Georgia, serif; font-weight: 800; font-size: 19px; color: var(--ouro-claro); line-height: 1.1; }
+.bn-topo small { display: block; font-size: 13px; font-style: italic; color: var(--ouro); }
+.bonus h4 { margin: 7px 0 3px; font-family: "Cinzel", Georgia, serif; font-weight: 800; font-size: 13px; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--ouro); }
+.bonus h4::before { content: "◆ "; color: var(--vinho); }
+.bonus ul { margin: 0; padding: 0; list-style: none; }
+.bonus li { position: relative; padding-left: 13px; margin: 3px 0; font-size: 14px; line-height: 1.25; text-shadow: 0 1px 2px #000; }
+.bonus li::before { content: ""; position: absolute; left: 1px; top: 7px; width: 5px; height: 5px; transform: rotate(45deg); background: var(--ouro-velho); }
+.sem-anim .bonus, .sem-anim .bonus.entra, .sem-anim .bonus.entra li, .sem-anim .bn-brilho { animation: none !important; transition: none !important; }

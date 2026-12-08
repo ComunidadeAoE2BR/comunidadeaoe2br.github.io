@@ -5,14 +5,15 @@
   // contas acompanhadas: GAX | Marcio_RTS (26479408) e Prof. Marcio (26400530); mostra a que estiver jogando
   const CONTAS = String(P.get("id") || "26479408,26400530").split(",").map(Number).filter(Boolean);
   let EU = CONTAS[0];
-  const CARTAO_S = P.get("cartao") ?? "25";               // segundos do cartão grande; "sempre" ou "0"
-  const BARRA = P.get("barra") || "topo";                 // topo | direita | nao
+  const CARTAO_S = P.get("cartao") ?? "15";               // segundos do cartão grande; "sempre" ou "0"
+  const BARRA = P.get("barra") || "topo";                 // topo | relogio | direita | nao
   const ENTRE = P.get("entre") || "esconder";             // entre partidas: esconder | ultima
   const DEMO = P.get("demo") === "1";
   const ICONE = P.get("icone") || "unidade";               // unidade (retrato da unidade única) | brasao                     // mostra a última partida como se fosse agora
   const INTERVALO = 12000;                                // checa a API a cada 12 s
   if (P.get("fundo")) { document.body.classList.add("com-fundo"); document.body.style.backgroundImage = `url("${P.get("fundo")}")`; }
   if (BARRA === "direita") document.body.classList.add("barra-direita");
+  if (BARRA === "relogio") document.body.classList.add("barra-relogio");   // compacta, no vão do HUD à direita do relógio (só X1)
   if (P.get("anim") === "nao") document.body.classList.add("sem-anim");
   if (P.get("borda") === "nova") document.body.classList.add("borda-nova");   // anel do medalhão do co-capitão   // print/teste: tudo parado
   // tema visual: ?tema=pergaminho | pedra | estandarte | madeira | wololo (sem nada = Selo Real)
@@ -22,7 +23,11 @@
   const API = "https://data.aoe2companion.com/api";
   const $ = (q) => document.querySelector(q);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const bandeira = (cc) => /^[a-z]{2}$/i.test(cc || "") ? `<img class="flag" src="https://flagcdn.com/w40/${cc.toLowerCase()}.png" alt="${esc(cc)}">` : "";
+  // bandeira na proporção certa (h40 = 40 px de altura, largura do país); sem país no perfil = bandeira da ONU (pedido do dono)
+  const bandeira = (cc) => {
+    const c = /^[a-z]{2}$/i.test(cc || "") ? cc.toLowerCase() : "un";
+    return `<img class="flag${c === "un" ? " sem-pais" : ""}" src="https://flagcdn.com/h40/${c}.png" alt="${c === "un" ? "país não informado" : esc(cc)}">`;
+  };
   const FILAS = { rm_1v1: "RANQUEADA 1V1", ew_1v1: "EMPIRE WARS 1V1", rm_team: "RANQUEADA TG", ew_team: "EMPIRE WARS TG", unranked: "PARTIDA SEM RANKING" };
 
   async function pegar(url) {
@@ -79,13 +84,13 @@
       onerror="this.onerror=null;this.classList.remove('uu');this.src=this.dataset.alt">`;
   }
   // medalhão: arte original do jogo (retrato da unidade única + escudo da civ) num anel de ouro
-  function medalhao(j, tam) {
+  function medalhao(j, tam, soBrasao = ICONE === "brasao") {
     const k = j.civKey;
     const alt = esc(j.civImg);
-    const miolo = ICONE === "brasao" || !k
+    const miolo = soBrasao || !k
       ? `<img class="med-foto med-so-escudo" src="${k ? `img/escudos/${k}.png` : alt}" data-alt="${alt}" alt="" onerror="this.onerror=null;this.src=this.dataset.alt">`
       : `<img class="med-foto" src="img/unidades/${k}.jpg" data-alt="${alt}" alt="" onerror="this.onerror=null;this.classList.add('med-so-escudo');this.src=this.dataset.alt">`;
-    const selo = ICONE === "brasao" || !k ? "" :
+    const selo = soBrasao || !k ? "" :
       `<img class="med-escudo" src="img/escudos/${k}.png" data-alt="${alt}" alt="" onerror="this.onerror=null;this.src=this.dataset.alt">`;
     return `<div class="med ${tam}"><div class="med-anel"></div><div class="med-miolo">${miolo}</div><div class="med-luz"></div>${selo}</div>`;
   }
@@ -120,11 +125,35 @@
 
   function htmlBarra(j) {
     const rank = j.rankPais ? `${bandeira(j.pais)} #${j.rankPais}` : bandeira(j.pais);
-    return `${medalhao(j, "m-mini")}
+    return `${medalhao(j, "m-mini", true)}
       <div class="b-txt">
         <div class="b-nome">${j.cla ? `<span style="color:var(--ouro)">${esc(j.cla)}</span> ` : ""}${esc(j.nome)}</div>
         <div class="b-info"><b>${j.rating ?? "—"}</b> · ${rank}${j.rank ? ` · Mundo #${j.rank.toLocaleString("pt-BR")}` : ""}</div>
       </div>`;
+  }
+
+  // aba de bônus da civ (texto oficial pt-BR do jogo, dados/civ-bonus.js); ?bonus=nao desliga
+  const BONUS = P.get("bonus") !== "nao" && window.CIV_BONUS ? window.CIV_BONUS : null;
+  function htmlBonus(j) {
+    const b = BONUS && BONUS[j.civKey];
+    if (!b) return "";
+    const lista = (t, xs) => xs.length ? `<h4>${t}</h4><ul>${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+    return `<div class="bn-topo"><img src="img/escudos/${esc(j.civKey)}.png" alt="" onerror="this.remove()"><div><b>${esc(b.nome)}</b><small>${esc(b.tipo)}</small></div></div>
+      <div class="bn-cols"><div>${lista("Economia", b.eco)}</div><div>${lista("Militar", b.mil)}</div></div><span class="bn-brilho"></span>`;
+  }
+  // as duas abas com a mesma altura, alinhadas embaixo (pedido do dono, 08/12)
+  function igualarAbas() {
+    const a = $("#bonus-eu"), b = $("#bonus-ele");
+    a.style.minHeight = b.style.minHeight = "";
+    const h = Math.max(a.offsetHeight, b.offsetHeight);
+    if (h) a.style.minHeight = b.style.minHeight = h + "px";
+  }
+  function abas(mostra) {
+    ["#bonus-eu", "#bonus-ele"].forEach((q) => {
+      const a = $(q);
+      if (mostra && a.innerHTML.trim()) { a.classList.remove("escondido"); a.classList.add("entra"); }
+      else { a.classList.remove("entra"); a.classList.add("escondido"); }
+    });
   }
 
   // brasas de ouro subindo dentro do cartão (só roda com o cartão na tela; ?brasas=nao desliga)
@@ -190,6 +219,35 @@
       <span class="bt-nome">${esc(j.nome)}</span><b>${j.rating ?? "—"}</b>${bandeira(j.pais)}</div>`;
   }
 
+  // som da abertura (pedido do dono, 08/12): "vuush" quando o cartão entra, música da civ dele baixinha enquanto o
+  // cartão está na tela (som/civ/<civ>.ogg, se existir), "vuush" quando sai. ?som=nao desliga; ?vol=0.5 muda o volume geral.
+  const som = (() => {
+    const LIGADO = P.get("som") !== "nao" && P.get("anim") !== "nao";
+    const VOL = Math.min(1, Math.max(0, Number(P.get("vol") || 1)));
+    let musica = null, fade = null;
+    const tocar = (arq, v) => { if (!LIGADO) return null; const a = new Audio(arq); a.volume = v * VOL; a.play().catch(() => {}); return a; };
+    function rampa(a, alvo, ms, fim) {
+      clearInterval(fade); if (!a) return;
+      const ini = a.volume, t0 = performance.now();
+      fade = setInterval(() => { const k = Math.min(1, (performance.now() - t0) / ms); a.volume = ini + (alvo - ini) * k;
+        if (k >= 1) { clearInterval(fade); if (fim) fim(); } }, 50);
+    }
+    return {
+      entrar(civKey) {
+        tocar("som/vuush-entra.ogg", 0.55);
+        if (!LIGADO || !civKey) return;
+        musica = new Audio(`som/civ/${civKey}.ogg`); musica.volume = 0; musica.loop = false;
+        musica.addEventListener("canplay", () => { musica.play().then(() => rampa(musica, 0.22 * VOL, 1500)).catch(() => {}); }, { once: true });
+        musica.addEventListener("error", () => { musica = null; }, { once: true });   // civ sem música: só o vuush
+      },
+      sair() {
+        tocar("som/vuush-sai.ogg", 0.5);
+        const a = musica; musica = null; if (a) rampa(a, 0, 1200, () => a.pause());
+      },
+      parar() { const a = musica; musica = null; if (a) rampa(a, 0, 600, () => a.pause()); },
+    };
+  })();
+
   function mostrar(m, meu, deles, h2h, aoVivo) {
     const mapa = m.mapName || "";
     const tg = meu.length > 1 || deles.length > 1;
@@ -224,25 +282,47 @@
       $("#b-ele").innerHTML = htmlBarra(ele);
       $("#b-h2h").textContent = h2h && h2h.v + h2h.d > 0 ? `${h2h.v}×${h2h.d}` : "";
     }
+    $("#bonus-eu").innerHTML = tg ? "" : htmlBonus(eu);
+    $("#bonus-ele").innerHTML = tg ? "" : htmlBonus(deles[0]);
+    igualarAbas(); document.fonts.ready.then(igualarAbas);
 
     clearTimeout(timerCartao);
     const c = $("#cartao");
     c.classList.remove("entrando"); void c.offsetWidth; if (P.get("anim") !== "nao") c.classList.add("entrando");
     c.classList.remove("escondido");
     brasas.ligar();
+    abas(false); void $("#bonus-eu").offsetWidth; abas(true);
     $("#barra").classList.add("escondido");
+    const comSom = aoVivo && CARTAO_S !== "0";
+    if (comSom) som.entrar(eu.civKey);
     if (CARTAO_S !== "sempre") {
       timerCartao = setTimeout(() => {
-        $("#cartao").classList.add("escondido"); brasas.desligar();
+        if (comSom) som.sair();
+        $("#cartao").classList.remove("entrando"); $("#cartao").classList.add("escondido"); brasas.desligar(); abas(false);
         if (BARRA !== "nao") $("#barra").classList.remove("escondido");
       }, Number(CARTAO_S) * 1000);
     }
   }
 
   function esconder() {
-    clearTimeout(timerCartao); brasas.desligar();
-    $("#cartao").classList.add("escondido");
+    clearTimeout(timerCartao); clearTimeout(tReserva); pendente = null; brasas.desligar(); som.parar();
+    $("#cartao").classList.remove("entrando"); $("#cartao").classList.add("escondido"); abas(false);
     $("#barra").classList.add("escondido");
+  }
+
+  // cartão grande só quando o JOGO começa (não na tela de carregamento): o vigia_inicio.py vê o replay começar a
+  // crescer e avisa a página pelo OBS (evento "partida-comecou"); o cartão entra ?espera=2 segundos depois.
+  // Sem vigia rodando, entra 25 s depois de a partida aparecer na API (o carregamento leva uns 13 a 20 s).
+  const ESPERA = Number(P.get("espera") ?? 2) * 1000;
+  let pendente = null, tReserva = null, inicioJogo = 0, primeira = true;
+  window.addEventListener("partida-comecou", () => {
+    inicioJogo = Date.now();
+    if (pendente) { const f = pendente; pendente = null; clearTimeout(tReserva); setTimeout(f, ESPERA); }
+  });
+  function agendar(f) {
+    clearTimeout(tReserva); pendente = null;
+    if (Date.now() - inicioJogo < 60000) { setTimeout(f, Math.max(0, inicioJogo + ESPERA - Date.now())); return; }
+    pendente = f; tReserva = setTimeout(() => { if (pendente) { pendente = null; f(); } }, 25000);
   }
 
   async function checar() {
@@ -257,6 +337,7 @@
       EU = ok[0].id; m = ok[0].m;
     } catch (e) { return; }                          // API fora: mantém o que está na tela
     if (!m) return;
+    const eraPrimeira = primeira; primeira = false;
     // X1 ou TG: precisa ter exatamente 2 times (FFA não aparece)
     const aoVivo = !m.finished;
     const meuTime = m.teams.find((t) => t.players.some((p) => p.profileId === EU));
@@ -277,7 +358,9 @@
       tg ? null : confronto(EU, outro.players[0].profileId, m.matchId),
     ]);
     atual = chave;
-    mostrar(m, meu, deles, h2h, aoVivo);
+    const vai = () => { if (atual === chave) mostrar(m, meu, deles, h2h, aoVivo); };
+    // partida que começou com a página já aberta: espera o jogo começar; página aberta no meio da partida: mostra já
+    if (aoVivo && !eraPrimeira && !DEMO) agendar(vai); else vai();
   }
 
   checar();
