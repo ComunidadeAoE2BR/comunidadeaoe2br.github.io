@@ -25,7 +25,7 @@ window.SITE = {
   //   separadas: [ids]                                        -> contas que nunca devem ser escondidas
   contas: {
     principal: {
-      26479408: [26367434, 26400530],   // GAX | Marcio_RTS; Voren (antiga) e Prof. Marcio (série) ficam de fora
+      26479408: [26367434, 26400530, 230085],   // GAX | Marcio_RTS; ficam de fora Voren (antiga), Prof. Marcio (série) e a conta antiga de 2050 (junta o grupo dela inteiro)
     },
     separadas: [],
   },

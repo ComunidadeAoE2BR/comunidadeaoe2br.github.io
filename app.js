@@ -114,9 +114,13 @@
       const d = await pegar("dados/contas.json");
       d.grupos.forEach((g, k) => g.forEach((id) => { if (!sep.has(id)) grupoDe.set(id, "g" + k); }));
     } catch {}
+    // conta principal escolhida à mão: junta os grupos de todas as contas listadas num só
     for (const [prin, outras] of Object.entries(S.contas?.principal || {})) {
-      const g = grupoDe.get(Number(prin)) || "m" + prin;
-      [Number(prin), ...outras.map(Number)].forEach((id) => { grupoDe.set(id, g); fixa.set(g, Number(prin)); });
+      const ids = [Number(prin), ...outras.map(Number)], g = "m" + prin;
+      const velhos = new Set(ids.map((id) => grupoDe.get(id)).filter(Boolean));
+      for (const [id, gg] of grupoDe) if (velhos.has(gg)) grupoDe.set(id, g);
+      ids.forEach((id) => grupoDe.set(id, g));
+      fixa.set(g, Number(prin));
     }
   }
   // fica a principal do grupo (a escolhida à mão, senão a de maior rating); a lista vem em ordem de posição
@@ -204,7 +208,7 @@
     const corte = lista.slice(0, mostrar);
     $("#tab-rank tbody").innerHTML = corte.length
       ? corte.map(([p, pos], i) => linha(p, pos, f, i)).join("")
-      : `<tr><td colspan="8">Ninguém encontrado${aba === "mundo" && busca ? " no que já foi carregado. Clica em “Mostrar mais”." : "."}</td></tr>`;
+      : `<tr><td colspan="8">Não achei ninguém por aqui${aba === "mundo" && busca ? ". No Mundial, carrega mais jogadores e tenta de novo." : "."}</td></tr>`;
     $$("#tab-rank .col-var").forEach((c) => (c.style.display = aba === "br" ? "" : "none"));
     $("#mais-rank").hidden = !(lista.length > mostrar || (aba === "mundo" && !busca && mundo.length < mundoTotal));
     carregarAvatares();
@@ -238,10 +242,10 @@
       const card = (cls, tit, grande, x, det) => `<div class="card-hoje ${cls}"><div class="tit">${tit}</div><span class="grande">${grande}</span>
         <span class="quem">${esc(x.p.name)}</span><span class="det">${det}</span></div>`;
       cards.innerHTML =
-        card("alta", "Maior alta", `▲${alta.v.pos}`, alta, `#${alta.p.rankCountry + alta.v.pos} → #${alta.p.rankCountry}`) +
-        card("queda", "Maior queda", `▼${-queda.v.pos}`, queda, `#${queda.p.rankCountry + queda.v.pos} → #${queda.p.rankCountry}`) +
-        card("alta", "Mais ELO ganho", `+${ganhou.v.elo}`, ganhou, `${ganhou.p.rating - ganhou.v.elo} → ${ganhou.p.rating}`) +
-        card("queda", "Mais ELO perdido", `${perdeu.v.elo}`, perdeu, `${perdeu.p.rating - perdeu.v.elo} → ${perdeu.p.rating}`);
+        card("alta", "Subiu mais posições", `▲${alta.v.pos}`, alta, `#${alta.p.rankCountry + alta.v.pos} → #${alta.p.rankCountry}`) +
+        card("queda", "Caiu mais posições", `▼${-queda.v.pos}`, queda, `#${queda.p.rankCountry + queda.v.pos} → #${queda.p.rankCountry}`) +
+        card("alta", "Ganhou mais rating", `+${ganhou.v.elo}`, ganhou, `${ganhou.p.rating - ganhou.v.elo} → ${ganhou.p.rating}`) +
+        card("queda", "Perdeu mais rating", `${perdeu.v.elo}`, perdeu, `${perdeu.p.rating - perdeu.v.elo} → ${perdeu.p.rating}`);
       $("#hoje-nota").textContent = `Top 200 do Brasil, comparado com a coleta de ${new Date(f.t).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}.`;
       top.filter((x) => Math.abs(x.v.pos) >= 5).sort((a, b) => Math.abs(b.v.pos) - Math.abs(a.v.pos)).slice(0, 12).forEach((x) => {
         itens.push(x.v.pos > 0
@@ -249,7 +253,7 @@
           : `<span class="cai-txt">▼ ${esc(x.p.name)} caiu ${-x.v.pos} posições, agora #${x.p.rankCountry}</span>`);
       });
     } else {
-      cards.innerHTML = '<div class="vazio">As setas de quem subiu e quem caiu aparecem 24 horas depois da primeira coleta. O ranking abaixo já está ao vivo.</div>';
+      cards.innerHTML = '<div class="vazio">O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.</div>';
       $("#hoje-nota").textContent = "O site tira uma foto do ranking a cada 3 horas pra comparar.";
     }
     br.slice(0, 300).filter((p) => p.streak >= 5).sort((a, b) => b.streak - a.streak).slice(0, 8)
@@ -272,7 +276,7 @@
         try { const d = await pegar(`${API}/leaderboards/rm_1v1?search=${encodeURIComponent(eu.name)}`); const x = d.players.find((p) => p.profileId === EU); if (x) m = ` · #${nf(x.rank)} no mundo`; } catch {}
         $("#eu-rank").innerHTML = `⚔️ <b>MARCIO_RTS</b> agora: <b>#${eu.rankCountry}</b> no Brasil · <b>${eu.rating}</b> de rating${m}`;
       }
-      $("#rank-hora").textContent = `Ao vivo · atualizado às ${hora()} · de ${S.atualizarRankingMin} em ${S.atualizarRankingMin} min`;
+      $("#rank-hora").textContent = `Ao vivo · atualizado às ${hora()} · nova olhada a cada ${S.atualizarRankingMin} min`;
       await desenharRanking();
       desenharClas();
       hojeETicker();
@@ -325,7 +329,7 @@
         .sort((a, b) => b.melhorBR - a.melhorBR);
       const nBR = partidas.reduce((s, m) => s + m.players.filter((p) => p.country === "br").length, 0);
       conta($("#st-jogando"), nBR);
-      $("#jogando-hora").textContent = `${nBR} brasileiros em ${partidas.length} partidas · atualizado às ${hora()}, de ${S.atualizarJogandoMin} em ${S.atualizarJogandoMin} min`;
+      $("#jogando-hora").textContent = `${nBR} brasileiros em ${partidas.length} partidas · atualizado às ${hora()}, a cada ${S.atualizarJogandoMin} min`;
       desenharJogando();
     } catch {
       $("#jogando-hora").innerHTML = '<span class="erro">Não consegui ver as partidas agora.</span>';
@@ -346,7 +350,7 @@
         <div class="cab"><span><b>${esc(m.mapName || "Mapa")}</b> · ${esc(m.leaderboardName || m.gameModeName || "")}</span><span>${Math.floor((Date.now() - new Date(m.started)) / 60000) < 1 ? "começou agora" : "há " + quando(m.started)}</span></div>
         ${blocos}
         <a class="ver" href="https://www.aoe2companion.com/matches/${m.matchId}" target="_blank" rel="noopener">👁 Ver a partida</a></div>`;
-    }).join("") : '<div class="vazio">Nenhum brasileiro nesse modo agora.</div>';
+    }).join("") : '<div class="vazio">Nenhum BR nesse modo agora. Bora conferir outra aba.</div>';
     $("#mais-partidas").hidden = lista.length <= mostrarP;
   }
   $$("#jogando .aba").forEach((b) => b.addEventListener("click", () => {
@@ -385,13 +389,13 @@
     const vivos = res.filter((r) => r.on).sort((a, b) => ((b.c === "marcio_rts") - (a.c === "marcio_rts")) || (aoe(b) - aoe(a)));
     const off = res.filter((r) => !r.on);
     const img = (c) => esc(avTw[c] || "img/selo.png");
-    $("#lives-hora").innerHTML = `${vivos.length ? `<i class="ponto"></i> ${vivos.length} ao vivo agora` : "Ninguém da lista ao vivo agora"} · conferido às ${hora()}, de ${S.atualizarLivesMin} em ${S.atualizarLivesMin} min`;
+    $("#lives-hora").innerHTML = `${vivos.length ? `<i class="ponto"></i> ${vivos.length} ${vivos.length === 1 ? "canal" : "canais"} ao vivo agora` : "Ninguém da lista ao vivo agora"} · conferido às ${hora()}, a cada ${S.atualizarLivesMin} min`;
     $("#lista-lives").innerHTML = vivos.length ? vivos.map((r, i) => `
       <a class="live" style="animation-delay:${i * 60}ms" href="https://twitch.tv/${r.c}" target="_blank" rel="noopener">
         <img src="${img(r.c)}" alt="" loading="lazy">
         <div><span class="canal">${esc(r.nome)}<span class="badge-on">AO VIVO</span></span>
         <span class="titulo">${esc(r.jogo)} · ${esc(r.titulo)}</span></div></a>`).join("")
-      : '<div class="vazio">Ninguém ao vivo agora. Entra no Discord pra ser avisado quando alguém abrir live.</div>';
+      : '<div class="vazio">Ninguém da lista ao vivo por enquanto. Cola no Discord pra ser avisado quando alguém abrir live.</div>';
     $("#off-resumo").textContent = `Offline agora (${off.length})`;
     $("#lista-off").innerHTML = off.map((r) => `<a href="https://twitch.tv/${r.c}" target="_blank" rel="noopener"><img src="${img(r.c)}" alt="" loading="lazy">${esc(r.nome)}</a>`).join("");
   }
@@ -448,7 +452,7 @@
       })
       .sort((a, b) => b.membros.length - a.membros.length || b.media - a.media);
     const max = clas[0] ? clas[0].membros.length : 1;
-    $("#clas-nota").textContent = `${clas.length} clãs com ${S.claMinAtivos} ou mais brasileiros que jogaram ranked 1v1 nos últimos ${S.claDiasAtivo} dias, do maior pro menor. Clica pra ver os membros.`;
+    $("#clas-nota").textContent = `${clas.length} clãs com ${S.claMinAtivos} ou mais brasileiros que jogaram ranked 1v1 nos últimos ${S.claDiasAtivo} dias, do maior pro menor. Clica num clã pra ver os membros.`;
     $("#lista-clas").innerHTML = clas.slice(0, mostrarClas).map((c, i) => `
       <button class="cla ${c.nome === S.meuClan ? "meu" : ""} ${c.nome === claAberto ? "ativo" : ""}" data-cla="${esc(c.nome)}" style="animation-delay:${Math.min(i, 20) * 30}ms">
         <span class="crista">${brasao(c.nome, 46)}<span class="pos-cla">${i + 1}</span></span>
@@ -603,7 +607,7 @@
         return `<li><span class="data">${new Date(p.data).toLocaleDateString("pt-BR")}</span><a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.titulo)}</a>${novo}</li>`;
       }).join("");
     } catch {
-      lista.innerHTML = '<li>Não consegui ler as notas agora. <a href="https://www.ageofempires.com/news/" target="_blank" rel="noopener">Abrir as notícias oficiais</a>.</li>';
+      lista.innerHTML = '<li>As notas não carregaram agora. <a href="https://www.ageofempires.com/news/" target="_blank" rel="noopener">Abrir o site oficial</a>.</li>';
     }
   }
 
@@ -612,13 +616,13 @@
   // ======================================================================
   async function procurarOverlay() {
     const q = $("#ov-busca").value.trim(); const box = $("#ov-res");
-    if (q.length < 2) { box.innerHTML = '<p class="nota">Digita pelo menos 2 letras do nick.</p>'; return; }
+    if (q.length < 2) { box.innerHTML = '<p class="nota">Manda pelo menos 2 letras do nick.</p>'; return; }
     box.innerHTML = '<p class="nota">Procurando…</p>';
     try {
       const d = await pegar(`${API}/leaderboards/rm_1v1?search=${encodeURIComponent(q)}`);
       const l = d.players.slice(0, 8);
       box.innerHTML = l.length ? l.map((p) => `<button class="ov-op" type="button" data-id="${p.profileId}">${avatar(p.profileId, p.name)}${bandeira(p.country)} <b>${esc(p.name)}</b> <span>${p.rating} · #${nf(p.rank)} no mundo</span></button>`).join("")
-        : '<p class="nota">Não achei ninguém com esse nick no ranking 1v1. Confere a grafia (o nick do jogo, não o da Steam).</p>';
+        : '<p class="nota">Não achei esse nick no ranking 1v1. Confere a grafia do jogo, não a da Steam.</p>';
       carregarAvatares();
     } catch { box.innerHTML = '<p class="erro">Não consegui procurar agora. Tenta de novo daqui a pouco.</p>'; }
   }
