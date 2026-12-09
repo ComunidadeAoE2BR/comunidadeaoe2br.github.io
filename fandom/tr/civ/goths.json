@@ -1,0 +1,132 @@
+{
+ "tipo": "civ",
+ "titulo": "Goths",
+ "url": "https://ageofempires.fandom.com/wiki/Goths",
+ "visao": [
+  "Gotlar, Age of Empires II'deki bir Orta Avrupa medeniyetidir. Ortaçağ'daki Cermen Got kabilelerine ve krallıklarına, özellikle de Vizigotlar'a ve Ostrogotlar'a dayanırlar. Piyadelere odaklanırlar.",
+  "Gotlar en iyi piyade medeniyetlerinden biridir. Başlıca avantajları daha hızlı üretim hızı ve Çağlar boyunca artan büyük indirimdir. Bu, erken oyunda etkili bir piyade ordusu, geç oyunda ise harika bir piyade ordusu sağlar. Özel birimleri Huskarl, düşük temel yakın dövüş zırhına sahip, yüksek delici zırhlı, hareketli ve okçulara karşı etkili bir piyade birimidir; piyadenin okçulara ve süvarilere karşı yaşadığı geleneksel taş-kağıt-makas dengesini tersine çevirir. Temel maliyetlerine göre en pahalı piyade birimlerinden biri olmasına rağmen, tüm oyundaki okçu karşıtı en iyi birim olduğu söylenebilir. Ayrıca Kışla'dan üretilmelerini sağlayan Anarşi ile de güçlenirler. Perfüzyon ile birlikte geç oyun piyadeleri kolayca yenilenir ve etkili kalır.",
+  "Gotların erken oyunda etkili bir ekonomisi de vardır; avcıları daha fazla taşıma kapasitesine sahiptir ve ek yiyecek toplar. Ayrıca Dokuma Tezgahı'nı anında geliştirebilirler; bu, avlanırken Karanlık Çağ'da hafif bir üstünlük sağlar ve diğer medeniyetler Dokuma Tezgahı'nı geliştirmek zorundayken onlara bir Köylü avantajı kazandırır. Got teknoloji ağacı, piyadelerine asgari desteği sunar: daha güçlü piyadelere karşı Tüfekçiler, kuşatmaya karşı Bombardıman Topları ve düşman Tüfekçilerine karşı Akıncılar.",
+  "Gotların, bir kısmı piyadelerini de etkileyen birkaç belirgin zayıf yanı vardır. Gambesonlar'ın ve Plaka Örme Zırh'ın eksikliği, piyadelerinin tek tek bakıldığında istatistiksel olarak zayıf olduğu anlamına gelir. Ayrıca piyadeleri meşhur bir ölüm topudur, ancak piyadeye karşı yakın dövüş karşıtlarına sahip medeniyetler (Töton Şövalyesi ve Zırhlı Atlı gibi), barutlu silahlar veya Kuşatma Mancınığı zorlu rakipler olabilir.",
+  "Piyadelerinin dışında Gotların seçenekleri sınırlıdır. Erken oyunda makul okçuları vardır, ancak Arbaletçi ve Zihgir'in eksikliği onları Kale Çağı'ndan sonra şüpheli kılar. Buna karşın Tüfekçilerini tamamen geliştirebilirler ve sağlam Akıncıları vardır. Süvarileri genel olarak vasattır; Nesil, Hayvancılık ve Hüssarlar'a sahiptir, ancak Plaka Donatmalı Zırh ve Paladin'den yoksundur. Bu, süvarilerini Kale Çağı'nda kullanılabilir, Hüssarları ise gerektiğinde yeterli bir seçenek yapar. Savunmaları kötü şöhretli biçimde zayıftır; hem Taş Sur'ları hem de Nöbetçi Kuleleri yoktur. Kuşatma Atölyesi, Şahmerdan, Kuşatma Mancınığı ve Kuşatma Mühendisleri olmadığı için sönüktür. Donanmaları epeyce kullanılabilir, ancak Kuru Havuz eksik olduğundan gemileri yavaştır. Got Keşişleri ortalamanın çok altındadır; on teknolojiden dördü eksiktir (çok önemli Kurtarılma ve Blok Baskı teknolojileri dahil).",
+  "Gotlar oynaması basit ve güçlü bir medeniyettir. Ancak seçenekleri sınırlı ve kısıtlıdır."
+ ],
+ "bonus": [
+  "#uu",
+  "Huskarl: Okçulara dayanıklı piyade birimi.",
+  "#ut",
+  "Anarşi: Huskarl'ların Kışla'da üretilmesini sağlar.",
+  "Perfüzyon: Kışla'nın çalışma hızını +%100 artırır.",
+  "#cb",
+  "Piyade birimleri Karanlık/Feodal/Kale/İmparatorluk Çağı'nda %15/%20/%25/%30 daha ucuzdur.",
+  "Piyade birimleri Feodal/Kale/İmparatorluk Çağı'nda Standart Binalara karşı +1/+2/+3 saldırı bonusuna sahiptir.",
+  "Avcılar +15 yiyecek taşır; av %20 daha uzun sürer.",
+  "Dokuma Tezgahı anında geliştirilir.",
+  "İmparatorluk Çağı'nda +10 nüfus sınırı.",
+  "#tb",
+  "Kışlalar %20 daha hızlı çalışır."
+ ],
+ "historia": [
+  "Gotlar, Tuna Nehri sınırında yaşayan ve Romalılar tarafından MS birinci yüzyıldan beri bilinen bir Cermen kabilesiydi. Hunlar Orta Asya'dan batıya hareket edince baskı altında kalıp yerlerinden edilen Gotlar, ilerleyen akın ordularından kaçmak için batıya, Avrupa'ya ve Tuna Nehri'nin ötesine geçti. Roma'nın düşüşüne katıldıktan sonra, Erken Ortaçağ boyunca Batı Roma İmparatorluğu'ndan geriye kalanlar için diğer barbarlarla çekişti.",
+  "Bildiğimiz kadarıyla Gotlar, Baltık'taki Gotland adasından çıktı ve Orta Avrupa'dan güneye göç ederken iki gruba ayrıldı. Batı Gotları olarak da bilinen Vizigotlar, ikinci yüzyılda günümüz Romanya'sına yerleşti. Doğu Gotları olarak da bilinen Ostrogotlar ise daha doğuda, Karadeniz'in kuzeybatı kıyısına yerleşti. MS 376'da Vizigotlar, Hunlar tarafından günümüz Romanya'sından sürüldü ve Tuna'nın güneyine geçti. Güçlerinin kadın, erkek ve çocuk olarak 60.000 kişi olduğu tahmin edilir. Konstantinopolis'ten gelen bir Roma ordusunu yendiler, Tuna'nın güneyine kısa süreliğine yerleştiler ve ardından İtalya'ya doğru ilerlediler. 409'da kralları Alarik önderliğinde Roma'yı yağmaladılar, sonra kuzeye, Galya'ya geçtiler. Romalılar onlara Galya'nın güneybatısını verdi. Oradan egemenliklerini sonunda günümüz İspanya ve Portekiz'inin tamamına yaydılar. Ostrogotlar Hun egemenliğinden kurtuldu ve beşinci yüzyılın sonlarında kuzenlerinin ardından İtalya'ya geçti. İstilaya, o sırada naip olarak hüküm süren barbarı tahttan indirmek isteyen Doğu imparatoru tarafından teşvik edildiler. Zaten günümüz İsviçre'sinin ve Balkanlar'ın kralı olan Theodorik önderliğinde Gotlar 488'de İtalya'ya girdi ve fethi 493'te tamamladı. Theodorik'in krallığı, 526'daki ölümünün ardından uzun sürmedi. Bizanslılar, bir veraset mücadelesini bahane ederek 536'da büyük generalleri Belisarios komutasında İtalya'ya bir ordu gönderdi. Bizanslılar İtalya'yı yeniden ele geçirip Batı'daki eski Roma İmparatorluğu'nu diriltmeyi umuyordu. Savaş uzadı; veba ve kıtlıkla birleşince kırsalı harap etti. 552'de Ostrogotlar İtalya'da sonunda yenildi. Altıncı yüzyılın sonlarında kuzey İtalya'yı Lombardlar denen yeni bir barbar grup istila ettiğinde ayrı bir grup olarak yok oldular. Vizigot krallığı biraz daha uzun yaşadı. Beşinci yüzyılın sonlarında Frankların kralı Klovis, Vizigotlar'ı Fransa'dan sürüp Pireneler'in ötesine itti. Klovis'in ölümünden sonra krallığı parçalandı ve Vizigotlar geçici olarak rahat bırakıldı. 711'de güneyden yeni bir tehdit belirdi. İslam orduları Kuzey Afrika'dan geçti ve son Got krallığını dört yılda yıktı. Gotlar, Roma'yı yağmalayan ilk kavim olarak ve böylece Avrupa'daki antik dünya düzeninin son çöküşünü başlatan kavim olarak hatırlanır. Buna karşın Roma'ya duydukları hayranlık ve onu korumaya yönelik çabaları, Roma kültürünün büyük bölümünün hayatta kalmasını sağladı. Örneğin İtalya, Fransa, İspanya, Portekiz ve Romanya'nın modern dilleri, sonraki yerleşimcilerin etkilediği Latinceden türemiştir. İngiltere'de olduğu gibi Almancanın çeşitlemeleri değildirler.",
+  "Gotlar, geç dönemlerinde Roma İmparatorluğu ile sürekli savaşan, Roma'yı dize getirmesiyle ve tüm Avrupa'yı dolaşıp yanlarında yıkım getirmesiyle bilinen Doğu Cermen kabilelerinden oluşan bir topluluktu. İmparatorluğun çöküşünün ardından Gotlar, İtalya'ya yerleşen Ostrogotlar'a (Doğu Gotları) ve sonradan Portekiz ve İspanya olacak bölgeye yerleşen Vizigotlar'a (Batı Gotları) ayrıldı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "(Elit) Huskarl'lar 26 (16) saniyede üretilir, 4 (6) delici zırha sahiptir, Okçulara karşı +3 (+4) saldırı bonusu vardır, 0,9 hareket hızına sahiptir ve temel maliyetleri 80 yiyecek, 40 altındır.",
+    "Elit olmayan Huskarl'lar 26 saniyede üretilir.",
+    "Piyade birimleri Feodal/Kale/İmparatorluk Çağı'nda %10/%15/%25 daha ucuzdur."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Anarşi eklendi.",
+    "Perfüzyon eklendi.",
+    "(Elit) Huskarl'lar 6 (8) delici zırha sahiptir, Okçulara karşı +6 (+10) saldırı bonusu vardır ve 1,05 hareket hızına sahiptir.",
+    "Elit olmayan Huskarl'lar 16 saniyede üretilir.",
+    "Yeni medeniyet bonusu: Avcıların taşıma kapasitesi 50'dir.",
+    "Yaban domuzlarına kendi zırh sınıfları verildi (daha önce kuşatma silahlarıyla paylaşıyorlardı). Bu, Köylülerin artık kuşatma silahlarına ekstra hasar vermediği anlamına gelir.",
+    "1.0b yamasıyla piyade birimleri Feodal Çağ'dan itibaren %35 daha ucuzdur."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Çarklı Vinç teknoloji ağacından kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Kundakçılık eklendi.",
+    "4.8 yamasıyla Ok Yarıkları teknoloji ağacından kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "35584 güncellemesiyle piyade indirimi Karanlık Çağ'da da geçerlidir.",
+    "36202 güncellemesiyle:",
+    "Piyade birimleri Karanlık/Feodal/Kale/İmparatorluk Çağı'nda %20/%25/%30/%35 daha ucuzdur.",
+    "Kundakçılık'a erişimlerini kaybederler.",
+    "Yeni medeniyet bonusu: Piyadeler Feodal/Kale/İmparatorluk Çağı'nda Standart Binalara karşı +1/+2/+3 saldırı bonusu kazanır.",
+    "36906 güncellemesiyle medeniyet bonusu olarak bedava Dokuma Tezgahı kazanırlar.",
+    "42848 güncellemesiyle Dokuma Tezgahı artık bedava veya otomatik değildir, ancak anında geliştirilebilir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle yeni bir medeniyet bonusu kazanırlar: avdan elde edilen yiyecek %20 daha uzun sürer."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "83607 güncellemesiyle Toplu Kalyon yerini Dromon'a bırakır."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle:",
+    "Piyade birimleri Karanlık/Feodal/Kale/İmparatorluk Çağı'nda %15/%20/%25/%30 daha ucuzdur.",
+    "(Elit) Huskarl'ların temel maliyeti 75 yiyecek, 35 altındır.",
+    "(Elit) Huskarl'ların yalnızca Kale'lerde geçerli temel üretim süresi 16 saniyeden 13 saniyeye düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle Gotların avcılarının saldırgan avlanabilir hayvanlara karşı artık +5 saldırısı yoktur."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Gotlar Çarklı Vinç'e erişim kazanır."
+   ]
+  }
+ ],
+ "trivia": [
+  "Gotların medeniyet simgesi, Geç Antik Çağ'da ve erken Ortaçağ'da kullanılan tipik yuvarlak bir kalkandır; üzerindeki kartal sembolü Ostrogot ve Vizigot fibulalarından esinlenmiştir.",
+  "Definitive Edition'daki Got kullanıcı arayüzü görseli, kökeni İranlı göçebe (İskit ve Sarmat) kasklarına dayanan, göçleri sırasında Batı Avrupa'ya ulaşan ve 6. yüzyıla gelindiğinde Gotlar ve Franklar gibi Cermen halkları arasında en yaygın kullanılan kask olan bir Spangenhelm'dir. Definitive Edition'dan önce görselde Lewis satranç taşlarındaki Şah figürü yer alıyordu; bu garipti, çünkü o satranç taşları İskoçya'da bulunmuştu.",
+  "Gotların Age of Empires II'de ağır piyade akını yapan bir medeniyet olarak betimlenmesi tarihsel olarak biraz doğrudur; ancak dönemin yazarları Got ağır, hafif ve menzilli süvarilerinin destekleyici rolünü de kabul etmişti. Bu, oyunda kısmen yansıtılmıştır: erken oyunda sağlam (genel de olsa) süvarilere erişebilirler, bunlar İmparatorluk Çağı'nda geride kalır.",
+  "Gotlar oyundaki en zayıf savunmalardan birine sahiptir; tüm kule geliştirmelerinden ve Bombardıman Kulesi'nden yoksundurlar ve Definitive Edition'da Kumanlar eklenene kadar Taş Sur ve Kapı inşa edemeyen tek medeniyetti.",
+  "Ensemble Studios'un beşinci Tasarım Belgesi'ne (17 Temmuz 1998 tarihli) göre, Gotların hiç Taş Sur'unun olmamasının ilham kaynağı, Totila'nın Got Savaşı'nda izlediği stratejidir: Totila ele geçirdiği şehirlerin surlarını yıkardı; böylece kuşatma savaşlarından kaçınıyor (Bizanslıların kuşatma silahları daha iyiydi) ve Bizanslıları sayısal üstünlüğün Gotlarda olduğu açık arazide savaşmaya zorluyordu. Bu stratejiyi Gotların Vandal akrabaları da daha önceki Vandal Savaşı'nda izlemişti. Elbette Gotlar aslında normalde sur inşa edebiliyordu; Vizigotlar, 5. ile 8. yüzyıllar arasında Batı Avrupa'da yeni (surlu) şehirler kuran tek halktı bile.",
+  "The Conquerors'ta Gotlar iki özel teknolojiye sahip tek medeniyettir. Bunun yan etkisi olarak The Forgotten'da yeni bir özel teknoloji almayan tek medeniyet oldular.",
+  "The Conquerors kılavuz kitapçığında Gotlar, diğer medeniyetlerin özel birimleriyle temsil edilmesinin aksine bir Hüssar ile temsil edilir. Bu muhtemelen bir hatadır, çünkü \"Huskarl\" ve \"Hussar\" kulağa benzer gelir ve alfabetik olarak art arda gelir.",
+  "36202 güncellemesinden beri Gotlar, Kundakçılık'tan yoksun tek medeniyettir; bu, binalara karşı saldırı bonusu olan medeniyet bonuslarını dengelemek için yapıldı.",
+  "37650 güncellemesinden önce Gotlar Erzaklar'dan yoksun tek medeniyetti; bunun nedeni muhtemelen medeniyet bonusu olarak piyadeleri için zaten daha güçlü bir indirimin bulunmasıydı.",
+  "Gotların bedava Dokuma Tezgahı bonusu aslında The Conquerors'ın 1.0b yamasında Aztekler'e verilmişti. The Forgotten'da Aztek bonusu, oyun başında +50 altın olarak değiştirildi.",
+  "Senaryo Düzenleyicisi'ndeki şu kahramanlar Gotlar temalıdır: Got Theodorik, Got Alarik ve Ataulf.",
+  "Hayranlar arasında yaygın bir şakaya göre, Gotların barutlu birimlerin çoğuna (Tüfekçi, Bombardıman Topu ve Return of Rome'da Dromon'la değiştirilene kadar Toplu Kalyon) erişimi olduğunda oyundaki tarihsel doğruluk şikayetleri anlamsızlaşır, çünkü hem Ostrogot hem de Vizigot krallıkları barutun icadından yüzyıllar önce yıkılmıştı. Ancak Gotların, hepsi barutu yaygın biçimde kullanan ama Age of Empires II: The Age of Kings'e dahil edilmeyen Portekizliler'in, İspanyollar'ın ve İtalyanlar'ın öncüleri olduğu da yaygın (resmi olmasa da) bir mazerettir. Bir diğeri, Kırım Gotlarının bağımsızlıklarını ancak barutun yaygın olduğu 1475'te Türkler'e kaybettiğine dikkat çekmektir.",
+  "Gotlar ve Tötonlar, The Age of Kings'te ortak seslendirmeleri olan tek medeniyetlerdi. The Conquerors sonradan Hunlar'ı Moğollar'la aynı seslendirmelerle, The Forgotten ise İtalyanlar'ı Bizanslılar'la aynı seslendirmelerle ekledi.",
+  "Gotlar, Definitive Edition güncellemeleri boyunca aldığı birçok değişiklik, çok öngörülebilir ve tek boyutlu olması (tek seçeneğin piyade olması) nedeniyle rekabetçi sahnede vasat sayılması gibi etkenlerle, tartışmalı biçimde ele alınan medeniyetlerden biri olarak görülür. Karanlık Çağ'daki eski büyük indirimleri Milis akınını tüm oyuncular için çok can sıkıcı yapıyordu; binalara karşı değiştirilen bonusları ve Kundakçılık'ın kaybı onları yalnızca Kale Çağı'nda etkiledi ve Milis akınları ciddi biçimde zayıfladı. Yeni bedava Dokuma Tezgahı bonusu ekonomik avantaj sağladı, ancak Köylülerinin Karanlık Çağ'da bedava korunması ve Yaban domuzlarına karşı ekstra saldırı nedeniyle çeşitli yorumcuların ve usta oyuncuların gözünde \"Laming medeniyeti\" (düşmanın evcilleştirilebilir hayvanlarını, geyiklerini ve yaban domuzlarını çalmak veya öldürmek) ünü de kazandırdı. Ayrıca Nomad haritalarında erken Köylü dövüşlerinde çok büyük bir avantaj verdi ve sonunda Dokuma Tezgahı'nın bedava yerine anında geliştirilmesiyle sonuçlandı. Bu hâlâ çağ atlamadan önce fazladan bir Köylü sağlar, ancak Drush potansiyelini kısıtlar. Sonunda avlanma bonusu, avlanan hayvanlardan elde edilen yiyeceğin daha uzun sürmesini de sağladı. Bu, saldırı potansiyellerini büyük ölçüde artırdı; öyle ki artık yüksek seviyeli oyunda uygulanabilir bir seçim sayılıyorlar, ancak öngörülebilirlikleri hâlâ onları sınırlıyor.",
+  "Gotlar, tamamen geliştirilmiş birim sayısı açısından en az ikinci medeniyettir, yalnızca Gurjaralar'ın önündedir; yalnızca Tüfekçileri tamamen geliştirilebilir.",
+  "Hunlar ve Gotlar hem bonuslarında hem de temalarında benzerlikler taşır. Tarihsel olarak her iki grup da Batı Roma İmparatorluğu'nun çöküşünde rol oynadı. Oyunda iki medeniyetin özel birimleri de yüksek delici zırha sahiptir ve binaları yıkmada üstündür; her birinin bir çekirdek birimi ucuzlatan bonusu (Hunlar için Okçu Süvariler, Gotlar için piyadeler), nüfus sınırını artıran bir bonusu, Ahırlarını ve Kışlalarını sırasıyla %20 daha hızlı çalıştıran bir takım bonusu vardır ve ayrıca özel birimlerinin bu binalarda üretilmesini sağlayan özel teknolojilere (Yağmacı ve Anarşi) sahiptir. Her birinin yaygın bir binası da eksiktir (sırasıyla Ev ve Taş Sur); bu da sur örme yeteneklerini etkiler ve genel olarak kötü savunmaları vardır, çünkü tüm kule geliştirmelerinden ve Tahta Perde'den yoksundurlar.",
+  "Oyun içi tarih bölümü, Gotların asıl anavatanı olarak İsveç'in Gotland adasını gösterir. Bu güçlü bir olasılık olsa da başka kuramlar onları yine İsveç'teki Götaland ile ilişkilendirir ve yerli Geatlar'ı asıl nüfusun kalıntıları olarak görür; ya da adların etimolojik olarak ilişkili olduğunu tek bir coğrafi kökene işaret etmeden kabul eder."
+ ]
+}

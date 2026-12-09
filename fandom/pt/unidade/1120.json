@@ -1,0 +1,80 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ballista Elephant (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Ballista_Elephant_(Age_of_Empires_II)",
+ "visao": [
+  "O Elefante Balista é a unidade única dos Khmers em Age of Empires II HD: Rise of the Rajas. É uma unidade de cerco de cavalaria que dispara virotes como um Escorpião. Os Elefantes Balista são um dos únicos 5 tipos de unidade que podem cortar árvores; os outros são o Aldeão, o Trabuco, o Onagro (de Cerco) e a Carroça de Foguete Pesada.",
+  "Os Elefantes Balista podem ser melhorados para Elefantes Balista de Elite na Idade Imperial.",
+  "A principal vantagem do Elefante Balista sobre o Escorpião comum é o maior grau de autossuficiência. Isso se deve à combinação de pontos de vida muito mais altos e da ausência de alcance mínimo. A falta de alcance mínimo também os torna melhores que os Escorpiões no microgerenciamento. Combinar Hussardos com o Elefante Balista é a melhor forma de ajudá-los, pois os Hussardos dão aos Elefantes Balista a velocidade e o apoio antiaríete de que precisam.",
+  "Embora tenham o mesmo dano de atravessamento dos Escorpiões, o projétil do Elefante Balista funciona de modo diferente: ele só percorre um pouco além do alvo antes de cair no chão, enquanto o projétil do Escorpião sempre percorre seu alcance máximo, não importa a que distância esteja o alvo. Isso significa que, se o Elefante Balista disparar contra um alvo próximo, o projétil atingirá o chão bem cedo.",
+  "A principal concorrência do Elefante Balista é uma composição de Elefantes de Batalha de Elite e Escorpiões Pesados. A principal vantagem dos Elefantes Balista é o custo menor, tanto em investimento quanto por unidade, o que os torna melhores em partidas 1 contra 1. Por outro lado, eles não têm o dano dos Escorpiões Pesados, de modo que Elefantes de Batalha de Elite e Escorpiões Pesados são melhores em partidas em equipe.",
+  "Como o Elefante Balista é classificado internamente como unidade de cavalaria, ele tem muitas diferenças em relação às unidades de cerco normais. Os Monges podem curá-los e convertê-los sem precisar de Redenção. Eles também podem se abrigar em Castelos e são afetados por tecnologias do Estábulo e pelas tecnologias de armadura da cavalaria.",
+  "O principal contra-ataque aos Elefantes Balista é o Onagro, que causa um dano bônus substancial contra eles. Além disso, eles sofrem dano bônus de unidades anti-elefante, como Alabardeiros e Cameleiros Pesados. No entanto, a falta de alcance mínimo e o ataque à distância significam que conseguem repelir essas unidades em boa medida, se estiverem protegidos. Também são muito caros e geralmente não são usados até a Idade Imperial. Aríetes e Elefantes de Cerco também são contra-ataques muito potentes, pois ambos têm armadura de perfuração alta o bastante para reduzir o dano dos Elefantes Balista a apenas 1 por disparo, e ambos têm dano bônus contra armas de cerco, de modo que causam dano severo quando estão perto deles. Camelos Flamejantes também podem ser bons contra um grande grupo deles, por causa do raio de explosão. Contudo, a falta de qualquer armadura de perfuração significa que alguns podem ser destruídos antes de alcançar os Elefantes Balista.",
+  "Ao contrário do Escorpião, o Elefante Balista pode cortar árvores. Isso pode ser incrivelmente útil em mapas com florestas densas, como Black Forest ou Arena, especialmente considerando que ele é a única unidade disponível na Idade dos Castelos capaz de fazer isso. No entanto, é demorado, pois apenas uma árvore é cortada a cada disparo."
+ ],
+ "historia": [
+  "O elefante é um dos animais militares mais importantes da era khmer. O escritor chinês Ma Duanlin afirmou que Suryavarman II (1113-1150) tinha uma força de não menos que 200.000 elefantes. Vários relevos que sobreviveram dos séculos XII e início do XIII também mostram que os khmers montavam balistas ou bestas sobre elefantes, ao menos a título experimental."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Os Elefantes Balista de Elite têm 290 pontos de vida.",
+    "Os Elefantes Balista (de Elite) têm 8 (9) de ataque.",
+    "Os virotes secundários dos Elefantes Balista (com Besta Dupla) não são afetados por Química.",
+    "Os Elefantes Balista têm -2 de armadura de cavalaria, -2 de armadura de elefante e -2 de armadura de arma de cerco.",
+    "Os Elefantes Balista têm +8 de bônus de ataque contra navios. Com o patch 5.8, a classe de armadura do Navio de Pesca foi separada da classe de armadura de navio. Os Elefantes Balista têm contra a nova classe de armadura o mesmo bônus que têm contra a classe de armadura de navio."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Química agora afeta corretamente os virotes secundários dos Elefantes Balista.",
+    "Corrigido o problema da inconsistência no ataque do Elefante Balista.",
+    "No lançamento, as tecnologias de armadura do Elefante Balista tinham um bug: a versão que não era de Elite só recebia armadura de perfuração das tecnologias da Ferraria para cavalaria, enquanto a versão de Elite recebia apenas armadura corpo a corpo. Se o jogo fosse iniciado na era pós-imperial (por exemplo, Mata-Mata), os Elefantes Balista só teriam a armadura corpo a corpo melhorada. Esse bug foi corrigido depois, mas não foi mencionado nas notas do patch."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 61321, os Elefantes Balista (de Elite) têm 10 (11) de ataque.",
+    "Ataques que ignoram armadura podiam ser usados contra os Elefantes Balista, ao contrário das outras unidades de cerco, que se tornaram imunes na atualização 61321. Com a atualização 73855, os Elefantes Balista agora resistem a ataques que ignoram armadura, assim como os navios, as outras unidades de cerco e as construções.",
+    "Com a atualização 81058, os Elefantes Balista têm 0 de armadura de cavalaria, 0 de armadura de elefante e 0 de armadura de arma de cerco. Eles também ganham a classe de armadura de cerco pesado, com +20 de armadura."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 125283, os projéteis dos Elefantes Balista (de Elite) são afetados por Balística."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, os Elefantes Balista (de Elite) têm 9 (10) de ataque."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015, a armadura de Cerco Pesado tem +10 de armadura de cerco pesado. Os Elefantes Balista de Elite têm 280 pontos de vida."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, a classe de armadura do Navio de Pesca se tornou redundante, e os Elefantes Balista não têm mais nenhum bônus contra ela."
+   ]
+  }
+ ],
+ "trivia": [
+  "Ao contrário da maioria das outras unidades de cerco que não são suicidas, o Elefante Balista pertence à classe de unidade “Cavalaria” (em vez das classes “Balista” ou “Arma de Cerco”). Como consequência:",
+  "O Elefante Balista pode ser curado por um Monge (em vez de precisar ser reparado por um Aldeão) ou abrigado em um Castelo ou em uma Krepost aliada. Também pode ser convertido sem Redenção.",
+  "O Elefante Balista se beneficia das tecnologias do Estábulo e das tecnologias de armadura da cavalaria. Não se beneficia das tecnologias de ataque corpo a corpo porque, ao contrário das outras unidades de cavalaria, não tem ataque corpo a corpo.",
+  "Mesmo que os aríetes tenham um alto bônus de ataque contra os Elefantes Balista, eles não os atacam automaticamente, sendo preciso mandá-los fazer isso manualmente.",
+  "O Elefante Balista é a única unidade militar da Idade dos Castelos capaz de cortar árvores.",
+  "Se um Elefante Balista atacar o alvo à distância corpo a corpo, os projéteis não voarão em linha reta nem causarão dano de atravessamento como de costume. Em vez disso, os projéteis simplesmente cairão sobre o primeiro alvo (de modo parecido com as flechas de uma torre com Fossos Mortais pesquisados). Isso acontece porque a área de surgimento de projéteis da unidade fica diretamente acima dela, o que faz o vetor de direção apontar verticalmente para baixo.",
+  "Como os projéteis do Elefante Balista têm uma animação de projétil de unidade morta já existente (que provavelmente surge dentro do objeto que o Elefante Balista está atacando após a colisão), eles causam +1 de dano adicional contra construções (não afeta unidades). Não existem animações de “unidade morta” desse tipo para projéteis de outras unidades do estilo balista (Escorpiões ou Caravelas).",
+  "Desde a atualização 37650 da Definitive Edition, cabeças de elefante aparecem espiando para fora dos Navios de Transporte carregados com 10 Elefantes Balista ou outras unidades de elefante."
+ ]
+}

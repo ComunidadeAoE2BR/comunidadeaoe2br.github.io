@@ -1,0 +1,126 @@
+{
+ "tipo": "civ",
+ "titulo": "Slavs",
+ "url": "https://ageofempires.fandom.com/wiki/Slavs",
+ "visao": [
+  "Os Eslavos são uma civilização do Leste Europeu introduzida em Age of Empires II HD: The Forgotten, representando os eslavos orientais. São baseados em vários principados e cidades-Estado da Rus no oeste da Rússia, na atual Ucrânia e em Belarus. Focam em infantaria e armas de cerco, com uma economia sólida nas fazendas e ótima cavalaria, mas sem melhorias importantes para defesas, marinha e arqueiros.",
+  "Os Eslavos no jogo correspondem aproximadamente à civilização russa de Age of Empires III e à civilização Rus de Age of Empires IV, embora representem em grande parte uma civilização anterior à pólvora. Outros povos eslavos, como os Búlgaros, eslavos do sul, e os Boêmios e Poloneses, eslavos ocidentais, eram representados antes pelos Eslavos em Age of Empires II, até serem adicionados como civilizações separadas em expansões posteriores.",
+  "Como civilização de infantaria, os Eslavos têm acesso à árvore tecnológica completa da infantaria e recebem Incêndio e Perpontes de graça, o que lhes dá uma grande vantagem no início. Mais tarde, ganham acesso à Druzhina, tornando suas unidades de infantaria muito úteis em batalhas em massa. A cavalaria também é boa, apesar de não ter a melhoria do Paladino, graças à unidade única que cumpre o mesmo papel do Paladino, além de ter acesso a Hussardos e a uma árvore tecnológica completa. Os dois tipos de unidade são reforçados pelos fazendeiros 15% mais rápidos, que lhes dão uma economia de comida muito forte no meio da partida. Os prédios de produção militar da equipe também concedem +5 de espaço de população cada, liberando recursos que seriam necessários para casas. Apoiando a infantaria, as unidades da Oficina de Cerco recebem 15% de desconto. Os Monges eslavos são excelentes na ofensiva, com todas as melhorias disponíveis (exceto o Fervor) e 20% mais velocidade de movimento. Por fim, o Detinets permite criar Castelos e Torres de Guarda com custo menor de pedra.",
+  "No entanto, os Eslavos têm várias fraquezas substanciais. Os arqueiros estão entre os piores de todas as civilizações, sem o Anel de Arqueria, a Braçadeira e o Arbalesteiro. A marinha também é fraca, sem a Braçadeira nem os Construtores Navais. O bônus econômico também tem pouca sinergia com mapas aquáticos, onde o bônus de plantio é atenuado pelos Navios de Pesca. A economia também é fraca no início da partida, pois as Fazendas não são criadas em quantidade suficiente para ajudá-los até o meio ou fim da Idade Feudal. As estruturas defensivas carecem de várias melhorias, notadamente a Braçadeira, a Torre de Menagem e as Torres de Bombardeio."
+ ],
+ "bonus": [
+  "#uu",
+  "Boiardo: Cavalaria fortemente blindada, resistente a ataques corpo a corpo.",
+  "#ut",
+  "Detinets: Substitui 40% do custo de pedra de Castelos e Torres por madeira.",
+  "Druzhina: Unidades de infantaria causam 5 de dano a unidades adjacentes em um raio de +0,5 quadrado.",
+  "#cb",
+  "Fazendeiros trabalham 15% mais rápido.",
+  "Incêndio e Perpontes são gratuitos.",
+  "Unidades da Oficina de Cerco são 15% mais baratas.",
+  "Monges se movem 20% mais rápido.",
+  "#tb",
+  "Quartéis, Campos de Arqueiros, Estábulos e Oficinas de Cerco fornecem +5 de população."
+ ],
+ "historia": [
+  "As migrações em massa do século V causadas pelas invasões dos Hunos deixaram o nordeste da Europa uma área aberta ao povoamento e, a partir de cerca de 500 d.C., os eslavos tornaram-se a civilização dominante da região. Embora as evidências arqueológicas indiquem que os eslavos já haviam povoado a Europa em séculos anteriores, possivelmente nas áreas da atual Ucrânia e de Belarus, o registro histórico os menciona pela primeira vez por meio de textos bizantinos que descrevem os grandes contingentes de eslavos reunidos perto de suas fronteiras. Ao se estabelecerem, os eslavos fundaram vários Estados rivais por toda a Europa Oriental, caindo na esfera de influência bizantina ou na do Sacro Império Romano.",
+  "O primeiro grande Estado eslavo, o Império Búlgaro, formou-se em 681 d.C. Essa nação foi fundada pelos búlgaros, um povo turcomano que se estabeleceu nos Bálcãs orientais (ao norte do Império Bizantino). No entanto, o Império Búlgaro expandiu-se por grande parte dos Bálcãs, que já eram então majoritariamente eslavos, e no século X o Estado já estava efetivamente eslavizado. O Império Búlgaro desempenhou um papel importante na consolidação da civilização eslava, com sua língua se tornando uma língua franca para a difusão do cristianismo e da alfabetização na Europa Oriental. Outro importante Estado eslavo medieval, a Grande Morávia, formou-se na Europa Central após a união dos principados de Nitra e da Morávia em 833. Embora a Grande Morávia nunca tenha alcançado uma posição dominante, desempenhou um papel crucial no equilíbrio de poder entre os Francos, os Búlgaros e os Bizantinos. Quando o rei Rastislau da Grande Morávia pediu ajuda aos Bizantinos para traduzir textos cristãos para o eslavo, os missionários bizantinos encarregados da tarefa, Cirilo e Metódio, desenvolveram com sucesso o primeiro alfabeto eslavo e registraram por escrito, em 863, o texto mais antigo da literatura eslava (uma tradução do Evangelho cristão). Talvez o último grande Estado eslavo medieval tenha se formado em torno de Kiev, na atual Ucrânia, em 882 d.C. Esse reino da Rus' de Kiev, embora povoado em sua maioria por eslavos, era liderado por escandinavos (chamados de Rus') que tomaram o poder na área ao derrotar os cázaros turcomanos, que governavam. A libertação dessa e de várias outras cidades eslavas permitiu que se concentrassem mais no desenvolvimento interno do que em servir terras estrangeiras. A região se beneficiou economicamente de sua geografia, pois estava no meio da rota comercial entre a Europa e a Ásia e perto dos Bizantinos e dos Persas. Sob o reinado de Iaroslau, o Sábio, o Estado de Kiev não só se tornou o maior de sua época, como também alcançou uma alta taxa de alfabetização, concedeu direitos de propriedade às mulheres, e as punições previstas em lei geralmente não incluíam sentenças de morte. No entanto, a morte de Iaroslau levou à desintegração gradual do Estado, que finalmente caiu diante dos Mongóis por volta de 1240 d.C. Durante a Idade Média, os governos eslavos seguiam um sistema feudal, mas, ao contrário de outras partes da Europa, o poder dos reis era limitado pelo de aristocratas de alto escalão chamados boiardos. Os boiardos não só eram poderosos proprietários de terras, com vários servos sob seu comando, como também geralmente eram líderes das forças militares e dos órgãos de governo. A aliança e a competição entre esses aristocratas moldaram o desenvolvimento econômico dos Estados eslavos, melhorando a vitalidade de seus domínios, mas enfraquecendo os governos centrais. Na Baixa Idade Média, a ascensão de monarcas absolutos levou à queda dos boiardos."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Com o patch 4.8:",
+    "As Seteiras foram removidas da árvore tecnológica.",
+    "Velocidade de movimento dos Boiardos (de Elite) aumentada em 0,05 (1,35 → 1,4)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "O bônus da Fazenda agora acelera a velocidade de produção das Fazendas, além da dos fazendeiros. Antes, eles acabavam com as mesmas taxas de coleta das civilizações genéricas após pesquisar o Carrinho de Mão e a Carroça de Mão, pois as Fazendas têm um limite embutido de eficiência.",
+    "Com o patch 5.8, os valores internos do bônus da Fazenda foram ajustados para corresponder mais de perto à taxa declarada de 15% mais rápido (antes eram moderadamente maiores)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "A Fé foi adicionada à árvore tecnológica.",
+    "O bônus de Rastreamento gratuito mudou para Suprimentos gratuito (já que Rastreamento passou a ser gratuito para todas as civilizações ao chegar à Idade Feudal).",
+    "Bônus de ritmo de trabalho dos fazendeiros reduzido (15% → 10% mais rápido).",
+    "Tempo de treinamento do Boiardo (de Elite) reduzido (23 (20) → 15 (15) segundos).",
+    "Com a atualização 36906, a armadura perfurante base do Boiardo (de Elite) aumentou (1 (1) → 2 (3)) e a velocidade de movimento diminuiu (1,4 → 1,3)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 44725, o Guindaste de Esteira é removido da árvore tecnológica.",
+    "Com a atualização 50292, a armadura corpo a corpo base do Boiardo de Elite aumentou em 2 (6 → 8)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 61321, a Igreja Ortodoxa é removida do jogo e substituída pelo Detinets.",
+    "Com a atualização 81058:",
+    "O custo em comida do Boiardo (de Elite) aumentou em 10 (50 de comida → 60 de comida) e o custo em ouro diminuiu em 10 (80 de ouro → 70 de ouro).",
+    "O custo em comida da Druzhina diminuiu em 300 (1,200 de comida → 900 de comida).",
+    "Os Perpontes são introduzidos e se tornam gratuitos para os Eslavos."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Com a atualização 87863:",
+    "Novo bônus de civilização: Monges se movem 20% mais rápido.",
+    "O Fervor é removido da árvore tecnológica, embora o efeito do novo bônus seja maior."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 95810, os fazendeiros deles voltam a trabalhar nas taxas anteriores à Definitive Edition (10 → 15%)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, Suprimentos é removido do jogo e o bônus muda para Incêndio gratuito na Idade Feudal."
+   ]
+  }
+ ],
+ "trivia": [
+  "Nota: Esta seção trata dos Eslavos do jogo, que são baseados principalmente na identidade eslava oriental pré-divisão da Rus' de Kiev.",
+  "Os Eslavos do jogo representavam a identidade eslava oriental pré-divisão da Rus' de Kiev. Como explica este vídeo do TedEd sobre a história da Rússia, eram um povo “povoado por eslavos, governado por vikings, ensinado por gregos e dividido por mongóis, que desenvolveria diferenças de sociedade, cultura e idioma que persistem até hoje”.",
+  "Isso se reflete no fato de que todos os nomes de jogadores de IA, com exceção de Drácula, estão ligados especificamente à história da Rus', e não a outros Estados ou grupos de povos eslavos.",
+  "Além disso, na campanha de Vlad Drácula, os Eslavos são usados para representar os Valáquios e os Moldavos (os atuais romenos e moldavos, respectivamente), embora esses não sejam povos eslavos.",
+  "Embora a Rus' de Kiev fosse governada por Vikings (Varangianos), os Eslavos não têm acesso à linha da Guarda Varegue.",
+  "O ícone dos Eslavos é baseado no símbolo do tridente da época de Iaroslau, o Sábio, usado pelos Ruríquidas. Esse símbolo é usado hoje como brasão de armas da Ucrânia.",
+  "Antes da Definitive Edition, a imagem da interface do usuário exibia a águia de duas cabeças usada pelo Grão-Ducado de Moscou. Desde a Definitive Edition, a interface do usuário é um capacete de Boiardo, também chamado de capacete de Gnezdovo / Rus / em forma de gota.",
+  "O bônus de equipe dos Eslavos é um dos bônus com pior redação do jogo.",
+  "Apesar de serem prédios militares, muralhas, portões e Postos Avançados não se beneficiam dele.",
+  "No entanto, poderia se argumentar a favor de outros prédios militares com capacidade de combate, como as torres (incluindo Donjons e Torres de Bombardeio), que também não se beneficiam do bônus.",
+  "Apesar de Castelos e Kreposts serem prédios militares, eles também não são afetados pelo bônus de população de prédios militares dos Eslavos. Isso provavelmente se deve ao fato de que eles já fornecem população.",
+  "Os seguintes heróis disponíveis no Editor de Cenários têm tema dos Eslavos: Alexandre Nevsky, Dmitri de Moscou, Mikhail de Tver e Yuri. Também Vlad Drácula, que historicamente era valáquio (hoje parte da identidade romena), é retratado como eslavo por falta de uma civilização adequada.",
+  "Historicamente, os Estados eslavos orientais e os principados da Rus' adotaram a arquearia montada como meio de combater frente a frente a Horda Dourada e os Mongóis. Vários principados russos, como a Rus' de Quieve, chegaram a incorporar arqueiros a cavalo cumanos (a quem chamavam de polovtsianos) e tártaros como mercenários para complementar seus exércitos. Apesar disso, os Arqueiros Montados dos Eslavos são quase inutilizáveis, sem várias tecnologias importantes.",
+  "Suas contrapartes em jogos futuros, os Russos e a Rus, os retratam com arqueiros montados proeminentes (os primeiros com Cartas da Cidade Natal que aumentam a eficácia em combate dos Arqueiros Montados, enquanto os segundos têm um arqueiro montado único exclusivo).",
+  "Outras imprecisões históricas da civilização incluem o conjunto de arquitetura, baseado em grande parte no Gótico de Tijolo da Europa Central e com tijolos vermelhos cozidos, enquanto a Rus' passou em grande parte da arquitetura de madeira para um período de pedra branca (representado em alguns prédios na Idade Imperial), o idioma usado nas falas ser anacrônico para o período, e o Boiardo ser uma mistura de elementos de várias culturas.",
+  "No beta, os Eslavos tinham acesso à Braçadeira, mas não tinham a Armadura de Placas. Não podiam treinar Arqueiros Montados Pesados nem construir Muralhas Fortificadas. Os Boiardos de Elite tinham 16 de ataque.",
+  "No beta, o estilo de construção do Leste Europeu era exclusivo dos Eslavos (já que os Magiares eram da Europa Central) e tinha aparência diferente das versões posteriores.",
+  "Antes da remoção do Guindaste de Esteira, os Eslavos tinham o início mais poderoso de qualquer civilização em Deathmatches.",
+  "Os Eslavos são extremamente parecidos com os Teutões em termos de jogabilidade. Têm unidades corpo a corpo fortes, como infantaria e cavalaria poderosas, e suas unidades únicas são ambas fortemente blindadas e lentas em comparação com outras unidades do tipo, além de terem arqueiros e marinha muito fracos. Ambos têm boa economia de plantio e ótimas armas de cerco e Monges. A diferença óbvia é que os Eslavos são muito mais fracos na defesa, enquanto os Teutões são menos móveis.",
+  "Os Eslavos são uma das três civilizações cujas Maravilhas foram consideradas anacrônicas para o período do jogo (as outras são o Taj Mahal dos Indianos no mod Forgotten Empires), já que a Maravilha dos Eslavos é o Kizhi Pogost. Atualmente são uma das duas civilizações com uma Maravilha anacrônica (a outra são os Wei).",
+  "Antes da Definitive Edition, os Eslavos, com seus fazendeiros 15% mais rápidos, tinham a economia de plantio mais forte de todas as civilizações e por isso eram consideradas uma das civilizações mais problemáticas em partidas 1 contra 1. O crescimento deles era muito rápido, o que tornava o jogo com Cavaleiros extremamente forte. Como a comida era mais relevante na Idade Feudal e na Idade dos Castelos, os Eslavos tinham uma vantagem enorme na produção dessas unidades que exigem muita comida. Isso apesar de terem um bônus muito mais fraco (Rastreamento gratuito) e uma tecnologia única impraticável (Igreja Ortodoxa), além de Boiardos com armadura mais fraca e tempo de treinamento maior. Depois que o bônus de plantio foi reduzido para 10% e que bônus de plantio mais fortes foram introduzidos (os fazendeiros Khmers sem precisar de pontos de entrega e o Folwark dos Poloneses), o uso dos Eslavos caiu drasticamente em partidas multijogador, mesmo tendo recebido outros buffs, como Suprimentos gratuito, melhorias na armadura e no tempo de treinamento do Boiardo e a substituição da Igreja Ortodoxa pelo Detinets. Com The Mountain Royals, eles recuperaram o bônus de fazendeiros 15% mais rápidos.",
+  "Junto com os Persas e os Birmaneses, os Eslavos são a única civilização que recuperou o valor original de um bônus de civilização que havia sido reduzido ou removido depois.",
+  "Os Aldeões eslavos foram dublados pelos pais de Vitalis Eirich, compositor dos temas de civilização do jogo.",
+  "Os Eslavos, os Magiares e os Japoneses são as únicas três civilizações com apenas uma unidade única e sem prédios únicos, unidades regionais ou prédios regionais.",
+  "Nota: Esta seção trata de todos os eslavos da vida real.",
+  "Sua unidade única, o Boiardo, que era uma classe social aristocrática, historicamente não existia entre os eslavos ocidentais (poloneses e boêmios).",
+  "Alguns Estados eslavos, como o Reino da Boêmia, o Grão-Ducado de Moscou e o Reino da Polônia, usaram armas de pólvora com bastante frequência, a partir do fim do século XIV e início do século XV (com exemplos notórios na Grande Parada do Rio Ugra, onde Ivan III empregou uma boa quantidade de canhões para se defender do último remanescente tártaro da Horda Dourada, e nas Guerras Hussitas, onde os arcabuzes foram muito usados). Os Boêmios já são uma civilização de pólvora e a única civilização cujas duas unidades únicas são ambas de pólvora, e os Poloneses têm unidades de pólvora mais versáteis que os Eslavos (orientais), já que os primeiros podem acessar o Canhão e a Torre de Bombardeio.",
+  "Antes do lançamento de The Forgotten, todas as facções eslavas nas campanhas de Gengis Khan e Barbarossa (poloneses, boêmios e rutenos) eram representadas em sua maioria por Godos e Teutões. No entanto, como os Poloneses e os Boêmios se tornaram civilizações próprias com Dawn of the Dukes, a maior parte dessas facções eslavas foi substituída pelas novas civilizações nas campanhas anteriores.",
+  "No jogo, todas as civilizações de Estados eslavos têm marinhas fracas e Monges e armas de cerco ligeiramente bons, possivelmente porque a maioria dos Estados eslavos não tem saída para o mar ou tem estuários ruins.",
+  "Durante o desenvolvimento de The Conquerors, os Eslavos (junto com os Hunos, os Suíços, os Magiares e os Habsburgos) foram cogitados para a nova civilização representando o Leste Europeu. No entanto, a equipe da Ensemble Studios acabou escolhendo os Hunos porque ficou impressionada com a história de Átila e porque os russos medievais invadiram muito poucos outros países em comparação com os Hunos.",
+  "Quando a equipe da Forgotten Empires trabalhava no mod Forgotten Empires (que acabou se tornando The Forgotten), planejou inicialmente adicionar os Citas como uma das novas civilizações. Mas o plano acabou sendo abandonado porque os Citas foram considerados “fora de lugar demais” e foram substituídos pelos Eslavos."
+ ]
+}

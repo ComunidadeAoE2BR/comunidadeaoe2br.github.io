@@ -1,0 +1,133 @@
+{
+ "tipo": "civ",
+ "titulo": "Huns",
+ "url": "https://ageofempires.fandom.com/wiki/Huns",
+ "visao": [
+  "Hunlar, Age of Empires II: The Conquerors ile eklenen bir Orta Avrupa medeniyetidir. Hun Attila'nın yönettiği Hun İmparatorluğu'na dayanırlar. Oyunda süvarilere odaklanırlar ve erken oyun akınlarına vurgu yaparlar.",
+  "Hunlar bir süvari medeniyetidir. Bu nedenle geniş bir süvari teknoloji ağaçları vardır ve nadir görülen tamamen geliştirilmiş Paladin'e erişirler. Tarkan'ları, yüksek delici zırhları ve tüm binalara karşı hasarları sayesinde çok faydalı olabilir. Okçu Süvarileri de Kale/İmparatorluk Çağı'nda sırasıyla %10/%20 indirimle çok öne çıkar, ancak yaya okçular Zincirli Okçu Zırh ve Arbaletçi olmadan biraz yetersizdir. Bununla birlikte Okçu hatları, özellikle süvari seçenekleriyle eşleştirildiğinde erken/orta oyun saldırganlığı için makul bir değer taşır. Saldırganlıklarının büyük bir nedeni Ev bonuslarıdır; odun tasarrufu ve nüfus sınırı konusunda endişelenmek zorunda kalmamaları, birim üretme yeteneklerine büyük ölçüde yardımcı olur. Süvari ve okçu seçeneklerinin dışında Hunlar'ın Şahmerdanları ve daha isabetli Katapultları ile Dromon'ların eklenmesinden sonra karma haritalar için yeterli bir donanmaları da vardır.",
+  "Harika saldırganlıklarıyla birlikte Hunlar'ın birkaç kutuplaştırıcı zayıflıkla uğraşması gerekir. Piyadelerinde Plaka Örme Zırh ve Şampiyon yoktur, bu da onları genel olarak oldukça zayıf yapar. Hunlar Keşişleri bakımından ortalamanın çok altındadır (Kurtarılma, Blok Baskı ve Teokrasi eksik). Daha önce anılan kuşatma birimlerinin dışında birkaç önemli birim de eksiktir: Ağır Mancınık, Ağır Akrep ve Bombardıman Topu; ayrıca Kuşatma Mühendisleri de. Savunmaları berbattır; Güçlendirilmiş Sur, tüm Gözcü Kulesi geliştirmeleri ve yapıları etkileyen teknolojilerin çoğu eksiktir. Son olarak, sınırlı seçenekleri onlara belirli ordu kompozisyonlarına karşı, örneğin Teberli Piyade ve Şahmerdanlar karşısında, zor zamanlar yaşatır.",
+  "Genel olarak Hunlar yaptıkları işi son derece iyi yapar: güçlü ve hareketli kuvvetlerle düşmana akın etmek, yıkmak ve onu rahatsız etmek. Erken ve orta oyunda birkaç seçeneğe sahip olmaları nedeniyle özellikle açık haritalarda güçlüdürler. Geç oyunda hâlâ Paladin'leri, Ağır Okçu Süvarileri ve Tarkan'ları vardır; bunların hepsi kendi başlarına güçlü birimlerdir, ancak geride kalma eğilimindedir."
+ ],
+ "bonus": [
+  "#uu",
+  "Tarkan: Savunma yapılarını yıkmada üstün olan süvari birimi.",
+  "#ut",
+  "Yağmacı: Tarkan'ların Ahır'da üretilmesini sağlar.",
+  "Ateizm: Dünya Harikası ve Emanet zafer geri sayımlarına 100 yıl ekler ve düşman ve tarafsız oyuncular için Emanet kaynak üretimini %50 azaltır.",
+  "#cb",
+  "Oyuna -100 odunla başlanır, ancak nüfus sınırı en yüksek değerdedir.",
+  "Göçebe haritalarda ilk Şehir Merkezi bir Hun Atı çıkarır.",
+  "Atlı okçular Kale/İmparatorluk Çağı'nda %10/%20 daha ucuzdur.",
+  "Katapultlar birimlere ve küçük hedeflere karşı +%35 isabete sahiptir.",
+  "#tb",
+  "Ahırlar %20 daha hızlı çalışır."
+ ],
+ "historia": [
+  "Hunlar, Orta Asya'da Moğolistan çevresinden gelen ve muhtemelen iklim değişikliği nedeniyle üçüncü yüzyılda batıya doğru göç etmeye başlayan göçebe bir halktı. At halkıydılar ve hem mızrakla hem de yayla atlı savaşta çok mahirdiler. Aileleriyle ve büyük at ve evcil hayvan sürüleriyle birlikte hareket ederek yerleşecekleri yeni otlaklar aramak için göç ettiler. Askeri yetenekleri ve disiplinleri sayesinde durdurulamaz olduklarını kanıtladılar ve yollarındaki herkesi yerinden ettiler. Diğer halklar önlerinden çekilmek için hareket ettikçe, önlerinde bir göç dalgası başlattılar. Büyük nüfusların oluşturduğu bu domino etkisi, Konstantinopolis'in ve Doğu Roma İmparatorluğu'nun sert cevizinin çevresinden dolaşarak Tuna ve Ren nehirlerinin ötesine taştı ve sonunda 476'ya gelindiğinde Batı Roma İmparatorluğu'nu bunalttı.",
+  "Hunlar, zevklerine uygun topraklar bularak Doğu Avrupa'daki Macar ovasına yerleşti ve Tisza Nehri üzerindeki Szeged şehrini karargâhları yaptı. Atlarına ve diğer hayvanlarına yem sağlamak için geniş otlak alanlarına ihtiyaçları vardı. Hunlar bu ova bölgesinden, ittifak veya fetih yoluyla, sonunda Rusya'daki Ural Dağları'ndan Fransa'daki Rhône Nehri'ne uzanan bir imparatorluğu denetledi. Hunlar, çocukluktan itibaren yetiştirilmiş mükemmel süvarilerdi ve bazıları, mızrağını kolunun altına alıp hücum eden atlı bir adamın savaş gücünü artırmak için kritik olan üzengiyi onların icat ettiğine inanır. İlerleyişlerini sürdürmek için günde birkaç kez at değiştirerek hareket edebildikleri hız nedeniyle düşmanlarında dehşet yarattılar. İkinci bir avantajları, Batı'da kullanılan her şeyden çok daha üstün olan kompozit kıvrık yaylarıydı. Üzenginin üzerinde dikilerek ileriye, yanlara ve geriye ateş edebiliyorlardı. Taktikleri sürpriz, yıldırım saldırıları ve bunların ardından gelen dehşete dayanıyordu. Hafif süvari bir orduydular ve siyasi yapıları, onları bir amaç etrafında tutacak güçlü bir lider gerektiriyordu. Hun gücünün zirvesi, 433'te Hunlar'ın lideri olan ve güney Rusya'ya ve Persia'ya bir dizi akın başlatan Attila'nın hükümdarlığı döneminde yaşandı. Sonra dikkatini Balkanlar'a çevirdi; iki büyük akında yeterince dehşet ve yıkım yaratarak ayrılması için rüşvet verildi. 450'de Batı İmparatorluğu'na yöneldi ve belki de 100.000 savaşçıyla Mainz'in kuzeyinde Ren'i geçti. 100 millik bir cephede ilerleyerek, bugün kuzey Fransa olan bölgedeki kasabaların çoğunu yağmaladı. Romalı general Aetius bir Galya-Roma ordusu topladı ve Orléans şehrini kuşatan Attila'ya karşı ilerledi. Chalôns'taki büyük muharebede Attila yenildi, ancak yok edilmedi. Chalôns yenilgisi, tarihin belirleyici savaşlarından biri sayılır; Batı Avrupa'da Hristiyan dininin çöküşü ve belki de bölgenin Asya halklarınca egemenlik altına alınması anlamına gelebilirdi. Sonra Attila yeni yağma arayışıyla İtalya'yı istila etti. O İtalya'ya girerken mülteciler kıyı açıklarındaki adalara kaçtı ve geleneğe göre Venedik şehrini kurdu. Roma kuvvetleri tükenmiş ve ana orduları hâlâ Galya'da olsa da, Hunlar da zayıftı; aralıksız seferler, hastalık ve İtalya'daki kıtlık yüzünden tükenmişlerdi. Papa I. Leo ile yapılan tarihi bir görüşmede Attila geri çekilmeyi kabul etti. Hun imparatorluğu, Attila'nın 453'teki ölümünün ardından, onu bir arada tutacak onun yeteneğinde güçlü bir lider olmadığı için dağıldı. Tabi halklar isyan etti ve gruplarının içindeki hizipler üstünlük için birbiriyle savaştı. Sonunda Avarlar gibi yeni istilacıların dalgası altında kayboldular ve tarihten silindi.",
+  "Tarihsel olarak Hunlar, Orta Asya bozkırlarından başka belirgin bir kökeni olmayan ve Ortaçağ boyunca en çok Doğu Avrupa'da etkin olan bir medeniyetti. Doğu Avrupa'yı istila eden ve Roma İmparatorluğu'nun çökmesine yol açan birçok başka \"barbar\" kabileyi yerinden eden birkaç medeniyetten biridir. Oyundaki Hun betimlemelerinin büyük bölümü, çeşitli Roma betimlemelerine ve sınırlı arkeolojik kanıta dayanır; çünkü medeniyetlerinin büyük bölümü bugüne kadar bilinmemektedir.",
+  "483 yılında Hunlar'ın bir kolu olan Beyaz Hunlar Persler'i, sonra Hindistan'ı istila etti. O dönemde Hint-İran nüfuslarıyla yoğun biçimde karıştılar ve daha medeni bir karakter kazandılar. Bu şekilde Pers hükümdarı I. Kavad, Hunlar'ın yardımıyla Persia tahtını geri aldı. Hindistan'da 528 yılında Türkler tarafından öldürüldüler; Persia'da ise Türklerle müttefik olan I. Hüsrev, İran'a yerleşmiş Hunlar'ı kovdu. 563 yılında bir Türk-Pers ittifakı tarafından katledildiler; bu da iki imparatorluk arasında bir dizi küçük tampon devlet kurmak zorunda kalmalarına yol açtı. 7. yüzyılda Sarazen istilasıyla savaşmak için Perslerle ittifak kurdular. Ancak 654'teki Badgis Muharebesi'nde Persler ve Hunlar sonunda Sarazenler'e yenildi.",
+  "Tarihten kaybolmalarına rağmen Hunlar, sonraki yüzyıllarda Avrupa'da ortaya çıkan birçok kabileyi ve halkı etkiledi. Bunların arasında, yabancı adı \"Hungarians\" Latincede Hunlar anlamına gelen sözcükten türeyen Macarlar ve efsanevi ilk hükümdarı Attila veya onun bir torunu olarak tanımlanan Bulgarlar vardır."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Elit olmayan Tarkan'ların 90 can puanı ve 7 saldırısı vardır.",
+    "Tarkan'ların 2 delici zırhı vardır (Elit için 3).",
+    "Tarkan'ların Atış Hızı 2,1'dir.",
+    "Tarkan'ların hızı 1,35'tir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Okçu Süvari indirimi azaltıldı (%25 (Kale Çağı)/%30 (İmparatorluk Çağı) → %15/%25 daha ucuz).",
+    "Toplu Kalyon teknoloji ağacından kaldırıldı.",
+    "Çarklı Vinç teknoloji ağacından kaldırıldı.",
+    "Elit olmayan Tarkan'ların artık 100 can puanı ve 8 saldırısı vardır."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Okçu Süvari indirimi %5 azaltıldı (%15 (Kale Çağı)/%25 (İmparatorluk Çağı) → %10/%20 daha ucuz).",
+    "Yağmacı'nın yiyecek maliyeti daha düşük bir odun maliyetiyle değiştirildi (500 yiyecek → 300 odun).",
+    "4.8 yamasıyla:",
+    "Ok Yarıkları teknoloji ağacından kaldırıldı.",
+    "Tarkan'ların temel delici zırhı +1 arttı (2 (standart)/3 (Elit) → 3/4)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "37650 güncellemesiyle Erzaklar teknoloji ağacından kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "44725 güncellemesiyle Ateizm'in Casus/Hain teknolojisinin maliyetini düşürmesi kaldırıldı ve yerine düşman Emanetler için %50 azaltılmış kaynak üretimi getirildi."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle Ateizm'in altın maliyeti daha düşük bir odun maliyetiyle değiştirildi (500 altın → 300 odun)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Dromon teknoloji ağacına eklendi."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Hunlar artık göçebe tarzı haritalarda, başlangıçtaki Şehir Merkezi tamamlandığında özel bir keşif atıyla başlar.",
+    "99311 güncellemesiyle Tarkan'ların hızı 1,4'tür."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "111772 güncellemesiyle İmparatorluk Savaşları'nda Hunlar artık hem -100 odun cezası hem de önceden üretilmiş Evler olmadan başlar.",
+    "125283 güncellemesiyle Göçebe haritalarda çıkan Hun Atı'nın hareket hızı 1,2'den 1,05'e düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Tarkan'ların Atış Hızı 1,9'dur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Hun medeniyet simgesinin tarihsel bir dayanağı yoktur; çünkü Hunlar kültürlerinden hiçbir iz bırakmadan tarihten tamamen silindi. Kullanıcı arayüzü görseli, Macar geleneklerindeki efsanevi bir kuş olan Turul'un bir temsili olabilir. Bazı kuramlar ve efsaneler, Macarların Hunlar'ın torunları olduğunu iddia eder.",
+  "Gesta Hunnorum et Hungarorum'a göre Attila'nın kalkanı Turul sembolüyle süslenmişti.",
+  "The Conquerors'ın geliştirilmesi sırasında Macarlar (hatta Hunlar, İsviçreliler, Habsburglar ve Slavlar'la birlikte) Doğu Avrupa'yı temsil eden yeni medeniyet olarak düşünülmüştü. Ancak Ensemble Studios ekibi sonunda Hunlar'ı seçti, çünkü Hun Attila'nın hikâyesinden etkilenmişlerdi ve ortaçağ Macarları Hunlar'dan daha az ünlüdür.",
+  "The Conquerors'ta eklenmeden önce Hunlar, Age of Empires: The Rise of Rome'un Coming of the Huns senaryosunda Hititler medeniyetiyle, daha sonra Age of Empires: Definitive Edition'da Yamato medeniyetiyle betimleniyordu.",
+  "Hun Dünya Harikası olan Konstantin Takı, aslında Hunlar'ın Avrupa'ya gelişinden bir yüzyıl önce Roma İmparatoru Büyük Konstantin tarafından inşa edildi. Oyundaki görünümü, Hunlar'ın Roma için oluşturduğu tehdidi simgeler (şehrin kendisini hiçbir zaman ele geçirmemiş olsalar da).",
+  "Tarihsel Hunlar'a dayanmasının yanı sıra, oyundaki Hunlar aynı zamanda Geç Antik Çağ'ın ve Erken Ortaçağ'ın çeşitli Avrasya bozkır göçebe halkları için, örneğin sırasıyla Attila the Hun kampanyasında ve Honfoglalás Tarihi Savaşı'nda Hunlar tarafından temsil edilen Alanlar ve Avarlar için, çatı bir medeniyettir.",
+  "Bozkırlardan çıkan ve varlıkları boyunca göçebe bir yaşam tarzını sürdüren bir medeniyet olmalarına rağmen Hunlar'ın Bozkır Mızraklısı'na erişimi yoktur.",
+  "Senaryo Düzenleyicisi'ndeki şu kahramanlar Hunlar temalıdır: Hun Attila ve Hun Bleda.",
+  "Oyundaki Hunlar tüm Şövalye hattına sahiptir, oysa tarihsel olarak Hunlar hareketliliğe önem verdikleri için çoğunlukla hafif süvari kullandı.",
+  "Hunlar'ın nüfus sınırıyla en yüksek değerde başlama, Ev inşa etmeye ihtiyaç duymama ve süvarilere güçlü odaklanma mekaniği, gelecekteki oyunlardaki diğer göçebe medeniyetlerle, yani Age of Empires III: The WarChiefs'teki Lakotalar ve Age of Empires IV'teki Moğollar'la karşılaştırılabilir.",
+  "The Forgotten'dan önce Hunlar, Ev gerektirmeyen alışılmadık bonusları ve Okçu Süvarilerdeki daha büyük indirim ile Feodal ve Kale Çağları'ndaki birçok birim türüne makul erişimi ve geliştirmeleri nedeniyle açık haritalarda en yaygın seçimdi; bu da oyunların çoğunun yalnızca \"Hun savaşları\" olmasına yol açtı.",
+  "Özel teknolojilerinin adı Ateizm olsa da Hunlar muhtemelen dindardı. Hunlar'ın, Moğollar'ın, Hristiyanlık öncesi Macarlar'ın, Bulgarlar'ın ve İslam öncesi Türkler'in ve Kumanlar'ın, Avrasya bozkırlarında yaygın bir din olan Tengri'ye tapınmayı paylaştığına inanılır. Ancak oyunun teknoloji açıklaması, herhangi bir tanrının varlığının tümüyle reddedilmesinden ziyade örgütlü dine güvensizlikten ve ilgisizlikten söz eder.",
+  "Tengri'ye tapmalarına rağmen Hun Manastırı, Gürcü Ortodoks kilisesi görünümündedir. Bunun nedeni Orta Avrupa mimari setini kullanmalarıdır. Bu, Hunlar'ın Manastırı için oovo modelini ve Keşişi için Tengri Şamanı modelini alarak dini inançlarını temsil ettiği 141935 güncellemesinde düzeltildi.",
+  "Teknoloji ağaçları Macarlar'ınkine benzer.",
+  "Macarlar gibi Hunlar da hem Paladin'lere hem de öne çıkan Okçu Süvarilere sahiptir; bunlar birlikte eşleştirildiğinde birbirlerinin zayıflıklarının çoğunu telafi edebilir.",
+  "Büyük olasılıkla Asya bozkırlarından çıkmış bir medeniyet olmalarına rağmen Hunlar'ın Orta Avrupa mimarisi vardır.",
+  "Hunlar, Zihgir'i geliştirebilen tek Orta Avrupa medeniyetidir. Aynı zamanda Parthialı Taktikleri'ne erişimi olan tek Orta Avrupa medeniyetidir.",
+  "Hunlar'ın katapultları güçlendiren bir medeniyet bonusuna neden sahip oldukları belirsizdir: daha gelişmiş katapult türü olan karşı ağırlıklı katapult, Hunlar'ın ortadan kalkmasından yüzyıllar sonra Yüksek Ortaçağ'da geliştirildi. Ancak daha ilkel katapult türü olan çekmeli katapult, Avrupa Ortaçağ'ından önce Çin'de geliştirildi ve MS 6. yüzyılın sonlarında Avarlar tarafından batıya getirildi. Bu nedenle oyundaki Hunlar'ın, hakkında çok az şey bilinen (Hunlar gibi) ayrı bir göçebe medeniyet olan Avarlar'ı da temsil ediyor olması mümkündür.",
+  "Nitekim Definitive Edition sürümündeki Honfoglalás senaryosunda Avarlar'ı temsil etmek için oyunda Hunlar kullanılmıştır.",
+  "Hunlar'la bazen ilişkilendirilen, ancak sıklıkla tartışılan bir başka etnik grup, kuzey Çin'de yer alan ve Mancınıkların yaygın kullanıldığı Üç Krallık döneminde var olan göçebe bir konfederasyon olan Xiongnu'dur. Olası bağlantı, Üç Krallık senaryolarından birinde Wuhuan halkının Hunlar tarafından temsil edilmesinin nedenidir; çünkü Wuhuan halkı sıklıkla Xiongnu konfederasyonunun tebaası olmuştur.",
+  "Hunlar ve Gotlar hem bonuslarında hem de temalarında benzerlikler taşır. Tarihsel olarak her iki grup da Batı Roma İmparatorluğu'nun çöküşünde rol oynadı ve çağdaşıydı. Oyunda iki medeniyetin özel birimleri de yüksek delici zırha sahiptir ve binaları yıkmada üstündür; her birinin bir çekirdek birimi ucuzlatan bonusu (Hunlar için Okçu Süvariler, Gotlar için piyadeler), nüfus sınırını artıran bir bonusu, Ahırlarını ve Kışlalarını sırasıyla %20 daha hızlı çalıştıran bir takım bonusu vardır ve ayrıca özel birimlerinin bu binalarda üretilmesini sağlayan özel teknolojilere (Yağmacı ve Anarşi) sahiptir.",
+  "Sandy Petersen'e göre Hunlar'ın nüfus bonusu onlara \"çılgın göçebeler\" hissi vermek için yaratıldı ve diğer birçok geliştirici buna karşıydı. Geliştirme sırasında, haftalarca süren oyun testlerinin ardından, bir hata ortaya çıkınca Hunlar aniden Ev inşa etmek zorunda kaldı; yine de Petersen bunun kasıtlı bir değişiklik olmadığından emin değildir, çünkü geliştiricilerin böyle şeyleri \"birinin görüşünüzü en azından göz önüne almasını sağlamanın sağlam bir yolu\" olarak yaptığı biliniyordu. Hunlar'ın bedava Ev yapabildiği bir oyun testi yaptılar ve bu \"felaketti\", çünkü herkes onlara ihtiyaç duymamaya alışmıştı. Sean Wolff, Ev bonusunun \"en sadık muhalifiydi\" ve bu oyun testi sonucunda tutumunu hemen değiştirdi.",
+  "Sandy Petersen'e göre Hunlar'ın Katapult bonusunun tarihsel bir ilham kaynağı yoktu. Onlara \"eğlenceli\" bir geç oyun bonusu vermek istediği ve oyuncuların Katapultlarla birlikleri hedeflemeye çalıştığını gördüğü için tasarlandı. \"Katapultların her zaman verimli bir kullanımı olmasa da gerçekten eğlenceliydi ve rakiplerinizin inlemelerini ve homurdanmalarını duymak bir Hun'un kulağına tatlı tatlı müzik gibiydi.\"",
+  "141935 güncellemesi itibarıyla özel Hun yol noktası bayrağı bir tug sancağıdır.",
+  "Kumanlar'ın bayrağı ve Moğollar'ın kullanıcı arayüzü görseli de tug sancaklarıdır."
+ ]
+}

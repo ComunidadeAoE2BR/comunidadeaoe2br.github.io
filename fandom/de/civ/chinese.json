@@ -1,0 +1,144 @@
+{
+ "tipo": "civ",
+ "titulo": "Chinese (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Chinese_(Age_of_Empires_II)",
+ "visao": [
+  "Die Chinesen sind eine ostasiatische Zivilisation in Age of Empires II. Sie sind Nachfahren der Shang, Zhou, Han und anderer Zivilisationen, die dasselbe Gebiet bewohnten. Sie beruhen auf mittelalterlichen chinesischen Dynastien wie den Tang, Song und Ming. Im Spiel liegt ihr Schwerpunkt auf Bogenschützen und Schießpulvereinheiten.",
+  "Die Chinesen erscheinen in Age of Empires als die Shang und treten als Zivilisation auch in den folgenden Spielen auf (Age of Empires III: The Asian Dynasties, Age of Mythology: Tale of the Dragon und Age of Empires IV), womit die Chinesen die einzige spielbare Zivilisation sind, die in jedem Age-of-Empires-Spiel vorkommt. In allen künftigen Teilen teilt die chinesische Zivilisation die Eigenschaft der Chinesen aus Age of Empires II, eine „Alleskönner“-Zivilisation mit sehr komplexen Spielmechaniken zu sein.",
+  "Mit Update 141935 vor der Veröffentlichung von The Three Kingdoms wurden die Chinesen überarbeitet, um die frühen Entwicklungen und Neuerungen des Schießpulvers während der Jin-Song-Kriege darzustellen (etwa den Raketenkarren, den Feuerlanzenreiter und die Lou Chuan), und die Jurchen und Kitan wurden hinzugefügt, um die ethnische Vielfalt der Sinosphäre abzubilden. Außerdem stehen die Zivilisationen Wei, Wu und Shu für die großen Königreiche der Zeit der Drei Reiche Chinas.",
+  "Die Chinesen sind eine sehr vielseitige Zivilisation mit einem insgesamt unglaublichen Technologiebaum. Ihre Fußbogenschützen erhalten jede verfügbare Verbesserung, und ihren Berittenen Bogenschützen fehlt nur Parthisches Manöver. Ihre einzigartige Einheit, der Chu Ko Nu, hat dank seiner zusätzlichen Pfeile einen enormen Schadensausstoß und ist relativ wirksam gegen die üblichen Konter von Bogenschützen. Eine weitere starke Fernkampfoption ist der chinesische Skorpion, da Raketentechnik ihm +25 % Angriff gewährt. Ihre Infanterie und Kavallerie sind zwar nicht die stärksten, aber mit vielen Technologien und Verbesserungen durchaus ordentlich.",
+  "Die Flexibilität der Chinesen beruht hauptsächlich auf ihrem Technologierabatt, der im Spielverlauf viele Ressourcen spart und sie in der Technologieentwicklung vorn hält. Außerdem beginnen sie von Anfang an mit 3 zusätzlichen Dorfbewohnern, was ihnen einen großen Vorsprung verschafft, der eine ganze Weile anhält. Ihre Felder enthalten außerdem +10 % Nahrung, was auch ihren Teamkameraden zugutekommt. Ihre Marine ist solide: Ihnen fehlt nur das Kanonenschiff, dafür erhalten sie das Drachenboot und die Lou Chuan. Ihre Mönche sind durchschnittlich, da ihnen Erlösung fehlt, sie aber jede andere Verbesserung haben. Ihre Verteidigung ist besonders gut; die einzige Lücke sind die Wehrgänge, dazu kommen die Große Mauer und eine ziemlich vielfältige Auswahl an Konterheiten.",
+  "Obwohl die Chinesen sehr ausgewogen sind, haben sie mehrere bemerkenswerte Schwächen. Die auffälligste ist, dass sie mit -200 Nahrung und -50 Holz starten. Das zwingt sie, Ressourcen manuell abzuliefern, und erfordert mehr Übung und Mikromanagement beim Start als bei der durchschnittlichen Zivilisation. Selbst wenn der Spieler weiß, was er tut, muss er weiterhin auf schlechte Ressourcenstandorte oder das Ausbremsen durch Gegner achten. Ihr Belagerungsbaum ist mittelmäßig, da ihnen Belagerungsingenieure und die Belagerungskanone fehlen, wobei der Schwere Raketenkarren gegen Einheiten wirksamer ist als der gewöhnliche Belagerungsonager. Besonders das Fehlen der Belagerungskanone zusammen mit dem Fehlen von Erlösung zwingt sie, gegen feindliche Belagerungswaffen ihre Kavallerieoptionen zu nutzen.",
+  "Insgesamt sind die Chinesen eine ausgewogene Zivilisation mit einer Vielzahl starker Optionen in der mittleren und späten Spielphase. Zwar haben sie wegen ihres schwierigen Starts eine steilere Lernkurve als die meisten Zivilisationen, doch die Übung lohnt sich. Ihre starke Wirtschaft und ihre breite Auswahl an Optionen machen sie zu einem Kraftpaket, das die meisten Zivilisationen kontern kann und selbst schwer zu kontern ist."
+ ],
+ "bonus": [
+  "#uu",
+  "Chu Ko Nu: Fußbogenschütze, der mehrere Pfeile abfeuert.",
+  "Drachenboot: Einzigartige Verbesserung des Feuerschiffs, die das Schnelle Feuerschiff ersetzt.",
+  "#ut",
+  "Große Mauer: Erhöht die Trefferpunkte von Mauern und Türmen um +30 %.",
+  "Raketentechnik: Skorpione, Raketenkarren und Lou Chuan +25 % Angriff. Lou Chuan feuern bei ihren Angriffen gegen Einheiten Raketen statt Pfeile ab, die Flächenschaden verursachen.",
+  "#cb",
+  "Spielstart mit +3 Dorfbewohnern, aber mit -200 Nahrung und -50 Holz.",
+  "Dorfzentren bieten Platz für 15 Bevölkerung (statt 5) und haben +7 Sichtweite.",
+  "Technologien sind in der Feudalzeit/Ritterzeit/Imperialzeit 5 %/10 %/15 % billiger.",
+  "Die Linie der Feuer-Galeere und Feuerlanzenreiter bewegen sich in der Ritterzeit/Imperialzeit 5 %/10 % schneller.",
+  "#tb",
+  "Felder und Weiden enthalten +10 % Nahrung."
+ ],
+ "historia": [
+  "China wurde 581 n. Chr. nach einer langen Zeit innerer Kriege von den Gründern der Sui-Dynastie wiedervereinigt. Während des größten Teils der folgenden 1000 Jahre war China eine der größten und fortschrittlichsten Zivilisationen der Welt. Aufgrund seiner geografischen Abgeschiedenheit vom Westen konnte es eine einzigartige Kultur entwickeln und bewahren, die ihren Einfluss über einen Großteil Asiens ausbreitete. Ein Kaiser hatte als Sohn des Himmels in der Regel die höchste Macht. Naturkatastrophen oder andere Unglücke galten jedoch als Beweis dafür, dass das Mandat des Himmels entzogen worden war, und konnten eine Revolte rechtfertigen. Mandarine waren konservative Beamte, die den größten Teil der Regierung auf lokaler, Provinz- und Reichsebene führten. Mandarine erlangten ihre Posten durch das Bestehen eingehender Beamtenprüfungen, die hauptsächlich auf den Werken des Konfuzius beruhten.",
+  "Die Tang-Dynastie herrschte von 618 bis 907 über China. China unter den Tang war groß, wohlhabend und mächtig. Es gab umfangreichen Außenhandel und ein reges Interesse an den Künsten in der Oberschicht. Buchdruck und Schießpulver wurden erfunden. Die letzten 100 Jahre der Tang-Herrschaft erlebten jedoch stürmische Bauernaufstände und Kriege zwischen lokalen Militärherrschern, die der kaiserliche Hof nicht beenden konnte. Die Jahre von 907 bis 960 sind als die Zeit der Fünf Dynastien bekannt. Nordchina wurde von Barbaren gehalten, und Südchina zerfiel in 10 rivalisierende Staaten. Aus einem von ihnen ergriff ein Armeegeneral namens Zhao Kuangyin die Macht, einte die südlichen Staaten und gründete die Song-Dynastie. Seine Nachkommen vereinten China innerhalb von 20 Jahren wieder. Die Song-Dynastie herrschte mindestens über einen Teil Chinas bis 1279. Dies war eine weitere Zeit kultureller Blüte, und sie gilt als das große Zeitalter der chinesischen Landschaftsmalerei. Die Wirtschaftstätigkeit verbesserte sich dramatisch, einschließlich eines großen Überseehandels. Bevölkerung und Städte wuchsen, die Nahrungsmittelproduktion wuchs schneller als die Bevölkerung, es entwickelte sich eine Geldwirtschaft, und die Industrieproduktion stieg. Keine Stadt in Europa konnte sich mit den Einwohnerzahlen von Chang'an, Peking und Guangzhou messen, die alle mehr als 2 Millionen Einwohner hatten. Der Reichtum Chinas zog jedoch Feinde an, und die Mongolen begannen 1206 mit Angriffen. Bis 1279 hatten sie die Eroberung des Song-Reiches vollendet und die Hauptstadt nach Peking verlegt. Die dramatische wirtschaftliche Verbesserung der Song-Dynastie endete mit den mongolischen Eroberungen und den geschätzt 30 Millionen Toten, die sie verursachten. Die mongolische Yuan-Dynastie einte China wieder und etablierte es erneut als große Militär- und Weltmacht. Der chinesische Einfluss breitete sich in Asien aus. Hanoi wurde dreimal erobert, und von Birma wurde Tribut erpresst. Der Handel mit Indien, Arabien und dem Persischen Golf wurde ausgebaut. Marco Polo besuchte China in dieser Zeit. Naturkatastrophen und höhere Steuern im vierzehnten Jahrhundert führten zu ländlichen Aufständen. Ein buddhistischer Mönch stieg zu einem der Anführer der Roten Turbane auf, einer Geheimgesellschaft, die sich gegen den Kaiser in Peking stellte. Die Rebellen nahmen 1356 Nanjing ein und vertrieben die Mongolen 12 Jahre später aus Peking, womit sie die Ming-Dynastie begründeten. Die Ming standen einer weiteren kulturellen Blüte vor und schufen eine politische Einheit, die die Ming überdauerte und bis ins zwanzigste Jahrhundert fortbestand. Die Ming setzten jedoch einen strengen Konservatismus und eine Abschottung durch, die Veränderung und Neuerung entmutigten, Auslandsreisen verboten und die Seidenstraße schlossen. Zu den bemerkenswertesten Aspekten des mittelalterlichen China gehören die dort erfundenen Technologien, meist viele Jahrhunderte bevor eine ähnliche Technologie im Westen erfunden oder dorthin übertragen wurde. Wichtige chinesische Erfindungen waren der Kompass, die Schubkarre, der Abakus, das Pferdegeschirr, der Steigbügel, die Uhr, der Eisenguss, der Stahl, das Papier, der Druck mit beweglichen Lettern, das Papiergeld, das Schießpulver und das Heckruder."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Die Chinesen werden als Bogenschützenzivilisation beschrieben.",
+    "Elite-Chu Ko Nu haben einen grundlegenden Pfeilangriff von 8.",
+    "Die Elite-Chu-Ko-Nu-Verbesserung hat Grundkosten von 950 Nahrung, 950 Gold.",
+    "Die Chinesen haben Zugang zu Mange, Onager, Kamelreiter, Schwerem Kamelreiter und Kanonenschiff."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Sie starten das Spiel nun mit –50 Holz (gegenüber dem normalen Startholz).",
+    "Mit Patch 1.0b starten sie das Spiel mit weniger Nahrung (–150 Nahrung → –200 Nahrung).",
+    "Dorfzentren bieten +5 Bevölkerungsplatz.",
+    "Ihr Feuerschiff konnte nicht weiter (zum Schnellen Feuerschiff) verbessert werden.",
+    "Sie haben einen Zivilisationsbonus: Brander haben +50 % Trefferpunkte.",
+    "Raketentechnik hat Grundkosten von 750 Holz, 750 Gold. Es erhöht den Angriff der Chu Ko Nu um +2 und den Angriff der Skorpione um +4."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Neuer Zivilisationsbonus: Dorfzentren erhalten +5 Sichtweite.",
+    "Normale Chu Ko Nu werden schneller ausgebildet (19 → 16 Sekunden)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Mit Update 34699:",
+    "Die Chinesen erhalten Blockdruck.",
+    "Ihre drei zusätzlichen Dorfbewohner sind an ihr anfängliches Dorfzentrum gebunden, sodass sie auf Nomadenkarten erscheinen, wenn das Dorfzentrum errichtet wird. Zuvor wurden sie wie die drei normalen Dorfbewohner zu Beginn erzeugt.",
+    "Mit Update 36202 wurde Erlösung aus ihrem Technologiebaum entfernt.",
+    "Mit Update 37650 wurde Versorgung aus ihrem Technologiebaum entfernt."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 51737 wurde der Teambonus geändert: Felder haben +10 % Nahrung (statt pauschal +45 Nahrung)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863 wurde der Technologiebonus um 5 % verringert (10 % (Feudalzeit)/15 % (Ritterzeit)/20 % (Imperialzeit) → 5 %/10 %/15 % billiger)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311 bieten Dorfzentren +10 Bevölkerungsplatz und +7 Sichtweite."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 wurden mehrere Aspekte der Zivilisation überarbeitet:",
+    "Die Chinesen werden als Bogenschützen- und Schießpulverzivilisation beschrieben.",
+    "Die Chinesen erhalten das Drachenboot als einzigartige Verbesserung für das Feuerschiff, während ihre Feuerschiffe zuvor nicht verbesserbar waren.",
+    "Sie erhalten Zugang zu den neuen regionalen Einheiten Raketenkarren, Feuerlanzenreiter und Lou Chuan.",
+    "Sie verlieren den Zugang zu den Linien von Mange, Kamelreiter und Kanonenschiff.",
+    "Sie verlieren den Trefferpunktebonus für Brander und erhalten einen neuen Zivilisationsbonus: Feuerschiffe und Feuerlanzenreiter bewegen sich in der Ritterzeit/Imperialzeit 5 %/10 % schneller.",
+    "Elite-Chu Ko Nu haben einen grundlegenden Pfeilangriff von 10.",
+    "Die Elite-Chu-Ko-Nu-Verbesserung hat Grundkosten von 1.300 Nahrung, 1.300 Gold.",
+    "Raketentechnik hat Grundkosten von 1.100 Nahrung, 900 Gold. Es erhöht den Angriff von Lou Chuan, Raketenkarren und Skorpionen um +25 % und erlaubt Lou Chuan, Raketen auf feindliche Einheiten abzufeuern."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 können sie keine Schweren Berittenen Bogenschützen mehr erforschen und ausbilden."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Chinesen beruht auf der traditionellen chinesischen Knotenkunst (中国结; Zhongguo Jie).",
+  "Dasselbe Symbol wird als Logo von China Unicom (chinesisch: 中国联通 Zhongguo Liantong) verwendet, einem Telekommunikationsunternehmen in China. Der Begriff Liantong (联通) ist unter chinesischen Spielern zu einer inoffiziellen Bezeichnung für die Zivilisation geworden, ebenso wie für ihr Gegenstück in Age of Empires IV.",
+  "Das Bild der Benutzeroberfläche zeigt einen chinesischen Drachen (中国龙; Zhongguo Long), der das Symbol des Kaisers war, der das Mandat des Himmels innehat.",
+  "Einschließlich der Shang in Age of Empires erscheinen die Chinesen in allen Spielen der Age-of-Empires-Reihe, eine Besonderheit, die sie mit ihren Nachbarn, den Japanern, teilen.",
+  "Während der Alpha-Entwicklung des Spiels wurden die Chinesen „Sung“ genannt, um die Song-Dynastie widerzuspiegeln.",
+  "Die Chinesen und die Koreaner erhielten mit Update 141935 im Vorfeld von The Three Kingdoms eine Überarbeitung und wurden damit die dritte und vierte Zivilisation mit einer Überarbeitung (nach den Indern und den Persern).",
+  "Die Überarbeitung der Chinesen ähnelt der Überarbeitung ihres Gegenstücks in Age of Mythology: Retold - Immortal Pillars, da sie nicht nur für eine Erweiterung zur Zeit der Drei Reiche vorgenommen wurde, sondern die Chinesen überarbeitet wurden, um verschiedene militärische und technologische Neuerungen ihrer jeweiligen Zeit genau abzubilden. In diesem Fall wurden die Chinesen überarbeitet, um die frühe Entwicklung des Schießpulvers während der Song-Dynastie genau abzubilden.",
+  "Aus Gründen des Spielgleichgewichts geben die Entwickler der Zivilisation der Chinesen im Spiel viele Technologien nicht, die historisch von echten Chinesen erfunden wurden:",
+  "Die Chinesen waren vor allem für ihre fortgeschrittenen Befestigungstechniken, stark ummauerten Städte (die chinesischen Verteidigern noch im Zweiten Weltkrieg halfen) und ausgezeichnete Belagerungsingenieure berühmt. Chinesische Belagerungsingenieure waren entscheidend für die rasche mongolische Eroberung Persiens und Russlands, doch ironischerweise haben die Mongolen bessere Belagerungswaffen als die Chinesen, die nicht einmal Belagerungsingenieure erhalten. Das könnte sich auf die neueren Belagerungswaffen-Entwicklungen im Nahen Osten beziehen, die von den Mongolen übernommen wurden, etwa als Kublai Khan arabische Belagerungsingenieure holte, um Gegengewichts-Triboks zu bauen, mit denen die letzte Bastion der Südlichen Song-Dynastie in der Schlacht von Xiangyang erfolgreich zerstört wurde.",
+  "Den Chinesen fehlen die Belagerungskanone und der Handkanonier, obwohl dies chinesische Erfindungen sind. Das liegt daran, dass die Chinesen lose auf der Song-Dynastie beruhen, in der Schießpulver in primitiveren Formen verwendet wurde, im Gegensatz zu späteren Dynastien (z. B. der Ming-Dynastie), in denen in China Kanonen und Musketen weiterentwickelt wurden.",
+  "Das Fehlen von Belagerungskanone und Handkanonier (und vor Update 34699 von Blockdruck) in ihrem Technologiebaum wird in der Community oft als Meme genutzt, wenn über historische Genauigkeit und Spielbalance der im Spiel dargestellten Zivilisationen gesprochen wird.",
+  "Chinesische Schießpulvereinheiten wie der Feuerlanzenreiter und der Raketenkarren sind frühe Schießpulverwaffen aus der späten Tang- und der Song-Dynastie. Diese Einheiten gleichen das Fehlen von Handkanonieren und Belagerungskanonen aus.",
+  "Die Chinesen hatten historisch seit der Zeit der Streitenden Reiche eine Tradition des berittenen Bogenschießens und übernahmen oft Techniken des berittenen Bogenschießens von Nomadenstämmen wie den Xiongnu und den Xianbei (Letztere einer der Vorfahren der Mongolen). Verschiedene mittelalterliche chinesische Dynastien setzten das berittene Bogenschießen weiterhin ein, um Auge in Auge gegen verschiedene Nomadenstämme (z. B. Tibeter, östliche Turkstämme, Mongolen) oder die sesshaften Jurchen zu kämpfen; und einige kaiserliche Prüfungen verlangten Fachkenntnis im berittenen Bogenschießen, um bestimmte militärische Posten in der Regierung zu bekleiden. Trotzdem haben die Chinesen keinen Zugang zu Parthisches Manöver (obwohl die Verbesserung ihrer Berittenen Bogenschützen dank ihres Zivilisationsbonus billiger ist).",
+  "Mit Update 185872 verloren die Chinesen den Zugang zum Schweren Berittenen Bogenschützen. Die Chinesen sind die erste Zivilisation, die den Zugang zu Berittenen Bogenschützen behält, aber den Zugang zu Schweren Berittenen Bogenschützen verliert.",
+  "Trotz Belegen, dass die Chinesen schon seit klassischer Zeit berittene Armbrustschützen einsetzten, behalten die Chinesen den Zugang zu Berittenen Bogenschützen statt zum Berittenen Armbrustsch. Das könnte die Tatsache widerspiegeln, dass chinesische berittene Armbrustschützen als defensive Doktrin in günstigerem Gelände (z. B. den gebirgigen und bewaldeten Regionen Südchinas) gegen Steppennomaden eingesetzt wurden, wobei ihre berittenen Armbrustschützen leichtere Armbrüste nutzten, die sich leicht mit einer Hand führen ließen. Im Gegensatz dazu waren europäische Armbrüste für ihre berittenen Armbrustschützen mit einer schwereren Kurbel und Ladung konstruiert, um auf offenem Schlachtfeld die Rüstung schwerer Infanterie und Kavallerie zu durchdringen, was gegen im offenen Gelände bekämpfte Steppennomaden weniger wirksam ist.",
+  "Die Heldeneinheit Sun Quan ist ein berittener Armbrustschütze, dessen Modell eine einhändige Armbrust verwendet, was die chinesische Praxis widerspiegelt.",
+  "Obwohl die chinesische Zivilisation verschiedene chinesische Dynastien innerhalb des mittelalterlichen Zeitraums darstellen soll, stehen die Chinesen im Spiel auch für verschiedene nicht-han-chinesische ethnische Gruppen in China, von denen einige eigene „Eroberungsdynastien“ gründeten (z. B. die mongolisch beherrschte Yuan-Dynastie, die tangutischen Xi Xia, die Liao-Dynastie der Kitan, die Jin-Dynastie der Jurchen), die ebenfalls als „chinesische“ Dynastien galten. Das zeigt sich im Szenario Into China, in dem die chinesische Zivilisation einst als Dachzivilisation für die Kulturen der Tanguten und Jin verwendet wurde, sowie in den ersten beiden Szenarien der Kampagne Bayinnaung, in denen die chinesische Zivilisation das Volk der Shan darstellte.",
+  "Die Jurchen und Kitan wurden hinzugefügt, um die ethnische Vielfalt Chinas für The Three Kingdoms darzustellen, doch die Tibeter (吐蕃, Tubo), eine oft mit der Sinosphäre verbundene Zivilisation und eine wichtige Regionalmacht im Mittelalter, wurden nicht aufgenommen. Forgotten Empires deutete bei der Entwicklung ihrer Erweiterung die Aufnahme der Tibeter an, entschied sich aber schließlich für bekanntere asiatische Zivilisationen wie die Inder.",
+  "Weder Ensemble Studios noch Forgotten Empires haben den Grund für den Ausschluss der Tibeter offiziell genannt; in der Community wird spekuliert, dass die Rechtsabteilung von Microsoft die Umsetzung der Zivilisation wahrscheinlich verhinderte, möglicherweise wegen strenger chinesischer Zensurgesetze, die mit chinesischen Souveränitätsansprüchen auf Tibet in Konflikt stünden.",
+  "Mehrere von Fans erstellte Mods (z. B. Dharma Expansion und Age of Realms) fügen die Tibeter als spielbare Fan-Zivilisation hinzu.",
+  "Die Kitan könnten als nächste Darstellung einer tibetischen Zivilisation gesehen werden, da sie auch ein verwandtes Volk, die Tanguten, vertreten, und ein Großteil der tangutischen Architektur (einschließlich des für die Kitan verwendeten Burgmodells) historisch von den Tibetern beeinflusst war und ähnliche weiß getünchte Steinmauern für ihre Gebäude nutzte. Außerdem waren die Tibeter im Mittelalter historisch nomadische Hirten, und ihre Heere bestanden aus schwerer Kavallerie, die den Steppenreitern ähnelte, schwerer Infanterie und berittenen Bogenschützen (Einheiten, für die die Kitan Boni haben). Die Tibeter waren auch für ihren Einsatz von Lamellenpanzern bekannt.",
+  "Die Tanguten, ein weiteres sinotibetisches Volk innerhalb der Sinosphäre, kommen im Spiel nicht vor. Stattdessen wurden Elemente ihrer Kultur in die Zivilisation der Kitan aufgenommen (was sich in ihrem einzigartigen Burgmodell und dem Montierten Tribok zeigt, sowie in einem geplanten Update, das die Fraktion der Tanguten im Szenario Into China in Kitan ändern soll).",
+  "Obwohl die Kitan die Tanguten vertreten, wird die von den Tanguten beherrschte Xi-Xia-Dynastie in den Szenarien Temujin und Into China weiterhin von den Chinesen dargestellt, möglicherweise um die Sinisierung des Volkes der Tanguten im Mittelalter widerzuspiegeln.",
+  "Die Bai, eine weitere ethnische Gruppe, die im Mittelalter eigene Königreiche hatte (das Königreich Dali und Nanzhao), wurden ebenfalls nicht ins Spiel aufgenommen, obwohl Fans vor der Enthüllung der neuen Zivilisationen über ihre Aufnahme in Three Kingdoms spekulierten. Das Königreich Shu deckte jedoch auch die Provinz Yunnan ab, in der das Volk der Bai lebt. Die Zivilisation wird auch in anderen Age-of-Empires-Spielen erwähnt (z. B. durch die Technologie Dali Horses in Age of Empires IV).",
+  "Die folgenden nicht ausbildbaren, im Szenario-Editor verfügbaren Helden sind den Chinesen nachempfunden: Su Dingfang und Wang Tong. Die folgenden Helden aus The Three Kingdoms sind ebenfalls Chinesen, auch wenn einige von ihnen zugleich zu Shu, Wei oder Wu gehören: Cao Cao, Dong Zhuo, Kaiser in einer Sänfte, Guan Yu, Liu Bei, Liu Biao, Lü Bu, Sun Ce, Sun Quan, Sun Jian, Weißer Tiger Yan, Yu Ji, Yuan Shao, Zhang Fei, Zhang Jue, Zhao Yun, Zhou Yu und Zhuge Liang.",
+  "Vor Update 141935 hatten die Chinesen Zugang zu Kamelreitern, höchstwahrscheinlich wegen der Einfuhr baktrischer Kamele, als die Chinesen ihr Reich unter der Tang-Dynastie nach Zentralasien ausdehnten. Es ist jedoch unbekannt, ob die Chinesen Kamele in der Kriegführung einsetzten, obwohl sie von Händlern der Seidenstraße geritten und für den Transport genutzt wurden. Das ist eine ähnliche Eigenschaft wie bei den Mongolen.",
+  "Die Chinesen sind die einzige Zivilisation, die den Zugang zu Kamelreitern verloren hat, was in The Three Kingdoms geschah.",
+  "Die Chinesen sind die einzige als Schießpulverzivilisation bezeichnete Zivilisation, der die Belagerungskanone fehlt.",
+  "Die Chinesen und die Jurchen sind die einzigen als Schießpulverzivilisationen bezeichneten Zivilisationen, denen der Handkanonier fehlt, wobei Letztere als Ersatz den Grenadier erhalten.",
+  "Das chinesische Weltwunder ist im Szenario-Editor auch als eigenes Gebäude verfügbar, der Himmelstempel, der größer ist als das Weltwunder, da er den gestuften Sockel einschließt, auf dem der Haupttempel steht. Er erscheint als errichtbares Gebäude in der historischen Schlacht Lake Poyang.",
+  "Die chinesische Burg im Spiel hat ein Haupttor mit je einem Turm an den Seiten. Historisch waren solche flankierenden Türme jedoch in Europa üblich, bei chinesischen Befestigungen aber selten. Stattdessen wurden chinesische Tore mit einem zentralen Torturm direkt über dem Tor gebaut. Siehe zum Beispiel den Jiayu-Pass, den Juyong-Pass, das Zhengyang-Tor usw.",
+  "Zentrale Torturme sind übrigens bei den Burgen der anderen ostasiatischen Zivilisationen im Spiel allgegenwärtig (z. B. Jurchen, Kitan, Koreaner, Mongolen, Vietnamesen usw.)."
+ ]
+}

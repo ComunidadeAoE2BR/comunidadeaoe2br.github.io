@@ -1,0 +1,74 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mangudai (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Mangudai_(Age_of_Empires_II)",
+ "visao": [
+  "O Mangudai é a unidade única dos Mongóis em Age of Empires II. É um arqueiro montado com bônus de ataque contra Armas de Cerco.",
+  "Os Mangudai podem ser melhorados para Mangudai de Elite na Idade Imperial.",
+  "Os Mangudai são eficazes contra unidades lentas, como Monges, Aldeões e infantaria. Também conseguem eliminar arqueiros desprevenidos. Com o dano bônus contra aríetes, os Mangudai também podem ser usados para neutralizá-los com eficácia a partir de trás de fortificações.",
+  "No entanto, apesar do bônus de ataque contra eles, não é recomendável atacar Escorpiões e Manganelas (em massa), a menos que haja Mangudai suficientes para destruir a máquina em uma só saraivada e que seja possível microgerenciá-los para desviar dos projéteis. Cameleiros e Mamelucos são uma ameaça. Contudo, essas unidades têm pouca armadura de perfuração e, por isso, também sofrem muito dano. Escaramuçadores de Elite e Cavalaria Ligeira também podem ser perigosos para os Mangudai em número suficientemente grande. A cavalaria pesada inimiga (principalmente o Savar) e unidades específicas, como os Genitours e os Arqueiros Montados Pesados japoneses, também podem derrotar uma quantidade equivalente de Mangudai sem nenhum outro apoio.",
+  "Os Mangudai costumam ser combinados com Hussardos, Lanceiros das Estepes e armas de cerco, porque todos se beneficiam dos bônus de civilização dos Mongóis e da tecnologia única Treino, respectivamente.",
+  "Os Mangudai também têm um atraso de ataque bem baixo, o que significa que microgerenciá-los é muito mais fácil que com os Arqueiros Montados. Eles têm +20% de pontos de vida em relação aos Arqueiros Montados, o que também facilita mantê-los vivos.",
+  "Apesar da descrição oficial, os Mangudai atacam mais devagar que os Arqueiros Montados. Porém, como o Anel de Arqueria concede um aumento maior de cadência de tiro aos Mangudai, eles ficam ligeiramente melhores em velocidade de ataque."
+ ],
+ "historia": [
+  "Os mongóis foram unidos por Genghis Khan, que os levou a uma campanha de conquista que ia do Pacífico ao Mediterrâneo e à Europa Central. Os mongóis eram cavaleiros excelentes, e cada guerreiro mantinha um estábulo de pôneis para que sempre houvesse montarias descansadas. A força dos exércitos mongóis era o arqueiro a cavalo disparando um arco composto da sela. Os melhores desses arqueiros, chamados de mangudai, usavam grandes táticas para pegar os inimigos em desvantagem. Usavam fintas e armadilhas para esgotar a cavalaria inimiga e destroçá-la a flechadas. Tropas mais lentas podiam ser destroçadas à distância com pouco risco. Os exércitos inimigos eram exauridos e despedaçados sem nunca chegar a combater de perto os esquivos mangudai. A principal fraqueza do exército mongol era que só grandes líderes conseguiam mantê-lo unido. Quando o grande Khan ou líderes posteriores morriam, o exército se dissolvia em facções que disputavam a primazia."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Mangudai têm apenas um bônus de ataque contra Armas de Cerco, de +3 (+5 para a Elite).",
+    "Os Mangudai têm um tempo de recarga base de 2,0.",
+    "Os Mangudai têm 100% de precisão.",
+    "Os Mangudai se movem a uma velocidade de 1,43.",
+    "Os Mangudai têm um tempo de treinamento de 21 segundos.",
+    "Os Mangudai e os Mangudai de Elite têm atrasos de ataque de 1 e 0, respectivamente.",
+    "Os Mangudai recebem o ataque padrão anti-Arqueiros dos Escaramuçadores de Elite."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Mangudai ganham +1 de bônus de ataque contra Lanceiros.",
+    "Os Mangudai recebem o ataque anti-Arqueiros Montados (+2) dos Escaramuçadores de Elite.",
+    "O tempo de recarga base dos Mangudai aumentou (ficou mais lento) para 2,1.",
+    "A precisão dos Mangudai diminuiu para 95%.",
+    "A velocidade dos Mangudai aumentou para 1,45.",
+    "O tempo de treinamento dos Mangudai aumentou para 26 segundos.",
+    "Linhagem introduzida.",
+    "Heresia introduzida.",
+    "Táticas Partas introduzida. Com o patch 1.0b, ela também concede aos Mangudai mais +2 de bônus de ataque contra Lanceiros.",
+    "Anel de Arqueria introduzido."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "O bônus de ataque dos Mangudai contra armas de cerco foi reduzido para +1.",
+    "Os Mangudai recebem um bônus de ataque contra Aríetes de +3 (+5 para a Elite).",
+    "O atraso de ataque dos Mangudai que não são de Elite foi reduzido para 0,5."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Com o patch 4.8, o atraso de ataque dos Mangudai de Elite aumentou para 0,5.",
+    "Com o patch 4.8, os Mangudai recuperam o bônus de ataque inicial de +3 (+5 para a Elite) contra armas de cerco. O bônus de ataque contra aríetes é removido."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 47820, os Mangudai se movem a uma velocidade de 1,4."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Mangudai é a única unidade única que tem os mesmos pontos de vida que sua versão de Elite, com 60 pontos de vida.",
+  "Historicamente, os mangudai eram a vanguarda do exército mongol, e o nome vem dos manghud, um clã mongol aparentado com o clã Kiyad de Genghis Khan.",
+  "Historicamente, os mangudai montavam o cavalo mongol, que é muito menor que um cavalo de guerra de outras partes do mundo, quase do tamanho de um pônei. Os Mangudai do jogo montam cavalos de guerra do mesmo tamanho que o das outras unidades.",
+  "O Mangudai de Elite tem armadura de melhor qualidade e armas modificadas em comparação com o comum. Notavelmente, usa um elmo da Dinastia Qing, como visto em exemplares do início da era moderna.",
+  "Desde a atualização 56005, o código de trapaça “yes we khan” transforma todos os Mangudai do jogador em Genghis Khan na campanha de Genghis Khan."
+ ]
+}

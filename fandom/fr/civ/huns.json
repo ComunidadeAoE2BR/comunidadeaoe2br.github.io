@@ -1,0 +1,133 @@
+{
+ "tipo": "civ",
+ "titulo": "Huns",
+ "url": "https://ageofempires.fandom.com/wiki/Huns",
+ "visao": [
+  "Les Huns sont une civilisation d'Europe centrale introduite dans Age of Empires II: The Conquerors. Ils s'inspirent de l'Empire hunnique dirigé par Attila le Hun. En jeu, ils misent sur la cavalerie, avec un accent sur les rushs en début de partie.",
+  "Les Huns sont une civilisation de cavalerie. Ils disposent donc d'un arbre technologique de cavalerie très complet, avec accès au rare Paladin entièrement amélioré. Leur Tarkan peut être très utile grâce à sa forte armure perforante et à ses dégâts contre tous les bâtiments. Leurs Archers de cavalerie se distinguent aussi nettement, avec une réduction de 10 %/20 % à l'Âge des châteaux et à l'Âge impérial respectivement, mais leurs archers à pied sont assez limités, faute d'Arm. d'archer à chaînes et d'Arbalétrier lourd. Cela dit, leur lignée d'Archers offre une bonne valeur pour l'agression en début et en milieu de partie, surtout associée à leurs options de cavalerie. L'une des grandes raisons de leur excellente agressivité est leur bonus d'Habitation : l'économie de bois et le fait de ne pas avoir à se soucier de la limite de population aident énormément à créer des unités. Outre leurs options de cavalerie et d'archers, les Huns disposent aussi de Béliers de siège et de Trébuchets plus précis, ainsi que d'une marine correcte pour les cartes mixtes depuis l'ajout des Dromons.",
+  "Avec cette grande agressivité, les Huns doivent composer avec plusieurs faiblesses marquées. Leur infanterie n'a ni la Cotte mailles plaquée ni le Champion, ce qui la rend plutôt faible dans l'ensemble. Leurs Moines sont très en dessous de la moyenne (il leur manque la Rédemption, l'Imprimerie et la Théocratie). En dehors des engins de siège déjà mentionnés, il leur manque plusieurs unités importantes : l'Onagre, le Scorpion lourd et le Canon à bombarde, ainsi que les Experts de siège. Leurs défenses sont désastreuses : pas de Mur fortifié, aucune amélioration de la Tour de guet et la plupart des technologies touchant les bâtiments leur manquent. Enfin, leurs options limitées leur posent des difficultés face à certaines compositions d'armée, par exemple les Hallebardiers et les Béliers de siège.",
+  "Au final, les Huns font ce qu'ils font extrêmement bien : rusher, raser et harceler l'ennemi avec des forces puissantes et mobiles. Comme ils ont plusieurs options en début et en milieu de partie, ils sont particulièrement forts sur les cartes ouvertes. En fin de partie, ils ont toujours des Paladins, des Archers de cav. lourde et des Tarkans, qui sont tous des unités puissantes à part entière, mais ils ont tendance à prendre du retard."
+ ],
+ "bonus": [
+  "#uu",
+  "Tarkan : unité de cavalerie qui excelle à raser les structures défensives.",
+  "#ut",
+  "Maraudeurs : permet de créer des Tarkans à l'Écurie.",
+  "Athéisme : ajoute 100 ans aux comptes à rebours de victoire par Merveille et par Reliques, et réduit de 50 % la production de ressources des Reliques pour les joueurs ennemis et neutres.",
+  "#cb",
+  "Commencent la partie avec -100 bois, mais avec la limite de population au maximum.",
+  "Sur les cartes nomades, le premier Forum fait apparaître un Cheval hunnique.",
+  "Les archers montés coûtent 10 %/20 % moins cher à l'Âge des châteaux/à l'Âge impérial.",
+  "Les Trébuchets ont +35 % de précision contre les unités et les petites cibles.",
+  "#tb",
+  "Les Écuries travaillent 20 % plus vite."
+ ],
+ "historia": [
+  "Les Huns étaient un peuple nomade originaire des environs de la Mongolie, en Asie centrale, qui commença à migrer vers l'ouest au IIIe siècle, probablement à cause d'un changement climatique. C'était un peuple de chevaux, très habile au combat à cheval, à la lance comme à l'arc. Se déplaçant avec leurs familles et leurs grands troupeaux de chevaux et d'animaux domestiques, ils migraient à la recherche de nouveaux pâturages où s'établir. Grâce à leur valeur militaire et à leur discipline, ils se révélèrent irrésistibles et chassèrent tout sur leur passage. Ils déclenchèrent une vague de migrations devant eux, les autres peuples s'écartant de leur route. Cet effet domino de grandes populations contourna le dur noyau de Constantinople et de l'Empire romain d'Orient pour déborder sur le Danube et le Rhin, et finit par submerger l'Empire romain d'Occident en 476.",
+  "Ayant trouvé des terres à leur goût, les Huns s'installèrent dans la plaine hongroise, en Europe de l'Est, et établirent leur quartier général à Szeged, sur la Tisza. Il leur fallait de vastes étendues d'herbe pour nourrir leurs chevaux et leurs autres animaux. Depuis cette région de plaines, les Huns contrôlèrent par alliance ou par conquête un empire qui s'étendit finalement des monts Oural, en Russie, jusqu'au Rhône, en France. Les Huns étaient d'excellents cavaliers, entraînés dès l'enfance, et certains croient qu'ils inventèrent l'étrier, essentiel pour accroître la puissance de combat d'un cavalier chargeant lance en arrêt. Ils inspiraient la terreur à leurs ennemis par la vitesse à laquelle ils se déplaçaient, changeant plusieurs fois par jour de poney pour maintenir leur avance. Un second avantage était leur arc composite recourbé, très supérieur à tout ce qu'on utilisait en Occident. Debout sur leurs étriers, ils pouvaient tirer vers l'avant, sur les côtés et vers l'arrière. Leurs tactiques reposaient sur la surprise, les attaques éclair et la terreur qui s'ensuivait. C'était une armée de cavalerie légère, et leur structure politique exigeait un chef fort pour la maintenir unie autour d'un but. L'apogée de la puissance hunnique survint sous le règne d'Attila, qui devint chef des Huns en 433 et lança une série de raids dans le sud de la Russie et en Perse. Il tourna ensuite son attention vers les Balkans, où il causa assez de terreur et de ravages lors de deux grands raids pour qu'on le soudoie afin qu'il s'en aille. En 450, il se tourna vers l'Empire d'Occident, franchissant le Rhin au nord de Mayence avec peut-être 100 000 guerriers. Avançant sur un front de 160 kilomètres, il saccagea la plupart des villes de l'actuel nord de la France. Le général romain Aetius leva une armée gallo-romaine et marcha contre Attila, qui assiégeait la ville d'Orléans. À la grande bataille de Châlons, Attila fut vaincu, mais pas détruit. La défaite de Châlons est considérée comme l'une des batailles décisives de l'histoire, une bataille qui aurait pu signifier l'effondrement de la religion chrétienne en Europe occidentale et peut-être la domination de la région par des peuples asiatiques. Attila envahit ensuite l'Italie, en quête de nouveau butin. Tandis qu'il pénétrait en Italie, des réfugiés s'enfuirent vers les îles au large de la côte, fondant, selon la tradition, la ville de Venise. Bien que les forces romaines fussent épuisées et leur armée principale encore en Gaule, les Huns étaient eux aussi affaiblis, usés par d'incessantes campagnes, par la maladie et par la famine en Italie. Lors d'une rencontre capitale avec le pape Léon Ier, Attila accepta de se retirer. L'empire hunnique se désintégra après la mort d'Attila en 453, faute d'un chef aussi fort pour le tenir uni. Les peuples soumis se révoltèrent et les factions internes se disputèrent la domination. Ils finirent par disparaître sous une vague de nouveaux envahisseurs, comme les Avars, et sortirent de l'histoire.",
+  "Historiquement, les Huns étaient une civilisation sans origine discernable en dehors des steppes d'Asie centrale, surtout active en Europe de l'Est au Moyen Âge. Ils font partie des rares civilisations qui envahirent l'Europe de l'Est et chassèrent de nombreuses tribus « barbares », ce qui provoqua l'effondrement de l'Empire romain. Une grande partie de leur représentation en jeu repose sur diverses descriptions romaines et sur des preuves archéologiques limitées, car une grande part de leur civilisation reste inconnue à ce jour.",
+  "En 483, une branche des Huns, les Huns blancs, envahit les Perses, puis l'Inde. À cette époque, ils se mêlèrent intensément aux populations indo-iraniennes et acquirent un caractère plus civilisé. C'est ainsi que le souverain perse Kavadh Ier reprit le trône de Perse avec l'aide des Huns. En Inde, ils furent exterminés par les Turcs en 528, tandis qu'en Perse, Khosro Ier, allié aux Turcs, expulsa les Huns établis en Iran. En 563, ils furent massacrés par une alliance turco-persane, qui les força à former une série de petits États tampons entre les deux empires. Au VIIe siècle, ils s'allièrent aux Perses pour combattre l'invasion sarrasine. Toutefois, à la bataille de Badghis en 654, les Perses et les Huns furent finalement vaincus par les Sarrasins.",
+  "Malgré leur disparition de l'histoire, les Huns influencèrent de nombreuses tribus et de nombreux peuples apparus en Europe dans les siècles suivants. Parmi eux figurent les Magyars, dont l'exonyme « Hongrois » vient du mot latin désignant les Huns, et les Bulgares, dont le premier souverain légendaire est identifié à Attila ou à l'un de ses descendants."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Tarkans non élites ont 90 points de vie et 7 d'attaque.",
+    "Les Tarkans ont 2 d'armure perforante (3 pour l'élite).",
+    "Les Tarkans ont une cadence de tir de 2,1.",
+    "Les Tarkans ont une vitesse de 1,35."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Réduction des Archers de cavalerie diminuée (25 % (Âge des châteaux)/30 % (Âge impérial) → 15 %/25 % moins cher).",
+    "Galion à canon retiré de l'arbre technologique.",
+    "Grue à poulie retirée de l'arbre technologique.",
+    "Les Tarkans non élites ont désormais 100 points de vie et 8 d'attaque."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Réduction des Archers de cavalerie diminuée de 5 % (15 % (Âge des châteaux)/25 % (Âge impérial) → 10 %/20 % moins cher).",
+    "Le coût en nourriture des Maraudeurs est remplacé par un coût en bois plus faible (500 nourriture → 300 bois).",
+    "Avec le patch 4.8 :",
+    "Meurtrières retiré de l'arbre technologique.",
+    "Les Tarkans ont +1 d'armure perforante de base (2 (standard)/3 (élite) → 3/4)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Avec la mise à jour 37650, Ravitaillement a été retiré de leur arbre technologique."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 44725, la réduction du coût de la technologie Espions/ Trahison par l'Athéisme a été supprimée et remplacée par une réduction de 50 % de la production de ressources des Reliques ennemies."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, le coût en or de l'Athéisme est remplacé par un coût en bois plus faible (500 or → 300 bois)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Dromon ajouté à l'arbre technologique."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Les Huns commencent désormais avec un cheval d'exploration unique sur les cartes de style nomade, une fois leur Forum de départ terminé.",
+    "Avec la mise à jour 99311, les Tarkans ont une vitesse de 1,4."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 111772, dans Empire Wars, les Huns commencent désormais sans la pénalité de -100 bois et sans les Habitations pré-générées.",
+    "Avec la mise à jour 125283, la vitesse de déplacement du Cheval hunnique qui apparaît sur les cartes nomades passe de 1,2 à 1,05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Tarkans ont une cadence de tir de 1,9."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation hunnique n'a aucun fondement historique, car les Huns ont été complètement effacés de l'histoire sans laisser de trace de leur culture. L'image de l'interface pourrait représenter le Turul, un oiseau mythique des traditions hongroises. Certaines théories et légendes affirment que les Hongrois descendent des Huns.",
+  "Selon la Gesta Hunnorum et Hungarorum, le bouclier d'Attila était décoré du symbole du Turul.",
+  "Pendant le développement de The Conquerors, les Magyars (ainsi que les Huns, les Suisses, les Habsbourg et les Slaves) avaient été envisagés comme nouvelle civilisation représentant l'Europe de l'Est. Cependant, l'équipe d'Ensemble Studios a finalement choisi les Huns parce qu'elle avait été impressionnée par l'histoire d'Attila le Hun et que les Magyars médiévaux sont moins célèbres que les Huns.",
+  "Avant leur introduction dans The Conquerors, les Huns apparaissent dans le scénario Coming of the Huns d'Age of Empires: The Rise of Rome, représentés par la civilisation hittite, puis par la civilisation Yamato dans Age of Empires: Definitive Edition.",
+  "La Merveille hunnique, l'Arc de Constantin, a en réalité été construite par l'empereur romain Constantin le Grand un siècle avant l'arrivée des Huns en Europe. Sa présence dans le jeu symbolise la menace que les Huns faisaient peser sur Rome (même s'ils ne prirent jamais la ville elle-même).",
+  "En plus de s'inspirer des Huns historiques, les Huns du jeu sont aussi une civilisation « parapluie » pour divers peuples nomades des steppes eurasiennes de l'Antiquité tardive et du haut Moyen Âge, comme les Alains et les Avars, qui sont représentés par les Huns respectivement dans la campagne Attila le Hun et dans la bataille historique Honfoglalás.",
+  "Bien qu'ils soient une civilisation issue des steppes qui a conservé un mode de vie nomade tout au long de son existence, les Huns n'ont pas accès aux Lanciers des steppes.",
+  "Les héros suivants disponibles dans l'éditeur de scénarios ont pour thème les Huns : Attila le Hun et Bleda le Hun.",
+  "Les Huns du jeu possèdent toute la lignée du Chevalier, alors que historiquement les Huns alignaient surtout de la cavalerie légère, car ils privilégiaient la mobilité.",
+  "La mécanique des Huns, qui commencent avec leur limite de population au maximum, n'ont pas besoin de construire d'Habitations et misent fortement sur la cavalerie, peut être comparée à celle d'autres civilisations nomades des opus suivants, à savoir les Lakota dans Age of Empires III: The WarChiefs et les Mongols dans Age of Empires IV.",
+  "Avant The Forgotten, les Huns étaient le choix le plus courant sur les cartes ouvertes, grâce à leur bonus atypique de ne pas avoir besoin d'Habitations et à la plus forte réduction sur les Archers de cavalerie, ainsi qu'à un accès correct et à des améliorations pour de nombreux types d'unités à l'Âge féodal et à l'Âge des châteaux, ce qui faisait que la plupart des parties se résumaient à des « guerres de Huns ».",
+  "Bien que leur technologie unique s'appelle Athéisme, les Huns étaient probablement religieux. On pense que les Huns, les Mongols, les Magyars préchrétiens, les Bulgares, ainsi que les Turcs et les Coumans préislamiques partageaient le culte de Tengri, une religion commune dans les steppes eurasiennes. Cependant, la description de la technologie dans le jeu évoque la méfiance et le désintérêt envers la religion organisée, plutôt qu'une négation pure et simple de l'existence de dieux.",
+  "Bien qu'ils vénèrent Tengri, le Monastère hunnique a l'allure d'une église orthodoxe géorgienne. Cela vient du fait qu'ils utilisent le style d'architecture d'Europe centrale. Cela a été corrigé dans la mise à jour 141935, où les Huns reçoivent l'oovo comme modèle de Monastère et le Chaman de Tengri comme modèle de Moine pour représenter leurs croyances religieuses.",
+  "Leur arbre technologique est semblable à celui des Magyars.",
+  "Comme les Magyars, les Huns ont à la fois des Paladins et des Archers de cavalerie de premier plan, qui peuvent compenser la plupart des faiblesses l'un de l'autre lorsqu'ils sont associés.",
+  "Bien qu'ils soient une civilisation qui vient très probablement des steppes d'Asie, les Huns ont une architecture d'Europe centrale.",
+  "Les Huns sont la seule civilisation d'Europe centrale qui puisse rechercher la Bague de pouce. Ils sont aussi la seule civilisation d'Europe centrale ayant accès aux Tactiques parthes.",
+  "On ne sait pas bien pourquoi les Huns ont un bonus de civilisation qui renforce les trébuchets : le type de trébuchet le plus sophistiqué, le trébuchet à contrepoids, a été mis au point au haut Moyen Âge, plusieurs siècles après la disparition des Huns. En revanche, le type plus primitif, le Trébuchet à traction, a été développé en Chine avant le Moyen Âge européen et apporté vers l'ouest par les Avars à la fin du VIe siècle apr. J.-C. Il est donc possible que les Huns du jeu représentent aussi les Avars, une civilisation nomade distincte dont on sait peu de choses (comme pour les Huns).",
+  "De fait, les Huns sont utilisés en jeu pour représenter les Avars dans la version Definitive Edition du scénario Honfoglalás.",
+  "Un autre groupe ethnique parfois associé aux Huns, mais souvent débattu, est celui des Xiongnu, une confédération nomade basée dans le nord de la Chine qui existait à l'époque des Trois Royaumes, où les Trébuchets à traction étaient couramment utilisés. Ce lien possible explique pourquoi le peuple Wuhuan est représenté par les Huns dans l'un des scénarios des Trois Royaumes, car les Wuhuan étaient souvent sujets de la confédération des Xiongnu.",
+  "Les Huns et les Goths partagent des similitudes dans leurs bonus comme dans leurs thèmes. Historiquement, les deux groupes ont participé à la chute de l'Empire romain d'Occident et en étaient contemporains. En jeu, les unités uniques des deux civilisations ont une forte armure perforante et excellent à raser les bâtiments ; chacune a un bonus qui réduit le coût d'une unité de base (les Archers de cavalerie pour les Huns et l'infanterie pour les Goths), un bonus qui profite à sa capacité de population, un bonus d'équipe qui fait travailler 20 % plus vite ses Écuries et ses Casernes respectivement, et enfin des technologies uniques (Maraudeurs et Anarchie) qui permettent de créer leurs unités uniques dans ces bâtiments respectifs.",
+  "Selon Sandy Petersen, le bonus de population des Huns a été créé pour qu'ils se sentent comme des « nomades déchaînés », et de nombreux autres développeurs y étaient opposés. Pendant le développement, après des semaines de tests, les Huns ont soudain été obligés de construire des Habitations à cause d'un bogue, bien que Petersen ne soit pas certain qu'il ne s'agissait pas d'un changement volontaire, les développeurs étant connus pour faire ce genre de choses comme « une façon solide de forcer quelqu'un à au moins considérer votre point de vue ». Ils ont fait un test où les Huns pouvaient construire des Habitations gratuitement, et ce fut « désastreux », car tout le monde était habitué à ne pas en avoir besoin. Sean Wolff était l'« opposant le plus acharné » du bonus des Habitations, et il a immédiatement changé de position à la suite de ce test.",
+  "Selon Sandy Petersen, il n'y avait aucune inspiration historique pour le bonus de Trébuchet des Huns. Il a été conçu parce qu'il voulait leur donner un bonus « amusant » en fin de partie, et qu'il avait vu des joueurs essayer de viser des troupes avec des Trébuchets. « Même si ce n'était pas toujours un usage productif des trébuchets, c'était vraiment agréable, et entendre les gémissements et les grognements de vos adversaires était une douce musique aux oreilles d'un Hun. »",
+  "Le drapeau de point de ralliement unique des Huns, depuis la mise à jour 141935, est une bannière tug.",
+  "Le drapeau des Coumans et l'image d'interface des Mongols sont aussi des bannières tug."
+ ]
+}

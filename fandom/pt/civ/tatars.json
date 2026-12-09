@@ -1,0 +1,98 @@
+{
+ "tipo": "civ",
+ "titulo": "Tatars (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Tatars_(Age_of_Empires_II)",
+ "visao": [
+  "Os Tártaros são uma civilização da Ásia Central introduzida em Age of Empires II: Definitive Edition - The Last Khans. São baseados em vários impérios turco-mongóis da Ásia Central, como o Império Timúrida e a Horda Dourada, esta última responsável por dar origem à maioria das comunidades hoje conhecidas como tártaras. Focam em Arqueiros Montados.",
+  "Os Tártaros aparecem como civilização exclusiva de Batalha Histórica em Chuvash Cape em Age of Empires III: Definitive Edition, embora usem unidades da civilização chinesa. Alguns elementos dos Tártaros foram incorporados à civilização dos Russos em Age of Empires III, como uma melhoria única para seus Arqueiros Montados, Tatar Loyalists, e uma das conquistas da Definitive Edition chamada “Fierce Cavalrymen of Tartars”, ao enviar uma Carta da Cidade Natal de 9 Arqueiros Montados como os Russos. Os Tártaros também aparecem como um local religioso na Definitive Edition, o Tengri Shrine, com seu guerreiro nativo sendo o Arqueiro Tártaro (embora a própria unidade use as falas das unidades militares dos Cumanos em vez das falas militares tártaras). Além disso, um dos canatos tártaros, a Horda Dourada, aparece como uma civilização variante jogável introduzida em Age of Empires IV: Dynasties of the East.",
+  "Os Tártaros são classificados como uma civilização de Arqueiros Montados. Seus Arqueiros Montados são extremamente fortes: não só têm todas as tecnologias possíveis (duas delas, as Táticas Partas e o Anel de Arqueria, são gratuitas para eles), como também causam 1,2× o dano bônus de elevação (aumentando o bônus de +25% para +50%) ao lutar em terreno elevado (esse bônus se aplica a todas as unidades tártaras), têm Linha de Visão aumentada (que é o bônus de equipe) e a tecnologia única Armadura de Seda, que dá armadura corpo a corpo e perfurante adicional a eles, colocando os Arqueiros Montados tártaros no mesmo nível de seus equivalentes turcos. Os arqueiros a pé também são bons, beneficiando-se do Anel de Arqueria gratuito e do bônus de elevação, e só lhes falta a melhoria do Arbalesteiro.",
+  "Os Tártaros também têm um elenco de cavalaria forte, apesar de não terem a melhoria do Paladino, pois possuem o Keshik (uma unidade de cavalaria média que gera ouro ao lutar contra outras unidades) e acesso a todas as unidades montadas da árvore tecnológica que não sejam elefantes. As linhas do Batedor a Cavalo e do Lanceiro das Estepes também se beneficiam da tecnologia única Armadura de Seda, que aumenta a durabilidade dessas unidades. Além disso, têm Camelos Flamejantes, um tipo pouco ortodoxo de unidade montada, parecido com a cavalaria Petardeira e com função anti-elefante. Também têm Cameleiros Pesados totalmente melhoráveis, caso precisem lidar com a cavalaria inimiga.",
+  "Os Tártaros têm um bom elenco de cerco, faltando apenas o Onagro de Cerco e o Canhão, além de terem os Trabucos de maior alcance do jogo com as Táticas Timúridas. Sua unidade única, o Camelo Flamejante, é um híbrido de Cameleiro e Petardeiro, que se destaca contra elefantes e ainda é razoável contra cerco e prédios. A marinha tártara é mediana, faltando apenas os Navios de Demolição Pesados e os Construtores Navais. A economia é bem forte na primeira metade da partida, pois os animais domesticáveis contêm 50% mais comida e eles ganham duas Ovelhas grátis por novo Centro da Cidade, a partir da Idade dos Castelos (reconstruir o Centro da Cidade antes disso não gera Ovelhas).",
+  "Os Tártaros têm algumas fraquezas notáveis: as unidades de infantaria e os Monges. A infantaria é muito frágil; embora tenha todas as tecnologias de ataque disponíveis e acesso ao Alabardeiro, não tem a melhoria do Campeão e é a única civilização sem a Armadura de Malha, o que faz a infantaria receber de +2 a +4 de dano de cada unidade do jogo. O Mosteiro tártaro carece de várias tecnologias importantes em todas as áreas, e a resistência à conversão é a pior do jogo, sendo uma das poucas civilizações sem a Fé e a Heresia. Além disso, as defesas são medíocres, por não terem os Cadafalsos, a Arquitetura, a Torre de Menagem nem as Seteiras. No entanto, têm acesso à Torre de Bombardeio.",
+  "No geral, os Tártaros são uma civilização muito móvel e ofensiva, com forte presença militar em todas as fases da partida."
+ ],
+ "bonus": [
+  "#uu",
+  "Keshik: Cavalaria que gera ouro a cada ataque.",
+  "Camelo Flamejante: Camelo que explode como um Petardeiro, com bônus de ataque contra unidades montadas e elefantes.",
+  "#ut",
+  "Armadura de Seda: A linha do Batedor a Cavalo, Lanceiros das Estepes e arqueiros montados têm +1/+1 de armadura.",
+  "Táticas Timúridas: Trabucos têm +2 de alcance.",
+  "#cb",
+  "Animais domesticáveis contêm +50% de comida.",
+  "Unidades causam +20% de dano ao atacar de elevações mais altas (+50% em vez de +25%).",
+  "Táticas Partas e Anel de Arqueria são gratuitos.",
+  "Duas Ovelhas surgem perto de Centros da Cidade recém-construídos a partir da Idade dos Castelos.",
+  "#tb",
+  "Arqueiros montados têm +2 de Linha de Visão."
+ ],
+ "historia": [
+  "Historicamente, o significado do etnônimo tártaro mudou continuamente para designar uma variedade de grupos de língua turca e mongol dentro e ao redor das estepes eurasianas. O termo foi aplicado pela primeira vez a uma confederação de tribos nômades que habitavam o nordeste da Mongólia a partir do século V. No século XI, eles estavam envolvidos em uma guerra amarga contra os Mongóis. Sob o governo de Gengis Khan (r. 1206-1227), porém, os Mongóis derrotaram os tártaros e estabeleceram um dos maiores impérios de toda a história. Ironicamente, os Rus' e os europeus chamavam de tártaros os povos sob controle mongol. Após a morte de Gengis Khan, esses tártaros fundaram os muitos Estados sucessores do Império Mongol. Embora nenhum igualasse sua extensão, alguns desses Estados se tornaram impérios poderosos: quando o Império Mongol foi dividido em quatro apanágios, a conotação com os tártaros passou a se referir de forma mais específica à região noroeste, conhecida como Horda Dourada (1227-1502). Sob Batu Khan (r. 1227-1255), os tártaros continuaram sua expansão para o oeste, conquistando a Cumânia, a Bulgária do Volga, a Rus' de Kiev e a Europa Oriental. Para controlar esses vastos territórios, apoiavam-se na alta mobilidade de seus exércitos de cavalaria ligeira. Os robustos cavalos mongóis lhes permitiam fazer campanhas com eficácia no clima frio da estepe russa. Embora preferissem atrair os inimigos para batalhas em campo aberto, os tártaros contratavam regularmente engenheiros chineses para construir armas de cerco ao atacar cidades. Devido à conquista de muitas tribos turcas, a cultura tártara foi se turquificando com o tempo. A Horda Dourada também foi islamizada quando Ozbeg Khan (r. 1313-1341) adotou o islamismo como religião de Estado. Para romper ainda mais com a tradição, ele transferiu a capital, Sarai, para um novo local. Essa cidade logo se tornou um dos maiores centros urbanos da região. Quando Ozbeg morreu, a Horda Dourada havia atingido sua maior extensão territorial, mas logo entrou em declínio. As imensas baixas causadas pela Peste Negra na década de 1340 desorganizaram a economia tártara, baseada em tributos e no comércio intercontinental da Rota da Seda. Incapaz de manter seus enormes exércitos, o império se desfez em canatos menores. No fim do século XIV, a era dos guerreiros nômades parecia ter acabado, com os Estados sucessores do Império Mongol se desintegrando. Nesse vácuo político, porém, um novo senhor da guerra tártaro chamado Timur (r. 1370-1405), conhecido no Ocidente como Tamerlão, ascendeu ao poder. Iniciando a carreira à frente de um pequeno bando de saqueadores, Timur usou seu gênio militar para tomar o Canato de Chagatai em 1370, estabelecendo o Império Timúrida (1370-1507). Nas décadas seguintes, conquistou boa parte da Ásia Central por meio de uma série de campanhas sangrentas. Em Délhi e em Alepo, por exemplo, ordenou a construção de “minaretes” de crânios depois que os soldados inimigos capturados foram decapitados. Em contraste com sua brutalidade no campo de batalha, Timur foi um mecenas ativo da cultura. Contratou artesãos habilidosos de todo o império e os reuniu em sua corte em Samarcanda. As artes floresceram à medida que novos estilos e técnicas se desenvolveram por causa da interação cultural que ele promoveu. Os timúridas dominaram o estilo arquitetônico seljúcida, com cúpulas e padrões geométricos de azulejos azuis e turquesa. O Gur-i Amir, o mausoléu de Timur, é considerado o ápice da arquitetura persa-mongol. Embora esse florescimento cultural tenha continuado após a morte de Timur, seu legado político foi limitado. A união do Império Timúrida baseava-se no carisma pessoal de Timur e, depois que ele morreu, o Estado foi dilacerado por guerras civis. A era do domínio tártaro havia finalmente terminado."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Com a atualização 34055, os Keshiks (de Elite) receberam várias mudanças:",
+    "Custo em ouro reduzido (80 de ouro → 40 de ouro).",
+    "Pontos de vida aumentados em 10 (100 (padrão)/130 (Elite) → 110/140)",
+    "Ataque corpo a corpo reduzido (12 (padrão)/14 (Elite) → 9/11).",
+    "Com a atualização 35584, o Alabardeiro é adicionado à árvore tecnológica deles.",
+    "Com a atualização 36202:",
+    "Novo bônus de civilização: o Anel de Arqueria é gratuito.",
+    "Tempo de treinamento dos Keshiks (de Elite) reduzido (23 (padrão)/20 (Elite) → 16/14 segundos).",
+    "A Armadura de Seda agora se aplica aos Lanceiros das Estepes (de Elite).",
+    "Bônus de alcance das Táticas Timúridas para Trabucos aumentado (+1 → +2).",
+    "Camelos Flamejantes agora podem ser treinados após pesquisar as Táticas Timúridas.",
+    "Com a atualização 37650, Suprimentos foi removido da árvore tecnológica deles.",
+    "Com a atualização 42848:",
+    "A Armadura de Seda fornece +1 de armadura corpo a corpo, além do +1 de armadura perfurante existente.",
+    "Novo bônus de civilização: duas Ovelhas surgem perto do Centro da Cidade ao chegar à Idade Feudal. Duas Ovelhas adicionais surgem perto de cada Centro da Cidade adicional construído."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 44725:",
+    "As Ovelhas agora surgem apenas de Centros da Cidade recém-construídos, e somente após avançar para a Idade dos Castelos.",
+    "Custo em comida dos Keshiks aumentado (50 de comida → 60 de comida)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 61321, Camelos Flamejantes causam 25 de dano bônus contra unidades de cerco (antes não tinham bônus) e causam mais dano bônus contra prédios (100 → 200). No entanto, o aumento de dano bônus da Engenharia de Cerco não mudou, então o aumento percentual foi reduzido para 20%.",
+    "Com a atualização 73855, a Engenharia de Cerco agora dá o aumento pretendido de 40%.",
+    "Com a atualização 81058, os Keshiks (de Elite) levam +1 segundo para serem treinados (16 (padrão)/14 (Elite) → 17/15 segundos)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 107882, o Camelo Flamejante não exige mais as Táticas Timúridas para ser treinado em Castelos, mas passa a ficar disponível instantaneamente na Oficina de Cerco ao chegar à Idade Imperial. O tempo de treinamento do Camelo Flamejante aumentou de 20 segundos para 30 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "Os Tártaros são a única civilização sem a Armadura de Malha na Ferraria.",
+  "Os Tártaros e os Armênios são as únicas civilizações com acesso a Torres de Bombardeio, mas sem Torres de Menagem.",
+  "Dois dos nomes de jogadores de IA tártaros, Tamerlão e Oz Beg Khan (Uzbeg), eram antes nomes de jogadores de IA mongóis.",
+  "Cronistas europeus acrescentaram um -r- extra ao etnônimo tártaro, resultando no exônimo pejorativo tartar, provavelmente em ligação com o Tártaro, o mundo subterrâneo da mitologia grega. Tartar seria usado erroneamente por outros etnógrafos europeus para os Mongóis, bem como para vários povos de língua turca sob domínio mongol. Assim, os Tártaros se tornariam, como “tartars”, os epônimos da vasta região histórica da Tartária.",
+  "Urgunge Onon (2001) propôs que os Mongóis eram inicialmente conhecidos como tártaros pelos europeus porque tártaros conquistados atuavam como vanguarda do exército mongol.",
+  "Os Tártaros são a única “civilização nômade das estepes” e a única da Ásia Central com acesso a Canhoneiros de Mão e, embora isso seja um tanto anacrônico em relação à época em que a Horda Dourada ruiu, alguns de seus Estados sucessores (como os canatos da Crimeia e de Qasim), os mogóis (com raízes nos timúridas, representados pelos Hindustânis) e os próprios timúridas sobreviveram até o fim da Idade Média e o início da era moderna e tinham armas de pólvora.",
+  "Os seguintes heróis disponíveis no Editor de Cenários têm tema dos Tártaros: Tamerlão, Babur (que também está associado aos Hindustânis), Babur Jovem e Qutlugh.",
+  "No lançamento, os Tártaros eram a única civilização adicionada em The Last Khans sem acesso a Alabardeiros. No entanto, desde a atualização 35584, os Tártaros agora têm acesso a Alabardeiros, tornando-o disponível a todas as civilizações introduzidas em The Last Khans.",
+  "Durante o beta, os Tártaros tinham acesso aos Construtores Navais, o que os tornava a única civilização de The Last Khans com acesso a ele. Também não tinham acesso à Muralha Fortificada.",
+  "A marinha mediana dos Tártaros é geograficamente imprecisa, já que a maioria das tribos turcas raramente combatia na água. Além disso, os Tártaros do jogo representam o Império Timúrida, que ficava no atual Uzbequistão, um país duplamente sem litoral na Ásia Central. Em certos períodos da história, os timúridas tiveram acesso ao Mar Cáspio, mas ainda assim não tinham marinha.",
+  "Os Tártaros têm a pior resistência contra conversão, pois são uma das únicas civilizações sem a Heresia e sem a Fé, junto com os Jurchéns e os Dinamarqueses.",
+  "Consequentemente, foram os maiores beneficiados pela tecnologia Devoção, introduzida depois.",
+  "Os Tártaros são uma das duas civilizações de Lanceiro das Estepes que não usam o xamã Tengri no modelo de Monge (a outra são os Jurchéns, desde a atualização 144358). São a única civilização de Lanceiro das Estepes a usar o modelo de Imã.",
+  "Historicamente, os tártaros e várias tribos turcas orientais praticaram o tengrismo durante grande parte da Idade Média, mas depois se converteram ao islamismo por influência da cultura persa. Algumas tribos tártaras e turcas orientais ainda incorporam elementos de suas crenças ancestrais Tengri ao islamismo.",
+  "Junto com os Borgonheses, os Tártaros são a única civilização que podia desbloquear uma unidade única secundária com uma tecnologia única (ambas na Idade Imperial). No entanto, com patches posteriores, ambas as unidades únicas passaram a ficar disponíveis sem a necessidade de pesquisar nenhuma tecnologia.",
+  "Os Tártaros são comparáveis aos Mongóis, tanto historicamente quanto na jogabilidade, já que o nome tártaro se referia originalmente a uma importante confederação tribal do Planalto da Mongólia e acabou sendo usado pelos europeus medievais para se referir aos Mongóis em geral, bem como a várias tribos turcas sob domínio mongol. Isso também se reflete em seus pontos fortes e fracos, já que a composição principal de exército deles é semelhante à dos Mongóis, composta por arqueiros montados, cavalaria ligeira e unidades de cerco. Ambas as civilizações também têm Monges fracos.",
+  "Os Tártaros também compartilham muitas semelhanças de árvore tecnológica com os Turcos. No jogo, representam as tribos turcas mais orientais, em comparação com os Turcos, que representam as tribos ocidentais. Ambos têm Cavalaria Ligeira e Arqueiros Montados poderosos, e sua tecnologia única da Idade dos Castelos beneficia seus Arqueiros Montados. As civilizações têm Estábulos e Campos de Arqueiros parecidos, embora os Tártaros também tenham Lanceiros das Estepes e Escaramuçadores de Elite, e ambas têm uma infantaria muito fraca. As diferenças entre elas são que os Turcos têm unidades de pólvora e marinha mais poderosas e focam em uma economia de ouro, com unidades comuns ruins, enquanto as unidades montadas dos Tártaros são mais versáteis, tendo alguma economia de comida para sustentar seus ataques rápidos de cavalaria ou de Arqueiros Montados.",
+  "Os Tártaros com um aliado Berbere e um aliado Cumano com Mercenários Cumanos pesquisados podem treinar o maior número de tipos de unidades montadas, 9.",
+  "Além disso, com um aliado Berbere e um aliado Cumano com Mercenários Cumanos pesquisados, os Tártaros têm a maior quantidade de unidades montadas com alta armadura perfurante, com Hussardos, Lanceiros das Estepes de Elite, Arqueiros Montados Pesados, Quipchacos de Elite e Keshiks de Elite todos com 7 de armadura perfurante, além de Genitours de Elite com 9 de armadura perfurante.",
+  "Desde a atualização 36202, os Tártaros são a única civilização com acesso a 3 unidades suicidas diferentes: o Petardeiro, o Navio de Demolição e o Camelo Flamejante."
+ ]
+}

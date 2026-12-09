@@ -1,0 +1,132 @@
+{
+ "tipo": "civ",
+ "titulo": "Saracens",
+ "url": "https://ageofempires.fandom.com/wiki/Saracens",
+ "visao": [
+  "Os Sarracenos são uma civilização do Oriente Médio em Age of Empires II. Focam em camelos e navios. Representam os povos árabes medievais do Oriente Médio e do norte da África e seus Estados, como os califados e os emirados, além de outros povos e Estados muçulmanos da região e arredores, como os Zênguidas e os sultanatos Aiúbida e Mameluco.",
+  "Os Sarracenos são representados como a Dinastia Abássida e os Aiúbidas em Age of Empires IV. Em Age of Empires III, aparecem como parte dos Otomanos, como unidades mercenárias e fora da lei, como o Mameluco e o Arqueiro do Deserto, e como opções de aliança, como os Árabes.",
+  "Os Sarracenos são classificados como uma civilização de camelos e naval. Apesar de não terem a melhoria do Fidalgo, suas unidades montadas são excelentes, porque recebem todas as outras melhorias, +25% de pontos de vida nos Cameleiros e o muito ameaçador Mameluco. No mar, têm Galeões excelentes, que disparam mais rápido, e Navios de Transporte com capacidade extra de guarnição e mais pontos de vida. Seus arqueiros recebem todas as melhorias e causam dano adicional contra prédios, o que dificulta a defesa contra um ataque rápido de arqueiros sarracenos. As armas de cerco são fortes, pois têm tudo, exceto o Escorpião Pesado, e os Contrapesos compensam isso, aumentando o dano de seus Trabucos e Onagros de Cerco. Os Monges são bons, pois têm acesso a todas as tecnologias do Mosteiro. O bônus do Mercado é muito poderoso, permitindo trocar qualquer recurso por outro com um custo muito menor.",
+  "Apesar de serem uma civilização completa, os Sarracenos têm várias fraquezas notáveis. Os pontos fortes do Cameleiro sarraceno não cobrem totalmente a falta de Fidalgos ou de Alabardeiros. A falta dos Construtores Navais significa que a marinha deles pode ficar para trás no fim da partida se não conseguirem acompanhar a produção do oponente. Por fim, por mais fortes que sejam os Mercados, a falta de um bônus claro e constante exige muita estratégia para aproveitá-los ao máximo.",
+  "No geral, os Sarracenos são uma civilização muito flexível, com um bônus de economia complicado, porém poderoso. Também são uma das melhores civilizações do fim da partida, graças aos poderosos Mamelucos e Onagros de Cerco."
+ ],
+ "bonus": [
+  "#uu",
+  "Mameluco: Cavalaria de camelo com ataque corpo a corpo à distância e bônus de ataque contra Cavalaria.",
+  "#ut",
+  "Bimaristão: Monges curam automaticamente várias unidades próximas.",
+  "Contrapesos: Trabucos e a linha da Manganela +15% de ataque.",
+  "#cb",
+  "A taxa de comércio de mercadorias é de 5%.",
+  "Mercados custam 75 de madeira.",
+  "Navios de Transporte têm o dobro de pontos de vida e +20 de capacidade de carga.",
+  "Galés atacam 25% mais rápido.",
+  "Unidades de camelo +25% de pontos de vida.",
+  "#tb",
+  "Arqueiros a pé têm +3 de ataque contra prédios comuns."
+ ],
+ "historia": [
+  "O nome sarraceno aplicava-se originalmente aos povos nômades do deserto da região que se estende da atual Síria até a Arábia Saudita. Em uso mais amplo, o nome passou a designar todos os árabes da Idade Média. Esses nômades do deserto irromperam de repente no século VII e, em um século e meio, estabeleceram um império de grande alcance. A conquista foi impulsionada pela fé e por um moral elevado. Seguindo os ensinamentos do profeta Maomé, pretendiam mudar o panorama religioso e político do planeta inteiro.",
+  "Por volta de 613, o profeta Maomé pregava uma nova religião, a que chamou de islamismo. Em grande parte ignorado em sua cidade natal, Meca, retirou-se para Medina, formou ali um forte grupo de seguidores e voltou para atacar e tomar Meca. Após sua morte, em 632, seus ensinamentos foram reunidos para formar o Alcorão, o livro sagrado do islamismo. Em 634, seus seguidores iniciaram a jihad, ou guerra santa. Em cinco anos, haviam dominado o Egito, a Palestina e a Síria. A tolerância com judeus e cristãos facilitou a conquista, pois essas pessoas vinham sofrendo certa perseguição sob os Bizantinos. Nos 60 anos seguintes, tanto o norte da África, a oeste, quanto a Pérsia, a leste, caíram diante do islamismo. No início do século VIII, sarracenos vindos de Tânger invadiram a Península Ibérica e conquistaram o reino visigodo ali estabelecido após a queda de Roma. Na Ásia, tomaram a Ásia Menor dos Bizantinos e tentaram capturar Constantinopla com um ataque combinado por terra e por mar. As grandes muralhas da cidade frustraram o ataque terrestre, e a frota sarracena foi derrotada no mar. No oeste, Carlos Martel, dos Francos, deteve uma invasão sarracena da atual França em 732, em Poitiers. Frustradas no oeste, as forças do islamismo voltaram-se para o leste. Em 750, haviam conquistado até o rio Indo e, ao norte, atravessado a Índia até a Ásia Central, chegando às fronteiras da China. Em 656, o mundo muçulmano mergulhou numa guerra civil entre duas facções, os sunitas e os xiitas. Eles divergiam em vários pontos, entre eles quem deveria ser o califa e a interpretação do Alcorão. O resultado da guerra de 60 anos foi que o Estado islâmico se despedaçou, alguns governados por sunitas (a Península Ibérica) e outros por xiitas (o Egito e o atual Iraque). Os novos Estados islâmicos passaram a agir de forma independente. A Espanha muçulmana tornou-se um dos grandes Estados da Europa no início da Idade Média. Muçulmanos, judeus e cristãos viviam juntos em relativa harmonia, e uma cultura rica surgiu dessas múltiplas influências. Houve um florescimento das artes, da arquitetura e do saber. Por volta de 1000, porém, a Espanha muçulmana havia se dividido em facções em guerra. Essa guerra civil facilitou a lenta reconquista da península (a Reconquista) pelos Estados emergentes de Castela e Aragão, concluída por fim em 1492. A Ásia Menor e o Oriente Médio foram conquistados pelos turcos muçulmanos no início do século XI. Em resposta a um pedido de ajuda dos Bizantinos, uma série de Cruzadas foi lançada da Europa para retomar a Palestina dos turcos. Os Estados muçulmanos independentes da região perderam a Palestina e a costa oriental do Mediterrâneo para a Primeira Cruzada. Na última parte do século XII, o grande líder sarraceno Saladino conseguiu unir o Egito, a Síria e Estados menores, e retomou Jerusalém. Os Estados muçulmanos permaneceram independentes por muito tempo depois da Idade Média e acabaram se tornando as nações árabes modernas do Oriente Médio e do norte da África. Entraram, porém, em declínio econômico quando as nações europeias abriram suas próprias rotas comerciais para a Ásia nos séculos XV e XVI."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Velocidade de movimento dos Mamelucos reduzida (1,41 → 1,4).",
+    "Mamelucos recebem +11 de armadura bônus contra ataques anticavalaria.",
+    "Mamelucos recebem a nova classe de armadura de navio/camelo.",
+    "Mamelucos deixam de ter a classe Infantaria e passam a ter a classe Arqueiros.",
+    "Zelotes, Anel de Arqueria, Linhagem, Táticas Partas, Heresia, Teocracia e Medicina Herbal introduzidos.",
+    "Mamelucos de Elite recebem +25 de armadura de Cavalaria em partidas iniciadas após a Idade Imperial, devido à Camelry."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Novo bônus: Mercados custam -75 de madeira (100 de madeira).",
+    "Ataque dos Mamelucos não Elite aumentado (7 → 8).",
+    "Madraça introduzida.",
+    "Camelry removida, classificada como um erro."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "A classe de armadura de navio é removida dos Mamelucos, e eles recebem uma nova classe de armadura de Unidades de Camelo. Agora apenas ataques anticamelo, mas não antinavio, afetam os Mamelucos.",
+    "Com o patch 4.8, o atraso de ataque dos Mamelucos de Elite aumentou (0 → 0,5 segundo)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Com o patch 5.8, a classe Cavalaria é substituída por uma nova classe dos Mamelucos. Isso reduz efetivamente o dano que eles recebem dos Alabardeiros em 5 (47 → 42), mantendo-o igual contra todas as outras unidades."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "O bônus de civilização que dava aos Arqueiros Montados +4 de ataque contra Prédios Comuns mudou para todos os Arqueiros (exceto Escaramuçadores) causarem +3 de dano bônus contra prédios comuns.",
+    "Redução de custo do Mercado aumentada (-75 de madeira → -100 de madeira) (novo custo de construção após o desconto: 75 de madeira).",
+    "Atraso de disparo do Mameluco (de Elite) reduzido (0,6 (não Elite)/0,5 (Elite) → 0,4/0,2).",
+    "Alabardeiros causam menos dano bônus aos Mamelucos (42 → 37).",
+    "Com a atualização 34055, o bônus de arqueiros contra prédios foi escalonado (+3 (Todas) → +1 (Idade Feudal)/+2 (Idade dos Castelos)/+3 (Idade Imperial)).",
+    "Com a atualização 37650, Zelotes custa menos ouro (800 de ouro → 700 de ouro)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 44725:",
+    "O bônus de arqueiros contra prédios foi substituído por um novo bônus que dá +10 de pontos de vida às unidades de camelo.",
+    "Efeito de Zelotes reduzido (+30 → +20 de pontos de vida), mas custo reduzido (750 de comida, 700 de ouro → 500 de comida, 450 de ouro).",
+    "Dano contra prédios do bônus de equipe aumentado (+2 → +3)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 61321:",
+    "Zelotes fica disponível mais cedo (Idade Imperial → Idade dos Castelos).",
+    "Os Contrapesos passam a estar disponíveis na Idade Imperial e a Madraça é removida do jogo.",
+    "Mamelucos (de Elite) deixam de ter a classe de armadura de arqueiro.",
+    "Com a atualização 66692, o preço mínimo de compra do Mercado dos Sarracenos foi (re)definido como 21 para evitar uma falha que podia gerar ouro infinito.",
+    "Com a atualização 81058:",
+    "Custo de Zelotes reduzido (500 de comida, 450 de ouro → 400 de comida, 400 de ouro).",
+    "Perpontes introduzidos."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 95810,",
+    "O bônus de civilização de +10 de pontos de vida para unidades de camelo mudou para +25% de pontos de vida para unidades de camelo.",
+    "Pontos de vida do Mameluco (de Elite) aumentados (65 (80) → 80 (90)).",
+    "A tecnologia única Zelotes foi substituída pelo Bimaristão: Monges curam automaticamente várias unidades próximas."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, o bônus de civilização de capacidade de guarnição do Navio de Transporte foi aumentado (+5 → +20)."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, os Sarracenos perdem o acesso ao Guindaste de Esteira."
+   ]
+  }
+ ],
+ "trivia": [
+  "O ícone dos Sarracenos é baseado no Rub el Hizb, um símbolo islâmico, e o preto representa o Califado Abássida.",
+  "A arte da interface do usuário na Definitive Edition é uma interpretação caligráfica da palavra árabe “Bismillah” (que significa Em nome do Senhor). Antes da Definitive Edition, retratava Bahamut, uma variação árabe do Beemote.",
+  "Os seguintes heróis disponíveis no Editor de Cenários têm tema dos Sarracenos: Arqueiro dos Olhos (junto com os Etíopes, que representam os Núbios), Imam (como na aparição na campanha), Saladino e Musa ibn Nusayr.",
+  "Os Sarracenos são uma das duas civilizações que recebem as sete tecnologias introduzidas em The Conquerors; a outra são os Magiares, que foram adicionados em The Forgotten.",
+  "Os Sarracenos são uma das oito civilizações com acesso a todas as tecnologias do Mosteiro.",
+  "Eles, junto com os Japoneses, também são as únicas civilizações com acesso a todas as unidades e tecnologias do Campo de Arqueiros (com exceção dos Arqueiros a Elefante, que são unidades regionais).",
+  "Os Sarracenos, junto com os Dravidianos e os Japoneses, são uma das três civilizações com acesso a Campeões e Arbalesteiros totalmente melhoráveis.",
+  "Junto com os Dinamarqueses, são as únicas civilizações com acesso a Cavaleiros que não podem melhorá-los para Fidalgos.",
+  "Os Sarracenos também são a única civilização que pode melhorar totalmente seus Arqueiros Montados, mas não tem nenhum bônus para eles.",
+  "Com The Mountain Royals, os Sarracenos e os Persas tornam-se as primeiras civilizações a ter as duas tecnologias únicas originais alteradas."
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "tipo": "civ",
+ "titulo": "Magyars",
+ "url": "https://ageofempires.fandom.com/wiki/Magyars",
+ "visao": [
+  "Les Magyars sont une civilisation d'Europe de l'Est introduite dans Age of Empires II HD: The Forgotten. Ils misent sur la cavalerie. Ils sont principalement inspirés du peuple hongrois médiéval.",
+  "Comme les Magyars furent conquis par les Ottomans puis tombèrent sous le contrôle des Habsbourg (qui formèrent plus tard l'Empire austro-hongrois), ils ne figurent pas comme civilisation jouable dans Age of Empires III. Toutefois, la Hongrie est disponible comme option de révolution pour les Allemands, les Russes, les Maltais et les Ottomans, ce qui permet au joueur d'accéder à l'Hussard hongrois qui lui donne son nom (également accessible aux États-Unis via une carte de la métropole). De plus, le joueur peut aussi obtenir des Hussards hongrois grâce à une capacité de la Maison de Habsbourg. Le royaume de Hongrie est une civilisation réservée aux campagnes dans Age of Empires IV.",
+  "Les Magyars sont une civilisation de cavalerie. À ce titre, ils disposent d'unités montées exceptionnelles. Ils obtiennent le rare Paladin et toutes les améliorations de cavalerie, ainsi qu'une réduction de 15 % pour la lignée de la Cavalerie d'éclairage. L'Hussard hongrois est une unité aux dégâts élevés pour son faible coût. De plus, leurs Archers de cavalerie sont entraînés 25 % plus vite et ont de meilleurs dégâts et une grande portée grâce à Arc recourbé. Leurs archers à pied sont eux aussi bons et obtiennent toutes les améliorations, sauf Canonnier à main. Leur marine est plutôt correcte, avec un arbre technologique solide mais sans bonus en début de partie.",
+  "Leur infanterie peine un peu sans Cotte mailles plaquée et sans Écuyers. Il en va de même pour leurs armes de siège, qui sont au mieux moyennes. Les structures défensives sont elles aussi plutôt limitées, sans Mur fortifié, Tour de Bombarde, Donjon ni Meurtrières. Leurs Moines sont utilisables, mais l'absence de Foi permet aux ennemis de convertir plus facilement les unités et les bâtiments magyars, ce qui est aggravé par l'absence d'Expiation et de Rédemption. Leur économie est en dessous de la moyenne, car elle n'a ni Puits de forage de pierre, ni Guildes, ni aucun bonus de civilisation.",
+  "Dans l'ensemble, les Magyars disposent de nombreuses options offensives puissantes et peu coûteuses. Leur économie peu solide signifie qu'ils peuvent avoir du mal dans les parties en 1c1 contre des civilisations à l'économie plus rapide, mais leur Cavalerie d'éclairage moins chère et leur bonus d'équipe les rendent précieux dans les parties en équipe."
+ ],
+ "bonus": [
+  "#uu",
+  "Hussard hongrois : cavalerie légère avec un bonus d'attaque contre les armes de siège.",
+  "#ut",
+  "Armée corvinienne : le coût en or de l'Hussard hongrois est remplacé par un coût supplémentaire en nourriture.",
+  "Arc recourbé : les archers montés ont +1 d'attaque et de portée.",
+  "#cb",
+  "Forge, Fonderie et Haut fourneau sont gratuits.",
+  "La lignée de la Cavalerie d'éclairage coûte 15 % moins cher.",
+  "Les Villageois tuent les prédateurs en un seul coup.",
+  "#tb",
+  "Les archers montés sont entraînés 25 % plus vite."
+ ],
+ "historia": [
+  "Les origines des Magyars remontent à au moins 2000 avant notre ère, quand ils vivaient comme chasseurs nomades dans la région comprise entre la Volga et les monts Oural. Vers 500 de notre ère, ils avaient commencé à migrer vers l'Europe centrale. Au VIIIe siècle, ils habitaient la région proche du Don, mais ils se déplacèrent vers l'actuelle Ukraine après qu'une guerre civile eut éclaté au IXe siècle. Une autre guerre, la guerre bulgaro-byzantine, força les Magyars à migrer une fois de plus vers 896 : sous la direction de leur chef Árpád, ils conquirent les quelques Slaves vivant dans le bassin des Carpates. Ils s'y installèrent enfin et fondèrent la principauté de Hongrie.",
+  "La principauté de Hongrie n'était au début guère plus qu'une fédération de tribus gouvernée par un descendant d'Árpád, appelé le Grand Prince. Pour maintenir l'unité des tribus, les Magyars menèrent des raids dans toute l'Europe aux IXe et Xe siècles. Leurs forces se composaient surtout de cavalerie légère équipée d'un arc recourbé asiatique, hérité de leurs origines orientales. Les Magyars privilégiaient des charges rapides précédées d'une volée de flèches. Après la défaite magyare à la bataille du Lechfeld (955), ils commencèrent à abandonner la tactique du raid et adoptèrent un style de guerre d'Europe occidentale : cavalerie lourde et légère mêlée à de l'infanterie. La fin de leurs raids posa aussi un défi politique : les liens entre les tribus s'affaiblissaient. Là encore, les Grands Princes cherchèrent une solution dans les modèles d'Europe occidentale. Le prince Istvan Ier accomplit le projet de son père en consolidant le pouvoir, en réformant l'État et en introduisant le christianisme en Hongrie. Son couronnement par le pape en l'an 1000 marqua la fondation du royaume de Hongrie. Aux XIe et XIIe siècles, la Hongrie ressembla de plus en plus à une société d'Europe occidentale. Cependant, au XIIIe siècle, le royaume souffrit : le roi perdit du pouvoir au profit de ses nobles, tandis qu'une invasion mongole dévasta le pays en 1241. De plus, le dernier roi de la dynastie des Árpád mourut en 1301, ce qui entraîna sept années de guerre intérieure. Au bout de ces sept ans, Charles Robert d'Anjou fut élu premier roi étranger de Hongrie. Ce fut aussi le début de l'âge d'or du royaume : le pouvoir royal fut rétabli et une politique de conquête fit de la Hongrie l'un des plus vastes royaumes d'Europe. L'un des facteurs clés de ce renouveau de puissance fut les mines d'or de Hongrie et l'importance croissante du commerce monétaire, sur lesquels le roi détenait un monopole. Grâce à cela et à une agriculture florissante, axée sur le bétail et le vin, la Hongrie commença à se remettre des épreuves du siècle précédent. Pendant cette même époque dorée, l'Empire ottoman turc s'étendait rapidement. Depuis le couronnement d'Istvan Ier, le royaume de Hongrie était le plus oriental des royaumes chrétiens. Avec cet acte, la culture médiévale des Magyars avait pris forme : l'héritage des steppes eurasiennes fut relégué dans l'ombre, tandis que des éléments chrétiens et d'Europe occidentale furent adoptés. La Hongrie marquait la frontière de l'architecture, de la sculpture et de la peinture romanes et gothiques. La ville de Buda devint même un centre de la Renaissance au XVe siècle. La Hongrie fut ainsi un grand bastion chrétien contre les Mongols puis les Russes à l'est, et contre l'Empire byzantin puis l'Empire ottoman au sud. En 1456, le général Jean Hunyadi remporta une bataille décisive qui arrêta pour des décennies l'expansion des Ottomans en Europe. Au XVIe siècle, cependant, le bastion hongrois finit par tomber : le nord-ouest passa sous domination des Habsbourg, tandis que le sud tombait aux mains de l'Empire ottoman."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "La Cavalerie d'éclairage coûte 10 % moins cher.",
+    "Arc recourbé donne +1 de portée aux Archers de cavalerie.",
+    "Forge, Fonderie et Haut fourneau sont gratuits, mais exigent une Forge.",
+    "Ne peuvent pas rechercher Experts de siège.",
+    "Introduction de Mercenaires, qui retire le coût en or des Hussards hongrois.",
+    "Les Hussards hongrois coûtent 80 nourriture, 10 or et s'entraînent en 16 secondes.",
+    "Les Hussards hongrois, hors Hussards hongrois d'élite, ont 70 points de vie.",
+    "Bonus d'équipe : les archers à pied (sauf les Tirailleurs) ont +2 de champ de vision."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Peuvent d'abord rechercher Meurtrières. Avec le patch 4.8, elle a été retirée de l'arbre technologique."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le patch 5.5 :",
+    "La Cavalerie d'éclairage coûte 15 % moins cher.",
+    "Arc recourbé donne +1 d'attaque et de portée aux Archers de cavalerie.",
+    "Forge, Fonderie et Haut fourneau n'exigent plus de Forge.",
+    "Experts de siège est ajouté à l'arbre technologique."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Mercenaires est renommé Armée corvinienne."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863, le bonus d'équipe devient : archers montés entraînés 25 % plus vite."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 95810 :",
+    "Les Hussards hongrois coûtent 35 nourriture, 45 or et s'entraînent en 14 secondes.",
+    "Les Hussards hongrois, hors Hussards hongrois d'élite, ont 75 points de vie.",
+    "L'effet d'Armée corvinienne est modifié pour convertir/remplacer le coût en or des Hussards hongrois par un coût supplémentaire en nourriture. Toutefois, le résultat net de 80 nourriture reste inchangé."
+   ]
+  }
+ ],
+ "trivia": [
+  "Avant la sortie de la Definitive Edition, les Teutons représentaient les Magyars dans la campagne Genghis Khan. Historiquement, les Hongrois comptaient bien des troupes du Saint-Empire romain germanique.",
+  "L'icône de civilisation des Magyars présente les bandes d'Árpád. Ces bandes figurent aussi sur le bouclier de l'Hussard hongrois.",
+  "L'image de l'interface utilisateur est la Sainte Couronne de saint Étienne, la couronne héréditaire des monarques hongrois.",
+  "Historiquement, l'Armée noire magyare de la fin du Moyen Âge, organisée par le roi Matthias Corvin, comprenait bien des unités à poudre, à savoir des arquebusiers qui stabilisaient leurs armes avec des pavois. Elle utilisait aussi des canons plus lourds.",
+  "En jeu, les Magyars n'ont accès qu'aux Galions à canon, mais ni aux Canonniers à main ni aux Canons à bombarde. C'est très probablement pour des raisons d'équilibrage, ou parce qu'ils représentent la culture magyare plus ancienne.",
+  "Les Magyars sont la seule civilisation d'Europe de l'Est à avoir accès à Chantier naval.",
+  "Le fait que les Magyars aient une marine correcte à moyenne est considéré comme historiquement inexact, car les Magyars étaient une civilisation enclavée, installée dans les plaines hongroises. Bien que la géographie hongroise compte des fleuves notables (le Danube et la Tisza), ces fleuves n'auraient pas convenu à la construction de navires de guerre, car ils sont peu profonds par endroits.",
+  "Les Magyars sont la seule civilisation introduite dans les extensions de l'HD Edition à avoir accès au Paladin. Ils sont aussi l'une des deux civilisations ayant accès à la fois aux Paladins et aux Arbalétriers lourds (l'autre étant les Byzantins) et la seule civilisation qui puisse améliorer complètement les deux.",
+  "Les Magyars sont aussi la seule civilisation à avoir des Paladins et des Archers de cav. lourde entièrement améliorés.",
+  "Lors de la première sortie d'Age of Empires II: Forgotten Empires, les Magyars avaient un bonus gratuit Chiens de chasse qui augmentait la vitesse de collecte des chasseurs et des pêcheurs. Dans un patch ultérieur, la technologie a été retirée, et les Magyars ont ainsi perdu leur seul bonus de collecte de ressources.",
+  "Les héros suivants disponibles dans l'éditeur de scénarios ont pour thème les Magyars : Miklos Toldi et le roi Béla IV.",
+  "Pendant le développement de The Conquerors, les Magyars (avec les Huns, les Suisses, les Habsbourg et les Slaves) avaient été envisagés comme la nouvelle civilisation représentant l'Europe de l'Est. Mais l'équipe d'Ensemble Studios choisit finalement les Huns, car elle fut impressionnée par l'histoire d'Attila le Hun et parce que les Magyars médiévaux sont moins célèbres que les Huns. Les Magyars finirent par apparaître dans les titres officiels après que l'équipe de Forgotten Empires les eut choisis comme l'une des nouvelles civilisations de leur mod Forgotten Empires (devenu plus tard The Forgotten).",
+  "Les Magyars sont l'une des deux civilisations à obtenir les sept technologies introduites dans The Conquerors, l'autre étant les Sarrasins.",
+  "Pendant la bêta, le style de bâtiments des Magyars n'était pas d'Europe de l'Est, mais d'Europe centrale. L'attaque de l'Hussard hongrois était supérieure de 1 à ce qu'elle est aujourd'hui.",
+  "Si l'on considère la version bêta, les Magyars peuvent être vus comme la première civilisation à avoir changé de style de bâtiments.",
+  "Ce sont la seule civilisation d'Europe de l'Est qui ne puisse pas rechercher Rédemption. Ce sont aussi la seule civilisation de The Forgotten sans Rédemption.",
+  "Les Magyars et les Bulgares sont les seules civilisations d'Europe de l'Est qui aient accès aux Tactiques parthes.",
+  "Depuis l'extension Dawn of the Dukes, les Magyars sont la dernière civilisation introduite à avoir des Paladins entièrement améliorés, même si les Lituaniens peuvent avoir des Paladins comparables en collectant des Reliques.",
+  "Les Magyars sont la civilisation la moins modifiée en termes d'équilibrage, car les seuls changements notables les concernant datent du patch 5.5 et de la mise à jour 87863.",
+  "Les Magyars sont la première des quatre civilisations dont la technologie unique transforme l'une de leurs unités en unité sans valeur, car Armée corvinienne supprime le coût en or de l'Hussard hongrois. Les trois autres civilisations de ce type sont les Malais (Enrôlement de force pour la lignée du Milicien), les Bohémiens (Réformes hussites pour les Moines) et les Perses (Kamandaran pour la lignée de l'Archer).",
+  "Malgré les racines nomades historiques des Magyars et leur origine dans les steppes, ils n'ont pas accès aux Lanciers des steppes, peut-être pour des raisons d'équilibrage du jeu.",
+  "Les narrateurs du jeu sont incapables de prononcer les mots hongrois, par exemple le mot « magyar » lui-même (dont la prononciation correcte est « mæɡjɑːr », soit « MAG-yar »). Dans l'intro de Pax Mongolica dans la campagne Genghis Khan, le nom du fleuve, Sajó, est prononcé comme s'il s'agissait d'un mot espagnol (incorrect : « saˈxo », soit « saho »), alors que la prononciation correcte est « ʃɒjoː », soit « Cha-yo ».",
+  "Les Magyars, les Japonais et les Slaves sont les trois seules civilisations qui n'ont qu'une seule unité unique et aucun bâtiment unique, aucune unité régionale ni aucun bâtiment régional.",
+  "Depuis la mise à jour 141935, le drapeau de point de ralliement unique des Magyars est la Croix d'Anjou."
+ ]
+}

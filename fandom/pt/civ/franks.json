@@ -41,7 +41,7 @@
                       {
                           "dlc":  "The Conquerors",
                           "itens":  [
-                                        "Machado Barbado foi introduzida. Fica disponível na Idade Imperial e aumenta em +1 o alcance dos Lançadores de Machado.",
+                                        "Machado Franco foi introduzido. Fica disponível na Idade Imperial e aumenta em +1 o alcance dos Lançadores de Machado.",
                                         "Com o patch 1.0b, Alabardeiro foi adicionado à árvore tecnológica."
                                     ]
                       },
@@ -75,7 +75,7 @@
                                         "O bônus de velocidade de trabalho dos Forrageadores foi reduzido (25% → 15%).",
                                         "Guindaste de Esteira foi removido da árvore tecnológica.",
                                         "Com a atualização 47820:",
-                                        "O custo de Machado Barbado diminuiu (400 de comida, 400 de ouro → 300 de comida, 300 de ouro) e a tecnologia ficou disponível na Idade dos Castelos.",
+                                        "O custo do Machado Franco diminuiu (400 de comida, 400 de ouro → 300 de comida, 300 de ouro) e a tecnologia ficou disponível na Idade dos Castelos.",
                                         "O custo de Ordens de Cavalaria aumentou (400 de madeira, 400 de ouro → 600 de madeira, 500 de ouro), e a tecnologia ficou disponível na Idade Imperial."
                                     ]
                       },
@@ -94,15 +94,15 @@
                       {
                           "dlc":  "The Three Kingdoms",
                           "itens":  [
-                                        "Com a atualização 153015, Machado Barbado passou a aumentar em +2 o alcance dos Lançadores de Machado."
+                                        "Com a atualização 153015, o Machado Franco passou a aumentar em +2 o alcance dos Lançadores de Machado."
                                     ]
                       },
                       {
                           "dlc":  "The Viking Sagas",
                           "itens":  [
                                         "Com a atualização 185872:",
-                                        "O alcance dos Lançadores de Machado (de Elite) aumentou de 3 para 5; o de Elite passou de 4 para 6, e a tecnologia única Machado Barbado foi removida.",
-                                        "Companhias de Ordenança foi introduzida para substituir Machado Barbado. Reduz em 40% o custo de ouro dos Besteiros Montados.",
+                                        "O alcance dos Lançadores de Machado (de Elite) aumentou de 3 para 5; o de Elite passou de 4 para 6, e a tecnologia única Machado Franco foi removida.",
+                                        "Companhias de Ordenança foi introduzida para substituir o Machado Franco. Reduz em 40% o custo de ouro dos Besteiros Montados.",
                                         "Os Francos recuperaram acesso a Guindaste de Esteira.",
                                         "Os Francos ganharam acesso a Besteiros Montados (Pesados) e Cranequins, e perderam acesso a Arqueiros Montados (Pesados)."
                                     ]

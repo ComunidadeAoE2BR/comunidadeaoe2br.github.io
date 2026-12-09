@@ -1,0 +1,166 @@
+{
+ "tipo": "civ",
+ "titulo": "Koreans",
+ "url": "https://ageofempires.fandom.com/wiki/Koreans",
+ "visao": [
+  "Les Coréens sont une civilisation d'Asie de l'Est introduite dans Age of Empires II: The Conquerors, inspirée de divers royaumes médiévaux de la péninsule coréenne (le Silla unifié, le Goryeo et le Joseon). Ils misent sur les tours et la marine.",
+  "Les Coréens sont comparés à leur civilisation prédécesseure, les Choson, d'Age of Empires, car les deux ont des bonus pour leurs tours. La seule différence notable est que les bonus de civilisation des Choson mettent davantage l'accent sur leurs unités d'infanterie, tandis que les Coréens privilégient leurs unités à distance.",
+  "Les Coréens, avec les Chinois, ont été remaniés lors de la mise à jour 141935, devenant les troisième et quatrième civilisations à recevoir une refonte. Comme les Chinois, les Coréens ont été remaniés pour refléter leur propre développement de la poudre à canon sous le Joseon, grâce au chimiste Choi Mu-seon (dont le développement du Hwacha et la refonte du fonctionnement du Navire tortue).",
+  "Les Coréens misent sur les navires et les tours. Leur marine est donc très bonne, avec une réduction de 20 % du bois et des Galions et Navires d'incendie rapides entièrement améliorés. Le Navire tortue peut aussi être utile, car il est puissant et résistant, comparable à trois Galions. Leurs archers à pied sont excellents : ils obtiennent toutes les améliorations possibles, les améliorations d'Armure d'archer étant gratuites, et ils bénéficient d'une réduction de 50 % du bois. Cette réduction s'applique aussi à leurs Hallebardiers, ce qui les rend particulièrement utiles pour servir de tampon. Leur unité unique, le Chariot de guerre, est une unité très puissante et massive. Ils ont aussi des Onagres de siège et des Canons à bombarde, les premiers recevant +1 de portée avec Shinkichon.",
+  "Les structures défensives sont un argument de vente des Coréens malgré l'absence de Hourds. Les tours reçoivent toutes les technologies, s'améliorent gratuitement (bien que la Tour de Bombarde exige toujours Chimie), et la technologie unique Eupseong donne +2 de portée à la lignée des tours standard, portant la portée à un total de 13, assez pour riposter aux Canons à bombarde (sauf ceux des Turcs). Les Coréens sont notables pour être la seule civilisation à avoir accès à toutes les technologies de l'Université (et ils obtiennent même les améliorations de tours gratuitement). De plus, comme mentionné plus haut, leurs Tirailleurs et leurs Hallebardiers bénéficient d'une réduction de 50 % du bois, ce qui les rend tous deux meilleurs en défense, d'autant que les premiers reçoivent aussi les améliorations d'armure gratuites.",
+  "Cependant, aussi fortes que soient les unités à distance coréennes, leurs unités de corps à corps ne sont pas très marquantes. L'absence de Haut fourneau pénalise aussi bien l'infanterie que la cavalerie ; si la première peut encore bien fonctionner comme tampon, la seconde est encore limitée dans ses capacités par l'absence de Lignes de sang et de Barde plaquée, et devrait généralement être ignorée. C'est d'autant plus notable sans Bélier de siège. De plus, malgré leur grande maîtrise du tir à distance, l'absence de Tactiques parthes et de Lignes de sang pénalise fortement leurs archers de cavalerie.",
+  "Sur l'eau, les Coréens n'ont aucun Navire de démolition, ce qui est un gros handicap face à une marine plus nombreuse (surtout si elle est composée de Navires d'incendie). Leurs Moines sont en dessous de la moyenne, et l'absence d'Hérésie combinée à une Cavalerie légère faible peut faire des Moines ennemis une menace. Enfin, leur économie est lente, leur seul bonus étant une vitesse de collecte de pierre de +20 %, et les Coréens devront généralement s'appuyer sur leurs défenses ou sur leurs unités à distance à prix réduit pour compenser.",
+  "Au total, les Coréens sont une excellente civilisation sur les cartes fermées comme Arena et Black Forest et sur les cartes maritimes, grâce à leur formidable composition d'armée en fin de partie et à leurs excellents bonus offensifs. Cependant, leur manque de bonus économiques et leur arbre technologique limité peuvent leur nuire quand ils sont forcés de jouer de manière agressive."
+ ],
+ "bonus": [
+  "#uu",
+  "Chariot de guerre : archer de cavalerie lourdement blindé.",
+  "Navire tortue : navire lourdement blindé qui tire des boulets de canon.",
+  "#ut",
+  "Eupseong : la lignée de la Tour de guet a +2 de portée.",
+  "Shinkichon : les Chariotfusées et les Navires tortues ont +1 de portée et tirent des fusées supplémentaires.",
+  "#cb",
+  "Les mineurs de pierre travaillent 20 % plus vite.",
+  "Les technologies de la lignée Armure d'archer matelassée, les améliorations de la lignée de la Tour de guet et la technologie Tour de Bombarde sont gratuites (la Tour de Bombarde exige Chimie).",
+  "Les unités d'archers et d'infanterie coûtent -50 % de bois.",
+  "Les navires de guerre coûtent -20 % de bois.",
+  "#tb",
+  "Les Villageois ont +3 de champ de vision."
+ ],
+ "historia": [
+  "Quand l'Europe sombra dans son âge sombre, la Corée était divisée en trois royaumes rivaux : le Koguryo au nord, le Paekche au sud-ouest et le Shilla au sud-est. En alliance avec la Chine, le Shilla conquit les deux autres royaumes au VIIe siècle, puis expulsa son ancien allié chinois. L'autorité centrale du Shilla se désintégra toutefois aux VIIIe-IXe siècles, sous la pression des seigneurs locaux. La Corée fut unifiée de nouveau sous le nom de Koryo au Xe siècle et, ensuite, reconquit des territoires jusqu'à la frontière du fleuve Amnok avec la Chine en 993. La noblesse civile fut chassée du pouvoir par un coup d'État militaire en 1170, et le régime militaire dura alors soixante ans.",
+  "Les Mongols envahirent le pays en 1231, entamant une lutte de 30 ans. Les Mongols furent souvent distraits par leurs guerres en Chine et ailleurs, mais ils finirent par déployer assez de puissance pour que le Koryo fasse la paix avec les envahisseurs en 1258. Sous les Mongols, les Koryo conservèrent leur culture distincte et furent poussés à démontrer leur supériorité sur leurs conquérants par un élan de réalisations artistiques. La réforme agraire, l'essor d'une nouvelle bureaucratie, le déclin du bouddhisme et l'essor du confucianisme vers 1400 participèrent à la création d'un nouveau royaume, le Choson, qui allait régner sur la Corée jusqu'au XXe siècle. La Chine influença fortement les Choson sur les plans politique et culturel. La Corée devint un important centre du savoir, aidée par l'invention des caractères mobiles et de la technique d'impression sur bois vers 1234. La plus grande épreuve de la dynastie Choson fut l'invasion par les armées de samouraïs du Japon en 1592, qui prétendaient vouloir conquérir la Chine. Bien que sept années de combats aient laissé une grande partie de la péninsule coréenne dévastée, les Japonais furent forcés de se retirer, car leurs flottes ne pouvaient pas maintenir ouvertes les lignes maritimes de ravitaillement et de renfort vers le Japon. Le grand amiral coréen Yi Sun-Shin vainquit les Japonais en mer. L'une des clés des victoires navales coréennes fut leurs navires tortues novateurs, les premiers navires blindés porteurs de canons de l'histoire. Les Japonais n'avaient aucune réponse face à ces armes lentes mais puissantes."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Shinkichon coûte 800 bois, 500 or. Elle donne +2 de portée à la lignée du Mangonneau.",
+    "Avec le patch 1.0b :",
+    "La portée supplémentaire de Shinkichon est réduite (+2 → +1).",
+    "Le coût en bois des Chariots de guerre augmente (80 bois → 120 bois).",
+    "Les Chariots de guerre (d'élite) ont -1 de portée (5 (non élite) / 6 (élite) → 4 / 5).",
+    "Le champ de vision supplémentaire des Villageois augmente (+2 → +3).",
+    "Les graphismes du Navire tortue sont mis à jour."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Nouveau bonus de civilisation : les fortifications sont construites 33 % plus vite.",
+    "Introduction du Panokseon.",
+    "Le coût des Navires tortues diminue (200 bois, 200 or → 180 bois, 180 or).",
+    "Le temps d'entraînement des Chariots de guerre est réduit (25 → 21 secondes).",
+    "Le coût en bois des Chariots de guerre diminue (120 bois → 110 bois).",
+    "Bonus d'équipe : la lignée du Mangonneau voit sa portée minimale réduite de 1, au lieu de +1 de portée."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Le coût du Panokseon diminue (400 nourriture, 400 bois → 300 nourriture, 300 bois).",
+    "Les Navires tortues n'exigent plus de Château.",
+    "La classe d'armure Archers de cavalerie est ajoutée aux Chariots de guerre.",
+    "Avec le patch 4.8, le bonus de construction plus rapide des fortifications affecte correctement les Murs fortifiés."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le patch 5.8, les tours sont construites 5 % plus vite au lieu de 33 % (toutes les autres fortifications restent inchangées)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Le bonus « fortifications construites plus vite » est remplacé par un nouveau bonus qui donne à toutes les unités militaires non de siège une réduction de 15 % du bois.",
+    "En conséquence, le coût en bois du Chariot de guerre et du Navire tortue diminue (110 bois (Chariot de guerre) / 180 bois (Navire tortue) → 94 bois / 153 bois)",
+    "La réduction de portée minimale du bonus d'équipe augmente (1 → 2).",
+    "Avec la mise à jour 39284, la réduction de coût des unités militaires augmente (–15 % de bois → –20 % de bois). Le coût du Chariot de guerre et du Navire tortue est ajusté pour devenir respectivement 92 bois et 152 bois après la réduction.",
+    "Avec la mise à jour 42848 :",
+    "Le Panokseon est retiré de l'arbre technologique et remplacé par Eupseong.",
+    "Les tours n'ont plus +1/+2 de portée à l'Âge des châteaux/Âge impérial.",
+    "La vitesse du Navire tortue d'élite augmente (0,9 → 1,035).",
+    "Nouveau bonus de civilisation : les améliorations d'Armure d'archer sont gratuites."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 44725, le Galion à canon d'élite est ajouté à leur arbre technologique."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, le coût en bois des Chariots de guerre augmente (92 bois → 100 bois) (125 bois sans le bonus de civilisation).",
+    "Avec la mise à jour 66692, l'armure Archers de cavalerie des Chariots de guerre diminue (0 → -1).",
+    "Avec la mise à jour 81058 :",
+    "La portée du Navire tortue d'élite augmente (6 → 7).",
+    "Introduction de Jaques."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863 :",
+    "Le bonus de civilisation « unités militaires (sauf siège) coûtent -20 % de bois » devient « les archers et l'infanterie coûtent -50 % de bois, les navires de guerre coûtent -20 % de bois »",
+    "Le coût de base en bois du Chariot de guerre est ajusté à 200 bois (il reste à 100 après la réduction de bois)",
+    "Les Navires tortues sont affectés par Experts de siège."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283,",
+    "Le coût de l'amélioration du Navire tortue d'élite passe de 1 000 nourriture, 800 or → 650 nourriture, 500 or.",
+    "La vitesse de déplacement de base du Navire tortue (d'élite) augmente de 0,9 (1,035) → 1,05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935 :",
+    "Accès aux Lanciers de feu.",
+    "La lignée du Mangonneau est remplacée par le Chariotfusée.",
+    "Les dégâts bonus du Chariot de guerre (d'élite) contre les bâtiments sont réduits de 5 → 2.",
+    "L'attaque du Navire tortue a été entièrement refondue :",
+    "Il tire désormais deux salves de fusées entre ses tirs de canon.",
+    "La vitesse des projectiles de ses canons est réduite de 7,8 → 6.",
+    "Ils ne sont plus affectés par Balistique.",
+    "L'armure perforante du Navire tortue (d'élite) augmente de 5 (6) → 7 (8).",
+    "L'armure Navires du Navire tortue d'élite diminue de +11 → +10, et son armure Navires de guerre lourds diminue de +1 → 0.",
+    "Shinkichon coûte 1 100 nourriture, 800 or. Elle donne aux Chariotfusées et aux Navires tortues +1 de portée et la capacité de tirer des fusées supplémentaires.",
+    "Le bonus d'équipe de portée minimale réduite des Mangonneaux est retiré.",
+    "Villageois avec +3 de champ de vision : passe d'un bonus de civilisation à un bonus d'équipe."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872 :",
+    "Les Coréens perdent l'accès à Jaques.",
+    "Les points de vie du Navire tortue passent de 275 à 260."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de civilisation des Coréens est inspirée du Taegeuk, la version coréenne du symbole yin-yang (Eoom-Yang). Elle est aussi utilisée par la civilisation Choson de Return of Rome.",
+  "Les images de l'interface utilisateur, dans la Definitive Edition comme avant elle, sont des tigres dessinés dans le style d'art populaire coréen appelé Minhwa, plus précisément le genre Jakhodo, qui représente un tigre et une pie.",
+  "Avant la Definitive Edition, les Coréens étaient la seule civilisation d'Asie de l'Est à avoir des Canons à bombarde. Aujourd'hui, les Jürchen et les Vietnamiens peuvent aussi entraîner des Canons à bombarde.",
+  "Avant la Definitive Edition, les Coréens étaient la seule civilisation d'Asie de l'Est à avoir deux unités uniques.",
+  "Depuis le patch 4.8 (où Meurtrières a été retiré de l'arbre technologique des Portugais), les Coréens sont la seule civilisation à avoir accès à toutes les technologies de l'Université.",
+  "Bien qu'ils ne soient pas identifiés comme une civilisation à poudre, les Coréens ont un arbre technologique puissant et aussi le plus varié en matière de poudre à canon :",
+  "Les Coréens sont la seule civilisation à avoir accès à toutes les unités à poudre non uniques depuis la mise à jour 141935, et ils peuvent aussi construire des Tours de Bombarde.",
+  "L'une des unités uniques des Coréens, le Navire tortue, est une unité à poudre.",
+  "Toutes ces unités à poudre et ces tours sont entièrement améliorables, sauf la lignée du Lancier de feu (qui n'a ni Haut fourneau ni Jaques).",
+  "La technologie unique coréenne de l'Âge impérial, Shinkichon, améliore encore leurs Chariotfusées et leurs Navires tortues, deux unités à poudre.",
+  "L'amiral Yi Sun-Shin est le seul héros disponible dans l'éditeur de scénarios qui ait pour thème les Coréens.",
+  "Le bonus de portée des tours de la technologie Eupseong est un clin d'œil aux prédécesseurs des Coréens, les Choson.",
+  "Le nom des Coréens diffère dans la traduction chinoise, par exemple 高丽/高麗 (Goryeo/Koryo, Gaoli), 韩国/韓國 (Hanguk, Hanguo) et 朝鲜/朝鮮 (Joseon/Choson, Chaoxian).",
+  "Depuis The Three Kingdoms, les Coréens sont la civilisation qui apparaît le moins dans les campagnes et les batailles historiques du jeu. Sans compter leur apparition jouable dans l'un des défis de The Art of War, ils n'apparaissent qu'à Noryang Point, à la fois comme civilisation du joueur et comme celle de l'un de ses alliés dans ce scénario, et à Shimazu en tant qu'ennemi.",
+  "Les bannières de la Merveille coréenne portent l'inscription « 세종 » (sejong), qui désigne le roi Sejong, né plusieurs centaines d'années après la construction de l'édifice. De plus, étant écrites en alphabet coréen, le Hangeul, elles sont quelque peu anachroniques, car le Hanja (caractères chinois) était le système d'écriture officiel sous la dynastie Joseon.",
+  "Les Coréens et les Jürchen sont l'une des deux civilisations qui ont un bonus direct affectant leurs Archers de cavalerie sans avoir accès aux Tactiques parthes (dans leur cas, leurs Archers de cavalerie coûtent moins de bois). Ils ont les pires Archers de cav. lourde des deux, car ils n'ont pas non plus Lignes de sang, et leurs Archers de cavalerie sont surpassés par leur propre unité unique.",
+  "Les Archers de cavalerie coréens, en dessous de la moyenne, peuvent être vus comme une inexactitude historique, car les Coréens avaient une tradition de tir à l'arc à cheval, et le royaume de Silla déployait même les Hwarang (화랑), un groupe d'élite de jeunes nobles réputés pour le tir à l'arc à cheval au Moyen Âge."
+ ]
+}

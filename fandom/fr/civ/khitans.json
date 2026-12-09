@@ -1,0 +1,69 @@
+{
+ "tipo": "civ",
+ "titulo": "Khitans",
+ "url": "https://ageofempires.fandom.com/wiki/Khitans",
+ "visao": [
+  "Les Khitans sont une civilisation d'Asie de l'Est introduite dans Age of Empires II: Definitive Edition - The Three Kingdoms. Ils s'inspirent de la dynastie Liao et des Kara-Khitaï, ancêtres du peuple daur, mais aussi des Tangoutes (comme on le voit dans le modèle de leur Château, dans leur unité unique Trébuchet monté, et dans le fait que la civilisation khitan représente les Tangoutes dans le scénario Into China)."
+ ],
+ "bonus": [
+  "#uu",
+  "Liao dao : une infanterie lourde qui inflige des dégâts de saignement",
+  "Trébuchet monté : une unité de siège à cheval dont les attaques laissent des flammes sur le sol",
+  "#ut",
+  "Armure lamellaire : l'infanterie et les tirailleurs renvoient 25 % des dégâts de mêlée à l'attaquant.",
+  "Cavalerie des Ordos : la cavalerie de mêlée régénère 150 % de points de vie par minute au combat.",
+  "#cb",
+  "Les effets de Forge et de Fonderie sont doublés.",
+  "Les Tirailleurs, les Jinete, ainsi que les lignées des Lanciers et de la Cavalerie d'éclairage sont entraînés et améliorés 15 % plus vite.",
+  "L'amélioration Archer de cav. lourde est disponible à l'Âge des châteaux et coûte 50 % de moins",
+  "#tb",
+  "Les unités d'infanterie ont +2 d'attaque contre les archers"
+ ],
+ "historia": [
+  "Les Khitans étaient un peuple pastoral et nomade qui vivait sur le versant oriental des monts Khingan, entre la Mongolie et le nord-est de la Chine. Très dépendante de l'élevage de bovins et de chevaux, l'économie khitan était intimement liée à leur mode de vie pastoral. Leur capacité à élever efficacement des chevaux dans les steppes allait devenir un élément essentiel de la fondation de la dynastie Liao (907-1125 de notre ère), car leur excellente cavalerie leur donnait l'avantage sur le champ de bataille face à leurs ennemis. Leurs armées principales se composaient de cavalerie des Ordos : des soldats lourdement armurés qui combattaient avec une lance, un arc, une épée et une masse. Chaque soldat des Ordos disposait d'un fourrageur et d'un aide de camp, qui soutenaient tous deux ce membre d'élite des Ordos et participaient au combat. Les Liao commencèrent aussi peu à peu à tirer parti de la technologie de la poudre à canon, qu'ils avaient adoptée auprès des Chinois. La dynastie Liao fut fondée par Abaoji Yelü, un brillant chef militaire qui profita du déclin de la dynastie chinoise des Tang pour s'emparer de territoires au sud, dont l'actuelle Pékin. Au lieu de simplement piller ces territoires, le khagan (« Grand Khan ») Abaoji voulait les gouverner : il établit, comme on le sait, un gouvernement en deux parties avec deux capitales, afin de contrôler à la fois ses territoires chinois du sud et les terres khitan du nord. Abaoji synthétisa notamment l'identité traditionnelle khitan avec les institutions et les pratiques chinoises. Le peuple khitan accueillit cette décision avec une résistance importante, mais elle se révéla extrêmement efficace pour contrôler à la fois les Khitans et leurs sujets chinois. Les Khitans créèrent aussi une écriture fondée sur les caractères chinois, qui se révéla essentielle pour l'administration d'un empire. Bien qu'ils aient d'abord pratiqué une religion chamanique, les Khitans adoptèrent aussi le bouddhisme. Ils construisirent de nombreuses et belles pagodes dans tout leur royaume, dont beaucoup sont encore debout aujourd'hui : un exemple célèbre est la pagode de Yingxian, la plus ancienne et la plus haute structure en bois à plusieurs étages du monde. La société khitan donna des femmes dirigeantes exceptionnelles. Après la mort d'Abaoji en 926 de notre ère, la coutume voulait que sa veuve soit enterrée avec lui dans le tombeau impérial. L'impératrice douairière, Yingtian, déclara alors, dit-on : « Je ne refuse pas de suivre l'empereur défunt sous la terre. Mais mes fils sont jeunes et le pays n'a pas de souverain. Je ne peux pas partir. » À la place, Yingtian se coupa la main, qui fut enterrée avec Abaoji. Elle gouverna ensuite avec succès comme régente pendant les deux décennies suivantes, avant de perdre le pouvoir au profit de son petit-fils. Après l'avènement de la dynastie Song en 960 de notre ère, les Khitans conservèrent leur emprise sur les territoires chinois grâce à leur puissance militaire, forçant les Chinois à demander la paix en 1004 de notre ère. Les Chinois payèrent cette paix en soie et en argent, mais ils finirent par se lasser de cette relation avec la dynastie Liao. Au nord, un autre groupe se souleva aussi contre les Liao : les Jürchen. Menées par le rebelle Wanyan Aguda, les armées jürchen conquirent la Mandchourie et formèrent une alliance avec la dynastie Song vers 1120 de notre ère. Cinq ans plus tard, ce pacte porta ses fruits lorsque la dynastie Liao finit par tomber. Pourtant, ce ne fut pas la fin définitive des Liao : un petit groupe de membres de la famille royale et de leurs partisans partit vers l'ouest pour fonder la dynastie des Liao occidentaux (Kara-Khitaï), qui dura près d'un siècle (1120-1218 de notre ère)."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "À l'origine, les lignées des Tirailleurs, des Lanciers et de la Cavalerie d'éclairage sont entraînées et améliorées 25 % plus vite.",
+    "Les pâturages coûtent 100 bois et se construisent en 18 secondes. Les animaux des pâturages fournissent 105 nourriture.",
+    "Avec la mise à jour 147949 :",
+    "Le bonus de civilisation de +10 % de nourriture supplémentaire produite par les bergers et les éleveurs est retiré.",
+    "La distance de marche des éleveurs sur les pâturages est augmentée.",
+    "La vitesse de collecte des éleveurs est ajustée, de sorte que le revenu global passe de +12 % → +7 % par rapport aux fermiers génériques sans améliorations."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286, le pâturage a reçu les changements suivants :",
+    "Le coût passe à 110 bois.",
+    "La nourriture des animaux passe à 115.",
+    "Le temps de construction passe à 22 secondes."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123,",
+    "La vitesse de collecte des éleveurs est réduite de 4 %.",
+    "Le bonus de civilisation d'entraînement et d'amélioration plus rapides des lignées des Tirailleurs, des Lanciers et de la Cavalerie d'éclairage passe de 25 % → 15 %."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de civilisation des Khitans semble inspirée de l'Oiseau vermillon.",
+  "L'emblème de l'interface utilisateur s'inspire de la couronne-dragon des Liao.",
+  "Les Khitans sont la seule civilisation dotée du Lancier des steppes qui n'a pas Lignes de sang. Ce sont aussi la deuxième civilisation à avoir accès à l'Archer de cav. lourde et aux Tactiques parthes sans Lignes de sang (la première étant les Japonais dans The Conquerors) et la première civilisation de la Definitive Edition à avoir cette configuration d'arbre technologique.",
+  "Les Khitans sont la seule civilisation dont les bonus de Cavalerie d'éclairage ne s'appliquent ni à leur Lancier des steppes ni à leur Archer de cavalerie. Ici, la lignée de la Cavalerie d'éclairage khitan est entraînée et améliorée 15 % plus vite et leur amélioration Archer de cav. lourde est disponible un âge plus tôt avec 50 % de réduction, alors que la lignée du Lancier des steppes n'a aucun bonus. En revanche, la Cavalerie des Ordos affecte les lignées de la Cavalerie d'éclairage et du Lancier des steppes, mais pas celle de l'Archer de cavalerie.",
+  "Les Khitans disposent pratiquement d'une Forge complète. Ils sont la première civilisation depuis les Berbères et les Portugais de The African Kingdoms à avoir cette particularité.",
+  "La civilisation khitan intègre des éléments des Tangoutes, comme leur unité de siège unique (inspirée du régiment Boxi (泼喜, 潑喜), où les soldats utilisaient des chameaux équipés de catapultes miniatures ou de longues frondes à bâton sur le dos) et le design de leur Château (inspiré des fortifications de la ville Xi Xia de Khara-Khoto). De plus, les Khitans servent de civilisation de remplacement pour les Tangoutes dans le scénario Into China. Cela a suscité la controverse, car les Khitans et les Tangoutes ont des langues et des cultures très distinctes : les premiers sont étroitement associés aux Mongols, tandis que les seconds sont parfois associés aux Tibétains.",
+  "Historiquement, les Khitans et les Tangoutes étaient rivaux pour le pouvoir en Asie centrale et s'affrontaient souvent pour l'influence et le contrôle de la région. En même temps, les deux peuples formèrent des alliances temporaires lorsqu'ils faisaient face à des puissances plus grandes, comme la dynastie jürchen des Jin et la dynastie chinoise des Song.",
+  "Bien que les Khitans représentent les Tangoutes en jeu, la dynastie des Xi Xia, dirigée par les Tangoutes, reste représentée par les Chinois dans les scénarios Temujin et Into China, peut-être pour refléter la sinisation du peuple tangoute et l'adoption d'un mode de vie plus sédentaire. À l'inverse, la civilisation khitan est utilisée pour représenter les Tangoutes dans Into China, peut-être pour refléter leurs racines nomades des steppes.",
+  "Comme le thème musical de la civilisation mongole, le thème khitan utilise le khel khuur (xomus) accompagné de vocalisations et de shigshuur (hochet de chaman).",
+  "Ce sont la seule civilisation introduite dans The Three Kingdoms qui ait accès aux unités de chameaux, et la seule à avoir accès aux Galions à canon au lieu des Lou chuan.",
+  "Les Khitans sont l'une des cinq civilisations qui ont accès à une unité générique plus tôt que les autres civilisations, les autres étant les Coumans, les Bourguignons, les Arméniens et les Bohémiens (respectivement Bélier / Bélier renforcé, Cavalier, infanterie générique à l'exception de l'Homme d'armes, et Canonnier à main).",
+  "Les Jürchen et les Khitans présentent des similitudes à la fois dans le gameplay et dans les thèmes. Historiquement, les deux étaient des peuples cavaliers du nord de la Chine qui formèrent leurs propres « dynasties de conquête », respectivement les Jin et la dynastie Liao. Ils se combattirent souvent entre eux ainsi que la dynastie Song, et furent finalement conquis par les Mongols. Les deux peuples étaient aussi considérés par les Chinois comme des civilisations de « nomades des steppes » (bien que les Jürchen aient été des agriculteurs plus sédentaires). En jeu, les deux civilisations ont des bonus économiques liés au bétail (les bergers et les éleveurs produisant 10 % de nourriture en plus et les pâturages pour les Khitans, la viande qui ne pourrit pas pour les Jürchen), ont des bonus et des technologies uniques qui affectent leurs Lanciers des steppes, leurs Archers de cavalerie et leur Cavalerie légère (unités montées qui attaquent 20 % plus vite pour les Jürchen ; accès à l'amélioration Archer de cav. lourde un âge plus tôt et Cavalerie des Ordos pour les Lanciers des steppes et la cavalerie légère pour les Khitans), disposent d'armes de siège très puissantes (Trébuchet monté pour les Khitans ; Experts de siège disponibles à l'Âge des châteaux, technologies de siège coûtant moins de bois et unités subissant moins de dégâts des tirs alliés pour les Jürchen) et ont accès à des unités régionales à poudre (c'est-à-dire le Lancier de feu et le Chariotfusée) pour refléter leur adoption de la poudre à canon auprès des Chinois. Les deux ont des Moines moyens à médiocres. La seule différence notable est que les Jürchen ont de meilleures défenses mais une infanterie terne, alors que les Khitans sont l'inverse."
+ ]
+}

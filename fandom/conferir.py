@@ -40,7 +40,9 @@ def _acha(oficial, texto, zh):
             if i >= 0: return _apaga(texto, i, i + len(o) - 1)
         return None
     # radical: palavra longa perde até 3 letras (sufixo -lar/-ler do turco), curta até 2, nunca menos de 4
-    partes = [re.escape(w[:max(4, len(w) - (3 if len(w) >= 7 else 2))] if len(w) > 4 else w) for w in re.split(r"[\s-]+", o) if w]
+    partes = [re.escape(w[:max(4, len(w) - (3 if len(w) >= 7 else 2))] if len(w) > 4
+                        else w[:-1] if len(w) >= 3 and w[-1] in "lr" else w)       # Azul -> Azuis, Mar -> Mares
+              for w in re.split(r"[\s-]+", o) if w]
     m = re.search(r"\w*[\s-]+".join(partes), t)
     if m: return _apaga(texto, m.start(), m.end())
     # turco: composto com possessivo no fim (Harp Fili -> Harp Filleri, Bombardıman Topu -> Bombardıman Topları)
@@ -59,7 +61,8 @@ TITULOS = re.compile(r"Knights of the Mediterranean|The Last Chieftains|The Last
                      r"Dawn of the Dukes|Dynasties of India|Return of Rome|The Mountain Royals|"
                      r"Victors and Vanquished|The Three Kingdoms|The Viking Sagas|Battle for Greece|"
                      r"Chronicles: [A-Z][\w ]+|Definitive Edition|HD Edition|"
-                     r"House of [A-Z]\w+|House [A-Z]\w+|Royal House")   # House = dinastia, não a construção
+                     r"House of [A-Z]\w+|House [A-Z]\w+|Royal House|"
+                     r"Architecture style|Chariot Archers?|Chariots?")   # estilo visual; unidades do AoE1   # House = dinastia, não a construção
 
 
 def _item(en, tr, idioma, onde, tab_en, tab):
@@ -77,7 +80,11 @@ def _item(en, tr, idioma, onde, tab_en, tab):
     resto = tr
     esperados = set()
     # "Castle/Imperial Age": eras abreviadas com barra (não é o prédio); cada idioma escreve de um jeito, não exijo
-    en = re.sub(r"\b(?:Dark|Feudal|Castle|Imperial)(?:/(?:Dark|Feudal|Castle|Imperial))+ Age\b", " ", en)
+    en = re.sub(r"\b(?:Dark|Feudal|Castle|Imperial)(?:/(?:Dark|Feudal|Castle|Imperial))+ Ages?\b", " ", en)
+    # "5% (Feudal)/10% Castle/15% Imperial Age": era encostada numa barra
+    if re.search(r"\bAges?\b", en):
+        en = re.sub(r"\(?\b(?:Dark|Feudal|Castle|Imperial)\b\)?(?=\s*/)|(?<=/)\s*(?:[\d.]+%\s*)?\(?\b(?:Dark|Feudal|Castle|Imperial)\b\)?",
+                    " ", en)
     for n in nomes.achados(TITULOS.sub(" ", en), tab_en):
         of = nomes.por_extenso(n, tab)
         if of: esperados.add(of)

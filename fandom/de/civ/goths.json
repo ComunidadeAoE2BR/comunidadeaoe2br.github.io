@@ -1,0 +1,132 @@
+{
+ "tipo": "civ",
+ "titulo": "Goths",
+ "url": "https://ageofempires.fandom.com/wiki/Goths",
+ "visao": [
+  "Die Goten sind eine mitteleuropäische Zivilisation in Age of Empires II. Sie beruhen auf den mittelalterlichen germanischen Stämmen und Königreichen der Goten, vor allem den Westgoten und den Ostgoten. Ihr Schwerpunkt liegt auf Infanterie.",
+  "Die Goten gehören zu den besten Infanterie-Zivilisationen. Ihre wichtigsten Vorteile sind eine schnellere Produktionsgeschwindigkeit und ein enormer Rabatt, der mit den Zeitaltern wächst. Das verschafft ihnen schon früh eine schlagkräftige Infanterie und im späten Spiel eine hervorragende Infanterie. Ihre Spezialeinheit, der Huskarl, ist eine bewegliche Infanterieeinheit gegen Bogenschützen mit hoher Durchschlagsrüstung und niedriger Nahkampfrüstung und kehrt damit das übliche Schere-Stein-Papier-Prinzip um, das für Infanterie gegenüber Bogenschützen und Kavallerie gilt. Sie ist wohl die beste Einheit gegen Bogenschützen im ganzen Spiel, obwohl sie nach ihren Grundkosten zu den teuersten Infanterieeinheiten zählt. Zusätzlich profitieren sie von Anarchie, wodurch Huskarls in der Kaserne ausgebildet werden können. In Verbindung mit Mobilität lässt sich ihre Infanterie im späten Spiel mühelos nachproduzieren und bleibt dabei schlagkräftig.",
+  "Die Goten haben außerdem eine wirksame Wirtschaft im frühen Spiel, da ihre Jäger eine höhere Tragekapazität haben und zusätzliche Nahrung sammeln. Sie können zudem den Webstuhl sofort erforschen, was in der Dunklen Zeit beim Jagen einen leichten Vorteil bringt und ihnen einen Dorfbewohner Vorsprung verschafft, während andere Zivilisationen den Webstuhl erforschen müssen. Der gotische Technologiebaum gibt ihrer Infanterie nur die nötigste Unterstützung in Form von Handkanonieren gegen stärkere Infanterie, Belagerungskanonen gegen Belagerungswaffen und Plänklern (gegen feindliche Handkanoniere).",
+  "Die Goten haben mehrere bemerkenswerte Schwächen, von denen einige ihre Infanterie betreffen. Das Fehlen von Gambesons und Plattenpanzer bedeutet, dass ihre Infanterie einzeln statistisch schwach ist. Obwohl ihre Infanterie ein berüchtigter Deathball ist, können außerdem Zivilisationen mit Nahkampf-Konterern gegen Infanterie (wie den Deutschrittern und dem Kataphrakt), Schießpulver oder Belagerungsonagern zu harten Gegnern werden.",
+  "Außerhalb ihrer Infanterie haben die Goten nur begrenzte Möglichkeiten. Die Goten haben im frühen Spiel brauchbare Bogenschützen, doch das Fehlen von Arbalestenschützen und Daumenring macht sie nach der Ritterzeit fragwürdig. Dafür können sie ihre Handkanoniere voll aufrüsten und haben solide Plänkler. Ihre Kavallerie ist insgesamt mittelmäßig, mit Zuchtauswahl, Pferdehaltung und Husaren, aber ohne Plattenpanzer für Pferde und Paladine. Dadurch ist ihre Kavallerie in der Ritterzeit brauchbar, und Husaren sind bei Bedarf eine passable Option. Ihre Verteidigung ist berüchtigt schwach, da ihnen sowohl Steinwälle als auch Wachtürme fehlen. Die Waffenschmiede ist ohne Belagerungsrammen, Belagerungsonager und Belagerungsingenieure dürftig. Ihre Flotte ist halbwegs brauchbar, doch das Trockendock fehlt, sodass ihre Schiffe an Geschwindigkeit einbüßen. Die gotischen Mönche liegen weit unter dem Durchschnitt, da ihnen vier von zehn Technologien fehlen (darunter die sehr wichtigen Technologien Erlösung und Blockdruck).",
+  "Die Goten sind eine unkomplizierte und starke Zivilisation. Ihre Optionen sind jedoch begrenzt und eingeschränkt."
+ ],
+ "bonus": [
+  "#uu",
+  "Huskarl: Infanterieeinheit, die gegen Bogenschützen widerstandsfähig ist.",
+  "#ut",
+  "Anarchie: Ermöglicht die Ausbildung von Huskarls in der Kaserne.",
+  "Mobilität: Erhöht die Arbeitsgeschwindigkeit der Kaserne um +100 %.",
+  "#cb",
+  "Infanterieeinheiten sind in der Dunklen Zeit/Feudalzeit/Ritterzeit/Imperialzeit 15 %/20 %/25 %/30 % billiger.",
+  "Infanterieeinheiten haben in der Feudalzeit/Ritterzeit/Imperialzeit +1/+2/+3 Angriffsbonus gegen Standardgebäude.",
+  "Jäger tragen +15 Nahrung; die Beute hält 20 % länger.",
+  "Der Webstuhl wird sofort erforscht.",
+  "+10 Bevölkerungslimit in der Imperialzeit.",
+  "#tb",
+  "Kasernen arbeiten 20 % schneller."
+ ],
+ "historia": [
+  "Die Goten waren ein germanischer Stamm an der Grenze der Donau, den die Römer seit dem ersten Jahrhundert n. Chr. kannten. Von den Hunnen, die sich aus Zentralasien nach Westen bewegten, bedrängt und dann vertrieben, zogen die Goten nach Westen nach Europa und über die Donau, um den heranrückenden Horden zu entkommen. Nachdem sie am Fall Roms beteiligt gewesen waren, rangen sie im frühen Mittelalter mit anderen Barbaren um die Überreste des Weströmischen Reiches.",
+  "Die Goten stammten nach bestem Wissen von der Insel Gotland in der Ostsee und spalteten sich in zwei Gruppen auf, als sie nach Süden durch Mitteleuropa wanderten. Die Westgoten ließen sich im zweiten Jahrhundert im heutigen Rumänien nieder. Die Ostgoten siedelten weiter östlich an der Nordwestküste des Schwarzen Meeres. Im Jahr 376 n. Chr. wurden die Westgoten von den Hunnen aus dem heutigen Rumänien vertrieben und zogen nach Süden über die Donau. Ihre Stärke wurde auf 60.000 Männer, Frauen und Kinder geschätzt. Sie besiegten ein römisches Heer aus Konstantinopel, siedelten kurz südlich der Donau und drangen dann nach Italien vor. Im Jahr 409 plünderten sie unter ihrem König Alarich Rom und zogen dann nach Norden nach Gallien. Die Römer überließen ihnen den Südwesten Galliens. Von dort dehnten sie ihre Herrschaft schließlich auf das gesamte heutige Spanien und Portugal aus. Die Ostgoten lösten sich von der Herrschaft der Hunnen und folgten ihren Vettern im späten fünften Jahrhundert nach Italien. Zum Einfall wurden sie vom oströmischen Kaiser ermutigt, der den Barbaren absetzen wollte, der dort als Vizekönig herrschte. Unter Theoderich, der bereits König über das heutige Schweiz und den Balkan war, drangen die Goten 488 in Italien ein und schlossen seine Eroberung 493 ab. Theoderichs Königreich hielt nach seinem Tod im Jahr 526 nicht lange. Unter dem Vorwand eines Streits um die Nachfolge schickten die Byzantiner 536 ein Heer nach Italien, angeführt von ihrem großen Feldherrn Belisar. Die Byzantiner hofften, Italien zurückzugewinnen und das alte Römische Reich im Westen wiederherzustellen. Der Krieg zog sich hin und verwüstete zusammen mit Seuche und Hungersnot das Land. Im Jahr 552 wurden die Ostgoten in Italien endgültig besiegt. Im späten sechsten Jahrhundert, als Norditalien von einer neuen Gruppe von Barbaren, den Langobarden, überfallen wurde, hörten sie auf, als eigene Gruppe zu existieren. Das Königreich der Westgoten hielt etwas länger. Im späten fünften Jahrhundert drängte Chlodwig von den Franken die Westgoten aus Frankreich und über die Pyrenäen. Nach Chlodwigs Tod zerfiel sein Reich, und die Westgoten blieben vorübergehend ungestört. Im Jahr 711 tauchte aus dem Süden eine neue Bedrohung auf. Islamische Heere setzten aus Nordafrika über und zerstörten das letzte gotische Königreich in vier Jahren. Die Goten sind dafür in Erinnerung geblieben, dass sie als Erste Rom plünderten und damit den endgültigen Zusammenbruch der antiken Weltordnung in Europa einleiteten. Ihre Bewunderung für Rom und ihre Versuche, es zu bewahren, ließen jedoch einen großen Teil der römischen Kultur überleben. So leiten sich etwa die modernen Sprachen Italiens, Frankreichs, Spaniens, Portugals und Rumäniens vom Latein ab, beeinflusst von späteren Siedlern. Sie sind keine Varianten des Deutschen, wie es in England der Fall war.",
+  "Die Goten waren eine Gruppe ostgermanischer Stämme, die in den späteren Jahren des Römischen Reiches ständig Krieg gegen es führten; sie sind dafür bekannt, Rom in die Knie gezwungen zu haben und durch ganz Europa gezogen zu sein und Verwüstung mit sich gebracht zu haben. Nach dem Fall des Reiches teilten sich die Goten in die Ostgoten, die sich in Italien niederließen, und die Westgoten, die sich in der Region niederließen, aus der später Portugal und Spanien wurden."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "(Elite-)Huskarls werden in 26 (16) Sekunden ausgebildet, haben 4 (6) Durchschlagsrüstung, +3 (+4) Angriffsbonus gegen Bogenschützen, 0,9 Bewegungsgeschwindigkeit und Grundkosten von 80 Nahrung, 40 Gold.",
+    "Huskarls (ohne Elite) werden in 26 Sekunden ausgebildet.",
+    "Infanterieeinheiten sind in der Feudalzeit/Ritterzeit/Imperialzeit 10 %/15 %/25 % billiger."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Anarchie eingeführt.",
+    "Mobilität eingeführt.",
+    "(Elite-)Huskarls haben 6 (8) Durchschlagsrüstung, +6 (+10) Angriffsbonus gegen Bogenschützen und 1,05 Bewegungsgeschwindigkeit.",
+    "Huskarls (ohne Elite) werden in 16 Sekunden ausgebildet.",
+    "Neuer Zivilisationsbonus: Jäger haben eine Tragekapazität von 50.",
+    "Wildschweine haben nun eine eigene Rüstungsklasse (zuvor teilten sie sie mit Belagerungswaffen). Dadurch verursachen Dorfbewohner keinen zusätzlichen Schaden mehr an Belagerungswaffen.",
+    "Mit Patch 1.0b sind Infanterieeinheiten ab der Feudalzeit 35 % billiger."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Baukran aus dem Technologiebaum entfernt."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Brandstiftung eingeführt.",
+    "Mit Patch 4.8 wurden Schießscharten aus dem Technologiebaum entfernt."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Mit Update 35584 gilt der Infanterierabatt in der Dunklen Zeit.",
+    "Mit Update 36202:",
+    "Infanterieeinheiten sind in der Dunklen Zeit/Feudalzeit/Ritterzeit/Imperialzeit 20 %/25 %/30 %/35 % billiger.",
+    "Sie verlieren den Zugriff auf Brandstiftung.",
+    "Neuer Zivilisationsbonus: Infanterie erhält in der Feudalzeit/Ritterzeit/Imperialzeit +1/+2/+3 Angriffsbonus gegen Standardgebäude.",
+    "Mit Update 36906 erhalten sie einen kostenlosen Webstuhl als Zivilisationsbonus.",
+    "Mit Update 42848 ist der Webstuhl nicht mehr kostenlos oder automatisch, kann aber sofort erforscht werden."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 erhalten sie einen neuen Zivilisationsbonus: Nahrung aus der Jagd hält 20 % länger."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 83607 wird das Kanonenschiff durch die Dromone ersetzt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935:",
+    "Infanterieeinheiten sind in der Dunklen Zeit/Feudalzeit/Ritterzeit/Imperialzeit 15 %/20 %/25 %/30 % billiger.",
+    "(Elite-)Huskarls haben Grundkosten von 75 Nahrung, 35 Gold.",
+    "Die Grundausbildungszeit der (Elite-)Huskarls nur in Burgen wurde von 16 Sekunden auf 13 Sekunden gesenkt."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015 haben die Jäger der Goten keinen +5 Angriff mehr gegen aggressive jagdbare Tiere."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 erhalten die Goten Zugriff auf den Baukran."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Goten ist ein runder Schild, wie er in der Spätantike und im frühen Mittelalter üblich war, mit einem Adlersymbol nach dem Vorbild ostgotischer und westgotischer Fibeln.",
+  "Das gotische Bild in der Benutzeroberfläche der Definitive Edition ist ein Spangenhelm, der ursprünglich ein iranischer Nomadenhelm (der Skythen und Sarmaten) war, während ihrer Wanderungen nach Westeuropa gelangte und im 6. Jahrhundert zum am weitesten verbreiteten Helm unter germanischen Völkern wie den Goten und Franken wurde. Vor der Definitive Edition zeigte die Grafik die Königsfigur der Lewis-Schachfiguren, was merkwürdig ist, da diese Schachfiguren in Schottland gefunden wurden.",
+  "Die Darstellung der Goten als Zivilisation für Rushs mit schwerer Infanterie in Age of Empires II ist historisch gesehen einigermaßen zutreffend; zeitgenössische Autoren erkannten jedoch auch die unterstützende Rolle der gotischen schweren und leichten Kavallerie sowie der Kavallerie mit Fernwaffen an. Das ist im Spiel teilweise abgebildet, da sie im frühen Spiel Zugriff auf solide (wenn auch gewöhnliche) Kavallerie haben, die in der Imperialzeit nachlässt.",
+  "Die Goten haben eine der schwächsten Verteidigungen im Spiel; ihnen fehlen alle Turmverbesserungen und der Kanonenturm, und bis zur Einführung der Kumanen in der Definitive Edition waren sie die einzige Zivilisation, die keine Steinwälle und Tore bauen konnte.",
+  "Laut dem fünften Designdokument von Ensemble Studios (vom 17. Juli 1998) war die Inspiration dafür, dass den Goten jegliche Steinwälle fehlen, die Strategie Totilas im Gotenkrieg, der die Mauern der eroberten Städte niederriss, um Belagerungen zu vermeiden (da die Byzantiner die besseren Belagerungswaffen hatten) und die Byzantiner zu zwingen, Schlachten auf offenem Gelände zu schlagen (wo die Goten zahlenmäßig überlegen waren); dieser Strategie folgten auch die Vandalen, Verwandte der Goten, im früheren Vandalenkrieg. Natürlich konnten die Goten ansonsten durchaus Mauern bauen; die Westgoten waren sogar das einzige Volk, das zwischen dem 5. und 8. Jahrhundert in Westeuropa neue (ummauerte) Städte gründete.",
+  "In The Conquerors sind die Goten die einzige Zivilisation mit zwei einzigartigen Technologien. Als Nebenwirkung waren sie die einzige Zivilisation, die in The Forgotten keine neue einzigartige Technologie erhielt.",
+  "Im Handbuch von The Conquerors werden die Goten durch einen Husaren dargestellt, im Gegensatz zu den anderen Zivilisationen, die durch ihre Spezialeinheit(en) dargestellt werden. Das ist wahrscheinlich ein Fehler, da „Huskarl“ und „Husar“ ähnlich klingen und alphabetisch aufeinander folgen.",
+  "Seit Update 36202 sind die Goten die einzige Zivilisation ohne Brandstiftung, was geschah, um ihren Zivilisationsbonus des Angriffsbonus gegen Gebäude anzupassen.",
+  "Vor Update 37650 waren die Goten die einzige Zivilisation ohne Versorgung, was wahrscheinlich daran lag, dass sie bereits einen stärkeren Rabatt für ihre Infanterie als Zivilisationsbonus hatten.",
+  "Der Bonus des kostenlosen Webstuhls der Goten wurde ursprünglich in Patch 1.0b von The Conquerors den Azteken gegeben. In The Forgotten wurde der Bonus der Azteken in +50 Gold zu Spielbeginn geändert.",
+  "Die folgenden im Szenario-Editor verfügbaren Helden sind den Goten thematisch zugeordnet: Theoderich der Gote, Alarich der Gote und Athaulf.",
+  "Unter Fans ist es ein gängiger Witz, dass Beschwerden über die historische Genauigkeit im Spiel hinfällig sind, wenn die Goten Zugriff auf die meisten Schießpulvereinheiten haben (Handkanonier, Belagerungskanone und das Kanonenschiff, bevor es in Return of Rome durch die Dromone ersetzt wurde), weil sowohl das ostgotische als auch das westgotische Königreich Jahrhunderte vor der Erfindung des Schießpulvers untergingen. Es ist jedoch auch eine gängige (wenn auch inoffizielle) Rechtfertigung, dass die Goten Vorläufer der Portugiesen, Spanier und Italiener sind, die alle Schießpulver ausgiebig nutzten, aber in Age of Empires II: The Age of Kings nicht enthalten waren. Eine weitere ist der Hinweis, dass die Krimgoten ihre Unabhängigkeit erst 1475 an die Türken verloren, als Schießpulver üblich war.",
+  "Die Goten und Teutonen waren in The Age of Kings die einzigen Zivilisationen mit gemeinsamen Sprachzeilen. The Conquerors führte später die Hunnen mit denselben Zeilen wie die Mongolen ein, und The Forgotten führte die Italiener mit denselben Zeilen wie die Byzantiner ein.",
+  "Die Goten gelten als eine der am umstrittensten behandelten Zivilisationen, möglicherweise wegen der zahlreichen Änderungen, die sie durch die Updates der Definitive Edition erhielten, und weil sie sehr vorhersehbar und eindimensional sind und daher in der Wettkampfszene als mittelmäßig gelten (mit Infanterie als einziger Option). Ihr früherer großer Rabatt in der Dunklen Zeit machte ihren Milizsoldat-Rush für alle Spieler sehr lästig, ihr geänderter Bonus gegen Gebäude und der Verlust der Brandstiftung betrafen sie nur in der Ritterzeit, und ihr Milizsoldat-Rush wurde stark geschwächt. Ihr neuer Bonus des kostenlosen Webstuhls verschaffte ihnen einen wirtschaftlichen Vorteil, brachte ihnen aber auch bei verschiedenen Kommentatoren und Expertenspielern den Ruf der „Laming-Zivilisation“ ein (das Stehlen oder Töten der zähmbaren Tiere, Hirsche und Wildschweine des Gegners), wegen des kostenlosen Schutzes ihrer Dorfbewohner in der Dunklen Zeit und des zusätzlichen Angriffs gegen Wildschweine. Zudem verschaffte er auf Nomad-Karten einen sehr großen Vorteil bei frühen Dorfbewohner-Kämpfen, was schließlich dazu führte, dass die Webstuhl-Technologie sofort erforscht statt kostenlos ist. Das bringt weiterhin einen zusätzlichen Dorfbewohner vor dem Zeitalterwechsel, schränkt aber ihr Potenzial für Drushs ein. Schließlich gab ihnen ihr Jagdbonus auch länger haltende Nahrung aus gejagten Tieren. Das verbesserte ihr offensives Potenzial stark, bis zu dem Punkt, dass sie heute auf hohem Niveau als brauchbare Wahl gelten, aber weiterhin durch ihre Vorhersehbarkeit begrenzt sind.",
+  "Die Goten haben die zweitwenigsten voll aufgerüsteten Einheiten, nur vor den Gurjara; nur ihre Handkanoniere können voll aufgerüstet werden.",
+  "Hunnen und Goten haben sowohl bei den Boni als auch thematisch Gemeinsamkeiten. Historisch waren beide Gruppen am Untergang des Weströmischen Reiches beteiligt. Im Spiel haben die Spezialeinheiten beider Zivilisationen hohe Durchschlagsrüstung und sind hervorragend im Zerstören von Gebäuden, jede hat einen Bonus, der eine Kerneinheit verbilligt (Berittene Bogenschützen bei den Hunnen und Infanterie bei den Goten), einen Bonus für ihr Bevölkerungslimit, einen Teambonus, der ihre Ställe beziehungsweise Kasernen 20 % schneller arbeiten lässt, und außerdem einzigartige Technologien (Marodeure und Anarchie), die die Ausbildung ihrer Spezialeinheiten in diesen Gebäuden ermöglichen. Beiden fehlt außerdem je ein gängiges Gebäude (Häuser beziehungsweise Steinwälle), was ihre Fähigkeit zum Mauern beeinträchtigt, und beide haben insgesamt eine schwache Verteidigung, da ihnen alle Turmverbesserungen und Wehrgänge fehlen.",
+  "Der Geschichtsabschnitt im Spiel nennt die schwedische Insel Gotland als ursprüngliche Heimat der Goten. Das ist zwar eine realistische Möglichkeit, doch andere Theorien bringen sie mit Götaland (ebenfalls in Schweden) in Verbindung, wobei die einheimischen Geaten als Überreste der ursprünglichen Bevölkerung gelten, oder akzeptieren, dass die Namen etymologisch verwandt sind, ohne auf einen einzigen geografischen Ursprung zu verweisen."
+ ]
+}

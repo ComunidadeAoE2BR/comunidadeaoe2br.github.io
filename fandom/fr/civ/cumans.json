@@ -1,0 +1,114 @@
+{
+ "tipo": "civ",
+ "titulo": "Cumans",
+ "url": "https://ageofempires.fandom.com/wiki/Cumans",
+ "visao": [
+  "Les Coumans sont une civilisation d'Asie centrale introduite dans Age of Empires II: Definitive Edition, inspirée de la confédération avec les Kipchak, les Khazars, les Petchenègues et les Kazakhs. Ils misent sur la cavalerie.",
+  "Dans le jeu, les Coumans sont une civilisation de cavalerie axée sur le rush, capable d'exercer une pression en début de partie dans le style des Huns. L'un de leurs traits uniques est de pouvoir produire des Béliers à l'Âge féodal et des Béliers renforcés à l'Âge des châteaux, ce qui leur donne une longueur d'avance pour presser une base. Leurs Camps de tir à l'arc et leurs Écuries sont aussi à prix réduit, ce qui leur donne une avance pour l'agression. Malgré leur fort potentiel de rush, les Coumans peuvent aussi opter pour une stratégie de boom grâce à la possibilité de construire un deuxième Forum à l'Âge féodal. Les Coumans ont ainsi le cas rare d'un double bonus économique, qui fonctionne de façon mutuellement exclusive puisque le joueur peut soit rusher, soit faire du boom à l'Âge féodal. Cela est aidé par un bonus de +33 % de points de vie sur leurs Palissades, qui leur permet de mieux se protéger contre une agression précoce, ce qui compense leur absence de Murs de pierre. L'Atelier de siège précoce compte pour remplir la condition des deux bâtiments requis pour passer à l'Âge des châteaux comme à l'Âge impérial : le joueur peut donc construire une Forge et un Atelier de siège pour passer à l'Âge des châteaux, puis soit un Monastère, soit une Université pour passer à l'Âge impérial.",
+  "Les Coumans ont accès au Lancier des steppes, tout en ayant des Hussards et des Paladins entièrement améliorés. Leur technologie unique Élevage des steppes accélère en outre de 100 % la production des unités de cavalerie légère. De plus, leurs unités montées se déplacent respectivement 5 %/10 %/15 % plus vite à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial. Curieusement, ils sont la seule civilisation à Chameliers qui n'a pas accès au Chamelier lourd. Le Kipchak est un archer monté bon marché qui inflige de bons dégâts, surtout contre les unités à très faible armure perforante. Leur infanterie est correcte : toutes les améliorations d'infanterie sont disponibles, sauf le Ravitaillement et les Jaques.",
+  "Cependant, les Coumans ont plusieurs faiblesses majeures. Ils n'ont aucune unité à poudre. Aussi excellente que soit leur économie, elle peut être vulnérable à la pression en début de partie si le joueur fait un pur boom sur des cartes ouvertes. Leurs archers à pied sont plutôt faibles en fin de partie, à cause de l'absence de Brassard et d'Arbalétrier lourd, en plus du Canonnier à main manquant. Leurs navires comptent parmi les pires du jeu, car ils n'ont accès ni aux Navires de démolition lourds, ni au Brassard, ni à la Cale sèche, ni au Chantier naval. Avant The Last Chieftains, l'absence de Galions à canon privait aussi leur marine de la capacité de harceler les fortifications ennemies, ce qui est désormais atténué par la présence des Galions à catapulte. Leurs défenses en début de partie sont bonnes, mais sans technologies défensives clés comme les Murs de pierre, les Tours de garde et l'Architecture, les Coumans décrochent fortement à partir de l'Âge des châteaux. Leurs Moines sont faibles, sans Rédemption, Imprimerie, Illumination ni Théocratie. Leur siège est plutôt inefficace en fin de partie : ils ont l'Onagre de siège et le Bélier de siège, mais pas les Experts de siège, les Canons à bombarde ni les Scorpions lourds.",
+  "Dans l'ensemble, les Coumans sont relativement flexibles sur les cartes ouvertes comme fermées, mais en raison de la nature peu orthodoxe de la civilisation, ils sont conçus pour des joueurs moyennement expérimentés, capables d'adopter leurs ordres de construction de l'Âge féodal avec le deuxième Forum. Ils ont beaucoup d'options offensives, économiques et défensives au début, mais leur arbre technologique peut les laisser tomber plus tard."
+ ],
+ "bonus": [
+  "#uu",
+  "Kipchak : archer monté bon marché à tirs multiples.",
+  "#ut",
+  "Élevage des steppes : la lignée de la Cavalerie d'éclairage, les Lanciers des steppes et les Archers de cavalerie sont formés 100 % plus vite.",
+  "Mercenaires coumans : les coéquipiers peuvent créer 5 Kipchak d'élite gratuits par Château.",
+  "#cb",
+  "Un deuxième Forum peut être construit à l'Âge féodal.",
+  "Les Camps de tir à l'arc et les Écuries coûtent -75 de bois.",
+  "L'Atelier de siège et le Bélier sont disponibles à l'Âge féodal ; l'amélioration en Bélier renforcé est disponible à l'Âge des châteaux.",
+  "Les unités montées se déplacent respectivement 5 %/10 %/15 % plus vite à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial.",
+  "#tb",
+  "Les Palissades ont +33 % de points de vie."
+ ],
+ "historia": [
+  "Les Coumans sont des nomades turcs dont les origines remontent à l'est du fleuve Jaune. Chassés de leur patrie par les tribus khitan en guerre, ils migrèrent vers l'ouest au dixième siècle. Les Coumans finirent par atteindre les steppes kazakhes, où ils s'allièrent à une autre tribu turque, les Kipchak. Les deux groupes fusionnèrent rapidement et vinrent à dominer ensemble le vaste territoire situé entre l'actuelle Bulgarie et le Kazakhstan aux douzième et treizième siècles. Plutôt qu'un empire doté d'un gouvernement central fort, la confédération coumano-kipchak était une union lâche de tribus indépendantes qui exerçaient leur pouvoir sur la base de la parenté et de la force militaire. Cette dernière se composait surtout d'archers à cheval de cavalerie légère et de lanciers lourdement blindés, mais des mangonneaux et des balistes étaient aussi régulièrement employés. Les Coumans lancèrent plusieurs campagnes contre la Russie de Kiev, les Balkans et l'Empire khorezmien. Le plus célèbre est le chef Boniak (r. vers 1091-1107), qui aida l'empereur byzantin à repousser une invasion petchenègue à Lebounion, pilla plusieurs monastères près de Kiev et vainquit le roi hongrois Coloman, le tout en quelques années. Cependant, les Coumans employèrent aussi des tactiques plus diplomatiques, comme le mariage et le service militaire, pour étendre leur influence dans les États voisins. Le chef Seyhan, par exemple, maria sa fille Élisabeth au roi Étienne V de Hongrie. En Bulgarie, l'aide de la cavalerie coumane fut essentielle au succès de la révolte contre les Byzantins en 1185. En conséquence, certains chefs coumans furent anoblis lors de la fondation du Second Empire bulgare (1186-1396). Bien que les Coumans aient assimilé des éléments des nombreuses civilisations qu'ils rencontrèrent, la culture coumano-kipchak resta longtemps fidèle à son mode de vie nomade. Leur économie reposait sur l'élevage et le commerce. Seule une minorité pratiquait des activités semi-sédentaires comme la forge ou le travail du cuir. La société était structurée autour de la famille. Avec des familles apparentées, ils vivaient et se déplaçaient en clan. Les Coumans vénéraient leurs esprits ancestraux au moyen de statues anthropomorphes en pierre ou en bois, appelées balbals. Pratiquant le chamanisme, ils croyaient aussi aux esprits animaux. Le chien et le loup en particulier étaient considérés comme sacrés. Le chef Boniak, par exemple, jugea les conditions favorables pour combattre le roi hongrois en hurlant avec les loups la nuit précédant la bataille. Au début du treizième siècle, des armées mongoles et tatares conquirent la confédération coumano-kipchak. Le khan Kotian tenta de rassembler une résistance en s'alliant aux Rus', mais subit une lourde défaite sur la Kalka en 1223. De nombreux Coumans s'enfuirent ensuite vers les États voisins, où ils s'assimilèrent peu à peu aux populations locales. D'autres furent toutefois capturés et vendus comme esclaves. Le sultan d'Égypte, al-Sahil Ayyubi (r. 1240-1249), acheta de nombreux Coumans-Kipchak et les enrôla comme Mamelouks, des guerriers esclaves hautement entraînés. En 1250, les Mamelouks avaient utilisé leur force militaire pour s'emparer du pouvoir en Égypte, établissant ainsi le sultanat mamelouk (1250-1517). Pendant plus d'un siècle, le sultan de ce puissant empire serait d'origine coumano-kipchak."
+ ],
+ "changelog": [
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Avec la mise à jour 34055 :",
+    "L'Élevage a été retiré de leur arbre technologique et leur bonus de vitesse de cavalerie a été échelonné (+10 % (tous) → 5 % (Âge féodal)/10 % (Âge des châteaux)/15 % (Âge impérial)).",
+    "Les points de vie des Kipchak (d'élite) ont diminué (45 (non élite)/50 (élite) → 40/45) et leur cadence de tir a augmenté (1,8 → 2,2).",
+    "Le nombre de flèches secondaires des Kipchak d'élite a diminué (3 → 2).",
+    "Le temps de construction d'un Forum de l'Âge féodal est augmenté (225 → 270 secondes).",
+    "Avec la mise à jour 36202 :",
+    "La Rédemption est retirée de leur arbre technologique.",
+    "Le bonus de civilisation donnant un accès précoce au Bélier et à l'Atelier de siège rend désormais aussi le Bélier renforcé disponible à l'Âge des châteaux.",
+    "Les Kipchak (d'élite) tirent +1 flèche supplémentaire (1 (non élite)/2 (élite) → 2/3 flèches secondaires).",
+    "L'Élevage des steppes s'applique aussi aux Lanciers des steppes.",
+    "L'effet de l'Élevage des steppes a été réduit (production 400 % → 100 % plus rapide).",
+    "Avec la mise à jour 37650, le Ravitaillement a été retiré de leur arbre technologique.",
+    "Avec la mise à jour 42848, le délai de tir des Kipchak (d'élite) est augmenté (0,0 → 0,5 seconde)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 47820, les points de vie supplémentaires des Palissades diminuent (+50 % → +33 %)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Nouveau bonus de civilisation : les Écuries et les Camps de tir à l'arc coûtent -100 de bois.",
+    "Avec la mise à jour 56005, la réduction sur les Écuries et les Camps de tir à l'arc est diminuée (-100 de bois → -75 de bois)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Les Mercenaires coumans sont désormais refondus : ils permettent 5 Kipchak d'élite gratuits par Château allié. Les Kipchak mercenaires n'exigent plus l'Âge impérial pour être disponibles aux alliés, et leur temps de formation est désormais de 12 secondes."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863, les joueurs IA coumans utilisent désormais les bons noms de leurs chefs."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les Coumans ont accès aux Galions à catapulte."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation coumane s'inspire des masques portés par les guerriers coumano-kipchak (cependant, cette association moderne répandue n'a pas de base historique particulièrement solide).",
+  "Le modèle de masque était assez répandu ; des masques de conception semblable étaient aussi portés par des cavaliers sassanides, séleucides, romains classiques et tardifs, perses du quinzième siècle, et par les Mongols, qui les introduisirent aussi au Tibet.",
+  "Les Lanciers des steppes d'élite portent aussi un masque semblable.",
+  "L'image de l'interface est une photo d'une stèle de kourgane coumane.",
+  "Les Coumans sont la seule civilisation ayant accès aux Chameliers qui ne peut pas les améliorer en Chameliers lourds.",
+  "Les Coumans sont l'une des seules civilisations de la franchise à pouvoir construire un Forum supplémentaire un âge plus tôt. Les autres sont les Atlantes d'Age of Mythology: The Titans et les Portugais d'Age of Empires III.",
+  "Même avant la Definitive Edition, les Coumans apparaissaient dans The Forgotten, sous la forme de Mangudaï renommés « Mercenaire coumane » dans la campagne de Dracula.",
+  "Les Coumans, avec les Goths, sont les seules civilisations qui ne peuvent pas construire de Murs de pierre.",
+  "Les Coumans, avec les Dravidiens et les Maliens, sont les seules civilisations qui ont accès aux Onagres de siège mais n'ont pas les Experts de siège.",
+  "Des historiens islamiques mentionnèrent un peuple nommé Qun, chassé de sa patrie d'Asie de l'Est par les Qay, de langue mongole, eux-mêmes expulsés par leurs cousins khitan. Les Qun furent peut-être les précurseurs des Coumans (car les Magyars notaient l'ethnonyme des Coumans sous la forme Kun).",
+  "La Merveille des Coumans (la forteresse de Sarkel) fut historiquement construite par les Khazars, un autre peuple turc. Comme la Merveille apparaît en ruine dans le jeu, tout comme celle des Huns (l'arc de Constantin en ruine), cela signifie que les Coumans du jeu se contentent de capturer des bâtiments d'Asie centrale persanisée pour s'y installer, tout comme les Huns s'installent dans des bâtiments capturés d'Europe centrale. Les tentes coumanes placées devant la Merveille existent aussi séparément sous forme de yourtes.",
+  "En effet, les Coumans-Kipchak atteignirent historiquement le Khorezm, une région riche d'une tradition culturelle turco-persane.",
+  "Les joueurs IA coumans comprennent des chefs khazars et petchenègues, ce qui montre peut-être que les Coumans représentent non seulement la confédération coumano-kipchak/la Cumanie, mais aussi d'autres peuples turcs qui occupèrent historiquement la steppe pontico-caspienne.",
+  "Avant la mise à jour 141935, comme ils partageaient le même style d'architecture que les Tatars, le Monastère des Coumans était une mosquée. Au début de leur histoire, les Khazars, les Petchenègues et les Coumans-Kipchak n'étaient pas musulmans mais païens, adorant Tengri. Ce n'est que plus tard que ces peuples furent convertis à des religions abrahamiques. Par conséquent, les sociétés khazare, petchenègue et coumano-kipchak étaient religieusement pluralistes. Plus tard, les Coumans furent complètement assimilés à d'autres ethnies (Magyars, Bulgares, Slaves, Kipchak, Tatars, Arabes, etc.) ; ainsi, les descendants des Coumans pratiquent aussi bien le christianisme que l'islam. L'élite dirigeante des Khazars adopta le judaïsme.",
+  "C'était une particularité qu'ils partageaient avec les Byzantins (autrefois) et les Éthiopiens, des chrétiens dotés de mosquées en guise de Monastères parce qu'ils partageaient leur style d'architecture avec des civilisations musulmanes. Le style d'architecture des Byzantins a été changé dans la Definitive Edition pour le style méditerranéen afin de mieux refléter leur religion historique, et les Éthiopiens ont reçu un Monastère unique avec la mise à jour 141935.",
+  "Dans les premières versions bêta, les Coumans pouvaient construire plus d'un Forum à l'Âge féodal, sans temps de construction accru, ce qui signifiait qu'ils étaient bâtis beaucoup plus vite. De plus, le bonus de vitesse de cavalerie s'appliquait dès le début de la partie, leur technologie unique de l'Âge des châteaux, l'Élevage des steppes, n'affectait que la lignée de la Cavalerie d'éclairage, ils n'avaient pas du tout de Chameliers, et ils avaient des Galions à canon, des Murs de pierre et des Murs fortifiés, ainsi que l'accès aux Experts de siège.",
+  "Avec les Aztèques, la lignée d'unités de leur Atelier de siège à l'Âge impérial commence par la lettre « S » (Onagre de siège, Bélier de siège, Scorpion, Tour de siège).",
+  "L'accent mis par les Coumans sur les unités de cavalerie et leurs défenses faibles peuvent être comparés aux Lakota d'Age of Empires III: The WarChiefs et aussi aux Huns. Les Coumans et les Huns sont deux civilisations axées sur la cavalerie qui encouragent le rush et l'agression en début de partie tout en ayant des défenses médiocres. Les deux civilisations ont aussi des bonus économiques considérés comme des armes à double tranchant, utilisés seulement pour encourager une stratégie de rush (dans le cas des Coumans, leur capacité à construire un deuxième Forum à l'Âge féodal était à l'origine conçue pour aider à la production d'unités militaires pour leurs rushs, ce qui fut encore souligné par un nouveau bonus de civilisation, des Écuries et des Camps de tir à l'arc moins chers, à la sortie de Dawn of the Dukes). Les deux civilisations n'ont pas d'unités à poudre et ont une marine terrible en fin de partie.",
+  "Les Magyars, les Huns et les Coumans sont des civilisations des steppes assez semblables, axées respectivement sur la cavalerie légère, la cavalerie lourde et la cavalerie à distance, les trois civilisations ayant des Hussards et des Paladins entièrement améliorés. Les trois civilisations ont une unité unique dans l'un de ces trois domaines, respectivement cavalerie légère, cavalerie lourde et cavalerie à distance.",
+  "Les héros suivants, disponibles dans l'éditeur de scénarios, ont pour thème les Coumans : Chef coumane, Girgen Khan et Kotian Khan. De plus, Shaybani Khan apparaît sous les traits des Coumans dans les campagnes, faute d'une autre civilisation pour représenter les Ouzbeks.",
+  "Les Coumans, comme la plupart des tribus nomades, étaient remplis de cavalerie légère. Dans le jeu, ils ont accès aux Paladins. Une raison possible est que, lorsqu'ils migrèrent vers divers pays d'Europe de l'Est (comme la Hongrie, la Valachie, la Serbie, la Bulgarie, la Rus' de Kiev) et vers le royaume de Géorgie, ils s'intégrèrent à la culture où ils s'installèrent, et beaucoup de ces royaumes employaient la cavalerie lourde. De plus, la Géorgie est mentionnée comme une patrie des Coumans dans un indice du premier scénario de Tamar.",
+  "En clin d'œil inverse, les civilisations du jeu dans lesquelles les Coumans se sont le plus intégrés ont au moins un bonus pour leur Kipchak mercenaire.",
+  "Depuis The Mountain Royals, les Coumans sont la seule civilisation asiatique ayant accès au Paladin.",
+  "Comme les Birmans à leur sortie, les Coumans étaient aussi la civilisation la plus puissante sur les cartes terrestres à leur sortie. Leur Lancier des steppes se déplaçait plus vite grâce à leur bonus de civilisation, et ils avaient aussi l'Élevage, ce qui facilitait la poursuite des ennemis. Leur unité unique tirait aussi plus vite et avait de meilleurs points de vie, et construire un nouveau Forum était plus rapide. Les Béliers de l'Âge féodal infligeaient aussi des dégâts de piétinement à cause d'un bogue. Cela, combiné au Lancier des steppes bien plus fort à la sortie, en a fait une civilisation très critiquée du point de vue de l'équilibrage et largement évitée dans la plupart des confrontations. Ironiquement, les Coumans sont aujourd'hui l'une des civilisations au taux de victoire le plus bas. Probablement parce qu'ils n'ont aucune défense pour le double Forum et subissent donc beaucoup la tactique du Château rapide, tout en restant un premier choix pour les cartes fermées grâce à leur capacité de boom. Pour protéger la tactique du double Forum, ils ont reçu dans une mise à jour des Camps de tir à l'arc et des Écuries moins chers, ce qui sert à économiser du bois pour le nouveau Forum tout en créant des unités militaires pour défendre cette expansion. Le buff du Lancier des steppes qui accompagnait la mise à jour a rendu les Coumans plus attrayants.",
+  "Le bonus de vitesse de déplacement pour la cavalerie légèrement blindée conviendrait mieux aux Mongols. Les historiens modernes remarquent que l'armée mongole du treizième siècle parcourait jusqu'à 100 miles par jour, surpassant toute armée contemporaine, y compris les confédérations coumano-kipchak.",
+  "On pourrait cependant juger ce bonus de vitesse de déplacement justifiable à la lumière de la campagne coumane, qui les voit échapper avec succès aux Mongols.",
+  "Les Coumans ont à la fois les pires structures défensives et la pire marine, ce qui les force à être agressifs, et on ne devrait pas les choisir sur les cartes d'eau.",
+  "En mode Mort subite sur la carte Nomade, les Coumans peuvent construire un deuxième Forum dès l'Âge féodal, contournant la restriction sur les Forums supplémentaires.",
+  "Les Coumans, les Bourguignons, les Bohémiens, les Arméniens et les Khitan sont les seules civilisations qui ont accès à une unité générique plus tôt que toute autre civilisation (respectivement Bélier/Bélier renforcé, Cavalier, Canonnier à main, unités d'infanterie génériques sauf l'Homme d'armes, et Archer de cav. lourde).",
+  "Les dialogues vocaux de leurs unités militaires sont réutilisés pour l'unité native Archer tatar dans Age of Empires III: Definitive Edition, peut-être parce que la langue utilisée par le peuple tatar à l'époque d'Age of Empires III dérivait des langues kipchak, par opposition à la langue tchaghataï éteinte.",
+  "Le drapeau de point de ralliement unique des Coumans depuis la mise à jour 141935 est une bannière toug.",
+  "Le drapeau des Huns et l'image d'interface des Mongols sont aussi des bannières toug."
+ ]
+}

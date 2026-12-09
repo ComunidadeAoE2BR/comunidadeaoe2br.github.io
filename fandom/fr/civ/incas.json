@@ -1,0 +1,158 @@
+{
+ "tipo": "civ",
+ "titulo": "Inca (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Inca_(Age_of_Empires_II)",
+ "visao": [
+  "Les Incas (les Inca avant la mise à jour 141935) sont une civilisation amérindienne introduite dans Age of Empires II HD: The Forgotten, inspirée des civilisations des Andes, en Amérique du Sud. Ils misent sur l'infanterie.",
+  "Les Incas apparaissent aussi comme civilisation mineure dans Age of Empires III et comme civilisation jouable dans la Definitive Edition (où la civilisation mineure est rebaptisée Quechua).",
+  "Les Incas ont reçu une refonte avec la sortie de The Last Chieftains, afin de les aligner sur les nouvelles civilisations sud-américaines introduites par l'extension.",
+  "Les Incas sont une civilisation d'infanterie, renforcée par leur réduction du coût en nourriture des unités militaires. Bien qu'ils n'aient pas les Jaques, ce manque est atténué par leur accès aux Guerriers Champi avec les Boucliers en tissu. Le Kamayuk est une unité très polyvalente, forte contre la plupart des unités de mêlée (surtout la cavalerie, contre laquelle il a un bonus), tout en résistant bien aux archers après la technologie Boucliers en tissu. Ils ont aussi toutes les technologies de leurs archers à pied et disposent du Frondeur au Camp de tir à l'arc, qui est sans doute meilleur que le Canonnier à main pour contrer l'infanterie et qui est disponible dès l'Âge des châteaux.",
+  "Côté siège, ils sont aussi très solides : il ne leur manque que l'Onagre de siège et, logiquement, le Canon à bombarde. Leurs Moines sont solides, il ne leur manque que la Ferveur et l'Expiation. Leurs défenses sont très bonnes : même s'ils n'ont ni l'Architecture ni la Tour de Bombarde, la réduction du coût en pierre dont ils bénéficient sur tous les bâtiments compense ce manque, et leurs Villageois sont aussi plus difficiles à harceler. Leur économie est très bonne, avec un Lama gratuit au départ qui leur donne plus de nourriture à récolter avant de devoir cultiver, et leur bonus d'Habitation leur fait économiser beaucoup de bois au cours de la partie.",
+  "Cependant, même si l'arbre technologique inca est très solide, l'absence totale de cavalerie est un handicap majeur dont ils devront tenir compte. Ils ont des Galions entièrement améliorés et, depuis The Last Chieftains, la présence du Galion à catapulte compense l'absence de la lignée du Galion à canon, ce qui permet aux Incas de rivaliser sur les cartes aquatiques.",
+  "En somme, les Incas sont une civilisation très polyvalente. Leur large éventail d'options offensives et défensives, combiné à une économie constamment solide, les rend imprévisibles à affronter."
+ ],
+ "bonus": [
+  "#uu",
+  "Kamayuk : infanterie maniant une longue lance qui permet d'attaquer à distance, avec un bonus d'attaque contre la cavalerie.",
+  "#ut",
+  "Fronde des Andes : les Frondeurs ont +1 d'attaque, et la portée minimale des Frondeurs et des Tirailleurs est supprimée.",
+  "Boucliers en tissu : donne +1/+1 d'armure aux Guerriers Champi, aux Kamayuks et aux Frondeurs.",
+  "#cb",
+  "Les unités militaires coûtent -15 %/-20 %/-25 %/-30 % de nourriture à l'Âge sombre/à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial",
+  "Les Villageois profitent des technologies d'infanterie de la Forge à partir de l'Âge des châteaux.",
+  "Les Habitations et les Établissements prennent en charge 10 de population.",
+  "Les bâtiments coûtent -15 % de pierre.",
+  "#tb",
+  "Commencent avec un Lama gratuit."
+ ],
+ "historia": [
+  "Les Incas furent les souverains du dernier grand empire amérindien d'Amérique du Sud et les créateurs du plus vaste État précolombien des Amériques. Petite tribu à l'origine, installée dans la région de Cuzco, au Pérou, les Incas formèrent un royaume qui, au début du XVe siècle, devint une grande puissance des Andes centrales. En 1438, leur pouvoir fut contesté par le royaume des Chancas, dont le chef n'aimait pas leur suprématie culturelle grandissante. Les Incas repoussèrent l'invasion chanca et, en réponse, se lancèrent dans une vaste période d'expansion ininterrompue qui dura près d'un siècle.",
+  "En 1438, l'Empire inca fut fondé par Pachacutec Inca à la suite de l'échec de l'invasion chanca. Pachacutec était le plus jeune fils du roi Viracocha, souverain des Incas depuis 1410. Lorsque Viracocha et son successeur désigné, Inca Urqu, abandonnèrent Cuzco en pleine invasion, Pachacutec et quelques troupes restantes défendirent la ville. Dans les années qui suivirent, l'empereur inca travailla en étroite collaboration avec son fils, Topa Inca Yupanqui, lui enseignant l'art de la guerre mais négligeant sa compréhension de l'administration impériale. À son tour, Topa Yupanqui devint un chef militaire encore plus efficace, agrandissant considérablement l'empire, mais au risque d'une expansion excessive. L'économie et la société incas reposaient fortement sur une structure de pouvoir pyramidale, dans laquelle l'élite redistribuait les richesses de l'empire à ceux qui lui promettaient leur allégeance. Ceux qui se trouvaient au bas de la pyramide sociale recevaient de quoi survivre et une protection contre les attaques, tant qu'ils ne violaient pas les trois règles fondamentales « Ama Suwa, Ama Llulla, Ama Qella » (ne vole pas, ne mens pas et ne sois pas paresseux). De plus, l'Empire inca reposait sur l'une des plus grandes réserves d'or et d'argent du monde, ce qui en faisait l'une des civilisations les plus riches de la planète (voire la plus riche) à l'époque. Plutôt que de compter sur la force brute ou sur une technologie novatrice, l'armée inca surpassait ses ennemis par des tactiques militaires efficaces, en particulier des attaques rapides et coordonnées, et en adaptant ses troupes aux différents terrains de l'ouest de l'Amérique du Sud. Contre les Huancas, les Incas utilisèrent des attaques militaires rapides pour les prendre par surprise et éviter un conflit long et difficile. Contre l'Empire chimú, un État qui se distinguait par les meilleurs métallurgistes de l'Amérique précolombienne (et peut-être les troupes les mieux protégées du Nouveau Monde avant l'arrivée des Européens), les Incas mirent à profit le terrain désertique de la région, en coupant les rivières qui alimentaient en eau la puissante capitale chimú, Chan Chan, et en forçant sa reddition. L'armée inca était composée des différentes civilisations qu'ils avaient conquises lors de leur expansion, chacune apportant au combat ses propres armes et son savoir-faire. Il n'était donc pas rare de voir l'armée impériale inca équipée d'archers amazoniens, de frondeurs andins, de massiers chimús, de lanciers cañaris et d'épéistes aymaras, tous dirigés par l'élite inca comme officiers supérieurs. La marine inca n'existait pas sur le plan militaire, bien que des légendes parlent de la capacité de leurs navires à naviguer loin dans l'océan Pacifique, et que des preuves archéologiques indiquent que les civilisations andines dépendaient fortement de la mer pour leur survie. Des recherches récentes révèlent en outre que les provinces les plus septentrionales de l'Empire inca commerçaient avec la Mésoamérique. En 1527, la Pax Incaica, longue période de paix et de prospérité relatives maintenue par l'empereur Huayna Capac, prit fin avec la mort inattendue de Huayna, emporté par la variole, une maladie inconnue des Incas. La variole et d'autres maladies européennes ravagèrent l'Empire inca, tuant la plupart de ses habitants. En 1529, un empire pratiquement sans chef sombra dans la guerre civile, tandis que les fils de Huayna Capac, le prince Huascar et son demi-frère Atahualpa, se disputaient le contrôle de l'État. Au milieu de ce chaos, Francisco Pizarro et un groupe de conquérants venus d'Espagne arrivèrent sur les côtes du Pérou dans l'intention de s'emparer de la richesse légendaire des Incas. L'Empire inca cessa d'exister en 1533, lorsque Atahualpa, victorieux, fut capturé par Pizarro et exécuté, bien qu'il eût payé sa rançon de deux grandes salles remplies d'or et d'argent. Les Espagnols recoururent à une diplomatie perfide pour s'allier aux peuples conquis de l'Empire inca (en particulier les Huancas), qui leur fournirent à leur tour les forces nécessaires pour vaincre les Incas. Pourtant, la civilisation inca perdura jusqu'en 1572, profitant des querelles internes qui opposaient les conquérants espagnols. Bien que des tentatives aient été faites par la suite pour recréer l'Empire inca disparu, plus jamais une civilisation andine dirigée par des Amérindiens ne s'élèverait pour retrouver l'ancienne gloire des Incas."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "La civilisation est introduite sous le nom d'Incas.",
+    "Ils utilisent le style d'architecture mésoaméricain et ont accès aux lignées de l'Éclaireur aigle et du Milicien. De plus, ils ont accès au Moulin, au Camp de mineurs et au Camp de bûcherons.",
+    "Leurs unités uniques sont le Kamayuk et le Frondeur.",
+    "Courriers donne +10 % de vitesse de déplacement aux lignées du Kamayuk, du Frondeur et de l'Éclaireur aigle."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Donjon, Guildes, Imprimerie et Bague de pouce sont ajoutés à l'arbre technologique.",
+    "Courriers donne +1/+2 d'armure au lieu de +10 % de vitesse de déplacement.",
+    "Les Frondeurs n'exigent plus de Château.",
+    "L'amélioration vers le Kamayuk d'élite coûte moins cher (1 000 nourriture, 600 or → 900 nourriture, 500 or).",
+    "Les Kamayuks (d'élite) ont +4 (non élite)/+6 (élite) d'attaque contre les unités de chameaux.",
+    "Avec le patch 4.8 :",
+    "Les Kamayuks se déplacent plus vite (0,95 → 1).",
+    "Les Kamayuks gagnent +20 d'attaque contre les unités d'éléphants."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le patch 5.7, les Kamayuks (d'élite) ont davantage de dégâts bonus contre les chameaux (+4 (non élite)/+6 (élite) → +6/+10).",
+    "Avec le patch 5.8, le coût de Courriers augmente (400 nourriture, 200 or → 600 nourriture, 600 or)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "L'attaque des Frondeurs diminue (5 → 4).",
+    "Guerrier Xolotl et Ravitaillement ajoutés.",
+    "Courriers est rebaptisé Boucliers en tissu."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 47820, les Villageois ne sont affectés par les technologies de la Forge qu'à partir de l'Âge des châteaux."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005, les Kamayuks non élites ont plus de points de vie (60 → 70) et d'armure de mêlée (0 → 1)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, leur bonus d'équipe est remplacé par +2 de champ de vision pour les Lanciers et les Tirailleurs (au lieu des Fermes construites 100 % plus vite).",
+    "Avec la mise à jour 81058 :",
+    "Nouveau bonus de civilisation : les unités militaires coûtent -15 %/-20 %/-25 %/-30 % de nourriture à l'Âge sombre/à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial.",
+    "Frondeurs :",
+    "Le coût de base en nourriture augmente (30 nourriture → 40 nourriture), ce qui, en pratique, les fait coûter 28 nourriture à l'Âge impérial tout en les laissant identiques à l'Âge des châteaux.",
+    "Fronde des Andes donne désormais en plus +1 d'attaque aux Frondeurs.",
+    "Correction d'un problème qui faisait gagner à tort de la vitesse d'attaque aux Frondeurs grâce à la Bague de pouce.",
+    "La version enflammée du projectile du Frondeur, utilisée après la recherche de la Chimie, a été ajoutée.",
+    "Ravitaillement retiré de l'arbre technologique inca.",
+    "Le coût de base en nourriture du Kamayuk (d'élite) augmente (60 nourriture → 65 nourriture), mais le nouveau bonus fait qu'il reste moins cher (60 nourriture (tous les Âges) → 49 nourriture (Âge des châteaux)/46 nourriture (Âge impérial)).",
+    "Le bonus d'équipe « +2 de champ de vision pour les Lanciers et les Tirailleurs » est supprimé.",
+    "Le bonus de civilisation « Commencent avec un Lama gratuit » est converti en bonus d'équipe.",
+    "Leur réduction de pierre ne s'applique pas à leur Forum de départ."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 99311 :",
+    "La réduction du coût en nourriture des unités militaires est ramenée à 10 %/15 %/20 %/25 % à l'Âge sombre/à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial. Toutefois, ce changement n'a pas été reflété dans l'interface de l'arbre technologique avant la mise à jour 153015.",
+    "Le coût de base en nourriture du Kamayuk (d'élite) passe de 65 nourriture à 60 nourriture. Avec la réduction de nourriture des unités militaires, il coûte 48 nourriture à l'Âge des châteaux et 45 nourriture à l'Âge impérial."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 107882, correction d'un bogue qui faisait que la réduction de nourriture ne donnait pas les bons coûts pour les Guerriers aigles et la lignée du Tirailleur (nouveaux coûts en nourriture : 21/20/19 nourriture à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "La civilisation est rebaptisée Inca."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123 :",
+    "Les Incas utilisent le style d'architecture sud-américain.",
+    "Ils perdent l'accès aux lignées de l'Éclaireur aigle et du Milicien, mais gagnent l'accès à la lignée de l'Éclaireur Champi et au Galion à catapulte.",
+    "Ils perdent l'accès au Moulin, au Camp de mineurs et au Camp de bûcherons, mais gagnent l'accès à l'Établissement.",
+    "Le Frondeur est désormais une unité régionale disponible pour toutes les civilisations sud-américaines.",
+    "La réduction du coût en nourriture des unités militaires est ramenée à 5 %/10 %/15 %/20 % à l'Âge sombre/à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial.",
+    "Boucliers en tissu donne +1/+1 d'armure aux lignées du Kamayuk, du Frondeur et de l'Éclaireur Champi.",
+    "Le Moine inca utilise de nouveaux sprites et les répliques de la Villageoise.",
+    "Avec la mise à jour 170934, le Moine inca utilise désormais ses propres répliques.",
+    "Avec la mise à jour 177723 :",
+    "La réduction du coût en nourriture des unités militaires revient à 15 %/20 %/25 %/30 % à l'Âge sombre/à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial.",
+    "Les Kamayuks (d'élite) ont un coût de base de 70 nourriture, 30 or."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation inca s'inspire d'une hualcanca (bouclier inca). Le même type de bouclier est porté par le Frondeur, le Guerrier Champi d'élite et le Guerrier Guecha.",
+  "L'image de l'interface montre Viracocha, le grand dieu créateur de la mythologie inca.",
+  "En mode Nomade, le Lama gratuit apparaît au premier Forum construit.",
+  "Les héros suivants disponibles dans l'éditeur de scénarios ont pour thème les Incas : Huayna Capac, Pachacutec, Cusi Yupanqui et Topa Yupanqui.",
+  "Les Incas avaient été envisagés pour The Conquerors, mais abandonnés en cours de développement à cause des difficultés à concevoir une architecture unique distincte de celle des Aztèques et des Mayas, et de la difficulté à faire une troisième civilisation distinctive sans cavalerie.",
+  "Les Incas avaient été envisagés comme civilisation jouable dans Age of Empires III: The WarChiefs, mais ont été abandonnés faute de temps et à cause de contraintes graphiques. Plus tard, les Incas ont été annoncés comme l'une des deux nouvelles civilisations d'Age of Empires III: Definitive Edition.",
+  "Les voix des Villageois incas masculins ont été enregistrées par Bert « Cysion » Beeckman, le fondateur de Forgotten Empires.",
+  "Pendant la bêta, les bâtiments incas coûtaient -20 % de pierre, et les voix de leurs unités étaient pour la plupart différentes d'aujourd'hui. Ils commençaient avec une Dinde au lieu d'un Lama.",
+  "Grâce aux technologies d'infanterie de la Forge qui affectent les Villageois et à la réduction du coût en pierre des tours, certains joueurs ont adopté le « rush Inca Noboru » (du nom de son créateur), qui consistait à rusher l'adversaire avec des tours et des Villageois blindés à l'Âge féodal. C'était vu comme l'une des stratégies les plus pénibles à contrer, car les Villageois incas pouvaient encaisser jusqu'à 40 coups de Villageois, ce qui leur donnait un net avantage, aussi bien pour rusher que pour se défendre. Cela a conduit à déplacer l'effet du bonus à l'Âge des châteaux dans la mise à jour 47820.",
+  "Les Incas et les Siciliens sont les seules civilisations dont le bonus d'équipe a été modifié deux fois.",
+  "L'un des noms de joueurs IA incas, Huayna Capac, apparaît comme personnalité de l'IA des Incas dans Age of Empires III: Definitive Edition.",
+  "Avant la mise à jour 81058, les Incas étaient la seule civilisation à avoir accès à toutes les unités et technologies de la Caserne. Cependant, avec l'introduction du nouveau bonus de civilisation qui réduit le coût en nourriture des unités militaires selon l'Âge, les Incas ont perdu l'accès à Ravitaillement, et n'ont donc pas pu non plus accéder à la nouvelle technologie Jaques. De ce fait, les Incas n'ont plus ce titre. Même après le retrait de Ravitaillement, les Incas n'ont pas reçu les Jaques.",
+  "Depuis The Last Chieftains, les Incas sont la seule civilisation sud-américaine qui :",
+  "N'a qu'une seule unité unique",
+  "A toutes les technologies de la Forge hors cavalerie",
+  "Peut améliorer ses Murs de pierre en Murs fortifiés",
+  "Hors colonies européennes, les Incas ont été la première civilisation représentée dans Age of Empires II à régner sur des territoires de l'hémisphère sud. Ils ont été rejoints plus tard par les Malais, les Tupi et les Mapuche.",
+  "Le style de bâtiments mésoaméricain de l'Âge féodal, utilisé à l'origine par les Incas, ressemble à l'architecture inca réelle, même si les Incas ont été ajoutés après The Conquerors."
+ ]
+}

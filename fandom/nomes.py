@@ -21,7 +21,10 @@ def _limpa(nome, lang):
         nome = re.sub(r"\s*<br>\s*(?=[a-zäöüß])(?!für\b|f\.)", "", nome)
     nome = re.sub(r"\s*<br>\s*", "" if lang.startswith("zh") else " ", nome)
     nome = re.sub(r"<[^>]+>", "", nome)
-    return re.sub(r"\s+", "" if lang.startswith("zh") else " ", nome).strip()
+    nome = re.sub(r"\s+", "" if lang.startswith("zh") else " ", nome).strip()
+    if lang in ("br", "pt"):                       # "Os gurjares" -> "Gurjares" (artigo não faz parte do nome)
+        nome = re.sub(r"^(?:Os|As|O|A) (\w)", lambda m: m.group(1).upper(), nome)
+    return nome
 
 
 @functools.lru_cache(None)
@@ -130,7 +133,7 @@ def _padrao(tabela):
         if n.endswith("man"): var[n[:-3] + "men"] = n          # Throwing Axemen
         if n.endswith("y") and not n.endswith("ey"): var[n[:-1] + "ies"] = n   # Light Cavalries
     formas = sorted(var, key=len, reverse=True)
-    return var, re.compile(r"(?<![\w-])(" + "|".join(re.escape(n) for n in formas) + r")(?:s|es)?(?![\w-])")
+    return var, re.compile(r"(?<!\w)(?<![Nn]on-)(" + "|".join(re.escape(n) for n in formas) + r")(?:s|es)?(?![\w-])")
 
 
 _cache_pad = {}

@@ -1,0 +1,166 @@
+{
+ "tipo": "civ",
+ "titulo": "Koreans",
+ "url": "https://ageofempires.fandom.com/wiki/Koreans",
+ "visao": [
+  "Koreliler, Age of Empires II: The Conquerors ile oyuna eklenen ve Kore Yarımadası'ndaki çeşitli ortaçağ krallıklarına (Birleşik Silla, Goryeo ve Joseon) dayanan bir Doğu Asya medeniyetidir. Kulelere ve donanmaya odaklanırlar.",
+  "Koreliler, Age of Empires'taki selefleri Choson medeniyetiyle karşılaştırılır; çünkü ikisinin de kuleleri için bonusları vardır. Tek önemli fark, Choson medeniyet bonuslarının piyade birimlerine, Korelilerinkinin ise menzilli birimlerine daha çok önem vermesidir.",
+  "Koreliler, Çinliler ile birlikte 141935 güncellemesinde yeniden tasarlandı ve yeniden yapım alan üçüncü ve dördüncü medeniyet oldular. Çinliler gibi Koreliler de, Joseon döneminde kimyager Choi Mu-seon sayesinde barutu kendilerinin geliştirmesini yansıtacak şekilde yeniden tasarlandı (Hwacha'nın geliştirilmesi ve Kaplumbağa Gemi'nin işlevinin yeniden tasarlanması dahil).",
+  "Koreliler gemilere ve kulelere odaklanır. Bu nedenle donanmaları, %20 odun indirimi ile Kalyonlarının ve Hızlı Ateş Gemilerinin tam geliştirmeleri sayesinde çok iyidir. Kaplumbağa Gemi de faydalı olabilir; üç Kalyon'a denk gelecek kadar güçlü ve dayanıklıdır. Yaya okçuları harikadır; mümkün olan tüm geliştirmeleri alırlar, Okçu Zırhı geliştirmeleri ücretsizdir ve %50 odun indirimi alırlar. Bu indirim Teberli Piyadeleri için de geçerlidir ve onları özellikle tampon olarak kullanışlı kılar. Özel birimleri Savaş Vagonu çok güçlü ve hantal bir birimdir. Ayrıca Kuşatma Mancınığı ve Bombardıman Topu alırlar; birincisi Shinkichon ile +1 menzil kazanır.",
+  "Savunma yapıları, eksik Tahta Perde'ye rağmen Korelilerin satış noktasıdır. Kuleler tüm teknolojileri alır, kendi geliştirmelerini ücretsiz yapar (yine de Bombardıman Kulesi için Kimya gerekir) ve özel teknoloji Eupseong standart kule hattına +2 menzil verir; toplam menzil 13'e çıkar ve bu, Bombardıman Toplarına (Türklerinkiler hariç) karşılık vermeye yeter. Koreliler, tüm Üniversite teknolojilerine erişen tek medeniyet olmalarıyla dikkat çeker (kule geliştirmelerini bile ücretsiz alırlar). Ayrıca daha önce belirtildiği gibi Akıncıları ve Teberli Piyadeleri %50 odun indirimine sahiptir; bu da ikisini savunmada daha iyi kılar, özellikle birincisi ücretsiz zırh geliştirmeleri de aldığı için.",
+  "Ancak Korelilerin menzilli birimleri ne kadar güçlüyse, menzilsiz birimleri o kadar sönüktür. Maden Eritme Ocağı eksikliği hem piyadeyi hem de süvariyi köstekler; piyade yine de tampon olarak iyi işlev görebilirken, süvari Nesil ve Plaka Donatmalı Zırh eksikliğiyle yeteneklerinde daha da sınırlanır ve genellikle göz ardı edilmelidir. Bu, Şahmerdan olmadan özellikle belirgindir. Dahası, büyük menzilli güçlerine rağmen Parthialı Taktikleri ve Nesil eksikliği okçu süvarilerini önemli ölçüde köstekler.",
+  "Suda Korelilerin İmha Gemisi hiç yoktur; bu, daha büyük bir donanmayla (özellikle Ateş Gemilerinden oluşanlarla) karşılaşıldığında büyük bir engeldir. Keşişleri ortalamanın altındadır ve Dalalet eksikliğiyle zayıf Hafif Süvarinin birleşimi düşman Keşişlerini bir tehdit haline getirebilir. Son olarak ekonomileri yavaştır; tek bonusları +%20 taş toplama hızıdır ve Koreliler genellikle bunu telafi etmek için savunmalarına veya indirimli menzilli birimlerine güvenmek zorunda kalır.",
+  "Toplamda Koreliler, güçlü geç oyun ordu kompozisyonları ve harika saldırı bonusları sayesinde Arena ve Black Forest gibi kapalı haritalarda ve su haritalarında harika bir medeniyettir. Ancak ekonomik bonus eksikliği ve sınırlı teknoloji ağacı, agresif oynamaya zorlandıklarında onlara zarar verebilir."
+ ],
+ "bonus": [
+  "#uu",
+  "Savaş Vagonu: Ağır zırhlı okçu süvari.",
+  "Kaplumbağa Gemi: Gülle atan ağır zırhlı gemi.",
+  "#ut",
+  "Eupseong: Gözcü Kulesi hattının menzili +2.",
+  "Shinkichon: Roket Arabaları ve Kaplumbağa Gemiler +1 menzil kazanır ve ek roketler fırlatır.",
+  "#cb",
+  "Taş Madencileri %20 daha hızlı çalışır.",
+  "Dolgulu Okçu Zırhı hattı teknolojileri, Gözcü Kulesi hattı geliştirmeleri ve Bombardıman Kulesi teknolojisi ücretsizdir (Bombardıman Kulesi için Kimya gerekir).",
+  "Okçu ve piyade birimlerinin maliyeti -%50 odundur.",
+  "Savaş gemilerinin maliyeti -%20 odundur.",
+  "#tb",
+  "Köylülerin Görüş Alanı +3."
+ ],
+ "historia": [
+  "Avrupa Karanlık Çağ'a düşerken Kore üç rakip krallığa bölünmüştü: kuzeyde Koguryo, güneybatıda Paekche ve güneydoğuda Shilla. Çin ile ittifak kuran Shilla, 7. yüzyılda diğer iki krallığı fethetti ve ardından eski Çinli müttefikini kovdu. Ancak Shilla'nın merkezi otoritesi, yerel beylerin baskısı altında 8.-9. yüzyıllarda çöktü. Kore, 10. yüzyılda Koryo olarak yeniden birleşti ve ardından 993'te Çin ile Amnok Nehri sınırına kadar uzanan toprakları geri aldı. Sivil soylular 1170'te bir askeri darbeyle iktidardan uzaklaştırıldı ve askeri yönetim ardından altmış yıl sürdü.",
+  "Moğollar 1231'de istila etti ve 30 yıl sürecek bir mücadele başlattı. Moğollar Çin'deki ve başka yerlerdeki savaşları yüzünden sık sık dikkatini dağıttı, ancak sonunda yeterli güç yığdı ve Koryo 1258'de istilacılarla barış yaptı. Moğolların yönetiminde Koryo kendine özgü kültürünü korudu ve fatihlerine üstünlüğünü göstermek için sanatsal başarılarda bir patlamaya esin buldu. Toprak reformu, yeni bir bürokrasinin yükselişi, Budizm'in gerilemesi ve 1400 civarında Konfüçyanizm'in yükselişi, 20. yüzyıla kadar Kore'yi yönetecek yeni bir krallığın, Choson'un kuruluşunun parçalarıydı. Çin, Choson'u siyasi ve kültürel olarak büyük ölçüde etkiledi. Kore, 1234 civarında hareketli harf ve tahta baskı yayıncılığı tekniğinin icadıyla desteklenen önemli bir öğrenim merkezi haline geldi. Choson Hanedanı'nın en büyük sınavı, sözde Çin'i fethetmeyi planlayan Japonya'dan gelen samuray ordularının 1592'deki istilasıydı. Yedi yıllık savaş Kore Yarımadası'nın büyük bölümünü harap etse de, Japon donanmaları Japonya'ya uzanan deniz ikmal ve takviye hatlarını açık tutamadığı için Japonlar çekilmek zorunda kaldı. Büyük Koreli amiral Yi Sun-Shin Japonları denizde yendi. Kore deniz zaferlerinin anahtarlarından biri, tarihteki ilk top taşıyan zırhlı gemiler olan yenilikçi kaplumbağa gemileriydi. Japonların bu yavaş ama güçlü silahlara bir cevabı yoktu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Shinkichon 800 odun, 500 altına mal olur. Mancınık hattına +2 menzil verir.",
+    "1.0b yamasıyla:",
+    "Shinkichon'un ek menzili azaltıldı (+2 → +1).",
+    "Savaş Vagonlarının odun maliyeti arttırıldı (80 odun → 120 odun).",
+    "(Elit) Savaş Vagonlarının menzili -1 oldu (5 (Elit olmayan)/6 (Elit) → 4/5).",
+    "Köylülerin ek Görüş Alanı arttırıldı (+2 → +3).",
+    "Kaplumbağa Gemi grafikleri güncellendi."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Yeni medeniyet bonusu: Tahkimatlar %33 daha hızlı inşa edilir.",
+    "Panokseon eklendi.",
+    "Kaplumbağa Gemilerin maliyeti azaltıldı (200 odun, 200 altın → 180 odun, 180 altın).",
+    "Savaş Vagonlarının eğitim süresi kısaltıldı (25 → 21 saniye).",
+    "Savaş Vagonlarının odun maliyeti azaltıldı (120 odun → 110 odun).",
+    "Takım bonusu: Mancınık hattının minimum menzili +1 menzil yerine 1 azaltılır."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Panokseon maliyeti azaltıldı (400 yiyecek, 400 odun → 300 yiyecek, 300 odun).",
+    "Kaplumbağa Gemiler artık Kale gerektirmiyor.",
+    "Savaş Vagonlarına Okçu Süvari zırh sınıfı eklendi.",
+    "4.8 yamasıyla daha hızlı inşa edilen tahkimat bonusu Güçlendirilmiş Surları da düzgün biçimde etkiliyor."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.8 yamasıyla kuleler %33 yerine %5 daha hızlı inşa edilir (diğer tüm tahkimatlar değişmedi)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "\"Tahkimatlar daha hızlı inşa edilir\" bonusu, kuşatma dışındaki tüm askeri birimlere %15 odun indirimi veren yeni bir bonusla değiştirildi.",
+    "Sonuç olarak Savaş Vagonu ve Kaplumbağa Gemi odun maliyetleri azaldı (110 odun (Savaş Vagonu)/180 odun (Kaplumbağa Gemi) → 94 odun/153 odun)",
+    "Takım Bonusu minimum menzil azaltımı arttırıldı (1 → 2).",
+    "39284 güncellemesiyle askeri birim maliyet indirimi arttırıldı (-%15 odun → -%20 odun). Savaş Vagonu ve Kaplumbağa Gemi maliyeti, indirimden sonra sırasıyla 92 odun ve 152 odun olacak şekilde ayarlandı.",
+    "42848 güncellemesiyle:",
+    "Panokseon teknoloji ağacından kaldırıldı ve yerine Eupseong geldi.",
+    "Kuleler artık Kale/İmparatorluk Çağı'nda +1/+2 menzile sahip değil.",
+    "Elit Kaplumbağa Gemi'nin hızı arttırıldı (0.9 → 1.035).",
+    "Yeni medeniyet bonusu: Okçu Zırhı geliştirmeleri ücretsizdir."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "44725 güncellemesiyle Elit Toplu Kalyon teknoloji ağacına eklendi."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Savaş Vagonlarının odun maliyeti arttırıldı (92 odun → 100 odun) (medeniyet bonusu olmadan 125 odun).",
+    "66692 güncellemesiyle Savaş Vagonlarının Okçu Süvari zırhı azaltıldı (0 → -1).",
+    "81058 güncellemesiyle:",
+    "Elit Kaplumbağa Gemi menzili arttırıldı (6 → 7).",
+    "Gambesonlar eklendi."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle:",
+    "Askeri birimler (kuşatma hariç) -%20 odun medeniyet bonusu, Okçular ve Piyade -%50 odun, Savaş Gemileri -%20 odun olarak değiştirildi",
+    "Savaş Vagonu temel odun maliyeti 200 odun olarak ayarlandı (odun indiriminden sonra 100'de kalır)",
+    "Kaplumbağa Gemiler Kuşatma Mühendisleri'nden etkilenir."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "125283 güncellemesiyle,",
+    "Elit Kaplumbağa Gemi geliştirmesinin maliyeti 1.000 yiyecek, 800 altından → 650 yiyecek, 500 altına düşürüldü.",
+    "(Elit) Kaplumbağa Gemi temel hareket hızı 0.9'dan (1.035) → 1.05'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle:",
+    "Alev Mızraklı Süvari'ye erişim kazandılar.",
+    "Mancınık hattı yerine Roket Arabası geldi.",
+    "(Elit) Savaş Vagonu'nun yapılara karşı bonus hasarı 5'ten 2'ye düşürüldü.",
+    "Kaplumbağa Gemi'nin saldırısı baştan elden geçirildi:",
+    "Artık top atışlarının arasında iki roket yağmuru fırlatıyor.",
+    "Toplarının mermi hızı 7.8'den 6'ya düşürüldü.",
+    "Artık Balistik'ten etkilenmiyorlar.",
+    "(Elit) Kaplumbağa Gemi'nin delici zırhı 5'ten (6) → 7'ye (8) çıkarıldı.",
+    "Elit Kaplumbağa Gemi'nin Gemi zırhı +11'den +10'a, Ağır Savaş Gemileri zırhı +1'den 0'a düşürüldü.",
+    "Shinkichon 1.100 yiyecek, 800 altına mal olur. Roket Arabalarına ve Kaplumbağa Gemilere +1 menzil ve ek roketler fırlatma yeteneği verir.",
+    "Mancınıkların azaltılmış minimum menzil takım bonusu kaldırıldı.",
+    "Köylülerin +3 Görüş Alanı: medeniyet bonusundan takım bonusuna çevrildi."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle:",
+    "Koreliler Gambesonlara erişimini kaybetti.",
+    "Kaplumbağa Gemi'nin can puanı 275'ten 260'a düşürüldü."
+   ]
+  }
+ ],
+ "trivia": [
+  "Korelilerin medeniyet simgesi, yin-yang (Eoom-Yang) sembolünün Kore versiyonu olan Taegeuk'a dayanır. Return of Rome'daki Choson medeniyeti de bunu kullanır.",
+  "Hem Definitive Edition'daki hem de öncesindeki kullanıcı arayüzü görselleri, Minhwa adı verilen Kore halk sanatı tarzında çizilmiş kaplanlardır; özellikle bir kaplan ile bir saksağan içeren Jakhodo türüdür.",
+  "Definitive Edition'dan önce Koreliler, Bombardıman Topu alan tek Doğu Asya medeniyetiydi. Şu anda Curçenler ve Vietnamlılar da Bombardıman Topu eğitebilir.",
+  "Definitive Edition'dan önce Koreliler, iki özel birime sahip tek Doğu Asya medeniyetiydi.",
+  "4.8 yamasından beri (Ok Yarıkları Portekizlilerin teknoloji ağacından kaldırıldığında), Koreliler tüm Üniversite teknolojilerine erişen tek medeniyettir.",
+  "Barutlu bir medeniyet olarak tanımlanmasa da Koreliler, barutla ilgili olarak güçlü ve aynı zamanda en çeşitli teknoloji ağacına sahiptir:",
+  "Koreliler, 141935 güncellemesinden beri özel olmayan her barutlu birime erişen tek medeniyettir ve ayrıca Bombardıman Kuleleri de inşa edebilir.",
+  "Korelilerin özel birimlerinden biri olan Kaplumbağa Gemi, barutlu bir birimdir.",
+  "Tüm bu barutlu birimler ve kuleler, Alev Mızraklı Süvari hattı hariç (Maden Eritme Ocağı ve Gambesonlardan yoksun) tamamen geliştirilebilir.",
+  "Korelilerin İmparatorluk Çağı özel teknolojisi Shinkichon, ikisi de barutlu birim olan Roket Arabalarını ve Kaplumbağa Gemileri daha da iyileştirir.",
+  "Amiral Yi Sun-Shin, Senaryo Editörü'nde bulunan ve Koreliler temalı tek kahramandır.",
+  "Eupseong teknolojisinin kule menzili bonusu, Korelilerin selefi Choson'a bir göndermedir.",
+  "Korelilerin adı Çinlilerin çevirisinde farklıdır; örneğin 高丽/高麗 (Goryeo/Koryo, Gaoli), 韩国/韓國 (Hanguk, Hanguo) ve 朝鲜/朝鮮 (Joseon/Choson, Chaoxian).",
+  "The Three Kingdoms itibarıyla Koreliler, oyunun Kampanyalarında ve Tarihi Savaşlarında en az görünen medeniyettir. The Art of War mücadelelerinden birindeki oynanabilir görünümleri sayılmazsa, yalnızca Noryang Point'te (hem oyuncunun medeniyeti hem de o senaryodaki müttefiklerinden birinin medeniyeti olarak) ve Shimazu'da düşman olarak görünürler.",
+  "Kore Dünya Harikası'ndaki bayraklarda \"세종\" (sejong) yazar; bu, yapının inşasından birkaç yüz yıl sonra doğan Kral Sejong'a atıftır. Ayrıca Kore alfabesi Hangeul ile yazıldıkları için bir miktar tarihsel olmayan bir durumdur, çünkü Joseon Hanedanı döneminde resmi yazı sistemi Hanja'ydı (Çinlilerin karakterleri).",
+  "Koreliler ve Curçenler, Parthialı Taktikleri'ne erişim olmadan Okçu Süvarilerini doğrudan etkileyen bonusu olan iki medeniyetten biridir (onlarda Okçu Süvarilerin odun maliyeti daha düşüktür). İkisi arasında daha kötü Ağır Okçu Süvarilere sahip olanlar Korelilerdir, çünkü Nesil'den de yoksundurlar ve Okçu Süvarileri kendi özel birimleri tarafından gölgede bırakılır.",
+  "Korelilerin ortalamanın altındaki Okçu Süvarileri tarihsel bir yanlışlık olarak görülebilir, çünkü Korelilerin yalnızca atlı okçuluk geleneği yoktu, Silla Krallığı hatta ortaçağda atlı okçuluk konusunda ün yapmış seçkin soylu gençlerden oluşan Hwarang'ı (화랑) sahaya sürdü."
+ ]
+}
