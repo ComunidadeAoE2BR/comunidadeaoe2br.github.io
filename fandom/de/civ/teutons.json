@@ -1,0 +1,117 @@
+{
+ "tipo": "civ",
+ "titulo": "Teutons",
+ "url": "https://ageofempires.fandom.com/wiki/Teutons",
+ "visao": [
+  "Die Teutonen sind eine mitteleuropäische Zivilisation in Age of Empires II. Sie basieren auf dem mittelalterlichen Deutschland und dem Heiligen Römischen Reich sowie auf mittelalterlichen christlichen Ritterorden wie den Deutschrittern und dem Livländischen Orden. Sie setzen auf Infanterie, unterstützt von Kavallerie, Belagerungseinheiten und Befestigungen.",
+  "Die Teutonen erscheinen auch in Age of Empires III und Age of Empires IV, und zwar als Deutsche beziehungsweise als Heiliges Römisches Reich. In beiden Teilen teilen sie das Merkmal der Teutonen, eine infanteriefokussierte Zivilisation mit starker Wirtschaft und Verteidigungsfähigkeit zu sein.",
+  "Die Teutonen sind um eine langsame, aber mächtige Streitmacht herum aufgebaut. Am deutlichsten zeigt das ihre einzigartige Einheit, der Deutschritter, eine Einheit mit schlechter Bewegungsgeschwindigkeit, aber extrem hoher Nahkampfrüstung sowie hohem Angriff und hohen Trefferpunkten. Darüber hinaus erhalten ihre Infanterie- und berittenen Einheiten in der Ritter- und Imperialzeit zusätzlich +1/+2 Nahkampfrüstung, und sie besitzen alle verfügbaren Infanterieverbesserungen. Auch ihre Belagerungswaffen sind großartig, denn ihnen fehlt nur die Belagerungsramme, und sie haben Panzerung, die ihre größte Schwäche ausgleicht: Nahkampfangriffe. Teutonische Mönche sind exzellent, mit jeder Verbesserung und doppelter Heilreichweite. In der Verteidigung haben sie zusätzliche Besatzungskapazität in ihren Dorfzentren und Türmen, wodurch sie ihre Dorfbewohner besser vor Überfällen schützen können. Zinnen sind ein weiterer großer Vorteil für ihre Verteidigungsfähigkeit, denn sie erlauben es ihren Burgen, auf Belagerungskanonen zurückzufeuern, normalerweise eine große Bedrohung. Zu guter Letzt ist ihre Wirtschaft im mittleren Spiel dank ihrer um 40 % billigeren Felder sehr stark, da sich dadurch die für eine Landwirtschaftswirtschaft nötige Holzproduktion stark verringert und Ressourcen für anderes frei werden.",
+  "Die Teutonen haben jedoch mehrere bemerkenswerte Schwächen. Ihre Kavallerie ist auf die Linie des Ritters beschränkt, da ihre Berittenen Späher die Verbesserung zur Leichten Kavallerie nicht haben. Das heißt, dass ihnen eine wichtige Überfalleinheit und Anti-Mönch-Einheit fehlt. Außerdem haben sie keine Pferdehaltung, sodass ihre Ritter Mühe haben können, Kämpfe zu erzwingen und ihre Nahkampfrüstung zu nutzen. Ihre Bogenschützen sind sehr schwach, da ihnen auf ganzer Linie Verbesserungen fehlen, sodass der Handkanonier ihre einzige brauchbare Einheit des Schießstands bleibt. Die teutonische Flotte ist ohne Trockendock und Armschutz sehr enttäuschend, eine unglückliche Kombination, da sowohl das Feuerschiff als auch die Galeone durch deren Fehlen stark behindert werden. Sie haben keinen Wirtschaftsbonus für die Frühphase, wodurch sie trotz ihrer Verteidigungsboni sehr anfällig für frühen Druck sind. Und schließlich bedeutet die Kombination aus schwachen Plänklern und schwachen Berittenen Spähern, dass sie wenige gute Optionen haben, wenn das Gold knapp wird.",
+  "Insgesamt sind die Teutonen eine langsame, aber gewaltige Zivilisation mit einer Vielzahl starker Optionen, solange das Gold nicht knapp ist. Besonders stark sind sie auf geschlossenen Karten wie Arena, wo sie ihre stärksten Optionen erreichen können, ohne sich um ihre Frühphase sorgen zu müssen."
+ ],
+ "bonus": [
+  "#uu",
+  "Deutschritter: Langsame, aber starke Infanterie.",
+  "#ut",
+  "Panzerung: Gibt Belagerungswaffen +4 Nahkampfrüstung.",
+  "Zinnen: Gibt Burgen +3 Reichweite und lässt stationierte Infanterie Pfeile schießen.",
+  "#cb",
+  "Mönche haben doppelte Heilreichweite.",
+  "Türme fassen doppelt so viele Einheiten.",
+  "Mordlöcher und Kräutermedizin sind kostenlos.",
+  "Felder sind 40 % billiger.",
+  "Dorfzentren können +10 Einheiten aufnehmen.",
+  "Infanterie- und berittene Einheiten erhalten in der Ritter-/Imperialzeit +1/+2 Nahkampfrüstung.",
+  "#tb",
+  "Einheiten und Gebäude widerstehen der Bekehrung (+3/+1 min./max. Bekehrungsintervalle)."
+ ],
+ "historia": [
+  "Der Ursprung Deutschlands geht auf die Krönung Karls des Großen zum Kaiser des Heiligen Römischen Reiches im Jahr 800 zurück. Nach seinem Tod wurde das Reich in drei Teile geteilt, die sich allmählich zu zweien vereinten: dem westfränkischen Königreich, aus dem Frankreich wurde, und dem ostfränkischen Königreich, aus dem Deutschland wurde. Der Titel des Kaisers des Heiligen Römischen Reiches blieb bis zum zehnten Jahrhundert in der Familie Karls des Großen, bis sie ausstarb. Im Jahr 919 wurde Heinrich, Herzog von Sachsen, von seinen Herzogskollegen zum König von Deutschland gewählt. Sein Sohn Otto wurde 962 Kaiser.",
+  "Das Heilige Römische Reich, das Otto I. beherrschte, erstreckte sich über die deutsche Tiefebene nach Norden bis zur Ostsee, nach Osten in Teile des heutigen Polens und nach Süden durch die heutige Schweiz, das heutige Österreich und Norditalien. Von Anfang an hatten die Kaiser das schwierige Problem, zwei verschiedene Regionen, Deutschland und Italien, die durch die Alpen getrennt waren, unter Kontrolle zu halten. Das Heilige Römische Reich war zunächst erfolgreich, weil es seinen Hauptmitgliedern, Deutschland und Italien, nützte. Die Deutschen waren vom Zustand der Barbarei noch nicht weit entfernt. Sie waren erst ein Jahrhundert zuvor von Karl dem Großen erobert worden. Sie profitierten stark von der italienischen Kultur, Technologie und vom Handel. Die Italiener begrüßten den relativen Frieden und die Stabilität, die das Reich sicherte. Italien war in den vorangegangenen 500 Jahren immer wieder überfallen worden. Der Schutz des Reiches verteidigte das Papsttum und erlaubte es den Stadtstaaten Italiens, zu wachsen. Die kaiserlichen Heere wurden teilweise von Pächtern von Kirchenland gestellt, die dem Kaiser zu Diensten verpflichtet waren. Ein zweites wichtiges Kontingent waren die Ministerialen, eine Schicht von Unfreien, die als Ritter die beste Ausbildung und Ausrüstung erhielten, aber keine freien Männer waren. Diese Heere wurden eingesetzt, um Aufstände oder Einmischung durch örtliche Adlige und Bauern niederzuschlagen oder um sich gegen Überfälle der Wikinger aus dem Norden und der Ungarn aus dem Osten zu verteidigen. Weil Deutschland eine Ansammlung unabhängiger, miteinander konkurrierender Fürstentümer blieb, wurden die deutschen Krieger sehr geschickt. Die berühmtesten deutschen Soldaten waren die Deutschritter, ein von den Kreuzzügen inspirierter religiöser Kriegerorden. Die Deutschritter verbreiteten das Christentum im Ostseeraum durch Eroberung, wurden aber schließlich von Alexander Newski in der Schlacht auf dem zugefrorenen Peipussee aufgehalten. Eine Auseinandersetzung zwischen den Kaisern und der Kirche um die Investitur der Bischöfe schwächte die Kaiser in Deutschland wie in Italien. In Zeiten der zeitweiligen Exkommunikation des Kaisers und des offenen Krieges gegen Rom erlosch die kaiserliche Autorität. Die örtlichen deutschen Fürsten festigten ihren Besitz oder wehrten die Wikinger ohne Einmischung oder Hilfe des Kaisers ab. In Italien schlossen sich die aufstrebenden Stadtstaaten zum Lombardenbund zusammen und weigerten sich, den Kaiser anzuerkennen. Die politische Macht verlagerte sich in Deutschland wie in Italien vom Kaiser auf die örtlichen Fürsten und Städte. Die Ministerialen rebellierten, übernahmen die Kontrolle über die Städte und Burgen, die sie besetzt hielten, und erklärten sich für frei. Bei verzweifelten Versuchen, Italien zurückzugewinnen, wurden den örtlichen Fürsten in Deutschland weitere Zugeständnisse gemacht. Bis zur Mitte des dreizehnten Jahrhunderts existierte das Heilige Römische Reich nur noch dem Namen nach. Der Thron blieb 20 Jahre lang leer. Die deutschen Fürsten kümmerten sich nur um ihren eigenen Besitz. Die italienischen Stadtstaaten wollten keinen deutschen Herrscher und waren stark genug, sich selbst zu verteidigen. Die künftigen Kaiser des Mittelalters wurden von den deutschen Fürsten gewählt, herrschten aber nur dem Namen nach und kontrollierten kaum mehr als ihre eigenen Familiengüter. Deutschland blieb noch für Jahrhunderte eine Randmacht in Europa.",
+  "Die historischen Teutonen wurden erstmals von Autoren der Römischen Republik erwähnt, die sie als aus Skandinavien stammend und als Verbündete der Kimbern gegen Rom beschrieben. Die „Teutonen“ im Spiel stehen eigentlich für viele westgermanischsprachige Völker der Völkerwanderungszeit, das Ostfrankenreich, das Heilige Römische Reich, die Kreuzfahrerstaaten und drei berühmte Kreuzritterorden: die Johanniter, die Templer und die Deutschritter."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Dorfzentren haben keine +5 Reichweite mehr, behalten aber +5 Sichtweite (rückportiert auf Patch 2.0a).",
+    "Zinnen eingeführt.",
+    "Deutschritter werden schneller ausgebildet (19 → 12 Sekunden)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Mönche heilen nun automatisch aus doppelter Reichweite. Zuvor heilten sie automatisch aus normaler Reichweite (ihre Reichweite war jedoch, wenn sie zum Heilen beauftragt wurden, korrekt verdoppelt).",
+    "Dorfzentren können 25 Einheiten aufnehmen, anstatt +2 Angriff und +5 Sichtweite zu haben.",
+    "Panzerung eingeführt.",
+    "Deutschritter (Nicht-Elite) haben mehr Trefferpunkte (70 → 80)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Holzkosten von Panzerung gesenkt (500 Holz → 400 Holz).",
+    "Mit Patch 4.8 bewegen sich Deutschritter schneller (0,65 → 0,7)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Erhalten Kräutermedizin, die ihnen kostenlos zur Verfügung steht.",
+    "Mit Update 35584:",
+    "Neuer Zivilisationsbonus: Einheiten der Kaserne erhalten in der Ritterzeit +1 Nahkampfrüstung.",
+    "Rabatt auf Felder erhöht (33 % → 40 % billiger).",
+    "Mit Update 36906:",
+    "Der Nahkampfrüstungsbonus für Einheiten der Kaserne wirkt nun auch auf Einheiten des Stalls und steigt in der Imperialzeit auf +2 (von +1).",
+    "Deutschritter bewegen sich schneller (0,7 → 0,8)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 56005:",
+    "Deutschritter (Nicht-Elite) haben mehr Angriff (12 → 14) und Nahkampfrüstung (5 → 7).",
+    "Kosten der Verbesserung zum Elite-Deutschritter gesenkt (1.200 Nahrung, 600 Gold → 950 Nahrung, 500 Gold)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 66692 wurde der Baukran aus dem teutonischen Technologiebaum entfernt.",
+    "Mit Update 81058 wurden die Goldkosten der Deutschritter gesenkt (40 Gold → 30 Gold)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 haben (Elite-)Deutschritter 90 (110) Trefferpunkte, und ihre grundlegende Bekehrungsresistenz wird von 0 → 3 erhöht."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872:",
+    "Der Zivilisationsbonus +1/+2 Nahkampfrüstung für Einheiten des Stalls und der Kaserne in der Ritter-/Imperialzeit wurde geändert zu +1/+2 Nahkampfrüstung für Infanterie- und berittene Einheiten in der Ritter-/Imperialzeit.",
+    "Nahkampfrüstung des Elite-Deutschritters von 10 auf 8 gesenkt (mit dem Zivilisationsbonus unverändert).",
+    "Die Teutonen erhalten Zugang zu (Schweren) Berittenen Armbrustsch. und verlieren den Zugang zu Berittenen Bogenschützen."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Teutonen basiert auf dem Reichsadler Heinrichs VII. und Ludwigs IV. aus dem 12. Jahrhundert.",
+  "Das Bild der Benutzeroberfläche in der Definitive Edition zeigt einen Globus cruciger, den Reichsapfel des Heiligen Römischen Reiches, Teil der Reichsinsignien. Vor der Definitive Edition war das Bild eine moderne, stilisierte Darstellung eines Baumes, wie sie üblicherweise für Yggdrasil verwendet wird.",
+  "Das Wort „Teutone“ bezeichnete ursprünglich einen antiken nordeuropäischen Stamm, den römische Autoren im zweiten Jahrhundert v. Chr. beschrieben, wurde später aber von mittelalterlichen lateinischen Schreibern als Übersetzung für „Deutsch“ wiederverwendet und auf das Königreich Deutschland (Regnum Teutonicorum) des Heiligen Römischen Reiches und später auf den Deutschen Orden angewandt.",
+  "Ihre einzigartige Einheit, der Deutschritter, war eine Gruppe von Soldaten des Deutschen Ordens, die an den Nordischen Kreuzzügen gegen viele heidnische Völker rund um die Ostsee teilnahmen, besonders gegen die Litauer. Später kämpften sie auch gegen andere christliche Völker, vor allem gegen Polen.",
+  "Mit Ausnahme der indianischen Zivilisationen sind die Teutonen die einzige Zivilisation in Age of Empires II ohne Zugang zur Leichten Kavallerie.",
+  "Seit The Age of Kings erhalten die Teutonen alle drei der seltensten Verbesserungen (den Belagerungsonager, den Paladin und den Kanonenturm).",
+  "In der Definitive Edition haben die Teutonen mit 6 die meisten Zivilisationsboni.",
+  "Die Teutonen und die Goten sind die ersten Zivilisationen mit denselben Dialogzeilen.",
+  "Die Byzantiner und die Teutonen sind die einzigen „defensiven“ Zivilisationen in The Age Of Kings.",
+  "Der Spielstil der Teutonen dreht sich um langsame, aber gepanzerte Einheiten mit hoher Bekehrungsresistenz, was stark an die Makedonier aus Age of Empires: The Rise of Rome erinnert, die ähnlich spielen.",
+  "Die Teutonen, die Franken und die Litauer sind die einzigen Zivilisationen, die Zugang zu Paladinen, aber nicht zu Husaren haben, was zeigt, dass sie sich auf schwere Kavallerie konzentrieren. Im Fall der Litauer haben sie mit der Verbesserung zum Flügelhusaren eine einzigartige Entsprechung.",
+  "Die folgenden im Szenario-Editor verfügbaren Helden sind den Teutonen nachempfunden: Kaiser im Fass, Friedrich Barbarossa, Heinrich der Löwe, Kaiser Sigismund und Ulrich von Jungingen. Außerdem ist die Szenario-Editor-Einheit Kreuzritter eine Einheit, die in vielen offiziellen Szenarien und Kampagnen oft mit den Teutonen in Verbindung gebracht wird.",
+  "Die Teutonen sind in den Kampagnen von Dawn of the Dukes überwiegend Gegenspieler.",
+  "Vor den mit den Updates 35584 und 36906 eingeführten Verbesserungen gehörten die Teutonen wegen ihrer sehr begrenzten militärischen Optionen zu den am seltensten gespielten Zivilisationen, vor allem auf offenen Karten wie Arabia. Ihrer Kavallerie fehlt durch das Fehlen von Pferdehaltung die Beweglichkeit, und auch der Deutschritter ist langsam. Die zusätzliche Nahkampfrüstung für Einheiten von Kaserne und Stall verlieh ihnen eine starke Identität als langsame Zivilisation mit Fokus auf den Nahkampf, wodurch es mehr Gründe gab, sie auf offenen Karten zu wählen, während sie zugleich auf geschlossenen Karten wie Arena und Black Forest zu den stärksten gehören."
+ ]
+}

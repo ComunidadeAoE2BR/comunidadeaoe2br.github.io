@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Camel Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Camel_Rider",
+ "visao": [
+  "O Cameleiro Pesado (chamado de Camelo Pesado antes da Definitive Edition) é uma unidade de cavalaria em Age of Empires II que pode ser melhorada a partir do Cameleiro no Estábulo assim que se alcança a Idade Imperial. Destaca-se no combate contra outras unidades de cavalaria, mas é bastante ineficaz contra o resto. Toda civilização com acesso aos Cameleiros, exceto os Cumanos, pode melhorá-los para Cameleiros Pesados, mas a melhoria para Cameleiro Imperial é exclusiva dos Hindustânis.",
+  "Os Cameleiros Pesados Gurjares são considerados unidades de reconhecimento, tendo por isso uma habilidade especial de Exploração Automática, que pode ser ativada e desativada, e também não podendo atacar caça arisca, como o Cervo, restrição que, antes de uma atualização, valia apenas para o Batedor a Camelo inicial. Nada disso se aplica aos Cameleiros Pesados de outras civilizações.",
+  "Os Cameleiros Pesados são uma ótima resposta à cavalaria inimiga. Têm desempenho melhor em combate que o Alabardeiro, pois causam quantidades de dano parecidas, mas são muito mais resistentes. Além disso, ao contrário dos Alabardeiros, podem forçar combates contra a cavalaria inimiga. Também se saem bem contra arqueiros montados inimigos por causa do dano bônus, algo que a linha do Alabardeiro não consegue fazer. As unidades de camelo são o segundo tipo de unidade terrestre mais rápido do jogo, superadas apenas pela cavalaria leve. No entanto, a linha do Lanceiro tem um bônus de ataque adicional contra elefantes (cerca de +100%), além de uma penalidade menor contra camelos (-20% para a linha do Lanceiro, enquanto a linha do Cameleiro tem -50%). Assim, a linha do Lanceiro é melhor contra unidades de cavalaria que não sejam de cavalos. Contra arqueiros montados, a linha do Lanceiro é vulnerável a táticas de atacar e recuar (exceto pelos Arqueiros a Elefante de Elite), e por isso os Cameleiros devem ser usados contra eles. Contudo, na maior parte do tempo, a decisão de qual unidade usar é tomada pela árvore tecnológica da civilização, já que a maioria das civilizações com Cameleiro ou não tem Alabardeiros (os Gurjares e os Turcos nem sequer têm o Piqueiro) ou tem Alabardeiros sem tecnologias importantes.",
+  "Como têm armadura e ataque base muito baixos, não são eficazes contra nada além de unidades montadas, então é prudente não enviá-los contra arqueiros a pé ou infantaria. Os Cameleiros também são ineficazes contra edifícios e sofrem dano extra de estruturas defensivas (especialmente antes de The African Kingdoms). Têm ainda um custo razoavelmente caro, de 55 de comida e 60 de ouro, sobretudo em comparação com o barato Alabardeiro.",
+  "Em comparação com o antecessor, o Cameleiro Pesado tem +20 pontos de vida, +1 de ataque e +9 de dano bônus anticavalaria. Este último, em particular, torna essa melhoria fundamental contra a cavalaria inimiga, e o custo baixo faz com que valha a pena pesquisá-la antes de outras tecnologias.",
+  "Uma comparação direta não é útil, pois as unidades são diferentes demais. Por isso, esta seção ajuda a saber qual unidade é melhor contra os diferentes tipos de unidade."
+ ],
+ "historia": [
+  "O camelo pesado era um guerreiro e cameleiro especialmente experiente, que usava alguma armadura. Era empregado por civilizações desérticas do Oriente Médio que lutavam contra arqueiros do Império Bizantino e contra arqueiros a cavalo que faziam incursões vindas das estepes da Ásia."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "A unidade se chama Camelo Pesado.",
+    "Os Camelos Pesados levam 29 segundos para serem treinados.",
+    "Os Camelos Pesados têm velocidade de movimento de 1,4.",
+    "Os Camelos Pesados pertencem à classe de armadura de cavalaria e, por isso, sofrem dano bônus de ataques anticavalaria.",
+    "Os Camelos Pesados têm 4 de linha de visão.",
+    "A melhoria a partir do Camelo leva 125 segundos.",
+    "Chineses: os Chineses têm acesso à linha do Cameleiro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Camelos Pesados são treinados em 22 segundos.",
+    "Os Camelos Pesados têm velocidade de movimento de 1,45.",
+    "Os Camelos Pesados são removidos da classe de armadura de cavalaria e colocados na classe de armadura de navios (daí em diante chamada de classe de armadura de navios e camelos). Assim, passam a sofrer novos ataques antinavio (dano bônus de navios e estruturas defensivas) e anticamelo, sendo este último quase metade dos ataques anticavalaria. Os Camelos Pesados também ganham bônus de ataque de +9 contra essa classe.",
+    "Sarracenos: Zelotes é introduzida na Idade Imperial. Dá +30 pontos de vida aos Camelos Pesados."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "A melhoria a partir do Camelo leva 105 segundos.",
+    "O custo da melhoria para Camelo Imperial é de 1.200 de comida e 600 de ouro."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "A classe de armadura de navios é dividida em classe de armadura de navios e classe de armadura de unidades de camelo, para que navios e estruturas defensivas sejam bons seletivamente apenas contra navios, e não contra camelos. Em consequência, esses bônus de ataque contra camelos foram reduzidos para 0 e +1, respectivamente."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Com a atualização 5.8, a classe de armadura do Navio de Pesca é separada da classe de armadura de navios. Os Camelos Pesados têm contra a nova classe de armadura o mesmo bônus que tinham contra a classe de armadura de navios."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "A unidade é renomeada para Cameleiro Pesado."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 61321, a linha de visão aumenta para 5.",
+    "Com a atualização 61321, o custo da pesquisa do Cameleiro Imperial foi reduzido para 1.000 de comida e 500 de ouro.",
+    "Gurjares: apenas o Cameleiro Pesado melhorado a partir do Batedor a Camelo inicial tem a habilidade de Exploração Automática."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjares: com a atualização 111772, todos os Cameleiros Pesados têm a habilidade de Exploração Automática."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chineses: com a atualização 141935, os Chineses perdem o acesso à linha do Cameleiro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, a classe de armadura do Navio de Pesca se torna redundante e os Cameleiros Pesados não têm mais nenhum bônus contra ela."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Cameleiro é uma das poucas unidades cuja disponibilidade entre as civilizações corresponde muito bem à história do mundo real. Camelos foram usados por diferentes exércitos entre o Mar Mediterrâneo e a Índia, da Antiguidade aos dias atuais. Embora não se saiba se os Mongóis e os Chineses usaram camelos em combate, eles certamente os usaram para transportar munição e como alimento, respectivamente. Os Cumanos não têm acesso aos Cameleiros Pesados no jogo, possivelmente por razões de equilíbrio.",
+  "As civilizações do Extremo Oriente, Mongóis, Chineses, Cumanos e Tártaros (estes dois últimos originários da Ásia Oriental), teriam domesticado com a mesma probabilidade a menos conhecida das duas espécies de camelo, o camelo-bactriano, de duas corcovas, nativo das estepes da Ásia Central, e o conhecido dromedário árabe, de uma corcova; ambos teriam sido introduzidos por comerciantes da Rota da Seda.",
+  "Enquanto os Chineses perderam a linha do Cameleiro, outra civilização do Extremo Oriente, os Quitais, tem acesso a ela. Embora o Império Liao não fosse adequado à criação de camelos, os Kara Khitai que migraram para a Ásia Central podem ter utilizado camelos, ainda que não principalmente para uso militar. Os Tanguts (outra civilização da esfera sínica que foi incorporada aos Quitais), porém, utilizaram camelos historicamente na guerra, inclusive com catapultas montadas em camelos.",
+  "A linha do Cameleiro é uma de três unidades militares que não emitem o som militar habitual ao serem criadas; as outras são os Trabucos e os Camelos Flamejantes.",
+  "O Cameleiro Pesado emite os mesmos efeitos sonoros do Cameleiro de Age of Empires.",
+  "Mesmo tendo \"pesado\" no nome, os Cameleiros Pesados não têm armadura.",
+  "O modelo beta do Cameleiro Pesado foi modificado e reaproveitado para o Cameleiro Imperial no mod Forgotten Empires, até a atualização 3.5.",
+  "Esse sprite beta mostra o camelo usando uma caparazona. Embora não seja o caso nos sprites finais, o ícone da melhoria para Cameleiro Pesado ainda mostra um camelo com caparazona, e o ícone da melhoria para Cameleiro Imperial mostra o camelo com caparazona e armadura.",
+  "As unidades da linha do Cameleiro são as únicas unidades comuns de cavalaria sem nenhuma armadura perfurante base.",
+  "Apesar de não terem Alto-Forno, os Cameleiros Pesados Gurjares podem ser os mais fortes do jogo, pois causam 40% a mais de dano bônus (o que significa que têm desempenho tão bom quanto o dos Cameleiros Pesados Malineses com Farimba, matando Paladinos em 7 golpes), custam a mesma quantidade de comida que os Cameleiros Pesados Bizantinos depois de pesquisar a tecnologia única da Idade dos Castelos, Xátrias, além de terem acesso à Linhagem, armadura corpo a corpo extra com a tecnologia única da Idade Imperial, Guardas de Fronteira, e ainda serem treinados 25% mais rápido graças ao bônus de equipe. No entanto, é preciso investir uma grande quantidade de recursos para melhorar os Cameleiros.",
+  "Nenhuma das civilizações introduzidas em The Conquerors e The Forgotten (estas últimas desde Dynasties of India) tem acesso aos Cameleiros (Pesados). A ausência de Cameleiros nas expansões seguintes não chama atenção, já que eles dependem da região, em vez de serem genéricos.",
+  "Todas as civilizações com acesso aos Cameleiros Pesados também têm acesso à Pecuária."
+ ]
+}

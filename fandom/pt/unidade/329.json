@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Rider (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Rider_(Age_of_Empires_II)",
+ "visao": [
+  "O Cameleiro (chamado de Camelo antes da Definitive Edition) é uma unidade de cavalaria em Age of Empires II que pode ser treinada no Estábulo assim que se alcança a Idade dos Castelos. É eficaz contra cavalaria. Toda civilização com acesso aos Cameleiros (exceto os Cumanos) pode melhorá-los para Cameleiros Pesados.",
+  "Para os Gurjares, o Batedor a Camelo é melhorado para Cameleiro de graça ao alcançar a Idade dos Castelos, mas ele continua sendo considerado uma unidade de reconhecimento, tendo por isso uma habilidade especial de Exploração Automática, que pode ser ativada e desativada, e também não podendo atacar caça arisca, como o Cervo, restrição que, antes de uma atualização, valia apenas para o Batedor a Camelo inicial. Nada disso se aplica aos Cameleiros de outras civilizações.",
+  "O Cameleiro tem ataque de 15 contra cavalaria (antes da armadura), o que é notavelmente alto para uma unidade da Idade dos Castelos. As unidades de camelo são o terceiro tipo de unidade terrestre mais rápido de Age of Empires II, superadas apenas pela cavalaria leve e pelos Cavaleiros com Shrivamsha. A cavalaria escapa dos Piqueiros com mais facilidade do que dos Cameleiros por causa da velocidade, o que significa que, enquanto os Piqueiros muitas vezes só afugentam a cavalaria, os Cameleiros podem persegui-la e acabar com ela. Usar Cameleiros contra civilizações que giram em torno de unidades montadas, como Berberes, Francos, Mongóis, Persas e Sarracenos, costuma dar ótimos resultados. Melhorar para Cameleiro Pesado na Idade Imperial ajuda a manter o ritmo.",
+  "Os Cameleiros são mais bem usados apenas contra cavalaria corpo a corpo ou para emboscar grupos de arqueiros montados. Embora Piqueiros e Escaramuçadores de Elite possam causar muito dano a arqueiros montados, só os Cameleiros conseguem forçar um combate com eles. Por causa da armadura fraca e do ataque base dos Cameleiros, eles ficam em desvantagem contra infantaria e arqueiros a pé. Eles também perdem o bônus contra o resistente Catafractário, que tem uma defesa especial contra bônus de ataque anticavalaria.",
+  "Vale notar que, embora os Piqueiros derrotem a cavalaria corpo a corpo com bom custo-benefício, os Cameleiros conseguem duelar com sucesso contra a maioria da cavalaria corpo a corpo, vencendo uma batalha em números iguais. Os Cameleiros tendem a se sair melhor que os Piqueiros contra cavalaria, acertando mais ataques graças à velocidade de ataque e aos pontos de vida superiores. No entanto, se o ouro estiver escasso, é melhor usar Piqueiros."
+ ],
+ "historia": [
+  "O camelo era uma montaria útil para guerreiros nas regiões desérticas do mundo, porque se movia rápido sobre a areia e aguentava longos períodos sem água. Além disso, os cavalos se assustavam com a presença dos camelos. Os Sarracenos fizeram bom uso dos camelos durante as Cruzadas: cameleiros surgiam do deserto para atacar postos avançados e caravanas dos cruzados e depois escapavam de volta para terrenos que os cavalos não conseguiam atravessar."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "A unidade se chama Camelo.",
+    "Os Camelos têm ataque base de 5.",
+    "Os Camelos têm bônus de ataque contra cavalaria de +10.",
+    "Os Camelos levam 29 segundos para serem treinados.",
+    "Os Camelos têm velocidade de movimento de 1,4.",
+    "Os Camelos têm 4 de linha de visão.",
+    "Os Camelos pertencem à cavalaria e, por isso, sofrem dano bônus de ataques anticavalaria.",
+    "A melhoria para Cameleiro Pesado leva 125 segundos.",
+    "Chineses: os Chineses têm acesso à linha do Cameleiro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Camelos são treinados em 22 segundos.",
+    "Os Camelos têm velocidade de movimento de 1,45.",
+    "Os Camelos são removidos da classe de armadura de cavalaria e colocados na classe de armadura de navios (daí em diante chamada de classe de armadura de navios e camelos). Assim, passam a sofrer novos ataques antinavio (dano bônus de navios e estruturas defensivas) e anticamelo, sendo este último quase metade dos ataques anticavalaria. Os Camelos também ganham bônus de ataque de +5 contra essa classe."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Camelos têm ataque base de 6.",
+    "Os Camelos têm bônus de ataque contra cavalaria de +9.",
+    "A melhoria para Camelo Pesado leva 105 segundos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "A armadura de navios é dividida em classe de armadura de navios e armadura de unidades de camelo, para que navios e estruturas defensivas sejam bons seletivamente apenas contra navios, e não contra camelos. Em consequência, esses bônus de ataque contra camelos foram reduzidos para 0 e +1, respectivamente."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Com a atualização 5.8, a classe de armadura do Navio de Pesca é separada da classe de armadura de navios. Os Camelos têm contra a nova classe de armadura o mesmo bônus que tinham contra a classe de armadura de navios."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "A unidade é renomeada para Cameleiro."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 61321, a linha de visão aumenta para 5.",
+    "Gurjares: apenas o Cameleiro melhorado a partir do Batedor a Camelo inicial tem a habilidade de Exploração Automática."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjares: com a atualização 111772, todos os Cameleiros têm a habilidade de Exploração Automática."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chineses: com a atualização 141935, os Chineses perdem o acesso à linha do Cameleiro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, a classe de armadura do Navio de Pesca se torna redundante e os Cameleiros não têm mais nenhum bônus contra ela."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Cameleiro é uma das poucas unidades cuja disponibilidade depende estritamente da geografia. Camelos foram usados por diferentes exércitos entre o Mar Mediterrâneo e a Índia, da Antiguidade aos dias atuais. Embora não se saiba se os Mongóis e os Chineses usaram camelos em combate, eles certamente os usaram para transporte, comércio e alimento.",
+  "Enquanto os Chineses perderam a linha do Cameleiro, outra civilização do Extremo Oriente, os Quitais, tem acesso a ela. Embora as terras do Império Liao não fossem adequadas à criação de camelos, os Kara-Khitai que migraram para a Ásia Central podem ter utilizado camelos, ainda que não principalmente para a guerra. Os Tanguts (outra civilização da esfera sínica que foi incorporada aos Quitais), porém, utilizaram camelos historicamente na guerra, inclusive com catapultas montadas em camelos.",
+  "De Rise of the Rajas até o lançamento de Dynasties of India, o Cameleiro estava disponível para todas as civilizações com os estilos de arquitetura do Oriente Médio, da África e da Ásia Central. O estilo de arquitetura do Extremo Oriente era o único a incluir tanto civilizações com Cameleiro (Mongóis, Chineses) quanto sem Cameleiro (Coreanos, Japoneses, Vietnamitas).",
+  "Em Age of Empires II: Definitive Edition, os Bizantinos foram mudados para o estilo de arquitetura do Mediterrâneo, o que os torna a única civilização com Cameleiro nesse estilo (ou em qualquer estilo de arquitetura europeu, aliás).",
+  "Em Dynasties of India, o Cameleiro também está parcialmente disponível para o estilo de arquitetura do Sul da Ásia: os Hindustânis e os Gurjares têm acesso, enquanto os Bengalis e os Dravidianos não têm.",
+  "Nenhuma das civilizações introduzidas em The Conquerors e The Forgotten (estas últimas desde Dynasties of India) tem acesso aos Cameleiros (Pesados). A ausência de Cameleiros nas expansões seguintes não chama atenção, já que eles dependem da região.",
+  "Os Mongóis e os Chineses importavam camelos-bactrianos domesticados, nativos das estepes da Ásia Central, já que o dromedário, de uma corcova e mais comum, é originário da Arábia. Ambos seriam montados por comerciantes da Rota da Seda.",
+  "Apesar de o camelo-bactriano ser nativo da região do Cáucaso Norte e ser usado por Georgianos e Armênios para fins domésticos e militares, nenhuma das duas civilizações tem acesso ao Cameleiro.",
+  "No jogo, os Mamelucos Sarracenos são retratados montando camelos-bactrianos, embora isso seja historicamente impreciso, pois a maioria dos Mamelucos montava cavalos, e a minoria que montava camelos usava dromedários. Essa representação imprecisa possivelmente resultou da necessidade dos desenvolvedores de distinguir os Mamelucos árabes dos Cameleiros genéricos.",
+  "Os Cameleiros são uma de três unidades militares terrestres que não emitem o som militar habitual ao serem criadas; as outras são os Trabucos e os Camelos Flamejantes.",
+  "O Cameleiro emite os mesmos efeitos sonoros do Cameleiro de Age of Empires.",
+  "As unidades da linha do Cameleiro são as únicas unidades comuns de cavalaria sem nenhuma armadura perfurante base.",
+  "Os Cumanos são a única civilização que tem acesso ao Cameleiro, mas não ao Cameleiro Pesado.",
+  "Os Cumanos são a única civilização que tem Cameleiros mas tecnicamente não tem Pecuária. No entanto, o bônus de civilização dos Cumanos compensa exatamente a falta de Pecuária na Idade dos Castelos e mais do que compensa na Idade Imperial. Assim, na prática, todas as civilizações com Cameleiro têm acesso à Pecuária.",
+  "O efeito sonoro de quando os Camelos morrem é o mesmo usado quando os Imps morrem em Doom."
+ ]
+}

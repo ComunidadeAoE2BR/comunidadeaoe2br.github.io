@@ -9,7 +9,7 @@ Sai 0 só se todos passarem. Regras, por arquivo:
 - zh/zh-tw: sem espaço entre caracteres chineses; zh-tw não pode ser cópia do zh.
 Grava fandom/disponivel.json: aprovado entra, reprovado sai (a página só mostra o que está lá).
 """
-import os, sys, io, json, re, glob, unicodedata, time
+import functools, os, sys, io, json, re, glob, unicodedata, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nomes
 
@@ -66,6 +66,13 @@ TITULOS = re.compile(r"Knights of the Mediterranean|The Last Chieftains|The Last
                      r"Age of Mythology|Age of Empires(?: I{1,3}| IV| Online)?(?=\W)")   # estilo visual; unidades do AoE1   # House = dinastia, não a construção
 
 
+@functools.lru_cache(None)
+def _civs_en():
+    import json as _j
+    D = _j.load(io.open(nomes.DATA, encoding="utf-8"))
+    return frozenset(D["civs"])
+
+
 def _item(en, tr, idioma, onde, tab_en, tab):
     p = []
     zh = idioma.startswith("zh")
@@ -83,11 +90,14 @@ def _item(en, tr, idioma, onde, tab_en, tab):
     # "Castle/Imperial Age": eras abreviadas com barra (não é o prédio); cada idioma escreve de um jeito, não exijo
     en = re.sub(r"\b(?:Dark|Feudal|Castle|Imperial)(?:(?:/|,\s*|\s+(?:and|or|to)\s+)(?:the\s+)?(?:Dark|Feudal|Castle|Imperial))+ Ages?\b",
                 " ", en)                                    # "Castle and Imperial Ages", "Feudal, Castle or Imperial Age"
+    en = re.sub(r"\((?:Dark|Feudal|Castle|Imperial)(?: Age)?\)", " ", en)   # "(Castle)" entre parênteses = era
     # "5% (Feudal)/10% Castle/15% Imperial Age": era encostada numa barra
     if re.search(r"\bAges?\b", en):
         en = re.sub(r"\(?\b(?:Dark|Feudal|Castle|Imperial)\b\)?(?=\s*/)|(?<=/)\s*(?:[\d.]+%\s*)?\(?\b(?:Dark|Feudal|Castle|Imperial)\b\)?",
                     " ", en)
+    livre = onde.startswith(("historia", "trivia"))   # texto histórico: "Chinese" adjetivo não exige o nome da civ
     for n in nomes.achados(TITULOS.sub(" ", en), tab_en):
+        if livre and n in _civs_en(): continue
         of = nomes.por_extenso(n, tab)
         if of: esperados.add(of)
     for of in sorted(esperados, key=len, reverse=True):

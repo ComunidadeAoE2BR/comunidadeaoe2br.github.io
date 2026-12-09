@@ -1,0 +1,124 @@
+{
+ "tipo": "unidade",
+ "titulo": "Light Cavalry (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Light_Cavalry_(Age_of_Empires_II)",
+ "visao": [
+  "A Cavalaria Ligeira é uma unidade de cavalaria ligeira de Age of Empires II que pode ser melhorada a partir do Batedor a Cavalo no Estábulo assim que se alcança a Idade dos Castelos.",
+  "É uma unidade rápida, com resistência à conversão, que se destaca em derrubar Monges e armas de cerco e é boa contra arqueiros. No entanto, sua capacidade de combate contra outras unidades corpo a corpo, como cavalaria pesada, camelos ou infantaria, é muito limitada.",
+  "A Cavalaria Ligeira custa apenas comida para ser criada, o que a torna uma alternativa viável quando o jogador está com poucos outros recursos. Toda a linha do Batedor a Cavalo tem o mesmo campo de visão. Todas as unidades recebem +2 de bônus no campo de visão a cada avanço de era, chegando a 10 de campo de visão na Idade Imperial. Toda a Cavalaria Ligeira tem uma habilidade especial de Exploração Automática, que pode ser ativada e desativada. A Cavalaria Ligeira também não consegue atacar caças tímidas, como o Cervo, restrição que, antes de uma atualização[Quando?], valia apenas para o Batedor a Cavalo inicial.",
+  "A Cavalaria Ligeira tem campo de visão e velocidade de movimento excepcionalmente altos e boa durabilidade contra perfuração, mas habilidades de combate fracas. Contra grupos de armas de cerco, Escaramuçadores de Elite ou Monges, ela tem a velocidade e o ataque necessários para alcançar e matar os grupos, embora o combate com unidades corpo a corpo deva ser evitado.",
+  "Como melhoria, a Cavalaria Ligeira tem +15 pontos de vida, +2 de ataque e +4 de ataque contra Monges, o que, pelo custo baixo, a torna muito valiosa.",
+  "Na Idade dos Castelos, a Cavalaria Ligeira em geral é superada pelo Cavaleiro, graças aos atributos muito melhores deste. À medida que o ouro se torna mais valioso, porém, a Cavalaria Ligeira passa a ser útil como unidade de ataque-surpresa por causa do custo baixo."
+ ],
+ "historia": [
+  "À medida que os exércitos da Idade Média cresciam e faziam campanhas mais distantes, a importância do reconhecimento aumentava. Muitas civilizações desenvolveram a cavalaria ligeira, um aperfeiçoamento da cavalaria de reconhecimento, para esse papel. A cavalaria ligeira era mais bem treinada e mais bem equipada para o combate. Em batalha, podia ser usada para atormentar ou atacar em carga a infantaria inimiga ou apoiar seus próprios cavaleiros em uma carga. A cavalaria ligeira usava apenas armadura parcial e um escudo e combatia mais comumente com uma lança. As civilizações que não podiam bancar armaduras extensas para os guerreiros, como os grupos bárbaros do Oriente, punham grandes contingentes de cavalaria ligeira em campo."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "A Cavalaria Ligeira é afetada duas vezes por Pecuária (1,1 ∗ 1,1 = multiplicador de velocidade de movimento de 1,21), diretamente como unidade e indiretamente como parte da classe de unidade de Cavalaria. O Batedor a Cavalo faz parte da classe de unidade de Batedor e, portanto, é afetado apenas uma vez por Pecuária (diretamente como unidade).",
+    "A Cavalaria Ligeira tem nível de resistência à conversão 3 (o que reduz a chance de conversão dos 25% padrão para 8%)."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "A Cavalaria Ligeira tem nível de resistência à conversão 8 (o que reduz a chance de conversão dos 25% padrão para 3%).",
+    "A Cavalaria Ligeira recebe bônus de ataque de +10 contra Monges.",
+    "Pecuária afeta a Cavalaria Ligeira apenas uma vez (multiplicador de velocidade de movimento de 1,1).",
+    "Melhoria para Hussardo introduzida.",
+    "Linhagem introduzida.",
+    "Heresia introduzida.",
+    "Francos: A Cavalaria Ligeira é genérica."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Francos: Ordens de Cavalaria introduzida.",
+    "Magiares: A Cavalaria Ligeira é 10% mais barata.",
+    "Indianos: A Cavalaria Ligeira é genérica."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Berberes: Inicialmente, a Cavalaria Ligeira era 20% mais barata a partir da Idade dos Castelos. Com o patch 4.8, o bônus foi escalonado para 15%/20% na Idade dos Castelos/Idade Imperial.",
+    "Francos: A Cavalaria Ligeira se beneficia do bônus de civilização e tem +20% de PV."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmaneses: Inicialmente, a Cavalaria de Manipur dava à Cavalaria Ligeira +6 de ataque contra Todas as Construções. Com o patch 5.3, o bônus passou a ser dividido igualmente entre as duas classes de construção (construção e Construções Padrão).",
+    "Magiares: Com o patch 5.5, a Cavalaria Ligeira é 15% mais barata."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Búlgaros: Com a atualização 42848, as melhorias da Ferraria que beneficiam a Cavalaria Ligeira custam -50% de comida.",
+    "Búlgaros (bônus de equipe): Inicialmente, as Ferrarias trabalhavam 50% mais rápido. Com a atualização 42848, as Ferrarias trabalham 80% mais rápido.",
+    "Birmaneses: Com a atualização 37650, a Cavalaria de Manipur dá à Cavalaria Ligeira +6 de ataque contra Construções Padrão e nenhum dano contra Todas as Construções.",
+    "Cumanos: Inicialmente, a Cavalaria Ligeira se movia 10% mais rápido. Com a atualização 34055, o bônus foi escalonado para 10%/15% na Idade dos Castelos/Idade Imperial e os Cumanos perderam o acesso a Pecuária.",
+    "Indianos: Com a atualização 42848, a Cavalaria Ligeira tem +1/+2 de armadura de perfuração na Idade dos Castelos/Idade Imperial. Os Indianos perdem o acesso a Barda de Placas.",
+    "Lituanos: Inicialmente, a Cavalaria Ligeira ganhava +1 de ataque para cada Relíquia guarnecida, até +5. Com a atualização 34055, esse bônus deixou de afetar a Cavalaria Ligeira. A melhoria para Hussardo está disponível.",
+    "Portugueses: Com a atualização 42848, as tecnologias são pesquisadas 30% mais rápido.",
+    "Tártaros: Inicialmente, pesquisar Armadura de Seda dava à Cavalaria Ligeira +0 de armadura corpo a corpo / +1 de perfuração. Com a atualização 42848, pesquisar Armadura de Seda dá à Cavalaria Ligeira +1 de armadura corpo a corpo / +1 de perfuração.",
+    "Turcos: Com a atualização 42848, a Cavalaria Ligeira tem +1 de armadura de perfuração."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilianos: A Cavalaria Ligeira resiste a 50% de dano bônus."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "A melhoria para Hussardo Alado é introduzida.",
+    "Lituanos: A melhoria para Hussardo é trocada pela mais poderosa melhoria para Hussardo Alado.",
+    "Com a atualização 56005, a Cavalaria Ligeira tem a resistência à conversão padrão (nível 0), mas leva no mínimo +4 segundos para ser convertida.",
+    "Birmaneses: Com a atualização 56005, a Cavalaria de Manipur dá à Cavalaria Ligeira +5 de ataque contra Arqueiros, enquanto ela perde o bônus de ataque contra Construções Padrão."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjares: Inicialmente, as unidades montadas tinham +50% de dano bônus, de modo que sua Cavalaria Ligeira tinha +5 de ataque adicional contra Monges. Com a atualização 66692, o bônus foi reduzido para +40%, e sua Cavalaria Ligeira passou a ter +4 de ataque adicional contra Monges. Com a atualização 73855, o bônus foi reduzido para +30% na Idade dos Castelos, de modo que o bônus adicional caiu para +3 nessa era.",
+    "Sicilianos: Com a atualização 66692, a Cavalaria Ligeira resiste a 33% de dano bônus.",
+    "Bengalis: Com a atualização 81058, a Cavalaria Ligeira ganha +2 de ataque contra Escaramuçadores."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persas: Com a atualização 95810, a Cavalaria Ligeira recebe 5 de ouro por cada unidade militar morta. Com a atualização 99311, esse bônus foi removido.",
+    "Com a atualização 99311:",
+    "O modificador do tempo de conversão da Cavalaria Ligeira passou para +3 mín./+1 máx., em linha com as outras mudanças ligadas ao tempo de conversão, garantindo que ela mantenha a faixa de 8 a 10 segundos de tempo de conversão.",
+    "A Cavalaria Ligeira ganha nível de resistência à conversão 2 (o que reduz a chance de conversão dos 38% padrão para 19%)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Poloneses: Com a atualização 125283, a melhoria para Hussardo Alado custa -50% de comida."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilianos: Com a atualização 153015, a Cavalaria Ligeira resiste a 40% de dano bônus."
+   ]
+  }
+ ],
+ "trivia": [
+  "Com 14 de ataque, a Cavalaria Ligeira dos Malineses com Farimba empata com o Hussardo Magiar de Elite com Exército Corvínio no segundo maior ataque entre todas as unidades trash, atrás apenas do Espadachim de Duas Mãos dos Malaios com Recrutamento Forçado (com 16 de ataque).",
+  "O ícone o mostra segurando a espada com a mão esquerda, enquanto no jogo ele a segura com a direita.",
+  "A Cavalaria Ligeira é a primeira de apenas quatro unidades a ser melhorada para duas unidades diferentes, por meio do Hussardo ou do Hussardo Alado. As únicas outras unidades que podem ser melhoradas para duas unidades diferentes são o Espadachim, o Fidalgo e o Navio de Fogo.",
+  "A Cavalaria Ligeira é a única unidade que se move mais devagar que a antecessora (1,5 contra 1,55 do Batedor a Cavalo).",
+  "No início do desenvolvimento, o Batedor a Cavalo não tinha uma melhoria, e sim uma unidade independente chamada Cavalaria de Lança, que também podia ser treinada no Estábulo. A unidade deveria lembrar os Cavaleiros Normandos como eram retratados na Tapeçaria de Bayeux. Seu modelo acabou sendo dado à Cavalaria Ligeira na versão alfa, enquanto a Cavalaria de Lança foi cortada, embora continue nos arquivos do jogo, ainda que com o sprite do Cameleiro. O jogador começa com várias unidades de Cavalaria de Lança no cenário da E3 de 1998."
+ ]
+}

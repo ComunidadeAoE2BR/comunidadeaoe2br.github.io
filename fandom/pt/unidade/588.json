@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Siege Onager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Siege_Onager_(Age_of_Empires_II)",
+ "visao": [
+  "O Onagro de Cerco é uma arma de cerco de ataque à distância de Age of Empires II que pode ser melhorada a partir do Onagro na Oficina de Cerco na Idade Imperial. É usado principalmente contra grandes grupos de inimigos. Seu alto ataque e dano em área o tornam uma unidade poderosa, especialmente contra grupos densos de arqueiros e unidades de movimento lento. Como unidade de ataque à distância com ataque de explosão, também causa fogo amigo. Suas principais desvantagens são a baixa velocidade de movimento e de projétil, o alcance mínimo, o custo alto e a tendência de ferir unidades aliadas pegas na explosão.",
+  "Os Onagros de Cerco são, sem dúvida, a arma de cerco mais poderosa para matar outras unidades. São devastadores contra arqueiros e unidades de movimento lento, e se destacam em esmagar outras armas de cerco, mas não conseguem se defender da maioria das unidades corpo a corpo. Por isso, precisam ser protegidos na maioria das situações. Os Onagros de Cerco costumam ser combinados com Alabardeiros, pois estes podem ser um anteparo para as unidades corpo a corpo e causar dano significativo à cavalaria. Essa combinação é especialmente marcante com os Búlgaros, Celtas, Etíopes, Eslavos e Teutões, pois todos têm um bônus de civilização ou uma tecnologia única que beneficia a força de ambos. Também é possível usar arqueiros, porque as unidades corpo a corpo do próprio jogador costumam correr perigo com os Onagros de Cerco, mas os arqueiros não cobrem de forma adequada a cavalaria, a principal fraqueza do Onagro de Cerco.",
+  "A melhoria para Onagro de Cerco traz +10 pontos de vida, +20 de ataque, +15 de ataque contra construções e +0,25 de raio de explosão. Como Onagro de Cerco é uma das melhorias mais caras do jogo (mas também uma das mais poderosas), o jogador precisa avaliar com cuidado se vale a pena em uma partida 1v1, mas ela pode sem dúvida virar a maré de um jogo com alguns bons tiros na situação certa. Em comparação com o Onagro, o Onagro de Cerco tem mais vida, dano e armadura de perfuração, mas, talvez mais importante, tem raio de explosão maior, o que torna os tiros mais difíceis de desviar e capazes de acertar mais alvos.",
+  "Melhorar para Onagro de Cerco ajuda a equilibrar, até certo ponto, o jogo contra uma das principais fraquezas da linha da Manganela, o Canhão. O motivo é que o Onagro de Cerco precisa de dois ataques de um Canhão para ser derrubado, mas pode matar um Canhão com um tiro completo, enquanto para o Onagro comum acontece o contrário. A grande desvantagem do alcance muito menor em comparação com o Canhão continua, porém, de modo que, com habilidade de microgerenciamento e números iguais, os Canhões ainda devem levar a melhor. Outro ponto a considerar são os recursos investidos: embora a melhoria inicial para Onagro de Cerco seja muito cara, os Canhões exigem apenas Química (que também é útil para outras unidades de ataque à distância), mas os próprios Onagros de Cerco são mais baratos que os Canhões, de modo que em pequenas quantidades o Canhão é mais barato, mas, quanto maior a produção, mais isso se equilibra, até que o custo dos Canhões de fato supera o dos Onagros de Cerco.",
+  "Os Onagros de Cerco conseguem derrubar árvores, o que os torna valiosos em mapas com grandes áreas de floresta, como Floresta Negra, permitindo ao jogador atacar de trás de uma floresta.",
+  "A maioria das civilizações com Onagros de Cerco tem Engenharia de Cerco, além de algum bônus para seus Onagros de Cerco. As únicas exceções quanto a Engenharia de Cerco são os Malineses, os Cumanos e os Dravidianos. Os Búlgaros também não têm bônus para seus Onagros de Cerco, mas pesquisam as melhorias para Onagro e Onagro de Cerco com -50% de comida, o que significa que têm os Onagros de Cerco de aparição mais rápida do jogo.",
+  "Quanto às outras civilizações e seus bônus:"
+ ],
+ "historia": [
+  "O onagro de cerco era a maior melhoria da linha de armas onagro. Tinha o maior alcance e causava o maior dano."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Onagros de Cerco se movem com velocidade de 0,5.",
+    "Os projéteis se movem a 2,9 ladrilhos/s. Os projéteis secundários sem Química se movem a 3,0.",
+    "Os projéteis primários e secundários têm arco de 0,6 e 0,4, respectivamente.",
+    "Os Onagros de Cerco não causam bônus de ataque contra armas de cerco.",
+    "Os projéteis secundários causam o dano mínimo ao atacar diretamente, de modo que não causam nenhum dano ao usar atacar o chão."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Onagros de Cerco se movem com velocidade de 0,6.",
+    "Os Onagros de Cerco causam +12 de dano bônus contra armas de cerco.",
+    "Os projéteis sem e com Química se movem a 3,5 e 2,9 ladrilhos/s, respectivamente.",
+    "Todos os projéteis têm arco de 0,4.",
+    "Os Onagros de Cerco não atacam automaticamente se isso puder ferir unidades aliadas.",
+    "Coreanos:",
+    "Shinkichon dava inicialmente +2 de alcance aos Onagros de Cerco. Com o patch 1.0b, o efeito foi reduzido para +1.",
+    "Bônus de equipe: Os Onagros de Cerco têm +1 de alcance."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Todos os projéteis se movem a 3,5 ladrilhos/s.",
+    "Coreanos (bônus de equipe): O alcance mínimo dos Onagros de Cerco foi reduzido em 1 (passou para 2)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Coreanos (bônus de equipe): O alcance mínimo dos Onagros de Cerco foi reduzido em 2 (passou para 1)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilianos: Inicialmente, não podem treinar o Onagro de Cerco. Com a atualização 47820, passam a ter acesso ao Onagro de Cerco."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Os Onagros de Cerco têm +75 de ataque contra a classe de armadura de Cerco Pesado."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sarracenos: Contrapesos introduzida."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "O ataque do Onagro de Cerco contra cerco pesado foi reduzido para +50."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Coreanos: Com a atualização 141935, perdem o acesso à linha da Manganela."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015, os projéteis secundários causam dano mínimo individualmente mesmo ao usar atacar o chão, assim como no modo de ataque normal."
+   ]
+  }
+ ],
+ "trivia": [
+  "No antigo Império Romano, os Onagros eram projetados para uso contra cidades pouco fortificadas e exércitos enormes e, assim, a melhoria disso armava o Onagro com placas de metal, era construída com o dobro do tamanho e podia disparar pedras médias e até grandes para enfraquecer muralhas que os aríetes não conseguiam alcançar.",
+  "No entanto, nem os Bizantinos (Império Romano do Oriente) nem os Romanos (Império Romano do Ocidente) têm acesso ao Onagro de Cerco, apesar de serem a continuação do Império Romano.",
+  "Na época medieval, Manganelas e Trabucos eram usados em cercos, pois se mostraram mais úteis contra grandes muralhas fortificadas.",
+  "O custo total para melhorar Manganelas para Onagros de Cerco é de 2.250 de comida e 1.500 de ouro, tornando as Manganelas as unidades mais caras de melhorar.",
+  "Apesar da descrição dada no manual para o Onagro de Cerco, ele não tem nenhum alcance adicional em relação ao Onagro.",
+  "Apesar da descrição no jogo antes da Definitive Edition, a saber “usado para atacar um pequeno aglomerado de unidades”, a unidade fica melhor à medida que o exército inimigo aumenta em número.",
+  "Antes do lançamento de The African Kingdoms, o Onagro de Cerco era a unidade mais exclusiva do jogo, isto é, nenhuma outra unidade estava disponível para menos civilizações diferentes. Com a introdução de The African Kingdoms, porém, esse título foi perdido para o Paladino. Com o lançamento da Definitive Edition, porém, o Onagro de Cerco empata com o Paladino como unidade mais exclusiva do jogo. Com a atualização 36906, esse título foi vencido de novo pelo Paladino. Com a introdução dos Borgonheses, agora está empatado de novo. Com os Sicilianos ganhando acesso ao Onagro de Cerco na atualização 47820, o Paladino venceu o título novamente.",
+  "Coincidentemente, as quatro civilizações que têm acesso ao Onagro de Cerco em The Age of Kings são jogáveis nas campanhas.",
+  "Nenhuma das civilizações de Rise of the Rajas tem acesso ao Onagro de Cerco, o que significa que nenhuma das civilizações do Sudeste Asiático tem acesso a ele. Além disso, nenhuma das civilizações introduzidas em Dawn of the Dukes ou The Three Kingdoms tem acesso.",
+  "No lançamento de Lords of the West, nenhuma das duas civilizações de Lords of the West tinha acesso ao Onagro de Cerco. No entanto, os Sicilianos têm acesso a ele desde a atualização 47820.",
+  "Ambas as civilizações africanas têm acesso ao Onagro de Cerco.",
+  "Durante o desenvolvimento, a linha da Manganela podia atacar o chão para destruir todos os recursos, como comentou Sandy Petersen. O recurso foi removido para a maioria dos recursos, mas não para as árvores, para tornar as partidas de Floresta Negra “menos chatas”.",
+  "Não se sabe ao certo quando a linha da Manganela foi alterada para poder atacar árvores diretamente, em vez de apenas atacar o chão sob elas.",
+  "Os Dravidianos são a única civilização com Onagro de Cerco que tem um bônus para eles, mas não tem Engenharia de Cerco."
+ ]
+}

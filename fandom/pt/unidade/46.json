@@ -1,0 +1,78 @@
+{
+ "tipo": "unidade",
+ "titulo": "Janissary (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Janissary_(Age_of_Empires_II)",
+ "visao": [
+  "O Janízaro é a unidade única dos Turcos em Age of Empires II: The Age of Kings. É uma unidade de pólvora com grande alcance e boa armadura corpo a corpo.",
+  "Os Janízaros podem ser melhorados para Janízaros de Elite na Idade Imperial.",
+  "Uma unidade relacionada, o Janízaro Real, só está disponível no Editor de Cenários. Ele tem exatamente os mesmos atributos do Janízaro de Elite, exceto pelos pontos de vida.",
+  "Os Janízaros de Elite jogam de forma semelhante aos Canhoneiros de Mão, mas com atributos superiores, e os Janízaros da Idade dos Castelos são um bom precursor desse conceito. São frágeis, mas têm um ataque devastador. Em grupo, podem lançar uma saraivada que mata ou fere gravemente as unidades inimigas que estiverem muito perto. São especialmente fortes contra infantaria, mas os Canhoneiros de Mão são superiores contra infantaria, pois têm +10 de bônus de ataque contra ela além do que os Janízaros possuem. Eles têm algumas fraquezas contra arqueiros e cavalaria, devido ao ataque à distância dos primeiros e à velocidade da segunda. Em grande número, porém, os Janízaros podem matá-los antes que causem dano demais.",
+  "Os Janízaros na Idade dos Castelos podem ser potentes com seu alto ataque. Em número suficiente, e se tiverem tempo bastante, podem destruir um Centro Urbano. Dito isso, eles não superam o alcance de Castelos ou torres, e usá-los de forma agressiva pode deixá-los vulneráveis a se estender demais e serem pegos fora de posição por Escaramuçadores de Elite ou Cavaleiros. Além disso, um tiro de Manganela contra eles causa dano devastador aos Janízaros se acertar. Como unidades de pólvora, eles são bons contra construções, pois seu ataque de perfuração basta para compensar a armadura de perfuração das construções.",
+  "Em Arena, largar um Castelo e passar para Janízaros é uma estratégia muito popular. Mesmo sem o apoio de um Castelo, os Janízaros são muito difíceis de parar, pois enfrentam com muita facilidade as armas de cerco da Idade dos Castelos, enquanto os arqueiros a pé inimigos podem ser enfrentados com o apoio de duas ou três Manganelas, uma das composições mais fortes da Idade dos Castelos.",
+  "De perto, os Janízaros podem ser mortos com facilidade por causa dos poucos pontos de vida, mas qualquer unidade que ataque de perto uma formação densa de Janízaros também fica vulnerável. As armas de cerco da Idade Imperial, como Onagros e Escorpiões Pesados (estes últimos apenas com Engenharia de Cerco), são uma ameaça a eles com seu dano em área. No entanto, é preciso ter cuidado, pois os Turcos podem enfrentar armas de cerco com seus Canhões, que são liberados assim que se alcança a Idade Imperial. Arqueiros e arqueiros montados também são um problema, pois podem tirar proveito da baixa precisão, da baixa armadura de perfuração e do alto tempo de recarga do Janízaro, mas essas fraquezas podem ser cobertas pela Cavalaria Ligeira turca, que, além de receber melhorias gratuitas, ganha armadura de perfuração extra. Como os Janízaros têm poucos pontos de vida e sofrem dano bônus como os Arqueiros, os Escaramuçadores de Elite os enfrentam com bom custo-benefício. Os Huscarls podem facilmente sobrepujar os Janízaros em número e aproveitar seu bônus de ataque, mas os Janízaros se saem melhor por terem ataque maior. Ghulams, Condotieros, Konas e Hussardos Alados também são ameaças por causa do bônus de ataque e da alta velocidade de movimento e, em alguns casos, também por usarem seu dano em área. Os Cavaleiros com Shrivamsha são uma ameaça notória por causa dos escudos que absorvem projéteis, e a velocidade de ataque dos Janízaros é baixa o bastante para deixar os escudos se recarregarem."
+ ],
+ "historia": [
+  "Algumas das melhores unidades dos exércitos turcos eram os janízaros. Esses homens eram escravos capturados na infância e criados sob o Islã para serem guerreiros fanáticos. Usavam um característico chapéu branco e marchavam para a batalha acompanhados de música. Lutavam a pé com diversas armas, incluindo as primeiras armas de fogo, quando elas chegaram ao Oriente Médio. A vida militar era toda a sua existência, e eles tinham grande orgulho de sua habilidade. Lideraram o bem-sucedido assalto a Constantinopla e os malsucedidos ataques turcos a Malta e a Viena."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Janízaros (de Elite) têm 15 (18) de ataque.",
+    "Os Janízaros (de Elite) têm alcance de 8.",
+    "Os Janízaros que não são de Elite têm bônus de ataque de +4 contra Infantaria, e os Janízaros de Elite têm +8 de ataque contra infantaria, além de +3 de ataque contra Todas as Construções.",
+    "Os Janízaros (de Elite) têm precisão de 55%.",
+    "Bônus de civilização: As unidades de pólvora têm +50% de pontos de vida.",
+    "Por causa de um bug, os Janízaros de Elite não são afetados pelo bônus de equipe dos Turcos.",
+    "Os Janízaros (de Elite) têm velocidade de projétil de 5,5."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Janízaros (de Elite) têm 17 de ataque (22).",
+    "Os Janízaros (de Elite) perdem seus bônus de ataque contra infantaria e construções.",
+    "Os Janízaros (de Elite) têm precisão de 50%.",
+    "Bônus de civilização: As unidades de pólvora têm +25% de pontos de vida."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Janízaros de Elite são afetados pelo bônus de equipe."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Com a atualização 42848, os Janízaros de Elite têm precisão de 65%."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 51737, os Janízaros (de Elite) têm velocidade de projétil de 7,5."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Com a atualização 87863, os Janízaros que não são de Elite têm alcance de 7."
+   ]
+  }
+ ],
+ "trivia": [
+  "Originalmente, os Janízaros deveriam ser arqueiros a pé pesados, e não Canhoneiros de Mão únicos. Isso estaria mais de acordo com os turcos históricos do período medieval de Age of Empires II. Os Janízaros também poderiam ser melhorados para Canhoneiros de Mão únicos; isso foi alterado depois, porque já existia uma unidade única de arqueiro.",
+  "Historicamente, os Janízaros eram exclusivos dos turcos otomanos, ao passo que os Turcos do jogo representam também os turcos seljúcidas.",
+  "Planejava-se originalmente que o Janízaro tivesse o visual da variante real, com chapéu. No entanto, isso foi mudado; o motivo da mudança foi que “testadores e funcionários da Ensemble Studios comentavam que o Janízaro parecia um membro da ‘Ku Klux Klan’”.",
+  "Os vestígios disso podem ser vistos na descrição, que menciona um “chapéu branco característico”, assim como em seu ícone no manual de The Age of Kings e na cinemática do tutorial exibida no início da campanha de William Wallace antes da Definitive Edition, que mostra a unidade com um chapéu.",
+  "A vestimenta mais historicamente precisa de um janízaro de patente mais alta e de uma era posterior foi finalmente implementada na atualização 141935 para o Janízaro de Elite, completa com um chapéu novo.",
+  "Antes do patch 4.8, o Janízaro de Elite era uma de três unidades únicas com atraso de quadro zero, sendo as outras o Mangudai de Elite e o Mameluco de Elite. Com o patch 4.8, apenas o Janízaro de Elite mantém esse atraso de quadro zero.",
+  "Se dez Janízaros de Elite entrarem na Torre de Bombardeio dos Teutões, ela disparará três balas de canhão em vez de uma.",
+  "Acredita-se que o Corpo de Janízaros tenha sido o primeiro exército permanente moderno da Europa.",
+  "Os janízaros formavam o núcleo das bandas de música militar otomanas (os Mehters), as mais antigas do mundo. Sua prática inspirou as bandas militares de marcha ocidentais, bem como compositores do período clássico da música, como Mozart e Beethoven.",
+  "O Janízaro do jogo tem barba, o que é um anacronismo. Só no fim do século XVI, depois da linha do tempo de Age of Empires II e já na de Age of Empires III, os janízaros passaram a ter permissão para deixar a barba crescer; os primeiros janízaros, no fim da Idade Média, eram proibidos de usar barba.",
+  "Embora a descrição afirme corretamente que os Janízaros são Canhoneiros de Mão sem alcance mínimo, nenhuma unidade de Canhoneiro de Mão (a pé ou montada) tem alcance mínimo. Os Canhoneiros de Mão nas versões alfa de The Age of Kings tinham alcance mínimo. A descrição é estranha porque todas as descrições foram reescritas para a Definitive Edition, e essa parte não estava na descrição original.",
+  "A descrição foi modificada em uma atualização da Definitive Edition, removendo a referência a qualquer alcance mínimo."
+ ]
+}

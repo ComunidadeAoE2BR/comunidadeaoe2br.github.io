@@ -1,0 +1,98 @@
+{
+ "tipo": "civ",
+ "titulo": "Tatars (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Tatars_(Age_of_Empires_II)",
+ "visao": [
+  "Die Tataren sind eine zentralasiatische Zivilisation, die in Age of Empires II: Definitive Edition - The Last Khans eingeführt wurde. Sie basieren auf verschiedenen zentralasiatischen turko-mongolischen Reichen wie dem Timuridenreich und der Goldenen Horde, aus der letztlich die meisten der heute als Tataren bekannten Gemeinschaften hervorgingen. Sie setzen auf Berittene Bogenschützen.",
+  "Die Tataren treten in Age of Empires III: Definitive Edition als Zivilisation nur in der Historischen Schlacht am Tschuwaschischen Kap auf, wobei sie jedoch Einheiten der chinesischen Zivilisation verwenden. Einige Elemente der Tataren sind in die Zivilisation der Russen in Age of Empires III eingeflossen, etwa eine einzigartige Verbesserung für deren Berittene Bogenschützen, die Tatarischen Loyalisten, und eine der Errungenschaften der Definitive Edition namens „Fierce Cavalrymen of Tartars“, die man erhält, wenn man als Russen eine Heimatstadtkarte mit 9 Berittenen Bogenschützen schickt. Die Tataren erscheinen in der Definitive Edition außerdem als religiöse Stätte, der Tengri-Schrein, deren einheimischer Krieger der Tatarische Bogenschütze ist (obwohl die Einheit selbst die Sprachzeilen der Militäreinheiten der Kumanen statt der tatarischen Militärsprachzeilen verwendet). Darüber hinaus erscheint eines der tatarischen Khanate, die Goldene Horde, als spielbare Variantenzivilisation, die in Age of Empires IV: Dynasties of the East eingeführt wurde.",
+  "Die Tataren gelten als Zivilisation der Berittenen Bogenschützen. Ihre Berittenen Bogenschützen sind äußerst stark: Sie besitzen nicht nur alle möglichen Technologien (zwei davon, Parthisches Manöver und Daumenring, sind für sie kostenlos), sondern verursachen auch das 1,2-Fache des Höhenbonusschadens (der Bonus steigt von +25 % auf +50 %), wenn sie von erhöhtem Gelände aus kämpfen (dieser Bonus gilt für alle tatarischen Einheiten), haben eine erhöhte Sichtweite (ihr Teambonus) und die einzigartige Technologie Seidenrüstung, die ihnen zusätzliche Nahkampf- und Durchschlagsrüstung gibt und die tatarischen Berittenen Bogenschützen damit auf das Niveau ihrer türkischen Gegenstücke hebt. Auch ihre Fußbogenschützen sind gut, denn sie profitieren vom kostenlosen Daumenring und vom Höhenbonus und lassen nur die Verbesserung zum Arbalestenschützen aus.",
+  "Die Tataren haben außerdem ein starkes Kavallerieaufgebot, obwohl ihnen die Verbesserung zum Paladin fehlt: Sie haben den Keshig (eine mittlere Kavallerieeinheit, die im Kampf gegen andere Einheiten Gold erzeugt) und Zugang zu allen berittenen Einheiten des Technologiebaums, die keine Elefanten sind. Auch ihre Linien des Berittenen Spähers und des Steppenreiters profitieren von der einzigartigen Technologie Seidenrüstung, die die Widerstandsfähigkeit dieser Einheiten erhöht. Dazu kommen die Brandkamele, eine unkonventionelle Art berittener Einheit, die wie Petardier-Kavallerie funktioniert und die Rolle einer Anti-Elefanten-Einheit erfüllt. Sie haben außerdem voll verbesserbare Schwere Kamelreiter, falls sie es mit feindlicher Kavallerie zu tun bekommen.",
+  "Die Tataren haben ein gutes Belagerungsaufgebot, dem nur der Belagerungsonager und die Belagerungskanone fehlen, und besitzen mit der Belagerungskunst der Timuriden die Triboke mit der größten Reichweite im Spiel. Ihre einzigartige Einheit Brandkamel ist ein Hybrid aus Kamelreiter und Petardier, der gegen Elefanten brilliert und gegen Belagerungswaffen und Gebäude dennoch ordentlich ist. Die tatarische Flotte ist durchschnittlich, ihr fehlen nur der Schwere Brander und der Schiffbauer. Ihre Wirtschaft ist in der ersten Spielhälfte ziemlich stark, da ihre Nutztiere 50 % mehr Nahrung enthalten und sie ab der Ritterzeit mit jedem neuen Dorfzentrum zwei kostenlose Schafe erhalten (ein Wiederaufbau des Dorfzentrums vor diesem Zeitpunkt gibt keine Schafe).",
+  "Die Tataren haben mehrere deutliche Schwächen: ihre Infanterieeinheiten und ihre Mönche. Ihre Infanterie ist sehr zerbrechlich; obwohl sie alle verfügbaren Angriffstechnologien und Zugang zum Hellebardier hat, fehlt ihr die Verbesserung zum Elitekämpfer, und sie sind die einzige Zivilisation ohne Kettenpanzer, sodass ihre Infanterie von jeder Einheit im Spiel zwischen +2 und +4 Schaden erhält. Dem tatarischen Kloster fehlen auf ganzer Linie mehrere wichtige Technologien, und ihre Bekehrungsresistenz ist die schlechteste im Spiel, denn sie gehören zu den wenigen Zivilisationen ohne Glauben und Ketzerei. Auch ihre Verteidigung ist mäßig, da ihnen Wehrgänge, Architektur, der Hauptturm und Schießscharten fehlen. Dafür haben sie Zugang zum Kanonenturm.",
+  "Insgesamt sind die Tataren eine sehr bewegliche und offensive Zivilisation mit starker militärischer Präsenz in jeder Phase des Spiels."
+ ],
+ "bonus": [
+  "#uu",
+  "Keshig: Kavallerie, die mit jedem Angriff Gold erzeugt.",
+  "Brandkamel: Kamel, das wie ein Petardier explodiert, mit Angriffsboni gegen berittene Einheiten und Elefanten.",
+  "#ut",
+  "Seidenrüstung: Die Linie des Berittenen Spähers, Steppenreiter und berittene Bogenschützen haben +1/+1 Rüstung.",
+  "Belagerungskunst der Timuriden: Triboke haben +2 Reichweite.",
+  "#cb",
+  "Nutztiere enthalten +50 % Nahrung.",
+  "Einheiten verursachen +20 % Schaden beim Angriff von erhöhtem Gelände (+50 % statt +25 %).",
+  "Parthisches Manöver und Daumenring sind kostenlos.",
+  "Zwei Schafe erscheinen ab der Ritterzeit in der Nähe neu errichteter Dorfzentren.",
+  "#tb",
+  "Berittene Bogenschützen haben +2 Sichtweite."
+ ],
+ "historia": [
+  "Historisch hat sich die Bedeutung der Volksbezeichnung Tatar ständig gewandelt und bezeichnete eine Vielzahl turk- und mongolischsprachiger Gruppen in und um die eurasischen Steppen. Der Begriff wurde zuerst auf einen Bund nomadischer Stämme angewandt, die ab dem fünften Jahrhundert im Nordosten der Mongolei lebten. Bis zum elften Jahrhundert hatten sie sich in einen erbitterten Krieg gegen die Mongolen verwickelt. Unter der Herrschaft Dschingis Khans (reg. 1206-1227) besiegten die Mongolen die Tataren jedoch und errichteten eines der größten Reiche der gesamten Geschichte. Ironischerweise bezeichneten die Rus und die Europäer die unter mongolischer Kontrolle stehenden Völker als Tataren. Nach dem Tod Dschingis Khans gründeten diese Tataren die vielen Nachfolgestaaten des Mongolenreiches. Auch wenn keiner dessen Ausdehnung erreichte, wurden einige dieser Staatsgebilde zu mächtigen Reichen: Als das Mongolenreich in vier Teilreiche aufgeteilt wurde, bezog sich der Begriff Tataren immer spezifischer auf den nordwestlichen Teil, der als Goldene Horde (1227-1502) bekannt ist. Unter Batu Khan (reg. 1227-1255) setzten die Tataren ihre Expansion nach Westen fort und eroberten Kumanien, Wolgabulgarien, die Kiewer Rus und Osteuropa. Um diese riesigen Gebiete zu kontrollieren, stützten sie sich auf die hohe Beweglichkeit ihrer Heere aus leichter Kavallerie. Die zähen mongolischen Pferde erlaubten es ihnen, auch im kalten Wetter der russischen Steppe wirksam Krieg zu führen. Obwohl sie es bevorzugten, ihre Feinde in offene Schlachten zu locken, beauftragten die Tataren beim Angriff auf Städte regelmäßig chinesische Ingenieure mit dem Bau von Belagerungswaffen. Durch die Eroberung vieler Turkstämme wurde die tatarische Kultur im Laufe der Zeit türkisiert. Die Goldene Horde wurde außerdem islamisiert, als Usbek Khan (reg. 1313-1341) den Islam zur Staatsreligion machte. Um noch stärker mit der Tradition zu brechen, verlegte er die Hauptstadt Sarai an einen neuen Ort. Diese Stadt wurde rasch zu einem der größten städtischen Zentren der Region. Als Usbek starb, hatte die Goldene Horde ihre größte territoriale Ausdehnung erreicht, doch bald darauf geriet sie in den Niedergang. Die immensen Verluste durch die Pest in den 1340er-Jahren erschütterten die tatarische Wirtschaft, die auf Tributen und dem interkontinentalen Handel der Seidenstraße beruhte. Da das Reich seine riesigen Heere nicht unterhalten konnte, zerfiel es in kleinere Khanate. Ende des vierzehnten Jahrhunderts schien die Zeit der nomadischen Krieger vorbei zu sein, da die Nachfolgestaaten des Mongolenreiches allesamt zerfielen. In diesem politischen Vakuum stieg jedoch ein neuer tatarischer Kriegsherr namens Timur (reg. 1370-1405), im Westen als Tamerlan bekannt, zur Macht auf. Timur begann seine Laufbahn an der Spitze einer kleinen Räuberbande, nutzte sein militärisches Genie, um 1370 das Tschagatai-Khanat zu übernehmen, und gründete das Timuridenreich (1370-1507). In den folgenden Jahrzehnten eroberte er durch eine Reihe blutiger Feldzüge einen großen Teil Zentralasiens. In Delhi und Aleppo etwa ließ er „Minarette“ aus Schädeln errichten, nachdem gefangene feindliche Soldaten enthauptet worden waren. Im Gegensatz zu seiner Brutalität auf dem Schlachtfeld war Timur ein aktiver Förderer der Kultur. Er beauftragte geschickte Handwerker im ganzen Reich und brachte sie an seinem Hof in Samarkand zusammen. Die Künste blühten auf, da sich durch den von ihm geförderten kulturellen Austausch neue Stile und Techniken entwickelten. Die Timuriden beherrschten den seldschukischen Baustil mit Kuppeln und geometrischen Mustern aus blauen und türkisfarbenen Fliesen. Das Gur-e Amir, das Mausoleum Timurs, gilt als Höhepunkt der persisch-mongolischen Architektur. Während dieser kulturelle Aufschwung nach Timurs Tod anhielt, blieb sein politisches Erbe begrenzt. Der Zusammenhalt des Timuridenreiches beruhte auf Timurs persönlicher Ausstrahlung, und nach seinem Tod wurde das Reich von Bürgerkriegen zerrissen. Die Epoche der tatarischen Vorherrschaft war endgültig zu Ende."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Mit Update 34055 erhielten (Elite-)Keshige mehrere Änderungen:",
+    "Goldkosten gesenkt (80 Gold → 40 Gold).",
+    "Trefferpunkte um 10 erhöht (100 (Standard)/130 (Elite) → 110/140)",
+    "Nahkampfangriff gesenkt (12 (Standard)/14 (Elite) → 9/11).",
+    "Mit Update 35584 wird der Hellebardier ihrem Technologiebaum hinzugefügt.",
+    "Mit Update 36202:",
+    "Neuer Zivilisationsbonus: Der Daumenring ist kostenlos.",
+    "Ausbildungszeit der (Elite-)Keshige gesenkt (23 (Standard)/20 (Elite) → 16/14 Sekunden).",
+    "Seidenrüstung gilt nun für (Elite-)Steppenreiter.",
+    "Reichweitenbonus der Belagerungskunst der Timuriden für Triboke erhöht (+1 → +2).",
+    "Brandkamele können nun nach der Erforschung der Belagerungskunst der Timuriden ausgebildet werden.",
+    "Mit Update 37650 wurde Versorgung aus ihrem Technologiebaum entfernt.",
+    "Mit Update 42848:",
+    "Seidenrüstung gibt +1 Nahkampfrüstung zusätzlich zu der bestehenden +1 Durchschlagsrüstung.",
+    "Neuer Zivilisationsbonus: Zwei Schafe erscheinen in der Nähe des Dorfzentrums, sobald die Feudalzeit erreicht ist. Zwei zusätzliche Schafe erscheinen in der Nähe jedes weiteren gebauten Dorfzentrums."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 44725:",
+    "Schafe erscheinen nun nur noch bei neu errichteten Dorfzentren, und zwar erst nach dem Aufstieg in die Ritterzeit.",
+    "Nahrungskosten der Keshige erhöht (50 Nahrung → 60 Nahrung)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 verursachen Brandkamele 25 Bonusschaden gegen Belagerungseinheiten (zuvor ohne Bonus) und mehr Bonusschaden gegen Gebäude (100 → 200). Der Bonusschadenszuwachs durch Belagerungsingenieure blieb jedoch unverändert, sodass der prozentuale Zuwachs auf 20 % sank.",
+    "Mit Update 73855 gibt Belagerungsingenieure nun den beabsichtigten Zuwachs von 40 %.",
+    "Mit Update 81058 benötigen (Elite-)Keshige +1 Sekunde Ausbildungszeit (16 (Standard)/14 (Elite) → 17/15 Sekunden)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 107882 benötigt das Brandkamel die Belagerungskunst der Timuriden nicht mehr, um in Burgen ausgebildet zu werden, sondern steht beim Erreichen der Imperialzeit sofort in der Waffenschmiede zur Verfügung. Die Ausbildungszeit des Brandkamels wurde von 20 Sekunden auf 30 Sekunden erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Tataren sind die einzige Zivilisation, der der Kettenpanzer in der Schmiede fehlt.",
+  "Die Tataren und die Armenier sind die einzigen Zivilisationen mit Zugang zu Kanonentürmen, denen aber der Hauptturm fehlt.",
+  "Zwei der Namen der tatarischen KI-Spieler, Tamerlan und Oz Beg Khan (Uzbeg), waren zuvor Namen mongolischer KI-Spieler.",
+  "Europäische Chronisten fügten der Volksbezeichnung Tatar ein zusätzliches -r- hinzu, woraus die abfällige Fremdbezeichnung Tartar entstand, wahrscheinlich in Anlehnung an den Tartaros, die Unterwelt der griechischen Mythologie. Tartar wurde von anderen europäischen Ethnografen fälschlicherweise sowohl für Mongolen als auch für verschiedene turksprachige Völker unter mongolischer Herrschaft verwendet. So wurden die Tataren als „Tartaren“ zum Namensgeber der riesigen historischen Region Tartarien.",
+  "Urgunge Onon (2001) vertrat die Ansicht, dass die Mongolen den Europäern anfangs als Tataren bekannt waren, weil unterworfene Tataren als Vorhut des mongolischen Heeres dienten.",
+  "Die Tataren sind die einzige „nomadische Steppenzivilisation“ und zugleich die einzige zentralasiatische, die Zugang zu Handkanonieren hat. Das ist im Hinblick auf den Zeitpunkt des Zusammenbruchs der Goldenen Horde etwas anachronistisch, doch einige ihrer Nachfolgestaaten (wie die Khanate der Krim und von Kasimow), die Moguln (mit Wurzeln bei den Timuriden, vertreten durch die Hindustani) und die Timuriden selbst überdauerten bis ins späte Mittelalter und in die frühe Neuzeit und besaßen Schießpulverwaffen.",
+  "Die folgenden im Szenario-Editor verfügbaren Helden sind den Tataren nachempfunden: Tamerlan, Babur (der auch mit den Hindustani verbunden ist), der junge Babur und Qutlugh.",
+  "Bei der Veröffentlichung waren die Tataren die einzige in The Last Khans hinzugefügte Zivilisation ohne Zugang zu Hellebardieren. Seit Update 35584 haben die Tataren jedoch Zugang zu Hellebardieren, sodass sie nun allen in The Last Khans eingeführten Zivilisationen zur Verfügung stehen.",
+  "Während der Beta hatten die Tataren Zugang zum Schiffbauer, was sie zur einzigen Zivilisation in The Last Khans machte, die ihn besaß. Außerdem hatten sie keinen Zugang zum Befestigten Wall.",
+  "Die durchschnittliche Flotte der Tataren ist geografisch ungenau, da die meisten Turkstämme selten auf dem Wasser kämpften. Außerdem stellen die Tataren im Spiel das Timuridenreich dar, das im heutigen Usbekistan lag, einem doppelt von Land umschlossenen Staat in Zentralasien. In bestimmten Epochen der Geschichte hatten die Timuriden Zugang zum Kaspischen Meer, besaßen aber dennoch keine Flotte.",
+  "Die Tataren haben die schlechteste Resistenz gegen Bekehrung, da sie zusammen mit den Jurchen und den Dänen zu den einzigen Zivilisationen gehören, denen sowohl Ketzerei als auch Glauben fehlen.",
+  "Folglich waren sie die größten Nutznießer der später eingeführten Technologie Hingabe.",
+  "Die Tataren sind eine von zwei Steppenreiter-Zivilisationen, die für ihr Mönchsmodell nicht den Tengri-Schamanen verwenden (die andere sind die Jurchen seit Update 144358). Sie sind die einzige Steppenreiter-Zivilisation, die das Imam-Modell verwendet.",
+  "Historisch praktizierten die Tataren und verschiedene östliche Turkstämme im Mittelalter lange Zeit den Tengrismus, traten aber später unter dem Einfluss der persischen Kultur zum Islam über. Einige tatarische und östliche Turkstämme bewahren noch heute Elemente ihres angestammten Tengri-Glaubens im Islam.",
+  "Neben den Burgundern sind die Tataren die einzige Zivilisation, die mit einer einzigartigen Technologie eine zweite einzigartige Einheit freischalten konnte (beides in der Imperialzeit). Mit späteren Patches standen jedoch beide dieser einzigartigen Einheiten ohne die Erforschung einer Technologie zur Verfügung.",
+  "Die Tataren sind sowohl historisch als auch spielerisch mit den Mongolen vergleichbar, da der Name Tatar ursprünglich einen großen Stammesbund des mongolischen Hochlandes bezeichnete und schließlich von den mittelalterlichen Europäern für die Mongolen im Allgemeinen sowie für verschiedene Turkstämme unter mongolischer Herrschaft verwendet wurde. Das zeigt sich auch an ihren Stärken und Schwächen, denn ihre Hauptarmeezusammensetzung ähnelt der der Mongolen und besteht aus berittenen Bogenschützen, leichter Kavallerie und Belagerungseinheiten. Beide Zivilisationen haben außerdem schwache Mönche.",
+  "Die Tataren haben auch viele Ähnlichkeiten im Technologiebaum mit den Türken. Im Spiel stellen sie die östlichsten türkischen Stämme dar, während die Türken die westlichen Stämme darstellen. Beide haben starke Leichte Kavallerie und Berittene Bogenschützen, und ihre einzigartige Technologie der Ritterzeit kommt ihren Berittenen Bogenschützen zugute. Die Zivilisationen haben ähnliche Ställe und Schießstände, wobei die Tataren zusätzlich Steppenreiter und Elite-Plänkler haben, und beide haben sehr schwache Infanterie. Die Unterschiede bestehen darin, dass die Türken stärkere Schießpulvereinheiten und eine stärkere Flotte haben und sich mit schlechten Trash-Einheiten auf eine Goldwirtschaft konzentrieren, während die berittenen Einheiten der Tataren vielseitiger sind und eine gewisse Nahrungswirtschaft haben, um Vorstöße mit Kavallerie oder Berittenen Bogenschützen zu unterstützen.",
+  "Die Tataren können mit einem berberischen und einem kumanischen Verbündeten, der Kumanische Söldner erforscht hat, die meisten Arten berittener Einheiten ausbilden, nämlich 9.",
+  "Darüber hinaus haben die Tataren mit einem berberischen und einem kumanischen Verbündeten, der Kumanische Söldner erforscht hat, die größte Menge berittener Einheiten mit hoher Durchschlagsrüstung: Husaren, Elite-Steppenreiter, Schwere Berittene Bogenschützen, Elite-Kiptschaks und Elite-Keshige haben alle 7 Durchschlagsrüstung, die Elite-Ginete sogar 9 Durchschlagsrüstung.",
+  "Seit Update 36202 sind die Tataren die einzige Zivilisation mit Zugang zu 3 verschiedenen Selbstmordeinheiten: dem Petardier, dem Brander und dem Brandkamel."
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hand Cannoneer",
+ "url": "https://ageofempires.fandom.com/wiki/Hand_Cannoneer",
+ "visao": [
+  "O Canhoneiro de Mão é uma unidade de pólvora de Age of Empires II que pode ser treinada no Campo de Arqueiros assim que se alcança a Idade Imperial e se pesquisa Química. Tem ataque poderoso, mas poucos pontos de vida e baixa precisão a longa distância.",
+  "Os Canhoneiros de Mão têm ataque poderoso, mas cadência de tiro lenta, e seus disparos saem em direções aleatórias (dentro de uma proximidade radial do vetor que leva ao alvo), de modo que a precisão a longa distância é ruim. Eles causam +10 de dano bônus contra infantaria (exceto o Condotiero) e mais +1 contra Lanceiros, e a falta de precisão é menos problema contra a cavalaria, que é maior, o que os torna letais a curta distância. Se bem manobrados, os Canhoneiros de Mão também podem derrubar armas de cerco com grande eficiência, mas os Onagros ainda podem representar uma ameaça a eles por causa do alcance.",
+  "Os Canhoneiros de Mão são considerados arqueiros (embora usem armas de fogo) para efeito de bônus de ataque, de modo que Escaramuçadores de Elite, Ghulams e Huscarls têm bônus de ataque contra eles, e os Huscarls também têm um alto bônus defensivo contra o dano de perfuração deles. Claro, também são unidades de pólvora, o que dá aos Condotieros e aos Hussardos Alados bônus de ataque contra eles. Por serem unidades a pé com poucos pontos de vida, também são vulneráveis a Manganelas e Escorpiões, e têm desempenho ruim contra torres e Castelos. O custo em comida dos Canhoneiros de Mão também os torna estranhos de trabalhar, de modo que são necessárias situações ou estratégias especiais para usá-los de forma adequada, como uma estratégia de Imperial rápida (em mapas fechados).",
+  "Em geral, em comparação com os Arbalesteiros, os Canhoneiros de Mão são melhores contra alvos com alta armadura de perfuração, enquanto os Arbalesteiros são melhores contra alvos com menor armadura de perfuração."
+ ],
+ "historia": [
+  "Após o desenvolvimento dos canhões, pequenas armas de pólvora operadas à mão começaram a aparecer na Europa no século XIV. Essas primeiras armas de fogo eram pequenos tubos de ferro montados em uma coronha de madeira. Eram imprecisas e lentas para carregar. No início do século XV, o canhão de mão foi tornado menor, a coronha foi redesenhada para poder ser apoiada no peito e foi acrescentado um mecanismo para inserir o morrão de queima lenta na câmara. Essa arma só era eficaz em saraivadas a curta distância. Em meados do século XV, foi desenvolvida a primeira arma de fogo reconhecidamente moderna, o arcabuz. Ele empregava uma roda de fecho para pôr o morrão lento em contato com uma caçoleta de pólvora ligada por um tubo à câmara. As balas de chumbo e de ferro fundido disparadas do arcabuz eram letais. As armas de fogo da Idade Média tinham alcance e cadência de tiro inferiores aos dos melhores arcos e bestas. No entanto, elas melhoraram gradualmente e se tornaram cada vez mais populares, apesar do alto custo. Tornaram-se símbolos de status. Senhores importantes entraram numa corrida armamentista, tentando pôr em campo mais armas de fogo, de projeto mais moderno que o de seus concorrentes."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "É preciso pesquisar Canhão de Mão para treinar Canhoneiros de Mão.",
+    "Os Canhoneiros de Mão têm precisão de 55%.",
+    "Os Canhoneiros de Mão têm bônus de ataque de +8 contra infantaria.",
+    "Os Canhoneiros de Mão têm 35 PV e velocidade de projétil de 5,5.",
+    "Turcos: Os Canhoneiros de Mão têm +50% de pontos de vida."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Canhão de Mão foi removido do jogo, e os Canhoneiros de Mão passam a ficar disponíveis assim que Química é pesquisada.",
+    "Os Canhoneiros de Mão têm precisão de 65%.",
+    "Os Canhoneiros de Mão têm bônus de ataque de +10 contra infantaria.",
+    "Com o patch 1.0b, os Canhoneiros de Mão recebem bônus de ataque de +1 contra Lanceiros.",
+    "Heresia introduzida.",
+    "Turcos: Os Canhoneiros de Mão têm +25% de pontos de vida."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Shatagni dá +1 de alcance aos Canhoneiros de Mão.",
+    "Italianos: Os Canhoneiros de Mão são 15% mais baratos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italianos: Com o patch 4.8, os Canhoneiros de Mão são 20% mais baratos.",
+    "Portugueses: Os Canhoneiros de Mão custam -15% de ouro."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Búlgaros: Inicialmente, o bônus de equipe dava à Ferraria um aumento de 50% na velocidade de trabalho. Com a atualização 42848, isso foi alterado para um aumento de 80%.",
+    "Coreanos: Com a atualização 42848, as tecnologias de armadura de Arqueiro são gratuitas.",
+    "Portugueses: Com a atualização 39284, os Canhoneiros de Mão custam -20% de ouro.",
+    "Além disso, com a atualização 42848, todas as tecnologias são pesquisadas 30% mais rápido como bônus de civilização."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 50292, os Canhoneiros de Mão têm precisão de 75% e dispersão de ataque de 0,5 (antes 0,75)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 51737, os Canhoneiros de Mão têm 40 PV e velocidade de projétil de 7,5."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Shatagni dá +2 de alcance aos Canhoneiros de Mão.",
+    "Portugueses: Com a atualização 73855, todas as tecnologias são pesquisadas 25% mais rápido como bônus de equipe."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Italianos: Com a atualização 141935, Pirotecnia foi adicionada, dando 90% de precisão e 15% de dano de atravessamento aos Canhoneiros de Mão."
+   ]
+  }
+ ],
+ "trivia": [
+  "Apesar de os chineses terem sido os primeiros a inventar o canhão de mão, os Chineses não têm acesso aos Canhoneiros de Mão. Isso se deve muito provavelmente a questões de equilíbrio. A tecnologia Pirotecnia deles e, desde The Three Kingdoms, o acesso a unidades de pólvora regionais como o Lanceiro Montado de Fogo e a Carroça de Foguete dão o sabor da pólvora primitiva.",
+  "No cenário Into China, a IA Jin foi programada para treinar Canhoneiros de Mão, indicando que os Chineses tinham acesso a eles durante o desenvolvimento. Além disso, os Ming na versão da Definitive Edition do cenário The Final Fortress têm acesso ao Canhoneiro de Mão por meio de gatilhos.",
+  "Os Godos têm acesso aos Canhoneiros de Mão, apesar de a civilização deles estar em declínio por volta do século VIII d.C. e ter diminuído muito antes de as armas de pólvora serem inventadas na China. Isso se deve muito provavelmente a questões de equilíbrio.",
+  "Como alternativa, isso é defensável, a rigor, pela existência dos godos da Crimeia, que só foram conquistados pelo Império Otomano no século XV. No entanto, a ligação entre os godos da Crimeia e os godos da Idade das Trevas europeia é debatida.",
+  "Antes de The Forgotten, e também entre o patch 4.8 de The African Kingdoms e o lançamento de Lords of the West, os Francos eram a única civilização sem Canhoneiros de Mão totalmente melhorados, por não ter Armadura Ar. de Anéis. Em The Forgotten, os Indianos também ficaram sem Armadura Ar. de Anéis, embora seus Canhoneiros de Mão ganhassem +1 de alcance com Shatagni, e antes do patch 4.8 os Berberes também não tinham Armadura Ar. de Anéis. Com o lançamento de Lords of the West, os Borgonheses também não têm Armadura Ar. de Anéis, mas seus Canhoneiros de Mão têm mais ataque por causa do bônus de civilização. Com o lançamento de Dynasties of India, os Gurjares são a terceira civilização de Canhoneiros de Mão sem Armadura Ar. de Anéis, mas têm Xátrias para reduzir o custo em comida. E com o lançamento de The Mountain Royals, os Georgianos são a quarta sem Armadura Ar. de Anéis, mas seus Canhoneiros de Mão sofrem menos dano ao lutar em colinas por causa do bônus de civilização.",
+  "Durante a beta, os Búlgaros tinham acesso aos Canhoneiros de Mão. Também se veem Canhoneiros de Mão no exército dos Sicilianos no trailer de anúncio da expansão Lords of the West, indicando que os tinham em algum momento antes do lançamento.",
+  "O conjunto de arquitetura do Oriente Médio (usado por Sarracenos, Persas, Berberes e Turcos) é o único que tem Canhoneiros de Mão para todas as civilizações.",
+  "Os Canhoneiros de Mão eram originalmente uma unidade impopular porque eram ao mesmo tempo mais frágeis e mais caros que o Arbalesteiro, com precisão baixa demais para aproveitar o dano mais alto. A unidade foi consideravelmente melhorada em atualizações posteriores (com pontos de vida, precisão e velocidade de projétil aumentados).",
+  "Nenhuma das civilizações de The Three Kingdoms tem acesso ao Canhoneiro de Mão, apesar de duas delas terem acesso a outras unidades de pólvora.",
+  "The Last Chieftains e The Viking Sagas também não introduziram nenhuma civilização nova com Canhoneiros de Mão. No entanto, nesses casos, as novas civilizações não têm acesso a unidades de pólvora de nenhum tipo (embora os Mapuches tenham acesso à Torre de Bombardeio, que tem a classe de armadura de unidades de pólvora)."
+ ]
+}

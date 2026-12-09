@@ -1,0 +1,61 @@
+{
+ "tipo": "unidade",
+ "titulo": "Huskarl (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Huskarl_(Age_of_Empires_II)",
+ "visao": [
+  "O Huscarl é a unidade única dos Godos em Age of Empires II: The Age of Kings. É uma unidade de infantaria altamente resistente a ataques perfurantes.",
+  "Os Huscarls podem ser melhorados para Huskarls de Elite na Idade Imperial.",
+  "Os Huscarls são unidades de infantaria com ataque e velocidade razoáveis, mas seu maior trunfo é a alta armadura perfurante base. Isso os torna uma das melhores unidades de incursão do jogo e um verdadeiro pesadelo para os arqueiros (eles até causam uma grande quantidade de ataque anti-Arqueiros). A armadura perfurante, o bônus de ataque base contra edifícios e o bônus de civilização dos Godos para infantaria anti-edifício fazem com que os Huscarls possam destruir um Castelo com esforço mínimo.",
+  "Como toda unidade única, exigem um Castelo para serem criados. Embora Anarquia alivie isso ao permitir que o Quartel treine Huscarls, os Godos ainda precisam de um Castelo para a tecnologia. Isso significa que um oponente pode reunir um grupo de arqueiros bem antes de o jogador godo ter a oportunidade de responder com Huscarls e, por isso, os Escaramuçadores de Elite continuam necessários contra arqueiros antes que o jogador possa criar um Castelo. Mesmo com os Huscarls em campo, eles podem ter dificuldade em se aproximar de um grande grupo de arqueiros sem números suficientes, então enviá-los aos poucos contra o inimigo deve ser evitado na Idade dos Castelos. Depois que Perfusão e Anarquia são pesquisadas, porém, os Godos podem produzi-los em quantidade suficiente para esmagar com facilidade praticamente qualquer exército de arqueiros.",
+  "Com 0 de armadura corpo a corpo base e pontos de vida relativamente baixos, não são recomendados para nenhum combate corpo a corpo, exceto possivelmente contra outras unidades corpo a corpo fracas (incluindo Cameleiros, Cavalaria Ligeira, Alabardeiros e Guerreiros Águia). Os Godos conseguem colocar Huscarls em campo de forma muito barata e rápida, então ainda podem conseguir esmagar unidades corpo a corpo comuns (como Paladinos ou Campeões) pela força do número. Em geral, porém, é mais eficiente em custo e em população criar Campeões e Alabardeiros para conter unidades corpo a corpo.",
+  "Em geral, devem ser evitadas unidades corpo a corpo com armadura maior (Boiardo, Cavaleiro Teutão), com bônus de ataque contra Huscarls (Guerreiro Jaguar, Catafractário, Samurai) ou simplesmente com alto dano (Guerreiro de Shotel, Leitis, Obuch (que ainda pode reduzir a alta armadura perfurante deles com seus ataques), Espadachim Urumi). Os Elefantes de Guerra e os Elefantes de Batalha também podem dizimá-los graças aos pontos de vida altos, aos ataques poderosos e ao dano em área, mas é preciso ter cuidado com os Alabardeiros, que costumam fazer parte da composição do exército de um jogador godo. As unidades corpo a corpo de longo alcance, a saber Lançadores de Machado, Gbetos, Mamelucos e Lançadores de Chakram, também são eficazes contra Huscarls, já que não sofrem dano bônus nem têm o ataque reduzido pela armadura perfurante do Huscarl.",
+  "Os Onagros também podem ser uma ameaça, pois causam alto dano do tipo corpo a corpo e grande dano em área. Os Escorpiões, porém, não são eficazes, pois causam dano perfurante mediano e podem ser facilmente neutralizados se não forem bem protegidos. Os Rabadoquins e as Carroças Hussitas também são ineficazes, por causa do baixo dano dos projéteis. Os Canhoneiros de Mão e os Fundeiros podem ser eficazes contra Huscarls por causa do bônus de ataque e do longo alcance, mas, como ambas as unidades sofrem enorme dano bônus (um Huskarl de Elite as mata em dois golpes), precisam ser reunidas em massa ou protegidas por unidades corpo a corpo para serem eficazes. Os Arqueiros de Arco Composto também ignoram a armadura perfurante do Huscarl, mas o alcance menor e o dano bônus que sofrerão dos Huscarls ainda fazem do Huscarl uma resposta eficaz. Os Chu Ko Nu podem ser difíceis de enfrentar em um grande grupo, já que os projéteis bônus se somam mesmo contra a armadura perfurante do Huscarl, mas morrem rápido se os Huscarls conseguirem fechar a distância."
+ ],
+ "historia": [
+  "Entre as tribos germânicas que invadiram o Império Romano do Ocidente e inauguraram a Idade das Trevas, entre elas os Godos, os líderes tribais mantinham uma comitiva pessoal de guerreiros conhecidos como huscarls. Esses homens serviam seus chefes com fanatismo em troca de uma grande parte de qualquer saque que a tribo conseguisse. Os huscarls treinavam continuamente para a batalha e tinham poucas outras obrigações. Um chefe, porém, precisava ter sucesso em obter saques, ou corria o risco de ser deposto ou abandonado. Com o avanço da Idade das Trevas, os huscarls foram absorvidos pelo sistema feudal como vassalos dos senhores. Continuaram sendo a força de combate pessoal de um senhor ou rei, mas muitas vezes passaram a ser responsáveis pelo próprio sustento nas terras que o chefe lhes concedia. Esse sistema substituiu grande parte da partilha de saques."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Huscarls e os Huskarls de Elite são treinados em 26 e 16 segundos, respectivamente.",
+    "Os Huscarls e os Huskarls de Elite têm 4 e 6 de armadura perfurante, respectivamente.",
+    "Os Huscarls e os Huskarls de Elite têm bônus de ataque de +3 e +4 contra Arqueiros, respectivamente.",
+    "Os Huscarls se movem a uma velocidade de 0,9.",
+    "Os Huscarls têm custo base de 80 de comida e 40 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Tanto os Huscarls de Elite quanto os não Elite agora são treinados em 16 segundos.",
+    "Os Huscarls e os Huskarls de Elite têm 6 e 8 de armadura perfurante, respectivamente.",
+    "Os Huscarls e os Huskarls de Elite têm bônus de ataque de +6 e +10 contra Arqueiros, respectivamente.",
+    "Os Huscarls agora se movem a uma velocidade de 1,05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935:",
+    "O custo base do Huscarl foi reduzido para 75 de comida e 35 de ouro.",
+    "Os Huscarls são treinados no Castelo em 13 segundos. O tempo de treinamento base no Quartel permanece inalterado, então a unidade tem o mesmo tempo de treinamento nos dois edifícios."
+   ]
+  }
+ ],
+ "trivia": [
+  "No quinto Documento de Design da Ensemble Studios (datado de 17 de julho de 1998), a unidade única planejada dos Godos era o Berserker, enquanto os Vikings deveriam ter apenas o Dracar. Não há características especificadas, mas é provável que o conceito inicial do Berserker tenha sido dividido entre o Berserker e o Huscarl.",
+  "A velocidade do Huscarl representa tanto a mobilidade dos Godos quanto as investidas rápidas, porém desorganizadas, dos \"bárbaros\" germânicos em comparação com a infantaria romana em formação.",
+  "A alta armadura perfurante provavelmente substitui a Parede de Escudos, que estava planejada como uma postura alternativa da linha da Milícia durante o desenvolvimento. Ela reduziria a velocidade da infantaria, mas a tornaria mais resistente a flechas.",
+  "Uma tecnologia única com a mesma inspiração histórica foi introduzida depois em The Viking Sagas para os Saxões, cuja unidade única Tropa da Forja tem a mesma inspiração do Huscarl.",
+  "Antes da Definitive Edition, os Huscarls treinados no Castelo e no Quartel não podiam ser agrupados; ou seja, clicar duas vezes em um não selecionava as unidades treinadas no outro edifício.",
+  "A palavra huskarl não é gótica, e sim do nórdico antigo, e significa \"homem da casa\". O karl do nórdico antigo e o ceorl do inglês antigo (> churl) descendem ambos do protogermânico *karilaz, que, porém, não teve reflexo em gótico.",
+  "Ainda assim, os Godos de fato se originaram da Escandinávia da Idade do Ferro. No entanto, os Godos falavam dialetos germânicos orientais, como seus primos Vândalos, enquanto os primos nórdicos dos Godos falavam dialetos germânicos setentrionais.",
+  "A palavra huskarl do nórdico antigo também foi emprestada ao inglês antigo, dando mais tarde a forma moderna \"housecarl\". Os housecarls eram comumente encontrados entre as comitivas dos senhores da guerra saxões e nórdicos até bem entrado o século XI. Os housecarls de Haroldo Godwinson, último rei saxão da Inglaterra, lutaram em Hastings, em 1066.",
+  "No reino visigodo de Toledo, o equivalente do Huscarl era o Gardingo < Gardingus (versão latinizada atestada, dada na Lex Visigothorum) < hipotético gótico *𐌲𐌰𐍂𐌳𐌹𐌲𐌲𐍃 *gardiggs (-𐌲𐌲- -gg- era pronunciado [ŋ]). O gótico *𐌲𐌰𐍂𐌳𐌹𐌲𐌲𐍃 *gardiggs provavelmente derivava da mesma raiz protogermânica *gard(a)-, que também deu *gardaz > gótico 𐌲𐌰𐍂𐌳𐍃 gards \"corte, casa > linhagem\", inglês antigo ġeard > yard etc.;",
+  "O Gardingo foi o único posto de origem germânica que sobreviveu no exército visigodo tardio, fortemente romanizado. Originalmente, os Gardingos eram guarda-costas dos reis que viviam no palácio e não tinham propriedades próprias, mas, com o passar do tempo, ganharam o direito de possuir e herdar terras, de recrutar as próprias tropas (chamadas Buccellarii, um posto romano tardio) e passaram a fazer parte da alta nobreza (Maiores). Ainda eram famosos pela lealdade, e diz a lenda que conseguiram levar embora o corpo do último rei, Rodrigo, depois da Batalha de Guadalete.",
+  "A unidade Huscarl do jogo está armada com uma espada spatha e um escudo, que de fato eram as armas principais dos Godos. Os huscarls históricos de língua nórdica provavelmente se armavam com machados, como a Guarda Varegue. Ele também veste uma túnica germânica e calças periskelis, um Spangenhelm, de forma imprecisa uma couraça muscular (em vez de uma cota de malha, mais apropriada), e sandálias, como se vê no avatar de aniversário. A versão de Elite usa um elmo e uma armadura lamelares no estilo lombardo e braçais de talas.",
+  "O Huscarl pode ser derrotado por uma unidade descartável de cavalaria totalmente melhorada, o Hussardo.",
+  "O Huscarl é afetado por todos os bônus militares, tecnologias únicas e bônus de equipe da civilização, pois é 30%/35% mais barato e ganha +2/+3 de ataque contra edifícios na Idade dos Castelos/Imperial, pode ser criado no Quartel com a tecnologia Anarquia, e a velocidade de treinamento mais que dobra com a tecnologia Perfusão e com o Quartel trabalhando 20% mais rápido pelo bônus de equipe dos Godos."
+ ]
+}

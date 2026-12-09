@@ -1,0 +1,122 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Cavalry Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Cavalry_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "O Arqueiro Montado Pesado é uma unidade de arqueiro montado de Age of Empires II que pode ser melhorada a partir do Arqueiro Montado no Campo de Arqueiros assim que se alcança a Idade Imperial.",
+  "Para os Quitais, a melhoria está disponível na Idade dos Castelos.",
+  "Muitas civilizações europeias têm o Besteiro Montado Pesado como alternativa e substituto.",
+  "Usar Arqueiros Montados Pesados é caro, pois eles são fortes em grande número, não isolados. Podem atacar e recuar graças à velocidade de movimento e também têm alta durabilidade quando engajados em combate. No entanto, Escaramuçadores de Elite e Onagros são devastadores contra arqueiros montados. Os Cameleiros Pesados também são ótimos contra arqueiros montados, já que são mais rápidos e causam dano bônus contra todas as unidades montadas, desde que não sejam derrotados no microgerenciamento. Em teoria, os Alabardeiros dão conta dos Arqueiros Montados Pesados, mas na prática costumam ser mortos antes de conseguir atacar, mesmo sem microgerenciamento.",
+  "Em comparação com seu antecessor, o Arqueiro Montado Pesado tem +10 pontos de vida, +1 de ataque, +2 de ataque contra Lanceiros, +1 de armadura corpo a corpo, +30% de precisão e -7 segundos de tempo de treinamento (treinamento 26% mais rápido). Isso o torna uma melhoria importante diante de unidades da linha do Lanceiro inimigas. O aumento da precisão base importa em especial para civilizações sem Anel de Arqueria (que leva a precisão a 100%) ou quando os Arqueiros Montados Pesados são usados antes de se pesquisar Anel de Arqueria. Os Georgianos e os Khmers são os que mais se beneficiam, pois os primeiros têm outros bônus de destaque e os segundos têm Arqueiros Montados que podem ser totalmente melhorados em outros aspectos.",
+  "Sua armadura é melhorada pela linha dos arqueiros, mas, em termos de dano bônus recebido, eles contam tanto como arqueiros quanto como cavalaria. Além disso, eles também são contados em uma classe especial de “arqueiro montado”, contra a qual Escaramuçadores de Elite e Arqueiros a Camelo causam dano bônus adicional.",
+  "A combinação mais popular com Arqueiros Montados Pesados é com Hussardos, a preferida de várias civilizações. Como os Arqueiros Montados Pesados custam madeira e ouro, a comida pode ser investida em Hussardos, que dão apoio corpo a corpo ao exército de Arqueiros Montados Pesados e formam uma força móvel e devastadora. Em substituição ao Hussardo, é possível usar unidades de cavalaria pesada se houver ouro suficiente. Isso é incomum, porém, já que ambas as unidades têm custos consideráveis em ouro."
+ ],
+ "historia": [
+  "Os arqueiros montados podiam ser uma força devastadora quando habilidosos e bem empregados, mas eram tão vulneráveis ao fogo de arqueiros quanto seus inimigos. Uma inovação para torná-los menos vulneráveis foi equipá-los com elmos e armaduras de peito. Isso criou o arqueiro montado pesado, que era menos ágil que seus equivalentes sem armadura, mas capaz de entrar em combate sofrendo menos baixas. Os bizantinos fizeram amplo uso de arqueiros montados pesados nos embates com os cavaleiros da Pérsia e das grandes planícies ao norte."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Arqueiros Montados Pesados custam 40 de madeira e 70 de ouro.",
+    "Os Arqueiros Montados Pesados se movem com velocidade de 1,43.",
+    "Os Arqueiros Montados Pesados são treinados em 34 segundos.",
+    "Os Arqueiros Montados Pesados têm 50% de precisão base.",
+    "Os Arqueiros Montados Pesados recebem o bônus de ataque padrão contra Arqueiros dos Escaramuçadores de Elite.",
+    "Está disponível para Bretões, Celtas, Chineses e Francos.",
+    "Sarracenos: Os Arqueiros Montados Pesados têm bônus de +4 de ataque contra construções padrão."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Arqueiros Montados Pesados se movem com velocidade de 1,4.",
+    "Os Arqueiros Montados Pesados são treinados em 27 segundos.",
+    "Os Arqueiros Montados Pesados causam bônus de ataque contra Lanceiros de +1. Com o patch 1.0b, ele foi aumentado para +2.",
+    "Os Arqueiros Montados recebem o bônus de ataque contra Arqueiros Montados (+2) dos Escaramuçadores de Elite.",
+    "Táticas Partas introduzida. Com o patch 1.0b, ela também dá aos Arqueiros Montados Pesados +4 de bônus de ataque contra Lanceiros.",
+    "Hunos: Os Arqueiros Montados Pesados são 30% mais baratos.",
+    "Espanhóis: Podem treinar Arqueiros Montados Pesados."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Arqueiros Montados Pesados custam 40 de madeira e 65 de ouro.",
+    "Hunos: Os Arqueiros Montados Pesados são 25% mais baratos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Os Arqueiros Montados Pesados custam 40 de madeira e 60 de ouro.",
+    "Hunos: Os Arqueiros Montados Pesados são 20% mais baratos."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamitas: Inicialmente, os Arqueiros Montados Pesados têm +15%/+20% de pontos de vida na Idade dos Castelos/Idade Imperial. Com o patch 5.8, têm +20% de pontos de vida."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Sarracenos: Os Arqueiros Montados Pesados têm bônus de +3 de ataque contra construções padrão."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 44725, a duração da animação de ataque dos Arqueiros Montados Pesados foi reduzida de 1,3 para 1,15, reduzindo o atraso de ataque em 13%. Com a atualização 50292, a duração da animação de ataque dos Arqueiros Montados Pesados foi aumentada de 1,15 para 1,17, aumentando o atraso de ataque em 1,7%.",
+    "Sarracenos: Com a atualização 44725, os Arqueiros Montados Pesados deixam de ganhar bônus de ataque contra construções padrão."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Poloneses: Podem treinar Arqueiros Montados Pesados."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 73855, o bônus de ataque dos Arqueiros Montados Pesados contra Lanceiros foi aumentado para +4 e o efeito de Táticas Partas contra eles foi reduzido para +2."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Magiares (novo bônus de equipe): Com a atualização 87863, os Arqueiros Montados Pesados são criados 25% mais rápido.",
+    "Com a atualização 93001, os Arqueiros Montados Pesados têm 80% de precisão base."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Japoneses: Com a atualização 95810, receberam um novo bônus: os Arqueiros Montados Pesados têm +2 de ataque contra arqueiros. Desde a atualização 99311, esse bônus exclui os Escaramuçadores.",
+    "Persas: Com a atualização 95810, matar unidades militares com um Arqueiro Montado Pesado fornece 5 de ouro por unidade. Com a atualização 99311, esse bônus foi removido."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, os Arqueiros Montados Pesados são treinados em 30 segundos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Foi removido das árvores tecnológicas de Bretões, Celtas, Francos, Poloneses e Espanhóis, sendo substituído pelo Besteiro Montado Pesado.",
+    "Chineses: Foi removido da árvore tecnológica.",
+    "Vietnamitas: Os Arqueiros Montados Pesados não têm mais pontos de vida aumentados."
+   ]
+  }
+ ],
+ "trivia": [
+  "Todas as civilizações novas introduzidas em The Last Khans têm acesso aos Arqueiros Montados Pesados.",
+  "Nenhuma das duas civilizações introduzidas em Lords of the West tem acesso ao Arqueiro Montado Pesado.",
+  "O Arqueiro Montado Pesado tártaro empata com o Ratha de Elite e com o Arqueiro a Elefante de Elite dos Gurjares na segunda maior armadura corpo a corpo entre todas as unidades de arqueiro do jogo, com um total de 6.",
+  "Todas as civilizações com os conjuntos de arquitetura africano, do Oriente Médio e da Ásia Central têm acesso ao Arqueiro Montado Pesado."
+ ]
+}

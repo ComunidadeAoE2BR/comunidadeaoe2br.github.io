@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Imperial Skirmisher",
+ "url": "https://ageofempires.fandom.com/wiki/Imperial_Skirmisher",
+ "visao": [
+  "İmparatorluk Akıncısı, Age of Empires II HD: Rise of the Rajas oyununda okçu karşıtı bir okçu piyade birimidir. İmparatorluk Çağı'na ulaşıldığında Okçuluk Binası'nda Elit Akıncı'dan yalnızca Vietnamlılar ve müttefikleri tarafından yükseltilebilir.",
+  "İmparatorluk Akıncısı paylaşılan bir özel birimdir; yani Vietnamlılar'ın müttefiki olan herhangi bir oyuncu için (Elit Akıncı eğitemeyen Türkler hariç) takım bonusu olarak mevcuttur.",
+  "Akıncılar okçular, Tüfekçi ve Konkistador gibi bazı barutlu birimler ve (bir dereceye kadar) Mızraklı Askerler dışındaki her şeye karşı çok zayıftır. Zayıf ve yavaş saldırıları ve minimum menzilleri nedeniyle piyadelere ve süvarilere neredeyse hiç hasar vermezler. Yine de okçulara karşı saldırı bonusları, onları okçu kullanan her rakibe karşı değerli kılabilir; özellikle oyuncunun uygarlık bonusları Akıncılara fayda sağlıyorsa.",
+  "Selefine kıyasla İmparatorluk Akıncılarının +1 saldırısı, +1 delici zırhı, okçulara karşı +1 bonus hasarı ve Okçu Süvarilere karşı +1 bonus hasarı vardır. Bu, Arbaletçilere karşı kayda değer bir artıştır; onlardan yarı hasar alırlar ve yaklaşık %28,5 daha fazla hasar verirler. İmparatorluk Akıncıları altına mal olmadığı için çöp birimlerdir ve bu nedenle altının kıtlaştığı oyunun geç aşamalarında özellikle önemli hale gelirler. İmparatorluk Akıncısı'nın ayrıca Mızraklı Askerlere karşı +4 saldırı bonusu vardır; bu da gruplarının yaklaşan Mızraklı Askerleri hızla yok etmesine olanak tanır, ancak minimum menzilleri ve düşük yakın dövüş zırhları onları bir ölçüde savunmasız bırakır.",
+  "Vietnamlılar'ın takım bonusu olarak İmparatorluk Akıncıları yalnızca oyuncunun bir Vietnam müttefiki varsa (Condottiero ve Genitour'un müttefiklerle paylaşılmasıyla aynı biçimde) ya da Vietnamlılar olarak oynuyorsa eğitilebilir. Ancak diğer paylaşılan birimlerin aksine Okçuluk Binası'nda her müttefik oyuncu için araştırılması gerekir. Ayrıca bir çöp birimdir; bu da onu takım oyunu ortamında 1v1 ortamına göre daha az kullanışlı kılar. İmparatorluk Akıncısı genel bir birim sayıldığından Samuray'ın saldırı bonusundan etkilenmez.",
+  "Ne yazık ki Türkler, Elit Akıncı'ya erişimleri olmadığı için ve İmparatorluk Akıncısı onun yükseltmesi olduğundan onu kullanamaz. Buna karşılık diğer uygarlıklar bu birimleri çok iyi kullanabilir; özellikle Aztekler, Britonlar, Bizanslılar, Dravidler, İnkalar, Koreliler, Litvanyalılar ve Mayalar. İlki özellikle, biraz sönük Arbaletçilere sahip olduğundan; oysa Atlatl ile güçlendirilmiş İmparatorluk Akıncıları maliyet verimliliği, eğitim süresi ve bonuslar dahil çoğu alanda üstündür."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "İmparatorluk Sonrası Çağ'ın başlangıç çağı olarak ayarlandığı oyunlarda, Elit Akıncı araştırma koşulu atlandığı için İmparatorluk Akıncısı Türkler için araştırılmış olur.",
+    "İmparatorluk Akıncılarının Mızraklı Adamlara ve Memluklara karşı özel bir saldırı bonusu yoktur."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Türkler: İmparatorluk Akıncısı teknoloji ağacında devre dışı bırakılmıştır; bu, onun araştırılmasını tamamen engeller.",
+    "Litvanyalılar: 36906 güncellemesiyle Kule Kalkanları +1 yerine +2 delici zırh verir."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mayalar: 44725 güncellemesiyle Hul'che Mızraklıları, Obsidyen Oklar'ın yerini almak üzere eklendi; Hul'che Mızraklıları, İmparatorluk Akıncılarına ikinci bir mermi attırarak onları geliştirir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "İnkalar:",
+    "61321 güncellemesiyle yeni takım bonusu İmparatorluk Akıncılarına +2 Görüş Alanı verir.",
+    "81058 güncellemesiyle takım bonusu değiştirildi.",
+    "81058 güncellemesiyle İmparatorluk Akıncıları yeni bir Akıncı zırh sınıfı alır."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "95810 güncellemesiyle İmparatorluk Akıncısı'nın Mızraklı Adamlara karşı bonus saldırısı 3'ten 4'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle İmparatorluk Akıncısı'nın Memluk zırh sınıfına karşı bonus hasarı 0'dan +3'e çıkarıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Litvanya İmparatorluk Akıncısı, toplam 11 ile oyundaki kuşatma olmayan tüm birimler arasında en yüksek delici zırha sahiptir.",
+  "Akıncılar, yalnızca 60 kaynağa mal olan ve altın gerektirmeyen, Mızraklı Adam hattıyla eşit olarak tüm askerî birimlerin en ucuz üçüncüsüdür; yalnızca Flaman Milis ve Karambit Savaşçısı'ndan sonra gelir (bunlar sırasıyla 55 ve 40 kaynağa mal olur, ancak çöp birimler değildir).",
+  "44725 güncellemesiyle tüm Yerli Amerikan uygarlıklarının, Akıncıların savaş gücüne fayda sağlayan bir Kale Çağı özel teknolojisi vardır."
+ ]
+}

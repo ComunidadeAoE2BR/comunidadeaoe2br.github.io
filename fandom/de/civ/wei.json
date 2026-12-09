@@ -1,0 +1,62 @@
+{
+ "tipo": "civ",
+ "titulo": "Wei",
+ "url": "https://ageofempires.fandom.com/wiki/Wei",
+ "visao": [
+  "Wei ist eine ostasiatische Zivilisation, die in Age of Empires II: Definitive Edition - The Three Kingdoms eingeführt wurde und auf dem Königreich Cao Wei während der Zeit der Drei Reiche sowie auf dem Xianbei-Tuoba-Wei der Nördlichen und Südlichen Dynastien basiert."
+ ],
+ "bonus": [
+  "#uu",
+  "Tiger-Kavallerie: Schwere Kavallerie, die beim Besiegen feindlicher Einheiten Trefferpunkte und Angriff gewinnt",
+  "Xianbei-Plünderer: Berittener Bogenschütze, der in regelmäßigen Abständen mehrere Pfeile schießt",
+  "Cao Cao (Held): Kavalleriekeld mit einem Baulimit von 1, der die Angriffsgeschwindigkeit nahegelegener Einheiten erhöht",
+  "#ut",
+  "Tuntian: Soldaten erzeugen passiv Nahrung.",
+  "Ming-Guang-Rüstung: Berittene Einheiten +4 Nahkampfrüstung.",
+  "#cb",
+  "Erhalte für jede erforschte Wirtschaftstechnologie einen kostenlosen Dorfbewohner",
+  "Hei-Guang-Kavallerie und Xianbei-Plünderer +20 %/30 % Trefferpunkte in der Ritter-/Imperialzeit",
+  "Zug-Trébuchets und Lou Chuans kosten -25 %",
+  "#tb",
+  "Kavallerieeinheiten +2 Angriff gegen Belagerungswaffen"
+ ],
+ "historia": [
+  "Obwohl er nicht der offizielle erste Kaiser von Wei war, gilt der Kriegsherr Cao Cao allgemein als Gründer des Königreichs Wei. Er machte sich während des Aufstands der Gelben Turbane im Jahr 184 n. Chr. einen Namen und kämpfte 190 n. Chr. an der Seite von Gestalten wie Liu Bei, Yuan Shao und Sun Jian gegen Dong Zhuo. Nach Dong Zhuos Tod wurde Cao Caos skrupelloser Ehrgeiz seinen alten Verbündeten deutlicher: Er startete einen brutalen Angriff gegen Tao Qian und die Provinz Xu unter dem Vorwand, Tao Qian sei angeblich am Tod von Cao Caos Vater beteiligt gewesen. Dieser Feldzug forderte den Tod Tausender Zivilisten. Im Jahr 196 n. Chr. bemächtigte er sich des Marionettenkaisers und ernannte sich zum Kanzler der Han, womit er faktisch die Kontrolle über das Han-Reich übernahm. Nachdem er verschiedene andere Kriegsherren unterworfen hatte, begann Cao Cao, sein Gebiet nach Norden gegen seinen früheren Verbündeten Yuan Shao auszudehnen. Er besiegte ihn in der Schlacht von Guan Du am Ufer des Gelben Flusses. Nach Yuan Shaos Niederlage waren dessen zerstrittene Söhne nicht in der Lage, sich gegen Cao Caos Bedrohung zu vereinen: Cao Cao konnte in etwa sieben Jahren alle nördlichen Gebiete unter der Kontrolle der Familie Yuan an sich reißen und Nordchina vereinen. Cao Caos Eroberung des Nordens verschaffte ihm Zugang zu einer mächtigen Kavallerie: Eine seiner berühmtesten Einheiten war seine geschätzte Tiger-Kavallerie, eine schwere Kavallerieeinheit, die als seine persönliche Garde diente. Die Unterwerfung der nördlichen Stämme erlaubte es ihm auch, Soldaten aus den eroberten Heeren zu übernehmen, etwa Plünderer vom Stamm der Xianbei, die er 207 n. Chr. in der Schlacht am Weißen Wolfsberg besiegte. Mit seinem verstärkten Heer wandte sich Cao Cao dann nach Süden und stieß 208 n. Chr. bei Chi Bi (der Schlacht an den Roten Klippen) mit Liu Bei und Sun Quan zusammen, wo er wegen seiner schwächeren Flotte und einer Krankheit in seinem Lager besiegt wurde. Er schaffte es nie, etwas südlich des Jangtsekiang zu erobern, wurde aber 216 n. Chr. von Kaiser Xian zum König von Wei ernannt. Cao Cao war nicht nur für sein militärisches Können berühmt: Er war auch ein begabter Dichter und ließ 210 n. Chr. in der Stadt Ye die berühmte Terrasse des Bronzevogels errichten. Die Terrasse diente als Ort, um Gedichte zu rezitieren und Cao Caos Leistungen zu ehren. Seine Söhne und Nachfolger setzten die Tradition hoher dichterischer Begabung fort. Nach Cao Caos Tod im Jahr 220 n. Chr. wurde das Reich Wei offiziell von Cao Caos Sohn und Nachfolger Cao Pi gegründet, nachdem Kaiser Xian ihm den Thron „abgetreten“ hatte. Cao Pi regierte nur sechs Jahre als Kaiser bis zu seinem Tod im Jahr 226 n. Chr. – ihm folgte sein Sohn Cao Rui, der bis 239 n. Chr. herrschte. Sein Adoptivsohn Cao Fang wurde zum Nachfolger bestimmt; er war jedoch erst sieben Jahre alt, weshalb ihm zwei Regenten zur Seite gestellt wurden: Cao Shuang und Sima Yi. Sima Yi hatte lange unter der Familie Cao gedient und war beim Heer und beim Militär beliebt. Im Jahr 249 n. Chr. bemächtigte er sich Cao Fangs und ermordete Cao Shuang. Diese Tat beendete faktisch die Wei-Dynastie: Es folgte eine Reihe von Marionettenkaisern, die von Sima Yi und seinen Nachkommen kontrolliert wurden, bis 266 n. Chr. Sima Yan, der Enkel von Sima Yi, Cao Huan zur Abdankung zwang. Sima Yan gründete daraufhin die Jin-Dynastie, die bis 420 n. Chr. bestand."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Bei der Veröffentlichung erhalten sie für jede erforschte Technologie von Mühle, Holzfällerlager und Bergarbeiterlager einen kostenlosen Dorfbewohner. Mit Update 153015 erhalten sie für jede erforschte Wirtschaftstechnologie einen kostenlosen Dorfbewohner.",
+    "Wei haben keinen Zugang zu Goldbergbau.",
+    "Mit Update 147949:",
+    "Angriff des Xianbei-Plünderers von 4 → 5 erhöht. Der Ansturmangriff feuert nun zusätzlich zu den bisherigen 5 Geschossen mit je 1 Schaden auch das Hauptgeschoss mit 5 Schaden ab, und der Ansturmangriff wird nun korrekt vom Parthischen Manöver beeinflusst.",
+    "Nahrungserzeugung von Tuntian pro Soldat von 1,2 Nahrung/Minute → 1,8 Nahrung/Minute erhöht, und die Kosten von 250 Nahrung, 300 Gold → 250 Nahrung, 300 Holz angepasst.",
+    "Erhalten Zugang zu Goldbergbau.",
+    "Bei der Veröffentlichung hatten der Xianbei-Plünderer und die (Schwere) Hei-Guang-Kavallerie in der Ritterzeit +15 % Trefferpunkte. Mit Update 153015 wurde dies auf +20 % erhöht. Außerdem wurde der Bonus der Imperialzeit für den Xianbei-Plünderer von +30 % auf +31,75 % erhöht, um sicherzustellen, dass die Trefferpunkte in der Imperialzeit durch die Änderung in der Ritterzeit nicht von 40 auf 39 sinken.",
+    "Xianbei-Plünderer kosten 60 Holz, 25 Gold und werden in 26 Sekunden ausgebildet.",
+    "(Elite-)Tiger-Kavallerie hat 115 (130) Trefferpunkte und wird in 15 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 kosten Xianbei-Plünderer 65 Holz, 25 Gold und werden in 29 Sekunden ausgebildet.",
+    "Mit Update 177723 hat die (Elite-)Tiger-Kavallerie 110 (125) Trefferpunkte und wird in 18 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 kosten Xianbei-Plünderer 65 Holz, 35 Gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol/Wappen von Wei zeigt die Farbe Blau, die in der Dynasty-Warriors-Reihe üblicherweise mit der Fraktion Wei verbunden wird.",
+  "Das Emblem der Benutzeroberfläche von Wei zeigt einen chinesischen Phönix (Fenghuang), wie er oft auf traditionellen chinesischen Dachbalkenmustern zu sehen ist.",
+  "Die Burg von Wei basiert auf einer modernen Rekonstruktion der Terrasse des Bronzevogels in Yecheng.",
+  "Das Weltwunder von Wei ist für die Zeit der Drei Reiche anachronistisch, da die Songyue-Pagode um 523 n. Chr. unter der Nördlichen Wei-Dynastie erbaut wurde, die vom nomadischen Volk der Xianbei beherrscht wurde und nicht vom von Han-Chinesen geführten Königreich Cao Wei.",
+  "Die Wei sind die dritte Zivilisation in Age of Empires II mit einem Weltwunder, das für die Zeit, auf der sie basieren, anachronistisch ist (die anderen sind die Slawen und die Inder, bevor das Gol Gumbaz ersetzt wurde)."
+ ]
+}

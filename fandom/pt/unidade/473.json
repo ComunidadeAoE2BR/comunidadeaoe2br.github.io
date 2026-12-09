@@ -1,0 +1,98 @@
+{
+ "tipo": "unidade",
+ "titulo": "Two-Handed Swordsman",
+ "url": "https://ageofempires.fandom.com/wiki/Two-Handed_Swordsman",
+ "visao": [
+  "O Espadachim de Duas Mãos é uma unidade de infantaria de Age of Empires II que pode ser melhorada a partir do Espadachim no Quartel assim que se alcança a Idade Imperial. É a melhoria de quarto nível da linha da Milícia.",
+  "Como melhoria, o Espadachim de Duas Mãos é razoável, com +3 de ataque, principalmente pelo custo. No entanto, os Espadachins de Duas Mãos não são vistos com muita frequência, porque a melhoria para Campeão fica disponível no momento em que a melhoria para Espadachim de Duas Mãos é pesquisada. Mesmo assim, ele aparece no início da Idade Imperial para enfrentar ataques de Alabardeiros com aríetes ou ataques totais de Guerreiros Águia (embora às vezes se prefira o Fidalgo com Linhagem para esse segundo caso), quando a melhoria para Campeão é desnecessária. Ele pode ser usado em massa pelos Malaios e pelos Búlgaros.",
+  "O caso dos Malaios é particularmente interessante, pois sua tecnologia única da Idade Imperial, Recrutamento Forçado, troca o custo em ouro da linha da Milícia por custo em comida, incluindo o Espadachim de Duas Mãos, o que torna viável uma tática de enxame dessas unidades nas “guerras de trash” do fim do jogo, nas quais elas derrotam com facilidade outras unidades trash (Alabardeiros, Hussardos e Escaramuçadores de Elite). Explicitamente, ela modifica o custo da linha da Milícia em +20 de comida e -20 de ouro.",
+  "Os Búlgaros também têm Espadachins de Duas Mãos bastante eficazes, pois recebem todas as melhorias da linha da Milícia de graça e ganham +5 de armadura corpo a corpo adicional se pesquisarem Bagains, o que lhes dá vantagem tanto no início quanto no fim da Idade Imperial."
+ ],
+ "historia": [
+  "À medida que as armaduras melhoravam, as armas também melhoravam. A espada de duas mãos foi uma inovação que permitia ao homem golpear com a força de ambos os braços, e não só de um. Era uma espada longa e pesada, que exigia um homem forte e bem treinado. O espadachim de duas mãos era um adversário formidável no combate corpo a corpo. Os espadachins de duas mãos não usavam escudo e contavam com a força do ataque para vencer o escudo e a armadura do oponente. Embora golpeasse menos vezes, cada golpe tinha o potencial de ser fatal, independentemente da armadura e das armas do defensor."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Espadachins de Duas Mãos têm 11 de ataque, armadura 0/0 e velocidade 0,9, e custam 60 de comida e 20 de ouro.",
+    "Os Espadachins de Duas Mãos têm +3 de ataque contra Construções Padrão.",
+    "O tempo de pesquisa da melhoria para Espadachim de Duas Mãos é de 75 segundos."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Espadachins de Duas Mãos têm +6 de ataque contra infantaria de choque.",
+    "Os Espadachins de Duas Mãos têm armadura 0/1."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Espadachins de Duas Mãos têm 12 de ataque.",
+    "Os Espadachins de Duas Mãos têm +4 de ataque contra construções padrão.",
+    "Os Espadachins de Duas Mãos têm +8 de ataque contra infantaria de choque.",
+    "Incas: O Espadachim de Duas Mãos está disponível."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Malaios: Recrutamento Forçado remove o custo em ouro dos Espadachins de Duas Mãos."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Suprimentos introduzida.",
+    "Búlgaros: Inicialmente, Bagains dava +3 de armadura aos Espadachins de Duas Mãos. Com a atualização 34055, passou a dar +5 de armadura.",
+    "Malaios: Recrutamento Forçado troca o custo em ouro dos Espadachins de Duas Mãos por custo adicional em comida."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 54480, os Espadachins de Duas Mãos têm armadura 1/1."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058:",
+    "O tempo de pesquisa do Espadachim de Duas Mãos foi reduzido para 60 segundos.",
+    "Perpontes é introduzida. Exige que Suprimentos seja pesquisada antes."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935:",
+    "Suprimentos é removida.",
+    "Perpontes não tem nenhum pré-requisito.",
+    "Os Espadachins de Duas Mãos têm 65 pontos de vida, velocidade 0,96 e custam 50 de comida e 20 de ouro.",
+    "A melhoria para Campeão leva 70 segundos e custa 650 de comida e 350 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Incas: Com a atualização 169123, perdem o acesso ao Espadachim de Duas Mãos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, os Espadachins de Duas Mãos têm +9 de ataque contra infantaria de choque."
+   ]
+  }
+ ],
+ "trivia": [
+  "A linha da Milícia é a única linha de unidades do jogo com mais de três estágios.",
+  "Os Malaios são a única civilização a ter a linha da Milícia (exceto o Campeão) como unidades trash depois de pesquisar Recrutamento Forçado.",
+  "Um Espadachim de Duas Mãos malaio totalmente melhorado e com Recrutamento Forçado chega a 16 de ataque, o maior entre todas as unidades trash.",
+  "Todas as unidades da linha da Milícia têm luvas de proteção, exceto o Espadachim de Duas Mãos.",
+  "A melhoria para Espadachim de Duas Mãos é a única que não melhora os atributos defensivos da unidade. A única melhoria é o ataque aumentado, tanto o ataque corpo a corpo base quanto os bônus de ataque.",
+  "Um Espadachim de Duas Mãos búlgaro totalmente melhorado chega a 9 de armadura corpo a corpo, a segunda maior armadura corpo a corpo entre todas as unidades de infantaria e a quarta entre todas as unidades terrestres, superado apenas pela Cavalaria Hei Guang (Pesada) dos Wei com Armadura de Ming Guang (10 de armadura corpo a corpo), pelo Boiardo de Elite (11 de armadura corpo a corpo) e pelo Cavaleiro Teutão de Elite (13 de armadura corpo a corpo)."
+ ]
+}

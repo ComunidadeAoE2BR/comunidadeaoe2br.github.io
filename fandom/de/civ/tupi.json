@@ -1,0 +1,50 @@
+{
+ "tipo": "civ",
+ "titulo": "Tupi (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Tupi_(Age_of_Empires_II)",
+ "visao": [
+  "Die Tupi sind eine südamerikanische Zivilisation, die mit Age of Empires II: Definitive Edition - The Last Chieftains eingeführt wurde. Sie basieren auf den Tupi-Völkern Südamerikas, einer großen Gruppe präkolumbischer Stämme, die hauptsächlich im Amazonas-Regenwald und an der Atlantikküste Brasiliens lebten. Sie setzen auf Bogenschützen, genauer gesagt auf Fußbogenschützen, und Infanterie.",
+  "Sie erscheinen außerdem als Nebenzivilisation in Age of Empires III."
+ ],
+ "bonus": [
+  "#uu",
+  "Schwarzholz-Bogenschütze: Günstiger Fernkämpfer, der paarweise ausgebildet wird und je 0,5 Bevölkerung kostet",
+  "Ibirapema-Krieger: Schwerer Infanterist, der vor sich Flächenschaden verursacht",
+  "#ut",
+  "Caciques: Die Linie des Champi-Spähers und Schleuderer greifen 25 % schneller an.",
+  "Kurare: Fußbogenschützen und Befestigungen verursachen Giftschaden.",
+  "#cb",
+  "Beginne mit +25 von jeder Ressource, sobald das erste Dorfzentrum gebaut ist.",
+  "Dorfbewohner können sich in Siedlungen verschanzen (max. 5).",
+  "Gefallene Einheiten, außer Schiffe und Belagerungswaffen, geben 15 % ihrer Kosten zurück.",
+  "Technologien von Schießstand und Kaserne kosten -50 % Nahrung.",
+  "#tb",
+  "Die Linie des Beobachtungsturms, Kanonentürme, Krepostis, Donjons und Burgen bieten +10 Bevölkerungsplatz."
+ ],
+ "historia": [
+  "„Tupi“ ist ein Sammelbegriff für eine Reihe indigener Stämme, die die brasilianische Küste bewohnten. Die verschiedenen Stämme bildeten zwei große Gruppen, nachdem französische und portugiesische Kolonisten mit ihnen in Kontakt getreten waren: die Temiminó (zu denen der Stamm der Maracajás gehörte, der vom berühmten Araribóia angeführt wurde) und die Tamoio (zu denen der Stamm der Tupinambás gehörte, der vom eher berüchtigten Cunhambebe angeführt wurde). Eine der wichtigsten Quellen über die Tupi stammt von Hans Staden, einem deutschen Entdecker, der von Cunhambebe von 1552 n. Chr. bis 1555 n. Chr. gefangen und als Geisel gehalten wurde. Nachdem er schließlich entkommen und nach Europa zurückgekehrt war, schrieb er über seine Erlebnisse beim Leben mit den Tupi. Sein 1557 veröffentlichtes Buch enthielt Dutzende von Holzschnitten, die seine Erfahrungen illustrierten. Dieser Text bietet zusammen mit anderen Primärquellen portugiesischer Missionare und Entdecker wertvolle Einblicke in die Kultur der Tupi. Die Tupi waren außergewöhnlich wilde Krieger – portugiesische Siedler bemerkten, dass zwei oder mehr ihrer Männer Mühe hätten, sich einem einzigen Tupi-Soldaten zu stellen. Die Tupi verwendeten zwei Hauptwaffen: Pfeil und Bogen sowie die Ibirapema, eine einzigartige hölzerne Keule. Tupi-Bögen wurden meist aus Schwarzholz gefertigt und waren größer als traditionelle europäische Bögen. Manchmal stellten sie Brandpfeile her, indem sie Baumwolle an eine Pfeilspitze banden, in Wachs tauchten und dann entzündeten. Außerdem fertigten sie Giftpfeile, indem sie Stachelrochendornen als Pfeilspitzen verwendeten. Während die Tupi-Bögen vielseitige Waffen waren, die im Krieg ebenso wie bei der Jagd und beim Fischfang verwendet wurden, war die Ibirapema mit zeremonieller Bedeutung aufgeladen. Sie wurde mit Federn und bunter Farbe verziert und bei rituellen Tötungen von Feinden eingesetzt. Die Tupi setzten die Ibirapema auch in Nahkampfsituationen ein. Wegen ihrer Nähe zum Ozean waren die Tupi bei der Nahrung auf das Meeresleben angewiesen: Sie fischten und jagten Seekühe in Kanus und sammelten Krabben, Garnelen und andere Schalentiere in Mangrovenwäldern. Außerdem betrieben sie Brandrodungsfeldbau und bauten Mais, Bohnen und Kürbis an. Obwohl sie nicht für ihre Kunstwerke bekannt waren, schätzten die Tupi ein künstlerisches Objekt besonders hoch: ihre rituellen Federumhänge, die aus den Federn des Scharlachibisses gefertigt wurden. Als die europäischen Kolonisten ankamen, interessierten sie sich vor allem für Brasilholz als Exportgut, das zum Färben von Stoffen verwendet wurde. Sowohl die Franzosen als auch die Portugiesen versuchten im späten 16. Jahrhundert, in der Guanabara-Bucht nahe dem heutigen Rio de Janeiro Fuß zu fassen. Die europäischen Kolonisten nutzten die langjährigen Rivalitäten zwischen den Tupi-Stämmen aus und überzeugten jeweils einige davon, für sie zu kämpfen. Die Stämme der Temiminó kämpften mit den Portugiesen, während die Tamoio mit den Franzosen kämpften. Zwischen den beiden Gruppen folgten mehrere Schlachten, darunter die Schlacht um Fort Coligny (1560 n. Chr.) und die Schlacht der Kanus (1566 n. Chr.). Der Konflikt gipfelte 1567 n. Chr. in der Schlacht um Rio de Janeiro, die die Portugiesen und die Temiminó gewannen, großenteils dank der heldenhaften Führung des Temiminó-Häuptlings Araribóia. Die Portugiesen gründeten daraufhin die Stadt Rio de Janeiro und teilten Araribóia und dem Volk der Temiminó wegen ihrer Rolle im Konflikt ein großes Stück Land zu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Schwarzholz-Bogenschützen (Nicht-Elite) werden in 14 Sekunden ausgebildet.",
+    "Anfangs gibt jeder Schwarzholz-Bogenschütze beim Tod 15 % seiner Kosten in Ressourcen zurück, was bei zwei getöteten Schwarzholz-Bogenschützen einer Rückerstattung von 30 % entspricht. Mit Update 170934 gibt jeder Schwarzholz-Bogenschütze 7,5 % seiner Kosten zurück, was bei zwei getöteten einer Rückerstattung von 15 % entspricht.",
+    "Mit Update 177723 werden Schwarzholz-Bogenschützen (Nicht-Elite) in 18 Sekunden ausgebildet."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Tupi ähnelt künstlerischen Motiven der Gesichtsbemalung der Guaraní.",
+  "Das Bild der Benutzeroberfläche zeigt ein Paar Ibirapema-Keulen, die Waffe des Ibirapema-Kriegers.",
+  "Die Burg der Tupi scheint auf einer Illustration eines typischen Tupi-Dorfes des 16. Jahrhunderts von Theodor de Bry zu basieren.",
+  "Das Weltwunder der Tupi scheint auf den Iguazú-Fällen zu basieren, einer berühmten Gruppe großer Wasserfälle an der Grenze von Paraguay, Argentinien und Brasilien, die als eines der Sieben Naturwunder der Welt gelten.",
+  "Damit wäre es das erste Weltwunder im Spiel, das hauptsächlich auf einem Naturdenkmal statt auf einem Gebäude basiert.",
+  "Bei dem Bauwerk darauf könnte es sich um eine Oca oder Maloca handeln.",
+  "Die Treppe könnte auf dem Pico da Tijuca basieren, der weder zu den Iguazú-Fällen gehört noch in ihrer Nähe liegt.",
+  "Die Tupi sind eine von nur vier Zivilisationen, deren Weltwunder nicht auf einem realen Monument basiert (die anderen sind die Mongolen, die Mapuche und die Dänen).",
+  "Das Weltwunder der Tupi ist außerdem das erste Weltwunder in Age of Empires II, das neben seiner Zerstörungsanimation ein animiertes Sprite hat. Das Weltwunder der Azteken hat in der Definitive Edition animierte Flammen, die jedoch als Partikeleffekte umgesetzt sind, während das Sprite des Weltwunders selbst nicht animiert ist.",
+  "Mehrere der Namen der KI-Spieler der Tupi beziehen sich auf Stämme oder Volksgruppen statt auf einzelne Personen. Außerdem lautet einer der Spielernamen Cabelo de Velha, der im 17. Jahrhundert lebte, also außerhalb des durch die Kampagnen von Age of Empires II festgelegten Zeitrahmens.",
+  "Die einzigartige Wegpunktflagge der Tupi könnte vom Enduape (einer Art Federrock) inspiriert sein. Sie sieht auch einem Sonnenschirm ähnlich."
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "tipo": "unidade",
+ "titulo": "Samurai (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Samurai_(Age_of_Empires_II)",
+ "visao": [
+  "O Samurai é a unidade única dos Japoneses em Age of Empires II: The Age of Kings. É uma unidade de infantaria de ataque rápido, com bônus de ataque contra outras unidades únicas.",
+  "Os Samurais podem ser melhorados para Samurais de Elite na Idade Imperial.",
+  "Os Samurais devem ser usados para ir atrás dos inimigos mais fortes do fim da partida, pois têm bônus de ataque contra outras unidades únicas. À primeira vista, o Samurai parece semelhante em combate ao espadachim equivalente do Quartel (o Espadachim na Idade dos Castelos e o Campeão na Idade Imperial). O Samurai comum tem +1 de dano sobre o Espadachim, além de uma cadência de ataque mais rápida. O Samurai de Elite, por sua vez, causa 2 de dano a menos que os Campeões, mas, mesmo com dano menor, o Samurai de Elite vence graças à cadência de ataque muito mais rápida. O bônus japonês de velocidade de ataque da infantaria os torna melhores no combate corpo a corpo que os espadachins da maioria das outras civilizações, embora ao custo de ter 1 de armadura perfurante a menos que um Campeão com Perpontes, o que deixa os Samurais mais vulneráveis a ataques perfurantes.",
+  "O Samurai já tem, por natureza, uma cadência de ataque mais rápida que a da maioria das infantarias, mas, combinada ao bônus de civilização japonês de 33% de velocidade de ataque, ela resulta em um ataque fulminante. Por causa do bônus de ataque contra unidades únicas (10 para o comum, 12 para o de Elite), o Samurai se sai melhor no fim da partida, quando as unidades únicas têm papel maior no combate. Esse bônus de ataque o torna eficiente em custo até contra unidades únicas anti-infantaria, como o Catafractário e o Guerreiro Jaguar (embora só sejam eficientes em custo se puderem superar o inimigo em número). No entanto, não são eficientes em custo contra o Lançador de Chakram e o Fundeiro, por causa dos ataques à distância e do bônus contra infantaria. Como a maioria das infantarias de espada, sofrem contra a linha do Cavaleiro, os Escorpiões e os arqueiros. Os Legionários podem destruí-los, pois não são classificados como unidades únicas, além de terem dano bônus contra infantaria, serem mais baratos e mais fáceis de treinar em vários Quartéis e ainda serem reforçados pelos Comitatenses e pelo aumento de velocidade de ataque da aura do Centurião.",
+  "Os Samurais têm bom desempenho quando combinados com Piqueiros (que também recebem o bônus de ataque da infantaria japonesa) para responder à cavalaria, mas, contra arqueiros, precisam de apoio à distância. Devem ser apoiados pelos fortes arqueiros japoneses (em especial os Arqueiros Montados, que têm +2 de ataque contra arqueiros), pelos Escaramuçadores de Elite ou por Escorpiões ao enfrentar um oponente que use arqueiros. Desde a atualização 141935, os Samurais ganham 25% de velocidade ao investir contra uma unidade inimiga e +1 de ataque. Isso compensa a baixa armadura perfurante, permitindo que fechem a distância melhor contra grupos moderados de arqueiros e que repelam armas de cerco melhor que outras unidades de infantaria, além de ajudar a se saírem melhor contra unidades únicas de longo alcance.",
+  "As melhorias únicas (por serem melhorias de unidades comuns), os edifícios únicos e os Batedores a Camelo não sofrem dano bônus dos Samurais."
+ ],
+ "historia": [
+  "Quando os cavaleiros ganhavam domínio como senhores e guerreiros na Europa, uma mudança social e militar semelhante ocorria ao mesmo tempo no Japão. Um governo central fraco e a disputa pelo controle das terras fizeram surgir no Japão uma classe militar dominante local chamada samurai. Esses homens de berço nobre treinavam continuamente nas artes militares, bem como em diversas artes culturais. Davam grande ênfase à honra e à tradição, assim como os cavaleiros europeus com o código de cavalaria. Os samurais lutavam com diversas armas, entre elas o arco e suas espadas curvas únicas, feitas do aço mais resistente. Procuravam inimigos de alta patente no campo de batalha para duelos pessoais e eram treinados para buscar a morte em combate, a fim de aumentar a agressividade e evitar a hesitação.",
+  "Os primeiros samurais (japonês: 侍, lit. \"servo\"), do fim do período Heian e do início do período Kamakura, geralmente combatiam montados e usavam o arco como arma principal. Em outras palavras, esses samurais estavam mais próximos dos Arqueiros Montados (mas, ao contrário dos equivalentes mongóis, nunca formaram um grande grupo ou horda) do que da infantaria. Eles chamavam sua arte da guerra de kyūba no michi, \"o caminho do arco e do cavalo\". Quando lutavam, primeiro disparavam flechas contra o oponente; quando as flechas acabavam, desmontavam e usavam espadas em um duelo corpo a corpo para decidir o vencedor. No entanto, com o passar do tempo, o número de samurais aumentou e sua riqueza média diminuiu (durante a era medieval, os bens de um samurai eram divididos igualmente entre seus filhos); cada vez mais samurais não podiam arcar com o aprendizado do tiro com arco a cavalo, que era caro demais. Além disso, as táticas de guerra mudaram: originalmente, os guerreiros japoneses lutavam em pequeno número, mas, na era Sengoku, as guerras com grandes contingentes (principalmente de infantaria) se tornaram predominantes. Nesse novo tipo de guerra, o tiro com arco a cavalo se tornou totalmente impraticável, pois treinar um arqueiro montado custava o mesmo que treinar vários arcabuzeiros, sem falar no alto custo dos cavalos perdidos e na inferioridade comparativa do arco para penetrar armaduras. No fim, a imagem do samurai mudou para a familiar, a de guerreiros a pé empunhando a katana.",
+  "A parte da citação acima \"(...) e eram treinados para buscar a morte em combate, a fim de aumentar a agressividade e evitar a hesitação\" parece se basear nos escritos de Yamamoto Tsunetomo no Hagakure, especificamente em \"O Caminho do Samurai está na morte. Quando se trata de uma coisa ou outra, só há a rápida escolha pela morte. Não é particularmente difícil. Seja determinado e avance. Dizer que morrer sem alcançar o próprio objetivo é morrer como um cão é o jeito frívolo dos sofisticados\".",
+  "Embora o próprio Tsunetomo fosse um samurai, ele viveu em tempos de paz, tendo nascido meio século depois do fim do Sengoku Jidai, e o que está escrito no Hagakure reflete apenas a visão pessoal dele, não a da maioria dos samurais, muito menos a do restante da sociedade japonesa. Por exemplo, Tsunetomo defendia a prática do Junshi e quase a tentou em si mesmo, enquanto a maioria das classes altas do Japão a criticou e a proibiu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Samurais são treinados em 16 segundos.",
+    "Os Samurais têm 0 de armadura perfurante, cadência de tiro de 1,5 (2 na base) e velocidade de movimento de 0,9.",
+    "Os Samurais têm bônus de ataque de +5 (+6 para o de Elite) contra unidades únicas.",
+    "Os Samurais não Elite têm 60 pontos de vida e 8 de ataque.",
+    "A melhoria para Samurai de Elite custa 950 de comida e 875 de ouro.",
+    "Os Samurais (de Elite) custam 60 de comida e 30 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Samurais são treinados em 9 segundos.",
+    "Os Samurais têm 1 de armadura perfurante, cadência de tiro de 1,43 (1,9 na base) e velocidade de movimento de 1.",
+    "Os Samurais têm bônus de ataque de +10 (+12 para o de Elite) contra unidades únicas."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Incêndio é introduzido."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Rastreamento removido; em vez disso, toda a infantaria passa a receber +2 de linha de visão a partir da Idade Feudal."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 56005, os Samurais não Elite têm 70 pontos de vida e 10 de ataque, e a melhoria para Samurai de Elite custa 750 de comida e 650 de ouro."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, os Samurais (de Elite) custam 50 de comida e 30 de ouro."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, os Samurais (de Elite) custam 45 de comida e 30 de ouro e ganham 25% a mais de velocidade de movimento e +1 de ataque ao investir contra uma unidade inimiga."
+   ]
+  }
+ ],
+ "trivia": [
+  "Uma das animações de morte do Samurai o mostra cravando a própria espada no corpo e depois caindo no chão. Era o jeito samurai de cometer suicídio ritual ao ser derrotado, conhecido como seppuku (\"corte do ventre\") ou, de modo mais informal, harakiri.",
+  "Essa animação foi substituída por uma queda mais convencional na Definitive Edition.",
+  "O Samurai é a única unidade com bônus de ataque contra outras unidades únicas. No entanto, esse bônus não se aplica ao Cameleiro Imperial, ao Escaramuçador Imperial, ao Obuseiro, ao Hussardo Alado, ao Batedor a Camelo, ao Legionário, ao Savar nem ao Barco Dragão, pois são melhorias únicas ou precursores de unidades comuns.",
+  "Com cadência de tiro de 1,43 segundo por golpe, o Samurai empata com o Condotiero treinado pelos Japoneses como a unidade de infantaria de ataque mais rápido do jogo.",
+  "O Samurai foi originalmente concebido com ataques corpo a corpo e à distância, até que os desenvolvedores removeram o ataque à distância por ser difícil e trabalhoso demais para os jogadores usarem. O risco de ordenar rapidamente que um Samurai atacasse um aríete com o ataque corpo a corpo, cuidar de outras coisas e depois descobrir que ele havia recebido, por engano, a ordem de atacar com o arco em vez da espada foi considerado difícil demais de administrar.",
+  "Essa mecânica de jogo foi reaproveitada pelo Ratha em Dynasties of India.",
+  "Na vida real, os samurais medievais eram essencialmente arqueiros montados (veja a seção de história). Como explicado acima, os desenvolvedores originais tentaram captar essas características, mas não conseguiram fazê-las funcionar direito.",
+  "Desde a atualização 95810, os Arqueiros Montados Japoneses receberam um bônus de ataque contra arqueiros, imitando o bônus de ataque do próprio Samurai contra unidades únicas.",
+  "Historicamente, os samurais não eram muito numerosos, pois os exércitos japoneses eram compostos principalmente de soldados de infantaria recrutados entre o povo comum (os ashigaru, como seriam conhecidos desde o século XIV).",
+  "O modelo do Samurai de Elite apresenta uma máscara de batalha distinta, chamada men-yoroi, e um estandarte nas costas, chamado sashimono.",
+  "Os modelos de samurai (tanto no original quanto na Definitive Edition) usam as armas com o fio para baixo, o que sugere que as armas são tachi. Isso é historicamente correto tanto para os samurais antigos quanto para os mais tardios, já que o tachi precedeu a katana, que é mais curta, usada com o fio para cima e datável do período Muromachi (1336-1573). No entanto, a espada no retrato da unidade na Definitive Edition é curta demais para ser um tachi histórico.",
+  "Antes da Definitive Edition, o Samurai segurava uma katana ou tachi de combate comum, com todos os adornos, conhecidos como koshirae. Na Definitive Edition, seu modelo está equipado com um cabo e uma bainha simples de madeira, chamados shirisaya, que eram feitos de madeira macia e usados apenas para transportar a lâmina, não em combate.",
+  "A capacidade do Samurai de investir contra unidades inimigas com mais ataque e velocidade é semelhante à habilidade Charge do Carolean sueco e ao Surat Assault do Fuzileiro Nizam otomano em Age of Empires III: Definitive Edition."
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Halberdier (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Halberdier_(Age_of_Empires_II)",
+ "visao": [
+  "O Alabardeiro é uma unidade de infantaria em Age of Empires II: The Conquerors que pode ser melhorada a partir do Piqueiro no Quartel, no Donjon (disponível apenas para os Sicilianos) e no Povoado (este último apenas para os Mapuches) ao alcançar a Idade Imperial.",
+  "Os Alabardeiros são fracos contra todas as unidades, exceto a cavalaria, mas compensam sendo uma das unidades militares mais baratas do jogo por população. Além disso, não exigem ouro para serem treinados, o que os torna unidades descartáveis.",
+  "Como os antecessores, os Piqueiros, a principal função dos Alabardeiros é conter unidades de cavalaria. A melhoria lhes dá +10 contra Cavalaria, +8 contra Unidades de Camelo e um total de +13 de dano bônus adicional contra unidades de elefante. Isso faz com que a melhoria quase sempre valha a pena, embora o custo alto possa dificultar a justificativa, dependendo da quantidade de cavalaria que o inimigo estiver usando. O bônus de ataque contra cavalaria, de 32, é tão grande que dois Alabardeiros conseguem derrubar até um Paladino. No entanto, eles continuam sem poder forçar um combate, como os antecessores, então só servem para defender outras unidades que, de outro modo, fraquejariam contra a cavalaria. Podem ser combinados com unidades de cerco e protegê-las de ataques da cavalaria corpo a corpo. Tornam-se muito mais valiosos no fim da Idade Imperial, pois nessa fase o ouro costuma estar muito escasso, resultando muitas vezes em guerras de unidades descartáveis. Nelas, os Alabardeiros têm vantagem contra Hussardos.",
+  "Os Alabardeiros precisam ser reunidos em massa para serem eficazes, mas têm bom custo-benefício contra todas as unidades de cavalaria, até contra Catafractários. A cavalaria de longo alcance, como os Arqueiros Montados, consegue lidar com eles, porém, se bem controlada. Os Alabardeiros se saem mal contra toda a outra infantaria, por causa do dano base muito baixo e da falta de dano bônus contra infantaria. Os arqueiros, sobretudo em massa, dão conta deles rapidamente, não só pela baixa armadura perfurante e pelos poucos pontos de vida, mas também porque recebem dano anti-Lanceiro dos arqueiros."
+ ],
+ "historia": [
+  "A alabarda era uma arma de haste inventada na Idade Média para uso contra homens de armadura, especialmente montados. Consistia em uma haste de seis pés com uma cabeça de machado na frente, uma ponta de lança no topo e uma ponta fina atrás. A lança era usada para afastar a cavalaria. A ponta fina traseira podia ser baixada sobre um homem de armadura para penetrar até as armaduras mais resistentes. A cabeça de machado, abatida com as duas mãos, podia cortar armaduras, braços e elmos. Empunhar a alabarda deixava o soldado momentaneamente exposto, então ela era usada de preferência em formação, com outros homens por perto para protegê-lo."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "O Alabardeiro é introduzido como melhoria do Piqueiro.",
+    "Os Alabardeiros têm +16 de bônus de ataque contra navios.",
+    "Com a atualização 1.0b, todas as unidades do Campo de Arqueiros causam +1 de bônus de ataque adicional contra Lanceiros.",
+    "Originalmente, Táticas Partas só aumentava a armadura dos arqueiros montados. Com a atualização 1.0b, Arqueiros Montados (Pesados) e Mangudai (de Elite) com Táticas Partas causam +4 e +2 de bônus de ataque adicional contra Alabardeiros, respectivamente.",
+    "Francos: inicialmente, não podem treinar Alabardeiros. Com a atualização 1.0b, ele é adicionado à árvore tecnológica deles.",
+    "Sarracenos: os Alabardeiros têm +21 de ataque contra Mamelucos, por causa dos +32 de ataque dos primeiros contra Cavalaria e dos +11 de armadura de cavalaria dos segundos. Isso se soma ao dano bônus contra navios e unidades de camelo."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Alabardeiros têm +17 de bônus de ataque contra navios."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Malineses: inicialmente, podem treinar Alabardeiros. Com a atualização 4.8, ele é removido da árvore tecnológica deles."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Com a atualização 5.7, os Alabardeiros têm +26 de bônus de ataque contra unidades de camelo.",
+    "Com a atualização 5.8:",
+    "A classe de armadura do Navio de Pesca é separada da classe de armadura de navios. Os Alabardeiros têm contra a nova classe de armadura o mesmo bônus que tinham contra a classe de armadura de navios.",
+    "Sarracenos: o bônus de ataque contra Cavalaria foi reduzido para +16 ao substituir a classe de armadura de cavalaria dos Mamelucos por uma classe de armadura de Mamelucos. Isso se soma ao dano bônus contra unidades de camelo."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Rastreamento removido; toda a infantaria recebe +2 de linha de visão ao alcançar a Idade Feudal.",
+    "Sarracenos: os Alabardeiros têm +11 de bônus de ataque contra Mamelucos.",
+    "Tártaros: inicialmente, não podem treinar Alabardeiros. Com a atualização 35584, ele é adicionado à árvore tecnológica deles."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Hindustânis: inicialmente, podem treinar Alabardeiros. Com a atualização 66692, ele é removido da árvore tecnológica deles.",
+    "Sicilianos: com a atualização 81058, os Donjons agora podem treinar Alabardeiros."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sarracenos: com a atualização 153015, os Alabardeiros têm +7 de bônus de ataque contra Mamelucos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, a classe de armadura do Navio de Pesca se torna redundante e os Alabardeiros não têm mais nenhum bônus contra ela."
+   ]
+  }
+ ],
+ "trivia": [
+  "As unidades da linha do Lanceiro são as segundas mais baratas de todas as unidades militares, empatadas com a linha do Escaramuçador, custando apenas 60 recursos e nenhum ouro, ficando atrás apenas do Guerreiro de Karambit (que custa 40 recursos, mas não é uma unidade descartável).",
+  "As unidades da linha do Lanceiro são as únicas unidades descartáveis e também as únicas unidades comuns de infantaria sem nenhuma armadura perfurante base.",
+  "O Alabardeiro em uma versão alfa de The Age of Kings custa ouro e é conhecido como \"Halberdman\".",
+  "Os Alabardeiros causam um total de 129 de dano bônus (131 com Incêndio) contra unidades com 0 de armadura base (como Ornlu, o Lobo).",
+  "O Alabardeiro Birmanês empata com o Hussardo Alado Polonês no quarto maior ataque entre todas as unidades descartáveis (com 13 de ataque), sendo superado pela Cavalaria Ligeira Malinesa com Farimba (com 14 de ataque), pelo Hussardo Magiar de Elite com Exército Corvínio (com 15 de ataque) e pelo Espadachim de Duas Mãos Malaio com Recrutamento Forçado (com 16 de ataque).",
+  "Os Alabardeiros Teutões, junto com o Batedor a Cavalo Teutão, têm a maior armadura corpo a corpo entre as unidades descartáveis, com 5 de armadura corpo a corpo.",
+  "Os Francos e os Tártaros são as únicas civilizações que passaram a ter acesso ao Alabardeiro em atualizações posteriores ao lançamento.",
+  "Os Francos na atualização 1.0 eram a única civilização com Paladino sem Alabardeiros. Nunca mais houve uma civilização assim.",
+  "Desde a atualização 35584, os Tártaros têm acesso aos Alabardeiros, o que o torna disponível para todas as civilizações introduzidas em The Last Khans.",
+  "Os Malineses e os Hindustânis são as únicas civilizações que perderam o acesso ao Alabardeiro em atualizações posteriores.",
+  "A maioria das civilizações que têm bônus diretos ou tecnologias únicas para seus Cameleiros Pesados (isto é, Quitais, Malineses, Sarracenos, Gurjares, Berberes e Hindustânis) não tem acesso aos Alabardeiros. Os Bizantinos e os Etíopes são as únicas exceções, principalmente porque lhes faltam Linhagem e outras tecnologias importantes da Ferraria para seus Cameleiros Pesados (Alto-Forno para os primeiros e Barda de Placas para os últimos).",
+  "Originalmente, os Malineses também tinham acesso tanto aos Alabardeiros quanto aos Cameleiros Pesados, com um bônus e uma tecnologia única que melhoravam a força em combate. Isso foi removido porque Alabardeiros com armadura perfurante extra tornavam os Escaramuçadores bem menos eficazes, além de serem fortes demais em incursões e de ofuscarem o Cameleiro Pesado Malinês com ataque extra, entre outras preocupações de equilíbrio, como ofensivas no início da Idade Imperial com Alabardeiros e Aríetes de Metal e exércitos sem respostas eficazes contra Campeões e Alabardeiros. Os Malineses perderam a melhoria para Alabardeiro com a atualização 4.8.",
+  "Os Indianos, e depois, originalmente, os Hindustânis, eram as únicas civilizações com acesso a Alabardeiros e a Cameleiros fortes, o que gerou algumas críticas quanto ao equilíbrio da civilização, já que tinham duas unidades anticavalaria extremamente eficazes. Por fim, com a atualização 66692, os Hindustânis perderam a melhoria para Alabardeiro.",
+  "Os Astecas, os Italianos, os Chibchas, os Poloneses e os Vikings são as únicas cinco civilizações sem Alabardeiros nem Cameleiros Pesados. Entre elas, os Poloneses são a única que também não tem uma unidade única anticavalaria nem um Piqueiro mais forte que o genérico, mas o Obuch é forte o bastante para conter a maior parte da cavalaria graças à redução de armadura e ao custo baixo.",
+  "A tecnologia única da Idade Imperial dos Astecas dá +4 de ataque à infantaria deles. Além disso, o Guerreiro Jaguar tem ataque alto o bastante para enfrentar com bom custo-benefício unidades de cavalaria mais fortes.",
+  "Uma das unidades únicas dos Italianos, o Besteiro Genovês (de Elite), tem +5 (+7) de ataque contra cavalaria.",
+  "Uma das unidades únicas dos Chibchas, o Guarda do Templo (de Elite), tem +5 (+8) de ataque contra cavalaria.",
+  "A tecnologia única da Idade dos Castelos dos Vikings dá à infantaria deles +5 de ataque adicional contra cavalaria.",
+  "Os Tártaros têm os piores Alabardeiros, por não terem Armadura de Malha nem Armadura de Placas. No entanto, seus Camelos Flamejantes compensam um pouco isso, sobretudo contra elefantes.",
+  "Desde The Three Kingdoms, os Persas são a única civilização com Alabardeiros e Cameleiros Pesados totalmente melhorados. Antes, os Chineses também tinham essa distinção."
+ ]
+}

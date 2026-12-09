@@ -1,0 +1,77 @@
+{
+ "tipo": "unidade",
+ "titulo": "Arambai",
+ "url": "https://ageofempires.fandom.com/wiki/Arambai",
+ "visao": [
+  "Arambai, Age of Empires II HD: Rise of the Rajas oyununda Birmanlar'ın özel birimidir. Düşmanlara ok benzeri mızraklar fırlatan, Konkistador tipinde bir menzilli süvari birimidir.",
+  "Arambailer, İmparatorluk Çağı'nda Elit Arambai'ye yükseltilebilir.",
+  "Arambai, gruplar halinde daha güçlü olan menzilli bir süvaridir. Diğer menzilli birimlere kıyasla çok hasar veren, ancak bir Konkistador'un atışından daha az hasar veren oklar fırlatır. Hızı ve atış hızı onları vur-kaç taktikleri için uygun kılar, ancak isabet oranı ve menzili berbattır; oyundaki ikinci en kötü isabet oranına sahiptir; yalnızca birimlere saldıran Katapult daha kötü isabet oranına sahiptir. Bu özellikler Arambai'yi atlı okçulara benzetir, ancak farklı taktikler gerektirir.",
+  "Arambai, Birman Okçu Süvarisi'ne kıyasla görece daha sağlamdır. Birmanlar iki okçu zırhı teknolojisinden yoksun olsa da Arambai, Parthialı Taktikleri ile desteklenen doğuştan 1 (Elit için 2) delici zırhıyla saldırılara dayanabilir. Yine de vurulmamak en iyisidir, çünkü çoğu atlı okçu gibi hasar emmeye uygun değildir. Demirci'de yalnızca Takviyeli Okçu Zırh'tan yararlanır. Ayrıca Balistik ve Kimya'dan da etkilenir.",
+  "Arambai'nin isabet oranı ve menzili yüzünden, daha doğrusu bunların eksikliği yüzünden, bir avuç birlikle vur-kaç taktikleri onlar için uygun değildir. Düşman sayısı ne kadar azsa durum o kadar kötüdür. Ancak mızrakları asıl hedeflerini ıskalayıp başka bir düşmana isabet ederse, bu durumda çoğu diğer merminin vereceği yarım hasarın aksine tam hasar verir. Bu, kitle halindeki Arambailer'i bir arada kümelenmiş birimlere karşı güçlü kılar.",
+  "Yüksek delici saldırıları sayesinde okçulara dirençli birkaç birim, özellikle koçbaşları, Zırhlı Fil, kurulmamış Katapultlar ve Kuşatma Kuleleri hariç olmak üzere, avantajlarını kaybeder. Yüksek saldırıları Kartal Savaşçı, Ghulam, Champi Savaşçısı ve Tarkan gibi hafifçe okçuya dirençli birimlerce pek bastırılmaz ve Huskarl, kuşatma birimleri, binalar ve gemilere karşı hâlâ fena değildir.",
+  "Normal savaş durumlarında Arambailer yüksek hasarlarıyla menzilli destek sağlayabilir. Bu durumda süvariler, özellikle Harp Fili, hasarı emmek için Arambailer'e eşlik etmeli; güçlü Birman piyadesi ve Keşişler ise sırasıyla karşı birimleri öldürerek veya ikna ederek Arambailer'e yardım edebilir.",
+  "Arambailer mikro yönetimle büyük ölçüde güçlenir. Arka hat birimi olarak da gayet iyi iş çıkarsalar da mikro ile hemen her şeyi yenebilirler. Düşük isabet oranlarının zararlı etkilerini azaltmak için yaklaştıklarında, okçuların düşük can puanları nedeniyle okçu gruplarını saniyeler içinde öldürebilirler.",
+  "Sonuç olarak Arambailer yüksek miktarda hasar verebilen güçlü birimlerdir, ancak birçok birim onlara karşı iyi olduğundan oldukça kolay kaybedilirler. Bu nedenle her zaman dikkatli kullanılmalıdırlar, çünkü kayıplar oldukça pahalıya patlayabilir."
+ ],
+ "historia": [
+  "Arambai, ucunda keskin bir uç ve tutamakta tüylü bir kuyruk bulunan, ok benzeri bir silahın adıdır. Hindistan'ın en doğusundaki Manipur'un ana topluluğu olan Meiteilerin gizli silahıydı. Arambailer, at eyerinin yanına bağlanmış bir okluğda taşınır, savaş zamanında uçlarına zehir sürülürdü. Arambai taşıyan atlılar dörtnala gelir, arambailerini fırlatır ve düşman tepki veremeden uzaklaşırdı. Bugün arambai sanatı hâlâ Manipur'un yerel halkı tarafından Kwak Jatra festivali sırasında uygulanmaktadır."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "(Elit) Arambai'nin atış hızı 2'dir.",
+    "Başlangıçta Manipur Süvarisi (Elit) Arambai'ye Tüm Binalara karşı +6 saldırı veriyordu. 5.3 yamasıyla bonus iki bina sınıfına (bina ve Standart Binalar) eşit olarak dağıtıldı.",
+    "Başlangıçta (Elit) Arambailerin 18 (20) saldırısı vardı ve 1,35 hızla hareket ediyorlardı. 5.7 yamasıyla 17 (19) saldırıları var ve 1,3 hızla hareket ediyorlar.",
+    "Başlangıçta Elit Arambailer'in Okçu Süvari karşıtı saldırılara karşı +2 zırhı vardı. 5.7 yamasıyla bu bonus zırh kaldırıldı.",
+    "Başlangıçta (Elit) Arambailer 50 odun, 60 altına mal oluyordu. 5.8 yamasıyla 80 odun, 60 altına mal oluyorlar.",
+    "Saldırı gecikmesi 0,7 saniyeden 0,6 saniyeye düşürüldü (yama notlarında belirtilmedi).",
+    "(Elit) Arambailer 21 saniyede eğitilir.",
+    "(Elit) Arambailer Parthialı Taktikleri'nden ve Kimya'dan etkilenmez.",
+    "Elit Arambai yükseltmesi 1.100 yiyecek, 675 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "34699 güncellemesiyle (Elit) Arambailer 75 odun, 60 altına mal olur.",
+    "37650 güncellemesiyle Manipur Süvarisi Standart Binalara karşı +6 saldırı verir ve Tüm Binalara karşı saldırı vermez.",
+    "42848 güncellemesiyle (Elit) Arambai'nin atış hızı 2,2'dir. 43210 acil yamasıyla Elit Arambai'nin atış hızı 2'dir."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "44725 güncellemesiyle (Elit) Arambailerin 12 (15) saldırısı vardır, Elit olmayan Arambai'nin atış hızı 2'dir ve sapan atışlar isabet ettikleri birime (yarım yerine) tam hasar verir."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle Manipur Süvarisi artık Arambailere fayda sağlamaz."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle (Elit) Arambailer 18 saniyede eğitilir.",
+    "73855 güncellemesiyle Parthialı Taktikleri (Elit) Arambailer'i de etkiler.",
+    "81058 güncellemesiyle Elit Arambai yükseltmesi 1.000 yiyecek, 750 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle (Elit) Arambailer artık yalnızca mermide grafik değişikliği kullanmak yerine Kimya'dan düzgün biçimde etkilenir. Elit Arambai saldırısı 15'ten 14'e düşürüldü."
+   ]
+  }
+ ],
+ "trivia": [
+  "Meitei halkına aittirler (Hint-Birman sınırındaki Manipur eyaletinden dolayı Manipuriler olarak da bilinir); Birmanca ve Mandarin ile Çinliler'in konuştuğu Kantonca, Wu, Min gibi diğer lehçelerle akraba bir Çin-Tibet dili konuşurlar.",
+  "Birman uygarlığına hizmet etseler de Manipur Krallığı (Kangleipak Krallığı olarak da bilinir) gerçekte sık sık Toungoo İmparatorluğu'yla düşmandı ve birçok Birman istilasını püskürtmek zorunda kalmıştı. Manipur Süvarisi'nin Birman süvarisinde hizmet etmesi, Bayinnaung'un ölümünden çok sonra, 17.-18. yüzyıllarda gerçekleşti. Ayrıca Birman Manipuriler öncelikle mızraklı olarak savaşırdı. Ancak Birman süvarisinin geleneksel ana silahı, Arambai'ye benzer şekilde kullanılan kısa bir cirit idi.",
+  "Arambailer, fırlatılan bir silahla saldıran oyundaki yalnızca üç atlı birimden biridir (Memluk ve Genitour'un yanında).",
+  "Arambailer ayrıca Zihgir'den etkilenmez. Birmanlar bu teknolojiye sahip olmadığından standart oyunlarda önemi yoktur.",
+  "Arambailer, saldırı amaçlı Demirci teknolojilerinden yararlanmayan, kuşatma ve barut dışındaki tek kara askerî birimidir.",
+  "Demirci teknolojilerinin kullanılabilirliğini öğrenmek için hazırlanmış bir rehberde Arambai, barutlu birimlerle birlikte anılmış ancak barutlu birim olarak tanımlanmamıştır: \"Ayrıca mızrak fırlatan Arambailer yalnızca zırh yükseltmelerinden etkilenir.\""
+ ]
+}

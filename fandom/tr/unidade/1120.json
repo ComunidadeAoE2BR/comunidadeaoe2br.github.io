@@ -1,0 +1,80 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ballista Elephant (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Ballista_Elephant_(Age_of_Empires_II)",
+ "visao": [
+  "Balistalı Fil, Age of Empires II HD: Rise of the Rajas oyununda Kmerler'in özel birimidir. Akrep gibi sivri oklar fırlatan bir süvari kuşatma birimidir. Balistalı Fil, ağaç kesebilen yalnızca 5 birim türünden biridir; diğerleri Köylü, Katapult, (Kuşatma) Ağır Mancınık ve Ağır Roket Arabası'dır.",
+  "Balistalı Filler, İmparatorluk Çağı'nda Elit Balistalı Fil'e yükseltilebilir.",
+  "Balistalı Fil'in standart Akrep'e göre başlıca avantajı, daha yüksek derecede kendi kendine yeterli olmasıdır. Bu, çok daha yüksek can puanları ile minimum menzilinin bulunmamasının birleşiminden kaynaklanır. Minimum menzilinin olmaması onları mikro yönetimde de Akreplerden daha iyi kılar. Hüssarları Balistalı Fil ile karıştırmak onlara yardım etmenin en iyi yoludur, çünkü Hüssarlar Balistalı Fillere ihtiyaç duydukları hızı ve kuşatma karşıtı desteği sağlar.",
+  "Akreplerle aynı delip geçen hasara sahip olsalar da Balistalı Fil'in mermisi farklı çalışır: yere çarpmadan önce hedefinin yalnızca biraz ötesine kadar gider; Akrep'in mermisi ise hedefi ne kadar uzakta olursa olsun her zaman maksimum menziline kadar gider. Bu, Balistalı Fil yakın menzildeki bir hedefe ateş ederse merminin yere oldukça erken çarpacağı anlamına gelir.",
+  "Balistalı Fil'in başlıca rakibi, Elit Savaş Fili ile Ağır Akrep karışımıdır. Balistalı Fillerin başlıca avantajı, hem yatırım hem de birim başına daha düşük maliyetleridir; bu da onları 1v1 oyunlarda daha iyi kılar. Öte yandan Ağır Akreplerin hasar çıktısına sahip değildirler, bu yüzden takım oyunlarında Elit Savaş Fili ve Ağır Akrepler daha iyidir.",
+  "Balistalı Fil dahili olarak süvari birimi sınıfında olduğundan normal kuşatma birimlerinden birçok farkı vardır. Keşişler onları iyileştirebilir ve Kurtarılma'ya ihtiyaç duymadan ikna edebilir. Ayrıca Kale'lere girebilirler ve Ahır teknolojilerinden ile süvari zırhı teknolojilerinden etkilenirler.",
+  "Balistalı Fillerin başlıca karşılığı Ağır Mancınık'tır, çünkü onlara karşı ciddi bonus hasar verir. Ayrıca Teberli Piyade ve Ağır Deve Binicisi gibi fil karşıtı birimlerden bonus hasar alırlar. Ancak minimum menzillerinin olmaması ve menzilli saldırıları, korunduklarında bu birimleri makul ölçüde püskürtebilecekleri anlamına gelir. Ayrıca çok pahalıdırlar ve genellikle İmparatorluk Çağı'na kadar kullanılmazlar. Koçbaşları ve Kuşatma Fili de çok güçlü karşılıklardır; ikisinin de delici zırhı Balistalı Fillerin verdiği hasarı atış başına yalnızca 1'e indirecek kadar yüksektir ve ikisinin de kuşatma silahlarına karşı bonus hasarı vardır, bu yüzden yakınlarına geldiklerinde ağır hasar verirler. Yanan Develer de patlama yarıçapları sayesinde büyük bir Balistalı Fil grubuna karşı iyi olabilir. Ancak hiç delici zırhları olmadığı için bazıları Balistalı Fillere ulaşamadan yok edilebilir.",
+  "Akrep'ten farklı olarak Balistalı Fil ağaç kesebilir. Bu, özellikle Kale Çağı'nda bunu yapabilen tek birim olduğu düşünülürse, Black Forest veya Arena gibi sık ormanlı haritalarda inanılmaz derecede faydalı olabilir. Ancak her atışta yalnızca tek bir ağaç kesildiğinden bu zaman alıcıdır."
+ ],
+ "historia": [
+  "Fil, Kmer döneminin en önemli askerî hayvanlarından biridir. Çinli yazar Ma Duanlin, II. Suryavarman'ın (1113-1150) en az 200.000 fillik bir güce sahip olduğunu iddia etmiştir. 12. ve 13. yüzyılın başlarından günümüze ulaşan birkaç kabartma da Kmerler'in en azından deneysel olarak fillerin üzerine balista veya arbalet yerleştirdiğini göstermektedir."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Elit Balistalı Fillerin 290 can puanı vardır.",
+    "(Elit) Balistalı Fillerin 8 (9) saldırısı vardır.",
+    "Balistalı Fillerin ikincil sivri okları (Çift Arbalet ile) Kimya'dan etkilenmez.",
+    "Balistalı Fillerin -2 süvari zırhı, -2 fil zırhı ve -2 kuşatma silahı zırhı vardır.",
+    "Balistalı Fillerin gemilere karşı +8 saldırı bonusu vardır. 5.8 yamasıyla Balıkçı Gemisi zırh sınıfı gemi zırh sınıfından ayrıldı. Balistalı Fillerin yeni zırh sınıfına karşı gemi zırh sınıfıyla aynı bonusu vardır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Kimya artık Balistalı Fillerin ikincil sivri oklarını düzgün biçimde etkiliyor.",
+    "Balistalı Fil saldırısının tutarsız olması sorunu düzeltildi.",
+    "Çıkış sürümünde Balistalı Fil zırh teknolojilerinde hata vardı: Elit olmayan sürüm, süvari Demirci teknolojilerinden yalnızca delici zırh alıyordu; Elit sürüm ise yalnızca yakın dövüş zırhı alıyordu. Oyun İmparatorluk Sonrası'nda başlatılırsa (örn. Death Match) Balistalı Fillerin yalnızca yakın dövüş zırhı gelişiyordu. Bu hata sonradan düzeltildi ancak yama notlarında belirtilmedi."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle (Elit) Balistalı Fillerin 10 (11) saldırısı vardır.",
+    "Zırh yok sayan saldırılar, 61321 güncellemesinde bağışık kılınan diğer kuşatma birimlerinin aksine Balistalı Fillere karşı kullanılabiliyordu. 73855 güncellemesiyle Balistalı Filler artık gemiler, diğer kuşatma birimleri ve binalar gibi zırh yok sayan saldırılara karşı dirençlidir.",
+    "81058 güncellemesiyle Balistalı Fillerin 0 süvari zırhı, 0 fil zırhı ve 0 kuşatma silahı zırhı vardır. Ayrıca +20 zırhlı ağır kuşatma zırh sınıfını da kazanırlar."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "125283 güncellemesiyle (Elit) Balistalı Fil mermileri Balistik'ten etkilenir."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle (Elit) Balistalı Fillerin 9 (10) saldırısı vardır."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle Ağır Kuşatma zırhına +10 ağır kuşatma zırhı eklendi. Elit Balistalı Fillerin 280 can puanı vardır."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Balıkçı Gemisi zırh sınıfı gereksiz hale getirildi ve Balistalı Fillerin artık ona karşı bonusu yoktur."
+   ]
+  }
+ ],
+ "trivia": [
+  "İntihar etmeyen diğer birçok kuşatma biriminin aksine Balistalı Fil, (\"Balista\" veya \"Kuşatma Silahı\" sınıfları yerine) \"Süvari\" birim sınıfındadır. Bunun sonuçları şunlardır:",
+  "Balistalı Fil, bir Köylü tarafından onarılmak yerine bir Keşiş tarafından iyileştirilebilir ya da bir Kale'ye veya bir müttefikin Krepost'una girebilir. Kurtarılma olmadan da ikna edilebilir.",
+  "Balistalı Fil, Ahır teknolojilerinden ve süvari zırhı teknolojilerinden yararlanır. Diğer süvari birimlerinin aksine yakın dövüş saldırısı olmadığı için yakın dövüş saldırı teknolojilerinden yararlanmaz.",
+  "Koçbaşlarının Balistalı Fillere karşı yüksek saldırı bonusu olsa da onlara otomatik olarak saldırmazlar; elle komut verilmesi gerekir.",
+  "Balistalı Fil, Kale Çağı'nda ağaç kesebilen tek askerî birimdir.",
+  "Bir Balistalı Fil hedefine yakın dövüş menzilinde saldırırsa mermiler düz uçup her zamanki gibi delip geçen hasar vermez. Bunun yerine mermiler ilk hedefin üzerine düşer (Kale Mazgalları araştırılmış bir kuleden çıkan oklara benzer şekilde). Bunun nedeni, birimin mermi doğma alanının doğrudan birimin üzerinde olması ve yön vektörünü dikey olarak aşağı doğru yapmasıdır.",
+  "Balistalı Fil mermilerinin mevcut bir ölü birim mermi animasyonu olduğundan (muhtemelen çarpışma gerçekleştikten sonra Balistalı Fil'in saldırdığı nesnenin içinde doğar) binalara karşı ek +1 hasar verirler (birimleri etkilemez). Diğer balista tarzı birimler (Akrepler veya Karavelalar) için mermilere ait böyle \"ölü birim\" animasyonları yoktur.",
+  "Definitive Edition'ın 37650 güncellemesinden beri, 10 Balistalı Fil veya diğer fil birimleri yüklü Taşıma Gemileri'nde fil başları dışarı bakarken görünür."
+ ]
+}

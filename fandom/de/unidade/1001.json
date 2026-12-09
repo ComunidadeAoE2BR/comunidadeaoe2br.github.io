@@ -1,0 +1,112 @@
+{
+ "tipo": "unidade",
+ "titulo": "Organ Gun (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Organ_Gun_(Age_of_Empires_II)",
+ "visao": [
+  "Die Orgelkanone ist die erste einzigartige Einheit der Portugiesen in Age of Empires II HD: The African Kingdoms. Sie ist eine Belagerungswaffe mit Schießpulver, die eine Salve von Kugeln abfeuert. Wie alle anderen einzigartigen Schießpulvereinheiten benötigen Orgelkanonen keine Chemie, um ausgebildet zu werden.",
+  "Orgelkanonen können in der Imperialzeit zu Elite-Orgelkanonen verbessert werden.",
+  "Hinweis: Dieser Abschnitt ist für Orgelkanonen seit Update 81058 geschrieben.",
+  "Orgelkanonen feuern in einer einzigen Salve in einem kegelförmigen Streubereich viele schwache Kugeln ab, die jeweils dazu neigen, eine andere Einheit zu treffen. Da jedes ihrer Geschosse von der gegnerischen Durchschlagsrüstung beeinflusst wird, schneiden sie gegen Einheiten mit niedriger Durchschlagsrüstung sehr gut ab, doch ihre Wirksamkeit sinkt drastisch gegen Einheiten mit hoher Durchschlagsrüstung oder mit Verbesserungen der Durchschlagsrüstung (wie Technologien der Schmiede, Gambesons, Stoffschilde usw.). Auch gegen Gebäude, die naturgemäß eine hohe Durchschlagsrüstung haben, sind sie schwach. Daher sind sie dafür gedacht, gegen Massen von Fußeinheiten eingesetzt zu werden. Ihre schwächeren Geschosse haben Angriffsboni gegen Infanterie und Plänkler, um die mäßige Durchschlagsrüstung Letzterer auszugleichen.",
+  "Es wird empfohlen, Orgelkanonen immer zu schützen, da ihre Mindestreichweite und ihre langsame Feuerrate sie anfällig für Nahkampf- und Belagerungsangriffe machen. Das Feuern hinter verbündeten Einheiten und Gebäuden kann verhindern, dass heranrückende Feinde die Mindestreichweite der Orgelkanone ausnutzen. Hellebardiere und Handkanoniere passen gut zu Orgelkanonen und können sie wirksam vor Nahkampfangriffen schützen. Sie sind außerdem anfällig gegen Belagerungseinheiten, besonders gegen Belagerungskanonen und Belagerungsonager, wobei Elite-Orgelkanonen den Treffer eines normalen Onagers gerade noch überleben können. Obwohl sie einen Angriffsbonus gegen Rammböcke haben, verursachen sie außerdem nur einen Schaden pro Geschoss, da der Angriffsbonus lediglich die Dynamik vom Mindestschaden zum tatsächlichen einen Schaden verschiebt (was nur beim Angriff bergab hilft). Daher sind sie eine schlechte Wahl gegen diese, während die Rammböcke einer Orgelkanone verheerenden Schaden zufügen können, wenn man ihnen befiehlt, sie anzugreifen.",
+  "Orgelkanonen und Hussitenwagen feuern mehrere Geschosse ab, die verschiedene Einheiten verletzen",
+  "Die Linien der Mange und der Belagerungskanone feuern ein einzelnes Geschoss mit hohem Schaden ab, das Flächenschaden an mehreren Einheiten im Explosionsradius verursacht (die sekundären Geschosse der Linie der Mange sind überwiegend kosmetisch)",
+  "Skorpione und Ballistenelefanten feuern Geschosse ab, die durchschlagenden Schaden an mehreren Einheiten in Richtung des Geschosses verursachen"
+ ],
+ "historia": [
+  "Eine Orgelkanone, meist als Ribauldequin oder Rabauld bekannt, war ein Salvengeschütz der Renaissance mit vielen eisernen Läufen kleinen Kalibers, die parallel auf einer Holzplattform angeordnet waren und im 14. und 15. Jahrhundert verwendet wurden. Wenn das Geschütz in einer Salve feuerte, erzeugte es einen Schauer aus Eisengeschossen und diente hauptsächlich als Anti-Personen-Waffe. Der Name „Orgelkanone“ bezog sich auf die Ähnlichkeit des Geschützes mit einer Pfeifenorgel, einem bekannten Musikinstrument.",
+  "Der erste bekannte Ribauldequin wurde 1339 vom Heer Eduards III. von England in Frankreich während des Hundertjährigen Krieges eingesetzt. Neunläufige Ribaulds wurden von Mailand und anderen Teilnehmern der Italienischen Kriege (1494-1559) verwendet."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Orgelkanonen (Nicht-Elite) haben 60 Trefferpunkte, 9 Sichtweite und werden in 21 Sekunden ausgebildet.",
+    "Elite-Orgelkanonen haben keinen Bonusangriff gegen alle Gebäude.",
+    "(Elite-)Orgelkanonen haben keine Mindestreichweite, haben +1 Bonusangriff gegen Infanterie, haben keinen Bonusangriff gegen Plänkler und haben 5,5 Geschossgeschwindigkeit.",
+    "Anfangs profitieren Orgelkanonen nicht vom Teambonus der Türken. Mit Patch 4.8 werden Orgelkanonen vom Teambonus der Türken beeinflusst."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Orgelkanonen haben 1 Mindestreichweite und verlieren ihren Bonusangriff gegen Infanterie.",
+    "Mit Patch 5.7 wurde der Schaden der sekundären Geschosse der Orgelkanonen bei einem Treffer erhöht (1 → 2)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Mit Update 39284 wurde der Goldrabatt der Portugiesen erhöht, wodurch die Kosten der Orgelkanone sanken (60 Gold → 56 Gold).",
+    "Mit Update 42848 werden als neuer Zivilisationsbonus Technologien, die Orgelkanonen zugutekommen, 30 % schneller erforscht."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 47820 verursachen verfehlte sekundäre Geschosse 100 % (2) Schaden, genau wie sekundäre Geschosse bei einem Treffer."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 51737 haben Orgelkanonen 7,5 Geschossgeschwindigkeit."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 73855 werden Technologien, die Orgelkanonen zugutekommen, 25 % schneller erforscht (zuvor 30 %).",
+    "Mit Update 81058 werden Orgelkanonen überarbeitet:",
+    "Primäre Geschosse verursachen 16 (20 Elite) → 7 (9) Schaden. Sekundäre Geschosse, die 2 Schaden verursachten, werden entfernt.",
+    "Sie feuern mehr Geschosse ab 5 (5) → 6 (7).",
+    "Treffsicherheit verringert 50 % → 0 %",
+    "Streuung verringert 0,75 → 0,25.",
+    "Sie verursachen +1 Bonusangriff gegen Infanterie (außer Condottiere).",
+    "Die Elite-Verbesserung verursacht +1 Bonusangriff gegen alle Gebäude.",
+    "Mit Hotfix 82587 erhalten Orgelkanonen zahlreiche Korrekturen:",
+    "Sekundäre Geschosse der Orgelkanonen wurden entfernt, sodass alle Geschosse primär sind. Dadurch wurde sichergestellt, dass alle Geschosse Hügelboni/-mali erhalten und dass bekehrte Elite-Orgelkanonen den vorgesehenen Schaden statt des Schadens unverbesserter Orgelkanonen verursachen.",
+    "Verfehlte Geschosse verursachen 100 %.",
+    "Sie feuern weniger Geschosse ab 6 (7) → 5 (6).",
+    "Die Streuung beträgt 0,6.",
+    "Sie verursachen +1 Angriff gegen Plänkler.",
+    "Probleme behoben, die verhinderten, dass sich ihre Geschosse korrekt streuten, und dazu führten, dass ihre Geschosse zwischen Einheiten hindurchflogen, ohne sie zu treffen."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311 haben (Elite-)Orgelkanonen 6 (8) Angriff und +2 Bonusangriff gegen Infanterie (außer Condottiere) und Plänkler."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 125283 werden Orgelkanonen (Nicht-Elite) in 25 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 haben Orgelkanonen (Nicht-Elite) 50 Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015 haben Orgelkanonen (Nicht-Elite) 8 Sichtweite."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 wurde die Ausbildungszeit der Orgelkanone von 25 Sekunden auf 28 Sekunden erhöht (Elite unverändert)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Vor Update 81058 war die Orgelkanone von allen angriffsfähigen Belagerungseinheiten die einzige ohne Angriffsbonus gegen alle Gebäude.",
+  "Das fehlende Angriffsbonus glich sie mit ihren mehreren Geschossen aus, die jeweils 2 Schaden verursachten, unabhängig von der Rüstung der Einheit oder von Fehlschüssen.",
+  "Die Orgelkanone ist auch eine der einzigartigen Einheiten der Portugiesen in Age of Empires III. Dort erscheint sie als Ersatz für das Falkonett statt als Belagerungseinheit.",
+  "Die Orgelkanone ist zusammen mit dem Kanonenturm, dem Lou Chuan (beim Angriff auf Einheiten) und dem Kriegsstreitwagen eine der einzigen Einheiten, die mehrere Geschosse abfeuern, ohne das Konzept sekundärer Geschosse zu verwenden. Daher werden alle Geschosse gleichermaßen von Hügelboni/-mali und Verbesserungen beeinflusst."
+ ]
+}

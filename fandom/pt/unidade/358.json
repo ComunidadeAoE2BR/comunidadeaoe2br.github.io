@@ -1,0 +1,140 @@
+{
+ "tipo": "unidade",
+ "titulo": "Pikeman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Pikeman_(Age_of_Empires_II)",
+ "visao": [
+  "O Piqueiro é uma unidade de infantaria em Age of Empires II que pode ser melhorada a partir do Lanceiro no Quartel assim que se alcança a Idade dos Castelos. Pode ser treinado no Quartel e, no caso dos Sicilianos, também nos Donjons. É uma excelente resposta à cavalaria, mas é fraco contra tudo que não seja cavalaria, em especial arqueiros, embora compense isso sendo uma das unidades militares mais baratas do jogo. Além disso, não exige ouro para ser treinado, o que o torna uma unidade descartável.",
+  "Os Piqueiros estão disponíveis para todas as civilizações, exceto os Gurjares e os Turcos.",
+  "O Piqueiro tem desempenho excepcional contra cavalaria, causando +22 de dano bônus a Cavaleiros, +18 a Cameleiros e +47 a Elefantes de Guerra. Isso é mais de 45% de aumento no ataque (os Lanceiros causam +15/+12/+30, respectivamente) que, combinado a um sólido +10 de pontos de vida, torna extremamente importante a melhoria a partir do Lanceiro. No entanto, eles continuam sem poder forçar combates contra a cavalaria inimiga (exceto elefantes). Por isso, para as civilizações que têm acesso a eles, os Cameleiros são preferíveis contra Cavaleiros.",
+  "Os Piqueiros são úteis ao atacar jogadores que baseiam o exército em unidades de cavalaria ou ao se defender de incursões de cavalaria. Por serem frágeis, porém, devem atuar em grupos. São um excelente complemento para armas de cerco, pois podem protegê-las contra a cavalaria corpo a corpo inimiga. Embora possam não ter poder ofensivo para derrotar unidades inimigas que não sejam de cavalaria, servem como bucha de canhão, já que são tão baratos quanto uma unidade militar pode ser."
+ ],
+ "historia": [
+  "O sucesso dos lanceiros contra a cavalaria levou a inovações no equipamento e nas táticas que usavam. Os piqueiros foram uma inovação de cidades e comunidades que não tinham recursos para manter grandes exércitos de cavalaria pesada. As piques eram baratas e podiam ser bastante eficazes com treinamento. Uma mudança importante foi o alongamento da haste da arma. Onde a lança tinha de 6 a 8 pés de comprimento, o pique tinha uma haste de até 18 pés. A arma mais longa significava que mais pontas podiam se estender além dos corpos dos homens da primeira fileira. Os piqueiros se combinavam com besteiros ou canhoneiros de mão, formando uma útil unidade de armas combinadas. Os piqueiros impediam que a cavalaria invadisse o grupo, enquanto as tropas de projéteis causavam baixas ao inimigo à distância. Trabalhando juntas, essa combinação dominou os campos de batalha no fim da era. À medida que as armas de fogo melhoravam depois da Idade Média, o componente de piqueiros se tornou menos necessário. A baioneta tornou o pique obsoleto e permitiu que o mosqueteiro se defendesse da cavalaria."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Piqueiros não causam bônus de ataque contra navios.",
+    "Os Piqueiros recebem o dano bônus anti-infantaria padrão.",
+    "Godos: os Piqueiros são 15%/25% mais baratos na Idade dos Castelos/Imperial e têm +1 de ataque extra contra Edifícios Padrão.",
+    "Vikings: os Piqueiros têm +15%/+20% de pontos de vida na Idade dos Castelos/Imperial."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Como as unidades de camelo foram movidas para a classe de armadura de navios (saindo da classe de armadura de cavalaria), os Piqueiros recebem +11 de bônus de ataque contra essa classe. Assim, o bônus de ataque contra unidades de camelo é reduzido de +22 para +11, e o bônus de ataque contra navios aumenta de 0 para +11.",
+    "Os Piqueiros recebem dano anti-Lanceiro de estruturas defensivas e arqueiros.",
+    "Todos os arqueiros a pé causam +2 de bônus de ataque contra eles.",
+    "Arqueiros Montados (Pesados) e Mangudai (de Elite) causam +1 de bônus de ataque contra eles.",
+    "Torres e Castelos (apenas as flechas principais) causam +2 de bônus de ataque contra eles.",
+    "Com a atualização 1.0b, todas as unidades do Campo de Arqueiros causam +1 de bônus de ataque adicional contra eles.",
+    "Com a atualização 1.0b, Arqueiros Montados (Pesados) e Mangudai (de Elite) com Táticas Partas causam +4 e +2 de bônus de ataque adicional contra eles.",
+    "Heresia é introduzida.",
+    "Astecas: Guerras Florais é introduzida.",
+    "Godos: com a atualização 1.0b, os Piqueiros são 35% mais baratos. Perfusão é introduzida."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Piqueiros têm +16 de ataque contra navios."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Incêndio é introduzido.",
+    "Etíopes: a melhoria para Alabardeiro é gratuita.",
+    "Vikings: com a atualização 4.8, Chefes de Tribo afeta os Piqueiros. Dá aos Piqueiros +2 de ataque contra unidades de camelo."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Com a atualização 5.7:",
+    "Os Piqueiros causam +18 de dano contra unidades de camelo.",
+    "Etíopes: a melhoria para Alabardeiro deixa de ser gratuita.",
+    "Vikings: Chefes de Tribo dá aos Piqueiros +4 de ataque extra contra unidades de camelo.",
+    "Com a atualização 5.8, a classe de armadura do Navio de Pesca é separada da classe de armadura de navios. Os Piqueiros têm contra a nova classe de armadura o mesmo bônus que tinham contra a classe de armadura de navios."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Rastreamento removido; em vez disso, toda a infantaria recebe +2 de linha de visão a partir da Idade Feudal.",
+    "Búlgaros: inicialmente, o bônus de equipe dava à Ferraria um aumento de 50% na taxa de trabalho. Com a atualização 42848, passou a ser um aumento de 80% na taxa de trabalho.",
+    "Além disso, com a atualização 42848, as tecnologias da Ferraria que beneficiam os Piqueiros custam -50% de comida.",
+    "Coreanos: os Piqueiros custam -15% de madeira. Com a atualização 39284, custam -20% de madeira.",
+    "Godos: com a atualização 36202, o bônus de custo é de 30%/35% na Idade dos Castelos/Imperial e o dano bônus contra Edifícios Padrão é de +2/+3 na Idade dos Castelos/Imperial. Os Godos perdem o acesso a Incêndio.",
+    "Teutões: com a atualização 35584, a partir da Idade dos Castelos, as unidades do Quartel ganham +1 de armadura. Com a atualização 36906, recebem mais +1 de armadura na Idade Imperial.",
+    "Lituanos: inicialmente, Escudos-Torre dava +1 de armadura perfurante. Com a atualização 36906, passou a dar +2 de armadura perfurante.",
+    "Portugueses: com a atualização 42848, as tecnologias que beneficiam os Piqueiros são pesquisadas 30% mais rápido como bônus de civilização."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Vikings: com a atualização 56005, os Piqueiros têm +20% de pontos de vida."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilianos: com a atualização 66692, os Piqueiros resistem a apenas 33% do dano bônus.",
+    "Portugueses: com a atualização 73855, as tecnologias que beneficiam os Piqueiros são pesquisadas 25% mais rápido como bônus de equipe.",
+    "Com a atualização 81058:",
+    "A melhoria para Piqueiro leva 35 segundos e custa 160 de comida e 90 de ouro.",
+    "Incas: os Piqueiros custam -25%/-30% de comida na Idade dos Castelos/Imperial.",
+    "Malaios: as melhorias de armadura da infantaria são gratuitas.",
+    "Sicilianos: os Donjons agora podem treinar Piqueiros."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Chineses: com a atualização 87863, as tecnologias que beneficiam os Piqueiros são 5%/10%/15% mais baratas na Idade Feudal/dos Castelos/Imperial.",
+    "Coreanos: com a atualização 87863, os Piqueiros custam -50% de madeira."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Incas: com a atualização 99311, os Piqueiros custam -20%/-25% de comida na Idade dos Castelos/Imperial."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935:",
+    "Godos: os Piqueiros são 25%/30% mais baratos na Idade dos Castelos/Imperial.",
+    "Eslavos: Incêndio é gratuito."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015:",
+    "Os Donjons podem melhorar Piqueiros para Alabardeiros.",
+    "O dano bônus do Piqueiro contra a classe de armadura de Mamelucos foi reduzido de 11 para 7.",
+    "Sicilianos: os Piqueiros resistem a 40% do dano bônus."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, a classe de armadura do Navio de Pesca se torna redundante e os Piqueiros não têm mais nenhum bônus contra ela."
+   ]
+  }
+ ],
+ "trivia": [
+  "As unidades da linha do Lanceiro são as segundas mais baratas de todas as unidades militares, empatadas com a linha do Escaramuçador, custando apenas 60 recursos e nenhum ouro, ficando atrás apenas do Guerreiro de Karambit (que custa 40 recursos, mas não é uma unidade descartável).",
+  "As unidades da linha do Lanceiro são as únicas unidades descartáveis e também as únicas unidades comuns de infantaria sem nenhuma armadura perfurante base.",
+  "Embora o Piqueiro seja uma unidade da Idade dos Castelos, ele perde de cara para um Aldeão com Tear se não tiver nenhuma melhoria.",
+  "Embora se chame Piqueiro, sua arma é na verdade uma glaive-guisarme, não um pique, como fica evidente pela lâmina larga e pelo gancho da arma. Os piques de verdade lembram lanças, mas são bem mais longos.",
+  "Os Piqueiros causam dano bônus contra a unidade de trapaça Sabotador (desde The Conquerors) porque ela está na mesma classe de armadura dos navios.",
+  "Lanceiros e Piqueiros usam a mesma animação de ataque dos Aldeões na Idade do Ferro em Age of Empires.",
+  "O Piqueiro Malinês totalmente melhorado pode ser derrotado pelo Lanceiro Turco totalmente melhorado."
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Scorpion (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Scorpion_(Age_of_Empires_II)",
+ "visao": [
+  "O Escorpião Pesado é uma arma de cerco leve de Age of Empires II que pode ser melhorada a partir do Escorpião na Oficina de Cerco assim que se alcança a Idade Imperial. O Escorpião Pesado dispara grandes virotes semelhantes a flechas. É eficaz contra grupos de unidades inimigas, pois os virotes causam dano a várias unidades em linha reta. Ao contrário da linha da Manganela, ele não causa dano às unidades aliadas. Isso pode fazer toda a diferença em uma batalha campal corpo a corpo.",
+  "Os Escorpiões Pesados se movem devagar, têm cadência de tiro lenta e alcance mínimo de 2. Por isso, são eficazes contra unidades mais lentas, como infantaria, arqueiros e Monges, contra as quais seus virotes de movimento lento têm eficiência máxima. Os Escorpiões Pesados têm desempenho ruim contra Saqueadores Azuis, Guerreiros Águia de Elite, Huscarls e cavalaria, que conseguem desviar de seus projéteis e fechar a distância rapidamente. Os Escorpiões Pesados, como a maioria das unidades de cerco, devem ser bem protegidos, pois a baixa velocidade os deixa muito vulneráveis a ataques. Costumam ser combinados com Alabardeiros para lidar com a cavalaria inimiga. Essa combinação é especialmente marcante com os Búlgaros, Celtas, Chineses, Etíopes, Khmers, Eslavos e Teutões, pois todos têm um bônus de civilização ou uma tecnologia única que beneficia a força de ambos.",
+  "A melhoria para Escorpião Pesado concede +20 pontos de vida, +4 de ataque e +1 de armadura corpo a corpo e de perfuração. O custo econômico da melhoria e seu grande efeito a tornam obrigatória quando os Escorpiões são usados em número significativo.",
+  "Quando usados em grande número, os Escorpiões Pesados podem ser bastante devastadores. Um grupo de tamanho médio de Escorpiões Pesados pode destruir exércitos inteiros de infantaria e arqueiros num piscar de olhos, e até resistir bem à cavalaria em número suficiente. No entanto, os Escorpiões Pesados são sempre vulneráveis a ataques de maior alcance, como os dos Canhões. Se bem manobrados, os Arqueiros Montados, especialmente os Mangudais, conseguem lidar com os Escorpiões Pesados com eficiência. Os Onagros também são muito eficazes contra Escorpiões Pesados.",
+  "Como os Escorpiões Pesados totalmente melhorados têm o mesmo alcance que os Arbalesteiros totalmente melhorados, em geral é prudente optar pela unidade do Campo de Arqueiros, mais barata e mais fácil de produzir em massa. No entanto, civilizações que não têm Braçadeira ou Arbalesteiros (como Celtas, Francos, Eslavos e Teutões) podem tirar maior proveito do Escorpião Pesado."
+ ],
+ "historia": [
+  "O escorpião pesado era uma versão aprimorada do escorpião. O escorpião pesado consistia em um arco e uma estrutura mais pesados e podia disparar projéteis maiores."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Escorpiões Pesados têm 50 pontos de vida, alcance 5, campo de visão 7, alcance mínimo de 1, 0 de armadura corpo a corpo, 7 de armadura de perfuração e atraso de ataque de 0.",
+    "Os Escorpiões Pesados têm ataque de perfuração base de 16, +8 de dano bônus contra elefantes, +4 contra construções e nenhum dano bônus contra infantaria.",
+    "Os Escorpiões Pesados se beneficiam de Rêmige, Flecha Afiada e Braçadeira, ganhando no total +3 de ataque, alcance e campo de visão das três tecnologias.",
+    "Química dá +2 de ataque aos Escorpiões Pesados.",
+    "Os Escorpiões Pesados não se beneficiam de Balística.",
+    "Bretões: Não podem construir Escorpiões Pesados."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Escorpiões Pesados têm alcance 7, campo de visão 9, alcance mínimo de 2 e atraso de ataque de 0,21 segundo.",
+    "Os Escorpiões Pesados não se beneficiam de Rêmige, Flecha Afiada nem Braçadeira.",
+    "Os Escorpiões Pesados causam 0 de ataque corpo a corpo além do ataque de perfuração.",
+    "Química dá +1 de ataque aos Escorpiões Pesados."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Bretões: Escorpião Pesado adicionado à árvore tecnológica."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Tamanho do projétil do Escorpião Pesado aumentado: 0,025 → 0,1 ladrilho (corrige a falta de dano de atravessamento)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Etíopes: Com a atualização 36906, o tamanho de colisão do projétil do Escorpião Pesado com Mecanismos de Torção foi aumentado de 0,3 para 0,5 ladrilho. Com a atualização 42848, foi reduzido para 0,4 ladrilho."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 61321, os Escorpiões Pesados têm 8 de armadura de perfuração.",
+    "Com a atualização 61321, os Escorpiões Pesados são resistentes a ataques que ignoram armadura, de forma semelhante às construções."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Romanos: Os Escorpiões Pesados se beneficiam de Balística.",
+    "Com a atualização 87863, os Escorpiões Pesados têm 55 pontos de vida."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 111772, os Escorpiões Pesados têm 60 pontos de vida e 1 de armadura corpo a corpo.",
+    "Com a atualização 125283, todos os Escorpiões Pesados se beneficiam de Balística."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, os Escorpiões Pesados têm ataque de perfuração base de 14, +10 de dano bônus contra elefantes, +2 de dano bônus contra infantaria e +6 de dano bônus contra construções."
+   ]
+  }
+ ],
+ "trivia": [
+  "Em The Age of Kings, o Escorpião Pesado faz um som de “vush” ao disparar o projétil, som que também é compartilhado com o Galeão. Em The Conquerors e depois, o som deixou de ocorrer e ele faz o mesmo som do Escorpião comum, porque o arquivo está ausente nos arquivos de The Conquerors.",
+  "Em The Age of Kings, os Japoneses, os Mongóis e os Vikings tinham os Escorpiões Pesados de maior alcance, por terem tanto Braçadeira quanto Engenharia de Cerco.",
+  "Eles empatavam com os Bretões e os Sarracenos no maior alcance de Escorpiões.",
+  "No manual de Age of Empires II, dizia-se que o Escorpião Pesado era eficaz contra cavalaria em massa e fortificações, mas durante o jogo ele se comporta exatamente ao contrário, pois os Escorpiões são lentos demais para causar dano significativo a tropas montadas, e as construções sofrem muito pouco dano deles, mesmo quando usados em grupos consideráveis.",
+  "Curiosamente, os Escorpiões Pesados têm valor de dano corpo a corpo 0, o que significa que Aríetes e Torres de Cerco sofrem dano extra deles, por terem -3 e -2 de armadura corpo a corpo, respectivamente. Além disso, os Escorpiões Pesados também têm bônus de ataque contra Aríetes.",
+  "O Escorpião Pesado é baseado na manubalista real (também conhecida como queiroballista), que era um aperfeiçoamento do scorpio existente, mais portátil e menos pesada em recursos, muitas vezes montada em carroça para maior manobrabilidade, a carroballista.",
+  "Se o projétil cair depois que o Escorpião Pesado for destruído, ele pode derrubar árvores por causa de um bug.",
+  "Durante a maior parte da Idade Média, o scorpio na verdade só foi usado pelos bizantinos. Os europeus, porém, usavam o similar springald, o único dispositivo de artilharia movido a torção ainda amplamente usado na Idade Média. Os springalds aparecem como unidade em Age of Empires IV, com papel semelhante ao dos Escorpiões de Age of Empires II.",
+  "Os Bizantinos, apesar de serem a única civilização que de fato usou o scorpio durante a maior parte da Idade Média (até as Cruzadas, quando ele voltou), não têm acesso ao Escorpião Pesado."
+ ]
+}

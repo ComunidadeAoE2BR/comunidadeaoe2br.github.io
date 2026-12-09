@@ -1,0 +1,85 @@
+{
+ "tipo": "unidade",
+ "titulo": "Paladin",
+ "url": "https://ageofempires.fandom.com/wiki/Paladin",
+ "visao": [
+  "O Paladino é uma unidade de cavalaria pesada de Age of Empires II que pode ser melhorada a partir do Fidalgo para ser treinada no Estábulo na Idade Imperial. Como a maioria das outras cavalarias, os Paladinos são fortes e ágeis. Estão entre as unidades mais fortes e resistentes do jogo, mas têm custo alto de melhoria e por unidade.",
+  "Os Paladinos estão entre as unidades mais fortes e, embora não sejam baratos, mais eficazes, e um grande grupo pode destruir com facilidade qualquer cidade ou exército mal preparado. Em combate individual, os Paladinos podem matar Alabardeiros, mas perdem em eficiência de custo por larga margem; e perdem para os Cameleiros Pesados tanto em eficiência de população quanto em eficiência de custo. Os Paladinos são suscetíveis aos Monges inimigos por causa do alto custo em ouro.",
+  "As armas de cerco são ineficazes contra Paladinos na maioria das situações, mas, se usados com cautela, os Onagros podem causar grande dano. No entanto, se usados contra infantaria comum, arqueiros, unidades de cerco e cidades desprevenidas, os Paladinos dominam o campo. Ainda assim, eles devem ser sempre usados com cautela, pois falhas na implementação dessas unidades podem custar muito caro.",
+  "Os Paladinos são significativamente superiores aos Fidalgos genéricos, com +40 pontos de vida, +2 de ataque corpo a corpo (atacando um pouco mais devagar) e +1 de armadura de perfuração. Contra arqueiros, em particular, o aumento de durabilidade é muito bem-vindo. No entanto, o enorme custo da melhoria (1.300 de comida, 750 de ouro) significa que pesquisá-la é um investimento maciço, que só deve ser feito se o Paladino for usado como espinha dorsal do exército.",
+  "Apesar de não terem Linhagem, os Francos têm alguns dos Paladinos mais fortes do jogo por causa do bônus de civilização que lhes dá +20% de PV (note que eles não têm Linhagem, então acabam com +12 pontos de vida), o que dá um reforço útil à durabilidade. Eles também têm o Paladino mais fácil de produzir em massa e de melhorar depois de pesquisar Ordens de Cavalaria, que aumenta em 40% a velocidade de trabalho dos Estábulos.",
+  "Os Hunos têm o segundo menor tempo de treinamento e de melhoria como resultado do bônus de equipe que faz seus Estábulos trabalharem 20% mais rápido, o que os afeta desde o início da partida, enquanto Ordens de Cavalaria precisa de um Castelo e recursos extras para ser eficaz.",
+  "Apesar de não terem Pecuária, os Cumanos têm o Paladino mais rápido do jogo, pois o bônus de civilização lhes dá +15% de velocidade de movimento, permitindo perseguir inimigos e se desengajar de lutas com facilidade, além de ser extremamente útil para atacar de surpresa e atrapalhar a economia inimiga.",
+  "Os Teutões também não têm Pecuária, mas têm o Paladino mais adequado para combates corpo a corpo prolongados, graças ao bônus de civilização que dá +2 de armadura, o que lhes permite sobreviver a mais um golpe dos Alabardeiros e contra unidades de ataque baixo, como os Hussardos. O bônus de equipe também os torna mais resistentes à conversão.",
+  "Os Lituanos têm o potencial de maior dano de seus Paladinos ao coletar quatro Relíquias, já que cada Relíquia coletada aumenta o ataque em um. No entanto, como não têm Alto-Forno, seria apenas +2 em relação às civilizações comuns, com as duas primeiras Relíquias anulando a falta dessa tecnologia. Com quatro Relíquias coletadas, eles se igualam em um duelo aos Paladinos dos Teutões, que têm armadura +2/0, com velocidade de movimento maior. No entanto, não coletar Relíquias não deve ser visto como um problema, pois os Lituanos têm outra unidade de cavalaria pesada que se destaca no combate corpo a corpo, enquanto os Paladinos dão conta dos arqueiros.",
+  "Os Borgonheses também não têm Linhagem, mas como sua melhoria é 50% mais barata, eles têm a aparição mais rápida do Paladino. Além disso, a melhoria para Fidalgo está disponível na Idade dos Castelos, o que significa menos tempo para melhorar, já que a maioria dos jogadores a faz durante a Idade dos Castelos. A melhoria para Fidalgo também é mais barata. E, ao contrário das outras civilizações com Paladinos fortes, os Borgonheses conseguem usá-los em 1v1 com mais facilidade. Em partidas em equipe, seus Paladinos são muito poderosos no início da Idade Imperial, mas enfraquecem quando os oponentes terminam a melhoria.",
+  "A tabela a seguir lista apenas as civilizações que têm Paladinos melhores que os genéricos. Os Magiares e os Espanhóis têm Paladinos genéricos. Os Borgonheses, os Bizantinos e os Celtas têm Paladinos abaixo da média, sem nenhum atributo melhor que os genéricos."
+ ],
+ "historia": [
+  "Os cavaleiros de combate supremos eram os paladinos, a nata da classe dos fidalgos. Os paladinos eram os campeões de seus senhores e de suas ordens de cavalaria. Esses homens eram da mais alta classe social e guerreiros de elite. Muitas vezes formavam a guarda pessoal de um grande rei e juravam proteger sua vida com a própria."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Heresia introduzida.",
+    "Linhagem introduzida."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Francos: Ordens de Cavalaria introduzida."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Lituanos: Inicialmente, o bônus de Relíquias tinha máximo de +5 de ataque e eles tinham acesso a Alto-Forno. Com a atualização 34055, o bônus de Relíquias foi reduzido para um máximo de +4.",
+    "Cumanos: Inicialmente, seus Paladinos se moviam 10% mais rápido e tinham acesso a Pecuária. Com a atualização 34055, passou para 15,76% mais rápido, mas eles perderam o acesso a Pecuária.",
+    "Teutões: Com a atualização 36906, os Paladinos ganham +2 de armadura corpo a corpo.",
+    "Búlgaros: Originalmente tinham acesso ao Paladino. Com a atualização 36906, não têm mais acesso."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Lituanos: Com a atualização 51737, o acesso a Alto-Forno é perdido."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persas: Com a atualização 95810, perdem o acesso aos Paladinos, que são substituídos por Savars."
+   ]
+  }
+ ],
+ "trivia": [
+  "O custo da melhoria do Paladino, de 1.300 de comida e 750 de ouro, é o terceiro mais exigente em comida do jogo (apenas Elefantes de Guerra e Onagros precisam de mais).",
+  "O Paladino do jogo é inspirado nos Doze Pares de Carlos Magno, versão romanceada.",
+  "O título latino original palatinus (oficial do palácio) evoluiu para o título medieval de Conde Palatino. Um nome mais correto e abrangente para esses cavaleiros pesados de combate corpo a corpo do jogo seria Cavaleiro Alodial / Chevalier Alodial (um cavaleiro / chevalier que possui suas próprias terras, em vez de manter um feudo concedido por um nobre de posição mais alta; assim, não deve renda nem serviço a ninguém).",
+  "Havia Cavaleiros Alodiais no reino inglês medieval (incluindo o País de Gales, conquistado e anexado desde 1283), portanto é historicamente incorreto (embora compreensível do ponto de vista do equilíbrio) que os Bretões não tenham Paladinos.",
+  "Todas as civilizações que têm acesso ao Paladino também têm acesso ao Alabardeiro.",
+  "Os Francos no patch 1.0 são a única exceção a essa regra. Nunca houve outra civilização assim desde então.",
+  "O Paladino tem velocidade de ataque mais lenta (1,9) em comparação com seus antecessores (1,8), devido a uma mudança em uma alfa de The Age of Kings, quando Cavaleiros e Fidalgos tinham velocidade de ataque 2. Isso foi modificado, mas a velocidade de ataque dos Paladinos não foi alterada.",
+  "Antes da Definitive Edition, a linha do Cavaleiro era uma de quatro unidades do jogo sem nenhum bônus de ataque inato (as outras eram a Milícia, o Boiardo e o Navio Tartaruga).",
+  "Em vários momentos, o Paladino foi a unidade não regional mais exclusiva do jogo.",
+  "Antes de The African Kingdoms, esse título era do Onagro de Cerco. Com o lançamento da expansão, o Paladino passou a ser a unidade mais exclusiva do jogo, no lugar do Onagro de Cerco, disponível para apenas oito civilizações diferentes.",
+  "Com a atualização 36906, o Paladino retomou o título de unidade mais exclusiva do jogo até que Lords of the West foi lançada e restaurou o empate.",
+  "Depois que os Sicilianos ganharam acesso ao Onagro de Cerco, o Paladino recuperou o título. Com Lords of the West, o Paladino empatou com o Cameleiro Pesado como a unidade mais exclusiva do jogo, disponível para apenas onze civilizações.",
+  "Isso mudou de novo com o lançamento de Dynasties of India, quando a nova civilização dos Gurjares teve acesso ao Cameleiro Pesado, mas não ao Paladino.",
+  "Desde The Mountain Royals, o Paladino está disponível para apenas dez civilizações.",
+  "Todas as civilizações que têm acesso ao Paladino têm ligações europeias. Assim, os Paladinos são uma unidade pseudorregional para civilizações europeias (já que, em geral, as outras civilizações têm outras unidades regionais).",
+  "Apesar de serem uma civilização da Ásia Central, os Cumanos se estabeleceram na Europa no século XIII, mais precisamente na Hungria e na Bulgária.",
+  "Apesar de terem origem na Ásia, os Hunos, que têm arquitetura da Europa Central, chegaram à Europa como invasores, onde formaram seu império.",
+  "Antes de The Mountain Royals, os Persas eram a única exceção a essa regra. Com a expansão, os Persas tiveram a melhoria para Paladino substituída pelo Savar, uma melhoria única do Fidalgo, porque os desenvolvedores sentiram que o Paladino tinha estilo europeu demais.",
+  "Antes da atualização 34055, o Paladino lituano chegava a 23 de ataque com as cinco Relíquias e conseguia matar todos os Alabardeiros em três golpes. Só os Piqueiros dos Vikings conseguiam sobreviver ao quarto golpe.",
+  "Um Paladino dos Teutões totalmente melhorado empata com o Cameleiro Pesado dos Gurjares na terceira maior armadura corpo a corpo entre as unidades do Estábulo, depois da Cavalaria Hei Guang dos Wei e de sua versão melhorada (10), além de ter a quinta maior armadura corpo a corpo de toda a cavalaria (7), atrás do Monaspa de Elite (8), da Cavalaria Hei Guang e de sua melhoria (10) e do Boiardo de Elite (11).",
+  "Na Definitive Edition, as montarias do Fidalgo e do Paladino têm pernas peludas, característica comum de cavalos de trabalho/de tração. No entanto, os mais fortes cavalos de guerra medievais, os destriers, eram desenhados com pelos curtos na parte inferior das pernas.",
+  "The Last Khans estava planejada para ser uma expansão de Paladinos (ou, mais geralmente, focada em cavalaria pesada)[Citação necessária].",
+  "Com a atualização 36906, os Búlgaros se tornaram a primeira civilização do jogo a perder o acesso ao Paladino. No entanto, mantiveram a identidade de cavalaria pesada ao receber Estribos para beneficiar sua linha do Cavaleiro em troca. Desde sempre, eles ainda têm o Konnik, que também é uma unidade de cavalaria pesada.",
+  "Os Tártaros foram a única civilização introduzida em The Last Khans que originalmente não tinha acesso ao Paladino. No entanto, eles compensavam isso com sua unidade única, o Keshik, que originalmente tinha atributos que rivalizavam com o Paladino, faltando-lhe 30 pontos de vida e 1 de armadura corpo a corpo até a atualização 34055. Com essa atualização, tornou-se a única civilização da expansão sem foco em cavalaria pesada, concentrando-se, em vez disso, em Arqueiros Montados.",
+  "Entre as únicas três civilizações com todas as tecnologias econômicas disponíveis, duas delas (os Borgonheses e os Bizantinos) têm acesso ao Paladino, enquanto a outra (os Persas) tem acesso ao Savar.",
+  "As únicas expansões em que foram introduzidas civilizações com acesso ao Paladino foram The Conquerors, The Forgotten, The Last Khans e Lords of the West."
+ ]
+}

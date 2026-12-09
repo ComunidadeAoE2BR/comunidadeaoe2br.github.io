@@ -1,0 +1,120 @@
+{
+ "tipo": "unidade",
+ "titulo": "Scout Cavalry (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Scout_Cavalry_(Age_of_Empires_II)",
+ "visao": [
+  "O Batedor a Cavalo é uma unidade de cavalaria ligeira de Age of Empires II que pode ser treinada no Estábulo. Em uma partida padrão com uma civilização não americana, exceto os Gurjares, o jogador começa com um Batedor a Cavalo.",
+  "Ele tem ataque fraco, mas é rápido e eficaz contra Aldeões e Arqueiros inimigos a partir da Idade Feudal. Tem resistência natural à conversão e bônus de ataque de +6 contra Monges. O Batedor a Cavalo inicial começa na postura de Manter Posição. Todos os Batedores a Cavalo têm uma habilidade especial de Exploração Automática, que pode ser ativada e desativada. O Batedor a Cavalo também não consegue atacar caças tímidas, como o Cervo, restrição que, antes de uma atualização[Quando?], valia apenas para o Batedor a Cavalo inicial.",
+  "Na Idade das Trevas, os Batedores a Cavalo são usados principalmente como unidades de exploração, pois não têm ataque forte o bastante para serem unidades de batalha eficazes. Isso inclui também a coleta de Ovelhas e outros animais domesticáveis, e a localização de recursos como Arbustos de Frutas próximos, florestas, caças, Minas de Ouro e Minas de Pedra. Em mapas aquáticos, eles também devem ser usados para identificar um bom lugar para construir uma Doca. Mais tarde, devem explorar outras partes do mapa para encontrar a localização do inimigo, seus recursos e as Relíquias.",
+  "No entanto, ao pesquisar a Idade Feudal, os Batedores a Cavalo são melhorados automaticamente e ganham +2 de ataque, +2 de campo de visão e +0,35 de velocidade de movimento. A partir daí, costumam ser usados para atormentar os Aldeões inimigos. Civilizações como os Lituanos (comida extra), os Magiares (custo menor e melhorias de ataque gratuitas) e os Mongóis (caçadores que coletam mais rápido, visão extra e pontos de vida extras para a linha do Batedor a Cavalo) se destacam em um ataque rápido com Batedores. Ele ainda pode ser útil até um pouco depois da chegada da Idade dos Castelos, por sua mobilidade, mas a chegada dos Piqueiros e a quantidade cada vez maior de Arqueiros (que também conseguem derrubá-los com facilidade em número suficiente), logo melhorados para Besteiros, fazem os Batedores serem cada vez menos convincentes.",
+  "Na Idade dos Castelos, os Estábulos costumam treinar Cavaleiros, que são unidades muito mais fortes com o mesmo tempo de treinamento. No entanto, em partidas de alto nível, os Batedores a Cavalo são frequentemente usados no início da Idade dos Castelos, por sua capacidade de enfrentar Monges. Em Arena e em mapas fechados semelhantes, em que é seguro para o inimigo avançar de era rapidamente, são comuns os ataques de Monge com armas de cerco, que só são enfrentados com eficácia pela linha do Batedor a Cavalo e pela linha do Batedor Águia. A melhoria para Cavalaria Ligeira está disponível para todas as civilizações não americanas (exceto os Teutões) e vale muito a pena para desempenhar esses papéis, além de a Cavalaria Ligeira ser mais útil como unidade trash do que o Batedor a Cavalo no fim do jogo."
+ ],
+ "historia": [
+  "A importância de unidades rápidas a cavalo para o reconhecimento já era conhecida na Antiguidade e foi levada adiante pela Idade Média. Mesmo os exércitos medievais construídos em torno de cavaleiros pesados mantinham uma força de cavalaria de reconhecimento levemente blindada, que funcionava como os olhos do exército em marcha. Essa cavalaria empregava cavalos criados para ter resistência e velocidade. Os cavaleiros avançavam bem à frente e pelos flancos do exército para reunir informações sobre os movimentos inimigos. A cavalaria de reconhecimento era menos útil em batalha, pois os homens usavam pouca armadura e armas leves. Era, porém, muito útil depois que o inimigo era derrotado e punha-se em fuga. Nesse momento, ela era eficaz em perseguir os sobreviventes em fuga e capturar equipamentos, carroças e prisioneiros."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Batedores a Cavalo têm nível de resistência à conversão 3 (o que reduz a chance de conversão dos 25% padrão para 8%).",
+    "Os Batedores a Cavalo sempre têm 3 de ataque."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Batedores a Cavalo têm nível de resistência à conversão 8 (o que reduz a chance de conversão dos 25% padrão para 3%).",
+    "Os Batedores a Cavalo recebem bônus de ataque de +6 contra Monges.",
+    "Com o patch 1.0b, os Batedores a Cavalo ganham +2 de ataque automaticamente ao alcançar a Idade Feudal.",
+    "Heresia introduzida.",
+    "Linhagem introduzida.",
+    "Francos: Os Batedores a Cavalo são genéricos."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Francos: Ordens de Cavalaria introduzida.",
+    "Magiares: Os Batedores a Cavalo são 10% mais baratos.",
+    "Indianos: Os Batedores a Cavalo são genéricos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Berberes: Inicialmente, os Batedores a Cavalo eram 20% mais baratos a partir da Idade dos Castelos. Com o patch 4.8, o bônus foi escalonado para 15%/20% na Idade dos Castelos/Idade Imperial.",
+    "Francos: Os Batedores a Cavalo se beneficiam do bônus de civilização e têm +20% de PV."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmaneses: Inicialmente, a Cavalaria de Manipur dava aos Batedores a Cavalo +6 de ataque contra Todas as Construções. Com o patch 5.3, o bônus passou a ser dividido igualmente entre as duas classes de construção (construção e Construções Padrão).",
+    "Magiares: Com o patch 5.5, os Batedores a Cavalo são 15% mais baratos."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Búlgaros: Com a atualização 42848, as tecnologias da Ferraria que beneficiam os Batedores a Cavalo custam -50% de comida.",
+    "Inicialmente, o bônus de equipe era que as Ferrarias trabalhavam 50% mais rápido. Com a atualização 42848, as Ferrarias trabalham 80% mais rápido.",
+    "Birmaneses: Com a atualização 37650, a Cavalaria de Manipur dá aos Batedores a Cavalo +6 de ataque contra Construções Padrão e nenhum dano contra Todas as Construções.",
+    "Cumanos: Inicialmente, os Batedores a Cavalo se moviam 10% mais rápido. Com a atualização 34055, o bônus foi escalonado para 5%/10%/15% na Idade Feudal/Idade dos Castelos/Idade Imperial e os Cumanos perderam o acesso a Pecuária.",
+    "Francos: O bônus de +20% de PV da cavalaria só está disponível a partir da Idade Feudal, de modo que os Batedores a Cavalo têm PV normal na Idade das Trevas.",
+    "Com a atualização 35584, a habilidade de Exploração Automática foi introduzida e ficou disponível apenas para a unidade de batedor inicial.",
+    "Indianos: Com a atualização 42848, os Batedores a Cavalo têm +1/+2 de armadura de perfuração na Idade dos Castelos/Idade Imperial. Os Indianos perdem o acesso a Barda de Placas.",
+    "Lituanos: Inicialmente, os Batedores a Cavalo ganhavam +1 de ataque para cada Relíquia guarnecida, até +5. Com a atualização 34055, esse bônus deixou de afetar os Batedores a Cavalo.",
+    "Portugueses: Com a atualização 42848, as tecnologias que beneficiam os Batedores a Cavalo são pesquisadas 30% mais rápido como bônus de civilização.",
+    "Teutões: Com a atualização 36906, as unidades do Estábulo ganham +1/+2 de armadura corpo a corpo na Idade dos Castelos/Idade Imperial.",
+    "Turcos: Com a atualização 42848, os Batedores a Cavalo têm +1 de armadura de perfuração."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilianos: Os Batedores a Cavalo resistem a 50% de dano bônus."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 56005, os Batedores a Cavalo têm a resistência à conversão padrão (nível 0), mas levam no mínimo +4 segundos para serem convertidos.",
+    "Birmaneses: Com a atualização 56005, a Cavalaria de Manipur dá aos Batedores a Cavalo +5 de ataque contra Arqueiros, enquanto eles perdem o bônus de ataque contra Construções Padrão."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjares: Inicialmente, as unidades montadas tinham +50% de dano bônus, de modo que seus Batedores a Cavalo tinham +3 de ataque adicional contra Monges. Com a atualização 66692, o bônus foi reduzido para +40%, e seus Batedores a Cavalo passaram a ter +2 de ataque adicional contra Monges. Com a atualização 73855, o bônus foi reduzido para +20%/+30% na Idade Feudal/Idade dos Castelos, de modo que o bônus adicional na Idade Feudal caiu para +1 de ataque contra Monges.",
+    "Sicilianos: Com a atualização 66692, os Batedores a Cavalo resistem a 33% de dano bônus.",
+    "Portugueses: Com a atualização 73855, as tecnologias que beneficiam os Batedores a Cavalo são pesquisadas 25% mais rápido como bônus de equipe.",
+    "Bengalis: Com a atualização 81058, os Batedores a Cavalo ganham +2 de ataque contra Escaramuçadores."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persas: Com a atualização 95810, os Batedores a Cavalo recebem 5 de ouro por cada unidade militar morta. Com a atualização 99311, esse bônus foi removido.",
+    "Com a atualização 99311:",
+    "O modificador do tempo de conversão do Batedor a Cavalo passou para +3 mín./+1 máx., em linha com as outras mudanças ligadas ao tempo de conversão, garantindo que ele mantenha a faixa de 8 a 10 segundos de tempo de conversão.",
+    "Os Batedores a Cavalo ganham nível de resistência à conversão 2 (o que reduz a chance de conversão dos 38% padrão para 19%)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Poloneses: Com a atualização 125283, as melhorias da linha do Batedor a Cavalo custam -50% de comida."
+   ]
+  }
+ ],
+ "trivia": [
+  "Ao alcançar a Idade Feudal, o Batedor a Cavalo ganha +0,35 de velocidade, tornando-se a segunda unidade terrestre mais rápida do jogo, mais rápida até que seus sucessores, a Cavalaria Ligeira e o Hussardo. A única unidade terrestre mais rápida é o Cavaleiro com Shrivamsha.",
+  "O Batedor a Cavalo cumano na Idade Imperial é a unidade terrestre mais rápida do jogo, com velocidade de 1,7825.",
+  "O ícone o mostra segurando a espada com a mão esquerda, enquanto no jogo ele a segura com a direita.",
+  "O Batedor a Cavalo teutão totalmente melhorado na Idade Imperial empata com o Alabardeiro teutão como a unidade trash com a maior armadura corpo a corpo, com 5.",
+  "No manual de The Age of Kings, a lista de melhorias diz que o Batedor a Cavalo é afetado por Metalurgia. No entanto, essa tecnologia não existe em Age of Empires II. Ou era uma tecnologia cortada da versão alfa ou beta, ou os desenvolvedores foram descuidados ao escrever o manual, confundindo-a com a tecnologia de mesmo nome em Age of Empires.",
+  "Antes da atualização 34055, o Batedor a Cavalo lituano ganhava +1 de ataque para cada Relíquia guarnecida, até +5.",
+  "Os sons de ataque deles são os mesmos do Aldeão.",
+  "A linha do Batedor a Cavalo siciliano com as tecnologias Fé e Primeira Cruzada pesquisadas e com um aliado Teutão é a unidade mais difícil de converter."
+ ]
+}

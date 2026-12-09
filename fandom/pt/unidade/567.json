@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champion",
+ "url": "https://ageofempires.fandom.com/wiki/Champion",
+ "visao": [
+  "O Campeão é uma unidade de infantaria de Age of Empires II que pode ser melhorada a partir do Espadachim de Duas Mãos no Quartel na Idade Imperial. É o último nível da linha da Milícia."
+ ],
+ "historia": [
+  "Entre os melhores espadachins havia alguns que, por sua fama nos campos de batalha e nos torneios, alcançaram o status de campeão. Esses homens se tornavam líderes de guerra e subiam na escala social graças a habilidades tão valorizadas na época. Os senhores mantinham campeões a seu serviço por prestígio e porque lutas encenadas entre guerreiros de elite eram usadas, às vezes, para resolver disputas. Ter um grande campeão a soldo ou como vassalo era o equivalente medieval a ter um bom advogado. Os campeões eram guerreiros profissionais que também podiam ser membros da nobreza. Um campeão bem-sucedido podia obter um título de nobreza por vitória em torneios, honrarias em batalha ou casamento. Um cavaleiro menor na Inglaterra chamado John Marshal teve tanto sucesso em torneios que se tornou um nobre de alta posição e grande riqueza graças aos prêmios e a casamentos sucessivos com mulheres admiradoras de posses."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Campeões têm +3 de ataque contra construções padrão.",
+    "Os Campeões têm 0 de armadura de perfuração, 13 de ataque e velocidade 0,9, e custam 60 de comida e 20 de ouro.",
+    "O tempo de pesquisa da melhoria para Campeão é de 100 segundos."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Campeões têm +6 de ataque contra infantaria de choque.",
+    "Os Campeões têm 1 de armadura de perfuração."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Campeões têm +4 de ataque contra construções padrão.",
+    "Os Campeões têm +8 de ataque contra infantaria de choque.",
+    "Incas: O Campeão está disponível."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Suprimentos introduzida."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058:",
+    "O tempo de pesquisa do Campeão é de 85 segundos.",
+    "Perpontes é introduzida. Exige que Suprimentos seja pesquisada antes."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935:",
+    "Suprimentos é removida.",
+    "Perpontes não tem nenhum pré-requisito.",
+    "Os Campeões têm 14 de ataque, velocidade 0,96 e custam 50 de comida e 20 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Incas: Com a atualização 169123, perdem o acesso ao Campeão."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, os Campeões têm +9 de ataque contra infantaria de choque."
+   ]
+  }
+ ],
+ "trivia": [
+  "A linha da Milícia é a única linha de unidades do jogo com mais de três estágios simultâneos.",
+  "Por causa de um pequeno bug gráfico, antes da Definitive Edition o Campeão podia parecer estar empunhando duas espadas ao mesmo tempo, dependendo do ângulo de rotação da unidade.",
+  "Na alfa, o Campeão ficava em uma linha separada da do Homem de Armas.",
+  "Os Campeões japoneses têm o segundo ataque mais rápido de todas as unidades de infantaria, com tempo de recarga de 1,5, atrás apenas do Samurai e do Condotiero japonês, com tempo de recarga de 1,425.",
+  "Durante a beta, os Malaios tinham acesso aos Campeões, mas não tinham Armadura de Placas, e os Vietnamitas não os tinham.",
+  "Todas as civilizações com os conjuntos de arquitetura da Europa Ocidental e do Mediterrâneo têm acesso aos Campeões (ou a um equivalente semelhante, no caso dos Romanos, que podem melhorar seus Espadachins para Legionários).",
+  "Os Campeões dos Malineses são frequentemente chamados de “Champskarls”, pois o bônus de civilização deles dá à linha da Milícia uma armadura de perfuração relativamente alta.",
+  "Segundo Sandy Petersen, durante o desenvolvimento eles esperavam que o departamento de arte produzisse a arte do Campeão e sentiam que os artistas estavam adiando, então pediram a um programador que pusesse um “H” flutuando sobre a unidade. Quando os artistas viram, ficaram no estúdio até tarde para consertar."
+ ]
+}

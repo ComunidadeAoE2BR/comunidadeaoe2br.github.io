@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Bombard Cannon",
+ "url": "https://ageofempires.fandom.com/wiki/Bombard_Cannon",
+ "visao": [
+  "O Canhão é uma arma de cerco de pólvora de longo alcance em Age of Empires II, que pode ser treinada na Oficina de Cerco na Idade Imperial depois que Química é pesquisada.",
+  "Os Boêmios têm uma melhoria única para a unidade, o Obuseiro.",
+  "O Canhão é muito poderoso e muito versátil. Tem alcance maior que o de todos os edifícios genéricos de longo alcance e, embora não seja o melhor cerco anti-edifício em termos de dano bruto, ainda tem poder de fogo para ser eficaz nessa função. Os Canhões são uma resposta poderosa a unidades de cerco como Escorpiões e Onagros e podem ser usados com eficácia contra a maioria das unidades, desde que estejam longe o bastante para evitar qualquer dano. São também uma ótima resposta a Trabucos, mas devem ficar em movimento ao lidar com eles, para não serem atingidos. Como as Manganelas, os Canhões causam dano em área também às unidades aliadas e devem ser usados com cautela.",
+  "A maior desvantagem é que são incrivelmente caros: 225 de madeira e 225 de ouro. Além disso, são muito lentos e pouco resistentes, então fraquejam rápido se forem atacados. Também são difíceis de produzir em massa, não só pelo custo alto, mas também pelo tempo de treinamento de 56 segundos. Felizmente, mesmo em pequeno número, eles podem ser um apoio eficaz para o exército contra edifícios e cerco.",
+  "O Canhão e o Trabuco são os de maior alcance e estão entre as armas de cerco mais caras do jogo. O Canhão é mais manobrável que o Trabuco, pois não precisa ser empacotado e desempacotado como o Trabuco. Porém, os Trabucos são um pouco mais baratos, custando -25 de madeira e -25 de ouro que os Canhões, e estão disponíveis para todas as civilizações (exceto Shu, Wei e Wu, que têm Manganelas em vez disso), ao contrário dos Canhões, que só estão disponíveis para algumas civilizações e exigem Química. Os Trabucos também são mais resistentes, sobretudo contra atacantes à distância, e podem ser usados para destruir árvores.",
+  "Comparando os ataques, os Canhões são mais precisos e causam dano em área contra unidades, mas têm alcance menor e podem ferir unidades aliadas. Causam bem menos dano aos alvos que os Trabucos, mas disparam mais rápido e com projéteis muito mais velozes.",
+  "No geral, os Canhões são superiores aos Trabucos em versatilidade, pois são eficazes tanto contra edifícios quanto contra unidades, mas o maior alcance e o maior ataque do Trabuco são imbatíveis na hora de derrubar edifícios inimigos, especialmente no início da Idade Imperial, já que Química leva 100 segundos para ser pesquisada.",
+  "Note que várias civilizações têm bônus para Canhões, o que os deixa melhores nessa comparação. Os Italianos e os Portugueses têm desconto neles, os Turcos têm mais resistência, alcance e Química gratuita, os Borgonheses têm ataque extra e os Boêmios têm a melhoria Obuseiro."
+ ],
+ "historia": [
+  "A pólvora chegou à Europa vinda da China no século XIII, e os primeiros canhões primitivos surgiram no século XIV. Os canhões de bombarda eram grandes, pesados e perigosos de disparar, porque as armas tendiam a se romper e porque a pólvora era de qualidade irregular. Eram usados principalmente em cercos, em que havia tempo para montá-los e disparar contra um alvo fixo. No século XV, os canhões de bombarda que disparavam balas de pedra ou ferro estavam tornando os castelos obsoletos. Os canhões podiam derrubar rapidamente muralhas verticais de pedra disparando projéteis em alta velocidade diretamente contra as partes inferiores do muro. Canhões de bombarda gigantes operados por mercenários europeus foram fundamentais no ataque turco que por fim tomou Constantinopla em 1453."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "A tecnologia Canhão precisa ser pesquisada antes que os Canhões possam ser treinados.",
+    "Os Canhões têm 50 pontos de vida.",
+    "Os Canhões causam +120 e 0 de bônus de ataque contra Todos os Edifícios e armas de cerco, respectivamente.",
+    "Os Canhões têm 92% de precisão."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "A tecnologia Canhão é removida do jogo, e os Canhões passam a estar disponíveis assim que Química é pesquisada.",
+    "Os Canhões têm 80 pontos de vida.",
+    "Os Canhões causam +20 de bônus de ataque contra armas de cerco.",
+    "Com a atualização 1.0b, os Canhões causam +200 de bônus de ataque contra Todos os Edifícios.",
+    "Os projéteis dos Canhões ficam mais rápidos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Portugueses: Arcabuz aumenta em +0,5 a velocidade dos projéteis dos Canhões."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Portugueses: Arcabuz tem um efeito menor sobre as unidades de pólvora, e o modificador de velocidade é reduzido em 75%. Com a atualização 5.3, o modificador de velocidade para os Canhões é removido. Com a atualização 5.7, o modificador de velocidade para os Canhões é de +0,2 casa por segundo.",
+    "Com a atualização 5.8, a classe de armadura do Navio de Pesca é separada da classe de armadura de navios. Os Canhões têm contra a nova classe de armadura o mesmo bônus que tinham contra a classe de armadura de navios."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Os Canhões têm 100% de precisão (ou seja, o dano em área sempre é causado).",
+    "Khmers: com a atualização 36906, o Canhão deixa de estar disponível."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Boêmios: o Obuseiro é introduzido como melhoria única do Canhão. A melhoria custa 950 de comida e 750 de ouro."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Dravidianos: no lançamento, não tinham acesso ao Canhão. Com a atualização 66692, passam a ter acesso à unidade.",
+    "Com a atualização 81058, os Canhões custam -33% de madeira.",
+    "Boêmios: com a atualização 78174, a melhoria Obuseiro custa 1.100 de comida e 800 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, a classe de armadura do Navio de Pesca se torna redundante e o Canhão não tem mais nenhum bônus contra ela."
+   ]
+  }
+ ],
+ "trivia": [
+  "Embora os Chineses tenham inventado o canhão na vida real, a civilização deles no jogo não tem acesso a ele por questões de equilíbrio.",
+  "No cenário Into China, os Mongóis podem capturar Canhões dos Engenheiros Chineses, e o script da IA dos Jin os instrui a construir canhões, apesar de serem chineses, o que sugere que a civilização tinha acesso a eles durante o desenvolvimento.",
+  "A história descrita no manual do jogo está incorreta. O artefato de canhão de metal mais antigo descoberto até hoje foi encontrado na China e data de 1298.",
+  "Em termos de ouro e madeira, o Canhão é a segunda unidade mais cara do jogo, depois do Lou Chuan (250 de madeira, 225 de ouro).",
+  "Ele também era a segunda unidade mais cara em The African Kingdoms, quando a Torre de Cerco era a mais cara. A Torre de Cerco ficou mais barata em Rise of the Rajas.",
+  "Antes do lançamento de The African Kingdoms, o Canhão era a única arma de cerco criada na Oficina de Cerco que não tinha melhoria. Em The African Kingdoms, a Torre de Cerco foi adicionada.",
+  "No lançamento, todas as novas civilizações introduzidas em The African Kingdoms e Rise of the Rajas tinham acesso ao Canhão. Porém, os Khmers perderam o acesso ao Canhão na atualização 36906, tornando-se a única civilização que perdeu o acesso ao Canhão.",
+  "Ambas as civilizações introduzidas em Dawn of the Dukes têm acesso ao Canhão.",
+  "Nenhuma das civilizações da Ásia Central tem acesso ao Canhão.",
+  "Nenhuma das duas civilizações introduzidas em The Mountain Royals tem acesso ao Canhão.",
+  "O Canhão é uma de apenas duas unidades de cerco terrestres (junto com a Manganela) que são móveis, de longo alcance e anti-edifício. O fato de serem móveis e de longo alcance também as torna anticerco, função que desempenham melhor que os Onagros por terem mais alcance. Essas três características também podem ser obtidas com Onagros de Cerco em massa, em civilizações como Celtas, Mongóis e Sarracenos, e com Carroças de Foguete Pesadas em massa, com os Coreanos.",
+  "Com exceção de Revestimento de Ferro e Furor Céltico (esta última desde a atualização 153015), as tecnologias únicas e a maioria dos bônus de civilização afetam ou Aríetes-Manganelas-Escorpiões, ou Trabucos, ou Canhões (e outras armas de cerco de pólvora). Revestimento de Ferro e Furor Céltico são as únicas tecnologias únicas que afetam todas as armas de cerco.",
+  "Em teoria, os Canhões são afetados por Treino, pelo desconto de cerco dos Eslavos etc. (nada disso afeta os Trabucos).",
+  "Mecanismos de Torção afeta Aríetes-Manganelas-Escorpiões e também os Canhões, mas não os Trabucos.",
+  "O bônus de disparo mais rápido dos Celtas também afeta todos os tipos de armas de cerco, mas os Celtas não têm Canhões. Isso o torna o único bônus de civilização específico de cerco que afeta tanto Aríetes-Manganelas-Escorpiões quanto Trabucos.",
+  "A tecnologia dinamarquesa Fúria dos Nórdicos também afeta todas as armas de cerco, embora os Dinamarqueses não tenham acesso ao Canhão."
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Onager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Onager_(Age_of_Empires_II)",
+ "visao": [
+  "O Onagro é uma unidade de cerco de ataque à distância de Age of Empires II que pode ser melhorada a partir da Manganela na Oficina de Cerco assim que se alcança a Idade Imperial. É usado principalmente contra grandes grupos de inimigos. Seu alto ataque e dano em área o tornam uma unidade poderosa, especialmente contra arqueiros e unidades de movimento lento. Como unidade de ataque à distância com ataque de explosão, também causa fogo amigo. Suas principais desvantagens são a velocidade do projétil, o alcance mínimo e a tendência de ferir unidades aliadas pegas na explosão.",
+  "Os Onagros são devastadores contra arqueiros e unidades de movimento lento, mas não conseguem se defender da maioria das unidades corpo a corpo. Por isso, precisam ser protegidos na maioria das situações. Costuma-se usar arqueiros porque as unidades corpo a corpo do jogador podem ser feridas pelos próprios Onagros se ele não tomar cuidado. Mas os arqueiros não cobrem de forma adequada a principal fraqueza do Onagro, que é a cavalaria. Por isso, os Onagros também costumam ser combinados com Alabardeiros ou Monges.",
+  "Embora a melhoria para Onagro seja bastante cara, com 800 de comida e 500 de ouro, ela dá +15 de ataque, +10 de ataque contra construções, +1 de alcance, +2 de armadura de perfuração, +0,25 de raio de explosão e +10 pontos de vida. Desde The Forgotten, os Onagros conseguem derrubar árvores, o que os torna valiosos em mapas com grandes áreas de floresta, como Floresta Negra, permitindo ao jogador atacar de trás de uma floresta. Distingue-se visualmente por uma aparência mais grossa e reforçada. No geral, é uma melhoria que vale a pena quando várias Manganelas estão em uso."
+ ],
+ "historia": [
+  "O onagro era um aperfeiçoamento da manganela; era maior, mais poderoso e arremessava uma carga mais pesada a maior distância.",
+  "Na realidade, o Onagro foi inventado muito antes da Manganela, pelos antigos romanos. O Onagro é considerado a primeira catapulta de mola de torção, ou do tipo Petraria Arcatinus, pois todas as catapultas anteriores são chamadas de Balistas e/ou Escorpiões.",
+  "A palavra Onagro deriva do grego onagros, que significa “asno selvagem”. Recebeu o nome do famoso onagro, ou asno selvagem asiático (Equus hemionus), indomável, porque se dizia que a máquina arremessava pedras com a mesma força com que o animal coiceava."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Onagros têm 50 de ataque corpo a corpo, 7 de armadura de perfuração e se movem com velocidade de 0,5.",
+    "Os projéteis se movem a 2,9 ladrilhos/s. Os projéteis secundários sem Química se movem a 3,0.",
+    "Os projéteis primários e secundários têm arco de 0,6 e 0,4, respectivamente.",
+    "Os Onagros não causam bônus de ataque contra armas de cerco.",
+    "Os Onagros não conseguem derrubar árvores.",
+    "Os projéteis secundários causam o dano mínimo ao atacar diretamente, de modo que não causam nenhum dano ao usar atacar o chão."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Onagros se movem com velocidade de 0,6.",
+    "Os Onagros causam +12 de dano bônus contra armas de cerco.",
+    "Os projéteis sem e com Química se movem a 3,5 e 2,9 ladrilhos/s, respectivamente.",
+    "Todos os projéteis têm arco de 0,4.",
+    "Os Onagros não atacam automaticamente se isso puder ferir unidades aliadas.",
+    "Coreanos: Shinkichon dava inicialmente +2 de alcance aos Onagros. Com o patch 1.0b, o efeito foi reduzido para +1.",
+    "Coreanos (bônus de equipe): Os Onagros têm +1 de alcance."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Onagros conseguem derrubar árvores.",
+    "Todos os projéteis se movem a 3,5 ladrilhos/s.",
+    "Coreanos (bônus de equipe): O alcance mínimo dos Onagros foi reduzido em 1 (passou para 2)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Coreanos (bônus de equipe): O alcance mínimo dos Onagros foi reduzido em 2 (passou para 1)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sarracenos: Contrapesos introduzida."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chineses e Coreanos: Com a atualização 141935, perdem o acesso à linha da Manganela."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015, os projéteis secundários causam dano mínimo individualmente mesmo ao usar atacar o chão, assim como no modo de ataque normal."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, os Onagros têm 55 de ataque corpo a corpo e 8 de armadura de perfuração."
+   ]
+  }
+ ],
+ "trivia": []
+}
