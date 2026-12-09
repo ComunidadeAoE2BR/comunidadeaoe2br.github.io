@@ -84,7 +84,6 @@ window.I18N = {
 "🟢 Chamar o Marcio no WhatsApp": "🟢 Contacter Marcio sur WhatsApp",
 "💬 Ver os planos no Discord": "💬 Voir les formules sur le Discord",
 "Os detalhes estão no Discord, no canal": "Les détails sont sur le Discord, dans le canal",
-"Ranking e partidas via aoe2companion · atualizações de ageofempires.com · lives consultadas na Twitch.": "Classement et parties via aoe2companion · mises à jour d'ageofempires.com · lives vérifiés sur Twitch.",
 "Projeto de fãs, feito pela comunidade. Age of Empires é marca da Microsoft; sem vínculo oficial.": "Projet de fans, fait par la communauté. Age of Empires est une marque de Microsoft ; aucun lien officiel.",
 "__titulo": "AoE2 BR · La communauté brésilienne d'Age of Empires II",
 "__descricao": "Classement BR et mondial d'AoE2 en direct, Brésiliens en partie maintenant, streamers BR, clans, builds pas à pas et coaching de Marcio_RTS.",
@@ -689,5 +688,11 @@ window.I18N = {
 "Partida rápida Empire Wars em time": "Partie rapide Empire Wars en équipe",
 "Sem ranking": "Non classé",
 "1v1 ranqueada (console)": "1v1 classé (console)",
-"Time ranqueada (console)": "Équipe classé (console)"
+"Time ranqueada (console)": "Équipe classé (console)",
+"Ranking e partidas via aoe2companion · atualizações de ageofempires.com · lives consultadas na Twitch e no YouTube.": "Classement et parties via aoe2companion · mises à jour d'ageofempires.com · lives vérifiés sur Twitch et YouTube.",
+"Abrir na Twitch": "Ouvrir sur Twitch",
+"Abrir no YouTube": "Ouvrir sur YouTube",
+"Ao vivo em": "En direct sur",
+"Também em": "Aussi sur",
+"Offline agora ({n})": "Hors ligne ({n})"
 };

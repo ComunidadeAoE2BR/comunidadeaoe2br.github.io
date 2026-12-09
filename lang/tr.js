@@ -88,7 +88,6 @@ window.I18N = {
 "🟢 Chamar o Marcio no WhatsApp": "🟢 Marcio'ya WhatsApp'tan yaz",
 "💬 Ver os planos no Discord": "💬 Planları Discord'da gör",
 "Os detalhes estão no Discord, no canal": "Ayrıntılar Discord'da, şu kanalda:",
-"Ranking e partidas via aoe2companion · atualizações de ageofempires.com · lives consultadas na Twitch.": "Sıralama ve maçlar aoe2companion üzerinden · güncellemeler ageofempires.com'dan · yayınlar Twitch'ten sorgulanır.",
 "Projeto de fãs, feito pela comunidade. Age of Empires é marca da Microsoft; sem vínculo oficial.": "Hayran projesi, topluluk tarafından yapıldı. Age of Empires Microsoft'un markasıdır; resmi bir bağı yoktur.",
 "__titulo": "AoE2 BR · Age of Empires II Brezilya topluluğu",
 "__descricao": "Canlı Brezilya ve dünya AoE2 sıralaması, şu an oynayan Brezilyalılar, Brezilyalı yayıncılar, klanlar, adım adım build'ler ve Marcio_RTS ile koçluk.",
@@ -706,5 +705,11 @@ window.I18N = {
 "Partida rápida Empire Wars em time": "Hızlı oyun Empire Wars takım",
 "Sem ranking": "Derecesiz",
 "1v1 ranqueada (console)": "Dereceli 1v1 (konsol)",
-"Time ranqueada (console)": "Dereceli takım (konsol)"
+"Time ranqueada (console)": "Dereceli takım (konsol)",
+"Ranking e partidas via aoe2companion · atualizações de ageofempires.com · lives consultadas na Twitch e no YouTube.": "Sıralama ve maçlar aoe2companion üzerinden · güncellemeler ageofempires.com'dan · yayınlar Twitch ve YouTube'dan sorgulanır.",
+"Abrir na Twitch": "Twitch'te aç",
+"Abrir no YouTube": "YouTube'da aç",
+"Ao vivo em": "Canlı yayında:",
+"Também em": "Ayrıca:",
+"Offline agora ({n})": "Şu an çevrimdışı ({n})"
 };

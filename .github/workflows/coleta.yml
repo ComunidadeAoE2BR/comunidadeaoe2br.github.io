@@ -28,4 +28,5 @@ jobs:
           git config user.email "coleta-bot@users.noreply.github.com"
           git add dados
           git diff --cached --quiet || git commit -m "dados: foto do ranking $(date -u +%Y-%m-%dT%H)"
-          git push
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

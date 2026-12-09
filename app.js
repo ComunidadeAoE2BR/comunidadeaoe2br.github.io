@@ -415,32 +415,59 @@
     await Promise.all(Array.from({ length: n }, async () => { while (i < itens.length) { const k = i++; out[k] = await fn(itens[k]); } }));
     return out;
   }
+  // YouTube: o navegador não consegue perguntar ao YouTube, então o GitHub Actions confere a cada
+  // ~10 min e grava dados/lives-yt.json (coletar_lives_yt.py). Arquivo com mais de 90 min = ignorado.
+  async function livesYT() {
+    try {
+      const r = await fetch(`dados/lives-yt.json?t=${Date.now()}`, { cache: "no-store" });
+      if (!r.ok) return {};
+      const j = await r.json();
+      if (Date.now() - new Date(j.conferido).getTime() > 90 * 60000) return {};
+      return j.vivos || {};
+    } catch { return {}; }
+  }
+  const ytCanal = (yt) => yt.startsWith("@") ? `https://www.youtube.com/${yt}` : `https://www.youtube.com/channel/${yt}`;
+  const ICO_TW = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.3 2 3 5.4v13.7h4.7V22h2.6l2.6-2.9h3.8L22 14V2H4.3Zm15.9 11.1-3 3h-4.7l-2.6 2.6v-2.6H6V3.8h14.2v9.3ZM17.2 7h-1.8v5.2h1.8V7Zm-4.8 0h-1.8v5.2h1.8V7Z"/></svg>`;
+  const ICO_YT = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>`;
   async function atualizarLives() {
     if (!visivel() && $("#lista-lives").children.length) return;
-    const res = await emLotes(S.streamers, 6, async ([nome, c]) => {
+    const ytVivos = livesYT();
+    const res = await emLotes(S.streamers, 6, async ([nome, c, yt]) => {
       try {
         const up = await texto(`${DEC}/uptime/${c}`);
         const on = !!up && !/offline|not found|error|invalid/i.test(up);
         if (!avTw[c]) { const a = await texto(`${DEC}/avatar/${c}`).catch(() => ""); if (/^https:\/\//.test(a)) avTw[c] = a; }
         let titulo = "", jogo = "";
         if (on) [titulo, jogo] = await Promise.all([texto(`${DEC}/title/${c}`), texto(`${DEC}/game/${c}`)]);
-        return { nome, c, on, titulo, jogo };
-      } catch { return { nome, c, on: false }; }
+        return { nome, c, yt, on, titulo, jogo };
+      } catch { return { nome, c, yt, on: false }; }
     });
+    const ytv = await ytVivos;
+    res.forEach((r) => { r.ytLive = ytv[r.c] || null; r.vivo = r.on || !!r.ytLive; });
     try { localStorage.setItem(AV_KEY, JSON.stringify(avTw)); } catch {}
-    const aoe = (r) => /age of empires ii/i.test(r.jogo || "") ? 1 : 0;
-    const vivos = res.filter((r) => r.on).sort((a, b) => ((b.c === "marcio_rts") - (a.c === "marcio_rts")) || (aoe(b) - aoe(a)));
-    const off = res.filter((r) => !r.on);
+    const aoe = (r) => /age of empires ii|age of empires 2|aoe ?2/i.test(`${r.jogo || ""} ${r.ytLive?.titulo || ""}`) ? 1 : 0;
+    const vivos = res.filter((r) => r.vivo).sort((a, b) => ((b.c === "marcio_rts") - (a.c === "marcio_rts")) || (aoe(b) - aoe(a)));
+    const off = res.filter((r) => !r.vivo);
     const img = (c) => esc(avTw[c] || "img/selo.png");
+    const btTw = (r, ao) => `<a class="pl pl-tw${ao ? " ao" : ""}" href="https://twitch.tv/${r.c}" target="_blank" rel="noopener" title="${t("Abrir na Twitch")}">${ICO_TW}<span>Twitch</span></a>`;
+    const btYt = (r, ao) => `<a class="pl pl-yt${ao ? " ao" : ""}" href="${ao ? `https://www.youtube.com/watch?v=${r.ytLive.video}` : ytCanal(r.yt)}" target="_blank" rel="noopener" title="${t("Abrir no YouTube")}">${ICO_YT}<span>YouTube</span></a>`;
     $("#lives-hora").innerHTML = `${vivos.length ? `<i class="ponto"></i> ${vivos.length === 1 ? t("1 canal ao vivo agora") : t("{n} canais ao vivo agora", { n: vivos.length })}` : t("Ninguém da lista ao vivo agora")} · ${t("conferido às {h}, a cada {n} min", { h: hora(), n: S.atualizarLivesMin })}`;
-    $("#lista-lives").innerHTML = vivos.length ? vivos.map((r, i) => `
-      <a class="live" style="animation-delay:${i * 60}ms" href="https://twitch.tv/${r.c}" target="_blank" rel="noopener">
-        <img src="${img(r.c)}" alt="" loading="lazy">
-        <div><span class="canal">${esc(r.nome)}<span class="badge-on">AO VIVO</span></span>
-        <span class="titulo">${esc(r.jogo)} · ${esc(r.titulo)}</span></div></a>`).join("")
+    $("#lista-lives").innerHTML = vivos.length ? vivos.map((r, i) => {
+      const principal = r.on ? `https://twitch.tv/${r.c}` : `https://www.youtube.com/watch?v=${r.ytLive.video}`;
+      const sub = r.on ? `${esc(r.jogo)} · ${esc(r.titulo)}` : esc(r.ytLive.titulo);
+      const botoes = [r.on ? btTw(r, true) : "", r.ytLive ? btYt(r, true) : ""].join("");
+      const extras = [!r.on ? btTw(r, false) : "", r.yt && !r.ytLive ? btYt(r, false) : ""].join("");
+      return `
+      <div class="live" style="animation-delay:${i * 60}ms">
+        <a class="live-av" href="${principal}" target="_blank" rel="noopener"><img src="${img(r.c)}" alt="" loading="lazy"></a>
+        <div class="live-tx"><a class="canal" href="${principal}" target="_blank" rel="noopener">${esc(r.nome)}<span class="badge-on">AO VIVO</span></a>
+        <span class="titulo">${sub}</span>
+        <span class="pls"><span class="pls-rot">${t("Ao vivo em")}</span>${botoes}</span>${extras ? `<span class="pls pls-2"><span class="pls-rot">${t("Também em")}</span>${extras}</span>` : ""}</div></div>`;
+    }).join("")
       : `<div class="vazio">${t("Ninguém da lista ao vivo por enquanto. Cola no Discord pra ser avisado quando alguém abrir live.")}</div>`;
-    $("#off-resumo").textContent = `Offline agora (${off.length})`;
-    $("#lista-off").innerHTML = off.map((r) => `<a href="https://twitch.tv/${r.c}" target="_blank" rel="noopener"><img src="${img(r.c)}" alt="" loading="lazy">${esc(r.nome)}</a>`).join("");
+    $("#off-resumo").textContent = t("Offline agora ({n})", { n: off.length });
+    $("#lista-off").innerHTML = off.map((r) => `<div class="off-item"><img src="${img(r.c)}" alt="" loading="lazy"><span class="off-nome">${esc(r.nome)}</span>
+      <a class="mini-pl pl-tw" href="https://twitch.tv/${r.c}" target="_blank" rel="noopener" title="${t("Abrir na Twitch")}">${ICO_TW}</a>${r.yt ? `<a class="mini-pl pl-yt" href="${ytCanal(r.yt)}" target="_blank" rel="noopener" title="${t("Abrir no YouTube")}">${ICO_YT}</a>` : ""}</div>`).join("");
   }
 
   // ---------- brasão de clã (gerado pelo nome; imagem própria em S.brasoes substitui) ----------
