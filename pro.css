@@ -839,7 +839,7 @@ body[data-modelo="b"] .bt-res-grade { grid-template-columns: minmax(0, 1fr) minm
 .wk-sec h2 { margin: 0 0 12px; font-size: 20px; font-weight: 750; }
 .wk-sec p { margin: 0 0 12px; line-height: 1.65; color: var(--tx); max-width: 78ch; }
 .wk-aviso { margin: 18px 0 0; padding: 9px 14px; border-radius: 10px; background: var(--ac-suave); color: var(--tx2); font-size: 13px; }
-.wk-bonus { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.wk-bonus { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; align-items: start; }
 .wk-card { padding: 14px 16px; border-radius: 16px; background: var(--sup); border: 1px solid var(--linha); }
 .wk-card h3 { margin: 0 0 8px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ac); }
 .wk-card ul, .wk-lista, .wk-dlc ul { margin: 0; padding-left: 18px; line-height: 1.55; }
