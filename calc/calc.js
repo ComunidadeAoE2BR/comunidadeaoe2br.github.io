@@ -28,7 +28,12 @@
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const nf = (x) => x.toLocaleString(window.LOCALE || "pt-BR", { maximumFractionDigits: 1, minimumFractionDigits: 1 });
 
-  const temMel = (id, civ = S.civ, era = S.era) => C.melhorias[id].e <= era && C.melhorias[id].civs.includes(civ);
+  // era em que a civ pega a melhoria (Burgundians: uma era antes) e se ela tem
+  const eraDe = (id) => Math.max(1, C.melhorias[id].e - ((C.antes || {})[S.civ] || 0));
+  const temMel = (id) => eraDe(id) <= S.era && C.melhorias[id].civs.includes(S.civ);
+  // melhorias grátis da civ (texto oficial do jogo): ligadas sozinhas quando a era chega
+  const gratisCiv = () => ((C.gratis || {})[S.civ] || []).filter((id) => temMel(id));
+  const efetivo = (on, tirar) => [...new Set([...on, ...gratisCiv()])].filter((x) => x !== tirar);
   let S = { civ: "Franks", era: 2, fonte: "farm", on: null, lista: [] };
   try { const g = JSON.parse(localStorage.getItem("calc") || "null"); if (g && C.civs[g.civ]) { S = Object.assign(S, g); delete S.niv; } } catch {}
   if (!Array.isArray(S.on)) S.on = [];   // começa tudo desmarcado: a pessoa escolhe
@@ -66,8 +71,8 @@
     return { f: comida, w: taxa(w, "wood"), g: taxa(g, "gold"), s: taxa(st, "stone") };
   }
   // fração de aldeões por recurso pra uma lista de melhorias ligadas
-  function conta(on = S.on) {
-    const tx = taxas(on), soma = { f: 0, w: 0, g: 0, s: 0 };
+  function conta(on = S.on, tirar = null) {
+    const tx = taxas(efetivo(on, tirar)), soma = { f: 0, w: 0, g: 0, s: 0 };
     S.lista.forEach((it) => {
       if (!temNaCiv(it.u, it.p)) return;
       const u = C.unidades[it.u];
@@ -129,22 +134,23 @@
     const nomeRes = Object.fromEntries(RES.map(([k, , , n]) => [k, n]));
     $("#calc-mel").innerHTML = GRUPOS.map(([gid, rk, rot, ids]) => `<div class="mel-grupo"><div class="mel-rot">${ri({ w: "wood", f: "food", g: "gold", s: "stone" }[rk])}<span>${rot}</span></div><div class="mel-itens">${
       ids.map((id) => {
-        const m = C.melhorias[id], ligado = S.on.includes(id) && temMel(id);
+        const m = C.melhorias[id], gratis = gratisCiv().includes(id), ligado = gratis || (S.on.includes(id) && temMel(id));
         let efeito, cls = "";
         if (!m.civs.includes(S.civ)) { efeito = t("{civ} não tem", { civ: S.civ }); cls = " nao"; }
-        else if (m.e > S.era) { efeito = ERA_N[m.e]; cls = " nao"; }
+        else if (eraDe(id) > S.era) { efeito = ERA_N[eraDe(id)]; cls = " nao"; }
         else {
-          const outro = conta(alternar(id)), dif = ligado ? outro.tot - atual.tot : atual.tot - outro.tot;
+          const outro = gratis ? conta(S.on, id) : conta(alternar(id)), dif = ligado ? outro.tot - atual.tot : atual.tot - outro.tot;
           if (dif > 0) efeito = t("−{n} aldeão(s)", { n: dif });
           else if (gid === "farm" && id !== 13) efeito = t("Mais comida por fazenda, não acelera a coleta");
           else if ((gid === "farm" || gid === "cart") && S.fonte !== "farm") efeito = t("Só conta na fazenda");
           else if (!atual.soma[rk]) efeito = t("Nada aqui gasta {r}", { r: ["de", "zh", "zh-tw"].includes(LG) ? nomeRes[rk] : nomeRes[rk].toLowerCase() });
           else efeito = t("Ajuda pouco: não muda a conta");
           if (dif <= 0) cls = " zero";
+          if (gratis) cls += " gratis";
         }
-        return `<button type="button" class="mel${ligado ? " on" : ""}${cls}" data-id="${id}" aria-pressed="${ligado}"${cls === " nao" ? " disabled" : ""}>
+        return `<button type="button" class="mel${ligado ? " on" : ""}${cls}" data-id="${id}" aria-pressed="${ligado}"${cls === " nao" || gratis ? " disabled" : ""}${gratis ? ` title="${esc(t("Grátis pros {civ}: vem sozinha quando a era chega", { civ: S.civ }))}"` : ""}>
           <span class="mel-ic"><img src="calc/img/t/${id}.webp" alt=""><i class="mel-ck">✓</i></span>
-          <span class="mel-tx"><b>${esc(nomeMel(id))}</b><small>${efeito}</small></span></button>`;
+          <span class="mel-tx"><b>${esc(nomeMel(id))}</b>${gratis ? `<em class="mel-gratis">${t("Grátis · {civ}", { civ: S.civ })}</em>` : ""}<small>${efeito}</small></span></button>`;
       }).join("")}</div></div>`).join("");
   }
 

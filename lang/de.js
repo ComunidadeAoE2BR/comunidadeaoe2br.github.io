@@ -592,5 +592,7 @@ window.I18N = {
 "Mais comida por fazenda, não acelera a coleta": "Mehr Nahrung pro Farm, sammelt nicht schneller",
 "Só conta na fazenda": "Zählt nur bei Farmen",
 "Nada aqui gasta {r}": "Nichts hier kostet {r}",
-"Ajuda pouco: não muda a conta": "Hilft wenig: ändert die Rechnung nicht"
+"Ajuda pouco: não muda a conta": "Hilft wenig: ändert die Rechnung nicht",
+"Grátis · {civ}": "Gratis · {civ}",
+"Grátis pros {civ}: vem sozinha quando a era chega": "Gratis für {civ}: kommt von selbst mit dem Zeitalter"
 };

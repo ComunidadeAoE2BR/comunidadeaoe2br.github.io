@@ -612,3 +612,7 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
 .mel.zero .mel-tx small, .mel.nao .mel-tx small { color: var(--tx3); font-weight: 500; }
 .mel:disabled { cursor: not-allowed; opacity: .45; }
 @media (max-width: 560px) { .mel-grupo { grid-template-columns: 1fr; } .mel-rot { padding-top: 0; } }
+.mel.gratis { cursor: default; opacity: 1; }
+.mel.gratis .mel-ck { background: var(--up); border-color: var(--up); color: #fff; }
+.mel-gratis { justify-self: start; font-style: normal; font-size: 10.5px; font-weight: 750; letter-spacing: .04em; text-transform: uppercase;
+  padding: 1px 6px; border-radius: 5px; background: var(--up-suave); color: var(--up); }

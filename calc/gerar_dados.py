@@ -85,7 +85,26 @@ for nome in MEL:
     lid = TECH[str(tid)]["LanguageNameId"]
     melhorias[tid] = {"en": nome, "e": d.modal_age(nome), "civs": sorted(c.capitalize() if c.isupper() else c for c in d.availability(nome)),
                       "nm": {k: textos[k].get(lid, nome) for k in IDIOMAS}}
-saida = {"melhorias": melhorias, "unidades": unidades, "civs": civs, "taxas": TAXAS, "bonus": BONUS,
+# Bônus econômico das civs, lido do texto oficial de cada civ (help_string_id em locales/en/strings.json):
+# - "X free": melhoria de coleta grátis (sai sozinha quando a era chega)
+# - "Economic upgrades available one age earlier": melhorias uma era antes (Burgundians)
+STR = json.load(io.open("C:/wikillm/raw/data/aoe2techtree/locales/en/strings.json", encoding="utf-8"))
+PREDIO_TECHS = {"Mill technologies": ["Horse Collar", "Heavy Plow", "Crop Rotation"],
+                "Mining Camp technologies": ["Gold Mining", "Gold Shaft Mining", "Stone Mining", "Stone Shaft Mining"],
+                "Lumber Camp technologies": ["Double-Bit Axe", "Bow Saw", "Two-Man Saw"]}
+por_nome = {v["en"]: k for k, v in melhorias.items()}
+gratis, antes = {}, {}
+for civ, v in D["civs"].items():
+    txt = re.sub(r"<[^>]+>", "", STR.get(str(v["help_string_id"]), ""))
+    for linha in re.split(r"\n|•", txt):
+        linha = linha.strip()
+        if re.search(r"\bfree\b", linha):
+            ids = [por_nome[n] for k, ns in PREDIO_TECHS.items() if k in linha for n in ns]
+            ids += [por_nome[n] for n in por_nome if re.search(r"\b" + re.escape(n) + r"\b", linha)]
+            if ids: gratis[civ] = sorted(set(gratis.get(civ, []) + ids))
+        if "Economic upgrades available one age earlier" in linha: antes[civ] = 1
+print("grátis:", {c: [melhorias[i]["en"] for i in ids] for c, ids in gratis.items()}, "uma era antes:", antes)
+saida = {"melhorias": melhorias, "gratis": gratis, "antes": antes, "unidades": unidades, "civs": civs, "taxas": TAXAS, "bonus": BONUS,
          "fonte_jogo": "aoe2techtree (update 185872)", "fonte_coleta": "AoE2 DE Tools (Survivalist), 08/12/2026"}
 io.open(os.path.join(R, "dados.js"), "w", encoding="utf-8").write(
     "// gerado por calc/gerar_dados.py; não editar à mão\nwindow.CALC = " + json.dumps(saida, ensure_ascii=False, separators=(",", ":")) + ";\n")
