@@ -1,0 +1,98 @@
+{
+    "tipo":  "civ",
+    "titulo":  "Bohemians",
+    "url":  "https://ageofempires.fandom.com/wiki/Bohemians",
+    "visao":  [
+                  "Os Boêmios são uma civilização do Leste Europeu introduzida em Age of Empires II: Definitive Edition - Dawn of the Dukes, baseada no Reino medieval da Boêmia e nas Terras da Coroa da Boêmia (Boêmia, Morávia, Silésia e Lusácia), na Europa Central. Seu foco são unidades de pólvora e Monges. Suas unidades únicas são a Carroça Hussita e o Obuseiro, ambas armas de cerco de pólvora.",
+                  "Os Boêmios são uma civilização focada em unidades de pólvora e Monges. Por isso, têm vantagens sólidas de pólvora, como Química e Canhoneiros de Mão disponíveis na Idade dos Castelos. Suas unidades únicas também são de pólvora e se beneficiam de Táticas de Forte de Carros, que aumenta a velocidade de todas as unidades de pólvora. Os Monges têm acesso a todas as tecnologias do Mosteiro, e Reformas Hussitas substitui o custo em ouro de todas as tecnologias do Mosteiro e dos Monges por comida, tornando-os uma possível unidade descartável. A infantaria também é bastante sólida: tem acesso a todas as tecnologias (exceto Perpontes) e sua linha de Lanceiros recebe mais dano adicional. Os arqueiros são razoáveis, faltando apenas Anel de Arqueria, uma deficiência compensada pelos Canhoneiros de Mão antecipados. A Química antecipada também dá vantagem na Idade dos Castelos para os Besteiros e Escaramuçadores. As armas de cerco são poderosas, com Engenharia de Cerco, Canhões (e sua melhoria), Escorpiões Pesados e Carroças Hussitas. A defesa é respeitável, faltando apenas Cadafalsos e Tiro Aquecido. Por fim, a economia é sólida: Ferrarias e Universidades mais baratas economizam madeira, e recebem gratuitamente as tecnologias do Campo de Mineração; entre as melhorias econômicas, só falta Rotação de Culturas.",
+                  "A cavalaria está entre as piores do jogo: faltam Linhagem, Barda de Placas e as melhorias finais das unidades. A marinha é tão ruim quanto a cavalaria, pois faltam as duas tecnologias da Doca da Idade Imperial, Navios de Demolição Pesados e Navios de Fogo Velozes. Por fim, a economia boêmia pode ser lenta demais para mapas abertos.",
+                  "No geral, os Boêmios são muito bons naquilo em que se especializam: mapas fechados. Têm uma grande variedade de unidades de longo alcance muito fortes no fim do jogo e conseguem protegê-las bem com a infantaria."
+              ],
+    "bonus":  [
+                  "#uu",
+                  "Carroça Hussita: arma de cerco com muitos pontos de vida que protege contra projéteis as unidades posicionadas atrás dela.",
+                  "Obuseiro: melhoria do Canhão que concede pontos de vida, ataque e raio de explosão adicionais.",
+                  "#ut",
+                  "Táticas de Forte de Carros: unidades de pólvora se movem 10% mais rápido.",
+                  "Reformas Hussitas: o custo em ouro de Monges e tecnologias do Mosteiro é substituído pelo mesmo custo em comida.",
+                  "#cb",
+                  "Ferrarias e Universidades custam -100 de madeira.",
+                  "Química e Canhoneiro de Mão disponíveis na Idade dos Castelos.",
+                  "A linha de Lanceiros causa +25% de dano adicional.",
+                  "Fervor e Santidade também afetam os Aldeões.",
+                  "Tecnologias do Campo de Mineração são grátis.",
+                  "#tb",
+                  "Mercados trabalham 80% mais rápido."
+              ],
+    "historia":  [
+                     "A rica história da Boêmia é marcada tanto por mudanças rápidas quanto por uma resiliência tenaz. Autores romanos do início do Império deram à região o nome dos Boii, antigos inimigos celtas de Roma que viviam ali. Quando o Império Romano começou a entrar em decadência, confederações de língua germânica, como os Lombardos e os Alamanos, habitavam a região. As migrações do Período das Migrações (séculos 4-6 d.C.) transformaram a Europa e seus habitantes; os povos germânicos seguiram adiante, deixando a Boêmia aberta para uma nova onda migratória. Os recém-chegados falavam línguas do ramo eslavo ocidental e são os antepassados dos habitantes atuais da região. Embora esses povos às vezes se unissem em pequenos quase-Estados, como o de Samo no início do século 7, isso era exceção, não regra. Entre os principais obstáculos à formação de um Estado estavam provavelmente as dificuldades impostas pela geografia, as migrações contínuas e a ameaça do Grão-Canato Ávaro, uma confederação de cavaleiros nômades predatórios que viviam na Panônia, a leste. Com o crescimento dos assentamentos e do comércio, os habitantes da Boêmia passaram a interagir mais com os vizinhos francos a oeste. A expansão do cristianismo para o leste inicialmente causou atritos devido às crenças pagãs de muitos eslavos da Boêmia, mas, conforme a nova religião se difundiu, formou-se uma ligação frágil entre as regiões. Isso logo produziu resultados: no fim do século 8, uma aliança de Francos e Eslavos avançou para o leste e impôs uma derrota catastrófica aos Ávaros, expulsando-os da região. O vácuo de poder resultante foi logo preenchido pelo crescente Império da Grande Morávia. Em busca de legitimidade, seus primeiros governantes estabeleceram relações com o Império Bizantino e convidaram missionários ortodoxos para suas terras. Essa breve tendência se inverteu sob Svatopluk I (c. 840-894), que chegou ao poder aliando-se aos Francos e depôs seu tio Rastislav. Político astuto e comandante competente, Svatopluk aproveitou seu reinado para expandir o império da Morávia e da Boêmia até a Polônia e a Panônia, e acabou morrendo como viveu: em guerra. Enfraquecida pelas disputas entre seus sucessores e vulnerável a rebeliões e invasões, a Grande Morávia não sobreviveu por muito tempo à morte de Svatopluk. Por volta da virada do século 10, os Magiares invadiram a Panônia e a Morávia, levando o frágil Estado à beira do colapso. Desesperados para se proteger, os Premislidas, duques de uma nova dinastia cristã que governava a região de Praga, colocaram-se sob a proteção dos vizinhos germânicos a oeste. Essa foi a primeira de uma série de decisões políticas que levaria à incorporação da Boêmia ao Sacro Império Romano-Germânico. Fortalecidos pelo aliado ocidental, os Premislidas empreenderam campanhas para conquistar a Boêmia e construir um novo Estado. O projeto avançou rapidamente quando o duque Boleslav I (c. 908-972) tomou a Morávia depois de ajudar Oto, o Grande, a derrotar os Magiares em Lechfeld, em 955. Durante três séculos, os Premislidas governaram a Boêmia e acumularam grandes riquezas graças às rotas comerciais movimentadas, às abundantes jazidas minerais que sustentavam uma moeda forte e às guerras bem-sucedidas. Em pouco tempo, o ducado ganhou tanta força que esses magnatas foram gradualmente elevados à condição de reis. Um rei especialmente ambicioso, Otacar II (1233-1278), conhecido como o Rei de Ferro e Ouro por seu poderio militar e riqueza, aspirava tornar-se Sacro Imperador Romano. Vendo uma oportunidade na instabilidade provocada pelas recentes invasões mongóis da Europa Central e Oriental, lançou campanhas em todas as direções, estendendo seus domínios até as margens do Mar Adriático e até organizando uma cruzada contra os prussianos pagãos do Báltico. Temendo seu crescente poder, os pares de Otacar elegeram Rodolfo de Habsburgo como Sacro Imperador Romano e desafiaram o gigante boêmio. No violento confronto de Marchfeld, em 1278, Otacar foi derrotado e morto. Depois da queda da dinastia Premislida, em 1306, o governo da Boêmia passou à ilustre Casa de Luxemburgo. Embora fossem reis capazes que conduziram a Boêmia a uma breve era de ouro, seu período no trono ficou marcado sobretudo por guerras religiosas. Em 1415, o Sacro Imperador Romano Sigismundo ordenou a execução de Jan Hus, acadêmico universitário que pregava reformas religiosas, dando início às Guerras Hussitas, precursoras da Reforma Protestante. Contra todas as probabilidades, os Hussitas venceram as forças imperiais e conquistaram liberdade religiosa graças ao brilhantismo tático de líderes engenhosos como Jan Zizka e Prokop, o Grande, que usaram armas de pólvora, o terreno e carroças fortificadas com artilharia com efeitos devastadores. O movimento hussita deu início a uma nova investida boêmia rumo à autonomia, mas a região acabou entrando gradualmente na esfera de influência dos vizinhos poloneses, húngaros e austríacos. Depois que Luís II morreu em combate contra os turcos otomanos em Mohács, em 1526, a Boêmia passou ao domínio dos Habsburgos, que governariam a região por quase quatro séculos."
+                 ],
+    "changelog":  [
+                      {
+                          "dlc":  "Dawn of the Dukes",
+                          "itens":  [
+                                        "Inicialmente, Carroças Hussitas (de Elite) se moviam a uma velocidade de 0.85. Com a atualização 56005, passaram a se mover a 0.8.",
+                                        "Mosteiros tinham um bônus de desconto de 100 de madeira.",
+                                        "Obuseiros tinham 55 de dano de ataque e bônus de ataque, além de 0.85 de raio de explosão. A melhoria Obuseiro custava 950 de comida e 750 de ouro.",
+                                        "Reformas Hussitas custava 800 de comida e 450 de ouro."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Dynasties of India",
+                          "itens":  [
+                                        "Com a atualização 61321, Mosteiros deixaram de receber o bônus de desconto de madeira.",
+                                        "Com a atualização 61321, Obuseiros passaram a ter 50 de dano de ataque e bônus de ataque, além de 0.80 de raio de explosão.",
+                                        "Com a atualização 78174, a melhoria Obuseiro passou a custar 1100 de comida e 800 de ouro, e o raio de explosão passou a ser 0.7.",
+                                        "Com a atualização 81058, Reformas Hussitas passou a custar 500 de comida e 450 de ouro."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Return of Rome",
+                          "itens":  [
+                                        "Com a atualização 87863, o atraso de armação da Carroça Hussita diminuiu de 30 para 20.",
+                                        "Com a atualização 93001, Carroça Hussita (de Elite):",
+                                        "Pontos de vida reduzidos de 200 (250) para 180 (230).",
+                                        "Ataque reduzido de 17 (20) para 11 (13).",
+                                        "Quantidade de projéteis secundários aumentada de 3 para 5.",
+                                        "O ataque dos projéteis secundários passou de sempre 2 (ignora armadura) para 4 (6) de perfuração (afetado pela armadura), com bônus de +3 contra edifícios e +3 contra aríetes.",
+                                        "Todos os projéteis são disparados ao mesmo tempo."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Mountain Royals",
+                          "itens":  [
+                                        "Com a atualização 99311, os pontos de vida da Carroça Hussita diminuíram de 180 para 160, o ataque caiu de 11 para 10, e o tempo de treinamento aumentou de 21 segundos para 26 segundos."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Victors and Vanquished",
+                          "itens":  [
+                                        "Com a atualização 125283, o tempo de treinamento da Carroça Hussita aumentou de 26 segundos para 30 segundos."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Viking Sagas",
+                          "itens":  [
+                                        "Com a atualização 185872:",
+                                        "Os Boêmios ganharam acesso ao Besteiro Montado e perderam acesso a Guindaste de Esteira.",
+                                        "O efeito de Táticas de Forte de Carros foi reduzido de 15% para 10% de velocidade de movimento das unidades de pólvora."
+                                    ]
+                      }
+                  ],
+    "trivia":  [
+                   "O ícone da civilização boêmia combina o brasão real da Boêmia, com fundo inteiramente vermelho, e a bandeira de Tábor, vermelha e preta, que traz o cálice dos Hussitas além do leão branco. Tábor foi fundada e se tornou a capital dos Hussitas radicais, que passaram a ser conhecidos como taboritas.",
+                   "O brasão boêmio inteiramente vermelho aparece acima da entrada principal do Castelo da Boêmia.",
+                   "A imagem da interface mostra o relógio astronômico de Praga, um relógio medieval instalado na Antiga Prefeitura de Praga.",
+                   "O bônus que permite aos Aldeões se beneficiarem de Santidade e Fervor vem do fervor e da causa da Revolução Hussita entre as pessoas comuns, como indicado num diálogo do cenário The Iron Lords.",
+                   "Antes de The Viking Sagas, os Boêmios eram a única civilização não americana sem qualquer unidade montada de ataque à distância. Desde The Viking Sagas, têm acesso a Besteiros Montados; assim, não há civilização do Velho Mundo sem uma unidade montada de ataque à distância.",
+                   "Os Boêmios são uma das duas civilizações do Leste Europeu com acesso a Besteiros Montados em vez de Arqueiros Montados; a outra são os Poloneses, que, assim como os Boêmios, são de origem centro-europeia na realidade.",
+                   "Os Boêmios são a única civilização do Leste Europeu sem acesso a Linhagem ou a uma melhoria para sua Cavalaria Ligeira.",
+                   "Os Boêmios são uma das cinco civilizações com acesso a uma unidade genérica antes das outras; as quatro restantes são os Borgonheses, Cumanos, Armênios e Quitais (Fidalgo, Aríete/Aríete de Metal, infantaria genérica exceto Homem de Armas e Arqueiro Montado Pesado, respectivamente). No caso dos Boêmios, têm acesso ao Canhoneiro de Mão uma Era antes.",
+                   "Apesar de os Boêmios ficarem na Europa Central e terem absorvido muita cultura germânica do Sacro Império Romano-Germânico, seu conjunto arquitetônico é do Leste Europeu.",
+                   "Isso provavelmente se deve ao fato de a arquitetura do Leste Europeu da Idade Imperial se parecer bastante com os edifícios góticos tchecos, combinando com o Castelo e a Maravilha. Além disso, os desenvolvedores provavelmente queriam diferenciar os Boêmios dos Teutões na campanha.",
+                   "As duas unidades únicas dos Boêmios são unidades de cerco; eles são a única civilização com mais de uma unidade única desse tipo. Ambas também são unidades de pólvora.",
+                   "Jan Zizka é o único herói com tema boêmio disponível no Editor de Cenários.",
+                   "Antes de terem uma civilização própria, os Boêmios foram representados inicialmente pelos Teutões em Holy Roman Emperor e The Promise; depois, na versão Definitive Edition do primeiro cenário, pelos Eslavos.",
+                   "Numa entrevista com Cysion, foi dito que os Boêmios foram projetados especificamente para se destacar em mapas fechados, como Arena e Floresta Negra. Como previsto, os Boêmios têm uma das maiores taxas de vitória nesses mapas, graças a vários bônus de civilização que permitem executar uma estratégia de Idade Imperial rápida (por exemplo, melhorias gratuitas do Campo de Mineração, Ferraria, Mosteiro e Universidade custando menos madeira, além do acesso a várias unidades fortes no fim do jogo). Em contrapartida, têm uma das menores taxas de vitória em mapas abertos, como Arábia, possivelmente por não terem bons bônus econômicos e militares no início, além das melhorias gratuitas do Campo de Mineração (que ajudam apenas nos rushes de arqueiros da Idade Feudal); rushes nessa fase também punem sua estratégia de Idade Imperial rápida. Por causa de sua força em mapas fechados, a partir de Dynasties of India os Boêmios deixaram de receber desconto nos Mosteiros. Além disso, o ataque e o raio de explosão do Obuseiro foram reduzidos. Em atualizações posteriores, o custo da melhoria Obuseiro aumentou e seu raio de explosão caiu ainda mais. As Carroças Hussitas também vêm sendo ajustadas e enfraquecidas, em geral para dificultar sua produção em massa, pois eram poderosas demais em grandes batalhas. Mesmo após essas mudanças, os Boêmios ainda têm uma taxa de vitória alta em mapas fechados, mas são significativamente mais fracos em mapas abertos."
+               ]
+}

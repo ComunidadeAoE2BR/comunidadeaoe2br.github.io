@@ -1,0 +1,144 @@
+{
+    "tipo":  "civ",
+    "titulo":  "Chinese (Age of Empires II)",
+    "url":  "https://ageofempires.fandom.com/wiki/Chinese_(Age_of_Empires_II)",
+    "visao":  [
+                  "Os Chineses são uma civilização do Leste Asiático em Age of Empires II. Descendem das civilizações Shang, Zhou, Han e de outras que habitaram a mesma região. Baseiam-se em dinastias chinesas medievais, como Tang, Song e Ming. No jogo, seu foco são arqueiros e unidades de pólvora.",
+                  "Os Chineses aparecem como Shang em Age of Empires e também estão presentes nos jogos seguintes (Age of Empires III: The Asian Dynasties, Age of Mythology: Tale of the Dragon e Age of Empires IV), sendo a única civilização jogável que aparece em todos os jogos de Age of Empires. Em todas as continuações, mantêm a mesma característica dos Chineses de Age of Empires II: são uma civilização pau para toda obra, com mecânicas de jogo muito complexas.",
+                  "Com a atualização 141935, antes do lançamento de The Three Kingdoms, os Chineses foram reformulados para representar os primeiros avanços e inovações da pólvora durante as guerras Jin–Song (como a Carroça de Foguete, o Lanceiro Montado de Fogo e o Lou Chuan), e os Jurchéns e Quitais foram adicionados para representar a diversidade étnica da esfera cultural chinesa. Além disso, as civilizações Wei, Wu e Shu representam os principais reinos do período dos Três Reinos da China.",
+                  "Os Chineses são uma civilização muito versátil, com uma árvore tecnológica extraordinária no geral. Seus arqueiros a pé têm acesso a todas as melhorias, e aos Arqueiros Montados só faltam Táticas Partas. Sua unidade única, o Chu Ko Nu, causa muito dano graças às flechas adicionais e é relativamente eficaz contra os contra-ataques comuns a arqueiros. Outra poderosa opção de ataque à distância é o Escorpião chinês, pois Pirotecnia concede +25% de ataque. A infantaria e a cavalaria não são as mais fortes, mas são razoáveis e têm várias tecnologias e melhorias poderosas disponíveis.",
+                  "A versatilidade dos Chineses vem sobretudo do desconto nas tecnologias, que economiza muitos recursos durante a partida e os mantém à frente no avanço tecnológico. Além disso, começam com 3 Aldeões adicionais, uma grande vantagem inicial que dura bastante. Suas Fazendas também têm +10% de comida, bônus que compartilham com os aliados. A marinha é sólida: falta apenas o Galeão Canhoneiro, mas contam com o Barco Dragão e o Lou Chuan. Os Monges são medianos, sem Redenção, mas com todas as outras melhorias. A defesa é especialmente boa; só faltam Cadafalsos, e contam com Grande Muralha e uma variedade razoável de unidades de contra-ataque.",
+                  "Embora sejam muito equilibrados, os Chineses têm algumas fraquezas importantes. A principal é que começam com -200 de comida e -50 de madeira. Por isso, precisam depositar recursos manualmente e exigem mais prática e micromanejo no início do que a maioria das civilizações. Mesmo quando o jogador domina a abertura, ainda precisa tomar cuidado com locais ruins de recursos e com roubo de animais por adversários. A árvore de cerco é mediana: faltam Engenharia de Cerco e Canhão, embora a Carroça de Foguete Pesada seja mais eficaz contra unidades do que um Onagro de Cerco genérico. Em especial, a falta de Canhões e de Redenção os obriga a usar a cavalaria contra as armas de cerco inimigas.",
+                  "No geral, os Chineses são uma civilização equilibrada, com várias opções fortes durante o meio e o fim do jogo. A abertura difícil faz com que exijam mais aprendizado do que a maioria das civilizações, mas vale a pena praticar. A economia forte e a variedade de opções fazem deles uma potência capaz de contra-atacar a maioria das civilizações, enquanto são difíceis de contra-atacar."
+              ],
+    "bonus":  [
+                  "#uu",
+                  "Chu Ko Nu: arqueiro a pé que dispara várias flechas.",
+                  "Barco Dragão: melhoria única do Navio de Fogo que substitui o Navio de Fogo Veloz.",
+                  "#ut",
+                  "Grande Muralha: aumenta em +30% os pontos de vida de muralhas e torres.",
+                  "Pirotecnia: Escorpiões, Carroças de Foguete e Lou Chuans +25% de ataque. Lou Chuans disparam foguetes em vez de flechas contra unidades, causando dano em área.",
+                  "#cb",
+                  "Começam a partida com +3 Aldeões, mas com -200 de comida e -50 de madeira.",
+                  "Centros da Cidade dão suporte a 15 de população (em vez de 5) e têm +7 de alcance de visão.",
+                  "Tecnologias custam 5%/10%/15% menos na Idade Feudal/Idade dos Castelos/Idade Imperial, respectivamente.",
+                  "A linha de Galés de Fogo e os Lanceiros Montados de Fogo se movem 5%/10% mais rápido na Idade dos Castelos/Idade Imperial, respectivamente.",
+                  "#tb",
+                  "Fazendas e Pastos contêm +10% de comida."
+              ],
+    "historia":  [
+                     "A China foi reunificada em 581 d.C., após um longo período de guerras internas, pelos fundadores da dinastia Sui. Durante a maior parte dos 1000 anos seguintes, foi uma das maiores e mais avançadas civilizações do mundo. Seu isolamento geográfico do Ocidente permitiu desenvolver e preservar uma cultura própria que espalhou sua influência por grande parte da Ásia. Em geral, o imperador exercia o poder supremo como filho do céu. Desastres naturais e outras calamidades, porém, eram vistos como prova de que o mandato do céu havia sido retirado, o que podia justificar uma revolta. Mandarins eram funcionários públicos conservadores que administravam a maior parte do governo nos níveis local, provincial e imperial. Conquistavam seus cargos ao passar por exames detalhados para o serviço público, baseados principalmente nas obras de Confúcio.",
+                     "A dinastia Tang governou a China de 618 a 907. Sob os Tang, a China era grande, rica e poderosa. Havia amplo comércio exterior e interesse pelas artes entre as classes altas. A impressão e a pólvora foram inventadas. Os últimos 100 anos do domínio Tang, porém, foram marcados por revoltas camponesas tumultuadas e guerras entre governantes militares locais, que a corte imperial não conseguia encerrar. O período de 907 a 960 ficou conhecido como era das Cinco Dinastias. O norte da China ficou sob domínio de povos bárbaros, e o sul se dividiu em 10 Estados rivais. Um general do exército de um desses Estados, Zhao Kuang-ying, tomou o poder, unificou os Estados do sul e fundou a dinastia Song. Seus descendentes reunificaram a China em 20 anos. A dinastia Song governou pelo menos parte da China até 1279. Foi outro período de grande florescimento cultural, considerado a grande era da pintura chinesa de paisagens. A atividade econômica melhorou de forma impressionante, inclusive com grande expansão do comércio marítimo. A população e as cidades cresceram, a produção de alimentos aumentou mais rápido que a população, desenvolveu-se uma economia monetária e a produção industrial aumentou. Nenhuma cidade da Europa chegava perto da população de Chang An, Pequim e Guang Zhou, todas com mais de 2 milhões de habitantes. A riqueza da China, porém, atraiu inimigos, e os Mongóis começaram os ataques em 1206. Em 1279, haviam concluído a conquista da China Song e transferido a capital para Pequim. O grande avanço econômico da dinastia Song chegou ao fim com as conquistas mongóis e as cerca de 30 milhões de mortes que causaram. A dinastia Yuan, dos Mongóis, reunificou a China e a restabeleceu como grande potência militar e mundial. A influência chinesa se espalhou pela Ásia. Hanói foi conquistada três vezes, e tributos foram cobrados da Birmânia. O comércio com a Índia, a Arábia e o Golfo Pérsico se desenvolveu. Marco Polo visitou a China nesse período. Desastres naturais e impostos mais altos no século XIV provocaram revoltas rurais. Um monge budista se tornou um dos líderes dos Turbantes Vermelhos, sociedade secreta que se opunha ao imperador em Pequim. Os rebeldes tomaram Nanquim em 1356 e expulsaram os Mongóis de Pequim 12 anos depois, fundando a dinastia Ming. Os Ming promoveram outro florescimento cultural e estabeleceram uma unidade política que sobreviveu à dinastia e durou até o século XX. Porém, impuseram um conservadorismo e isolamento rigorosos, desestimulando mudanças e inovações, proibindo viagens ao exterior e fechando a Rota da Seda. Entre os aspectos mais notáveis da China medieval estão as tecnologias inventadas ali, em geral muitos séculos antes de uma tecnologia semelhante ser inventada ou chegar ao Ocidente. Invenções chinesas importantes incluem a bússola, o carrinho de mão, o ábaco, o arreio de cavalo, o estribo, o relógio, a fundição de ferro, o aço, o papel, os tipos móveis (impressão), o papel-moeda, a pólvora e o leme de cadaste."
+                 ],
+    "changelog":  [
+                      {
+                          "dlc":  "The Age of Kings",
+                          "itens":  [
+                                        "Os Chineses são descritos como uma civilização de arqueiros.",
+                                        "Chu Ko Nus de Elite têm 8 de ataque de perfuração básico.",
+                                        "A melhoria Chu Ko Nu de Elite tem custo básico de 950 de comida e 950 de ouro.",
+                                        "Os Chineses têm acesso a Manganela, Onagro, Cameleiro, Cameleiro Pesado e Galeão Canhoneiro."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Conquerors",
+                          "itens":  [
+                                        "Agora começam a partida com -50 de madeira (em relação à quantidade inicial padrão).",
+                                        "Com o patch 1.0b, começam a partida com menos comida (-150 de comida → -200 de comida).",
+                                        "Centros da Cidade oferecem +5 de espaço populacional.",
+                                        "Seu Navio de Fogo não podia receber outra melhoria (para Navio de Fogo Veloz).",
+                                        "Recebem um bônus de civilização: Navios de Demolição têm +50% de pontos de vida.",
+                                        "Pirotecnia tem custo básico de 750 de madeira e 750 de ouro. Aumenta em +2 o ataque do Chu Ko Nu e em +4 o ataque do Escorpião."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Forgotten",
+                          "itens":  [
+                                        "Novo bônus de civilização: Centros da Cidade recebem +5 de alcance de visão.",
+                                        "Chu Ko Nus comuns são treinados mais rápido (19 → 16 segundos)."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Definitive Edition",
+                          "itens":  [
+                                        "Com a atualização 34699:",
+                                        "Os Chineses receberam Xilogravura.",
+                                        "Os três Aldeões extras passaram a estar vinculados ao Centro da Cidade inicial; em mapas do tipo Nômade, aparecem quando o Centro da Cidade é construído. Antes, eram gerados no início, como os três Aldeões padrão.",
+                                        "Com a atualização 36202, Redenção foi removida da árvore tecnológica.",
+                                        "Com a atualização 37650, Suprimentos foi removida da árvore tecnológica."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Dawn of the Dukes",
+                          "itens":  [
+                                        "Com a atualização 51737, o bônus de equipe mudou para Fazendas com +10% de comida (antes, +45 de comida fixos)."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Return of Rome",
+                          "itens":  [
+                                        "Com a atualização 87863, o bônus de desconto nas tecnologias foi reduzido em 5% (10% (Idade Feudal)/15% (Idade dos Castelos)/20% (Idade Imperial) → 5%/10%/15% mais baratas)."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Mountain Royals",
+                          "itens":  [
+                                        "Com a atualização 99311, Centros da Cidade passaram a oferecer +10 de espaço populacional e +7 de alcance de visão."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Chronicles: Battle for Greece",
+                          "itens":  [
+                                        "Com a atualização 141935, vários aspectos da civilização foram reformulados:",
+                                        "Os Chineses são descritos como uma civilização de arqueiros e pólvora.",
+                                        "Os Chineses receberam o Barco Dragão como melhoria única do Navio de Fogo; antes, seus Navios de Fogo não podiam receber melhorias.",
+                                        "Ganharam acesso às novas unidades regionais Carroça de Foguete, Lanceiro Montado de Fogo e Lou Chuan.",
+                                        "Perderam acesso às linhas de Manganela, Cameleiro e Galeão Canhoneiro.",
+                                        "Perderam o bônus de pontos de vida dos Navios de Demolição e receberam um novo bônus de civilização: Navios de Fogo e Lanceiros Montados de Fogo se movem 5%/10% mais rápido na Idade dos Castelos/Idade Imperial, respectivamente.",
+                                        "Chu Ko Nus de Elite passaram a ter 10 de ataque de perfuração básico.",
+                                        "A melhoria Chu Ko Nu de Elite passou a ter custo básico de 1,300 de comida e 1,300 de ouro.",
+                                        "Pirotecnia passou a ter custo básico de 1,100 de comida e 900 de ouro. Aumenta em +25% o ataque de Lou Chuans, Carroças de Foguete e Escorpiões, e permite que Lou Chuans disparem foguetes contra unidades inimigas."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Viking Sagas",
+                          "itens":  [
+                                        "Com a atualização 185872, não podem mais pesquisar nem treinar Arqueiros Montados Pesados."
+                                    ]
+                      }
+                  ],
+    "trivia":  [
+                   "O ícone da civilização chinesa se baseia no nó chinês tradicional (中国结; Zhongguo Jie).",
+                   "O mesmo símbolo é usado como logotipo da China Unicom (chinês: 中国联通 Zhongguo Liantong), uma empresa de telecomunicações da China. Entre jogadores chineses, liantong (联通) virou um apelido informal da civilização, assim como de sua equivalente em Age of Empires IV.",
+                   "A imagem da interface mostra um dragão chinês (中国龙; Zhongguo Long), símbolo do imperador que detém o mandato do céu.",
+                   "Incluindo os Shang em Age of Empires, os Chineses aparecem em todos os jogos da série Age of Empires, distinção que compartilham com seus vizinhos, os Japoneses.",
+                   "Durante o desenvolvimento alfa do jogo, os Chineses eram chamados de Sung, em referência à dinastia Song.",
+                   "Os Chineses e os Coreanos foram reformulados na atualização 141935, antes de The Three Kingdoms, tornando-se a terceira e a quarta civilizações reformuladas (depois dos Indianos e Persas).",
+                   "A reformulação dos Chineses se parece com a de sua equivalente em Age of Mythology: Retold - Immortal Pillars: além de ambas terem sido feitas para expansões relacionadas ao período dos Três Reinos, os Chineses foram reformulados para representar corretamente diversas inovações militares e tecnológicas de suas respectivas épocas. Neste caso, passaram a refletir melhor o desenvolvimento inicial da pólvora durante a dinastia Song.",
+                   "Por motivos de jogabilidade, os desenvolvedores não deram à civilização chinesa do jogo muitas tecnologias inventadas historicamente pelos Chineses reais:",
+                   "Os Chineses eram conhecidos por técnicas avançadas de fortificação, cidades cercadas por muralhas robustas (que ajudaram defensores chineses até a Segunda Guerra Mundial) e excelentes engenheiros de cerco. Engenheiros chineses foram fundamentais para a rápida conquista mongol da Pérsia e da Rússia; ironicamente, porém, os Mongóis têm armas de cerco melhores que os Chineses, que nem sequer recebem Engenharia de Cerco. Isso pode ser uma referência à adoção pelos Mongóis de novas armas de cerco desenvolvidas no Oriente Médio, como quando Kublai Khan trouxe engenheiros árabes para construir Trabucos de Contrapeso e destruir com sucesso o reduto da dinastia Song do Sul na Batalha de Xiangyang.",
+                   "Os Chineses não têm acesso a Canhão nem Canhoneiro de Mão, apesar de serem invenções chinesas. Isso ocorre porque a civilização se baseia de forma vaga na dinastia Song, quando a pólvora era usada em formas mais primitivas, ao contrário de dinastias posteriores (por exemplo, a Ming), época em que foram desenvolvidos canhões e mosquetes na China.",
+                   "A falta de Canhão e Canhoneiro de Mão (e, antes da atualização 34699, de Xilogravura) na árvore tecnológica costuma virar meme na comunidade durante discussões sobre precisão histórica e equilíbrio de jogo das civilizações retratadas.",
+                   "Unidades chinesas de pólvora, como o Lanceiro Montado de Fogo e a Carroça de Foguete, são armas de pólvora antigas do fim das dinastias Tang e Song. Elas compensam a falta de Canhoneiros de Mão e Canhões.",
+                   "Historicamente, os Chineses usavam arqueiros montados desde o período dos Reinos Combatentes, muitas vezes adotando técnicas de povos nômades como os Xiongnu e Xianbei (estes últimos, antepassados dos Mongóis). Várias dinastias chinesas medievais continuaram a usar arqueiros montados para enfrentar em condições semelhantes diversas tribos nômades (por exemplo, Tibetanos, povos túrquicos orientais e Mongóis) ou os sedentários Jurchéns. Alguns exames imperiais exigiam domínio da arquearia montada para certos cargos militares do governo. Apesar disso, os Chineses não têm acesso a Táticas Partas, embora o bônus de civilização reduza o custo das melhorias para seus arqueiros montados.",
+                   "Na atualização 185872, os Chineses perderam acesso a Arqueiro Montado Pesado. São a primeira civilização a manter acesso a Arqueiros Montados e perder acesso a Arqueiros Montados Pesados.",
+                   "Apesar dos registros de Chineses usando besteiros montados desde a Antiguidade, a civilização mantém acesso a Arqueiros Montados em vez de Besteiros Montados. Isso pode refletir o uso defensivo dos besteiros montados chineses em terrenos mais favoráveis (por exemplo, regiões montanhosas e florestadas do sul da China) contra nômades das estepes. Eles usavam bestas mais leves que podiam ser manejadas facilmente com uma mão. Em contraste, as bestas europeias usadas por besteiros montados tinham manivela e mecanismo de recarga mais pesados, projetados para perfurar a armadura de infantaria pesada e cavalaria em campos de batalha abertos, sendo menos eficazes contra nômades das estepes em terreno aberto.",
+                   "A unidade de herói Sun Quan é um besteiro montado cujo modelo usa uma besta de uma mão, refletindo a prática chinesa.",
+                   "Embora a civilização chinesa devesse representar várias dinastias chinesas do período medieval, no jogo também representa diversos grupos étnicos não han da China. Alguns formaram suas próprias dinastias de conquista (por exemplo, a dinastia Yuan governada pelos Mongóis, a Xi Xia Tangut, a dinastia Liao dos Quitais e a dinastia Jin dos Jurchéns), também consideradas dinastias chinesas. Isso aparece no cenário Into China, em que a civilização chinesa foi usada como civilização abrangente para representar as culturas Tangut e Jin, e nos dois primeiros cenários da campanha de Bayinnaung, em que representou o povo Shan.",
+                   "Os Jurchéns e os Quitais foram adicionados para representar a diversidade étnica da China em The Three Kingdoms, mas os Tibetanos (吐蕃, Tubo), povo frequentemente associado à esfera cultural chinesa e importante potência regional medieval, ficaram de fora. Durante o desenvolvimento de sua expansão, Forgotten Empires sugeriu a inclusão dos Tibetanos, mas acabou preferindo civilizações asiáticas mais conhecidas, como os Indianos.",
+                   "Nem Ensemble Studios nem Forgotten Empires declararam oficialmente por que os Tibetanos foram excluídos. A comunidade especula que a equipe jurídica da Microsoft provavelmente impediu a inclusão da civilização, talvez devido às rígidas leis de censura chinesas, que entrariam em conflito com as reivindicações de soberania chinesas sobre o Tibete.",
+                   "Vários mods feitos por fãs (por exemplo, Dharma Expansion e Age of Realms) adicionam os Tibetanos como civilização jogável criada por fãs.",
+                   "Os Quitais podem ser considerados a representação mais próxima de uma civilização tibetana, pois também representam um povo relacionado, os Tanguts, e boa parte da arquitetura Tangut (inclusive o modelo do Castelo dos Quitais) foi historicamente influenciada pelos Tibetanos, com muros de pedra caiados de branco semelhantes. Além disso, os Tibetanos eram pastores nômades na Idade Média, e seus exércitos contavam com cavalaria pesada semelhante a Lanceiros das Estepes, infantaria pesada e arqueiros montados (unidades que recebem bônus para os Quitais). Os Tibetanos também eram conhecidos por usar armadura lamelar.",
+                   "Os Tanguts, outro povo sino-tibetano da esfera cultural chinesa, não aparecem no jogo. Em vez disso, elementos de sua cultura foram incorporados à civilização dos Quitais (representados pelo modelo único de Castelo e pelo Trabuco Montado, além de uma atualização planejada para trocar os Tanguts pelos Quitais na facção do cenário Into China).",
+                   "Embora os Quitais representem os Tanguts, a dinastia Xi Xia governada por Tanguts continua representada pelos Chineses nos cenários Temujin e Into China, possivelmente para refletir a sinicização do povo Tangut durante a Idade Média.",
+                   "Os Bai, outro grupo étnico com reinos próprios na Idade Média (o Reino de Dali e Nanzhao), também não foram incluídos, apesar das especulações de fãs sobre sua participação em Three Kingdoms antes da revelação das novas civilizações. Porém, o reino Shu também abrangia a província de Yunnan, onde vivem os Bai. Essa civilização também é mencionada em outros jogos de Age of Empires (por exemplo, na tecnologia Cavalos de Dali em Age of Empires IV).",
+                   "Os seguintes heróis não treináveis disponíveis no Editor de Cenários têm tema chinês: Su Dingfang e Wang Tong. Os seguintes heróis de The Three Kingdoms também são chineses, embora alguns deles também pertençam a Shu, Wei ou Wu: Cao Cao, Dong Zhuo, Imperador numa Liteira, Guan Yu, Liu Bei, Liu Biao, Lü Bu, Sun Ce, Sun Quan, Sun Jian, Yan, o Tigre Branco, Yu Ji, Yuan Shao, Zhang Fei, Zhang Jue, Zhao Yun, Zhou Yu e Zhuge Liang.",
+                   "Antes da atualização 141935, os Chineses tinham acesso a Cameleiros, provavelmente devido à importação de camelos bactrianos quando expandiram o império para a Ásia Central durante a dinastia Tang. Não se sabe se usavam camelos na guerra, embora comerciantes da Rota da Seda os montassem e eles fossem usados no transporte. Os Mongóis têm uma característica semelhante.",
+                   "Os Chineses são a única civilização a perder acesso a Cameleiros, o que ocorreu em The Three Kingdoms.",
+                   "Os Chineses são a única civilização classificada como de pólvora sem acesso ao Canhão.",
+                   "Os Chineses e os Jurchéns são as únicas civilizações classificadas como de pólvora sem acesso ao Canhoneiro de Mão, embora os últimos recebam o Granadeiro como substituto.",
+                   "A Maravilha chinesa também está disponível no Editor de Cenários como um edifício distinto, o Templo do Céu, maior que a Maravilha por incluir a base em degraus sobre a qual o templo principal foi construído. Aparece como edifício construível na batalha histórica Lake Poyang.",
+                   "O Castelo chinês do jogo tem um portão principal com uma torre de cada lado. Na história, porém, torres laterais desse tipo eram comuns na Europa, mas raras em fortificações chinesas. Os portões chineses eram construídos com uma torre central diretamente acima da entrada. Exemplos incluem Jiayu Pass, Juyong Pass e Zhengyang Gate.",
+                   "Curiosamente, os Castelos do jogo das outras civilizações do Leste Asiático (por exemplo, Jurchéns, Quitais, Coreanos, Mongóis e Vietnamitas) têm todos torres centrais sobre os portões."
+               ]
+}

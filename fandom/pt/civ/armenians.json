@@ -1,0 +1,79 @@
+{
+    "tipo":  "civ",
+    "titulo":  "Armenians",
+    "url":  "https://ageofempires.fandom.com/wiki/Armenians",
+    "visao":  [
+                  "Os Armênios são uma civilização mediterrânea introduzida em Age of Empires II: Definitive Edition - The Mountain Royals, baseada na Armênia bagrátida e na Armênia Cilícia.",
+                  "Os Armênios são classificados como uma civilização de infantaria e naval. Eles têm todas as tecnologias e unidades do Quartel (exceto unidades regionais). Também possuem uma tecnologia única da Idade Imperial que aumenta os pontos de vida da infantaria, exceto da linha de Lanceiros. Além disso, contam com o Sacerdote Guerreiro, que funciona tanto como unidade de infantaria quanto como Monge (cura unidades aliadas e coleta Relíquias), permitindo que garantam Relíquias com relativa facilidade. Também têm acesso a todas as tecnologias da Igreja Fortificada (seu Mosteiro único). Quanto à marinha, não têm Navios de Fogo Velozes, mas a linha de Galés e os Drómon disparam um projétil adicional. O efeito no primeiro caso é insignificante, causando apenas +1 de dano; no segundo, aumenta o dano causado em 20% (já que todos os projéteis causam o mesmo dano). Depois de pesquisar Frota Cilícia, seus Navios de Demolição também ganham mais raio de explosão, e seus Drómon e a linha de Galés recebem alcance adicional. Combinando os dois efeitos, o comportamento dos Drómon armênios contra edifícios é semelhante ao de um Drómon genérico com Engenharia de Cerco, tecnologia à qual os Armênios não têm acesso; contra unidades, porém, são melhores. Um detalhe importante é que eles têm acesso às unidades do Quartel uma Era antes, com exceção do Homem de Armas e dos Condottieri de um aliado italiano. A unidade única treinada no Castelo, o Arqueiro de Arco Composto, tem precisão básica de 100% e ignora armadura de perfuração, exceto contra navios e unidades de cerco. Sua economia no início do jogo também é sólida: suas Carroças de Mula custam menos, e as tecnologias pesquisadas nelas (por exemplo, melhorias de corte de madeira e mineração) são 40% mais eficazes. A economia no meio do jogo pode melhorar ainda mais com a construção da primeira Igreja Fortificada, que concede uma Relíquia grátis.",
+                  "Além da infantaria, dos arqueiros a pé, da marinha e dos Monges, os Armênios deixam a desejar em outras áreas. O Campo de Arqueiros não oferece Canhoneiros de Mão, e seus Arqueiros Montados são praticamente inutilizáveis: faltam a melhoria Arqueiro Montado Pesado, Táticas Partas e Anel de Arqueria. A falta de Canhoneiros de Mão não é um grande problema, já que podem usar Arqueiros de Arco Composto, Arbalesteiros ou sua infantaria superior para combater a infantaria inimiga. A falta de Anel de Arqueria prejudica os Arbalesteiros e os Arqueiros de Arco Composto, mas deve ser considerada apenas um pequeno inconveniente. Embora tenham Linhagem na Idade dos Castelos, sua cavalaria na Idade Imperial deixa a desejar: não têm Hussardos, Paladinos nem Barda de Placas. Seu cerco é fraco, pois faltam Canhões, Onagros de Cerco e Engenharia de Cerco. Suas defesas são um tanto irregulares: não têm Torres de Menagem, Seteiras nem Arquitetura, mas ao menos contam com a Torre de Bombardeio e Cadafalsos.",
+                  "Em resumo, os Armênios têm várias estratégias viáveis graças à boa economia do início ao meio do jogo. Podem fazer um rush de infantaria (apoiado pelo acesso antecipado às unidades do Quartel) ou de arqueiros (usando Arqueiros de Arco Composto), e até mudar de uma estratégia para a outra. Também podem fazer um rush de Monges, já que têm todas as tecnologias na Igreja Fortificada, e até um rush de Cavaleiros, que é uma opção considerável na Idade dos Castelos. Graças às boas tecnologias e aos bônus da Doca, são uma civilização forte em mapas aquáticos e híbridos, e sólida em mapas abertos por causa da economia inicial e do rush de infantaria. Porém, o cerco fraco e a cavalaria fraca no fim do jogo podem ser um problema em mapas fechados, especialmente na Floresta Negra. A composição de exército com Arqueiros de Arco Composto e infantaria também os deixa relativamente vulneráveis a composições inimigas com Onagros de Cerco e Aríetes de Cerco."
+              ],
+    "bonus":  [
+                  "#uu",
+                  "Arqueiro de Arco Composto: arqueiro a pé que ignora armadura.",
+                  "Sacerdote Guerreiro: infantaria religiosa que pode lutar, carregar Relíquias e curar unidades aliadas.",
+                  "#ut",
+                  "Frota Cilícia: Navios de Demolição +20% de raio de explosão; linha de Galés e Drómon +1 de alcance.",
+                  "Relicários: infantaria (exceto a linha de Lanceiros) +30 pontos de vida; Sacerdotes Guerreiros +100% de velocidade de cura.",
+                  "#cb",
+                  "Carroças de Mula custam -25%. Carroças de Mula substituem os Campos Madeireiros e Campos de Mineração.",
+                  "Tecnologias da Carroça de Mula são 40% mais eficazes.",
+                  "Igrejas Fortificadas substituem os Mosteiros, e a primeira construída recebe uma Relíquia grátis.",
+                  "Espadachins e unidades superiores, além da linha de Lanceiros, ficam disponíveis uma Era antes.",
+                  "A linha de Galés e os Drómon disparam um projétil adicional cada: eles causam, respectivamente, 1 de ataque e o dano indicado.",
+                  "#tb",
+                  "A infantaria tem +2 de alcance de visão."
+              ],
+    "historia":  [
+                     "No início do período medieval, a Armênia, um Estado com quase um milênio de história, viu-se em meio a um conflito entre dois gigantes. As hostilidades entre o Império Romano do Oriente e o Império Persa Sassânida se intensificaram; ambos frequentemente tentavam transformar a Armênia em um Estado-tampão para conter invasões em sua fronteira norte. Com o declínio do poder romano, os persas ganharam vantagem, mas o domínio opressivo — em especial a perseguição aos cristãos armênios na tentativa de difundir o zoroastrismo — provocou tensões constantes. Elas culminaram na Batalha de Avarair (451), na qual o magnata Vardan Mamicônio — lembrado até hoje na memória nacional armênia — morreu defendendo sua terra natal. O Oriente Próximo mudou para sempre no século 7, quando as forças do crescente Califado Árabe avançaram sobre o Levante. Enfraquecidos por crises internas cada vez maiores e conflitos constantes, a Pérsia e Bizâncio — a forma medieval do Império Romano do Oriente — não conseguiram repelir as invasões árabes: a primeira entrou em colapso por completo, e a segunda perdeu a maior parte de seu território no Levante e na África. A Armênia, antes cobiçada por ambas as potências, foi então conquistada pelos exércitos do novo Califado Omíada. A história, porém, se repetiu: o domínio opressivo de estrangeiros voltou a provocar rebeliões violentas. Depois que o Califado Abássida substituiu o Omíada, a Armênia foi conquistando autonomia aos poucos. No fim do século 9, o equilíbrio de poder mudou mais uma vez. Um Império Bizantino revitalizado reduziu o poder abássida na fronteira, dando à Armênia a oportunidade de se livrar do domínio estrangeiro. Ashot I (século 9), da família Bagratuni, aliou-se com habilidade aos bizantinos e tornou-se o primeiro rei da Armênia em quatro séculos. O jovem reino armênio continuou numa posição precária e foi invadido várias vezes por vassalos do Califado, mas se estabilizou gradualmente durante o século 10, aproveitando a retomada de rotas comerciais lucrativas e a boa fase política de seus poderosos vizinhos. Os problemas voltaram no século 11, quando os bizantinos tentaram incorporar a Armênia por completo ao seu domínio. Ao mesmo tempo, grandes invasões dos turcos seljúcidas abalaram o Oriente Médio, redefinindo profundamente o equilíbrio de poder e devastando boa parte da região. Enquanto as incursões seljúcidas despedaçavam a Armênia, Bizâncio incorporou, ainda que de forma indireta, os territórios restantes. Essas mudanças levaram a uma migração em massa de armênios para a Cilícia, no sudeste da Anatólia, onde fundaram um novo Estado na periferia do Império Bizantino. Em resposta às invasões de grandes forças montadas, os armênios passaram a incluir contingentes de arqueiros de arco composto em seus exércitos. A Armênia Cilícia começou numa posição precária, mas isso mudou rapidamente quando as Cruzadas levaram milhares de soldados europeus a atacar os seljúcidas e os Estados islâmicos vizinhos na Palestina e no Levante. Os armênios-cilicianos aliaram-se aos cruzados e lutaram ao lado deles em várias ocasiões contra inimigos comuns. Bizâncio voltou a tentar dominar a região no século 12, mas os armênios-cilicianos resistiram sob a liderança de Thoros II, o Grande. Quando as invasões mongóis do século 13 selaram o destino de muitos Estados da região, a Armênia Cilícia aliou-se com prudência aos mongóis, mas depois enfrentou dificuldades diante do crescente Sultanato Mameluco do Egito e da Síria. O último golpe para o reino devastado foi a invasão de Tamerlão em 1400, que o reduziu a um pequeno território espremido entre as superpotências que surgiriam depois."
+                 ],
+    "changelog":  [
+                      {
+                          "dlc":  "The Mountain Royals",
+                          "itens":  [
+                                        "No lançamento, os Drómon disparavam 5 projéteis, o número genérico. Com a atualização 99311, passaram a disparar um projétil adicional, assim como a linha de Galés.",
+                                        "No lançamento, as tecnologias da Carroça de Mula eram 25% mais eficazes. Com a atualização 99311, passaram a ser 40% mais eficazes.",
+                                        "No lançamento, Frota Cilícia aumentava em 33% o raio de explosão dos Navios de Demolição. Com a atualização 99311, o aumento passou a ser 20%.",
+                                        "Os Armênios têm acesso a Construtores Navais, mas não ao Aríete de Cerco.",
+                                        "O Arqueiro de Arco Composto de Elite tem 45 pontos de vida."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Victors and Vanquished",
+                          "itens":  [
+                                        "Com a atualização 111772, os Armênios perderam acesso a Construtores Navais."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Last Chieftains",
+                          "itens":  [
+                                        "Com a atualização 177723:",
+                                        "Os Armênios ganharam acesso ao Aríete de Cerco.",
+                                        "O Arqueiro de Arco Composto de Elite tem 50 pontos de vida."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Viking Sagas",
+                          "itens":  [
+                                        "Com a atualização 185872, os Armênios ganharam acesso a Guindaste de Esteira."
+                                    ]
+                      }
+                  ],
+    "trivia":  [
+                   "O ícone da civilização é baseado no brasão da Casa Bagratuni, da dinastia homônima que governou a Armênia de c. 885-1045.",
+                   "A imagem da interface é o Arevakhach (Cruz Solar), antigo símbolo nacional e cultural da Armênia.",
+                   "A Maravilha armênia é a Catedral de Etchmiadzin, em Vagharshapat, Armênia. Seu modelo se baseia numa reconstrução posterior da estrutura, concluída depois do período medieval.",
+                   "O Castelo dos Armênios é o forte da colina de Yılankale (nome atual em turco; em armênio: Levonkla).",
+                   "Os Armênios são a primeira civilização com um arqueiro a pé como unidade única desde a introdução dos Vietnamitas em Rise of the Rajas.",
+                   "Os Armênios são uma das cinco civilizações com acesso a uma unidade genérica antes das demais; as outras são os Borgonheses, Cumanos, Boêmios e Quitais (Fidalgo, Aríete/Aríete de Metal, Canhoneiro de Mão e Arqueiro Montado Pesado, respectivamente). No caso dos Armênios, as melhorias das linhas de Milícia e Lanceiros ficam disponíveis uma Era antes (a partir da Idade Feudal).",
+                   "Isso também faz dos Armênios a única civilização capaz de treinar mais de um tipo de unidade militar na Idade das Trevas.",
+                   "Os Armênios são uma das duas únicas civilizações capazes de construir Torres de Bombardeio sem ter acesso à Torre de Menagem; a outra são os Tártaros.",
+                   "Se o Drómon não for considerado uma unidade de pólvora, os Armênios são a única civilização que não pode treinar nenhuma unidade de pólvora, mas pode construir Torres de Bombardeio.",
+                   "Os seguintes heróis disponíveis no Editor de Cenários têm tema armênio: Ivane, Mleh, Stephan, Thoros e Zakare.",
+                   "Os Armênios usam o conjunto arquitetônico mediterrâneo, embora a arquitetura armênia medieval seja distinta.",
+                   "Em Return of Rome para Age of Empires, como os Armênios não aparecem como civilização, os Persas foram usados como substitutos na quarta missão da campanha de Trajano. A civilização Persa representa a influência que exerceu sobre a Armênia na Antiguidade, em contraste com a influência bizantina durante o período medieval.",
+                   "Historicamente, os Armênios eram conhecidos pelo uso de arqueiros montados e cavalaria pesada desde a Antiguidade; os reinos armênios chegaram a fornecer cavalaria de elite ao Império Sassânida. Eles continuaram a usar cavalaria de ataque à distância e de choque durante o período medieval, desempenhando um papel crucial na defesa de sua terra natal contra os turcos seljúcidas e a dinastia abássida. A Armênia Cilícia também adotou dos cruzados francos táticas e equipamentos de cavalaria pesada. Apesar disso, os Arqueiros Montados e a cavalaria armênios deixam a desejar e carecem de tecnologias importantes em várias áreas.",
+                   "Embora o Camelo Bactriano seja nativo do norte do Cáucaso e os Armênios o tenham usado historicamente tanto para fins militares quanto domésticos, eles não têm acesso ao Cameleiro.",
+                   "Embora a Armênia não tenha litoral, historicamente a Armênia Cilícia possuía uma frota contratada pelos cruzados no Mediterrâneo. Isso pode explicar por que sua marinha é acima da média. A ligação com o Império Bizantino também explica o acesso aos Drómon."
+               ]
+}

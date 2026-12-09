@@ -1,0 +1,49 @@
+{
+    "tipo":  "civ",
+    "titulo":  "Danes (Age of Empires II)",
+    "url":  "https://ageofempires.fandom.com/wiki/Danes_(Age_of_Empires_II)",
+    "visao":  [
+                  "Os Dinamarqueses são uma civilização do norte da Europa introduzida em Age of Empires II: Definitive Edition - The Viking Sagas. Baseiam-se no Reino medieval da Dinamarca. Seu foco é infantaria e armas de cerco.",
+                  "O Reino da Dinamarca-Noruega aparece como Dinamarqueses em Age of Empires III: Definitive Edition - The Baltic Powers. Os Dinamarqueses também aparecem como civilização exclusiva de campanha em Age of Empires IV."
+              ],
+    "bonus":  [
+                  "#uu",
+                  "Viquingue de Jomsburgo: infantaria resistente que arremessa uma tocha ao atacar edifícios e navios inimigos.",
+                  "#ut",
+                  "Hamask: infantaria recebe +1 de ataque a cada 10% de pontos de vida perdidos.",
+                  "Fúria dos Nórdicos: linha de Manganela e Galeões Catapulta +1 de alcance; armas de cerco e navios de guerra de cerco +40% de ataque contra edifícios.",
+                  "#cb",
+                  "Aldeões e Navios de Pesca entregam +5% de comida.",
+                  "Unidades e edifícios saqueiam 25% do custo do alvo ao destruir edifícios inimigos.",
+                  "Tecnologias do Quartel e da Oficina de Cerco custam -66% de ouro.",
+                  "Guardas Varegue e Dracares se movem 10% mais rápido.",
+                  "#tb",
+                  "Unidades terrestres de cerco, exceto Granadeiros, +2 de alcance de visão."
+              ],
+    "historia":  [
+                     "Evidências indicam que os Dinamarqueses habitam o território da atual Dinamarca desde pelo menos 3,000 a.C., para onde migraram depois da Era do Gelo e onde viveram durante as Idades do Bronze e do Ferro. Quando a incursão a Lindisfarne em 793 d.C. deu início à Era Viking, os Dinamarqueses já eram uma potência importante nas regiões do Báltico e do Mar do Norte. Achados arqueológicos medievais revelam até onde viajavam e como eram excepcionalmente móveis. O tesouro de Terslev, por exemplo, continha moedas da Pérsia e do mundo árabe. Os Dinamarqueses negociavam peles de animais e âmbar em toda a Europa e além, em troca de artigos de luxo como tecidos, joias e prata. Porém, não eram apenas comerciantes: também saqueavam boa parte da costa europeia e, às vezes, estabeleciam assentamentos próprios. Na primeira metade do século 9, Vikings dinamarqueses atacaram a Irlanda, a Inglaterra e a costa da Europa continental. Sua primeira grande batalha fora dessas incursões aconteceu em 865 d.C., quando o Grande Exército Pagão — liderado por Halfdan Ragnarsson, Ivar, o Desossado, e Ubbe Ragnarsson — desembarcou na Inglaterra. Essa horda devastou a Inglaterra medieval e acabou fundando um território conhecido como Danelaw. Apesar de confrontos violentos periódicos entre Saxões e Dinamarqueses, como o massacre do Dia de São Brício em 1002 d.C., o território permaneceu sob vários governantes até a conquista normanda, no fim do século 11. Governantes fortes levaram os Dinamarqueses à fama duradoura. Um deles, Canuto, o Grande (r. 1016-1035 d.C.), ampliou a hegemonia dinamarquesa pela atual Dinamarca, Noruega, Suécia e Inglaterra. O filho de Canuto, Haroldo Pé-de-Lebre, e seu neto, Hardacanuto, também ocuparam o trono inglês até a morte de Hardacanuto em 1042 d.C. Outros reis dinamarqueses notáveis incluem Gormo, o Velho (r. 936-958 d.C.), que ergueu as pedras rúnicas de Jelling; seu filho Haroldo Dente-Azul (r. 958–986 d.C.), que converteu a Dinamarca ao cristianismo; e Sueno Barba-Bifurcada (r. 986–1014 d.C.), pai de Canuto, o Grande, que se tornou brevemente rei da Inglaterra antes de morrer. Os Dinamarqueses eram guerreiros habilidosos, bem-sucedidos há muito tempo em incursões e assentamentos pelo Báltico e pelo Mar do Norte. Eram particularmente conhecidos pela infantaria, que empunhava escudos redondos e lanças e lutava em formações disciplinadas de escudos para dominar os inimigos. Também usavam espadas, machados, arcos e flechas. Além disso, o rei dinamarquês Haroldo Dente-Azul fundou uma lendária ordem de mercenários no século 10 d.C.: os Viquingues de Jomsburgo. A saga islandesa do século 13 Jómsvíkinga saga descreve-os como um grupo exclusivo e unido de guerreiros profissionais entre 18 e 50 anos. Dividiam igualmente todos os despojos, juravam fraternidade de sangue e vingavam os companheiros caídos. No geral, os Dinamarqueses eram uma potência medieval a ser levada a sério. Como guerreiros, saqueadores, colonizadores e governantes, deixaram uma marca importante no mundo viking e além."
+                 ],
+    "changelog":  [
+                      {
+                          "dlc":  "The Viking Sagas",
+                          "itens":  [
+                                        "No lançamento, o bônus de civilização não concedia recursos ao destruir muralhas e portões, e fundações concediam a mesma quantidade de recursos que edifícios concluídos.",
+                                        "Com a atualização 188329, muralhas e portões passaram a conceder recursos ao serem destruídos, como os outros edifícios, e fundações passaram a conceder 25% dos recursos que seu dono não receberia de volta ao demoli-las, em vez de 25% do custo total."
+                                    ]
+                      }
+                  ],
+    "trivia":  [
+                   "A imagem da interface mostra um pingente de Mjölnir, o martelo de Thor.",
+                   "A Maravilha dinamarquesa é um freixo, representando os bosques sagrados germânicos.",
+                   "No site de Age of Empires, ela é oficialmente descrita como Yggdrasil, a árvore do mundo da mitologia nórdica, embora o artista tenha contestado essa identificação.",
+                   "Os Dinamarqueses são uma das quatro civilizações cuja Maravilha não se baseia num monumento real (as outras são os Mongóis, Mapuches e Tupi).",
+                   "O Castelo dinamarquês incorpora elementos das fortificações de Danevirke, Trelleborg e Jomsburgo.",
+                   "Os Dinamarqueses e os Varangianos são as primeiras civilizações com acesso a todas as tecnologias da Ferraria desde a introdução dos Berberes e Portugueses em The African Kingdoms. São também as primeiras civilizações introduzidas na Definitive Edition com essa característica.",
+                   "Se considerarmos que o efeito duplo das tecnologias de ataque corpo a corpo dos Quitais compensa a falta de Alto-Forno, eles ficam empatados em segundo lugar entre essas civilizações na Definitive Edition.",
+                   "Junto com os Sarracenos, são a única civilização com acesso a Cavaleiros sem poder aprimorá-los para Fidalgos.",
+                   "Os Dinamarqueses são a terceira civilização sem Fé e Heresia, depois dos Tártaros e Jurchéns.",
+                   "Também são a segunda civilização, depois dos Mongóis, sem nenhuma tecnologia econômica da Idade Imperial.",
+                   "O tema musical dos Dinamarqueses no jogo inclui um motivo do tema do menu The Viking Sagas.",
+                   "A bandeira de ponto de rota única dos Dinamarqueses é a Dannebrog, documentada desde o século 14 e que se acredita ter sido apresentada na Batalha de Lindanise de 1219."
+               ]
+}

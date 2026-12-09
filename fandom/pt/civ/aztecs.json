@@ -1,0 +1,117 @@
+{
+    "tipo":  "civ",
+    "titulo":  "Aztecs (Age of Empires II)",
+    "url":  "https://ageofempires.fandom.com/wiki/Aztecs_(Age_of_Empires_II)",
+    "visao":  [
+                  "Os Astecas são uma civilização nativa americana introduzida em Age of Empires II: The Conquerors, baseada no império homônimo que existiu no atual México. Seu foco é infantaria e Monges.",
+                  "A maior força dos Astecas é a capacidade de produzir unidades militares mais rápido que os adversários. Isso se deve em parte à produção mais rápida em todos os edifícios militares, mas também à sua economia. A economia asteca é uma das mais fortes do jogo, e era ainda mais poderosa no lançamento. Seus Aldeões carregam +3 recursos, um bônus sólido para a coleta em geral, sobretudo na agricultura. A produção de ouro das Relíquias 33% mais rápida é um ótimo bônus para o fim do jogo. Os 50 de ouro adicionais no início fazem deles uma das civilizações mais fortes para rush de Milícia. Os bônus de economia e de produção militar fazem dos Astecas uma civilização agressiva, com grande capacidade de rush.",
+                  "Os Astecas têm algumas das opções de infantaria mais fortes do jogo. Além de terem acesso a Guerreiros Águia, Guerras Florais concede +4 de ataque a toda a infantaria asteca, dando vantagem nas lutas corpo a corpo. A unidade única Guerreiro Jaguar é um contra-ataque muito eficaz à infantaria, graças ao bônus de ataque contra ela. Atlatl concede +1 de ataque e +1 de alcance aos Escaramuçadores, embora falte a última melhoria de armadura. Os Astecas são fortes em armas de cerco, com Aríetes de Cerco, Onagros de Cerco e Engenharia de Cerco. Seus Monges são os melhores do jogo: têm acesso a todas as tecnologias religiosas e recebem +5 pontos de vida cumulativos a cada pesquisa, chegando a impressionantes 100 pontos de vida com todas as melhorias. Algumas dessas tecnologias, porém, são muito caras (especialmente Fé e Heresia).",
+                  "Os Astecas, por serem uma civilização nativa americana, não têm acesso ao Estábulo (nem às unidades dele, exceto o Guerreiro Xolotl), a Arqueiros Montados (ou alternativas) e a unidades de pólvora. Sem Alabardeiros, dependem dos Monges contra a cavalaria pesada inimiga. Embora sua economia beneficie os arqueiros a pé, a falta de Anel de Arqueria e Armadura Ar. de Anéis os prejudica no geral. Sua marinha é fraca e não tem Galeões. Antes da DLC Os Últimos Chefes de Tribo, a falta de Galeões Canhoneiros impedia a marinha de assediar fortificações inimigas; agora isso é atenuado pela presença dos Galeões Catapulta. As estruturas defensivas ficam abaixo da média, pois faltam todas as tecnologias de pontos de vida para edifícios e Torres de Menagem.",
+                  "No geral, os Astecas são ótimos tanto em mapas abertos quanto fechados, graças à combinação de produção militar forte e opções poderosas."
+              ],
+    "bonus":  [
+                  "#uu",
+                  "Guerreiro Jaguar: infantaria especializada em combater outras unidades de infantaria.",
+                  "#ut",
+                  "Atlatl: Escaramuçadores +1 de ataque e alcance.",
+                  "Guerras Florais: infantaria +4 de ataque.",
+                  "#cb",
+                  "Começam a partida com um Batedor Águia.",
+                  "Aldeões carregam +3 recursos adicionais.",
+                  "Todas as unidades militares são criadas 15% mais rápido.",
+                  "Monges recebem 5 PV para cada tecnologia do Mosteiro pesquisada.",
+                  "Começam com +50 de ouro.",
+                  "#tb",
+                  "Relíquias geram +33% de ouro."
+              ],
+    "historia":  [
+                     "O controle político do populoso e fértil vale central do México mergulhou em confusão após 1100. Aos poucos, os Astecas — provavelmente uma tribo do norte que migrou para o vale e ocupou uma pequena cidade às margens do grande lago central — assumiram cada vez mais poder. Era uma sociedade que valorizava acima de tudo as habilidades dos guerreiros, e essa ênfase lhes dava vantagem sobre as tribos rivais da região. No fim do século 15, os Astecas controlavam todo o México central como um império militar que cobrava tributos de seus rivais.",
+                     "A cultura asteca se apoiou na experiência de seus antecessores e pouco inventou de novo. Sua agricultura avançada sustentava uma população muito numerosa. Construíram edifícios imensos e grandiosos e prosperaram em várias artes. Eram hábeis metalúrgicos, mas não tinham ferro. Sem animais de tração adequados, não usavam a roda para transporte. Um dos aspectos marcantes da cultura asteca era a prática de sacrifícios. Segundo os mitos astecas, era preciso oferecer sangue humano ao Sol para lhe dar força para nascer a cada dia. Os sacrifícios humanos aconteciam em grande escala; não era raro sacrificar vários milhares de pessoas num único dia. As vítimas muitas vezes eram decapitadas ou esfoladas, e seus corações eram arrancados ainda em vida. Os sacrifícios eram realizados no topo de altas pirâmides, perto do Sol, e o sangue escorria pelos degraus. Embora a economia asteca se baseasse principalmente no milho, o povo acreditava que as colheitas dependiam da oferta regular de sangue sacrificial. A demanda incessante por vítimas fazia os Astecas tolerarem um controle frouxo sobre as cidades-satélite, pois revoltas frequentes ofereciam oportunidades de capturar novas vítimas. Em tempos de paz, organizavam-se as guerras florais, disputas voltadas estritamente à coragem e à habilidade dos guerreiros, bem como à captura de vítimas. Eles lutavam com clavas de madeira para ferir e atordoar, em vez de matar. Quando pretendiam matar, as clavas eram cobertas de lâminas de obsidiana. Apesar da agricultura e das artes grandiosas, os Astecas parecem, em retrospecto, ter sido uma sociedade em declínio. Não deixaram tecnologias, ideias religiosas ou teorias políticas significativas. Sua civilização chegou a um fim abrupto com a chegada dos espanhóis no início do século 16. Já devastados por doenças europeias transmitidas pelos primeiros comerciantes, foram derrotados por um pequeno exército espanhol armado com armas de aço e de fogo e montado em alguns cavalos. A crueldade dos Astecas contribuiu para sua queda, pois facilitou aos espanhóis conseguir aliados entre os povos não astecas do México."
+                 ],
+    "changelog":  [
+                      {
+                          "dlc":  "The Conquerors",
+                          "itens":  [
+                                        "Guerreiros Jaguar comuns têm 50 pontos de vida.",
+                                        "Guerreiros Jaguar (de Elite) têm 10 (12) de ataque, bônus de +10 contra infantaria e 0 de armadura de perfuração básica.",
+                                        "Com o patch 1.0b, receberam um novo bônus de civilização: Tear grátis."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Forgotten",
+                          "itens":  [
+                                        "Tear grátis removido; agora começam com +50 de ouro.",
+                                        "Agora começam com um Batedor Águia em vez de um Guerreiro Águia.",
+                                        "Guerreiros Jaguar têm mais armadura de perfuração básica (0 → 1).",
+                                        "O bônus contra infantaria dos Guerreiros Jaguar de Elite aumentou (+10 → +11).",
+                                        "Guerreiros Jaguar (de Elite) têm mais armadura de perfuração básica (0 → 1)."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The African Kingdoms",
+                          "itens":  [
+                                        "Com o patch 4.8, a Balsa de Demolição e o Navio de Demolição foram adicionados à árvore tecnológica.",
+                                        "Com o patch 4.8, o bônus de criação mais rápida deixou de se aplicar aos Monges e passou a beneficiar corretamente os Genitours."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Definitive Edition",
+                          "itens":  [
+                                        "Com a atualização 37650, o bônus de velocidade de criação de unidades militares diminuiu (18% → 11%).",
+                                        "Com a atualização 42848:",
+                                        "A capacidade adicional de carga de recursos dos Aldeões diminuiu (+5 → +3).",
+                                        "Guerreiros Jaguar são treinados mais rápido (20 → 12 segundos)."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Dawn of the Dukes",
+                          "itens":  [
+                                        "Com a atualização 56005, Guerreiros Jaguar comuns passaram a ter mais pontos de vida (50 → 65)."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Dynasties of India",
+                          "itens":  [
+                                        "Com a atualização 81058:",
+                                        "Guerreiros Jaguar (de Elite) passaram a ter mais armadura de perfuração básica (1 → 2).",
+                                        "Os 50 de ouro inicial adicionais só são recebidos depois da conclusão do primeiro Centro da Cidade."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Mountain Royals",
+                          "itens":  [
+                                        "Com a atualização 99311, Devoção foi introduzida; ela também aumenta os pontos de vida dos Monges (95 → 100)."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Victors and Vanquished",
+                          "itens":  [
+                                        "Com a atualização 125283, o bônus de civilização de criação mais rápida de unidades militares aumentou de 11% para 15%."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Chronicles: Battle for Greece",
+                          "itens":  [
+                                        "Com a atualização 141935:",
+                                        "Guerreiros Jaguar (de Elite) têm 15 (19) de ataque e bônus de +5 (+6) contra infantaria.",
+                                        "O Guerreiro Jaguar recebe uma habilidade que aumenta seu ataque em 1 a cada unidade eliminada, até 4 unidades."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Last Chieftains",
+                          "itens":  [
+                                        "Com a atualização 169123, os Astecas ganharam acesso a Galeões Catapulta."
+                                    ]
+                      }
+                  ],
+    "trivia":  [
+                   "Os Astecas também aparecem como civilização jogável em Age of Empires III: The WarChiefs e como panteão asteca em Age of Mythology: Retold - Obsidian Mirror.",
+                   "O ícone da civilização asteca foi inspirado num desenho de escudo asteca retratado várias vezes no Códice Mendoza (1541); antes da Definitive Edition, esse era o desenho do escudo do Guerreiro Jaguar.",
+                   "A imagem da interface na Definitive Edition mostra a pedra do Sol asteca. A arte anterior também retrata o mesmo artefato, com destaque para o rosto esculpido.",
+                   "Os Guerreiros Jaguar usam um escudo diferente na Definitive Edition, com um desenho parecido com o do Guerreiro Águia, mas com o fundo na cor do jogador em vez do primeiro plano. Os dois desenhos também aparecem no Códice Mendoza.",
+                   "O desenho original do escudo do Guerreiro Jaguar é usado pelo Guerreiro Xolotl e pelo herói Itzcoatl.",
+                   "A presença de armas de cerco é anacrônica, mas foi mantida de propósito por causa do tempo e dos outros recursos limitados dos desenvolvedores.",
+                   "Durante anos, os Astecas foram uma das civilizações mais fortes tanto na Arábia quanto na Arena, além de muitos outros mapas terrestres, devido aos bônus significativos no início do jogo. Eles permitiam bastante flexibilidade nessa fase e uma grande vantagem militar, o que também fez dos Astecas uma escolha frequente em torneios competitivos ou alvo de banimento na fase de seleção. Isso talvez explique os enfraquecimentos: reduziram o bônus de criação mais rápida de unidades militares, trocaram o Tear grátis por +50 de ouro (eliminando assim a vantagem de começar com um Aldeão extra) e reduziram os recursos carregados pelos Aldeões. Porém, o Guerreiro Jaguar, sua unidade única, estava entre as unidades únicas menos usadas, o que também ajuda a explicar a grande redução no tempo de treinamento introduzida na atualização 42848 e o aumento posterior dos pontos de vida dos Guerreiros Jaguar comuns e de sua armadura de perfuração.",
+                   "Os seguintes heróis disponíveis no Editor de Cenários têm tema asteca: Cuauhtemoc e Itzcoatl."
+               ]
+}

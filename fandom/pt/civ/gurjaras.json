@@ -1,0 +1,82 @@
+{
+    "tipo":  "civ",
+    "titulo":  "Gurjaras",
+    "url":  "https://ageofempires.fandom.com/wiki/Gurjaras",
+    "visao":  [
+                  "Os Gurjares são uma civilização do sul da Ásia/Índia introduzida em Age of Empires II: Definitive Edition - Dynasties of India. Representam os povos gurjares da região medieval de Gurjaradesha e dinastias como Gurjara-Pratihara, Chahamanas e Rajputs medievais. No jogo, seu foco é cavalaria ligeira e camelos. Os Gurjares são uma das civilizações com mecânicas mais complexas.",
+                  "Os Gurjares focam em unidades montadas: suas duas tecnologias únicas, o bônus de equipe e um dos bônus de civilização incentivam treinar essas unidades. Não têm Alto-Forno, mas as unidades montadas causam mais dano adicional graças ao bônus de civilização. Podem treinar o Cavaleiro com Shrivamsha no Estábulo, uma unidade de cavalaria rápida capaz de desviar de ataques à distância, o que ajuda contra arqueiros, unidades de pólvora e até armas de cerco. A tecnologia única da Idade dos Castelos tem um dos melhores efeitos econômicos e militares do jogo: reduz em 25% o custo de comida de todas as unidades militares, o que, isoladamente, equivale a +33.3% de comida. A tecnologia única da Idade Imperial aumenta a durabilidade dos Arqueiros a Elefante e dos Cameleiros, que também são criados mais rápido graças ao bônus de equipe. As armas de cerco são um pouco acima da média: seus Elefantes de Cerco são os mais rápidos para destruir edifícios, e também têm acesso a Canhões. Porém, sem Engenharia de Cerco, a viabilidade de Onagros e Escorpiões Pesados diminui. As unidades a pé deixam muito a desejar: têm um dos Quartéis mais fracos, sem Campeões, Escudeiros e nem mesmo Piqueiros. Seus arqueiros são medianos na melhor das hipóteses; faltam Armadura Ar. de Anéis e Arbalesteiros, deixando-os vulneráveis a unidades inimigas de ataque à distância. Portanto, as únicas unidades a pé úteis no fim do jogo são Canhoneiros de Mão e Lançadores de Chakram. A marinha e os Monges são confiáveis no início, mas a falta de algumas tecnologias essenciais no fim do jogo os deixa medianos. A defesa não se destaca, pois faltam Seteiras e Torres de Bombardeio. Com bom gerenciamento, a economia é boa no geral, especialmente no início, graças à quantidade maior de arbustos de frutas que podem colher e à possibilidade de recolher animais domesticáveis para gerar comida automaticamente. Seus Navios de Pesca ficam relativamente mais seguros durante ataques, pois podem ser recolhidos nas próprias Docas. Porém, os bônus se concentram em comida, e a economia no fim do jogo é fraca por não terem Serra de Dois Homens nem Guildas."
+              ],
+    "bonus":  [
+                  "#uu",
+                  "Lançador de Chakram: infantaria ligeira com ataque corpo a corpo à distância e dano de passagem.",
+                  "Cavaleiro com Shrivamsha: cavalaria ligeira capaz de desviar de ataques de projéteis.",
+                  "Batedor a Camelo: antecessor único do Cameleiro.",
+                  "#ut",
+                  "Xátrias: unidades militares custam -25% de comida.",
+                  "Guardas de Fronteira: Cameleiros e Arqueiros a Elefante +4 de armadura corpo a corpo.",
+                  "#cb",
+                  "Começam a partida com um Batedor a Camelo.",
+                  "Começam com 2 arbustos de frutas, cada um com 175 de comida, sob o Centro da Cidade.",
+                  "Podem recolher animais domesticáveis nos Moinhos para produzir comida.",
+                  "Unidades montadas causam +20%/+30%/+40% de dano adicional na Idade Feudal/Idade dos Castelos/Idade Imperial.",
+                  "#tb",
+                  "Unidades de camelo e elefante são criadas 25% mais rápido."
+              ],
+    "historia":  [
+                     "Após o colapso do Império Gupta no século 6 d.C., seus antigos domínios se fragmentaram numa colcha de retalhos de Estados sucessores, governados por vários chefes e dinastias. No século 8, um rei chamado Nagabhata assumiu o controle da região e inaugurou a dinastia Pratihara, também conhecida como Gurjara-Pratihara por causa da região governada pelos reis Pratihara. Os Pratiharas tiveram papel importante na disputa pelo Triângulo de Kannauj, lutando contra os Rashtrakutas e os Palas bengalis pelo controle de Kannauj e das terras ao redor. Um monarca especialmente notável, Mihira Bhoja, expandiu o reino Pratihara por todo o Gujarate e além. Várias fontes descrevem sua habilidade como governante e a vastidão de seus exércitos, mencionando especificamente uma força de cavalaria montada em cavalos Shrivamsha, raça conhecida pela velocidade, resistência e agilidade excepcionais. Os reis Pratihara também enfrentaram invasões muçulmanas cada vez maiores que atravessavam o Hindu Kush. Embora inicialmente conseguissem repeli-las, o reino Pratihara se desgastou com esses conflitos e foi enfraquecendo ao longo do tempo. O golpe final veio no início do século 11, quando os exércitos de Mahmud Ghaznavi saquearam Kannauj e expulsaram a família Pratihara do poder. Os Pratiharas não eram os únicos protagonistas importantes do noroeste da Índia nessa época. Também disputavam o poder nessa região fértil os Chandelas (séculos 9-13), Paramaras (séculos 9-14), Solankis (séculos 10-13) e Soomros de Sindh (séculos 11-14). Esses e vários outros Estados contribuíram para grande diversidade cultural, linguística e religiosa nessa parte do mundo. Às vezes, as diferenças geravam rivalidade, mas com mais frequência essa diversidade notável simbolizava a troca e a convergência culturais, e os conflitos tinham principalmente motivação política. No século 12, grande parte do norte e do noroeste da Índia ficou sob a hegemonia de Prithviraj Chauhan, de Ajmer, poderoso governante de Rajputana. A história de Prithviraj, preservada sobretudo no poema épico Prithviraj Raso, conta que ele sufocou a revolta de um parente, subjugou vários Estados vizinhos e se casou com Sanyogita, filha de seu rival Jayachandra. A união teve consequências desastrosas: um conselheiro invejoso conspirou com Jayachandra para derrubar Prithviraj, convidando os fervorosos exércitos de Muhammad Ghori a invadir. Embora tenha inicialmente resistido às ondas de invasores gúridas, Prithviraj foi morto e seu reino acabou conquistado. Qutb al-Din Aibak, sucessor de Muhammad Ghori, fundou o Sultanato de Déli em 1206. O Sultanato se expandiu demais, e várias regiões se separaram nos séculos 14 e 15. Três potências importantes desse período foram os Sultanatos de Gujarate e Malwa, e os Sisodias de Mewar; todos mantiveram o poder até a ascensão do Império Mogol. Gujarate e Malwa caíram para os Mogóis no século 16, mas Mewar resistiu por mais tempo graças aos esforços de seu valente governante, Maharana Pratap, que levou os Mogóis a um impasse. Seus sucessores continuaram a luta, mas, depois de novos impasses militares, negociaram um acordo: mantiveram a autonomia e reconheceram a supremacia mogol."
+                 ],
+    "changelog":  [
+                      {
+                          "dlc":  "Dynasties of India",
+                          "itens":  [
+                                        "Como bônus de civilização, as Docas dos Gurjares podem abrigar até 10 Navios de Pesca aliados. Docas com unidades recolhidas não disparam flechas.",
+                                        "Inicialmente, unidades montadas causavam +50% de dano adicional. Com a atualização 66692, passaram a causar +40%. Com a atualização 73855, passaram a causar +20%/+30%/+40% de dano adicional na Idade Feudal/Idade dos Castelos/Idade Imperial, respectivamente. Com a atualização 78174, erros de arredondamento nos ataques foram corrigidos.",
+                                        "No lançamento, Cavaleiros com Shrivamsha (de Elite) podiam desviar de 5 (7) projéteis em 15 segundos. Com a atualização 66692, passaram a desviar de 5 (7) projéteis em 20 segundos. Numa correção de erro, passaram também a desviar do dano de explosão próximo dos projéteis.",
+                                        "No lançamento, a melhoria Cavaleiro com Shrivamsha de Elite custava 800 de comida e 600 de ouro. Com a atualização 66692, passou a custar 850 de comida e 500 de ouro.",
+                                        "Com a atualização 66692, a geração de comida por animais domesticáveis recolhidos passou a usar uma fórmula logarítmica em vez de linear.",
+                                        "Inicialmente, Lançadores de Chakram causavam 50% de dano de passagem, como outras unidades. Com a atualização 73855, passaram a causar 100%.",
+                                        "Inicialmente, Lançadores de Chakram (de Elite) tinham 5 (6) de ataque. Com a atualização 73855, o ataque foi reduzido para 3 (4).",
+                                        "Com a atualização 73855, Lançadores de Chakram de Elite receberam +1 de ataque contra infantaria. Com a atualização 78174, receberam o +1 contra Condottieri que deveriam ter desde o início.",
+                                        "Com a atualização 73855, Cavaleiros com Shrivamsha deixaram de bloquear o dano em área de unidades próximas.",
+                                        "Inicialmente, Xátrias custava 200 de comida e 400 de ouro. Com a atualização 81058, passou a custar 500 de comida e 450 de ouro.",
+                                        "No lançamento, Cavaleiros com Shrivamsha (de Elite) custavam 70 de comida e 20 de ouro. Com a atualização 81058, passaram a custar 70 de comida e 30 de ouro.",
+                                        "No lançamento, Cavaleiros com Shrivamsha (de Elite) tinham tempo de recarga de 1.75. Com a atualização 81058, passaram a ter 2 (1.9) de tempo de recarga."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Three Kingdoms",
+                          "itens":  [
+                                        "Com a atualização 153015, o bônus de civilização de arbustos de frutas iniciais aumentou de 125 para 175 de comida cada."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Last Chieftains",
+                          "itens":  [
+                                        "Com a atualização 169123, todas as civilizações passaram a poder recolher Navios de Pesca nas Docas, que receberam flechas. O bônus de civilização de capacidade das Docas foi reformulado para +5 de espaço para unidades recolhidas (o número total não mudou). Os Navios de Pesca adicionais recolhidos não concedem flechas adicionais."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Viking Sagas",
+                          "itens":  [
+                                        "Com a atualização 185872, o bônus de civilização de +5 de capacidade para unidades recolhidas nas Docas foi removido."
+                                    ]
+                      }
+                  ],
+    "trivia":  [
+                   "O ícone da civilização dos Gurjares é um dhal indiano (escudo) com a Roda do Dharma hindu pintada no centro. Antes do lançamento, o ícone trazia um Om escrito no alfabeto devanágari em vez da Roda do Dharma. Os dois símbolos apareciam no ícone da civilização indiana antes de Dynasties of India.",
+                   "Um dos escudos dhal indianos é usado por uma das unidades únicas dos Gurjares, o Cavaleiro com Shrivamsha.",
+                   "A imagem da interface dos Gurjares se baseia numa estátua dos deuses Shiva e Parvati, do século 9 ao início do século 10, da dinastia Gurjara-Pratihara de Kannauj.",
+                   "O modelo da Maravilha dos Gurjares se baseia na reconstrução moderna do templo de Somnath. Não se conhece completamente o modelo original do templo, destruído por Mahmud Ghazni no século 11.",
+                   "Os Gurjares são a única civilização a receber uma campanha usada anteriormente por outra civilização.",
+                   "Os Gurjares são a segunda civilização sem qualquer melhoria para a linha de Lanceiros (a primeira foram os Turcos). Também são a única civilização com Hussardos e Linhagem, mas sem Alto-Forno.",
+                   "Os Gurjares parecem ter sido projetados para jogadores experientes e familiarizados com várias mecânicas de Star Wars Galactic Battlegrounds e Starcraft. Star Wars Galactic Battlegrounds foi desenvolvido pela Ensemble Studios e usa a mesma engine de Age of Empires II.",
+                   "A possibilidade de recolher animais domesticáveis nos Moinhos para gerar comida infinita aos poucos é parecida com o edifício Berçário de Animais de Star Wars Galactic Battlegrounds.",
+                   "A capacidade do Cavaleiro com Shrivamsha de desviar de projéteis lembra a mecânica de escudo das unidades de Star Wars Galactic Battlegrounds e das unidades Protoss de Starcraft.",
+                   "Os Gurjares são a única civilização com Arqueiros a Elefante, mas sem Elefantes de Batalha. Também são a segunda civilização com uma unidade de elefante e Heresia, depois dos Malaios.",
+                   "Os Gurjares são a única civilização com unidades de elefante, mas sem Fé.",
+                   "Os Gurjares são a única civilização com acesso a três unidades únicas (embora só duas fiquem disponíveis ao mesmo tempo), a segunda com uma unidade única disponível na Idade Feudal (depois dos Sicilianos) e a única com uma unidade única como batedor inicial.",
+                   "Os Gurjares são a única civilização sem nenhuma unidade com todas as melhorias. Isso é compensado pelas tecnologias únicas e pelos bônus, além de suas unidades únicas precisarem de menos tecnologias para atingir o potencial máximo (o equilíbrio das unidades únicas é separado do das unidades comuns: por exemplo, quando os Lituanos perderam Alto-Forno, seus Leitis receberam ataque adicional, fortalecendo a unidade e enfraquecendo a infantaria e cavalaria genéricas dos Lituanos).",
+                   "O bônus de equipe dos Gurjares é o mais restrito em quantidade de civilizações: apenas 18 outras civilizações têm unidades de camelo, unidades de elefante ou ambas.",
+                   "Os gurjares são tema dos seguintes heróis disponíveis no Editor de Cenários: Chand Bardai, Prithvi, Prithviraj, Sanyogita e Mihira Bhoja."
+               ]
+}

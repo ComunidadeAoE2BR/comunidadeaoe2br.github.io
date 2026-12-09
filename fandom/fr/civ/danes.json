@@ -1,0 +1,46 @@
+{
+ "tipo": "civ",
+ "titulo": "Danes (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Danes_(Age_of_Empires_II)",
+ "visao": [
+  "Les Danois sont une civilisation d'Europe du Nord introduite dans Age of Empires II: Definitive Edition - The Viking Sagas. Ils s'inspirent du royaume médiéval du Danemark et privilégient l'infanterie et les armes de siège.",
+  "Le royaume de Danemark-Norvège apparaît sous le nom de Danois dans Age of Empires III: Definitive Edition - The Baltic Powers. Les Danois apparaissent également comme civilisation exclusive à une campagne dans Age of Empires IV."
+ ],
+ "bonus": [
+  "#uu",
+  "Jomsviking : fantassin résistant qui lance une torche contre les bâtiments et les navires ennemis.",
+  "#ut",
+  "Hamask : l'infanterie gagne +1 d'attaque par tranche de 10% de points de vie perdus.",
+  "Furie nordique : la ligne des Mangonneaux et les Galions à catapulte ont +1 de portée ; les armes de siège et les navires de guerre de siège infligent +40% de dégâts aux bâtiments.",
+  "#cb",
+  "Les Villageois et les Navires de pêche rapportent +5% de nourriture.",
+  "Les unités et les bâtiments pillent 25% du coût de la cible en détruisant un bâtiment ennemi.",
+  "Les technologies de la Caserne et de l'Atelier de siège coûtent -66% or.",
+  "Les Gardes varègues et les Drakkars se déplacent 10% plus vite.",
+  "#tb",
+  "Les unités de siège terrestres, sauf les Grenadiers, ont +2 de champ de vision."
+ ],
+ "historia": [
+  "Les vestiges archéologiques indiquent que les Danois habitent le territoire du Danemark actuel depuis au moins 3,000 av. J.-C. Ils y migrèrent après la période glaciaire et y vécurent pendant l'âge du bronze et l'âge du fer. Au moment où le raid de Lindisfarne, en 793 apr. J.-C., inaugura l'ère viking, les Danois s'étaient imposés comme une puissance importante dans les régions de la Baltique et de la mer du Nord. Les découvertes archéologiques médiévales montrent jusqu'où ils voyagèrent et leur grande mobilité. Le trésor de Terslev, par exemple, contenait des pièces de Perse et du monde arabe. Les Danois échangeaient couramment des fourrures animales et de l'ambre dans toute l'Europe et au-delà contre des produits de luxe comme des textiles, des bijoux et de l'argent. Mais ils n'étaient pas seulement des commerçants : ils pillaient aussi une grande partie des côtes européennes et fondaient parfois leurs propres colonies. Dans la première moitié du 9e siècle, les Vikings danois attaquèrent l'Irlande, l'Angleterre et les côtes de l'Europe continentale. Leur premier grand engagement militaire en dehors de ces raids eut lieu en 865 apr. J.-C., lorsque la Grande Armée païenne, menée par Halfdan Ragnarsson, Ivar le Désossé et Ubbe Ragnarsson, débarqua en Angleterre. Cette horde ravagea l'Angleterre du début du Moyen Âge et fonda finalement un territoire appelé Danelaw. Malgré les affrontements violents périodiques entre les Saxons et les Danois, comme le massacre de la Saint-Brice en 1002 apr. J.-C., ce territoire subsista sous différents dirigeants jusqu'à la conquête normande, à la fin du 11e siècle. Des dirigeants puissants assurèrent aux Danois une renommée durable. Knut le Grand (r. 1016-1035 apr. J.-C.) étendit l'hégémonie danoise sur les territoires correspondant au Danemark, à la Norvège, à la Suède et à l'Angleterre actuels. Son fils Harold Pied-de-Lièvre et son petit-fils Hardeknut occupèrent également le trône anglais jusqu'à la mort de ce dernier en 1042 apr. J.-C. Parmi les autres rois danois célèbres figurent Gorm l'Ancien (r. 936-958 apr. J.-C.), qui fit ériger les pierres runiques de Jelling ; son fils Harald à la Dent bleue (r. 958-986 apr. J.-C.), qui convertit le Danemark au christianisme ; et Svein à la Barbe fourchue (r. 986-1014 apr. J.-C.), père de Knut le Grand, qui devint brièvement roi d'Angleterre avant de mourir. Les Danois étaient des guerriers habiles, réputés pour leurs raids et leur installation dans les régions de la Baltique et de la mer du Nord. Leur infanterie était particulièrement célèbre : les soldats portaient des boucliers ronds et des lances et combattaient en formations disciplinées de murs de boucliers pour écraser leurs ennemis. Les Danois utilisaient aussi des épées, des haches, des arcs et des flèches au combat. Au 10e siècle apr. J.-C., le roi danois Harald à la Dent bleue fonda par ailleurs un ordre mercenaire légendaire : les Jomsvikings. La saga islandaise du 13e siècle Jómsvíkinga saga les décrit comme une confrérie exclusive et soudée de guerriers professionnels âgés de 18 à 50 ans. Ils partageaient équitablement leur butin, se juraient une fraternité de sang et vengeaient leurs camarades tombés au combat. Dans l'ensemble, les Danois étaient une puissance médiévale avec laquelle il fallait compter. Guerriers, pillards, colons et dirigeants, ils marquèrent profondément le monde viking et les régions voisines."
+ ],
+ "changelog": [
+  { "dlc": "The Viking Sagas", "itens": [
+   "À la sortie, le bonus de civilisation ne donnait pas de ressources lors de la destruction des murs et des portes, et les fondations rapportaient autant de ressources que les bâtiments achevés.",
+   "Avec la mise à jour 188329, les murs et les portes rapportent des ressources à leur destruction, comme les autres bâtiments. Les fondations rapportent 25% des ressources que leur propriétaire ne récupérerait pas en les supprimant, au lieu de 25% du coût total."
+  ] }
+ ],
+ "trivia": [
+  "L'image de l'interface représente un pendentif de Mjölnir, le marteau de Thor.",
+  "La merveille danoise est un sorbier, qui représente les bosquets sacrés germaniques.",
+  "Le site d'Age of Empires la décrit officiellement comme Yggdrasil, l'arbre-monde de la mythologie nordique, même si l'artiste a contredit cette identification.",
+  "Les Danois font partie des quatre seules civilisations dont la merveille ne s'inspire pas d'un monument réel. Les autres sont les Mongols, les Mapuches et les Tupi.",
+  "Le Château danois s'inspire d'éléments des fortifications du Danevirke, de Trelleborg et de Jomsborg.",
+  "Avec les Varègues, les Danois sont la première civilisation à avoir accès à toutes les technologies de la Forge depuis l'introduction des Berbères et des Portugais dans The African Kingdoms. Ce sont les premières civilisations ajoutées dans Definitive Edition à posséder cette caractéristique.",
+  "Si l'on considère que le double effet des technologies d'attaque de mêlée des Khitans compense l'absence de Haut fourneau, ils sont à égalité au deuxième rang parmi ces civilisations dans Definitive Edition.",
+  "Avec les Sarrasins, ils sont la seule civilisation à avoir accès aux Chevaliers sans pouvoir les améliorer en Cavaliers.",
+  "Les Danois sont la troisième civilisation sans Foi ni Hérésie, après les Tatars et les Jürchen.",
+  "Ils sont également la deuxième civilisation, après les Mongols, à ne disposer d'aucune technologie économique de l'Âge impérial.",
+  "Le thème musical des Danois comprend un motif du thème du menu de The Viking Sagas.",
+  "Le drapeau de point de ralliement unique des Danois est le Dannebrog, attesté depuis le 14e siècle et réputé avoir été introduit à la bataille de Lindanise en 1219."
+ ]
+}
