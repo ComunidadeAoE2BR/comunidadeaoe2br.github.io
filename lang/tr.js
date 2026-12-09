@@ -604,5 +604,6 @@ window.I18N = {
 "na comida": "yiyecekte",
 "na madeira": "odunda",
 "no ouro": "altında",
-"na pedra": "taşta"
+"na pedra": "taşta",
+"Nada ainda. Toque numa unidade embaixo pra começar.": "Henüz bir şey yok. Başlamak için aşağıdan bir birime dokun."
 };

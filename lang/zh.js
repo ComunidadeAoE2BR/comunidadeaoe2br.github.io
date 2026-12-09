@@ -611,5 +611,6 @@ window.I18N = {
 "na comida": "采食物",
 "na madeira": "采木材",
 "no ouro": "采黄金",
-"na pedra": "采石头"
+"na pedra": "采石头",
+"Nada ainda. Toque numa unidade embaixo pra começar.": "还没有。点下方的单位开始。"
 };

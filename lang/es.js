@@ -548,5 +548,6 @@ window.I18N = {
 "na comida": "en comida",
 "na madeira": "en madera",
 "no ouro": "en oro",
-"na pedra": "en piedra"
+"na pedra": "en piedra",
+"Nada ainda. Toque numa unidade embaixo pra começar.": "Nada todavía. Toca una unidad abajo para empezar."
 };

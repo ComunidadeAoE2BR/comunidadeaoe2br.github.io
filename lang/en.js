@@ -586,5 +586,6 @@ window.I18N = {
 "na comida": "on food",
 "na madeira": "on wood",
 "no ouro": "on gold",
-"na pedra": "on stone"
+"na pedra": "on stone",
+"Nada ainda. Toque numa unidade embaixo pra começar.": "Nothing yet. Tap a unit below to start."
 };

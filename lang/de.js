@@ -602,5 +602,6 @@ window.I18N = {
 "na comida": "auf Nahrung",
 "na madeira": "auf Holz",
 "no ouro": "auf Gold",
-"na pedra": "auf Stein"
+"na pedra": "auf Stein",
+"Nada ainda. Toque numa unidade embaixo pra começar.": "Noch nichts. Tippe unten auf eine Einheit, um zu starten."
 };

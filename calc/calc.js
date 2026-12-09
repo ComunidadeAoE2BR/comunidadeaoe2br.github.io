@@ -41,10 +41,7 @@
 
   const daCiv = () => C.civs[S.civ].filter(([, e]) => e <= S.era);
   const temNaCiv = (uid, p) => C.civs[S.civ].some(([u, e, b]) => u === uid && b === p && e <= S.era);
-  if (!S.lista.length) {
-    const ach = (n) => daCiv().find(([u]) => C.unidades[u].n === n);
-    [["Villager", 1], ["Archer", 2]].forEach(([n, q]) => { const x = ach(n); if (x) S.lista.push({ u: x[0], p: x[2], q }); });
-  }
+  S.lista = [];   // a produção começa vazia toda vez: a pessoa escolhe as unidades
 
   function taxa(chave, grupo) {
     const base = C.taxas[grupo][chave], b = (C.bonus[S.civ] || {})[chave];
@@ -165,7 +162,7 @@
     $("#calc-fonte").value = S.fonte;
     const atual = conta(), tx = atual.tx, soma = { f: 0, w: 0, g: 0, s: 0 };
     desenharMel(atual);
-    $("#calc-lista").innerHTML = S.lista.map((it, i) => {
+    $("#calc-lista").innerHTML = !S.lista.length ? `<p class="cu-vazio">${t("Nada ainda. Toque numa unidade embaixo pra começar.")}</p>` : S.lista.map((it, i) => {
       const u = C.unidades[it.u], ok = temNaCiv(it.u, it.p);
       const parte = RES.filter(([k]) => u[k]).map(([k, , ic]) => {
         const v = (u[k] / (tx[k] * u.tt)) * it.q;

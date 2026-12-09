@@ -629,3 +629,4 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
 .cu-ald b { font-size: 20px; font-weight: 800; color: var(--ac); }
 .iu-ald { width: 26px; height: 26px; border-radius: 6px; }
 .calc-unid .ct { margin-top: 10px; }
+.cu-vazio { grid-column: 1 / -1; margin: 0; padding: 16px; border: 1px dashed var(--linha); border-radius: 10px; text-align: center; color: var(--tx3); font-size: 13.5px; }
