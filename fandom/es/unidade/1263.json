@@ -1,0 +1,53 @@
+{
+ "tipo": "unidade",
+ "titulo": "Flaming Camel",
+ "url": "https://ageofempires.fandom.com/wiki/Flaming_Camel",
+ "visao": [
+  "El Camello llameante es la segunda unidad única de los Tártaros en Age of Empires II: Definitive Edition, añadida con la actualización 36202. Es un Petardo montado que puede entrenarse en el Taller de asedio en la Edad Imperial.",
+  "El Camello llameante tiene el aspecto de un camello bactriano que carga montones de paja que se prenden fuego cada vez que se mueve. Cuando ataca al enemigo o muere, el Camello llameante desaparece en una explosión mientras inflige daño cuerpo a cuerpo a cualquier enemigo cercano.",
+  "A diferencia de la mayoría de las demás unidades únicas, no tiene mejora de élite.",
+  "Los Camellos llameantes no se clasifican como unidades de caballería, sino solo como unidades montadas. Por ello, no se benefician ni de Forja ni de Arm. láminas de cab. pesada. Tampoco les afecta Armadura de seda. No hay ningún método para aumentar su armadura.",
+  "Es aconsejable usar Camellos llameantes contra grandes contingentes de unidades montadas, a pesar de que explotan al usarse. Su daño adicional les permite matar a la mayoría de los tipos de unidades montadas en dos o tres golpes, a la vez que infligen daño en área a todas las unidades enemigas cercanas.",
+  "Los Camellos llameantes son uno de los mejores contraataques contra grupos compactos de Elefantes de guerra, Elefantes de combate, Elefantes con balista, Arqueros en elefante y Elefantes de asedio, ya que cada golpe inflige al menos 200 de ataque total contra dichas unidades (aunque la armadura y la distancia de la explosión pueden reducir el daño infligido). Por eso, es muy viable que un jugador tártaro use Camellos llameantes contra civilizaciones que tengan acceso a una unidad de elefante. Cuando se usan contra unidades montadas, es aconsejable apoyarlos con Jinetes de camello pesados para que puedan acabar con las unidades que sobrevivan a la detonación.",
+  "Como los Petardos, los Camellos llameantes son una unidad de un solo uso. Sin embargo, los Camellos llameantes son inferiores a ellos en el papel antiedificios. Además cuestan oro y solo tienen un uso: hay que elegir su línea de acción con acierto y/o con el apoyo adecuado de otras unidades. Como es de esperar, los Piqueros y los Hostigadores de élite pueden ser rentables contra ellos.",
+  "Los Camellos llameantes no tienen armadura contra proyectiles y no se benefician de las tecnologías de armadura, por lo que los destruyen rápidamente las unidades a distancia. Investigar Ganadería puede compensar esto en gran medida y suponer una gran amenaza para grandes grupos de Arqueros a caballo cuando el oponente los deja sin vigilancia. Esto es lo que les da ventaja sobre los Petardos como matadores de unidades (al estilo del Buque dem. pesado, pero terrestre). De forma similar, aprovechar la velocidad de los Camellos llameantes compensa su relativa ineficacia contra edificios, minimizando el fuego de flechas recibido de estructuras defensivas como los Castillos y evitando así muertes inútiles.",
+  "Los Camellos llameantes rinden moderadamente bien contra edificios, ya que infligen +200 de daño adicional a la clase de armadura Todos los edificios. Al ser una unidad de asedio, deben usarse como unidad de apoyo para debilitar o rematar el asentamiento de un oponente, pero no son muy eficaces. En comparación con el Petardo, el Camello llameante inflige solo el 40% del daño a los edificios. En otras palabras, el Petardo inflige un 250% del daño a los edificios en comparación con el Camello llameante. Teniendo en cuenta que este último cuesta un 23.5% más de recursos (+50% de oro), ni siquiera resulta rentable contra edificios. A modo de referencia, una Fortaleza puede derribarse con 4 Petardos o con 10 Camellos llameantes. Las cifras empeoran contra Murallas y Puertas, ya que el Petardo tiene 900 de ataque adicional contra ellas."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Inicialmente, los Camellos llameantes no estaban disponibles para ninguna civilización, y eran una unidad exclusiva de las campañas y del Editor de escenarios. Con la actualización 36202, pasan a estar disponibles para los Tártaros tras investigar Tácticas de asedio timúridas, con la mayoría de sus estadísticas renovadas como requisito previo.",
+    "Con la actualización 36906, la bonificación de equipo india beneficia a los Camellos llameantes. El botón del Camello llameante ya no entra en conflicto con el botón \"Volver al trabajo\" del Castillo.",
+    "Inicialmente, los Camellos llameantes tenían una bonificación de ataque de +80 contra los elefantes y un radio de explosión de 1.5. Con la actualización 39284, la bonificación de ataque aumentó a +130 y el radio de explosión aumentó a 2.",
+    "Los Camellos llameantes infligen 100 de ataque adicional contra edificios."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 61321, los Camellos llameantes infligen 25 de ataque adicional contra unidades de asedio y 200 de ataque adicional contra edificios. Sin embargo, el aumento de la bonificación de ataque de Ingenieros de asedio no cambió, por lo que el aumento porcentual se redujo al 20%. Con la actualización 73855, se corrigió al 40%."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 107882, el Camello llameante ya no requiere Tácticas de asedio timúridas para entrenarse en los Castillos, sino que pasa a estar disponible al instante en el Taller de asedio al llegar a la Edad Imperial. El tiempo de entrenamiento del Camello llameante aumentó de 20 segundos a 30 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "Los Camellos llameantes son la tercera unidad del Editor de escenarios que pasa a ser una unidad normal. Los Escaramuzadores zenetes y las Torres de asedio los precedieron; los Legionarios y los Barcos dragón los sucedieron.",
+  "Como los Camellos llameantes se entrenaban en el Castillo antes de la actualización 107882, los Tártaros eran la única civilización que podía entrenar de forma natural dos unidades únicas distintas en el Castillo.",
+  "El Camello llameante fue la primera unidad única que requería una tecnología para desbloquearse (Tácticas de asedio timúridas). Les siguió la Milicia flamenca (Revolución flamenca). Con Victors and Vanquished, perdieron esta condición.",
+  "El Camello llameante es una de las unidades con menos tecnologías posibles, ya que solo le afectan Pureza de sangre, Devoción, Ganadería e Ingenieros de asedio.",
+  "Con la actualización 36202, el botón 'Crear Camello llameante' ocupaba la misma casilla de la interfaz que el botón 'Guarnecer' si había Aldeanos guarnecidos dentro del Castillo. Esto bloqueaba la capacidad de producir Camellos llameantes, incluso si se reasignaba la tecla rápida predeterminada de la unidad. Este error se corrigió con la actualización 36906.",
+  "Los Camellos llameantes sicilianos se ven afectados por la bonificación oculta de resistencia al daño, ya que la bonificación afecta a los Petardos. Por lo tanto, contrariamente a la descripción de la bonificación, afecta a una unidad de asedio en las partidas no estándar.",
+  "Con el lanzamiento de Dynasties of India, los Camellos llameantes se vuelven inmunes a los ataques que ignoran la armadura, aunque no tengan armadura para empezar.",
+  "El Camello llameante es una de las tres unidades militares terrestres que no emiten el sonido militar habitual al crearse; las otras son la línea del Jinete de camello y el Lanzapiedras.",
+  "Cuando se usa un Camello llameante para hacer volar una estructura o una unidad, no cuenta como unidad perdida en las estadísticas del jugador.",
+  "Desde la actualización 107882, el código de trucos \"cameleon\" convierte todas las unidades de camello del jugador en Camellos llameantes.",
+  "Incluso tras muchos cambios, los Camellos llameantes siguen siendo una de las unidades únicas menos usadas, ya que su papel principal es contrarrestar la caballería y los elefantes, algo que los Alabarderos pueden hacer de forma más cómoda. Además, al ser una unidad suicida, resultan demasiado caros y frágiles para un uso general."
+ ]
+}

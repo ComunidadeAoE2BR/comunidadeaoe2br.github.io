@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Genitour (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Genitour_(Age_of_Empires_II)",
+ "visao": [
+  "Der Ginete ist die zweite Eliteeinheit der Berber in Age of Empires II HD: The African Kingdoms. Er kann am Schießstand ausgebildet werden, sobald die Ritterzeit erreicht ist. Im Grunde ist er ein berittener Plänkler. Da Ginete kein Gold kosten, gelten sie als Trash-Einheiten.",
+  "Ginete können in der Imperialzeit zu Elite-Ginete aufgewertet werden.",
+  "Der Ginete ist der Teambonus der Berber und damit eine geteilte Eliteeinheit, das heißt, er steht jedem Spieler zur Verfügung, der mit einem Berber-Spieler verbündet ist.",
+  "Ginete sind ausgezeichnete Konter gegen jeden Gegner, der Bogenschützen einsetzt. Dank ihrer vergleichsweise hohen Trefferpunkte und ihres Angriffsbonus gegen alle Bogenschützeneinheiten gehen Ginete gegen fast jede Bogenschützeneinheit des Spiels (außer dem Genueser Armbrustschützen) als Sieger hervor. Sie können auch für Hit-and-run gegen Infanterie genutzt werden, doch dafür ist der gewöhnliche Berittene Bogenschütze wegen seines höheren Basisangriffs deutlich besser geeignet. Begegnungen mit Kavallerie und Belagerungswaffen sollten vermieden werden, da die Ginete gegen diese Einheiten keine ihrer Vorteile ausspielen können.",
+  "Da Plänkler gegen Einheiten, die keine Bogenschützen sind, sehr geringen Wert haben, dafür aber Reichweite und gute Geschwindigkeit besitzen, eignen sich Ginete hervorragend zur Abschreckung von Mönchen. Selbst wenn sie bekehrt werden, nützen sie dem Gegner nicht viel, besonders im 1-gegen-1 gegen die Kavallerieeinheiten der Berber."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Nicht-Elite-Ginete haben anfangs 4 Angriff und 3 Reichweite. Mit Patch 4.8 haben sie 3 Angriff und 4 Reichweite.",
+    "Nicht-Elite-Ginete haben 3 Durchschlagsrüstung.",
+    "Ginete kosten 50 Nahrung, 35 Holz.",
+    "Azteken: Anfangs gilt der Zivilisationsbonus, der allen Militäreinheiten eine höhere Ausbildungsgeschwindigkeit verleiht, nicht für Ginete. Mit Patch 4.8 wurde dies jedoch behoben.",
+    "Koreaner: Ginete werden zu den normalen Kosten ausgebildet."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Ginete haben +2 Angriffsbonus gegen Speerkämpfer. Ginete haben keinen Angriffsbonus gegen Mamelucken.",
+    "Mit Update 35584 haben Nicht-Elite-Ginete 4 Durchschlagsrüstung.",
+    "Bulgaren: Anfangs gab der Teambonus der Schmiede eine um 50 % höhere Arbeitsgeschwindigkeit. Mit Update 42848 wurde dies auf eine um 80 % höhere Arbeitsgeschwindigkeit geändert, und alle Technologien der Schmiede kosten -50 % Nahrung.",
+    "Kumanen: Anfangs bewegen sich Ginete 10 % schneller. Mit Update 34055 wurde der Bonus auf 10 %/15 % in der Ritterzeit/Imperialzeit gestaffelt, und die Kumanen verloren den Zugang zu Pferdehaltung.",
+    "Koreaner: Ginete kosten -15 % Holz. Mit Update 39284 kosten sie -20 % Holz.",
+    "Außerdem sind mit Update 42848 die Rüstungstechnologien für Bogenschützen kostenlos.",
+    "Portugiesen: Mit Update 42848 werden Technologien, die Ginete verbessern, 30 % schneller erforscht.",
+    "Tataren: Ursprünglich gewährt Seidenrüstung nur +1 Durchschlagsrüstung. Mit Update 42848 gewährt sie zusätzlich +1 Nahkampfrüstung."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: Mit Update 44725 wird Hul’che-Speerschleuderer eingeführt, um Obsidianpfeile zu ersetzen; Hul’che-Speerschleuderer verbessert Ginete, indem sie ein zweites Geschoss werfen.",
+    "Sarazenen: Mit Update 44725 erhalten Ginete keinen Angriffsbonus mehr gegen Standardgebäude."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 kosten Ginete 40 Nahrung, 35 Holz.",
+    "Gurjara: Mit Update 66692 verursachen Ginete +40 % Bonusschaden. Mit Update 73855 wird der Prozentsatz in der Ritterzeit auf +30 % gesenkt. Mit Update 78174 wurden Rundungsfehler behoben.",
+    "Portugiesen: Mit Update 73855 werden Technologien, die Ginete verbessern, als Teambonus 25 % schneller erforscht.",
+    "Mit Update 81058:",
+    "(Elite-)Ginete erhalten eine neue Rüstungsklasse Plänkler.",
+    "Byzantiner: Ginete profitieren vom Rabattbonus für Plänkler.",
+    "Inka: Ginete kosten in der Ritterzeit/Imperialzeit -25 %/30 % Nahrung. Der Teambonus, der Ginete +2 Sichtweite gab, wird ersetzt.",
+    "Litauer: Ginete profitieren von Turmschilde.",
+    "Ungarn: Ginete profitieren von Reflexbogen."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Chinesen: Mit Update 87863 sind Technologien, die Ginete verbessern, in der Feudalzeit/Ritterzeit/Imperialzeit 5 %/10 %/15 % günstiger.",
+    "Koreaner: Mit Update 87863 kosten Ginete -50 % Holz."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 95810 haben Ginete +3 Angriffsbonus gegen Speerkämpfer.",
+    "Inka: Mit Update 99311 kosten Ginete in der Ritterzeit/Imperialzeit -20 %/-25 % Nahrung.",
+    "Perser: Mit Update 95810 erhalten Ginete 5 Gold für jede getötete Militäreinheit. Mit Update 99311 wird dieser Bonus entfernt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit Update 162286:",
+    "Jurchen: Berittene Einheiten greifen 25 % schneller an."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 wurde der Bonusschaden der (Elite-)Ginete gegen die Rüstungsklasse Mamelucken von 0 auf +2 erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Begriff „Ginete“ leitet sich von „Jinete“ ab, was auf Spanisch „Reiter“ bedeutet und seinerseits von „Zenata“ stammt, einem Berberstamm, der solche Taktiken als Erster anwandte. Jinetes wurden historisch als eine Art berittene, schnell bewegliche Plänkler eingesetzt, was im Spiel recht genau dargestellt ist, auch wenn die Verwendung des Begriffs für eine Zivilisation wie die Berber ziemlich seltsam ist. Eine genauere Version des Namens im Spiel wäre die ursprüngliche Wurzel Zenata, die in Age of Empires III: Definitive Edition - The African Royals als Zenata-Reiter verwendet wird, oder der Name der Einheit auf Spanisch: Escaramuzador Zenete.",
+  "Zenata-Kavallerie wurde häufig im Auftrag verschiedener Herrscher eingesetzt, gegen Bezahlung in unterschiedlichen Formen: „Diese Zanata erwiesen sich als die wirkungsvollsten Soldaten in den Armeen der Nasriden [...] Im Jahr 1301 erklärte sich Muhammad II. bereit, ein Korps von Zanata im Austausch gegen Galeeren zu Jakob II. von Aragón zu schicken [...] Zeitweise mögen es bis zu 10.000 gewesen sein, doch die 600, die Muhammad V. dem Peter dem Grausamen von Kastilien zu Hilfe schickte, waren wohl eine typischere Truppenstärke“ (Hugh Kennedy, Muslim Spain and Portugal: A Political History of al-Andalus). Dies ist wahrscheinlich die Inspiration dafür, dass die Einheit verbündeten Spielern zur Verfügung steht.",
+  "Ginete sind eine von nur drei Trash-Eliteeinheiten. Die anderen sind Imperiale Plänkler und Ungarische Husaren (wenn Heeresreform erforscht ist).",
+  "Die Türken sind wohl am dankbarsten für den Zugang zum Ginete. Ihre Plänkler sind die schlechtesten im Spiel, und Sipahi macht ihre Ginete zusammen mit denen der Gurjara und Tataren zu den besten.",
+  "Der Ginete ist die einzige geteilte Einheit, die in der Ritterzeit ausgebildet werden kann, und damit die früheste geteilte Einheit, die zur Ausbildung verfügbar ist.",
+  "Die Änderungen in der Definitive Edition und in Dynasties of India wurden vorgenommen, weil die Einheit zu selten genutzt wurde: In der HD Edition war sie ohne zusätzlichen Angriff anfällig gegen die Speerkämpfer-Linie, hatte in der Ritterzeit eine Rüstung weniger als Elite-Plänkler und kostete vor allem zu viel Nahrung, die in der Frühphase des Spiels entscheidend ist. Deshalb zogen die meisten Zivilisationen, abgesehen von den Türken, die keinen Zugang dazu haben, Elite-Plänkler vor.",
+  "Da der Ginete ein Teambonus ist, geht er im Modus „Vollständiger Technologiebaum“ verloren.",
+  "Ginete sind die einzigen berittenen Bogenschützen, auf die das Parthische Manöver keine Wirkung hat."
+ ]
+}

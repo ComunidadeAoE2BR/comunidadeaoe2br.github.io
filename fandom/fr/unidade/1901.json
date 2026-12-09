@@ -1,0 +1,44 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Lancer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Lancer_(Age_of_Empires_II)",
+ "visao": [
+  "Le Lancier de feu est une unité d'infanterie d'Age of Empires II: Definitive Edition, ajoutée avec la mise à jour 141935. Il peut être entraîné aux Casernes une fois l'Âge des châteaux atteint. C'est une unité régionale, disponible pour les Chinois, les Jürchen, les Khitan, les Coréens et les Vietnamiens. Il peut être amélioré en Lancier de feu d'élite à l'Âge impérial.",
+  "Les Lanciers de feu remplissent un rôle anti-cavalerie similaire à celui des Piquiers, mais avec une attaque à distance chargée au début du combat. Cependant, ils ne subissent pas de dégâts bonus des archers et gagnent de l'armure perforante supplémentaire grâce à Jaques, ce qui les rend plus résistants que les Piquiers, mais les archers et surtout les Canonniers à main les contrent encore dans la plupart des cas. Ils sont aussi classés comme infanterie de choc, donc les Fantassins à épée longue et diverses unités d'infanterie uniques les contrent également. De même, ils subissent des dégâts bonus des attaques anti-poudre, ce qui les rend particulièrement faibles face aux Condottières et aux Konas, même s'ils battent quand même les Hussards ailés à ressources égales.",
+  "En plus de leur rôle anti-cavalerie, leur attaque de mêlée et leurs points de vie corrects, ainsi que leur attaque à distance chargée, favorisent leur potentiel de raid. Cependant, comme ils coûtent de l'or, ils sont loin d'être aussi sacrifiables que les Piquiers. De plus, ils mettent 10 secondes de plus à s'entraîner, ce qui les rend moins pratiques à produire en masse dans une situation défensive. En revanche, comme beaucoup des civilisations du Lancier de feu misent sur les archers (Chinois, Coréens et Vietnamiens) ou sur le siège (Jürchen), leur économie devrait déjà être axée sur le bois et l'or, ce qui leur permet de produire des Lanciers de feu en réponse à la cavalerie ennemie et aux Tirailleurs sans avoir à réorganiser leur économie vers la production de nourriture. Notamment, ils battent aussi la lignée du Lancier à ressources égales, ce qui en fait un bon contre polyvalent aux unités de masse.",
+  "Comme leur attaque à distance est assez longue à recharger, elle sert généralement à porter un coup puissant à une force ennemie avant d'entrer en mêlée, ce qui donne un léger avantage, en particulier contre les ennemis à forte armure, comme la cavalerie lourde. Combinée à leurs dégâts anti-cavalerie et à leurs statistiques générales solides, cette attaque peut les rendre plus efficaces que les Piquiers contre la lignée du Chevalier, notamment en matière d'efficacité de population, même si les Piquiers restent plus rentables quand l'or est rare."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "L'amélioration d'élite coûte 650 de nourriture, 400 d'or.",
+    "Les Lanciers de feu s'entraînent en 32 secondes.",
+    "À l'origine, le Lancier de feu avait 8 d'attaque et coûtait 40 de bois, 50 d'or. Avec la mise à jour 147949, il a 9 d'attaque et coûte 40 de bois, 45 d'or.",
+    "Vietnamiens : les Lanciers de feu (ainsi que les Kipchaks et les unités du Camp de tir à l'arc) ont +20 % de points de vie."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123 :",
+    "Les Lanciers de feu coûtent 45 de bois, 45 d'or.",
+    "Le coût de l'amélioration Lancier de feu d'élite passe à 750 de nourriture, 400 d'or.",
+    "Les Lanciers de feu s'entraînent en 35 secondes."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Vietnamiens : avec la mise à jour 185872, le bonus de +20 % de points de vie ne s'applique plus aux Lanciers de feu."
+   ]
+  }
+ ],
+ "trivia": [
+  "C'est la seule lignée d'unités des Casernes qui ne coûte pas de nourriture.",
+  "Avec la Troupe du Foyer, c'est la seule lignée d'unités d'infanterie dans ce cas.",
+  "Aucune des civilisations ayant accès à la lignée du Lancier de feu n'a accès à Rédemption.",
+  "La capacité de tirer un coup chargé avant d'attaquer est semblable à celle du Guerrier oromo éthiopien et du Mousquetaire royal d'Age of Empires III: Definitive Edition, qui lancent tous deux une attaque à distance chargée initiale avant d'engager la mêlée."
+ ]
+}

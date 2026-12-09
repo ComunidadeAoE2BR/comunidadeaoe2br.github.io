@@ -1,0 +1,67 @@
+{
+ "tipo": "unidade",
+ "titulo": "Conquistador (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Conquistador_(Age_of_Empires_II)",
+ "visao": [
+  "O Conquistador (literalmente \"Conquistador\", aquele que conquista) é a unidade única do Castelo dos Espanhóis em Age of Empires II: The Conquerors. É uma unidade montada de pólvora com armadura alta.",
+  "Os Conquistadores podem ser melhorados para Conquistadores de Elite na Idade Imperial.",
+  "Os Conquistadores são cavalaria de ataque à distância com grande força de ataque e são, essencialmente, Canhoneiros de Mão montados. Os Conquistadores têm vantagem em mobilidade e resistência sobre os Canhoneiros de Mão, mas perdem o ataque anti-infantaria. Assim como os Canhoneiros de Mão, o Conquistador é uma unidade pronta para uso, por ter poucas tecnologias que o afetam. Um ataque rápido inicial com Conquistadores é difícil de deter se o inimigo não estiver preparado. Embora sejam a unidade de pólvora de menor alcance e, ao contrário dos Arqueiros Montados, não se beneficiem de aumentos de alcance, sua maior mobilidade os torna muito mais temíveis e de golpe muito pesado. Embora o ideal seja pesquisar todas as tecnologias, só Pecuária já basta para torná-los uma ótima força para fazer incursões e contra unidades sem ataque à distância.",
+  "Os Conquistadores brilham quando usam táticas de bater e recuar; seu alcance curto e sua relativa mobilidade muitas vezes os forçam a essa posição quando são perseguidos por infantaria ou cavalaria. Em grupo, eles podem soltar uma saraivada devastadora que causa grandes danos às formações inimigas. Embora os Escaramuçadores de Elite sejam eficazes contra eles, não são nem de longe tão eficazes quanto contra os Arqueiros Montados, porque o ataque do Conquistador supera a armadura perfurante do Escaramuçador. Além disso, as armas de cerco podem ser tratadas com facilidade se o jogador dos Conquistadores souber controlar bem suas unidades. Os Monges são um dos maiores inimigos dos Conquistadores; pode-se pensar que, por serem de ataque à distância, os Conquistadores dão conta dos Monges, mas os Monges conseguem converter o bastante antes de morrer para tornar essa uma troca ruim, ainda mais porque os Conquistadores são caros. Por isso, devem ser combinados com Cavalaria Ligeira, que sabe lidar com essas unidades. Os Conquistadores, por sua vez, oferecem grande poder de dano para enfrentar outros tipos de unidades. No entanto, Cameleiros e Mamelucos são uma grande ameaça para ambas as unidades. Outras unidades que derrotam os Conquistadores por boa margem incluem Cavaleiros Boleadores, Condotieros, Konas, Cavaleiros com Shrivamsha e Hussardos Alados.",
+  "Além das unidades mencionadas, os Alabardeiros também podem causar grande dano aos Conquistadores, desde que consigam alcançá-los. Embora só o Escaramuçador tenha sido mencionado, todos os arqueiros com as tecnologias disponíveis pesquisadas conseguem lidar com os Conquistadores de forma econômica. Com as tecnologias da Idade Imperial pesquisadas, os arqueiros podem vencer até em eficiência de população, com bom controle das unidades."
+ ],
+ "historia": [
+  "Os aventureiros espanhóis que partiram para conquistar o Novo Mundo ficaram conhecidos como Conquistadores. Esses homens eram uma mistura de filhos deserdados da nobreza e soldados de fortuna em busca de aventura e saque. A maioria eram soldados sem emprego. Chegaram ao Novo Mundo com uma grande vantagem técnica em armamento sobre os nativos, que não resistiam a espadas de aço, armas de fogo e lanceiros montados. O cavalo era particularmente aterrador para os primeiros nativos que o viram. Pensava-se que os homens montados eram uma espécie de criatura nova, metade homem, metade fera de quatro patas. Graças à propagação das doenças europeias que os precedeu e ao uso vantajoso, em certas ocasiões, de aliados nativos, exércitos ridiculamente pequenos de Conquistadores conquistaram com relativa facilidade as duas grandes civilizações americanas, os Astecas e os Incas. Entre as fileiras dos aventureiros europeus que invadiram o Novo Mundo havia soldados de habilidade e determinação superiores, que se tornaram os Conquistadores de Elite. Eram os homens que lideravam as cargas contra probabilidades aparentemente insuperáveis e triunfavam graças às armas superiores e à resolução implacável."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Conquistadores (de Elite) são treinados em 24 segundos.",
+    "Os Conquistadores (de Elite) não recebem dano de ataques anti-Arqueiro Montado.",
+    "Os Conquistadores (de Elite) têm velocidade de projétil 5,5.",
+    "Os Conquistadores que não são de Elite têm 2 de armadura perfurante.",
+    "Os Conquistadores de Elite têm 18 de ataque.",
+    "A melhoria para Elite custa 1.200 de comida e 900 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Os Conquistadores (de Elite) recebem dano de ataques anti-Arqueiro Montado."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 51737, os Conquistadores (de Elite) têm velocidade de projétil 7,5."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, os Conquistadores que não são de Elite têm 1 de armadura perfurante."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015, o custo do Conquistador passou de 60 de comida e 70 de ouro para 70 de comida e 60 de ouro."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Com a atualização 162286, os Conquistadores de Elite têm 19 de ataque e a melhoria para Elite custa 900 de comida e 600 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872:",
+    "O custo do Conquistador (de Elite) aumentou de 70 de comida e 60 de ouro para 75 de comida e 60 de ouro.",
+    "O tempo de treinamento do Conquistador aumentou de 24 para 26 segundos (o de Elite não mudou)."
+   ]
+  }
+ ],
+ "trivia": []
+}

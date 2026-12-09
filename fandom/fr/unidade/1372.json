@@ -1,0 +1,65 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Steppe Lancer",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Steppe_Lancer",
+ "visao": [
+  "Le Lancier des steppes d'élite est une unité de cavalerie d'Age of Empires II: Definitive Edition, qui peut être obtenue en améliorant le Lancier des steppes à l'Écurie une fois l'Âge impérial atteint. C'est une unité de cavalerie légère qui porte une lance et peut attaquer à distance, bien que la portée soit très courte. Elle n'est disponible que pour les Coumans, les Jürchen, les Khitan, les Mongols et les Tatars.",
+  "L'amélioration en Lanciers des steppes d'élite donne aux unités +20 points de vie, +2 d'attaque, +1 d'armure perforante et -4 secondes de temps d'entraînement. Cela rend l'amélioration généralement rentable si l'on utilise beaucoup de Lanciers des steppes, même si elle a un coût élevé, et que le Lancier des steppes est bien meilleur à l'Âge des châteaux qu'à l'Âge impérial.",
+  "Les Lanciers des steppes d'élite sont plus efficaces en grands groupes, car leur portée permet à de plus grandes masses d'attaquer depuis l'arrière de la ligne de front, comme le Kamayuk inca. Leur vitesse et leur portée leur permettent de frapper et de se replier comme les Archers de cavalerie. Les masses de Lanciers des steppes d'élite fonctionnent particulièrement bien dans les goulets d'étranglement et peuvent bien s'associer à d'autres unités plus durables, comme les Cavaliers, car ils peuvent attaquer par-dessus leur dos tout en restant en sécurité.",
+  "Bien que ce soit une unité de cavalerie légère, leur attaque et leur coût se situent à mi-chemin entre les lignées des Chevaliers et de la Cavalerie d'éclairage. Individuellement, un Lancier des steppes d'élite perdra contre des unités lourdement blindées comme le Cavalier ou le Paladin, mais fonctionne bien contre des unités moins blindées, ou quand on l'emploie en tandem avec des unités moins chères qui servent de tampon. Ils peuvent fonctionner particulièrement bien avec les diverses unités bon marché (Hallebardier, Tirailleur d'élite et Hussard), car leur portée intrinsèque permettra aux unités bon marché de former automatiquement un tampon entre les Lanciers des steppes et tout adversaire dangereux. La microgestion est importante quand le joueur décide de miser sur les Lanciers des steppes d'élite.",
+  "Les Lanciers des steppes d'élite sont aussi efficaces pour des raids rapides et des attaques de frappe et repli. Leur portée permet à plusieurs Lanciers d'attaquer plus facilement un seul villageois ou une seule unité de siège, éliminant rapidement la cible alors que d'autres unités de cavalerie essaieraient encore de s'approcher assez pour attaquer. Les Lanciers des steppes d'élite sont aussi utiles dans les stratégies défensives, car ils ont un temps de création court. Les Lanciers des steppes d'élite doivent donc être utilisés comme unités de harcèlement, tant en attaque qu'en défense, en raison de leur penchant pour les attaques de frappe et repli.",
+  "Les meilleures façons de contrer une armée de Lanciers des steppes d'élite sont les unités de chameaux (surtout les Mamelouks et les Chameliers impériaux), les Arbalétriers génois et les Kamayuks. En tant qu'unités de cavalerie, des masses de Hallebardiers et l'infanterie viking (avec Chefs de tribu) constituent une forte menace pour les Lanciers des steppes d'élite."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Les Lanciers des steppes d'élite ont 1 d'armure perforante.",
+    "Au départ, les Lanciers des steppes d'élite coûtent 70 nourriture, 30 or, ont 12 d'attaque, une cadence de tir de 1,9 et se déplacent à une vitesse de 1,5. Avec la mise à jour 34055, ils coûtent 70 nourriture, 45 or, ont 10 d'attaque, une cadence de tir de 2,3 et se déplacent à une vitesse de 1,45.",
+    "Au départ, les Lanciers des steppes d'élite avaient une petite taille de collision, ce qui permettait d'en empiler plusieurs étroitement. Avec la mise à jour 34055, leur taille de collision est doublée.",
+    "Avec la mise à jour 36202, les Lanciers des steppes d'élite ont 11 d'attaque.",
+    "Coumans : avec la mise à jour 36202, les Lanciers des steppes d'élite profitent d'Élevage des steppes.",
+    "Mongols : au départ, ils ne peuvent pas entraîner de Lanciers des steppes d'élite. Avec la mise à jour 35584, ils sont ajoutés à leur arbre technologique.",
+    "Tatars : avec la mise à jour 36202, les Lanciers des steppes d'élite profitent d'Armure de soie."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 47820, les Lanciers des steppes d'élite coûtent 70 nourriture, 40 or."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Les Lanciers des steppes d'élite ont une cadence de tir de 2."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Les Lanciers des steppes sont affectés par le bonus d'équipe des Hindoustanis.",
+    "Avec la mise à jour 81058, les Lanciers des steppes d'élite ont 2 d'armure perforante."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les Lanciers des steppes d'élite ne profitent plus du bonus d'équipe hindoustani qui accordait +2 d'attaque contre les bâtiments."
+   ]
+  }
+ ],
+ "trivia": [
+  "Avant la mise à jour 34055, les Lanciers des steppes avaient une attaque plus élevée, une petite taille de collision, et se déplaçaient à la même vitesse que la Cavalerie légère, ce qui permettait aux joueurs coumans et tatars d'empiler des masses de Lanciers des steppes dans de très petits espaces (ce qui, par conséquent, permettait aux Lanciers des steppes empilés d'infliger de gros dégâts à un adversaire tout en en recevant peu), et la communauté considérait le Lancier des steppes comme excessivement puissant. Ce problème a poussé de nombreux joueurs à abandonner des parties classées lorsqu'ils rencontraient un joueur couman (car, dans la version de sortie, ils étaient 10 % plus rapides et avaient Élevage, ce qui rendait inefficaces les contres habituels de la cavalerie), et a conduit des hôtes à expulser les joueurs qui choisissaient les Coumans ou même les Tatars dans des parties non classées.",
+  "Empiler des Lanciers des steppes dans un petit espace reste possible, mais cela exige désormais une microgestion intense et des commandes spécifiques comme patrouiller dans une zone compacte en formation serrée.",
+  "Après le premier affaiblissement, les lignées de Lanciers des steppes sont les unités les moins utilisées dans les parties compétitives. Elles sont non seulement chères, mais ont aussi une faible attaque, une cadence de tir lente et sont sensibles aux attaques perforantes, ce qui en fait un choix peu judicieux dans la plupart des cas, d'où le petit ajustement de leur prix et de leur cadence de tir pour compenser leurs faiblesses. Le Lancier des steppes d'élite a gagné 1 d'armure perforante supplémentaire dans la mise à jour 81058, ce qui le rend plus résistant aux attaques à distance.",
+  "La lignée des Lanciers des steppes était à l'origine exclusive aux nouvelles civilisations d'Asie centrale introduites dans la Definitive Edition (Coumans et Tatars). Cependant, avec la mise à jour 35584, les Mongols ont reçu les Lanciers des steppes et les PV supplémentaires de la Cavalerie légère les ont affectés.",
+  "Les cinq civilisations qui ont accès au Lancier des steppes (Coumans, Jürchen, Khitan, Mongols et Tatars) n'ont pas Rédemption dans leur arbre technologique.",
+  "Le seul cas d'une civilisation à Lancier des steppes avec Rédemption remonte à avant la mise à jour 36202, quand les Coumans y avaient encore accès.",
+  "Bien que les Huns soient une civilisation originaire des steppes d'Asie centrale et utilisent abondamment les lances, ils n'ont pas accès au Lancier des steppes. De même, bien que les Bulgares, les Magyars et les Turcs aient historiquement été nomades et originaires de la steppe, ils n'obtiennent pas non plus le Lancier des steppes.",
+  "Visuellement, la lance du Lancier des steppes d'élite est plus courte que celle du Lancier des steppes.",
+  "Alors que beaucoup des civilisations ayant accès aux Lanciers des steppes étaient historiquement nomades, les Jürchen font exception, car c'étaient historiquement des agriculteurs sédentaires qui vivaient dans des villages et des villes dans les forêts de Mandchourie. Leur accès aux Lanciers des steppes sert peut-être à refléter l'idée fausse des Chinois selon laquelle les Jürchen étaient nomades à l'époque médiévale, en raison d'une culture équestre et d'une structure clanique semblables à celles des Mongols.",
+  "Alors que la plupart des civilisations dotées de Lanciers des steppes ont des défenses moyennes à médiocres et n'ont pas accès à des unités à poudre essentielles, mais ont de bons archers montés, les Jürchen ont accès à une variété d'unités à poudre et à de puissantes défenses, mais à des Archers de cavalerie en dessous de la moyenne."
+ ]
+}

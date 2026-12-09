@@ -1,0 +1,170 @@
+{
+ "tipo": "unidade",
+ "titulo": "Villager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Villager_(Age_of_Empires_II)",
+ "visao": [
+  "O Aldeão é uma unidade econômica de Age of Empires II que pode ser treinada no Centro da Cidade. Os Aldeões são a espinha dorsal da economia de todas as civilizações, executando tarefas essenciais como coleta de recursos e construção de edifícios.",
+  "É a única unidade econômica que pode ser masculina ou feminina; um Aldeão recém-criado recebe o gênero aleatoriamente no Centro da Cidade. Todas as civilizações, exceto os Chineses e os Maias (que começam com seis e quatro Aldeões, respectivamente), começam uma partida padrão com três Aldeões.",
+  "Como os Aldeões são a espinha dorsal da economia, costuma-se recomendar criar Aldeões até que a quantidade chegue a 50% do limite de população (100 pelas regras padrão), embora seja comum chegar a 65% (130 pelas regras padrão) em estratégias de boom.",
+  "Como espinha dorsal da economia, é importante salvar os Aldeões. Quando são atacados por unidades corpo a corpo, os jogadores podem construir rapidamente fundações ao redor dos Aldeões para evitar que sejam atingidos. Recomenda-se recuar ou se abrigar em uma construção próxima quando os Aldeões estão sendo atacados por unidades de ataque à distância. Os Centros da Cidade também têm a função Sino da Cidade, que faz todos os Aldeões em um raio de 23 casas se abrigarem no abrigo mais próximo. Apertar o Sino da Cidade novamente faz os Aldeões saírem daquele edifício e voltarem ao trabalho. O comando Todos de Volta ao Trabalho manda os Aldeões abrigados naquele edifício e nos edifícios próximos de volta ao trabalho.",
+  "Os Aldeões têm dois comandos exclusivos, Entregar e Buscar Abrigo. Entregar manda o Aldeão deixar os recursos que carrega no local de entrega válido mais próximo e voltar ao trabalho imediatamente. Isso agiliza o início de jogo, principalmente se a ordem de construção exige entregar recursos à força. Buscar Abrigo funciona como o Sino da Cidade, mas apenas para os Aldeões selecionados.",
+  "Embora tenham desempenho ineficaz em combate e abandonem suas tarefas quando atacados, alguns podem ser úteis posicionados na retaguarda de um exército, permitindo consertar armas de cerco mecânicas e navios danificados ou construir edifícios militares para reforçar um exército. Os Aldeões espanhóis com Supremacia recebem um forte aumento nos atributos de combate, tornando-os viáveis para o combate no início da Idade Imperial.",
+  "Os Aldeões têm poder de fogo de guarnição de 2,5, o que significa que cada Aldeão adiciona 2,5 pontos de ataque ao edifício em que se abriga. Cada vez que se atinge um múltiplo do poder de fogo do edifício, é adicionada mais uma flecha. Por exemplo, a Torre de Vigia também tem poder de fogo de 2,5 (5 de ataque perfurante a cada 2 segundos), o que significa que cada Aldeão abrigado nela adiciona uma flecha. Uma Torre de Menagem tem poder de fogo de 4 (8 de ataque perfurante a cada 2 segundos), o que significa que adicionar um, dois, três, quatro e cinco Aldeões pode adicionar 0,625, 1,25, 1,875, 2,5 e 3,125 flechas, que são então arredondadas para baixo para obter o número real de flechas adicionadas, que é 0, 1, 1, 2 e 3.",
+  "Desde a atualização 141935, pesquisar tecnologias que aumentam o ataque de todos os edifícios também aumenta o poder de fogo de guarnição dos Aldeões na mesma quantidade, garantindo que abrigar Aldeões não dê retornos desproporcionais. Isso é especialmente útil ao abrigar Aldeões em Centros da Cidade e Igrejas Fortificadas, que não só são o principal lugar para abrigar Aldeões, como também têm o mesmo poder de fogo que o poder de fogo de guarnição do Aldeão, garantindo uma flecha extra para cada Aldeão."
+ ],
+ "historia": [
+  "A grande maioria das pessoas na Idade Média era de camponeses, servos e aldeões humildes que colhiam os alimentos e faziam a maior parte do trabalho. Sustentavam uma classe relativamente pequena de líderes religiosos e nobres que controlavam a riqueza e o poder da comunidade. A vida do camponês e do servo era dura, mas melhorou quando o feudalismo deu lugar a sistemas sociais que permitiam aos trabalhadores ficar com mais do que produziam. Muitos camponeses passaram para a classe média das cidades em crescimento. Os que permaneceram nas fazendas viram sua produção e riqueza aumentarem graças à especialização e a muitas melhorias tecnológicas na agricultura."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Aldeões têm +3 de ataque contra Defesa de Pedra.",
+    "Mongóis: os Caçadores trabalham 50% mais rápido.",
+    "Turcos: os Mineradores de Ouro trabalham 15% mais rápido.",
+    "Godos: os Aldeões têm +6 de ataque contra Armas de Cerco. Os Aldeões têm +5 contra Javalis Selvagens, Elefantes e Rinocerontes.",
+    "Os Aldeões adicionam 2,5 pontos de dano aos edifícios quando abrigados. Esse valor não pode ser aumentado."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Aldeões têm +6 de ataque contra defesa de pedra.",
+    "Heresia é introduzida.",
+    "Astecas: os Aldeões carregam +5 de recursos.",
+    "Godos: os Aldeões perdem o bônus de ataque contra Armas de Cerco.",
+    "Coreanos: inicialmente, os Aldeões têm +2 de Linha de Visão. Com o patch 1.0b, os Aldeões têm +3 de Linha de Visão.",
+    "Maias: os recursos naturais duram 20% mais."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Aldeões podem se abrigar em aríetes.",
+    "Francos: os Coletores trabalham 25% mais rápido.",
+    "Incas: os Aldeões são afetados pelas tecnologias da Ferraria.",
+    "Indianos: os Aldeões são 5%/10%/15%/20% mais baratos na Idade das Trevas/Idade Feudal/Idade dos Castelos/Idade Imperial. Os Pescadores trabalham 15% mais rápido e carregam +15 de comida.",
+    "Coreanos: os Aldeões constroem fortificações 33% mais rápido.",
+    "Maias: os recursos naturais duram 15% mais.",
+    "Eslavos: os Fazendeiros trabalham 15% mais rápido."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Indianos: os Aldeões são 10%/15%/20%/25% mais baratos na Idade das Trevas/Idade Feudal/Idade dos Castelos/Idade Imperial.",
+    "Turcos: os Mineradores de Ouro trabalham 20% mais rápido."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Coreanos: com o patch 5.8, as torres são construídas 5% mais rápido."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Coreanos: os Aldeões não constroem mais fortificações mais rápido.",
+    "Persas: no lançamento, os Aldeões na Idade das Trevas são criados 5% mais rápido, e Tear na Idade das Trevas é pesquisada 5% mais rápido. Com a atualização 36906, as duas mudanças são revertidas.",
+    "Eslavos: os Fazendeiros trabalham 10% mais rápido.",
+    "Khmers: com a atualização 34699, os Fazendeiros não precisam mais entregar a comida; ela é somada automaticamente ao estoque do jogador. Esse bônus também vale em partidas com Árvore Tecnológica Completa. Com a atualização 35584, o bônus deixa de valer em partidas com Árvore Tecnológica Completa. Com a atualização 36906, os fazendeiros trabalham 3% mais devagar. Com a atualização 42848, os fazendeiros trabalham 5% mais devagar.",
+    "Vietnamitas: com a atualização 35584, as tecnologias que beneficiam a velocidade de trabalho e a capacidade de carga dos Aldeões não custam madeira.",
+    "Mongóis: com a atualização 35584, os Caçadores trabalham 40% mais rápido.",
+    "Com a atualização 36906, os Pescadores podem entregar sua comida nas Docas.",
+    "Indianos: com a atualização 36906, os Pescadores trabalham 10% mais rápido em vez de 15% e não carregam mais +15 de comida.",
+    "Com a atualização 37650, os Aldeões masculinos e femininos têm a mesma duração de animação de ataque, de 1,275 segundo (ajustada a partir de 1,05 e 1,5 segundo, respectivamente).",
+    "Astecas: com a atualização 42848, os Aldeões carregam +3 de recursos.",
+    "Portugueses: com a atualização 42848, as tecnologias que beneficiam os Aldeões são pesquisadas 30% mais rápido como bônus de civilização."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Francos: os Coletores trabalham 15% mais rápido.",
+    "Borgonheses: inicialmente, as tecnologias econômicas custavam os recursos normais. Com a atualização 47820, custam -50% de comida.",
+    "Incas: com a atualização 47820, os Aldeões só são afetados pelas tecnologias da Ferraria a partir da Idade dos Castelos."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Poloneses: os Mineradores de Pedra geram um fluxo de 0,5 de ouro por pedra."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Borgonheses: com a atualização 66692, as tecnologias econômicas custam -40% de comida. Com a atualização 78174, as tecnologias econômicas custam -33% de comida.",
+    "Poloneses: com a atualização 73855, os Mineradores de Pedra geram um fluxo de 0,33 de ouro por pedra.",
+    "Portugueses: com a atualização 73855, os Coletores geram um fluxo de 0,33 de madeira por comida. Como bônus de equipe, as tecnologias que beneficiam os Aldeões são pesquisadas 25% mais rápido, substituindo o bônus de civilização correspondente.",
+    "Hindustânis: originalmente, os Aldeões custavam -10/15/20/25% na Idade das Trevas/Idade Feudal/Idade dos Castelos/Idade Imperial. Com a atualização 78174, os Aldeões custam -5/10/15/20% na Idade das Trevas/Idade Feudal/Idade dos Castelos/Idade Imperial.",
+    "Berberes: com a atualização 81058, o bônus de velocidade de movimento dos Aldeões foi ajustado para 5% na Idade das Trevas e 10% da Idade Feudal em diante.",
+    "Com a atualização 81058, a pesquisa de Sapadores agora também adiciona +3 de dano bônus contra Aríetes.",
+    "Malineses: com a atualização 81058, o bônus de Minas de Ouro que duram 30% mais é trocado por Aldeões que entregam 15% mais ouro."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Malineses: com a atualização 87863, o bônus de os Mineradores de Ouro entregarem mais ouro foi reduzido de 15% para 10%.",
+    "Com a atualização 93001, os Aldeões ganham +6 de ataque contra a classe de armadura Cerco Pesado."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Eslavos: com a atualização 95810, os Fazendeiros trabalham 15% mais rápido.",
+    "Persas: com a atualização 95810, os Aldeões são criados 5% mais rápido na Idade das Trevas e Tear é pesquisada 5% mais rápido na Idade das Trevas.",
+    "Hindustânis: com a atualização 99311, os Aldeões custam -8%/-13%/-18%/-23% na Idade das Trevas/Idade Feudal/Idade dos Castelos/Idade Imperial.",
+    "Com a atualização 99311, Devoção é introduzida."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Os comandos Entregar e Buscar Abrigo são introduzidos e adicionados ao painel de comandos do Aldeão."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Um Aldeão que coleta de Ostras é chamado de Coletor de Ostras.",
+    "Com a atualização 128442, a caixa Modo Antiguidade fica disponível. Se estiver ativada, Ostras podem aparecer em mapas aleatórios. As Ostras podem ser coletadas pelos Aldeões e entregues em Docas ou Campos de Mineração.",
+    "Com a atualização 141935, os Aldeões adicionam 2,5 pontos de dano aos edifícios quando abrigados. Esse valor aumenta ao pesquisar a linha de tecnologias Rêmige, Química e Torres Svan.",
+    "Coreanos: com a atualização 141935, o bônus de civilização de Linha de Visão extra foi convertido em bônus de equipe."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Godos: com a atualização 153015, os Aldeões não têm mais +5 de ataque contra Javalis Selvagens, Elefantes e Rinocerontes."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Turcos: com a atualização 162286, o bônus de civilização de Mineradores de Ouro trabalharem mais rápido aumentou de 20% para 25%.",
+    "Shu: com a atualização 162286, o bônus de civilização de Lenhadores gerarem comida além de madeira foi reduzido de 9% para 7%."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Um Aldeão que coleta de Ostras é chamado de Pescador de Pérolas."
+   ]
+  }
+ ],
+ "trivia": [
+  "O estado padrão do Aldeão é quando seu nome é apenas Aldeão, o que só se vê quando um Aldeão acaba de ser produzido (sem definir um ponto de reunião para uma tarefa) e enquanto ataca um inimigo ou um animal que não pode ser caçado. Como os Aldeões não coletam recursos enquanto atacam e mudam para outro estado se receberem qualquer outra tarefa, esse estado costuma ser irrelevante. Esse estado mostra uma taxa de trabalho de 60, explicada na seção acima.",
+  "Os Aldeões designados para raposas também se chamam apenas Aldeão. Eles atacam as raposas com o ataque corpo a corpo, e não com arco e flecha como nos animais caçados, mas depois mudam para o modelo de arco e flecha enquanto coletam ouro da raposa, que é o usado ao coletar de animais caçados, ainda se chamando Aldeão.",
+  "A taxa de trabalho do construtor representa quantos segundos de construção passam enquanto o Aldeão trabalha. Por padrão, a taxa é 1 (60 por minuto). Tecnologias como Guindaste de Esteira mudam isso para 1,2 (72 por minuto). Para os Espanhóis, a taxa é 1,3 (78 por minuto).",
+  "Os Aldeões eram a única unidade do jogo que podia ser masculina ou feminina. Com o lançamento de Lords of the West, porém, essa característica exclusiva passou a ser compartilhada com a Milícia Flamenga.",
+  "O Aldeão é uma das apenas quatro unidades terrestres treináveis com dois ou mais desenhos diferentes; as outras são o Monge, a Carroça de Comércio e a Milícia Flamenga.",
+  "Os Aldeões masculinos e femininos usam armas diferentes quando lutam ou coletam. Os Aldeões masculinos usam um punhal, enquanto as Aldeãs usam uma faca. Na Definitive Edition, os Aldeões masculinos usam uma espada makhaira.",
+  "A Aldeã é uma das apenas quatro unidades femininas comuns do jogo; as outras são o Gbeto, a Milícia Flamenga feminina e o Monge sul-americano.",
+  "Com apenas 25 pontos de vida base, o Aldeão é a mais fraca de todas as unidades.",
+  "Desde a atualização 81058, uma nova opção foi adicionada às configurações, na aba Jogo, em que o jogador pode ativar os \"Indicadores de Ociosos\", que alteram os sprites dos Aldeões ociosos adicionando um ponto de exclamação chamativo sobre eles. Isso pode ser ativado ou desativado em partidas em andamento. Antes disso, mudanças gráficas semelhantes só existiam como mods feitos por usuários.",
+  "Desde a atualização 107882, o código de trapaça \"grab your pitchforks\" transforma todos os Aldeões do jogador em Milícia Flamenga, enquanto o código \"flemish reformation\" transforma todos os Aldeões do jogador em Monges."
+ ]
+}

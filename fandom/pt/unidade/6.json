@@ -1,0 +1,59 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "O Escaramuçador de Elite é um arqueiro a pé anti-arqueiros de Age of Empires II, que pode ser melhorado a partir do Escaramuçador no Campo de Arqueiros assim que a Idade dos Castelos é alcançada. Ele tem bônus de ataque contra arqueiros e, ao contrário de seu antecessor, um bônus de ataque extra contra Arqueiros Montados. Também tem mais pontos de vida, mais ataque e mais armadura de perfuração. Isso torna os Escaramuçadores de Elite mais úteis contra outras unidades de ataque à distância mesmo depois da Idade dos Castelos.",
+  "O Escaramuçador de Elite está disponível para todas as civilizações, exceto os Turcos.",
+  "O Escaramuçador Imperial é a melhoria única dos Vietnamitas e de seus aliados.",
+  "A melhoria para Escaramuçador de Elite concede, notavelmente, +1 de ataque, +1 de dano de bônus contra arqueiros, +2 de dano de bônus contra arqueiros montados, +1 de armadura de perfuração e +1 de alcance. Dado o preço moderadamente baixo da melhoria, quase sempre vale a pena obtê-la cedo.",
+  "Na maior parte do tempo, os Escaramuçadores são muito fracos contra tudo, exceto Arqueiros, Canhoneiros de Mão e (até certo ponto) Piqueiros. Com um ataque fraco e lento, além de um alcance mínimo, eles causam quase nenhum dano à infantaria e à cavalaria. Ainda assim, o bônus de ataque contra arqueiros e a alta resistência a perfuração podem torná-los valiosos contra qualquer oponente que use arqueiros, especialmente se os bônus da civilização do jogador beneficiarem a infantaria ou a cavalaria pesada. A menos que sejam criados para revidar contra arqueiros inimigos, cada unidade causa pouco dano. Os Escaramuçadores de Elite também têm +4 de bônus de ataque contra Piqueiros, o que permite que grupos deles eliminem rapidamente Piqueiros que se aproximam, mas o alcance mínimo ainda os deixa vulneráveis. Mesmo assim, por causa disso e do custo barato, funcionam muito bem como apoio para a cavalaria.",
+  "Embora os Escaramuçadores de Elite sejam um apoio à distância ruim em pequenas quantidades, eles são extremamente baratos. Como não custam ouro, são considerados unidades descartáveis e podem ser facilmente produzidos em grande número, o bastante para matar unidades com uma única saraivada. O tamanho da multidão de unidades também deve impedir que as unidades inimigas cheguem perto de todas elas, permitindo que continuem atirando. Por isso, o Escaramuçador de Elite se torna especialmente importante no fim do jogo, quando o ouro fica escasso e os jogadores precisam depender de uma economia de madeira e comida. Em uma guerra de unidades descartáveis, o bônus contra a linha dos Lanceiros também se torna mais útil."
+ ],
+ "historia": [
+  "Em muitos exércitos da Idade Média, os escaramuçadores eram a ralé lançada no início de uma batalha e frequentemente atropelada pela cavalaria pesada dos dois lados. Alguns exércitos treinavam escaramuçadores de elite, capazes de desorganizar as formações inimigas, recuar e apoiar pelos flancos a principal força de combate aliada. Um exército que conseguia levar a campo escaramuçadores de elite para apoiar suas tropas principais tinha vantagem sobre um que não os tinha. Os suíços, por exemplo, empregavam com frequência até um quarto de suas forças em funções de escaramuça. Os escaramuçadores de elite suíços apoiavam as densas falanges de piqueiros suíços, desorganizando as tropas inimigas antes de as lanças atacarem. Em uma emergência, os escaramuçadores podiam se abrigar sob as fileiras de lanças pontiagudas e depois se levantar de novo para enfrentar um inimigo que recuava."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Escaramuçadores de Elite não têm bônus de ataque especiais contra Lanceiros, Mamelucos ou Arqueiros Montados."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Escaramuçadores de Elite recebem um bônus de ataque de +2 contra Lanceiros. Com o patch 1.0b, ele foi aumentado para +3.",
+    "Os Escaramuçadores de Elite recebem um bônus de ataque de +2 contra Arqueiros Montados."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, os Escaramuçadores de Elite recebem uma nova classe de armadura, Escaramuçadores."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Com a atualização 87863, o custo da melhoria Escaramuçador Imperial foi reduzido de 300 de madeira e 450 de ouro para 300 de madeira e 300 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 95810, o bônus de ataque do Escaramuçador de Elite contra Lanceiros foi aumentado de 3 para 4."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, os Escaramuçadores de Elite ganham +2 de bônus de ataque contra Mamelucos."
+   ]
+  }
+ ],
+ "trivia": [
+  "Os Escaramuçadores são a terceira unidade militar mais barata de todas, empatados com a linha dos Lanceiros, custando apenas 60 recursos e nenhum ouro, ficando atrás apenas da Milícia Flamenga e do Guerreiro de Karambit (que custam 55 e 40 recursos, respectivamente, mas não são unidades descartáveis).",
+  "Com a atualização 44725, todas as civilizações nativas americanas têm uma tecnologia única da Idade dos Castelos que beneficia a força de combate dos Escaramuçadores."
+ ]
+}

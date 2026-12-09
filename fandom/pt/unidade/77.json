@@ -1,0 +1,114 @@
+{
+ "tipo": "unidade",
+ "titulo": "Long Swordsman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Long_Swordsman_(Age_of_Empires_II)",
+ "visao": [
+  "O Espadachim é uma unidade de infantaria de Age of Empires II que pode ser melhorada a partir do Homem de Armas no Quartel assim que a Idade dos Castelos é alcançada. É a terceira melhoria da linha da Milícia e está disponível para todas as civilizações que têm o Homem de Armas, exceto os Jurchéns. Por isso, também não está disponível para as civilizações sul-americanas, a saber, Incas, Mapuches, Chibchas e Tupi, que em seu lugar têm o Guerreiro Champi."
+ ],
+ "historia": [
+  "A arma preferida dos guerreiros nobres era a espada longa. Saber manejar uma espada era uma distinção social, porque boas espadas eram caras e difíceis de fazer. Os homens de armas das classes mais baixas treinavam com armas mais curtas e baratas. As espadas longas eram reservadas à nobreza. A cerimônia de se tornar cavaleiro incluía ser sagrado com uma espada longa pelo senhor do novo cavaleiro."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Espadachins têm 55 pontos de vida, 0 de armadura corpo a corpo / 0 de armadura perfurante e velocidade 0,9, e custam 60 de comida e 20 de ouro.",
+    "Os Espadachins têm +2 de ataque contra construções comuns.",
+    "A melhoria para Espadachim de Duas Mãos leva 75 segundos para ser pesquisada e custa 300 de comida e 100 de ouro.",
+    "Celtas: os Espadachins se movem 15% mais rápido.",
+    "Godos: os Espadachins são 15%/25% mais baratos na Idade dos Castelos/Idade Imperial e têm +1 de ataque extra contra Construções Comuns.",
+    "Vikings: os Espadachins têm +15%/+20% de pontos de vida na Idade dos Castelos/Idade Imperial."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Espadachins têm +4 de ataque contra infantaria de choque.",
+    "Os Espadachins têm 0 de armadura corpo a corpo / 1 de armadura perfurante.",
+    "A tecnologia Heresia é introduzida.",
+    "Astecas: Guerras Florais é introduzida.",
+    "Godos: com o patch 1.0b, os Espadachins ficam 35% mais baratos. A tecnologia Perfusão é introduzida."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Espadachins têm 60 pontos de vida.",
+    "Os Espadachins têm +3 de ataque contra construções comuns.",
+    "Os Espadachins têm +6 de ataque contra infantaria de choque.",
+    "Incas: o Espadachim fica disponível."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Rastreamento é gratuita.",
+    "Suprimentos é introduzida.",
+    "Godos: com a atualização 36202, o bônus de custo passa a ser 30%/35% na Idade dos Castelos/Idade Imperial, e o dano bônus contra Construções Comuns passa a ser +2/+3 na Idade dos Castelos/Idade Imperial. Os Godos perdem o acesso a Incêndio.",
+    "Teutões: com a atualização 35584, os Espadachins têm +1 de armadura corpo a corpo na Idade dos Castelos. Com a atualização 36906, os Espadachins recebem outro +1 de armadura corpo a corpo na Idade Imperial."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilianos: os Espadachins resistem a 50% do dano bônus."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 54480, os Espadachins têm 1 de armadura corpo a corpo / 1 de armadura perfurante.",
+    "Vikings: com a atualização 56005, os Espadachins têm +20% de pontos de vida."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilianos: com a atualização 66692, os Espadachins resistem a apenas 33% do dano bônus.",
+    "Com a atualização 81058, a melhoria para Espadachim de Duas Mãos leva 60 segundos para ser pesquisada, e Perpontes é introduzida.",
+    "Incas: com a atualização 81058, os Espadachins custam -25%/-30% de comida na Idade dos Castelos/Idade Imperial."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Incas: com a atualização 99311, os Espadachins custam -20%/-25% de comida na Idade dos Castelos/Idade Imperial."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935:",
+    "Suprimentos é removida.",
+    "Os Espadachins têm velocidade 0,96 e custam 50 de comida e 20 de ouro.",
+    "A melhoria para Espadachim de Duas Mãos leva 45 segundos e custa 200 de comida e 100 de ouro.",
+    "Celtas: os Espadachins se movem 15%/20% mais rápido na Idade dos Castelos/Idade Imperial.",
+    "Godos: os Espadachins são 25%/30% mais baratos na Idade dos Castelos/Idade Imperial."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilianos: com a atualização 153015, os Espadachins resistem a 40% do dano bônus."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Incas: com a atualização 169123, eles perdem o acesso ao Espadachim."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, os Espadachins têm +8 de ataque contra infantaria de choque."
+   ]
+  }
+ ],
+ "trivia": [
+  "Até o lançamento de The Three Kingdoms, o Espadachim era uma das únicas quatro formas melhoradas de unidades militares (as outras três eram o Homem de Armas, o Aríete de Metal e a Galé de Guerra) disponíveis para todas as civilizações que têm a unidade anterior. A expansão introduziu os Jurchéns, a única civilização que não pode pesquisar esta melhoria.",
+  "A linha da Milícia é a única linha de unidades do jogo com mais de duas melhorias (não únicas).",
+  "Os Malaios são a única civilização que tem a linha da Milícia (exceto o Campeão) como unidades de refugo depois que Recrutamento Forçado é pesquisada.",
+  "Apesar do nome \"Espadachim\" (Long Swordsman, literalmente \"espadachim de espada longa\"), o Espadachim não usa uma espada longa, pois uma espada longa na realidade é uma espada de duas mãos, e não de uma mão (o tipo de espada que o Espadachim de Duas Mãos e o Campeão usam no jogo). O tipo de espada que o \"Espadachim\" parece usar de fato é a espada de armas, que era a típica espada medieval de uma mão e dois gumes."
+ ]
+}

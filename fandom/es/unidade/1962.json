@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "War Chariot (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/War_Chariot_(Age_of_Empires_II)",
+ "visao": [
+  "El Carro de guerra es la segunda unidad única de los Shu en Age of Empires II: Definitive Edition - The Three Kingdoms. Es una unidad de asedio de caballería que sustituye a la línea del Escorpión y se puede entrenar en el Taller de asedio una vez alcanzada la Edad de los Castillos. No tiene mejora de élite.",
+  "El Carro de guerra es funcionalmente un híbrido montado de Cañón órgano y Escorpión, que puede cambiar para funcionar como una unidad o la otra en cada momento.",
+  "La mayoría de la infantería será ineficaz contra los Carros de guerra por su velocidad, que les permite evitar los combates a corta distancia. Los Guerreros águila son una gran amenaza, sin embargo, pues tienen alta armadura de perforación y velocidad e infligen daño adicional tanto a la caballería como al asedio. Los Guerreros champi también son un contrarrestador fuerte por las mismas razones, aunque sin el daño adicional contra la caballería. Los Huscarles y los Ghulams reciben poco daño de los Carros de guerra, pero tampoco les infligen daño adicional.",
+  "Al beneficiarse de las tecnologías de armadura de caballería, los Carros de guerra son muy resistentes a los arqueros y los manejarán con bastante facilidad. El modo de fuego concentrado es mejor contra los arqueros que el modo de descarga, por el daño que atraviesa y la tendencia de los arqueros a agruparse. Al estar clasificados como unidades de asedio, los ataques de los Arqueros arco compuesto y los Leiciai no ignoran su armadura. Contra los Arqueros de ratán, ambos son igualmente ineficaces entre sí por su respectiva armadura de perforación, aunque los Carros de guerra tienen una ligera ventaja por su daño que atraviesa. Los Genoveses ballesteros, en cambio, son extremadamente mortales por su alto daño adicional y su menor coste. Los Arqueros en camello no son particularmente eficaces, porque los Carros de guerra no tienen la armadura de arquero a caballo.",
+  "Contra la caballería, los Carros de guerra son una mala opción por su alcance mínimo, su falta de armadura cuerpo a cuerpo base y su daño insuficiente si la caballería tiene alta armadura de perforación. Los Jinetes de camello son particularmente peligrosos por su daño adicional y su alta velocidad, pese a carecer de armadura de perforación. Los Huszárs magiares y los Jinetes shrivamsha también son excelentes contrarrestadores de los Carros de guerra: los primeros tienen daño adicional contra armas de asedio y un coste barato, mientras que la mecánica de esquivar de los segundos puede bloquear una gran cantidad de proyectiles de Carros de guerra. Si estos no están disponibles, una gran cantidad de Caballería ligera puede servir, ya que puede aprovechar con facilidad el alcance mínimo de los Carros de guerra.",
+  "Las armas de asedio enemigas son la mayor amenaza para los Carros de guerra, especialmente las Manganas y los Cañones de asedio, ya que los superan en alcance y los Carros de guerra están clasificados como asedio pesado.",
+  "Aunque los Monjes son un contrarrestador mortal con protección, los Carros de guerra pueden abrumar rápidamente a un grupo pequeño de Monjes si las unidades cuerpo a cuerpo no los defienden bien. Por eso, los jugadores deben mantener a los Monjes protegidos de los ataques, ya sea colocando unidades cuerpo a cuerpo delante de ellos o poniéndolos detrás de muros.",
+  "Los Carros de guerra se usan a menudo a comienzos de la Edad de los Castillos por su fácil producción (no requieren mucha comida), ya que se entrenan en el Taller de asedio y suelen intercambiar bien contra las unidades de la Edad Feudal. Unos pocos Carros de guerra pueden pillar fácilmente desprevenido a un jugador, lo que puede ser letal para la economía del enemigo."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originalmente, el Carro de guerra tenía una velocidad de movimiento de 0,8 casillas/s y un tiempo de recarga de 8 segundos. Con la actualización 147949, tiene una velocidad de movimiento de 0,9 casillas/s y un tiempo de recarga de 6,5 segundos.",
+    "Originalmente, los Carros de guerra costaban 50 de comida y 90 de oro y se entrenaban en 28 segundos. Con la actualización 153015, cuestan 65 de comida y 90 de oro."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, el coste del Carro de guerra aumentó a 75 de comida y 90 de oro, y el tiempo de entrenamiento aumentó a 32 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "La presencia del carro de guerra se considera anacrónica. Aunque se usaron carros durante el período de los Tres Reinos, su uso se limitaba principalmente al transporte y a puestos de mando, ya que la guerra con carros había sido abandonada desde el período de los Reinos Combatientes en favor de la caballería de choque y a distancia. Además, la guerra con carros habría sido poco adecuada para la geografía más densa y montañosa, con valles fluviales, de Yunnan y Sichuan, donde estaba basado el reino de los Shu Han.",
+  "Un posible origen de la unidad es el Carro Wuhou, una supuesta máquina de guerra móvil inventada por Zhuge Liang que estaba equipada con una Ballesta automática.",
+  "El Carro de guerra se ve igual en ambos modos, a diferencia del Ratha o el Espadachín de Jian.",
+  "Como los Carros de guerra pueden cambiar de modo (igual que cambiar las tareas de un Aldeano convertido), esto los restablece al jugador propietario. Por eso se puede hacer que se beneficien del árbol tecnológico de otra civilización cuando son convertidos. Sin embargo, al hacerlo pierden los beneficios que tenían como unidad de los Shu, es decir, la mayor velocidad de movimiento y Cargador. Al no ser una unidad mecánica, el Carro de guerra no requiere que los Monjes enemigos investiguen Redención, así que cualquier civilización puede convertirlo. Muchas civilizaciones también tienen Pureza de sangre, que los Shu no tienen. Esta puede ser una estrategia ventajosa si la civilización tiene bonus para sus unidades montadas o de asedio.",
+  "Los Carros de guerra georgianos regeneran 8/14 puntos de vida por minuto en la Edad de los Castillos/Imperial, reciben menos daño en terrenos elevados (aunque esto no requiere cambiar de modo para activarse) y ocupan menos población con Caballería aznauri.",
+  "Los Carros de guerra de los Wei cambian Arm. placas de cab. por Armadura de Ming Guang, lo que aumenta efectivamente su armadura de 0/5 (base) a 6/7 para los Wei (3/9 para las civilizaciones genéricas). También generan 1,8 de comida por minuto por unidad.",
+  "Los Carros de guerra yurchen atacan un 25% más rápido.",
+  "Los Carros de guerra mapuches generan 3 de oro por cada unidad militar eliminada.",
+  "Los Carros de guerra sicilianos reciben -40% de daño adicional y, con Primera cruzada investigada, también resisten la conversión. Como los Carros de guerra reciben muchos tipos de daño adicional, especialmente de la línea de la Mangana, reducirlos aumenta su supervivencia. Con todas las tecnologías investigadas en ambos bandos (excepto la mejora a Onagro), una Mangana inflige 40 + 1 − 3 cuerpo a cuerpo + 12 × 0,6 antiasedio + 40 × 0,6 anti asedio pesado + 5 (de proyectiles secundarios) de daño, para un total de 74,2. Por eso son la única civilización cuyos Carros de guerra pueden sobrevivir a una salva directa de Mangana, quedando con 10 puntos de vida (la interfaz muestra los valores de puntos de vida redondeados hacia abajo).",
+  "Los Carros de guerra varegos tienen 95 puntos de vida, gracias al mayor efecto de Pureza de sangre."
+ ]
+}

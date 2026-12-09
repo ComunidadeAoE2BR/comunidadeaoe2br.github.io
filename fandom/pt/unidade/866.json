@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Genoese Crossbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Genoese_Crossbowman_(Age_of_Empires_II)",
+ "visao": [
+  "O Besteiro Genovês é a primeira unidade única dos Italianos em Age of Empires II HD: The Forgotten. É uma unidade de arqueiro a pé com bônus de ataque contra Cavalaria.",
+  "Os Besteiros Genoveses podem ser melhorados para Besteiros Genoveses de Elite na Idade Imperial.",
+  "O Besteiro Genovês é uma unidade armada com besta que tem bônus de ataque contra Cavalaria e, por isso, pode se mostrar uma ótima defesa contra Cavaleiros inimigos, inclusive os resistentes cavaleiros sicilianos. Até unidades poderosas de elefantes (como Elefantes de Guerra e Elefantes de Batalha) podem ser massacradas com muita facilidade diante de grandes massas de Besteiros Genoveses. Até os resistentes Arqueiros a Elefante bengalis podem ser derrotados de forma econômica por Besteiros Genoveses.",
+  "O Besteiro Genovês é uma unidade versátil, pois neutraliza a cavalaria. Embora a maioria das unidades de arqueiros consiga se virar contra a cavalaria, o Besteiro Genovês é um contra-ataque de verdade. Em massa, são bons tanto contra cavalaria quanto contra infantaria. Apesar do bônus de ataque anticavalaria, as unidades de cavalaria ainda podem derrotá-los em combate individual se conseguirem chegar ao corpo a corpo. Isso vale especialmente para o Cavaleiro com Shrivamsha, que pode simplesmente se esquivar dos disparos de um Besteiro Genovês e é muito rápido, e também para o Savar, que, embora seja menos resistente a dano bônus por ter menos pontos de vida, tem ataque extra contra arqueiros, o que o torna mais eficaz que as outras cavalarias contra Besteiros Genoveses. Isso se aplica em especial à Cavalaria Tigre, graças ao seu alto ataque contra arqueiros e à resistência e ao ataque extras ganhos a cada unidade militar morta, o que a torna uma ameaça séria se os Besteiros Genoveses não estiverem em grande número. Apesar de toda a sua força, a unidade pode ser considerada um Arbalesteiro com -1 de alcance contra unidades não montadas, embora não seja tão eficaz contra a linha dos Lanceiros quanto a linha comum dos Arqueiros, por não ter dano bônus. Continuam vulneráveis a Manganelas, ainda que em menor grau que outros arqueiros, por terem pontos de vida suficientes para sobreviver a um único disparo de Manganela, e a Escorpiões. Outras unidades anti-arqueiros, como Escaramuçadores de Elite e Huscarls, que têm boa armadura perfurante e bônus de ataque contra eles, são especialmente eficazes; os Genitours podem perder contra eles em números iguais, mas continuam sendo uma resposta muito econômica, pois não custam ouro. A velocidade e a armadura de infantarias mais rápidas, como os Guerreiros Águia e os Ghulams, também podem ser um problema. Podem ser combinados com os baratos Canhoneiros de Mão italianos, cujo bônus de ataque contra infantaria pode ser muito útil contra civilizações com infantaria que ameaça os arqueiros. Hussardos e Canhões também combinam bem para lidar com o cerco, sendo que os primeiros têm custo baixo e velocidade alta, enquanto os segundos ajudam contra construções.",
+  "O Besteiro Genovês também tem bônus de ataque contra todo tipo de navio. Na verdade, bastam dois Besteiros Genoveses de Elite para destruir um Galeão totalmente melhorado, enquanto são necessários cerca de dez Arbalesteiros para o mesmo.",
+  "Apesar de a descrição oficial dizer que a unidade é fraca contra arqueiros, a única desvantagem que ela tem contra arqueiros a pé é 1 a menos de alcance. Para compensar, tem +1 de ataque na Idade dos Castelos, além de +10 pontos de vida. A descrição também está errada, considerando que arqueiros incluem arqueiros montados, contra os quais a unidade tem um enorme bônus de ataque e nenhuma desvantagem de alcance. No entanto, ainda estarão em grande desvantagem contra várias outras unidades únicas de arqueiros, especialmente contra Arqueiros de Arco Longo (que os superam enormemente em alcance), Arqueiros de Rattan (que sofrem apenas 1 de dano por causa da alta armadura perfurante) e até Arqueiros de Arco Composto (cujos ataques ignoram sua armadura perfurante moderada, além de serem mais baratos e rápidos de produzir em massa)."
+ ],
+ "historia": [
+  "Os besteiros genoveses eram mercenários de Gênova que ajudavam a defendê-la e a defender outras cidades italianas e europeias. Levavam adagas, bestas, uma camisa de cota de malha e grandes escudos chamados pavês. Depois de atirar, os besteiros se escondiam atrás de seus pavês enquanto recarregavam. Isso os protegia de outros ataques à distância. O que torna os besteiros genoveses tão especiais é que atuavam em equipes de três. Um montava e mantinha o pavês, outro atirava e outro recarregava uma segunda besta, entregando-a ao atirador quando recarregada. Isso dobrava, na prática, a cadência de tiro dos habilidosos besteiros. Os besteiros genoveses participaram das Cruzadas."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Besteiros Genoveses custam 50 de madeira e 50 de ouro.",
+    "Os Besteiros Genoveses comuns têm tempo de recarga de 3.",
+    "Os Besteiros Genoveses (de Elite) têm tempo de treinamento de 22 (19) segundos.",
+    "Os Besteiros Genoveses (de Elite) têm +4 (+5) de ataque contra navios."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Os Besteiros Genoveses de Elite têm +5 de ataque contra unidades de camelo."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Os Besteiros Genoveses custam 45 de madeira e 45 de ouro.",
+    "Com o patch 5.7, os Besteiros Genoveses de Elite têm +6 de ataque contra unidades de camelo.",
+    "Com o patch 5.8, a classe de armadura Navio de Pesca é separada da classe de armadura de navio. Os Besteiros Genoveses têm os mesmos bônus contra a nova classe de armadura que têm contra a classe de armadura de navio."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Os Besteiros Genoveses têm tempo de recarga de 2.",
+    "Com a atualização 42848, os Besteiros Genoveses (de Elite) têm tempo de treinamento de 18 (14) segundos."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 44725, os Besteiros Genoveses custam 45 de madeira e 40 de ouro."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 107882, o tempo de treinamento dos Besteiros Genoveses diminuiu para 14 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, a classe de armadura Navio de Pesca se tornou redundante e os Besteiros Genoveses não têm mais nenhum bônus contra ela."
+   ]
+  }
+ ],
+ "trivia": [
+  "Na versão mod de Forgotten Empires, os Besteiros Genoveses usam um modelo e uma textura modificados da unidade Canhoneiro de Mão. Na versão comercial, porém, recebem um novo modelo de besteiro carregando um escudo.",
+  "Os Besteiros Genoveses apareceram pela primeira vez na série por meio do spinoff para Nintendo DS Age of Empires: The Age of Kings, lançado em 2006.",
+  "Os Besteiros Genoveses carregam um escudo cuja aparência lembra muito o Pavês, um tipo de escudo alto e convexo usado pelos arqueiros da Europa medieval como uma espécie de cobertura móvel para se abaixarem atrás dele enquanto não atiravam, embora a unidade nunca pareça se abaixar atrás dele ao enfrentar um inimigo, o que de certo modo anula a função do escudo diante de adversários de ataque à distância. Além disso, na realidade o pavês é muito mais alto que os arqueiros, enquanto no jogo é muito mais baixo. No entanto, eles carregam o pavês nas costas quando se movem, o que é historicamente correto.",
+  "O dano bônus do Besteiro Genovês contra cavalaria provavelmente se refere à proibição da arma pelo Papa em 1096. A proibição foi aplicada porque um cavaleiro montado, que passara anos em treinamento militar, podia ser morto com facilidade por um camponês com pouco ou nenhum treinamento que usasse uma besta. Como resultado, a besta passou a ser vista como ameaça às elites dominantes, que pressionaram a Igreja Católica Romana a banir a arma.",
+  "Historicamente, todos os arqueiros e besteiros neutralizavam bem a cavalaria porque os cavalos eram mais fáceis de acertar com flechas, devido ao seu grande tamanho; por exemplo, os arqueiros de arco longo ingleses mataram e feriram muitíssimos cavalos sem armadura de seus inimigos franceses em Crécy.",
+  "O Besteiro Genovês é a única unidade de arqueiro a pé do jogo que não tem nenhum dano bônus contra a classe de armadura Lanceiros.",
+  "O Besteiro Genovês de Elite, na versão mais recente, lembra um Arbalesteiro."
+ ]
+}

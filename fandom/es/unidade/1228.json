@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Keshik (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Keshik_(Age_of_Empires_II)",
+ "visao": [
+  "El Keshik es la primera unidad única de los Tártaros en Age of Empires II: Definitive Edition. Es una unidad de caballería que genera oro poco a poco mientras ataca a unidades enemigas.",
+  "Los Keshik pueden mejorarse a Keshik de élite en la Edad Imperial.",
+  "Los Keshik son un caso interesante: una unidad de caballería media parecida a un Tarcano, con una particularidad económica. Su alto ataque y sus altos puntos de vida, junto con la capacidad de generar oro mientras atacan, los convierten en excelentes unidades de incursión. Además, su coste relativamente bajo los hace más rentables que otras unidades de caballería pesada (como el Paladín), a pesar de sus estadísticas más débiles.",
+  "Conviene preferir los Keshik a los Caballeros al inicio de la Edad de los Castillos para un ataque temprano si el jugador empieza con un Castillo, ya que son mucho más baratos y además generan oro. Sin embargo, no son lo bastante fuertes frente a los Caballeros como para justificar construir un Castillo pronto. Pueden marcar una gran diferencia a finales de la Edad Imperial, sobre todo en partidas 1 contra 1 o todos contra todos, ya que su generación de oro puede ayudar a sostener la economía de oro en la fase final y retrasar un poco las \"guerras de unidades basura\" (aunque el jugador debería seguir tomando Reliquias y apoyar a los Keshik con unidades basura).",
+  "El Keshik es ligeramente más rápido que un Caballero, pero esta ventaja de velocidad les permite seguir el ritmo de todos los arqueros montados, que deberían ser la composición ideal de los Tártaros en la fase final si hay oro disponible. Al ser caballería media, el Keshik sigue siendo más lento que el Jinete de camello y la Caballería ligera. La mejora a Keshik de élite, pese a ser cara, se investiga rapidísimo, en solo el 40% del tiempo de la mejora a Caballero. Por eso, puede cambiar el rumbo de la partida al inicio de la Edad Imperial.",
+  "El Keshik también cubre un hueco de diseño del árbol tecnológico. Los Tártaros carecen incluso de Cota de malla para su infantería. Por ello, su línea de Soldado con espada larga es casi inútil. El Keshik puede usarse para contrarrestar a los Guerreros águila gracias a su armadura y ataque decentes, su gran velocidad y su coste barato. Aunque son perfectamente utilizables, los Caballeros tártaros no tienen nada a su favor a largo plazo. Todas las demás unidades del árbol tecnológico tártaro van desde defenderse bien sin ser un verdadero contraataque (como los Húsares) hasta ser contrarrestadas de lleno (como los Arqueros de caballería pesada).",
+  "Aunque el combate cuerpo a cuerpo entre un Caballero y un Keshik puede inclinarse hacia cualquiera de los dos, el jugador debería preferir el Keshik por sus mayores puntos de vida y su mayor armadura contra proyectiles, lo que lo hace más resistente en distintas situaciones, sobre todo en las incursiones. Eso sin contar que es más barato en oro y que además genera oro. Otro factor a favor del Keshik es el campo de visión adicional respecto a los Caballeros de otras civilizaciones distintas de los Francos, igualando al de los Paladines no francos.",
+  "El Keshik de élite tiene la misma armadura contra proyectiles que el Paladín, lo que significa que se supone que es bueno contra arqueros. Sin embargo, las unidades de caballería ligera tártaras tienen Armadura de seda, que eleva su armadura contra proyectiles a la de los Keshik y los Paladines.",
+  "El Keshik de élite tiene mucha competencia en el árbol tecnológico tártaro. En el Establo cuentan con Húsares (que tienen la misma armadura que los Keshik gracias a una tecnología única), Lanceros esteparios de élite, Jinetes de camello pesados y Caballeros. En el Castillo, los superiores Lanzapiedras tártaros exigen tiempo de trabajo para producirse. El jugador debe usar su criterio para decidir qué unidades necesita crear, ya que los Lanzapiedras pueden sustituirse por Arietes de asedio perfectamente viables a corta distancia.",
+  "El inconveniente concreto de los Keshik frente a los Paladines es su menor ataque cuerpo a cuerpo, que les dificulta derrotar a un ejército enemigo. Por suerte, los Tártaros tienen grandes Arqueros a caballo que los ayudan en esa tarea.",
+  "Aunque son una unidad de caballería muy rentable, caen rápidamente ante cualquier unidad anticaballería o ante unidades más fuertes como Paladines, Caballeros teutónicos, Samurái, Boyardos, Konniks, Leitis, Elefantes de combate y Elefantes de guerra, por lo que es imprescindible usar otras unidades para proteger a los Keshik. Los Keshik son extremadamente vulnerables a la conversión, ya que carecen tanto de Fe como de Herejía. Por eso, también es fundamental usar los excelentes Húsares de los Tártaros para eliminar a los Monjes.",
+  "En su lanzamiento, el Keshik era una unidad de caballería pesada parecida al Paladín. Sin embargo, salía bastante mal parado en la comparación, ya que tiene menos resistencia y solo la compensaba con su generación de oro. Como resultado, por lo general era mejor usar Húsares gracias a su menor coste.",
+  "Las tablas comparativas de abajo señalan las diferencias entre todas las unidades de caballería a caballo disponibles para los Tártaros, ordenadas de menor a mayor \"pesadez\", junto con la siguiente mejora de la línea del Caballero. La comparación del Keshik (normal/de élite) con el Caballero/Paladín sirve para destacar las diferencias entre la caballería media y la pesada.",
+  "La generación de oro del Keshik (de élite) funciona de forma parecida a la Factoría, pero solo cuando ataca a unidades. La generación de oro funciona por igual con todas las unidades, pero no con los edificios. La generación de oro de ambas formas es la misma y es directamente proporcional a Resource 213, más concretamente, G o l d = R 213 ∗ 0.00725 por segundo. Como la generación de oro depende del tiempo dedicado a atacar y no de los ataques en sí, microgestionar los ataques puede generar menos oro de lo normal, aunque el daño infligido sea el mismo. También significa que la generación de oro es mayor cuanto más tiempo se tarda en matar a la unidad enemiga, lo que implica que las mejoras de ataque y la mejora de élite (esta última aporta un aumento de +2 de ataque) reducen la cantidad de oro generado por unidad.",
+  "Es un goteo continuo de recursos; por lo tanto, es independiente de que se complete el ataque (1.9 segundos), de que se complete la animación del ataque (1.4 segundos) y de la muerte de la unidad (como se ve con infantería con Hérsires contra Aldeanos, Monjes o Carretas de mercancías).",
+  "Como todas las unidades tártaras, los Keshik también infligen +20% de daño (+50% en lugar del +25% de bonificación por elevación) desde elevaciones."
+ ],
+ "historia": [
+  "Kheshig (en mongol: ᠬᠡᠰᠢᠭ/Хишиг/Hishig) significa \"bendecido\" en mongol. Fueron fundados inicialmente por Genghis Khan y seleccionados entre los guerreros mongoles de élite para servir como sus guardaespaldas personales. A medida que el Imperio mongol se expandía, los Kheshig se reclutaron de muchos grupos étnicos distintos y sirvieron como tropas de élite, guardaespaldas de diversos nobles y miembros de la realeza mongoles, así como de dignatarios de otros estados de influencia mongola."
+ ],
+ "changelog": [
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Inicialmente, los Keshik costaban 50 de comida y 80 de oro. Con la actualización 34055, cuestan 50 de comida y 40 de oro. Con la actualización 44725, cuestan 60 de comida y 40 de oro.",
+    "Inicialmente, los Keshik (de élite) tenían 100 (130) puntos de vida y 12 (14) de ataque. Con la actualización 34055, tienen 110 (140) PV y 9 (11) de ataque.",
+    "Inicialmente, los Keshik se entrenaban en 23 (20) segundos. Con la actualización 36202, se entrenan en 16 (14) segundos.",
+    "Con la actualización 36906, los Keshik de otras civilizaciones (ya sea por conversión o mediante el Editor de escenarios) generan oro correctamente.",
+    "La mejora de élite cuesta 700 de comida y 900 de oro."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, el tiempo de entrenamiento aumenta a 17 (15) segundos."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, los Keshik (de élite) tienen 120 (145) puntos de vida, y la mejora de élite cuesta 700 de comida y 600 de oro."
+   ]
+  }
+ ],
+ "trivia": [
+  "La generación de oro no se produce al atacar animales, incluidos los animales hostiles o los animales domesticables controlados por el enemigo.",
+  "Antes del lanzamiento, el Keshik llevaba su lanza en vertical, y era bastante más grande que en su versión actual, similar a la que porta el Lancero estepario. La más grande sigue apareciendo en el icono.",
+  "El caballo del Keshik tampoco tenía la armadura dorada en la cabeza.",
+  "La capacidad del Keshik de generar oro probablemente se inspira en las expediciones punitivas y las incursiones de la Horda de Oro, uno de los kanatos sucesores del Imperio mongol, contra los principados de la Rus de Kiev y los estados vasallos de Europa del Este para cobrar tributos, así como en las sangrientas invasiones timúridas.",
+  "Es muy parecida a la habilidad del Pixiu en Age of Mythology: Extended Edition. Además, en Age of Mythology: Retold, la Caballería de incursión tiene esta habilidad tras investigar Vikingos, y las unidades míticas la tienen tras investigar Ivory Netsuke.",
+  "Los Keshik fueron inicialmente los guardaespaldas de la familia real mongola desde Genghis Khan y sus sucesores mongoles y tártaros. Los guardaespaldas de los emperadores mogoles de la India (descendientes ellos mismos de los Tártaros) también se llamaban Keshik. Se cree que los Hishigten, un grupo étnico del sur de Mongolia que vive en Mongolia Interior, son descendientes de los Keshik.",
+  "En su lanzamiento, el Keshik se consideraba una de las unidades únicas peor diseñadas por tener el mismo ataque que un Paladín en la Edad Imperial, pero con menos PV y menos armadura cuerpo a cuerpo, además de necesitar Castillos para producirse y costar más oro que los Caballeros. Su ataque mucho mayor en el lanzamiento era una penalización para su generación de oro durante el combate, porque mataban unidades demasiado rápido para obtener una cantidad razonable de oro, lo que llevó a varios cambios y mejoras; sin embargo, el coste de comida aumentó en la actualización 44725 por su potencial de producción masiva, ya que varios jugadores competitivos consideraban que la unidad estaba entre las mejores del juego y que era demasiado barata para lo que hace en combate.",
+  "El Keshik tiene el coste de oro más bajo de todas las unidades de caballería media del juego, con solo 40. También es la unidad de caballería media más barata del juego, con un coste de solo 100 recursos. Es aún mejor cuando el oro escasea, porque los costes del Costiller y del Tarcano se componen de un 50% de oro, mientras que el Keshik depende del oro solo en un 40%.",
+  "El logro \"Too Lame To Tame\" se puede conseguir al saquear 500 de oro con Keshik.",
+  "Desde la actualización 141935, la unidad se describe oficialmente como una unidad de caballería pesada."
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mounted Trebuchet",
+ "url": "https://ageofempires.fandom.com/wiki/Mounted_Trebuchet",
+ "visao": [
+  "El Trebuchet montado es la segunda unidad única de los Kitán en Age of Empires II: Definitive Edition - The Three Kingdoms. Es una unidad de asedio de caballería en camello con un ataque de área de daño duradero. Se puede entrenar en el Taller de asedio una vez alcanzada la Edad Imperial. No tiene mejora de élite. La unidad es funcionalmente similar a un Cañón de asedio, a pesar de ser un Trebuchet. A diferencia del Lanzapiedras y como el Cañón de asedio, prioriza atacar unidades enemigas antes que edificios.",
+  "Los Trebuchets montados se tratan mejor como una alternativa al Cañón de asedio, más adecuados para enfrentar unidades que edificios, ya que no pueden superar en alcance a los Castillos y tienen un bonus pobre contra edificios. Su radio de explosión, su daño de fuego persistente y su movilidad razonable los hacen eficaces contra otras unidades de asedio, pero como cuentan como asedio pesado, caerán con facilidad si un Cañón de asedio o un Onagro enemigo les acierta un disparo; aun así, gracias a su mayor velocidad de movimiento respecto al Cañón de asedio, son más fáciles de controlar. También se benefician de las tecnologías de armadura de caballería, lo que puede dificultar que los arqueros enemigos los derriben, pero los Mangudai son una excepción por su bonus de ataque. A diferencia de la mayoría de las unidades de asedio, no son tan vulnerables a las unidades cuerpo a cuerpo gracias a sus cinco de armadura cuerpo a cuerpo, pero unidades de mucho daño como los Jinetes de camello pesados, los Alabarderos y los Huszárs magiares por sus bonus de ataque, y los Paladines y los Campeones por su alto ataque base, pueden matarlos fácilmente. Por eso, su alta armadura cuerpo a cuerpo entre las unidades de asedio resulta más útil contra unidades más débiles como los Húsares y los Reclutas con karambit.",
+  "Los Trebuchets montados no necesitan Química para desbloquearse, por lo que tienen una gran ventaja al comienzo de la Edad Imperial como buena forma de repeler ataques de armas de asedio desde una distancia segura. Sin embargo, como cuestan comida en lugar de madera, la producción será un cuello de botella para los jugadores con economías más pequeñas."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originalmente, el Trebuchet montado no se beneficiaba de los bonus de equipo relacionados con unidades de camello. Con la actualización 153015, esto se corrigió."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, el área de casillas de fuego persistente aumentó de 0,65 a 0,7, y la duración del fuego persistente aumentó de 8 segundos a 10 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Trebuchet montado queda excluido específicamente de ganar ataque cuerpo a cuerpo con la línea de tecnologías de Forja, a pesar de ser una unidad de caballería que inflige ataque cuerpo a cuerpo.",
+  "Los Trebuchets montados tampoco se benefician de Caballería ordo, porque no tienen definidas las propiedades que ayudan a otras unidades de caballería a beneficiarse de la tecnología.",
+  "Si el Trebuchet montado se asigna a una civilización con Pureza de sangre mediante el Editor de escenarios, ganará +20 puntos de vida.",
+  "Las unidades de la IA enemiga no intentan esquivar los proyectiles de los Trebuchets montados, a diferencia de otras unidades de asedio similares como los Lanzapiedras, la línea del Cañón de asedio, la línea de la Mangana, etc. Esto se debe a que es una caballería cuerpo a cuerpo de proyectiles, como el Mameluco, y no un arma de asedio.",
+  "La unidad única no es de origen kitán. En realidad, el Trebuchet montado se basa en el regimiento militar tangut Boxi (泼喜, 潑喜), cuyos soldados usaban camellos equipados con catapultas en miniatura o largas hondas de vara a la espalda.",
+  "La unidad única es uno de los dos elementos de la civilización tangut que se incorporaron a los Kitán (el otro es el diseño del Castillo)."
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "tipo": "unidade",
+ "titulo": "Flaming Camel",
+ "url": "https://ageofempires.fandom.com/wiki/Flaming_Camel",
+ "visao": [
+  "Das Brandkamel ist die zweite einzigartige Einheit der Tataren in Age of Empires II: Definitive Edition und wurde mit Update 36202 hinzugefügt. Es ist ein berittener Petardier, der in der Imperialzeit in der Waffenschmiede ausgebildet werden kann.",
+  "Das Brandkamel sieht aus wie ein Trampeltier, das Haufen von Stroh trägt, die sich bei jeder Bewegung entzünden. Wenn es den Feind angreift oder getötet wird, verschwindet das Brandkamel in einer Explosion und fügt dabei allen Feinden in der Nähe Nahkampfschaden zu.",
+  "Anders als die meisten anderen einzigartigen Einheiten hat es keine Elite-Aufwertung.",
+  "Brandkamele werden nicht als Kavallerieeinheiten eingestuft, sondern nur als berittene Einheiten. Daher profitieren sie weder von Schmiedekunst noch von Schuppenpz. für Pferde. Auch die Seidenrüstung hat keinen Einfluss auf sie. Es gibt keine Möglichkeit, ihre Rüstung zu erhöhen.",
+  "Es ist ratsam, Brandkamele gegen große Kontingente berittener Einheiten einzusetzen, obwohl sie dabei explodieren. Ihr Bonusschaden erlaubt es ihnen, die meisten Arten berittener Einheiten mit zwei oder drei Schlägen zu töten und dabei zugleich allen feindlichen Einheiten in der Nähe Flächenschaden zuzufügen.",
+  "Brandkamele gehören zu den besten Kontern gegen dicht gedrängte Gruppen von Kriegselefanten, Elefantenreitern, Ballistenelefanten, Elefantenbogenschützen und Belagerungselefanten, wobei jeder Schlag gegen diese Einheiten insgesamt mindestens 200 Angriff verursacht (auch wenn Rüstung und Explosionsabstand den verursachten Schaden verringern können). Für einen tatarischen Spieler ist es daher sehr sinnvoll, Brandkamele gegen Zivilisationen einzusetzen, die Zugang zu einer Elefanteneinheit haben. Beim Einsatz gegen berittene Einheiten ist es ratsam, sie mit Schweren Kamelreitern zu unterstützen, damit diese die Einheiten erledigen können, die die Detonation überleben.",
+  "Wie Petardiere sind Brandkamele Einheiten für den einmaligen Gebrauch. Dennoch sind Brandkamele ihnen in der Rolle gegen Gebäude unterlegen. Sie kosten außerdem Gold und haben nur einen Einsatz: Ihr Vorgehen muss klug gewählt werden und/oder mit angemessener Unterstützung anderer Einheiten erfolgen. Wie zu erwarten, können Pikeniere und Elite-Plänkler kosteneffizient gegen sie sein.",
+  "Brandkamele haben keine Pfeilrüstung und profitieren nicht von Rüstungstechnologien, sodass sie von Fernkampfeinheiten schnell zerstört werden. Die Erforschung von Pferdehaltung kann das stark ausgleichen und stellt eine große Bedrohung für große Gruppen berittener Bogenschützen dar, wenn der Gegner sie unbeaufsichtigt lässt. Das verschafft ihnen als Einheitenkiller einen Vorteil gegenüber Petardieren (ähnlich wie der Schwere Brander, nur landgestützt). Ebenso gleicht die Nutzung der Geschwindigkeit der Brandkamele ihre relative Wirkungslosigkeit gegen Gebäude aus, da der Pfeilbeschuss durch Verteidigungsgebäude wie Burgen minimiert wird und so unnötige Verluste vermieden werden.",
+  "Brandkamele schneiden gegen Gebäude mäßig gut ab, da sie +200 Bonusschaden gegen die Rüstungsklasse Alle Gebäude verursachen. Als Belagerungseinheit müssen sie als Unterstützungseinheit eingesetzt werden, um eine gegnerische Siedlung zu schwächen oder zu erledigen, aber sie sind nicht sehr effektiv. Im Vergleich zum Petardier verursacht das Brandkamel nur 40 % Schaden an Gebäuden. Anders gesagt verursacht der Petardier im Vergleich zum Brandkamel 250 % Schaden an Gebäuden. Da Letzteres +23,5 % Ressourcen kostet (+50 % Gold), ist es gegen Gebäude nicht einmal kosteneffizient. Zur Orientierung: Ein Hauptturm kann mit 4 Petardieren oder 10 Brandkamelen zerstört werden. Gegen Mauern und Tore werden die Zahlen noch schlechter, da der Petardier dort zusätzliche 900 Angriff hat."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Ursprünglich waren Brandkamele für keine Zivilisation verfügbar, sondern nur eine Einheit der Kampagnen und des Szenario-Editors. Mit Update 36202 stehen sie den Tataren nach der Erforschung von Belagerungskunst der Timuriden zur Verfügung, wobei die meisten ihrer Werte als Voraussetzung überarbeitet wurden.",
+    "Mit Update 36906 profitieren Brandkamele vom indischen Teambonus. Die Schaltfläche des Brandkamels kollidiert nicht mehr mit der Schaltfläche „Zurück an die Arbeit“ in der Burg.",
+    "Ursprünglich hatten Brandkamele einen Angriffsbonus von +80 gegen Elefanten und einen Explosionsradius von 1,5. Mit Update 39284 wurde der Angriffsbonus auf +130 und der Explosionsradius auf 2 erhöht.",
+    "Brandkamele verursachen 100 Bonusangriff gegen Gebäude."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 verursachen Brandkamele 25 Bonusangriff gegen Belagerungseinheiten und 200 Bonusangriff gegen Gebäude. Die Erhöhung des Angriffsbonus durch Belagerungsingenieure blieb jedoch unverändert, sodass die prozentuale Steigerung auf 20 % sank. Mit Update 73855 wurde sie auf 40 % korrigiert."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 107882 benötigt das Brandkamel Belagerungskunst der Timuriden nicht mehr, um in Burgen ausgebildet zu werden, sondern steht nun sofort in der Waffenschmiede zur Verfügung, sobald die Imperialzeit erreicht ist. Die Ausbildungszeit des Brandkamels wurde von 20 Sekunden auf 30 Sekunden erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Brandkamele sind die dritte Einheit des Szenario-Editors, die zu einer regulären Einheit wurde. Ginete und Belagerungstürme gingen ihnen voraus, Legionäre und Drachenschiffe folgten ihnen.",
+  "Da Brandkamele vor Update 107882 in der Burg ausgebildet wurden, waren die Tataren die einzige Zivilisation, die zwei verschiedene einzigartige Einheiten regulär in der Burg ausbilden konnte.",
+  "Das Brandkamel war die erste einzigartige Einheit, für die eine Technologie freigeschaltet werden musste (Belagerungskunst der Timuriden). Danach folgten die Flämischen Milizsoldaten (Flämische Revolution). Mit Victors and Vanquished haben sie diesen Status verloren.",
+  "Das Brandkamel ist eine der Einheiten mit den wenigsten möglichen Technologien, da es nur von Zuchtauswahl, Hingabe, Pferdehaltung und Belagerungsingenieuren beeinflusst wird.",
+  "Mit Update 36202 belegte die Schaltfläche „Brandkamel erschaffen“ im Interface denselben Platz wie die Schaltfläche „Besetzen“, wenn Dorfbewohner in der Burg stationiert waren. Das blockierte die Möglichkeit, Brandkamele herzustellen, selbst wenn das Standard-Tastenkürzel der Einheit neu belegt wurde. Dieser Fehler wurde mit Update 36906 behoben.",
+  "Sizilianische Brandkamele werden vom versteckten Schadenswiderstandsbonus beeinflusst, da der Bonus Petardiere betrifft. Entgegen der Beschreibung des Bonus betrifft er daher in Nicht-Standardspielen eine Belagerungseinheit.",
+  "Mit der Veröffentlichung von Dynasties of India wurden Brandkamele immun gegen rüstungsignorierende Angriffe, obwohl sie ohnehin keine Rüstung haben.",
+  "Das Brandkamel ist eine von drei militärischen Landeinheiten, die beim Erschaffen nicht den üblichen Militärton abspielen; die anderen sind die Kamelreiter-Linie und der Tribok.",
+  "Wenn ein Brandkamel benutzt wird, um ein Gebäude oder eine Einheit in die Luft zu sprengen, zählt es in den Spielerstatistiken nicht als verlorene Einheit.",
+  "Seit Update 107882 verwandelt der Cheatcode „cameleon“ alle Kameleinheiten des Spielers in Brandkamele.",
+  "Selbst nach vielen Änderungen gehören Brandkamele weiterhin zu den am seltensten genutzten einzigartigen Einheiten, da ihre Hauptrolle darin besteht, Kavallerie- und Elefanteneinheiten zu kontern, was bequemer durch Hellebardiere erledigt werden kann. Außerdem machen sie die Selbstmordeinheit zu teuer und zu zerbrechlich für den allgemeinen Einsatz."
+ ]
+}

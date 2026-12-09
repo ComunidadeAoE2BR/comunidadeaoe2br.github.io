@@ -1,0 +1,83 @@
+{
+ "tipo": "unidade",
+ "titulo": "Flemish Militia",
+ "url": "https://ageofempires.fandom.com/wiki/Flemish_Militia",
+ "visao": [
+  "Le Milicien flamand est la deuxième unité unique des Bourguignons dans Age of Empires II: Definitive Edition - Lords of the West, disponible aux Casernes dès l'Âge féodal. C'est une unité d'infanterie située quelque part entre les lignées des Lanciers et des Miliciens. Il gagne des améliorations de statistiques gratuites en changeant d'âge. Contrairement à la plupart des unités uniques, il n'a pas d'amélioration d'élite.",
+  "Avec 1 d'armure de mêlée et perforante de plus que les Lanciers (ainsi qu'une meilleure cadence de tir), le Milicien flamand a un avantage décisif au combat contre les unités à pied (sauf les Moines) et les unités de siège. D'un autre côté, les Lanciers offrent un meilleur rapport par ressource dépensée, en raison du coût en or du Milicien flamand comparé au coût en bois du Lancier. Face au Milicien flamand, le Lancier, avec ses statistiques faibles et sa cadence de tir lente de 3, se comporte mal contre toutes les unités militaires non montées.",
+  "Le Milicien flamand partage la faiblesse commune de l'infanterie face aux unités de siège et aux fortifications. Il est aussi inefficace contre les Cataphractaires, qui absorbent tous ses dégâts bonus. Les Samouraïs sont aussi très efficaces, car le Milicien flamand est traité comme une unité unique. Les Frondeurs et les Canonniers à main viennent aussi à bout de lui relativement facilement."
+ ],
+ "historia": [
+  "Aux XIIe et XIIIe siècles, les villes flamandes devenaient de plus en plus riches et attiraient de plus en plus de gens de la campagne. Les villes commençaient aussi à s'organiser militairement et établirent des milices urbaines.",
+  "Tous les hommes valides pouvaient être appelés à servir dans l'armée de la ville en temps de troubles, et le gouvernement de la ville tenait des registres des noms des bourgeois et des artisans soumis au service militaire. Au début du XIIIe siècle, ils s'organisaient principalement selon le quartier où ils vivaient, mais vers la fin du siècle, ils se regroupaient selon le métier auquel ils appartenaient. La ville fournissait l'équipement et les armes, mais la plupart des gens possédaient leur propre armure et la gardaient chez eux.",
+  "Une milice urbaine est divisée en un certain nombre de plis. Un pli compte environ 600 hommes et est composé proportionnellement de contingents de bourgeois (par quartier) et d'artisans (par métier). Plus le groupe de population est important, plus il doit fournir de guerriers. Les tisserands forment traditionnellement le plus grand groupe d'un pli. En temps de guerre, ces plis sont combinés pour former la milice. Selon l'ampleur de la campagne, le gouvernement de la ville peut mobiliser un ou plusieurs plis. Bruges, par exemple, peut déployer environ 12 plis au début du XIVe siècle, et est capable de rassembler une force maximale de plus de 7 000 hommes.",
+  "La tâche principale de la milice urbaine est de défendre les remparts de la ville contre les attaquants ennemis. Le monarque territorial peut réclamer les diverses milices urbaines pour défendre ses frontières. Toutefois, il ne peut pas les déployer à l'étranger sans le consentement des échevins."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Au départ, les Miliciens flamands ont +12 d'attaque contre la cavalerie, +8 contre les éléphants, et +8 d'attaque contre les unités de chameaux et les navires. Avec la mise à jour 47820, ils ont +8 d'attaque contre la cavalerie et +6 d'attaque contre les chameaux et les navires.",
+    "Au départ, les Miliciens flamands ont +2 de dégâts contre les bâtiments standard. Avec la mise à jour 50292, ce bonus a été supprimé.",
+    "Les Miliciens flamands coûtent 60 nourriture, 25 or, sont entraînés au Forum, ont 75 points de vie, 12 d'attaque, 1 d'armure perforante, et une vitesse de déplacement de 0,9."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, les Miliciens flamands coûtent 50 nourriture, 15 or, sont entraînés aux Casernes, ont 60 points de vie, 11 d'attaque et 0 d'armure perforante."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Miliciens flamands sont disponibles dès l'Âge féodal sans aucun prérequis, coûtent 30 nourriture, 30 or, et ont 45 points de vie et 1 d'armure perforante. Ils gagnent aussi la classe d'armure des Lanciers. Leurs statistiques à l'Âge impérial sont en grande partie inchangées, mais ils sont plus faibles à l'Âge des châteaux, et encore plus à l'Âge féodal, l'unité bénéficiant d'améliorations de statistiques gratuites en changeant d'âge. Le bonus d'attaque contre les éléphants est réduit à 6."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, les Miliciens flamands coûtent 30 nourriture, 25 or. La classe d'armure des Lanciers est retirée."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286, les Miliciens flamands ont une vitesse de déplacement de 0,94."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les points de vie des Miliciens flamands de l'Âge féodal passent de 45 à 40."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872,",
+    "Le coût des Miliciens flamands passe de 30 nourriture, 25 or à 35 nourriture, 25 or.",
+    "Le temps d'entraînement des Miliciens flamands de l'Âge féodal passe de 14 secondes à 16 secondes."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'unité est armée d'un goedendag, une arme utilisée par l'armée flamande du XIIe siècle jusqu'à la fin du XIVe siècle.",
+  "L'arme était peu coûteuse à fabriquer et efficace contre la cavalerie. Elle est le plus souvent confondue avec le fléau ou l'étoile du matin. Aucun goedendag n'a survécu ; seuls quelques vestiges archéologiques ont été retrouvés et sont exposés au musée Kortrijk 1302.",
+  "L'utilisation la plus notable de l'arme eut lieu durant la guerre franco-flamande, où les rebelles flamands menés par Guillaume de Juliers et Gui de Dampierre, assistés de Pieter De Coninck et Jan Breydel, combattirent le roi Philippe IV de France. Pendant la guerre, à la bataille des Éperons d'or en 1302, l'infanterie flamande (maniant des piques et des goedendags) infligea de lourdes pertes à la cavalerie française.",
+  "D'ordinaire, les chevaliers de haut rang étaient capturés et rançonnés contre de fortes sommes d'argent. Mais les Flamands avaient reçu l'ordre strict de n'épargner personne. En conséquence, des chevaliers morts jonchaient le champ de bataille, et les Flamands trouvèrent environ 500 éperons d'or sur leurs cadavres, ce qui donna son nom à la bataille. Golden Spurs est aussi le nom du succès en jeu qu'on obtient en transformant au moins 50 Villageois en Miliciens flamands grâce à la recherche de Révolution flamande.",
+  "La tenue du Milicien flamand semble basée sur le livre publié par Osprey « French Medieval Armies 1000–1300 ».",
+  "Les Miliciens flamands masculins et féminins utilisent la même icône, représentant la version masculine, contrairement aux Villageois.",
+  "La milice urbaine flamande était décemment protégée pour son époque, portant un gambison descendant aux genoux et un haubert aux genoux, des chausses de mailles, une coiffe de mailles et une cervelière, ce qui lui donnait presque le même niveau de protection que les chevaliers des ordres militaires.",
+  "Le Milicien flamand est l'une des quatre seules unités terrestres entraînables à avoir plusieurs apparences, les autres étant le Villageois, le Moine et la Charrette de commerce.",
+  "La Milicienne flamande est l'une des quatre seules unités féminines ordinaires du jeu, les autres étant la Villageoise, le Gbeto et le Moine sud-américain. Cependant, la version féminine ne peut pas être entraînée, car elle ne provient que de Révolution flamande.",
+  "Le Milicien flamand était l'une des seules unités uniques à nécessiter une technologie unique pour être débloquée, l'autre étant le Chamelier incendiaire avec Arme de siège timuride.",
+  "Avant la mise à jour 81058, le Milicien flamand était la seule unité militaire pouvant être entraînée au Forum.",
+  "Le Milicien flamand est la seule amélioration d'unité vers une unité ordinaire qui subit des dégâts bonus des Samouraïs.",
+  "Avant la mise à jour 81058, le Milicien flamand était la seule unité dont la vitesse de création ne pouvait jamais être améliorée.",
+  "Bien qu'il y ait des Miliciennes dans le jeu, il n'existe aucune preuve ni aucun élément historique indiquant que des femmes aient rejoint la milice.",
+  "Bien que le Milicien flamand parle français, il serait plus fidèle historiquement qu'il parle flamand.",
+  "Depuis la mise à jour 107882, le code de triche « grab your pitchforks » transforme tous les Villageois du joueur en Miliciens flamands.",
+  "Le Sergent, l'Éclaireur de chamellerie et le Milicien flamand sont les seules unités uniques qui peuvent être entraînées à l'Âge féodal."
+ ]
+}

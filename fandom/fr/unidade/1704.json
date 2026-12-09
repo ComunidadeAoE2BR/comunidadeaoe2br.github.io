@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hussite Wagon",
+ "url": "https://ageofempires.fandom.com/wiki/Hussite_Wagon",
+ "visao": [
+  "Le Chariot hussite est la première unité unique des Bohémiens dans Age of Empires II: Definitive Edition - Dawn of the Dukes. C'est une arme de siège à poudre dotée de nombreux points de vie et d'une forte armure perforante, capable de protéger les unités placées derrière elle en divisant par deux les dégâts des projectiles ennemis qui la traversent.",
+  "Les Chariots hussites peuvent être améliorés en Chariots hussites d'élite à l'Âge impérial.",
+  "Le Chariot hussite peut être vu comme une « tour mobile », avec sa forte armure perforante et sa capacité à protéger les unités. Pour faciliter cela, lorsqu'on sélectionne un groupe mixte d'unités qui les inclut et qu'on les place en formation, les Chariots hussites sont toujours placés devant les autres unités à distance, mais derrière les unités de mêlée. Rien que pour cette capacité, cette unité est conçue pour être un bon complément des unités à distance bohémiennes, car elle les protège des attaques à distance. La formation d'unités « Boîte » est utile pour abriter des unités derrière des Chariots hussites (l'un des seuls cas réellement utiles, voire le seul, de cette formation peu employée).",
+  "Bien que leur nom ressemble à celui du Chariot de guerre coréen, ils ne sont classés ni comme archers ni comme cavalerie. Ils ne subissent donc pas de dégâts bonus de la part des Hallebardiers, des Chameliers lourds ou des Tirailleurs d'élite.",
+  "Surtout pour les joueurs plus expérimentés, la capacité du Chariot hussite peut être difficile à exploiter dans une vraie partie, en raison de l'absence volontaire de micro-gestion qu'elle exige ainsi que de sa nature sacrificielle, vu son coût relativement élevé. De plus, le Chariot hussite attirera généralement les tirs des unités ennemies à cause de sa position, de sorte que sa capacité peut être superflue. En pratique, il sert d'équivalent d'un Tirailleur ou d'un bélier, absorbant le feu ennemi, plutôt que d'unité de dégâts dédiée à part entière. Dans l'ensemble, s'il peut être utile contre les unités à distance, le Chariot hussite n'est en aucun cas un élément indispensable de l'armée bohémienne de fin de partie.",
+  "Le Chariot hussite peut être envoyé dans la base ennemie pour harceler son économie. Grâce à sa grande résistance, il demande un investissement de la part de l'ennemi pour être éliminé, et les problèmes d'attaque de l'unité sont moins sensibles contre les Villageois. Plusieurs chariots peuvent paralyser complètement l'économie ennemie pendant un court moment. Cependant, les Villageois ont reçu un bonus de +6 contre les Chariots hussites avec le patch The Mountain Royals, passant de 2 à 8 dégâts par attaque contre eux. Avec l'affaiblissement combiné des points de vie et des valeurs d'attaque du Chariot hussite, il est déconseillé de se dresser face à un rush défensif de Villageois. La perturbation économique peut valoir la peine si elle peut se prolonger un certain temps, mais face à un adversaire qui produit des Villageois dans 4 Forums ou plus, les dégâts pourraient être rapidement atténués, ce qui signifie que c'est probablement une perte nette à cause du coût élevé de l'amélioration et de la mise en jeu des Chariots hussites. Surveillez bien les chariots pour en tirer le meilleur parti."
+ ],
+ "historia": [
+  "Un chariot de guerre européen médiéval fut mis au point pendant les guerres hussites vers 1420 par les forces hussites en révolte en Bohême. C'était un lourd chariot muni de flancs protecteurs percés de meurtrières et d'une grande puissance de feu, fournie soit par un canon, soit par un groupe de tireurs à main, d'archers et d'arbalétriers, soutenus par une infanterie armée de lances, de piques et de fléaux. Des groupes de chariots pouvaient former des ouvrages défensifs, mais ils servaient aussi de points d'appui pour des formations ou de puissance de feu dans des mouvements en tenaille. Cet usage précoce de la poudre et ces tactiques innovantes aidèrent une infanterie largement paysanne à repousser les attaques des forces bien plus nombreuses de chevaliers montés du Saint Empire romain germanique.",
+  "Après les guerres hussites, ils restèrent en usage comme arme tactique spéciale des mercenaires bohémiens, qui l'emportaient contre les chevaliers ou les fantassins."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005 :",
+    "Les Chariots hussites réduisent correctement les dégâts des attaques de zone (dégâts d'explosion) et des attaques de Scorpion.",
+    "La vitesse de déplacement est réduite (0,85 → 0,8).",
+    "Le bonus d'attaque du Canon à bombarde bourguignon augmente correctement les dégâts infligés aux Chariots hussites.",
+    "Les Chariots hussites ont un nouveau graphisme de projectile pour mieux les distinguer des projectiles du Mangonneau."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, les Chariots hussites résistent désormais aux attaques qui ignorent l'armure, comme les bâtiments."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863, le délai d'image du Chariot hussite passe de 30 à 20.",
+    "Avec la mise à jour 93001, le Chariot hussite (d'élite) :",
+    "Points de vie réduits de 200 (250) à 180 (230).",
+    "Attaque réduite de 17 (20) à 11 (13).",
+    "Nombre de projectiles secondaires augmenté de 3 à 5.",
+    "Attaque des projectiles secondaires augmentée de toujours 2 (ignore l'armure) à 4 (6) perforants (affectés par l'armure), avec un bonus de +3 contre tous les bâtiments et +3 contre les béliers.",
+    "Tous les projectiles sont tirés en même temps."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 99311, les points de vie du Chariot hussite passent de 180 à 160, l'attaque de 11 à 10, et le temps d'entraînement augmente de 21 secondes à 26 secondes."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283, le temps d'entraînement du Chariot hussite passe de 26 secondes à 30 secondes."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, les dégâts des projectiles secondaires du Chariot hussite (d'élite) passent de 4 (6) à 3 (5)."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, le coût du Chariot hussite (d'élite) passe de 110 de bois, 70 d'or à 110 de bois, 80 d'or."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le Chariot hussite n'a aucun animal de trait pour le tirer.",
+  "Dans Age of Empires III, ils apparaissent sous la forme du chariot de guerre allemand, ainsi que de l'unité mercenaire de chariot fortifié.",
+  "Avec l'Éléphant à baliste, le Chariot hussite est la seule arme de siège à distance qui n'a pas de portée minimale.",
+  "Avec le Ribaudequin, le Chariot hussite est la seule unité unique du Château qui ne peut pas être soignée par un Moine.",
+  "Le Chariot hussite est l'une des deux seules unités à distance dont les projectiles ont des tailles différentes (l'autre étant le Lou chuan de Wu avec Tigre assis). Leur projectile principal est à peu près aussi gros que le projectile individuel d'un Onagre, tandis que leurs projectiles supplémentaires sont à peu près aussi gros que ceux d'un Canonnier à main.",
+  "Contrairement à la lignée du Mangonneau ou aux Ribaudequins, qui ont la classe d'unité « Siège », le Chariot hussite a la classe d'unité « Baliste » (comme la lignée du Scorpion). Les unités de l'IA sont programmées pour esquiver les projectiles des unités de « Siège » comme les Mangonneaux et les Canons à bombarde, mais elles n'esquivent pas les attaques des unités « Baliste » comme les Scorpions et les Chariots hussites.",
+  "Bien que superficiellement similaire, le Chariot de guerre coréen est un archer monté, et non une unité de siège.",
+  "Des véhicules similaires, utilisés comme fortifications défensives mobiles, sont apparus en Russie, en Chine et dans l'Empire ottoman entre le XVe et le XVIIe siècle."
+ ]
+}

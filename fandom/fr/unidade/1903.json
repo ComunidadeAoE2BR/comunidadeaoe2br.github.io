@@ -1,0 +1,41 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Fire Lancer",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Fire_Lancer",
+ "visao": [
+  "Le Lancier de feu d'élite est une unité d'infanterie d'Age of Empires II: Definitive Edition, ajoutée avec la mise à jour 141935. Il peut être amélioré à partir du Lancier de feu aux Casernes une fois l'Âge impérial atteint. C'est une unité régionale, disponible pour les Chinois, les Jürchen, les Khitan, les Coréens et les Vietnamiens.",
+  "Le Lancier de feu d'élite est la seule infanterie du jeu, avec la Troupe du Foyer saxonne, qui ne coûte pas de nourriture. Il dispose d'une attaque à distance spéciale, ce qui en fait l'une des rares unités du jeu capables d'infliger des dégâts perforants et de mêlée, mais pas en même temps. Leur attaque à distance chargée fonctionne très bien contre les masses d'unités, en particulier les unités lentes comme les autres unités d'infanterie. Cela signifie qu'ils peuvent être un contre aux unités d'infanterie comme les Chevaliers teutoniques si le joueur les micro-gère correctement et emploie des tactiques de harcèlement.",
+  "Malgré leur capacité à harceler certaines autres unités d'infanterie, les Lanciers de feu d'élite doivent éviter le combat direct contre l'infanterie lourde à cause du fort bonus d'attaque que celle-ci a contre eux. Ils doivent aussi éviter les affrontements avec le Condottière (à cause de son bonus d'attaque anti-poudre) et les unités ayant des bonus d'attaque contre l'infanterie, comme les Canonniers à main.",
+  "En mêlée, le Lancier de feu d'élite est un bon contre aux unités de cavalerie. Cependant, les Hallebardiers restent bien meilleurs dans ce rôle.",
+  "Le Lancier de feu d'élite est une unité très polyvalente, capable de faire face à la plupart des compositions d'armée s'il est bien soutenu par des unités qui couvrent ses faiblesses."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "À l'origine, le Lancier de feu d'élite coûtait 40 de bois, 50 d'or. Avec la mise à jour 147949, il coûte 40 de bois, 45 d'or.",
+    "Vietnamiens : les Lanciers de feu d'élite (ainsi que les Kipchaks et les unités du Camp de tir à l'arc) ont +20 % de points de vie."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les Lanciers de feu d'élite coûtent 45 de bois, 45 d'or."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Vietnamiens : avec la mise à jour 185872, le bonus de +20 % de points de vie ne s'applique plus aux Lanciers de feu d'élite."
+   ]
+  }
+ ],
+ "trivia": [
+  "C'est la seule lignée d'unités des Casernes qui ne coûte pas de nourriture.",
+  "Avec la Troupe du Foyer, c'est la seule lignée d'unités d'infanterie dans ce cas.",
+  "Aucune des civilisations ayant accès à la lignée du Lancier de feu n'a accès à Rédemption.",
+  "La capacité de tirer un coup chargé avant d'attaquer est semblable à celle du Guerrier oromo éthiopien et du Mousquetaire royal d'Age of Empires III: Definitive Edition, qui lancent tous deux une attaque à distance chargée initiale avant d'engager la mêlée.",
+  "Le design de l'arme du Lancier de feu d'élite dans le jeu est basé sur une illustration de lance à feu du Wubei Zhi."
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "tipo": "unidade",
+ "titulo": "Rocket Cart",
+ "url": "https://ageofempires.fandom.com/wiki/Rocket_Cart",
+ "visao": [
+  "Le Chariotfusée est une arme de siège à poudre introduite avec la mise à jour 141935 d'Age of Empires II: Definitive Edition. Il peut être entraîné à l'Atelier de siège à partir de l'Âge des châteaux, et remplace le Mangonneau pour les civilisations qui l'ont, dont il remplit la fonction. Il tire plusieurs projectiles principaux, comme le Dromon (et contrairement au Chu Ko Nu), dans la zone ciblée, infligeant des dégâts de zone. Il peut être amélioré en Chariot-fusée lourd à l'Âge impérial.",
+  "C'est une unité régionale disponible pour les Chinois, les Jürchen, les Khitan et les Coréens.",
+  "Le Chariotfusée joue un rôle similaire à celui du Mangonneau : il convient bien pour combattre des groupes d'unités à distance et est modérément anti-bâtiment. Par rapport au Mangonneau, les Chariotfusées infligent nettement plus de dégâts aux groupes d'unités blindées, car leurs attaques ignorent l'armure, et tirent un peu plus vite. Cependant, cette même dépendance à de nombreuses attaques plus faibles rend aussi le Chariotfusée moins efficace contre les bâtiments avec Maçonnerie, puisque Maçonnerie annule en pratique les dégâts bonus contre les bâtiments une fois par projectile et que l'effet d'ignorance de l'armure ne fonctionne pas sur les bâtiments. Ainsi, comparer les dégâts de l'unité dépend beaucoup de l'armure des unités, le calcul devenant encore plus compliqué car le Chariotfusée recharge plus vite.",
+  "Dégâts mis à part, le Chariotfusée a un coût d'amélioration globalement plus élevé (mais reposant davantage sur le bois que sur la nourriture), -5 points de vie, +15 % de vitesse de création, -0,5 case (-16,6 %) de portée minimale, et la classe d'armure poudre par rapport au Mangonneau. La classe d'armure poudre fait des Condottières et des Hussards ailés des menaces majeures à surveiller.",
+  "Contrairement au Chariot-fusée lourd de l'Âge impérial, la seule différence notable propre à une civilisation pour les Chariotfusées de l'Âge des châteaux concerne les Jürchen, qui ont un accès plus précoce à Experts de siège et un champ de vision amélioré. Ce +1 de portée à l'Âge des châteaux est potentiellement important, car il permet au Chariotfusée de surpasser en portée tous les archers génériques avec Flèche à poinçon et les unités de siège de l'Âge des châteaux. Seuls les Scorpions alliés des Khmers, les archers à pied bretons, et les Tirailleurs aztèques et bretons peuvent égaler cette portée."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Les Chariotfusées coûtent 130 de bois, 155 d'or.",
+    "L'amélioration Chariot-fusée lourd coûte 800 de bois, 750 d'or.",
+    "Avec la mise à jour 153015, le coût de l'amélioration Chariot-fusée lourd est réduit à 800 de bois, 600 d'or."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les Chariotfusées coûtent 135 de bois, 155 d'or."
+   ]
+  }
+ ],
+ "trivia": [
+  "En tant qu'unité à poudre, le Chariotfusée ne profite pas de Chimie, bien qu'il utilise des projectiles explosifs.",
+  "Le Chariotfusée est basé sur le « nid d'abeilles » historique (chinois : 一窝蜂 / 一窩蜂 ; Yīwōfēng), un type de lance-roquettes multiple chinois ancien. Son nom fait référence à la volée groupée de flèches enflammées utilisée pour submerger les formations ennemies. De même, les Coréens utilisaient une arme similaire appelée hwacha.",
+  "Le Nid d'abeilles apparaît aussi dans Age of Empires IV.",
+  "Comme les Jürchen et les Khitan n'ont aucune apparition jouable dans les campagnes, le Chariotfusée et son amélioration ne sont disponibles que dans trois Batailles historiques, deux pour les Chinois et une pour les Coréens."
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Scout (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Scout_(Age_of_Empires_II)",
+ "visao": [
+  "O Batedor Águia é uma unidade de infantaria batedora de Age of Empires II HD: The Forgotten que pode ser treinada no Quartel assim que a Idade Feudal é alcançada. É uma unidade regional, disponível apenas para os Astecas e os Maias.",
+  "Quando foi introduzido, ele adotou o antigo visual do Guerreiro Águia, enquanto o próprio Guerreiro Águia e sua contraparte de Elite receberam um novo visual.",
+  "A linha das Águias substitui a cavalaria para as civilizações nativas americanas. Portanto, o Batedor Águia (Guerreiro Águia em The Conquerors) é a unidade de exploração delas. O Batedor Águia inicial começa na postura de unidade Manter Posição. Todos os Batedores Águia têm uma habilidade especial de Exploração Automática que pode ser ativada e desativada. Os Batedores Águia também não podem atacar caças tímidas, como o Cervo, o que antes de uma atualização[Quando?] era uma restrição apenas do Batedor Águia inicial.",
+  "Os Batedores Águia se movem rapidamente, têm longa Linha de Visão, resistência à conversão e bônus de ataque contra Monges. Eles também têm bônus de ataque contra Armas de Cerco e um pequeno bônus anti-cavalaria (na Idade dos Castelos), porém quase toda outra unidade de infantaria causa dano de bônus contra os Batedores Águia. Essencialmente, eles ajudam a compensar a falta de cavalaria dos Astecas e dos Maias.",
+  "Na sua introdução em The Forgotten, o Batedor Águia só estava disponível na Idade dos Castelos. Isso foi alterado em The African Kingdoms para dar às civilizações nativas americanas um substituto para o Batedor a Cavalo na Idade Feudal.",
+  "Na Idade das Trevas, os Batedores Águia se movem um pouco mais devagar, mas têm mais visão do que o Batedor a Cavalo (não aliado dos Mongóis) e o Batedor a Camelo. Combinando os dois, os Batedores Águia são os melhores batedores da Idade das Trevas. Eles também têm ótimas estatísticas de combate, vencendo os outros dois batedores e os Aldeões, se necessário. Esse é um dos motivos pelos quais as civilizações nativas americanas são consideradas ótimas na Idade das Trevas e no começo da Idade Feudal.",
+  "Na Idade Feudal, o Batedor Águia não ganha vantagem de combate, ao contrário do Batedor a Cavalo, mas recebe +3 de Linha de Visão no total. Eles são bem mais lentos do que o Batedor a Cavalo, mas é muito mais difícil neutralizá-los, já que não têm uma unidade de contra barata ou fácil de produzir. Para conter isso, os Batedores Águia são treinados muito lentamente. Consequentemente, para fazer um ataque rápido de Águias, o jogador precisará de pelo menos dois Quartéis. Isso parece muito, mas custa o mesmo que um Quartel e um Estábulo, que um jogador fazendo um ataque rápido de batedores construiria de qualquer forma (exceto Khmers e Cumanos).",
+  "Como as civilizações nativas americanas têm Batedores Águia em vez de um Batedor a Cavalo, explorar o mapa se torna diferente para elas, já que os Batedores Águia são mais lentos, mas têm uma Linha de Visão extensa. Como com todas as outras unidades de infantaria, pesquisar Escudeiros é importante, e Rastreamento é pesquisada de graça na Idade Feudal, o que torna a exploração ainda melhor.",
+  "A melhoria para Guerreiro Águia, embora barata, oferece apenas uma pequena melhoria (+5 PV, +1 de armadura de perfuração, +0,05 de velocidade e +1 de ataque contra todas as unidades montadas). Portanto, ela deve ser adiada em favor de treinar tropas e pesquisar tecnologias de uso mais amplo, como Escudeiros ou Armadura de Malha.",
+  "Em The Forgotten, os Batedores Águia só podiam ser treinados a partir da Idade dos Castelos, então era importante ter cuidado ao explorar ou entrar em combate para não perdê-lo.",
+  "Por causa da falta de contras na Idade Feudal, o Batedor Águia leva 50 segundos para ser treinado. Ao alcançar a Idade dos Castelos, o tempo de treinamento diminui para 35 segundos. O Batedor Águia também recebe +3 de ataque básico, além de +2 de bônus de ataque contra Cavalaria e +1 de bônus de ataque contra Unidades de Camelo e Navios."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Batedores Águia passam a estar disponíveis na Idade dos Castelos, onde levam 32 segundos para ser treinados.",
+    "A melhoria para Guerreiro Águia custa 300 de comida e 200 de ouro.",
+    "Os Batedores Águia custam 20 de comida e 50 de ouro.",
+    "Os Batedores Águia têm nível 8 de resistência à conversão (o que reduz a chance de conversão do padrão de 25% para 3%).",
+    "Os Batedores Águia ganham +1 de ataque contra navios ao alcançar a Idade dos Castelos.",
+    "Incas:",
+    "O Batedor Águia está disponível.",
+    "Couriers dá aos Batedores Águia +10% de velocidade de movimento."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Os Batedores Águia passam a estar disponíveis na Idade Feudal, onde são treinados em 60 segundos (na Idade dos Castelos, ainda são treinados em 32 segundos).",
+    "A melhoria para Guerreiro Águia custa 200 de comida e 200 de ouro.",
+    "Incas: Couriers dá +1 de armadura corpo a corpo / +2 de armadura de perfuração em vez de +10% de velocidade de movimento."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Com o patch 5.8:",
+    "Os Batedores Águia levam 35 segundos para ser treinados a partir da Idade dos Castelos.",
+    "A classe de armadura do Navio de Pesca é separada da classe de armadura de navios. Os Batedores Águia têm o mesmo bônus contra a nova classe de armadura que têm contra a classe de armadura de navios."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Os Batedores Águia têm -1 de Linha de Visão e de raio de busca apenas na Idade das Trevas."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 56005, os Batedores Águia têm a resistência à conversão padrão (nível 0), mas levam +4 segundos mínimos para serem convertidos."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, os Batedores Águia custam 25 de comida e 50 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 99311:",
+    "O modificador do tempo de conversão do Batedor Águia foi alterado para +3 mín./+1 máx., em linha com outras mudanças relacionadas ao tempo de conversão, garantindo que mantenham a faixa de 8 a 10 segundos de tempo de conversão.",
+    "Os Batedores Águia ganham nível 2 de resistência à conversão (o que reduz a chance de conversão do padrão de 38% para 19%)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, os Batedores Águia são treinados em 50 segundos na Idade Feudal."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Com a atualização 162286, os Batedores Águia custam 20 de comida e 50 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123:",
+    "Incas: Perdem o acesso ao Batedor Águia.",
+    "A classe de armadura do Navio de Pesca se tornou redundante e os Batedores Águia não têm mais nenhum bônus contra ela."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, o tempo de treinamento do Batedor Águia na Idade Feudal foi reduzido de 50 segundos para 46 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "Apesar de ter sido introduzido em The Forgotten, o Batedor Águia aparece com um ícone de The Conquerors no Editor de Cenários.",
+  "Isso ocorre porque ele é o Guerreiro Águia original de The Conquerors. Ele foi renomeado, e o Guerreiro Águia e o Guerreiro Águia de Elite de The Forgotten foram criados usando novas entradas de unidade.",
+  "Os Batedores Águia não ganham o ataque aumentado na Idade dos Castelos ao jogar com a opção de Árvore Tecnológica Completa ou se o jogador estiver jogando com uma civilização não nativa americana (pelo Editor de Cenários).",
+  "Na sociedade asteca, os Guerreiros Águia eram soldados de alta patente, não batedores. Os que de fato eram usados em missões de reconhecimento eram chamados de quimichtin (\"camundongos\")."
+ ]
+}

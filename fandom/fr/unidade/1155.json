@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Imperial Skirmisher",
+ "url": "https://ageofempires.fandom.com/wiki/Imperial_Skirmisher",
+ "visao": [
+  "Le Tirailleur impérial est une unité d'archer à pied anti-archers d'Age of Empires II HD: Rise of the Rajas. Il peut être obtenu, de façon unique, par les Vietnamiens et leurs alliés en améliorant le Tirailleur d'élite au Camp de tir à l'arc une fois l'Âge impérial atteint.",
+  "Le Tirailleur impérial est une unité unique partagée, c'est-à-dire qu'il est disponible pour tout joueur allié aux Vietnamiens (sauf les Turcs, qui ne peuvent pas entraîner de Tirailleurs d'élite) grâce à leur bonus d'équipe.",
+  "Les Tirailleurs sont très faibles face à tout sauf aux archers, à certaines unités à poudre comme les Canonniers à main et les Conquistadors, et (dans une certaine mesure) aux Piquiers. Avec une attaque faible et lente, ainsi qu'une portée minimale, ils n'infligent presque aucun dégât à l'infanterie et à la cavalerie. Néanmoins, leur bonus d'attaque contre les archers peut les rendre précieux contre tout adversaire qui utilise des archers, surtout si les bonus de civilisation du joueur profitent aux Tirailleurs.",
+  "Par rapport à son prédécesseur, le Tirailleur impérial a +1 d'attaque, +1 d'armure perforante, +1 de dégâts bonus contre les archers et +1 de dégâts bonus contre les archers de cavalerie. C'est une hausse notable face aux Arbalétriers lourds, dont il subit moitié moins de dégâts tout en infligeant environ 28,5 % de dégâts en plus. Comme les Tirailleurs impériaux ne coûtent pas d'or, ce sont des unités bon marché (« trash »), et ils deviennent donc particulièrement importants en fin de partie, quand l'or se raréfie. Le Tirailleur impérial a aussi un bonus d'attaque de +4 contre les Piquiers, ce qui permet à des groupes d'entre eux d'éliminer rapidement les Piquiers qui approchent, mais leur portée minimale et leur faible armure de mêlée les rendent assez vulnérables.",
+  "En tant que bonus d'équipe des Vietnamiens, les Tirailleurs impériaux ne peuvent être entraînés que si le joueur a un allié vietnamien (de la même façon que les Condottières et les Jinetes sont partagés avec les alliés) ou joue les Vietnamiens. Cependant, contrairement aux autres unités partagées, il faut le rechercher pour chaque joueur allié au Camp de tir à l'arc. C'est aussi une unité bon marché, ce qui le rend moins utile dans un environnement de parties par équipes que dans un 1 contre 1. Comme le Tirailleur impérial compte comme une unité générique, il n'est pas affecté par le bonus d'attaque des Samouraïs.",
+  "Malheureusement, les Turcs ne peuvent pas utiliser le Tirailleur impérial, car c'est une amélioration du Tirailleur d'élite, auquel les Turcs n'ont pas accès. En revanche, les autres civilisations peuvent en faire un excellent usage, surtout les Aztèques, les Britanniques, les Byzantins, les Dravidiens, les Incas, les Coréens, les Lituaniens et les Mayas ; les premiers en particulier, dont les Arbalétriers lourds sont plutôt médiocres, alors que les Tirailleurs impériaux dopés par Atlatl sont supérieurs à la plupart des égards, notamment en rentabilité, temps d'entraînement et bonus."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Dans les parties où l'Âge post-impérial est défini comme âge de départ, le Tirailleur impérial est recherché pour les Turcs, puisque la condition de recherche du Tirailleur d'élite est ignorée.",
+    "Les Tirailleurs impériaux n'ont pas de bonus d'attaque spécial contre les Lanciers et les Mamelouks."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Turcs : le Tirailleur impérial est désactivé dans l'arbre technologique, ce qui empêche entièrement sa recherche.",
+    "Lituaniens : avec la mise à jour 36906, Boucliers rectangulaires accorde +2 d'armure perforante au lieu de +1."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mayas : avec la mise à jour 44725, Javeliniers à hul'che est introduit pour remplacer Obsidian Arrows ; Javeliniers à hul'che améliore les Tirailleurs impériaux en leur faisant lancer un second projectile."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Incas :",
+    "Avec la mise à jour 61321, le nouveau bonus d'équipe donne aux Tirailleurs impériaux +2 de champ de vision.",
+    "Avec la mise à jour 81058, le bonus d'équipe est remplacé.",
+    "Avec la mise à jour 81058, les Tirailleurs impériaux reçoivent une nouvelle classe d'armure de Tirailleurs."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 95810, le bonus d'attaque du Tirailleur impérial contre les Lanciers passe de 3 à 4."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les dégâts bonus du Tirailleur impérial contre la classe d'armure des Mamelouks passent de 0 à +3."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le Tirailleur impérial lituanien a la plus haute armure perforante de toutes les unités non-siège du jeu, avec un total de 11.",
+  "Les Tirailleurs sont la troisième unité militaire la moins chère, à égalité avec la lignée des Lanciers, ne coûtant que 60 ressources et aucun or, derrière seulement le Milicien flamand et le Guerrier à karambit (qui coûtent respectivement 55 et 40 ressources, mais ne sont pas des unités bon marché).",
+  "Avec la mise à jour 44725, toutes les civilisations amérindiennes ont une technologie unique de l'Âge des châteaux qui améliore la puissance de combat des Tirailleurs."
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Scout",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Scout",
+ "visao": [
+  "El Explorador a camello es una de las tres unidades únicas de los Gurjara en Age of Empires II: Definitive Edition - Dynasties of India. Se puede entrenar en el Establo una vez alcanzada la Edad Feudal. Es la unidad exploradora única de los Gurjara, y es fuerte contra la Caballería de exploración (en la Edad Feudal) y débil contra los Lanceros.",
+  "Como todas las mejoras únicas, los Exploradores a camello no tienen versión de élite. Los Exploradores a camello se mejoran automáticamente a Jinetes de camello al alcanzar la Edad de los Castillos.",
+  "El Explorador a camello inicial empieza con la postura de unidad Mantener posición. Todos los Exploradores a camello tienen una habilidad especial activable de exploración automática. Los Exploradores a camello tampoco pueden atacar presas tímidas como los ciervos, algo que antes de una actualización[¿Cuándo?] era una restricción solo del Explorador a camello inicial.",
+  "En la Alta Edad Media, los Exploradores a camello se usan sobre todo como unidades de exploración, ya que no tienen un ataque lo bastante potente para ser una unidad de combate eficaz. Esto incluye también recoger ovejas y otros animales de rebaño, y localizar recursos para extraer oro y piedra. Los Exploradores a camello son tan buenos como la Caballería de exploración (salvo que esta última esté aliada con los Mongoles) para explorar. Tienen la misma velocidad de movimiento y el mismo campo de visión que la Caballería de exploración. Al atacar jabalíes enemigos, ambos los matan con los mismos golpes. Sin embargo, los Centros urbanos necesitan 12 flechas para matar Exploradores a camello, considerablemente menos que con otras unidades exploradoras. Además, no tienen ninguna bonificación de ataque en la Alta Edad Media, por lo que son inútiles para matar animales de rebaño enemigos (ya que hacen el daño base de 2). Lo único positivo del Explorador a camello frente a la Caballería de exploración es que el primero siempre gana un duelo en igualdad de condiciones.",
+  "Al investigar la Edad Feudal, los Exploradores a camello se mejoran automáticamente y ganan +2 de ataque, +1 de campo de visión, +0,25 de velocidad de movimiento y un enorme +5 de ataque contra caballería. Por ello, los Exploradores a camello sirven más como unidad anticaballería que como unidad exploradora, al repeler a la Caballería de exploración enemiga. Los Exploradores a camello son unidades muy buenas a comienzos de la Edad Feudal en partidas por equipos, ya que pueden matar a dos unidades de Caballería de exploración seguidas, y por tanto son una gran herramienta defensiva para todo el equipo. Como camellos, siguen muriendo ante los Lanceros y son débiles contra los arqueros, aunque no tanto como en la Edad de los Castillos (porque el Ballestero es mucho más fuerte que el Arquero). Al ser unidades rápidas y con muchos puntos de vida, son un buen contrarresto del Hostigador. Los Exploradores a camello en la Edad Feudal son mucho más difíciles de producir en masa, porque requieren más tiempo de creación, una buena economía de comida y una buena economía de oro, con lo que combinan todas las debilidades de producir en masa Exploradores águila y Caballería de exploración."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjara: originalmente, los Exploradores a camello tenían +50 % de daño adicional. Con la actualización 66692, se redujo a +40 %, lo que no cambió nada. Con la actualización 73855, se redujo a 20 %, reduciendo todas las bonificaciones de ataque en 1.",
+    "Solo el Explorador a camello inicial puede explorar automáticamente."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 111772, todos los Exploradores a camello tienen la habilidad de exploración automática."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015, el tiempo base de entrenamiento del Explorador a camello se redujo de 48 a 22 segundos. El ataque al alcanzar la Edad Feudal aumentó de 4 a 5."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Explorador a camello es la única unidad única que puede mejorarse a una unidad normal.",
+  "El Serjeant, el Explorador a camello y la Milicia flamenca son las únicas unidades únicas que se pueden entrenar en la Edad Feudal.",
+  "El Explorador a camello es la única unidad única que además es una unidad exploradora, ya que los Gurjara empiezan la partida con uno en lugar de la habitual Caballería de exploración.",
+  "Al igual que el Jinete de camello imperial, el Explorador a camello no tiene la clase de armadura de unidades únicas y no recibe daño adicional de los Samurai. Esto se debe a que no son unidades únicas puras, sino mejoras únicas.",
+  "La línea del Jinete de camello es una de las tres unidades militares que no emiten el sonido militar habitual al crearse; las otras son los Lanzapiedras y los Camellos llameantes.",
+  "El Explorador a camello emite los mismos efectos de sonido que el Jinete de camello de Age of Empires."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Iron Pagoda (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Iron_Pagoda_(Age_of_Empires_II)",
+ "visao": [
+  "La Pagode de fer est l'unité unique des Jürchen dans Age of Empires II: Definitive Edition - The Three Kingdoms. C'est une unité de cavalerie lourde qui peut être entraînée au Château une fois l'Âge des châteaux atteint.",
+  "Les Pagodes de fer peuvent être améliorées en Pagodes de fer d'élite à l'Âge impérial.",
+  "La Pagode de fer est une unité de cavalerie lourde, tout comme la lignée du Chevalier, que les Jürchen n'ont pas. Elle est entraînée en 14 secondes, ce qui est plutôt rapide pour des unités uniques de cavalerie. Compte tenu du temps d'entraînement de 30 secondes de la lignée du Chevalier, on voit qu'une production de Pagodes de fer au Château produira plus d'unités que deux productions de Chevaliers à l'Écurie. Les Jürchen n'ont aucune unité de cavalerie lourde à l'Écurie, il est donc de la plus haute importance d'entraîner des Pagodes de fer pour remplir ce rôle. Les Pagodes de fer coûtent +20 de nourriture et -20 d'or par rapport à la lignée du Chevalier, soit le même total de ressources, mais beaucoup plus orienté vers la nourriture. Cela les rend délicates à soutenir au début de l'Âge des châteaux, compte tenu aussi de la nécessité d'un Château, mais bien plus faciles à entraîner dans les phases plus tardives de la partie.",
+  "Les Pagodes de fer et les Pagodes de fer d'élite ont une capacité unique de bloquer les attaques de mêlée toutes les 40 et 30 secondes respectivement. On peut voir cette capacité de plusieurs façons. L'une consiste à imaginer que les Pagodes de fer gagnent des points de vie supplémentaires égaux aux dégâts infligés par l'unité ennemie. Cela les rend relativement plus fortes contre les unités à gros dégâts que contre celles à faibles dégâts. Une autre façon de voir cette capacité est que la Pagode de fer effectue un cycle de son attaque avant l'unité ennemie. De cette façon, elle est relativement plus forte contre les unités à faibles points de vie. Cependant, cette capacité met relativement longtemps à se recharger, elle n'affectera donc pas plus d'un coup par bataille. Les Pagodes de fer l'emporteront dans des affrontements de mêlée autrement serrés, mais les unités qui les contrent fortement resteront des contres durs. Cette capacité ne fonctionne pas contre les attaques à projectiles.",
+  "Leurs statistiques à l'Âge des châteaux sont bien plus comparables à celles du Cavalier, comme d'autres unités uniques de cavalerie lourde, telles que le Centurion et le Boyard. Même en les comparant au Cavalier, leurs statistiques ne s'alignent pas, certaines étant légèrement meilleures pour l'une ou l'autre unité, les différences les plus importantes étant +1 de champ de vision, -1/+1 d'armure et +0,05 de vitesse pour la Pagode de fer par rapport au Cavalier, ainsi que sa capacité unique de bloquer une attaque de mêlée. Si cette capacité ne fonctionne pas contre les attaques à projectiles, la Pagode de fer a une armure perforante de plus, ce qui la rend de toute façon meilleure contre les archers. Cependant, aucun de ces atouts ne fonctionne contre les attaques de mêlée à distance, comme celles du Mamelouk (qui contre fortement l'unité) et du Gbeto.",
+  "À l'Âge impérial, par rapport au Paladin, la plupart des statistiques s'alignent. Les deux unités ont le même champ de vision, le même temps de rechargement et la même armure. Alors que la différence de points de vie à l'étape précédente n'était que de cinq, elle atteint désormais 20. La Pagode de fer d'élite a -1 d'attaque de mêlée par rapport au Paladin. Elle reste plus rapide, et sa capacité se recharge aussi 20 % plus vite. Cependant, la différence la plus importante à ce stade est que l'amélioration Pagode de fer d'élite est un peu moins chère et bien plus rapide à rechercher, à l'image des améliorations d'élite des autres unités uniques de cavalerie. De plus, comme les améliorations des unités qui les contrent fortement, comme le Chamelier lourd et le bonus d'attaque du Hallebardier, deviennent bien plus puissantes, la capacité de la Pagode de fer d'élite annule plus que la différence de 20 points de vie. Les Pagodes de fer sont extrêmement vulnérables à la conversion, car elles n'ont ni Foi ni Hérésie.",
+  "Pour compenser leurs contres habituels, les Pagodes de fer peuvent être associées au Lancier ou au Lancier de feu (qui profitent aussi du bonus de vitesse d'attaque de 25 %) contre les Chameliers et les unités de cavalerie plus fortes, tandis que le Grenadier et le Chariotfusée peuvent mieux gérer l'infanterie et les Tirailleurs. Comme les deux unités infligent des dégâts alliés, l'un des bonus de civilisation des Jürchen aide à les réduire de 50 %. Même les Tirailleurs du joueur, qui sont entièrement améliorables, peuvent servir à gérer les Lanciers et les archers délicats, comme l'Arbalétrier génois et l'Archer composite."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "La capacité de la Pagode de fer (d'élite) se recharge en 60 (50) secondes et a une cadence de tir de 1,9.",
+    "Avec la mise à jour 147949, la capacité de la Pagode de fer (d'élite) se recharge en 40 (30) secondes.",
+    "L'amélioration Pagode de fer d'élite coûte 950 de nourriture, 750 d'or. Avec la mise à jour 147949, elle coûte 950 de nourriture, 550 d'or."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286, les Pagodes de fer (d'élite) ont une cadence de tir de 1,728."
+   ]
+  }
+ ],
+ "trivia": [
+  "La vitesse d'attaque de base des Pagodes de fer est plus lente que celle des autres unités de cavalerie non-siège du jeu, avec un temps de rechargement de 2,16 secondes ; seuls les Konniks montés ont une vitesse d'attaque plus lente, à 2,4 secondes. Cependant, leur bonus de civilisation qui fait attaquer toutes les unités montées 25 % plus vite ramène leur temps de rechargement à 1,73, meilleur que celui des autres unités uniques de cavalerie (qui se situe à 1,9), de la même façon qu'Étriers porte la vitesse d'attaque du Konnik monté à 1,8 seconde. Cela rend leur temps de rechargement très proche de celui du Cataphractaire d'élite.",
+  "À 80 de nourriture, la Pagode de fer a le coût en nourriture le plus élevé de toutes les unités de cavalerie lourde hors éléphants. Elle partage ce titre, parmi toutes les unités montées hors éléphants, avec les lignées de la Cavalerie d'éclairage et du Hussard hongrois (cette dernière après avoir recherché Armée corvinienne).",
+  "Les armes en jeu de la Pagode de fer et de la Pagode de fer d'élite semblent être respectivement le zhanmajian (斩马剑) et le zhanmadao (斩马刀), littéralement « épée coupe-chevaux » et « sabre coupe-chevaux » en chinois. La différence est que la lame du premier est à double tranchant, tandis que celle du second n'a qu'un seul tranchant.",
+  "Cependant, le zhanmajian/dao étaient historiquement des armes chinoises traditionnelles utilisées par l'infanterie pour contrer la cavalerie, un exemple notable étant leur emploi par l'infanterie Song contre la Pagode de fer de la dynastie Jin."
+ ]
+}

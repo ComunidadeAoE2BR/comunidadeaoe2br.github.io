@@ -1,0 +1,40 @@
+{
+ "tipo": "unidade",
+ "titulo": "Coustillier",
+ "url": "https://ageofempires.fandom.com/wiki/Coustillier",
+ "visao": [
+  "Coustillier, Age of Empires II: Definitive Edition - Lords of the West'te Burgonyalıların Kale özel birimidir. Saldırısını zaman içinde \"şarj eden\" ve bir düşman birimine ilk saldırısında artırılmış hasar veren orta ağırlıkta bir süvari birimidir.",
+  "Coustillierler İmparatorluk Çağı'nda Elit Coustillier'e yükseltilebilir.",
+  "Şarj saldırısının faydasını en üst düzeye çıkarmanın bir yolu vur-kaç yapmaktır; bu şekilde şarjın zamanlaması doğruysa Coustillierler Teberli Piyade ordularını bile eritebilir. Bu özellik Coustillierleri yavaş hareket eden birimlere karşı da son derece yararlı kılar; ancak mikro yönetim çok önemlidir. Bu nedenle Coustillierlere karşı en iyi karşı birimler Deve Binicileri ve Şövalyelerdir ya da onları Teberli Piyadelerle sayıca bastırmaktır. Keşişler de iyi bir karşı birimdir; çünkü Kutsallık'a sahip bir Keşişi öldürmek için Elit olmayan tek bir Coustillier'in her zaman en az üç saldırıya ihtiyacı vardır, ancak iki şarjlı saldırı bir Keşişi alt eder. Bir Elit Coustillier bir Keşişi iki vuruşta (biri şarjlı, biri normal) öldürebilir, ama bir Keşiş bir Coustillier'i başarıyla dönüştürürse, yeni dönüştürülen birim şarjıyla kendi süvari arkadaşlarına saldırır ve saldırının ivmesini bozabilir.",
+  "Sürekli saldırılar için kullanılırsa, şarj saldırısı hesaba katılsa bile Coustillierler Şövalye hattından düşüktür. Bunun nedeni Şövalye hattına kıyasla daha düşük normal saldırıları ve atış hızlarıdır. Ayrıca Coustillierlerin can puanı da daha azdır. Sürekli çatışmada şarj saldırıları hesaba katıldığında, standart sürümün +1,19 saldırıya, Elit sürümün ise +1,42 saldırıya sahip olduğu düşünülebilir; toplamda sırasıyla 10,19 ve 12,42 eder. Coustillier, Burgonya Süvarisi ile boy ölçüşebilse de (ikincisinin +5 can puanı vardır), Elit Coustillier ucuz Paladin yükseltmesi hesaba katılmadan önce bile Paladin'e kıyasla keskin biçimde geri kalır (ikincisinin +15 can puanı ve +1 delici zırhı vardır; sürekli çatışmada ve binalara karşı değerini koruma yeteneğine sahiptir). Ancak Coustillierlerin önemli bir avantajı vardır: ucuz maliyetleri kitleler halinde üretilmelerini kolaylaştırır. Ayrıca Kale Çağı'nda yükseltilmeleri gerekmez, oysa Süvari yükseltmesinin araştırılması biraz zaman alır. Burgonya Paladinlerinden daha zayıf olsalar da Kelt ve Bizans Paladinlerini yenebilir ve Bulgar olmayan tüm Süvarileri ezebilirler. Zırhlı Atlılar ve Tarkanlar gibi bazı özel süvarilerle karşılaştıklarında Coustillierler yine de onları yenebilir ve üstelik daha ucuza mal olurlar.",
+  "Çoğu zaman Kale Çağı'nda Süvariler tercih edilir, ancak düşman okçu ya da piyade ağırlıklı bir medeniyetse Coustillierler Süvarilerden daha iyi performans gösterir; çünkü şarj saldırıları çoğu okçu için, bir dereceye kadar da piyade için ölümcüldür. Kundaklı Yaycılar için herhangi bir zırh teknolojisi araştırılmışsa onları tek vuruşta deviremezler, ancak bir normal saldırıyla daha öldürmeye yeter. Elit Coustillier'in Arbaletçi'ye karşı durumu da aynıdır; Arbaletçi'nin herhangi bir zırh teknolojisi varsa, Elit Coustillier'in şarjlı saldırısı Arbaletçi'yi bir normal saldırıyla bitirilebilecek kadar düşük canda bırakır. Okçu Süvarilerden daha yavaş olsalar da Coustillierler Okçu Süvarileri öldürmek için hâlâ iyi bir seçenektir, çünkü onların oklarına dayanacak kadar delici zırhları vardır. Ayrıca Coustillierleri oyalamak, şarj süresinin yeniden dolması için onlara zaman tanır ve şarj saldırısına karşı da kırılgan olan Okçu Süvariler için olası bir tehdit oluşturur.",
+  "Muhtemelen Coustillier'in en iyi kullanımlarından biri akıncı birim olarak kullanılmasıdır, çünkü şarj saldırıları Dokuma Tezgahı'na sahip Köylüleri üç vuruşta (Elit olarak iki, ya da Elit olmayanlar için de iki şarjlı saldırıyla) öldürmelerini sağlar. Bu yüzden güçlü bir strateji, düşman ordusu dikkat dağıtmayla uğraşırken başka bir cephede dikkat çekmek ve ardından Coustillierlerle rakibin yerleşiminin arkasına saldırmaktır. Odak yalnızca Köylüler olmalı, binalar değil. Bu şekilde oyuncu rakibin ekonomisini çok hızlı biçimde eritebilir."
+ ],
+ "historia": [
+  "Coustillierler Fransa'da bir yaver, silahşor ya da şövalyeden oluşan lance fournie içinde düşük rütbeli ama profesyonel piyadeler olarak ortaya çıktı. Coustillierlerden ilk kez 1445 tarihli bir Fransız fermanında söz edildi. Bretonlar ve Burgonyalılar da sonradan kendi Coustillierlerini yetiştirdi.",
+  "Coustillier sözcüğü, kısa bir kılıç olan coustille sözcüğünden türemiştir."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Başlangıçta Coustillierlerin şarj saldırısı 35 saldırı (Elit için 40) veriyordu ve Okçular zırh sınıfına sahip birimlere karşı (hata) çift hasar veriyordu. 45185 acil yamasıyla 25 saldırı (Elit için 30) verir ve artık Okçu zırh sınıfına sahip birimlere çift hasar vermez."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "66692 güncellemesiyle Coustillierlerin şarj saldırısı artık 20 (Elit için 25) saldırı verir."
+   ]
+  }
+ ],
+ "trivia": [
+  "Coustillier, hem yiyecek hem altın maliyeti Şövalyeninkinden düşük olan tek özel süvari birimidir.",
+  "Şarj saldırısına sahip tam yükseltilmiş bir Elit Coustillier, zırh öncesi 40 saldırı verir; bu, kuşatma birimleri dışında oyundaki her birimden yüksektir.",
+  "Şarj yeteneği, Total War oyunları gibi diğer RTS oyunlarındaki süvari birimlerinin yeteneklerine benzer.",
+  "Coustillier, medeniyetinde Nesil bulunmayan yalnızca iki özel süvari biriminden biridir; diğeri Bizans Zırhlı Atlısı'dır.",
+  "Savaş Fillerinin dışında Coustillierler, Elit olmayan özel süvari birimleri arasında en yüksek can puanına sahiptir ve Elit Coustillier tüm özel süvariler arasında üçüncü en yüksek temel can puanına sahiptir. Ancak Burgonyalılarda Nesil olmadığı için çoğunun gerisinde kalırlar.",
+  "Şarj saldırısı yaparken saldırı animasyonları Leitis'inkine benzer.",
+  "Oyundaki Coustillier modeli, genel olarak Fransız coustillierleri gibi bir voulge taşır. Burgonya coustillierleri ise genellikle mızrak taşırdı."
+ ]
+}

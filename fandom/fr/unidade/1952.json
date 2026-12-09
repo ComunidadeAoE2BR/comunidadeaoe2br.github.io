@@ -1,0 +1,42 @@
+{
+ "tipo": "unidade",
+ "titulo": "Xianbei Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Xianbei_Raider",
+ "visao": [
+  "Le Cavalier Xianbei est la deuxième unité unique des Wei dans Age of Empires II: Definitive Edition - The Three Kingdoms. C'est une unité d'archer monté anti-infanterie qui peut être entraînée au Camp de tir à l'arc dès l'Âge des châteaux.",
+  "Il remplace la ligne des Archers de cavalerie pour les Wei, mais n'a pas d'amélioration d'élite.",
+  "Le Cavalier Xianbei est un archer monté faible, tant en points de vie qu'en attaque, ce qui empêche de le comparer directement à l'Archer de cavalerie. Ses points de vie sans Lignes de sang sont très proches de ceux de la ligne des Archers. Son attaque est assez basse, identique à celle de l'Arbalétrier. En revanche, le Cavalier Xianbei gagne +1 d'attaque contre l'infanterie, et son attaque chargée comporte cinq projectiles supplémentaires. Les projectiles chargés sont encore plus puissants contre les lanciers, infligeant environ 30 dégâts avant les Tactiques parthes. Enfin, le Cavalier Xianbei attaque 11,1 % plus vite que l'Archer (et peut être renforcé si Cao Cao est près de lui). Le plus gros défaut de l'unité est son long délai d'attaque, légèrement pire que celui de l'Archer de cavalerie.",
+  "Il coûte 65 bois et 35 or, soit le coût de l'Archer de cavalerie redistribué entre le bois et l'or. L'unité est très bon marché en or, ce qui la rend extrêmement abordable en fin de partie, et en tant qu'archer monté, elle est très facile à garder en vie. Enfin, elle est entraînée au Camp de tir à l'arc en 29 secondes, ce qui est très proche de l'Arbalétrier et garantit une production facile. Contrairement à la plupart des archers montés, les Cavaliers Xianbei peuvent obtenir une forte armure de mêlée avec l'Armure Ming Guang, pour un total de 8, ce qui les rend très résistants face aux unités à faible attaque comme les Hussards ou les Guerriers à karambit, même si leurs faibles points de vie les rendent très vulnérables aux unités qui infligent des dégâts bonus.",
+  "Comme la plupart des archers montés, les Cavaliers Xianbei peuvent se débrouiller correctement contre la cavalerie en utilisant des tactiques de harcèlement, mais les Paladins et surtout les Savarans et la Cavalerie du tigre seront en général trop forts pour eux. Ils sont contrés de façon radicale par les Tirailleurs d'élite et les Jinete, et les Chameliers sont eux aussi mortels pour les Cavaliers Xianbei. Les Éléphants archers sont également très efficaces pour les contrer. Parmi les contres de type unité unique, on trouve les Arbalétriers génois, les Cavaliers bolas (surtout avec Malon), les Archers de chamellerie et les Mamelouks, qui infligent tous des dégâts bonus aux Cavaliers Xianbei, ainsi que les Fantassins à arc en rotin en raison de leur forte armure perforante. L'infanterie rapide à forte armure perforante, comme les Huskarls, les Ghulams et les Guerriers aigle d'élite, peut aussi leur poser problème, mais moins que les autres contres, du fait de la grande vitesse du Cavalier Xianbei et de son bonus de dégâts contre l'infanterie (bien que ces dégâts soient annulés contre les Huskarls d'élite entièrement améliorés). Leur attaque en volée n'est pas non plus utilisée lorsqu'ils ciblent des armes de siège, ce qui les rend inefficaces contre les Mangonneaux, les Scorpions et les béliers.",
+  "Les Moines sont inefficaces contre les Cavaliers Xianbei en raison de leur coût relativement faible et de leur attaque en volée, qui leur permet d'abattre rapidement les Moines dès que les Cavaliers Xianbei forment un groupe, même modeste. Convertir un Cavalier Xianbei n'est en général pas non plus rentable, chacun étant faible individuellement."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "À l'origine, le Cavalier Xianbei n'avait pas la classe d'armure des unités uniques et son attaque anti-infanterie ne s'appliquait pas au Condottière. Avec la mise à jour 144358, les deux problèmes ont été corrigés.",
+    "Avec la mise à jour 147949, l'attaque du Cavalier Xianbei est passée de 4 à 5. L'attaque chargée tire désormais aussi le projectile principal avec 5 dégâts, en plus des 5 projectiles existants à 1 d'attaque chacun, et l'attaque chargée est désormais correctement affectée par les Tactiques parthes.",
+    "À l'origine, le Cavalier Xianbei avait +15 %/+30 % de points de vie à l'Âge des châteaux/Âge impérial, ce qui faisait passer ses points de vie de 30 à 35 et 40 respectivement (ce dernier chiffre à cause d'une erreur d'arrondi). Avec la mise à jour 153015, le bonus est passé à +20 % à l'Âge des châteaux (points de vie de l'Âge des châteaux passés de 35 à 36), et précisément à +31,75 % à l'Âge impérial pour que les points de vie de l'Âge impérial ne retombent pas à 39.",
+    "Les Cavaliers Xianbei coûtent 60 bois, 25 or et sont entraînés en 26 secondes."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les Cavaliers Xianbei coûtent 65 bois, 25 or et sont entraînés en 29 secondes."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, les Cavaliers Xianbei coûtent 65 bois, 35 or."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'unité porte le nom des Xianbei, un peuple proto-mongol qui régna sur la steppe d'Eurasie orientale d'environ 300 av. J.-C. à 300 apr. J.-C., puis dont les descendants fondèrent leurs propres royaumes aux époques suivantes (par exemple les Wei du Nord, les Tuyuhun et le khaganat des Rouran). Les Xianbei étaient considérés comme les ancêtres des Khitan et des Mongols.",
+  "Entièrement amélioré, le Cavalier Xianbei a la plus haute armure de mêlée de toutes les unités d'archers du jeu, avec 8.",
+  "Le Cavalier Xianbei ressemble beaucoup au Centaure d'Age of Mythology: Retold. Les deux unités fonctionnent comme des archers de cavalerie classiques, et leurs capacités uniques leur permettent de tirer plusieurs projectiles en tir en cloche."
+ ]
+}

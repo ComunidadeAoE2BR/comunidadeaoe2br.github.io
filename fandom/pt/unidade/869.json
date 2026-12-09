@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Magyar Huszar",
+ "url": "https://ageofempires.fandom.com/wiki/Magyar_Huszar",
+ "visao": [
+  "O Hussardo Magiar é a unidade única dos Magiares em Age of Empires II HD: The Forgotten. É uma unidade de cavalaria ligeira com bônus de ataque contra armas de cerco.",
+  "Como seu custo de 45 de ouro pode ser convertido em comida com a pesquisa da tecnologia Exército Corvínio, os Hussardos Magiares são considerados unidades de refugo.",
+  "Os Hussardos Magiares podem ser melhorados para Hussardos Magiares de Elite na Idade Imperial.",
+  "Os Hussardos Magiares são comparativamente baratos. Apesar disso, têm uma quantidade considerável de ataque, são rápidos e têm bônus de ataque contra armas de cerco, o que os torna um contra-ataque ideal para unidades de cerco. Além disso, atacam rápido, golpeando uma vez a cada 1,8 segundo. No ramo da cavalaria, esse valor só é igualado pelos Cavaleiros e pelos Catafractários. Também são treinados rápido, embora ainda seja mais fácil produzir Hussardos em vários Estábulos do que produzir Hussardos Magiares em Castelos.",
+  "Os Hussardos Magiares são um excelente complemento para os Arqueiros Montados. Conseguem lidar com facilidade com armas de cerco inimigas e Escaramuçadores de Elite, que são grandes fraquezas dos Arqueiros Montados, abrindo caminho para que os Arqueiros Montados cuidem de todo o resto. Os Cameleiros, porém, podem ser uma ameaça. Os Piqueiros naturalmente causam enorme dano bônus tanto ao Arqueiro Montado quanto ao Hussardo Magiar, mas em geral só conseguem afugentá-los, devido à baixa velocidade e ao alcance zero.",
+  "No combate contra unidades corpo a corpo, porém, o ataque e a armadura modestos do Hussardo Magiar tornam quase impossível vencer qualquer coisa em combate individual. Mas, considerando o baixo custo, ainda assim continuam relativamente econômicos contra a maioria delas.",
+  "O baixo custo, a alta velocidade e o ataque razoável os tornam ideais para incursões. O Hussardo faz concorrência aqui por causa da enorme Linha de Visão deste, da facilidade de criação nos Estábulos e do custo menor. Os Hussardos Magiares também não são tão eficazes contra Monges quanto os Hussardos comuns, pois não têm a resistência à conversão nem o dano bônus contra Monges deles. Por causa da diferença na taxa de coleta entre ouro e comida, os Hussardos Magiares são uma unidade de incursão mais eficaz na Idade dos Castelos do que a Cavalaria Ligeira. Também matam um Aldeão com Tear em 4 ataques, enquanto a Cavalaria Ligeira precisa de 5 golpes. Na Idade Imperial, os Hussardos Magiares de Elite são melhores que os Hussardos comuns em incursões, matando um Aldeão com Tear em 3 golpes em vez dos 4 do Hussardo, e provavelmente com o benefício do Exército Corvínio a essa altura."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Hussardos Magiares (de Elite) têm 70 (85) pontos de vida e 9 (10) de ataque.",
+    "Os Hussardos Magiares são treinados em 16 segundos e custam 80 de comida e 10 de ouro.",
+    "Mercenários elimina o custo em ouro dos Hussardos Magiares."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Mercenários foi renomeada para Exército Corvínio."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 95810:",
+    "Os Hussardos Magiares são treinados em 14 segundos e custam 35 de comida e 45 de ouro.",
+    "Os Hussardos Magiares que não são de Elite têm 75 pontos de vida.",
+    "O efeito do Exército Corvínio mudou de Hussardos Magiares sem custo em ouro para o custo em ouro dos Hussardos Magiares ser substituído por custo adicional em comida (o resultado líquido de 80 de comida não muda)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015:",
+    "Os Hussardos Magiares (de Elite) têm 80 (90) pontos de vida e 10 (11) de ataque.",
+    "Os Hussardos Magiares são treinados em 12 segundos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, o tempo de treinamento do Hussardo Magiar aumentou para 18 segundos (o de Elite não mudou)."
+   ]
+  }
+ ],
+ "trivia": [
+  "O escudo do Hussardo Magiar lembra muito o ícone da civilização dos Magiares.",
+  "No beta, eles tinham 1 a mais de ataque do que no lançamento. Isso foi revertido na atualização 153015.",
+  "Com velocidade de 1,65 quando Pecuária é pesquisada, o Hussardo Magiar é a segunda unidade terrestre única mais rápida, atrás apenas do Cavaleiro com Shrivamsha.",
+  "Com 15 de ataque e Exército Corvínio pesquisado, o Hussardo Magiar de Elite tem o segundo maior ataque entre todas as unidades de refugo, atrás apenas do Espadachim de Duas Mãos dos Malaios com Recrutamento Forçado (com 16 de ataque).",
+  "O Hussardo Magiar tem um arco (possivelmente um Arco Recurvo) ao lado do corpo, que é só enfeite (ele não usa a mecânica da Ratha de trocar a arma de ataque).",
+  "O primeiro modelo do Hussardo Magiar provavelmente inspirou o de Pirro em Return of Rome."
+ ]
+}

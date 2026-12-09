@@ -1,0 +1,76 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ratha",
+ "url": "https://ageofempires.fandom.com/wiki/Ratha",
+ "visao": [
+  "Le Ratha est l'unité unique des Bengalis dans Age of Empires II: Definitive Edition - Dynasties of India. C'est un archer de cavalerie robuste qui peut passer en mode d'attaque de mêlée et revenir en arrière.",
+  "Les Rathas peuvent être améliorés en Rathas d'élite à l'Âge impérial.",
+  "En pratique, les Rathas sont deux unités distinctes plutôt qu'une seule (à distance et de mêlée), chacune pouvant se transformer en l'autre en cliquant sur un bouton. Les Rathas non améliorés ont la même attaque à distance qu'un Arbalétrier et la même attaque de mêlée qu'un Chevalier. De ce fait, ils servent à la fois de remplacement des lignées de l'Archer de cavalerie et du Chevalier pour les Bengalis, qui n'y ont pas accès.",
+  "Contrairement aux Chevaliers, les Rathas ont les classes d'armure Archers et Archers de cavalerie, même lorsqu'ils combattent en mode mêlée, ce qui les rend vulnérables aux unités anti-archers (comme les Tirailleurs d'élite, les Huskarls et les Ghulams) et aux Archers de chamellerie. Ils sont aussi plus lents que la plupart des archers montés et plus difficiles à produire en masse parce qu'ils doivent être produits dans des Châteaux. De plus, en raison du grand nombre de technologies nécessaires pour amener les Rathas à pleine puissance, il leur faut beaucoup de temps et de ressources pour atteindre leur plein potentiel.",
+  "Comme les Bengalis n'ont pas toute la lignée du Chevalier, le Ratha peut être utilisé comme un Chevalier coûtant du bois, avec une attaque 10 % plus lente (les Rathas attaquent 8 % plus vite que les Chevaliers après les Païks), un déplacement 3,7 % plus lent, une production en masse difficile et une vulnérabilité aux unités anti-archers, surtout aux Tirailleurs. Bien que les Éléphants archers soient plus résistants que les Archers de cavalerie ordinaires, ils sont 35,7 % plus lents et exigent beaucoup de nourriture. Le Ratha remplit mieux le rôle d'Archer de cavalerie, car il est moins cher et plus rapide que les Éléphants archers. Cependant, l'amélioration d'élite ne donne que +10 points de vie, une précision légèrement meilleure, +1 d'armure perforante, +1 d'attaque perforante en mode distance et +2 d'attaque en mode mêlée, mais elle n'a aucun coût en or, ce qui la rend bien plus abordable.",
+  "L'armure de départ du Ratha est fixée à 3/2 pour la forme standard et 3/3 pour la forme d'élite, ce qui en fait l'une des unités les plus robustes. De plus, il inflige 20 % de dégâts de zone aux unités et bâtiments environnants en mode mêlée, ce qui ajoute des dégâts par rapport au Chevalier équivalent, bien que moins que ceux des Éléphants de combat. Grâce à leurs dégâts de piétinement, les Rathas de mêlée sont assez forts pour battre même des Paladins ordinaires dans des batailles de masse. Cependant, les Chameliers restent une menace majeure pour eux.",
+  "Le principal avantage du Ratha est que le changement de mode permet de s'adapter à différents types d'unités. Par exemple, en mode distance, les Rathas peuvent harceler par frappe et repli les unités plus lentes et sans attaque à distance, comme les Champions ou les Hallebardiers (bien que le joueur doive se montrer prudent avec les Hallebardiers s'ils réduisent la distance) ; et en mode mêlée, ils peuvent mieux attaquer les armes de siège et les Tirailleurs (ils ont +2 de dégâts bonus contre les Tirailleurs en mode mêlée), à cause de la portée minimale. Changer de mode d'attaque permet aussi au Ratha de mieux répondre aux unités ayant une bonne armure de mêlée mais une mauvaise armure perforante, et inversement ; par exemple, il est plus pratique d'utiliser les Rathas en mode distance contre les Chevaliers teutoniques, qui ont beaucoup d'armure de mêlée mais sont lents et ont une mauvaise armure perforante ; et dans le cas des Huskarls, il vaut mieux passer en mode mêlée, car ils ont une faible armure de mêlée mais une armure perforante bien plus élevée."
+ ],
+ "historia": [
+  "Bien que les chars aient décliné en Inde à partir d'environ 300 av. J.-C., leur grande importance culturelle et religieuse empêcha leur abandon, malgré une efficacité moindre au combat que la cavalerie montée et les éléphants, et ils continuèrent d'être déployés à leurs côtés. Ils furent utilisés pour la dernière fois à la guerre lors des invasions musulmanes du VIIIe siècle."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Les Rathas non élite ont 105 points de vie et sont entraînés en 18 secondes.",
+    "À la sortie, les Rathas de mêlée ne bénéficiaient pas du bonus d'équipe des Tatars. Cela a été corrigé dans la mise à jour 66692 sans être mentionné dans les notes de patch.",
+    "Avec la mise à jour 81058, les Rathas de mêlée gagnent +2 de dégâts bonus contre les Tirailleurs."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 99311, le Ratha en mode mêlée inflige 20 % de dégâts de piétinement, et l'attaque contre les Archers de cavalerie passe de 0 à 1."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 111772, l'armure du Ratha (d'élite) passe de 2/1 → 3/2 (3/3). Le Ratha (d'élite) inflige désormais +1 (+2) de dégâts bonus contre la classe d'armure Lancier. Ce changement a été fait pour compenser la perte des Tactiques parthes par les Bengalis."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Rathas non élite ont 100 points de vie et sont entraînés en 20 secondes."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, l'armure perforante du Ratha non élite passe de 2 à 1. L'armure de classe Archer de cavalerie du Ratha (d'élite) passe de 1 à 0."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, le temps d'entraînement du Ratha passe de 20 secondes à 24 secondes (inchangé pour l'élite)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Ratha est le mot indo-iranien désignant un char ou une charrette à roues à rayons.",
+  "Bien que le Ratha soit la première unité du jeu pouvant alterner entre attaque de mêlée et attaque à distance, cette même fonctionnalité avait été envisagée à différents moments du développement d'Age of Empires II: The Age of Kings, à un moment pour l'unité unique des Japonais (Samouraï) et des Perses (provisoirement appelée « Cavalerie polyvalente »).",
+  "Cette fonctionnalité est courante parmi les unités à distance d'Age of Empires III, où toutes peuvent alterner entre attaques à distance et de mêlée, ainsi que pour l'Immortel chinois d'Age of Mythology: Tale of the Dragon (bien que l'Immortel choisisse automatiquement le mode d'attaque selon la cible et qu'on ne puisse pas le régler manuellement).",
+  "En mode mêlée, le Ratha combat avec une épée khanda.",
+  "Le Ratha à distance est la seule unité unique d'archer monté qui n'a pas accès à la Bague de pouce.",
+  "Comme les Rathas ont des modes de mêlée et à distance, le Ratha est l'unité qui demande le plus d'améliorations dans tout le jeu pour être entièrement améliorée, dépassant même le Konnik bulgare.",
+  "Le champ de vision du Ratha de mêlée est augmenté par la série d'améliorations Empennage, tout comme la version à distance.",
+  "Le Ratha est la seule unité à posséder à la fois un type d'attaque de mêlée et la classe d'armure Archer. Avant la sortie de Dynasties of India et depuis The Conquerors, le Mamelouk possédait à l'origine la même particularité.",
+  "Avec l'Archer à plumes et le Kipchak, le Ratha est l'une des rares unités uniques du Château dont l'amélioration d'élite ne coûte pas d'or.",
+  "Avec le Konnik, le Ratha est l'une des deux unités uniques dont la cadence de tir peut être améliorée par une technologie unique de l'Âge des châteaux. Les Étriers n'améliorent pas la cadence d'attaque du Konnik à pied, tandis que les Païks affectent à la fois les Rathas de mêlée et à distance, ce qui en fait la seule unité unique dont les deux formes sont affectées par une technologie unique.",
+  "Depuis la mise à jour 99311, le Ratha de mêlée inflige des dégâts de piétinement. C'est similaire au Char à faux d'Age of Empires, qui inflige lui aussi des dégâts de piétinement.",
+  "Comme les Rathas peuvent normalement changer de mode (tout comme on change les tâches d'un Villageois converti), cela les réinitialise pour le joueur propriétaire, de sorte qu'ils peuvent profiter de l'arbre technologique de la nouvelle civilisation. Cela peut être une stratégie surpuissante si la civilisation a des bonus pour sa cavalerie ou ses archers montés.",
+  "Les Tactiques parthes profitent aux Rathas de mêlée comme à distance, mais cela n'est jamais visible dans les parties standard depuis que les Bengalis ont perdu les Tactiques parthes avec la mise à jour 111772. Leur armure peut atteindre le chiffre énorme de 7/9 si toutes les technologies d'armure sont disponibles.",
+  "Les Rathas mongols n'attaquent plus vite que dans leur mode à distance, les Rathas coumans se déplacent plus vite et les Rathas francs ont plus de points de vie.",
+  "La valeur d'armure peut atteindre 8/10 si le Ratha est converti par un ennemi tatar.",
+  "Les Magyars peuvent avoir l'Arc recourbé pour leur mode à distance, et ont toujours les technologies d'attaque de mêlée de la Forge recherchées.",
+  "Les Rathas turcs avec Sipahi ont plus de points de vie dans les deux modes, mêlée et à distance."
+ ]
+}

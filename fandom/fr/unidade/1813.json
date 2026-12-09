@@ -1,0 +1,36 @@
+{
+ "tipo": "unidade",
+ "titulo": "Savar",
+ "url": "https://ageofempires.fandom.com/wiki/Savar",
+ "visao": [
+  "Le Savaran est une unité de cavalerie lourde d'Age of Empires II: Definitive Edition - The Mountain Royals, disponible uniquement pour les Perses. Le Savaran est une amélioration unique du Cavalier, qui remplace le Paladin et remplit un rôle similaire.",
+  "Les Savaran font partie des unités les plus puissantes. Un grand groupe peut facilement détruire une ville ou une armée mal préparée, mais les Savaran restent contrés par les mesures anti-cavalerie classiques. En combat singulier, les Savaran peuvent tuer des Hallebardiers, mais perdent largement en efficacité de coût, et perdent face aux Chameliers lourds tant en efficacité de population qu'en efficacité de coût. Les Savaran sont vulnérables aux Moines ennemis à cause de leur coût élevé en or et de l'absence d'Hérésie chez les Perses.",
+  "Les armes de siège sont inefficaces contre les Savaran dans la plupart des situations, mais utilisés avec prudence, les Onagres peuvent infliger beaucoup de dégâts. En revanche, contre l'infanterie ordinaire, les archers, les unités de siège et les villes sans méfiance, les Savaran dominent le champ de bataille. Il faut toutefois toujours les employer avec prudence, car des erreurs dans leur mise en œuvre peuvent coûter très cher.",
+  "Les Savaran sont nettement supérieurs aux Cavaliers, avec +25 points de vie, +2 d'attaque de mêlée et +1/+2 d'armure. Par rapport au Paladin qu'il remplace, le Savaran sacrifie 15 points de vie en échange de +1/+1 d'armure, +2 d'attaque contre les Archers et d'une meilleure cadence de tir (il attaque aussi vite que le Cavalier). Enfin, les Savaran sont bien plus faciles à améliorer, pour seulement 1 200 de nourriture et 600 d'or contre 1 300 de nourriture et 750 d'or pour le Paladin, et l'amélioration prend 160 secondes, soit 10 secondes de moins que celle du Paladin. Contrairement au Paladin, un Savaran entièrement amélioré peut tuer des Arbalétriers lourds dépourvus de l'amélioration Arm. d'archer à chaînes en deux coups au lieu de trois (grâce au bonus d'attaque) et encaisser 83 tirs d'Arbalétrier lourd au lieu de 60, ce qui rend les Savaran bien meilleurs face aux archers ennemis. Cependant, les Arbalétriers génois (qui ont une forte attaque anti-cavalerie), les Archers composites (dont l'attaque ignore l'armure perforante) et les Cavaliers bolas (qui ont un bonus d'attaque contre la cavalerie et peuvent immobiliser) peuvent représenter une menace majeure pour le Savaran."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "À l'origine, les Savaran ont +3 d'attaque contre les Archers et génèrent 5 d'or pour chaque unité militaire tuée. L'amélioration Savaran prend 150 secondes à rechercher.",
+    "Avec la mise à jour 99311 :",
+    "Les Savaran ont +2 d'attaque contre les Archers.",
+    "Les Savaran ne génèrent plus d'or en tuant des unités militaires.",
+    "L'amélioration Savaran prend 160 secondes à rechercher.",
+    "L'amélioration Savaran coûte 1 000 de nourriture, 600 d'or."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, l'amélioration Savaran coûte 1 200 de nourriture, 600 d'or."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le Savaran est inspiré de l'Aswaran sassanide, qui est aussi à l'origine du Cataphractaire byzantin. Cependant, le premier résiste aux archers, tandis que le second est anti-infanterie et résiste aux attaques anti-cavalerie.",
+  "Les fichiers de sprites du modèle du Savaran faisaient initialement partie des fichiers du jeu lors de la première sortie de la Definitive Edition, puis ont été retirés, avant d'être ajoutés de nouveau pour cette unité.",
+  "L'apparence du Savaran ressemble à celle du Cataphractaire ainsi qu'à celle du Centurion, ce dernier résistant lui aussi aux archers."
+ ]
+}

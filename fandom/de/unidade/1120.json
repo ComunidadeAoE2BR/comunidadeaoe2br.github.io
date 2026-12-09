@@ -1,0 +1,80 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ballista Elephant (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Ballista_Elephant_(Age_of_Empires_II)",
+ "visao": [
+  "Der Ballistenelefant ist die Eliteeinheit der Khmer in Age of Empires II HD: Rise of the Rajas. Er ist eine berittene Belagerungseinheit, die Bolzen wie ein Skorpion abfeuert. Ballistenelefanten sind einer von nur 5 Einheitentypen, die Bäume fällen können; die anderen sind der Dorfbewohner, der Tribok, der (Belagerungs-)Onager und der Schwere Raketenkarren.",
+  "Ballistenelefanten können in der Imperialzeit zu Elite-Ballistenelefanten aufgewertet werden.",
+  "Der Hauptvorteil des Ballistenelefanten gegenüber dem normalen Skorpion ist seine größere Selbstständigkeit. Sie beruht auf der Kombination aus deutlich höheren Trefferpunkten und fehlender Mindestreichweite. Die fehlende Mindestreichweite macht sie auch besser im Micromanagement als Skorpione. Husaren mit dem Ballistenelefanten zu mischen ist der beste Weg, ihn zu unterstützen, da die Husaren den Ballistenelefanten die Geschwindigkeit und die Unterstützung gegen Belagerungswaffen geben, die sie brauchen.",
+  "Obwohl sie denselben Durchschlagsschaden wie Skorpione haben, funktioniert das Geschoss des Ballistenelefanten anders: Es fliegt nur ein kleines Stück über sein Ziel hinaus, bevor es auf dem Boden einschlägt, während das Geschoss des Skorpions unabhängig von der Entfernung des Ziels immer bis zur maximalen Reichweite fliegt. Das bedeutet, dass das Geschoss recht früh auf dem Boden einschlägt, wenn der Ballistenelefant auf ein nahes Ziel feuert.",
+  "Die Hauptkonkurrenz für den Ballistenelefanten ist eine Zusammenstellung aus Elite-Elefantenreitern und Schweren Skorpionen. Der Hauptvorteil der Ballistenelefanten sind ihre geringeren Kosten, sowohl bei der Gesamtinvestition als auch pro Einheit, was sie in 1-gegen-1-Partien besser macht. Andererseits fehlt ihnen der Schadensausstoß der Schweren Skorpione, sodass Elite-Elefantenreiter und Schwere Skorpione in Teampartien besser sind.",
+  "Da der Ballistenelefant intern als Kavallerieeinheit eingestuft ist, unterscheidet er sich in vielem von normalen Belagerungseinheiten. Mönche können ihn heilen und bekehren, ohne dass Erlösung nötig ist. Er kann außerdem in Burgen stationiert werden und wird von Technologien des Stalls und den Kavallerie-Rüstungstechnologien beeinflusst.",
+  "Der wichtigste Konter gegen Ballistenelefanten ist der Onager, da er ihnen erheblichen Bonusschaden zufügt. Außerdem erleiden sie Bonusschaden von Anti-Elefanten-Einheiten wie Hellebardieren und Schweren Kamelreitern. Ihre fehlende Mindestreichweite und ihr Fernangriff bedeuten jedoch, dass sie diese Einheiten bei ausreichendem Schutz recht gut abwehren können. Sie sind außerdem sehr teuer und werden meist erst in der Imperialzeit eingesetzt. Rammböcke und Belagerungselefanten sind ebenfalls sehr starke Konter, da beide eine so hohe Durchschlagsrüstung haben, dass der Schaden der Ballistenelefanten auf nur 1 pro Schuss sinkt, und beide Bonusschaden gegen Belagerungswaffen haben und daher schweren Schaden anrichten, wenn sie nah an sie herankommen. Auch Brandkamele können dank ihres Explosionsradius gegen eine große Gruppe von ihnen gut sein. Ihr Mangel an Durchschlagsrüstung bedeutet allerdings, dass einige zerstört werden können, bevor sie die Ballistenelefanten erreichen.",
+  "Anders als der Skorpion kann der Ballistenelefant Bäume fällen. Das kann auf Karten mit dichten Wäldern wie Schwarzwald oder Arena unglaublich nützlich sein, zumal sie die einzige Einheit sind, die dies in der Ritterzeit kann. Allerdings ist es zeitaufwendig, da mit jedem Schuss nur ein einzelner Baum gefällt wird."
+ ],
+ "historia": [
+  "Der Elefant war eines der wichtigsten Militärtiere in der Zeit der Khmer. Der chinesische Autor Ma Duanlin behauptete, Suryavarman II. (1113–1150) habe über eine Streitmacht von nicht weniger als 200.000 Elefanten verfügt. Mehrere erhaltene Reliefs aus dem 12. und frühen 13. Jahrhundert zeigen außerdem, dass die Khmer zumindest versuchsweise Ballisten oder Armbrüste auf Elefanten montierten."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Elite-Ballistenelefanten haben 290 Trefferpunkte.",
+    "(Elite-)Ballistenelefanten haben 8 (9) Angriff.",
+    "Die sekundären Bolzen der Ballistenelefanten (mit Doppelarmbrust) werden nicht von Chemie beeinflusst.",
+    "Ballistenelefanten haben -2 Kavallerie-Rüstung, -2 Elefanten-Rüstung und -2 Belagerungswaffen-Rüstung.",
+    "Ballistenelefanten haben einen Angriffsbonus von +8 gegen Schiffe. Mit Patch 5.8 wird die Rüstungsklasse Fischkutter von der Rüstungsklasse Schiffe getrennt. Ballistenelefanten haben gegen die neue Rüstungsklasse denselben Bonus wie gegen die Rüstungsklasse Schiffe."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Chemie wirkt sich nun korrekt auf die sekundären Bolzen der Ballistenelefanten aus.",
+    "Das Problem mit dem uneinheitlichen Angriff der Ballistenelefanten wurde behoben.",
+    "Bei der Veröffentlichung waren die Rüstungstechnologien für Ballistenelefanten fehlerhaft: Die Nicht-Elite-Version erhielt nur Durchschlagsrüstung aus den Kavallerie-Technologien der Schmiede, die Elite-Version nur Nahkampfrüstung. Wenn das Spiel im Post-Imperial-Zeitalter begonnen wurde (z. B. Todeskampf), wurde bei Ballistenelefanten nur die Nahkampfrüstung verbessert. Dieser Fehler wurde später behoben, aber nicht in den Patchnotizen erwähnt."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 haben (Elite-)Ballistenelefanten 10 (11) Angriff.",
+    "Gegen Ballistenelefanten konnten rüstungsignorierende Angriffe eingesetzt werden, anders als bei anderen Belagerungseinheiten, die mit Update 61321 immun gemacht wurden. Mit Update 73855 sind Ballistenelefanten nun wie Schiffe, andere Belagerungseinheiten und Gebäude resistent gegen rüstungsignorierende Angriffe.",
+    "Mit Update 81058 haben Ballistenelefanten 0 Kavallerie-Rüstung, 0 Elefanten-Rüstung und 0 Belagerungswaffen-Rüstung. Sie erhalten außerdem die Rüstungsklasse Schwere Belagerung mit +20 Rüstung."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 125283 werden die Geschosse der (Elite-)Ballistenelefanten von Ballistik beeinflusst."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 haben (Elite-)Ballistenelefanten 9 (10) Angriff."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015 erhält die Rüstung Schwere Belagerung +10 Rüstung Schwere Belagerung. Elite-Ballistenelefanten haben 280 Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 wird die Rüstungsklasse Fischkutter überflüssig, und Ballistenelefanten haben dagegen keinen Bonus mehr."
+   ]
+  }
+ ],
+ "trivia": [
+  "Anders als die meisten anderen Belagerungseinheiten, die keine Selbstmordeinheiten sind, gehört der Ballistenelefant zur Einheitenklasse „Kavallerie“ (statt zu den Klassen „Balliste“ oder „Belagerungswaffe“). Daraus folgt:",
+  "Der Ballistenelefant kann von einem Mönch geheilt werden (statt von einem Dorfbewohner repariert werden zu müssen) oder in einer Burg oder in der Krepost eines Verbündeten stationiert werden. Er kann außerdem ohne Erlösung bekehrt werden.",
+  "Der Ballistenelefant profitiert von Technologien des Stalls und von Kavallerie-Rüstungstechnologien. Von Nahkampf-Angriffstechnologien profitiert er nicht, da er anders als andere Kavallerieeinheiten keinen Nahkampfangriff hat.",
+  "Obwohl Rammböcke einen hohen Angriffsbonus gegen Ballistenelefanten haben, greifen sie diese nicht automatisch an, sondern müssen manuell dazu befehligt werden.",
+  "Der Ballistenelefant ist die einzige Militäreinheit der Ritterzeit, die Bäume fällen kann.",
+  "Wenn ein Ballistenelefant sein Ziel im Nahkampfbereich angreift, fliegen die Geschosse nicht geradeaus und verursachen auch nicht wie üblich Durchschlagsschaden. Stattdessen fallen die Geschosse einfach auf das erste Ziel (ähnlich wie Pfeile eines Turms mit erforschten Mordlöchern). Der Grund ist, dass der Erzeugungsbereich der Geschosse direkt über der Einheit liegt, wodurch der Richtungsvektor senkrecht nach unten zeigt.",
+  "Weil die Geschosse des Ballistenelefanten eine vorhandene Animation für Geschosse bei toten Einheiten haben (die wahrscheinlich nach dem Aufprall im Inneren des angegriffenen Objekts erzeugt wird), verursachen sie gegen Gebäude zusätzlich +1 Schaden (wirkt nicht gegen Einheiten). Solche „Tote-Einheit“-Animationen für Geschosse gibt es bei anderen Einheiten im Ballisten-Stil (Skorpione oder Karavellen) nicht.",
+  "Seit Update 37650 der Definitive Edition sind Elefantenköpfe zu sehen, die aus Transportschiffen herausschauen, die mit 10 Ballistenelefanten oder anderen Elefanteneinheiten beladen sind."
+ ]
+}

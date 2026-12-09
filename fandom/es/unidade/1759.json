@@ -1,0 +1,76 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ratha",
+ "url": "https://ageofempires.fandom.com/wiki/Ratha",
+ "visao": [
+  "El Ratha es la unidad única de los Bengalíes en Age of Empires II: Definitive Edition - Dynasties of India. Es un resistente arquero a caballo que puede cambiar al modo de ataque cuerpo a cuerpo y volver al anterior.",
+  "Los Ratha se pueden mejorar a Ratha de élite en la Edad Imperial.",
+  "En la práctica, el Ratha son dos unidades distintas en lugar de una (a distancia y cuerpo a cuerpo), que pueden convertirse en la otra pulsando un botón. Los Ratha sin mejorar tienen el mismo ataque a distancia que un Ballestero y el mismo ataque cuerpo a cuerpo que un Caballero. Por ello, sirven a la vez como reemplazo de los Bengalíes para las líneas del Arquero a caballo y del Caballero, a las que no tienen acceso.",
+  "A diferencia de los Caballeros, los Ratha tienen las clases de armadura de Arqueros y de Arqueros a caballo, incluso al luchar en modo cuerpo a cuerpo, lo que los hace vulnerables a las unidades antiarqueros (como los Hostigadores de élite, los Huscarles y los Ghulam) y a los Arqueros en camello. También son más lentos que la mayoría de los arqueros montados y más difíciles de producir en masa por tener que producirse en Castillos. Además, debido a la enorme cantidad de tecnologías necesarias para que los Ratha alcancen su máxima fuerza, se necesitan mucho tiempo y muchos recursos para que lleguen a su máximo potencial.",
+  "Como los Bengalíes carecen de toda la línea del Caballero, el Ratha puede usarse como un Caballero que cuesta madera, con un ataque un 10 % más lento (los Ratha atacan un 8 % más rápido que los Caballeros tras Paiks), un movimiento un 3,7 % más lento, dificultad para producirlo en masa y vulnerabilidad ante las unidades antiarqueros, en especial los Hostigadores. Aunque los Arqueros en elefante son más duraderos que los Arqueros a caballo comunes, son un 35,7 % más lentos y requieren mucha comida. El Ratha hace mejor el papel de Arquero a caballo, ya que es más barato y más rápido que los Arqueros en elefante. Sin embargo, la mejora a élite solo da +10 de puntos de vida, algo más de precisión, +1 de armadura perforante, +1 de ataque perforante en modo a distancia y +2 de ataque en modo cuerpo a cuerpo, pero la mejora a élite no tiene coste de oro, lo que la hace mucho más asequible.",
+  "La armadura inicial del Ratha es 3/2 en la forma normal y 3/3 en la de élite, lo que lo convierte en una de las unidades más resistentes. Además, en modo cuerpo a cuerpo inflige un 20 % de daño de área a las unidades y edificios cercanos, lo que le aporta más daño que el Caballero equivalente, aunque no tanto como el de los Elefantes de combate. Gracias a su daño por pisoteo, los Ratha cuerpo a cuerpo son lo bastante fuertes para vencer incluso a Paladines genéricos en batallas masivas. Sin embargo, los Jinetes de camello siguen siendo una gran amenaza para ellos.",
+  "La principal ventaja del Ratha es que cambiar de modo le permite tratar con flexibilidad distintos tipos de unidades. Por ejemplo, en modo a distancia, los Ratha pueden atacar y retirarse contra unidades más lentas y sin ataque a distancia, como los Campeones o los Alabarderos (aunque el jugador debe tener cuidado con los Alabarderos si acortan la distancia); y en modo cuerpo a cuerpo, pueden atacar mejor a las unidades de asedio y a los Hostigadores (tienen +2 de daño adicional contra Hostigadores en modo cuerpo a cuerpo), debido al alcance mínimo. Cambiar de modo de ataque también permite al Ratha responder mejor a unidades con buena armadura cuerpo a cuerpo pero mala armadura perforante, y viceversa; por ejemplo, es más conveniente usar Ratha en modo a distancia contra Caballeros teutónicos, que tienen mucha armadura cuerpo a cuerpo pero son lentos y tienen mala armadura perforante; y en el caso de los Huscarles, es mejor cambiar al modo cuerpo a cuerpo, ya que tienen poca armadura cuerpo a cuerpo pero una armadura perforante mucho mayor."
+ ],
+ "historia": [
+  "Aunque los carros de combate declinaron en la India desde alrededor del 300 a. C., su gran importancia cultural y religiosa impidió que se abandonaran, a pesar de ser menos eficaces en combate que la caballería montada y los elefantes, y se siguieron desplegando junto a ellos. Se usaron por última vez en la guerra durante las invasiones musulmanas del siglo VIII."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Los Ratha no élite tienen 105 puntos de vida y se entrenan en 18 segundos.",
+    "Al lanzarse, los Ratha cuerpo a cuerpo no se beneficiaban de la bonificación de equipo de los Tártaros. Esto se corrigió con la actualización 66692 sin mencionarlo en las notas del parche.",
+    "Con la actualización 81058, los Ratha cuerpo a cuerpo ganan +2 de daño adicional contra Hostigadores."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 99311, el Ratha en modo cuerpo a cuerpo inflige un 20 % de daño por pisoteo, y la armadura contra Arqueros a caballo aumentó de 0 a 1."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 111772, la armadura del Ratha (de élite) aumentó de 2/1 → 3/2 (3/3). El Ratha (de élite) ahora inflige +1 (+2) de daño adicional contra la clase de armadura de Lanceros. Este cambio se hizo para compensar que los Bengalíes perdieron Tácticas de los partias."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, los Ratha no élite tienen 100 puntos de vida y se entrenan en 20 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, la armadura perforante del Ratha no élite se redujo de 2 a 1. La armadura de clase de Arqueros a caballo del Ratha (de élite) se redujo de 1 a 0."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, el tiempo de entrenamiento del Ratha aumentó de 20 a 24 segundos (el de élite no cambia)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Ratha es la palabra indoiraní para un carro o carruaje de ruedas con radios.",
+  "Aunque el Ratha es la primera unidad del juego que puede alternar entre ataque cuerpo a cuerpo y a distancia, esta misma característica se había considerado en distintos momentos del desarrollo de Age of Empires II: The Age of Kings, en un momento dado para la unidad única de los Japoneses (Samurai) y de los Persas (provisionalmente llamada «Caballería multiusos»).",
+  "Esta característica es común entre las unidades a distancia en Age of Empires III, donde todas pueden alternar entre ataques a distancia y cuerpo a cuerpo, así como en el Inmortal chino de Age of Mythology: Tale of the Dragon (aunque el Inmortal elige automáticamente el modo de ataque según el objetivo y no se puede fijar manualmente).",
+  "En modo cuerpo a cuerpo, el Ratha lucha con una espada khanda.",
+  "El Ratha a distancia es la única unidad única de arquero montado que no tiene acceso a Dactilera.",
+  "Como los Ratha tienen modos cuerpo a cuerpo y a distancia, el Ratha es la unidad que más mejoras necesita en todo el juego para estar completamente mejorada, superando incluso al Konnik búlgaro.",
+  "El campo de visión del Ratha cuerpo a cuerpo aumenta con la línea de mejoras de Emplumado de flechas, igual que la versión a distancia.",
+  "El Ratha es la única unidad que posee a la vez un tipo de ataque cuerpo a cuerpo y la clase de armadura de arquero. Antes del lanzamiento de Dynasties of India y desde The Conquerors, el Mameluco también poseía originalmente la misma característica.",
+  "Junto con el Arquero emplumado y el Kipchak, el Ratha es una de las pocas unidades únicas del Castillo cuya mejora a élite no cuesta oro.",
+  "Junto con el Konnik, el Ratha es una de las dos unidades únicas cuya cadencia de disparo puede mejorarse con una tecnología única de la Edad de los Castillos. Estribos no mejora la cadencia de ataque del Konnik desmontado, mientras que Paiks afecta tanto a los Ratha cuerpo a cuerpo como a los de a distancia, lo que lo convierte en la única unidad única cuyas dos formas se ven afectadas por una tecnología única.",
+  "Desde la actualización 99311, el Ratha cuerpo a cuerpo inflige daño por pisoteo. Esto es similar al Carro de guadañas de Age of Empires, que también inflige daño por pisoteo.",
+  "Como los Ratha pueden cambiar de modo normalmente (igual que cambiar las tareas de un Aldeano convertido), esto se restablece para el jugador que los posee, de modo que pueden beneficiarse del árbol tecnológico de la nueva civilización. Esto puede ser una estrategia desequilibrada si la civilización tiene bonificaciones para su caballería o sus arqueros montados.",
+  "Tácticas de los partias beneficia tanto a los Ratha cuerpo a cuerpo como a los de a distancia, pero esto nunca se ve en partidas estándar desde que los Bengalíes perdieron Tácticas de los partias con la actualización 111772. Su armadura puede aumentar hasta unos enormes 7/9 si están disponibles todas las tecnologías de armadura.",
+  "Los Ratha mongoles atacan más rápido solo en su modo a distancia, los Ratha cumanos se mueven más rápido y los Ratha francos tienen más puntos de vida.",
+  "El valor de armadura puede llegar a 8/10 si el Ratha es convertido por un enemigo tártaro.",
+  "Los Magiares pueden tener Arco recurvo para su modo a distancia, y siempre tienen investigadas las tecnologías de ataque cuerpo a cuerpo de la Herrería.",
+  "Los Ratha turcos con Sipahi tienen más puntos de vida tanto en modo cuerpo a cuerpo como a distancia."
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "tipo": "unidade",
+ "titulo": "Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "O Escaramuçador é uma unidade de arqueiro a pé anti-arqueiros de Age of Empires II que pode ser treinada no Campo de Arqueiros. Os Escaramuçadores são semelhantes ao Fundeiro de Age of Empires.",
+  "Os Escaramuçadores são muito fracos contra tudo, exceto arqueiros e lanceiros. Com um ataque fraco e lento, além de um alcance mínimo, eles causam quase nenhum dano à infantaria e à cavalaria. No entanto, o bônus de ataque contra arqueiros pode torná-los valiosos contra qualquer oponente que use arqueiros, especialmente se os bônus da civilização do jogador beneficiarem a infantaria ou a cavalaria pesada. O papel anti-arqueiros deles é muito ajudado pela impressionante armadura de perfuração básica, que pode reduzir bastante o dano dos ataques de perfuração inimigos.",
+  "A menos que sejam criados para revidar contra arqueiros inimigos, os Escaramuçadores são um apoio à distância ruim. Por isso, deve-se evitar treinar Escaramuçadores a não ser que os oponentes estejam apostando pesado em unidades de arqueiros.",
+  "Como os Escaramuçadores não custam ouro, são considerados unidades descartáveis e, como tais, se tornam especialmente importantes no fim do jogo, quando o ouro fica escasso e os jogadores precisam depender de uma economia de madeira e comida. Além disso, por causa do custo barato e do tempo de produção curto, é possível (em algumas circunstâncias) esmagar a oposição pela pura quantidade.",
+  "Embora os Escaramuçadores causem dano de bônus contra Lanceiros, o alcance mínimo deles pode ser explorado pelos Lanceiros. Em pequenas quantidades, os Lanceiros podem derrotar os Escaramuçadores, mas em grandes grupos os Escaramuçadores vencerão."
+ ],
+ "historia": [
+  "Muitos exércitos da Idade Média usavam escaramuçadores levemente armados em apoio à principal força de combate de homens de armadura. Eles podiam ser difíceis de controlar e de pouco valor no campo de batalha, mas alguns exércitos os empregavam com eficácia. Os escaramuçadores eram posicionados à frente da linha principal de batalha e enfrentavam o inimigo com arcos, fundas e dardos. A intenção era desorganizar a força inimiga e causar baixas antes que as linhas principais de batalha se chocassem. Os escaramuçadores recuavam para o flanco da batalha principal e assediavam o inimigo conforme fosse viável. Também podiam ser úteis na perseguição de um inimigo derrotado, porque se moviam mais rápido do que homens de armadura. Se fossem pegos em combate contra homens de armas, porém, não conseguiam resistir e debandavam rapidamente.",
+  "Os escaramuçadores eram soldados de infantaria ou até de cavalaria usados à frente ou ao lado de um corpo muito maior de tropas aliadas e dispostos em uma linha de escaramuça para assediar o inimigo ou proteger suas próprias tropas de ataques semelhantes do inimigo. Costumavam ser levemente armados para se mover rapidamente pelo campo de batalha e, em geral, tinham armas de fogo de maior alcance. Em batalhas mais antigas, os escaramuçadores eram muitas vezes a ralé lançada no campo de batalha no início do combate antes de serem atropelados pela cavalaria dos dois lados. À medida que a guerra evoluiu, porém, os escaramuçadores se tornaram um recurso valioso, assediando exércitos em fuga e capturando espólios."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Escaramuçadores não têm bônus de ataque especial contra Lanceiros, Arqueiros Montados e Mamelucos.",
+    "A melhoria para Escaramuçador de Elite custa 250 de madeira e 160 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Escaramuçadores recebem um bônus de ataque de +2 contra Lanceiros. Com o patch 1.0b, ele foi aumentado para +3."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italianos: Pavês concede +1 de armadura corpo a corpo / +1 de armadura de perfuração aos Escaramuçadores."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Com o patch 4.8, a melhoria para Escaramuçador de Elite custa 200 de madeira e 100 de ouro.",
+    "Etíopes: Inicialmente, todos os arqueiros a pé atiravam 15% mais rápido. Com o patch 4.8, os Escaramuçadores não têm mais taxa de disparo aumentada.",
+    "Italianos: Com o patch 4.8, Pavês não afeta mais os Escaramuçadores."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "O custo da melhoria para Escaramuçador de Elite foi aumentado para 230 de madeira e 130 de ouro.",
+    "Lituanos: Inicialmente, Escudos-Torre concede +1 de armadura de perfuração. Com a atualização 36906, concede +2 de armadura de perfuração."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maias: Lançadores de Dardos com Hul'che é introduzida para substituir Obsidian Arrows; Lançadores de Dardos com Hul'che melhora os Escaramuçadores fazendo-os lançar um segundo projétil."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Os Escaramuçadores agora causam 0 de ataque de bônus contra Arqueiros Montados, resultando em dano adicional ao atacar unidades com valores negativos de armadura de Arqueiro Montado, como os Arqueiros a Elefante.",
+    "Incas:",
+    "Com a atualização 61321, o novo bônus de equipe dá +2 de Linha de Visão aos Escaramuçadores.",
+    "Com a atualização 81058, o bônus de equipe é substituído.",
+    "Com a atualização 81058, os Escaramuçadores recebem uma nova classe de armadura homônima, Escaramuçadores."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015, o tempo de treinamento do Escaramuçador aumentou de 22 segundos para 26 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, os Escaramuçadores ganham +2 de bônus de ataque contra Mamelucos."
+   ]
+  }
+ ],
+ "trivia": [
+  "Os Escaramuçadores são a terceira unidade militar mais barata de todas, empatados com a linha dos Lanceiros, custando apenas 60 recursos e nenhum ouro, ficando atrás apenas da Milícia Flamenga e do Guerreiro de Karambit (que custam 55 e 40 recursos, respectivamente, mas não são unidades descartáveis).",
+  "Com 2, o Escaramuçador tem o menor ataque básico de todas as unidades terrestres, junto com o Aríete.",
+  "Com 30, o Escaramuçador também tem o segundo menor número de pontos de vida entre todas as unidades militares, atrás dos 20 do Arqueiro Tupi e empatado com o Arqueiro e o Guerreiro de Karambit.",
+  "Os escaramuçadores medievais costumavam ser armados com bestas e arcos longos. Um nome mais preciso para a unidade seria \"Lançador de Dardos\".",
+  "A partir de The Last Chieftains, todas as civilizações nativas americanas, exceto os Chibchas e os Tupi, têm uma tecnologia única da Idade dos Castelos que beneficia a força de combate dos Escaramuçadores."
+ ]
+}

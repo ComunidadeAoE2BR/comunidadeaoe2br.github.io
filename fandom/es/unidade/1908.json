@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Iron Pagoda (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Iron_Pagoda_(Age_of_Empires_II)",
+ "visao": [
+  "La Pagoda de hierro es la unidad única de los Yurchen en Age of Empires II: Definitive Edition - The Three Kingdoms. Es una unidad de caballería pesada que se puede entrenar en el Castillo una vez alcanzada la Edad de los Castillos.",
+  "Las Pagodas de hierro se pueden mejorar a Pagodas de hierro de élite en la Edad Imperial.",
+  "La Pagoda de hierro es una unidad de caballería pesada, igual que la línea del Caballero, que los Yurchen no tienen. Se entrena en 14 segundos, algo rápido para una unidad única de caballería. Teniendo en cuenta que el tiempo de entrenamiento de la línea del Caballero es de 30 segundos, se ve que una producción de Pagodas de hierro en el Castillo genera más unidades que dos producciones de Caballeros en el Establo. Los Yurchen no tienen ninguna unidad de caballería pesada en el Establo, así que entrenar Pagodas de hierro para cumplir ese papel es de suma importancia. Las Pagodas de hierro cuestan +20 de comida y -20 de oro en comparación con la línea del Caballero, es decir, los mismos recursos en total pero mucho más inclinados hacia la comida. Esto las hace difíciles de sostener al principio de la Edad de los Castillos, sobre todo considerando el requisito del Castillo, pero mucho más fáciles de entrenar en las etapas posteriores de la partida.",
+  "Las Pagodas de hierro y las Pagodas de hierro de élite tienen una habilidad única que bloquea ataques cuerpo a cuerpo cada 40 y 30 segundos respectivamente. Hay varias formas de pensar en esta habilidad. Una es imaginar que las Pagodas de hierro obtienen puntos de vida adicionales iguales al daño que inflige la unidad enemiga. Esto las hace relativamente más fuertes contra unidades de mucho daño que contra unidades de poco daño. Otra forma de verlo es que la Pagoda de hierro realiza una ronda de su ataque antes que la unidad enemiga. Así, resultan relativamente más fuertes contra unidades de pocos puntos de vida. Sin embargo, la habilidad tarda bastante en recargarse, por lo que no afectará a más de un golpe en una batalla. Las Pagodas de hierro ganarán los enfrentamientos cuerpo a cuerpo que de otro modo estarían parejos, pero las unidades que las contrarrestan duramente seguirán haciéndolo. Esta habilidad no funciona contra ataques de proyectiles.",
+  "Sus estadísticas en la Edad de los Castillos son mucho más comparables a las del Caballero, igual que otras unidades únicas de caballería pesada, como el Centurión y el Boyardo. Incluso al compararlas con el Caballero, sus estadísticas no coinciden: algunas son ligeramente mejores en una unidad y otras en la otra, y las diferencias más importantes son +1 de línea de visión, -1/+1 de armadura y +0,05 de velocidad de la Pagoda de hierro respecto al Caballero, además de su habilidad única de bloquear un ataque cuerpo a cuerpo. Aunque esta habilidad no funciona contra ataques de proyectiles, la Pagoda de hierro tiene una armadura de perforación más para ser mejor contra los arqueros de todos modos. Sin embargo, ninguna de las dos sirve contra los ataques cuerpo a cuerpo a distancia, como los del Mameluco (que contrarresta duramente a la unidad) y la Guardiana gbeto.",
+  "En la Edad Imperial, al compararla con el Paladín, la mayoría de las estadísticas coinciden. Ambas unidades tienen la misma línea de visión, el mismo tiempo de recarga y la misma armadura. Mientras que la diferencia de puntos de vida en la etapa anterior era de solo cinco, ahora ha crecido a 20. La Pagoda de hierro de élite tiene -1 de ataque cuerpo a cuerpo respecto al Paladín. Sigue siendo más rápida y su habilidad también se recarga un 20% más rápido. Sin embargo, la diferencia más importante en esta etapa es que la mejora a Pagoda de hierro de élite es algo más barata y mucho más rápida de investigar, como las mejoras de élite de otras unidades únicas de caballería. Además, como las mejoras de las unidades que la contrarrestan duramente, como el Jinete de camello pesado y el bonus de ataque del Alabardero, se vuelven mucho más fuertes, la habilidad de la Pagoda de hierro de élite anula más que la diferencia de 20 puntos de vida. Las Pagodas de hierro son extremadamente vulnerables a la conversión porque carecen tanto de Fe como de Herejía.",
+  "Para compensar a sus enemigos habituales, las Pagodas de hierro se pueden combinar con el Lancero o el Lancero incendiario (que también se benefician del bonus del 25% de velocidad de ataque) contra los Jinetes de camello y las unidades de caballería más fuertes, mientras que el Granadero y el Carro de cohetes pueden encargarse mejor de la infantería y los Hostigadores. Como ambas unidades infligen fuego amigo, uno de los bonus de la civilización yurchen ayuda a reducirlo en un 50%. Incluso los Hostigadores propios del jugador, que se pueden mejorar por completo, sirven para ocuparse de los Lanceros y de arqueros complicados, como el Genovés ballestero y el Arquero arco compuesto."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "La habilidad de la Pagoda de hierro (de élite) se recarga en 60 (50) segundos y tiene una cadencia de disparo de 1,9.",
+    "Con la actualización 147949, la habilidad de la Pagoda de hierro (de élite) se recarga en 40 (30) segundos.",
+    "La mejora a Pagoda de hierro de élite cuesta 950 de comida y 750 de oro. Con la actualización 147949, cuesta 950 de comida y 550 de oro."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, la Pagoda de hierro (de élite) tiene una cadencia de disparo de 1,728."
+   ]
+  }
+ ],
+ "trivia": [
+  "La velocidad de ataque base de las Pagodas de hierro es más lenta que la de otras unidades de caballería que no son de asedio del juego, con un tiempo de recarga de 2,16 segundos; solo los Konniks montados tienen una velocidad de ataque más lenta, con 2,4 segundos. Sin embargo, el bonus de su civilización que hace que todas las unidades montadas ataquen un 25% más rápido deja su tiempo de recarga en 1,73, mejor que el de las demás unidades únicas de caballería (que están en 1,9), del mismo modo que los Estribos aumentan la velocidad de ataque de los Konniks montados a 1,8 segundos. Esto deja su tiempo de recarga muy cerca del de la Catafracta de élite.",
+  "Con 80 de comida, la Pagoda de hierro tiene el mayor coste de comida de cualquier unidad de caballería pesada que no sea un elefante. Comparte el título entre todas las unidades montadas que no son elefantes con las líneas de la Caballería de exploración y del Huszár magiar (esta última tras investigar Ejército corviniano).",
+  "Las armas de la Pagoda de hierro y de la Pagoda de hierro de élite en el juego parecen ser la zhanmajian (斩马剑) y la zhanmadao (斩马刀), literalmente «espada corta-caballos» y «sable corta-caballos» en chino, respectivamente. La diferencia es que la hoja de la primera tiene dos filos y la de la segunda, uno solo.",
+  "Sin embargo, la zhanmajian y la zhanmadao fueron históricamente armas chinas tradicionales que usaba la infantería para contrarrestar a la caballería, y un ejemplo notable es su uso por la infantería Song contra la Pagoda de hierro de la dinastía Jin."
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champi Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Champi_Warrior",
+ "visao": [
+  "Le Guerrier Champi est une unité d'infanterie d'éclaireur d'Age of Empires II: Definitive Edition - The Last Chieftains, que l'on peut améliorer à partir du Coursier Champi aux Casernes une fois l'Âge des châteaux atteint. C'est un généraliste rapide et résistant aux archers, qui peut aussi construire des Postes avancés. C'est une unité régionale, réservée aux Incas, aux Mapuche, aux Muisca et aux Tupi.",
+  "Le Guerrier Champi occupe une niche proche de celle des Fantassins à épée longue, mais avec des particularités et des statistiques semblables à celles du Guerrier aigle, ce qui le rend efficace pour les raids.",
+  "Comme pour son prédécesseur, l'amélioration Guerrier Champi apporte beaucoup : +15 points de vie, +4 d'attaque de base, +1 d'attaque contre les unités de siège, +1 d'attaque contre les bâtiments et +1 d'armure perforante. Il faut la rechercher rapidement dès que la lignée est utilisée, même modérément.",
+  "Les Guerriers Champi sont les unités d'infanterie de base des civilisations sud-américaines à l'Âge des châteaux. Pour les Muisca, les Incas et les Tupi, c'est la meilleure unité de raid, tandis que les Mapuche disposent des Cavaliers bolas et des Kona. Ils sont assez solides : en combat singulier, ils battent les unités standard de l'Âge des châteaux, sauf le Chevalier, l'Archer de cavalerie et le Fantassin à épée longue. Ils sont faibles face à presque toute la cavalerie lourde et à la plupart des autres fantassins, et vulnérables aux Moines, mais efficaces contre les Piquiers, la Cavalerie légère, les Chameliers, les Tirailleurs d'élite, les Guerriers aigle et la plupart des unités de siège.",
+  "Vu les arbres technologiques limités des civilisations sud-américaines, cette unité est très employée, bien qu'elle exige deux améliorations et ait peu de points de vie : sa valeur comme unité de raid capable de contrer les unités de siège et la plupart des archers compense ces défauts. Les Guerriers Champi sont aussi la réponse des Sud-Américains à l'infanterie de choc ou aux unités à faible armure de mêlée, comme les Huskarl goths.",
+  "Les Guerriers Champi doivent être soutenus par des Frondeurs pour contrer les Moines et l'infanterie ennemis, par des Piquiers contre la cavalerie, et par des Tirailleurs ou des Mangonneaux contre les archers.",
+  "Chaque civilisation qui a accès au Guerrier Champi possède des spécificités qui modifient légèrement son usage :",
+  "Les Guerriers Champi incas coûtent 25 % de nourriture en moins à l'Âge des châteaux, ce qui les rend plus faciles à entraîner. Les Incas bénéficient d'une réduction de pierre sur le Poste avancé. Les Guerriers Champi incas s'associent bien aux Kamayuk, qui contrent la cavalerie lourde, tandis que le Guerrier Champi gère les unités de siège et les archers, deux faiblesses importantes du Kamayuk.",
+  "Les Guerriers Champi mapuche ont +10 points de vie, ce qui les place même au-dessus des points de vie d'un Fantassin à épée longue standard. En revanche, ils n'ont pas les Écuyers, ce qui en fait les Guerriers Champi les plus lents de tous. Ils peuvent tout de même servir au raid, et dans bien des cas se combiner à la cavalerie mapuche, mais il vaut mieux les utiliser comme une « infanterie de base » traditionnelle, capable de contrer les unités bon marché de l'adversaire.",
+  "Les Guerriers Champi muisca ont +2 d'armure de mêlée à l'Âge des châteaux, mais n'ont pas le Brasier. Ils sont donc meilleurs contre les autres unités de mêlée de l'Âge des châteaux en général, mais moins efficaces contre les bâtiments. Leur armure supplémentaire dépasse même l'armure de base d'un Fantassin à épée longue standard, ce qui permet au Guerrier Champi muisca de battre assez facilement cette unité. Ils disposent d'Établissements qui soignent 15 points de vie par minute à l'Âge des châteaux, ce qui aide le joueur à faire des raids : ses Guerriers Champi peuvent encaisser des dégâts, puis se replier vers l'Établissement le plus proche pour se soigner. Les Guerriers Champi complètent bien les Guerriers Guecha, qui contrent les archers, et les Gardes de temple, qui contrent la cavalerie et sont excellents contre les bâtiments grâce à leur capacité. L'Herboristerie améliore leur vitesse de déplacement, ce qui en fait les meilleurs raiders de tous les Guerriers Champi, capables de forcer des combats puis de se retirer plus efficacement.",
+  "Les Guerriers Champi tupi rendent 15 % des ressources investies en eux : si le raid échoue et que le joueur perd ses Guerriers Champi, la perte est en partie atténuée. Avec leur technologie Caciques, qui augmente leur vitesse d'attaque, ils deviennent un contre radical des unités de siège, ce dont l'armée tupi a besoin, puisqu'elle repose sur de grandes masses d'archers qui peinent contre des unités comme les Mangonneaux. L'amélioration de la lignée Champi coûte 50 % de nourriture en moins, si bien que le joueur peut commencer plus facilement à produire des Guerriers Champi."
+ ],
+ "historia": [
+  "La masse champi, dont la tête ronde ou en forme d'étoile était généralement en pierre, en cuivre, en tumbaga ou même en or pur, était une arme de corps à corps très répandue. Elle infligeait de lourds dégâts tout en restant assez petite pour ne pas ralentir son porteur. Ces guerriers étaient rapides, causaient de gros dégâts lors des raids et tenaient fidèlement la première ligne. Protégés par des armures et des boucliers en coton ou en laine de lama, ils résistaient aux attaques à distance des arcs ordinaires ou des frondes, ce qui en faisait des combattants polyvalents et redoutables."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "À la sortie, les Guerriers Champi coûtent 45 de nourriture et 25 d'or, s'entraînent en 21 secondes et peuvent construire un Poste avancé en 15 secondes. L'amélioration Guerrier Champi coûte 200 de nourriture et 175 d'or.",
+    "Avec la mise à jour 170934 :",
+    "Les Guerriers Champi coûtent 50 de nourriture et 25 d'or, et s'entraînent en 26 secondes.",
+    "Les Guerriers Champi peuvent construire un Poste avancé en 20 secondes.",
+    "Avec la mise à jour 177723, l'amélioration Guerrier Champi coûte 150 de nourriture et 175 d'or."
+   ]
+  }
+ ],
+ "trivia": []
+}

@@ -1,0 +1,129 @@
+{
+ "tipo": "unidade",
+ "titulo": "Man-at-Arms (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Man-at-Arms_(Age_of_Empires_II)",
+ "visao": [
+  "O Homem de Armas é uma unidade de infantaria de Age of Empires II que pode ser treinada no Quartel assim que a Idade Feudal é alcançada. Ele tem uma forte vantagem contra a maioria das unidades na Idade Feudal, o que o torna uma unidade eficaz para atrapalhar a economia do oponente. Está disponível para todas as civilizações que têm a Milícia. Portanto, não está disponível para as civilizações sul-americanas, a saber, Incas, Mapuches, Chibchas e Tupi, que em vez disso têm o Guerreiro Champi Terrestre.",
+  "Como unidade militar, o Homem de Armas ocupa um nicho semelhante ao da Milícia, tendo ataque suficiente para ser um saqueador ocasional. Em estatísticas, ele é melhor do que a Milícia no assédio a Aldeões e na destruição de bases graças a +2 de ataque (um aumento de 50%), embora ser eficiente ou não na prática dependa em grande parte do estágio de desenvolvimento do inimigo. Ainda assim, a melhoria é barata o bastante para quase sempre valer a pena, especialmente contra Batedores Águia ou edifícios. Como são lentos, são particularmente fracos contra Arqueiros. Além disso, embora sejam relativamente eficazes contra o Batedor a Cavalo, são suscetíveis a serem cercados e morrerão com muita facilidade se estiverem em menor número.",
+  "Os Homens de Armas funcionam melhor quando acompanhados de tropas de apoio adicionais. Uma boa composição de grupo de ataque deve ter cerca de uma dúzia de Homens de Armas, alguns Escaramuçadores para neutralizar Arqueiros inimigos e, opcionalmente, alguns Lanceiros se o inimigo empregar um grande número de Batedores a Cavalo (por exemplo, ao jogar contra os Francos). Como Fossos Mortais não está disponível na Idade Feudal, a fraqueza deles contra Torres pode ser contornada avançando em zigue-zague em direção à base das estruturas, onde as torres não conseguem mirar nas unidades. Se possível, misturar vários Arqueiros do próprio jogador pode render resultados muito melhores nos ataques.",
+  "Os Homens de Armas devem ser melhorados o mais rápido possível na transição para a Idade dos Castelos, porque a árvore tecnológica muito ampliada do inimigo lhe dá muitos contras eficazes."
+ ],
+ "historia": [
+  "Os homens que haviam recebido treinamento com armas e usavam algum tipo de armadura em batalha eram chamados de homens de armas. Por definição, todos os cavaleiros eram homens de armas, mas nem todos os homens de armas eram cavaleiros. A classe dos homens de armas também incluía combatentes profissionais sem nobreza, chamados de sargentos, e cavaleiros em treinamento, chamados de escudeiros. Os exércitos dos senhores feudais eram divididos em dois grupos distintos: os homens de armas de todas as classes e a milícia camponesa. Os combatentes treinados forneciam o principal poder de combate do exército. Os homens de armas a pé lutavam com espadas. Era uma arma eficaz e ajudava a distinguir os homens de armas dos soldados de condição social inferior, como Lanceiros, Escaramuçadores e tropas de projéteis. Os homens de armas usavam armadura, geralmente da cabeça aos pés, e eram muito bem treinados. Eram especialmente eficazes contra Lanceiros se conseguissem se aproximar por baixo das pontas das lanças. Lutavam ao lado de cavaleiros desmontados em certas condições, como assaltos a castelos. Durante a Guerra dos Cem Anos, os ingleses frequentemente lutavam desmontados porque os cavaleiros franceses geralmente os superavam em número por uma grande margem. No campo de batalha aberto, um homem de armas estava em grande desvantagem contra um cavaleiro montado. Os cavaleiros mantinham um grupo de homens de armas a seu serviço para ajudar a manter a ordem local dentro do feudo e acompanhar o cavaleiro quando convocado para o serviço militar."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Homens de Armas têm +1 de ataque contra Edifícios Comuns, 0 de armadura de perfuração e 0,9 de velocidade, e custam 60 de comida e 20 de ouro.",
+    "O custo da melhoria para Espadachim é de 200 de comida e 65 de ouro, e leva 45 segundos para ser pesquisada.",
+    "Celtas: Os Homens de Armas se movem 15% mais rápido.",
+    "Godos: Os Homens de Armas são 10%/15%/25% mais baratos na Idade Feudal/Idade dos Castelos/Idade Imperial e têm +1 de ataque extra contra Edifícios Comuns.",
+    "Vikings: Os Homens de Armas têm +10%/+15%/+20% de PV na Idade Feudal/Idade dos Castelos/Idade Imperial."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Homens de Armas têm 1 de armadura de perfuração.",
+    "Heresia é introduzida.",
+    "Astecas: Guerras Florais é introduzida.",
+    "Godos: Com o patch 1.0b, os Homens de Armas são 35% mais baratos. Perfusão é introduzida."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Homens de Armas têm +2 de ataque contra Edifícios Comuns.",
+    "Incas: O Homem de Armas está disponível."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Incêndio é introduzida.",
+    "Vikings: Com o patch 4.8, Chefes de Tribo afeta os Homens de Armas. Ela dá aos Homens de Armas +2 de ataque contra Unidades de Camelo."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vikings: Com o patch 5.7, Chefes de Tribo dá aos Homens de Armas +4 de ataque contra Unidades de Camelo.",
+    "Malaios: Recrutamento Forçado remove o custo em ouro dos Homens de Armas."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Rastreamento é gratuita.",
+    "Suprimentos é introduzida.",
+    "Búlgaros: Com a atualização 42848, as melhorias da Ferraria que beneficiam os Homens de Armas custam -50% de comida.",
+    "Inicialmente, o bônus de equipe dava à Ferraria um aumento de 50% na velocidade de trabalho. Com a atualização 42848, isso foi alterado para um aumento de 80% na velocidade de trabalho.",
+    "Godos: Com a atualização 36202, o bônus de custo é de 25%/30%/35% na Idade Feudal/Idade dos Castelos/Idade Imperial, e o dano de bônus contra Edifícios Comuns é de +1/+2/+3 na Idade Feudal/Idade dos Castelos/Idade Imperial. Os Godos perdem o acesso a Incêndio.",
+    "Malaios: Recrutamento Forçado troca o custo em ouro dos Homens de Armas por um custo adicional em comida.",
+    "Portugueses: Com a atualização 42848, as tecnologias que beneficiam os Homens de Armas são pesquisadas 30% mais rápido como bônus de civilização.",
+    "Teutões: Com a atualização 35584, os Homens de Armas têm +1 de armadura corpo a corpo na Idade dos Castelos/Idade Imperial. Com a atualização 36906, recebem mais +1 de armadura corpo a corpo na Idade Imperial (para um total de +2 de armadura corpo a corpo na Idade Imperial)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilianos: Os Homens de Armas resistem a 50% do dano de bônus. Com a atualização 47820, Primeira Cruzada aumenta a resistência à conversão dos Homens de Armas."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 54480, o custo da pesquisa de Espadachim foi reduzido para 150 de comida e 65 de ouro.",
+    "Vikings: Com a atualização 56005, os Homens de Armas têm +20% de PV."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilianos: Com a atualização 66692, os Homens de Armas resistem a apenas 33% do dano de bônus.",
+    "Portugueses: Com a atualização 73855, as tecnologias que beneficiam os Homens de Armas são pesquisadas 25% mais rápido como bônus de equipe.",
+    "Com a atualização 81058:",
+    "A melhoria para Espadachim leva 40 segundos para ser pesquisada.",
+    "Perpontes é introduzida."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935:",
+    "Suprimentos é removida.",
+    "Os Homens de Armas têm 0,96 de velocidade e custam 50 de comida e 20 de ouro.",
+    "Celtas: Os Homens de Armas se movem 10%/15%/20% mais rápido na Idade Feudal/Idade dos Castelos/Idade Imperial.",
+    "Godos: Os Homens de Armas são 20%/25%/30% mais baratos na Idade Feudal/Idade dos Castelos/Idade Imperial."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilianos: Com a atualização 153015, os Homens de Armas resistem a 40% do dano de bônus."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Incas: Com a atualização 169123, perdem o acesso ao Homem de Armas."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 169123, o dano de bônus do Homem de Armas contra infantaria de choque foi aumentado de +2 para +3."
+   ]
+  }
+ ],
+ "trivia": [
+  "Antes de The Last Chieftains, o Homem de Armas é uma de apenas duas formas melhoradas de unidades militares (a outra é a Galé de Guerra) disponíveis para todas as civilizações.",
+  "O equivalente da unidade em Chronicles é o Maceman.",
+  "A linha da Milícia é a única linha de unidades do jogo com mais de três melhorias.",
+  "O nome \"Homem de Armas\" é incorreto: historicamente, um homem de armas era um soldado (nobre ou não) do fim da Idade Média ao Renascimento, que normalmente era bem versado no uso de armas e servia como cavaleiro pesado totalmente blindado. Um termo mais correto seria Espadachim.",
+  "O Elmetto montado, pesadamente blindado e não nobre de Age of Empires III retrata com mais precisão os homens de armas históricos.",
+  "Os Malaios são a única civilização a ter a linha da Milícia (exceto o Campeão) como unidades descartáveis (depois que Recrutamento Forçado é pesquisada).",
+  "Na versão alfa, eles são unidades descartáveis, custando apenas comida."
+ ]
+}

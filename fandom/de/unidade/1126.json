@@ -1,0 +1,77 @@
+{
+ "tipo": "unidade",
+ "titulo": "Arambai",
+ "url": "https://ageofempires.fandom.com/wiki/Arambai",
+ "visao": [
+  "Der Arambai ist die Eliteeinheit der Birmanen in Age of Empires II HD: Rise of the Rajas. Er ist eine berittene Fernkampfeinheit vom Typ des Konquistadors, die Wurfpfeile auf Gegner wirft.",
+  "Arambai können in der Imperialzeit zu Elite-Arambai aufgewertet werden.",
+  "Der Arambai ist eine berittene Fernkampfeinheit, die in Gruppen stärker ist. Er wirft Pfeile, die im Vergleich zu anderen Fernkampfeinheiten viel Schaden anrichten, wenn auch weniger als der Schuss eines Konquistadors. Seine Geschwindigkeit und Feuerrate machen ihn für Hit-and-run-Taktiken gut geeignet, doch seine Genauigkeit und Reichweite sind miserabel; er hat die zweitschlechteste Genauigkeit im Spiel, nur der Tribok hat beim Angriff auf Einheiten eine schlechtere. Diese Eigenschaften machen Arambai berittenen Bogenschützen ähnlich, erfordern aber andere Taktiken.",
+  "Der Arambai ist vergleichsweise robuster als der Berittene Bogenschütze der Birmanen. Zwar fehlen den Birmanen zwei Rüstungstechnologien für Bogenschützen, doch Arambai halten Angriffe mit ihrer angeborenen Durchschlagsrüstung von 1 (2 für Elite) aus, ergänzt durch das Parthische Manöver. Trotzdem ist es am besten, nicht getroffen zu werden, da er anders als die meisten berittenen Bogenschützen nicht dafür geeignet ist, Schaden aufzufangen. In der Schmiede profitiert er nur von Gefütt. Bogenschützenrüst. Er wird außerdem von Ballistik und Chemie beeinflusst.",
+  "Wegen der Genauigkeit und Reichweite der Arambai, genauer gesagt wegen deren Mangels, sind Hit-and-run-Taktiken mit einer Handvoll Truppen für sie nicht geeignet. Je geringer die Zahl der Gegner, desto schlechter. Verfehlen ihre Pfeile jedoch ihr ursprüngliches Ziel und treffen einen anderen Gegner, richten sie vollen Schaden an, anders als der halbierte Schaden, den die meisten anderen Geschosse in diesem Fall verursachen würden. Dadurch sind massenhaft eingesetzte Arambai stark gegen Einheiten, die dicht gedrängt beieinanderstehen.",
+  "Wegen ihres hohen Durchschlagsangriffs verlieren mehrere gegen Bogenschützen resistente Einheiten ihren Vorteil, insbesondere mit Ausnahme von Rammböcken, Gepanzerten Elefanten, aufgebauten Triboks und Belagerungstürmen. Ihr hoher Angriff wird von leicht gegen Bogenschützen resistenten Einheiten wie dem Adlerkrieger, dem Ghulam, dem Champi-Krieger und dem Tarkan nicht stark gedämpft, und auch gegen den Huskarl, Belagerungseinheiten, Gebäude und Schiffe schlägt er sich noch ordentlich.",
+  "In normalen Kampfsituationen können Arambai mit ihrem hohen Schaden Fernkampfunterstützung leisten. In diesem Fall sollten Kavallerie, besonders Elefantenreiter, die Arambai begleiten, um Schaden aufzufangen, während die starke birmanische Infanterie und Mönche die Arambai unterstützen können, indem sie Konter-Einheiten töten beziehungsweise bekehren.",
+  "Arambai werden durch Micromanagement erheblich verbessert. Als Einheit in der hinteren Reihe schlagen sie sich ordentlich, doch mit Micromanagement können sie fast alles besiegen. Sie können Gruppen von Bogenschützen wegen deren geringer Trefferpunkte in Sekunden töten, wenn die Arambai nah herankommen, um die nachteiligen Auswirkungen ihrer geringen Genauigkeit zu verringern.",
+  "Alles in allem sind Arambai mächtige Einheiten, die enorm viel Schaden austeilen können, aber auch recht leicht verloren gehen, weil viele Einheiten sie gut kontern. Deshalb sollten sie stets mit Vorsicht eingesetzt werden, da Verluste ziemlich teuer werden können."
+ ],
+ "historia": [
+  "Arambai ist der Name einer pfeilähnlichen Waffe mit einer scharfen Spitze und einem gefiederten Ende am Griff. Sie war die Geheimwaffe der Meitei, der Hauptgemeinschaft von Manipur im äußersten Osten Indiens. Arambai wurden in einem Köcher nahe dem Pferdesattel getragen und in Kriegszeiten mit Gift an der Spitze versehen. Die Reiter mit Arambai galoppierten heran, warfen ihre Arambai und zogen sich zurück, bevor der Feind reagieren konnte. Heute wird die Kunst des Arambai von den Einheimischen Manipurs beim Kwak-Jatra-Fest noch immer ausgeübt."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Der (Elite-)Arambai hat eine Feuerrate von 2.",
+    "Anfangs gibt Manipur-Kavallerie (Elite-)Arambai +6 Angriff gegen Alle Gebäude. Mit Patch 5.3 wird der Bonus gleichmäßig auf die beiden Gebäudeklassen (Gebäude und Standardgebäude) verteilt.",
+    "Anfangs haben (Elite-)Arambai 18 (20) Angriff und bewegen sich mit einer Geschwindigkeit von 1,35. Mit Patch 5.7 haben sie 17 (19) Angriff und bewegen sich mit einer Geschwindigkeit von 1,3.",
+    "Anfangs haben Elite-Arambai +2 Rüstung gegen Anti-Berittene-Bogenschützen-Angriffe. Mit Patch 5.7 wurde diese Bonusrüstung entfernt.",
+    "Anfangs kosteten (Elite-)Arambai 50 Holz, 60 Gold. Mit Patch 5.8 kosten sie 80 Holz, 60 Gold.",
+    "Die Angriffsverzögerung wurde von 0,7 auf 0,6 Sekunden gesenkt (in den Patchnotizen nicht erwähnt).",
+    "(Elite-)Arambai werden in 21 Sekunden ausgebildet.",
+    "(Elite-)Arambai werden nicht vom Parthischen Manöver und von Chemie beeinflusst.",
+    "Die Aufwertung zum Elite-Arambai kostet 1.100 Nahrung, 675 Gold."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Mit Update 34699 kosten (Elite-)Arambai 75 Holz, 60 Gold.",
+    "Mit Update 37650 gibt Manipur-Kavallerie +6 Angriff gegen Standardgebäude und keinen Angriff gegen Alle Gebäude.",
+    "Mit Update 42848 hat der (Elite-)Arambai eine Feuerrate von 2,2. Mit Hotfix 43210 hat der Elite-Arambai eine Feuerrate von 2."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 44725 haben (Elite-)Arambai 12 (15) Angriff, der Nicht-Elite-Arambai hat eine Feuerrate von 2, und Streuschüsse richten vollen (statt halben) Schaden an der getroffenen Einheit an."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 56005 bringt Manipur-Kavallerie den Arambai keinen Nutzen mehr."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 werden (Elite-)Arambai in 18 Sekunden ausgebildet.",
+    "Mit Update 73855 wirkt das Parthische Manöver auch auf (Elite-)Arambai.",
+    "Mit Update 81058 kostet die Aufwertung zum Elite-Arambai 1.000 Nahrung, 750 Gold."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863 werden (Elite-)Arambai nun korrekt von Chemie beeinflusst, statt nur eine grafische Änderung am Geschoss zu erhalten. Der Angriff der Elite-Arambai wurde von 15 auf 14 gesenkt."
+   ]
+  }
+ ],
+ "trivia": [
+  "Sie gehören zum Volk der Meitei (auch Manipuris genannt, nach dem Bundesstaat Manipur an der indisch-birmanischen Grenze), das eine sinotibetische Sprache spricht, die unter anderem mit dem Birmanischen und dem Mandarin sowie mit anderen chinesischen Varietäten wie Kantonesisch, Wu, Min usw. verwandt ist.",
+  "Obwohl sie der Zivilisation der Birmanen dienen, war das Königreich Manipur (auch Königreich Kangleipak genannt) in Wirklichkeit oft mit dem Taungu-Reich verfeindet und musste mehrere birmanische Invasionen abwehren. Erst viel später, im 17. und 18. Jahrhundert, lange nach Bayinnaungs Tod, dienten Manipur-Reiter in der birmanischen Kavallerie. Außerdem kämpften die birmanischen Manipuris vor allem als Lanzenreiter. Die traditionelle Hauptwaffe der birmanischen Kavallerie war jedoch ein kurzer Speer, der ähnlich wie der Arambai eingesetzt wurde.",
+  "Arambai sind eine von nur drei berittenen Einheiten im Spiel, die mit einer Wurfwaffe angreifen (neben dem Mameluck und dem Ginete).",
+  "Arambai werden auch nicht vom Daumenring beeinflusst. In normalen Partien spielt das keine Rolle, da den Birmanen die Technologie fehlt.",
+  "Arambai sind die einzigen Landmilitäreinheiten, die weder Belagerungs- noch Schießpulvereinheiten sind und nicht von den Angriffstechnologien der Schmiede profitieren.",
+  "In einem Leitfaden zur Nutzbarkeit der Schmiede-Technologien wurde der Arambai im Zusammenhang mit Schießpulvereinheiten erwähnt, aber nicht als Schießpulvereinheit beschrieben: „Außerdem werden Arambai, die Pfeile werfen, nur von den Rüstungsaufwertungen beeinflusst.“"
+ ]
+}

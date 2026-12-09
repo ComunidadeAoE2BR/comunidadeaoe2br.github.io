@@ -1,0 +1,96 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Eagle Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Eagle_Warrior",
+ "visao": [
+  "O Guerreiro Águia de Elite é uma unidade de infantaria de Age of Empires II: The Conquerors que pode ser melhorada a partir do Guerreiro Águia no Quartel assim que a Idade Imperial é alcançada. O Guerreiro Águia de Elite é o nível final da linha das Águias. É uma unidade regional, disponível apenas para os Astecas e os Maias.",
+  "A linha das Águias substitui a cavalaria nessas civilizações. Todos os Guerreiros Águia de Elite têm uma habilidade especial de Exploração Automática que pode ser ativada e desativada. Os Guerreiros Águia de Elite também não podem atacar caças tímidas, como o Cervo, o que antes de uma atualização[Quando?] era uma restrição apenas do Batedor Águia inicial.",
+  "Os Guerreiros Águia de Elite se movem rapidamente e têm longa Linha de Visão, resistência à conversão e bônus de ataque contra Monges, armas de cerco e unidades montadas. No entanto, quase toda outra unidade de infantaria causa dano de bônus contra os Guerreiros Águia de Elite. Essencialmente, eles ajudam a compensar a falta de cavalaria dos Astecas e dos Maias. Se o Guerreiro Águia de Elite for comparado ao Campeão, eles acabam com o mesmo ataque contra cavalaria por causa do bônus de ataque do primeiro. Assim, eles são melhores contra cavalaria do que podem parecer à primeira vista olhando as estatísticas básicas, mas não são um contra à cavalaria pesada. Por outro lado, usá-los contra cavalaria leve é viável.",
+  "Em comparação com o Guerreiro Águia, a melhoria de Elite dá +2 de ataque, +2 de dano extra contra Monges e cerco, +5 pontos de vida, -15 segundos de tempo de criação, +1 de armadura de perfuração e +0,15 de velocidade de movimento. A melhoria é moderadamente cara, mas o ataque extra é muito importante dado o quão baixo é o do Guerreiro Águia, e as duas civilizações usarão as unidades a ponto de todos quererem pesquisá-la.",
+  "As duas civilizações mesoamericanas têm um bônus distinto para os Guerreiros Águia que vem de uma de suas tecnologias únicas. Por causa disso, as duas civilizações podem usar os Guerreiros Águia de Elite de maneiras diferentes.",
+  "A tecnologia asteca Guerras Florais fornece +4 de ataque, tornando-os melhores saqueadores, abatendo um Aldeão inimigo com apenas três golpes. Devido à fraqueza deles contra outra infantaria, às vezes são combinados com o destruidor de infantaria dos Astecas, o Guerreiro Jaguar, ou com Arbalesteiros, se Besteiros foram usados na Idade dos Castelos. Os Guerreiros Águia astecas (e outras infantarias) são especializados contra outras unidades corpo a corpo.",
+  "A tecnologia única maia Holcans fornece +40 pontos de vida exclusivamente à linha do Batedor Águia, tornando-os mais resistentes e, portanto, valiosos em batalhas campais. Combiná-los com Arqueiros Plumados funciona bem, já que o Arqueiro Plumado é um contra para as unidades de infantaria que podem colocar o Guerreiro Águia em perigo. Além disso, o Arqueiro Plumado fica em uma faixa de velocidade semelhante, o que significa que as duas unidades funcionam muito bem juntas. Os Maias têm os Guerreiros Águia de Elite mais completos e geralmente são considerados os melhores."
+ ],
+ "historia": [
+  "Os astecas valorizavam as habilidades de combate, e os soldados ganhavam status elevado na sociedade por distinção em combate e promoção de patente. Uma das patentes mais altas era a de Guerreiro Águia. Esses combatentes usavam grandes cocares coloridos feitos de penas de águia e trajes que realçavam sua postura militar. Por serem levemente blindados e desembaraçados, conseguiam se mover rapidamente. Eram as tropas rápidas e leves dos exércitos astecas, avançando rapidamente sobre os inimigos. No entanto, mostraram estar em grande desvantagem em combate contra europeus que usavam armadura de aço e armas de aço. Os melhores Guerreiros Águia eram promovidos ao status de elite. Eram os campeões das formações de Guerreiros Águia e lideravam as tentativas de incapacitar e capturar inimigos."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Guerreiros Águia de Elite custam 20 de comida e 50 de ouro.",
+    "Os Guerreiros Águia de Elite têm nível 8 de resistência à conversão (o que reduz a chance de conversão do padrão de 25% para 3%).",
+    "Os Guerreiros Águia de Elite têm +2 de ataque contra navios."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Guerreiros Águia de Elite ganham um novo visual.",
+    "Os Guerreiros Águia de Elite têm +2 de ataque contra unidades de camelo.",
+    "Incas:",
+    "O Guerreiro Águia de Elite está disponível.",
+    "Couriers dá aos Guerreiros Águia de Elite +10% de velocidade de movimento."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Incas: Couriers dá +1/+2 de armadura em vez de +10% de velocidade de movimento."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Com o patch 5.7, os Guerreiros Águia de Elite têm +3 de ataque contra unidades de camelo.",
+    "Com o patch 5.8, a classe de armadura do Navio de Pesca é separada da classe de armadura de navios. Os Guerreiros Águia de Elite têm o mesmo bônus contra a nova classe de armadura que têm contra a classe de armadura de navios."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Incas: Couriers foi renomeada para Escudos de Tecido."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 56005, os Guerreiros Águia de Elite têm a resistência à conversão padrão (nível 0), mas levam +4 segundos mínimos para serem convertidos."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, os Guerreiros Águia de Elite custam 25 de comida e 50 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 99311:",
+    "O modificador do tempo de conversão do Guerreiro Águia de Elite foi alterado para +3 mín./+1 máx., em linha com outras mudanças relacionadas ao tempo de conversão, garantindo que mantenham a faixa de 8 a 10 segundos de tempo de conversão.",
+    "Os Guerreiros Águia de Elite ganham nível 2 de resistência à conversão (o que reduz a chance de conversão do padrão de 38% para 19%)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Com a atualização 162286, os Guerreiros Águia de Elite custam 20 de comida e 50 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123:",
+    "Incas: Perdem o acesso ao Guerreiro Águia de Elite.",
+    "A classe de armadura do Navio de Pesca se tornou redundante e os Guerreiros Águia de Elite não têm mais nenhum bônus contra ela."
+   ]
+  }
+ ],
+ "trivia": [
+  "A linha do Batedor Águia compartilhava exclusivamente a classe de armadura de mesmo nome, Guerreiro Águia, antes da atualização 141935 (quando se juntaram a ela a linha do Lanceiro Montado de Fogo e, mais tarde, o Espadachim de Jian, e a classe de armadura foi renomeada para Infantaria de Choque).",
+  "Com 1,3 de velocidade (1,43 com Escudeiros), os Guerreiros Águia de Elite são a infantaria de movimento mais rápido do jogo.",
+  "Em The Forgotten, Couriers dava às unidades Águia +10% de velocidade, então os Guerreiros Águia de Elite incas totalmente melhorados tinham velocidade de 1,573, sendo mais rápidos do que a maioria das unidades de cavalaria.",
+  "O escudo da unidade, assim como o de sua melhoria de Elite, é modelado em um desenho de escudo asteca representado várias vezes no Códice Mendoza (1541)."
+ ]
+}

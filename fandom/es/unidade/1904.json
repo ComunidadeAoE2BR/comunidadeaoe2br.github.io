@@ -1,0 +1,35 @@
+{
+ "tipo": "unidade",
+ "titulo": "Rocket Cart",
+ "url": "https://ageofempires.fandom.com/wiki/Rocket_Cart",
+ "visao": [
+  "El Carro de cohetes es un arma de asedio de pólvora introducida en la actualización 141935 de Age of Empires II: Definitive Edition. Se puede entrenar en el Taller de asedio a partir de la Edad de los Castillos, y reemplaza y funciona como la Mangana para las civilizaciones que lo tienen. Dispara varios proyectiles principales en el área objetivo, como el Dromón (y a diferencia del Chu ko nu), infligiendo daño de área. Se puede mejorar a Carro de cohetes pesado en la Edad Imperial.",
+  "Es una unidad regional disponible para los Chinos, los Yurchen, los Kitán y los Coreanos.",
+  "El Carro de cohetes cumple una función similar a la de la Mangana: es muy adecuado para combatir a grupos de unidades a distancia y también es moderadamente antiedificios. En comparación con la Mangana, los Carros de cohetes infligen notablemente más daño contra grupos de unidades acorazadas, porque sus ataques ignoran la armadura, y disparan algo más rápido. Sin embargo, esta misma dependencia de muchos ataques más débiles también hace que el Carro de cohetes sea menos eficaz contra edificios con Albañilería, ya que Albañilería anula en la práctica el daño adicional contra edificios una vez por proyectil y el efecto de ignorar la armadura no funciona contra edificios. Por ello, comparar el daño de la unidad depende mucho de la armadura de las unidades, y todo el cálculo se complica más porque el Carro de cohetes recarga más rápido.",
+  "Dejando aparte el daño, el Carro de cohetes tiene un coste de mejora en general más caro (pero más dependiente de la madera que de la comida), -5 puntos de vida, +15 % de velocidad de creación, -0,5 casillas (-16,6 %) de alcance mínimo y la clase de armadura de pólvora, en comparación con la Mangana. La clase de armadura de pólvora hace que los Condotieros y los Húsares alados sean amenazas importantes a tener en cuenta.",
+  "A diferencia del Carro de cohetes pesado en la Edad Imperial, la única diferencia notable específica de civilización de los Carros de cohetes de la Edad de los Castillos es la de los Yurchen, que tienen acceso más temprano a Ingenieros de asedio y un campo de visión mejorado. Este +1 de alcance en la Edad de los Castillos es potencialmente significativo porque permite al Carro de cohetes superar el alcance de todos los arqueros genéricos con Flecha de punzón y de las unidades de asedio en la Edad de los Castillos. Solo los Escorpiones aliados de los Khmer, los arqueros a pie britanos y los Hostigadores aztecas y britanos pueden igualar ese alcance."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Los Carros de cohetes cuestan 130 de madera y 155 de oro.",
+    "La mejora a Carro de cohetes pesado cuesta 800 de madera y 750 de oro.",
+    "Con la actualización 153015, el coste de la mejora a Carro de cohetes pesado se redujo a 800 de madera y 600 de oro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, los Carros de cohetes cuestan 135 de madera y 155 de oro."
+   ]
+  }
+ ],
+ "trivia": [
+  "Al ser una unidad de pólvora, el Carro de cohetes no se beneficia de Química, a pesar de usar proyectiles explosivos.",
+  "El Carro de cohetes se basa en el histórico «nido de abejas» (chino: 一窝蜂 / 一窩蜂; Yīwōfēng), un tipo de lanzacohetes múltiple chino temprano. Su nombre se refiere a la salva agrupada de flechas de fuego usada para abrumar a las formaciones enemigas. Asimismo, los coreanos usaban un arma similar llamada hwacha.",
+  "El Nido de abejas también aparece en Age of Empires IV.",
+  "Como los Yurchen y los Kitán no tienen apariciones jugables en las campañas, el Carro de cohetes y su mejora solo están disponibles en tres Batallas históricas, dos para los Chinos y una para los Coreanos."
+ ]
+}

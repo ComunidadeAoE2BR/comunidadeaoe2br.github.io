@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Rocket Cart",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Rocket_Cart",
+ "visao": [
+  "Le Chariot-fusée lourd est une arme de siège à poudre introduite avec la mise à jour 141935 d'Age of Empires II: Definitive Edition. Il peut être amélioré à partir du Chariotfusée à l'Atelier de siège à l'Âge impérial, et remplace l'Onagre pour les civilisations qui l'ont. Il tire plusieurs projectiles principaux, comme le Dromon (et contrairement au Chu Ko Nu d'élite), dans la zone ciblée, infligeant des dégâts de zone. Comme l'Onagre, ses attaques détruisent aussi les arbres.",
+  "C'est une unité régionale disponible pour les Chinois, les Jürchen, les Khitan et les Coréens.",
+  "Le Chariot-fusée lourd joue un rôle similaire à celui de l'Onagre : il convient bien pour combattre des groupes d'unités à distance et est modérément anti-bâtiment. Par rapport à l'Onagre, les Chariots-fusées lourds infligent nettement plus de dégâts aux groupes d'unités blindées, car leurs attaques ignorent l'armure. Cependant, cette même dépendance à de nombreuses attaques plus faibles rend aussi le Chariot-fusée lourd moins efficace contre les bâtiments avec Maçonnerie et Architecture, puisque ces technologies annulent en pratique les dégâts bonus contre les bâtiments une fois par projectile et que l'effet d'ignorance de l'armure ne fonctionne pas sur les bâtiments. Ainsi, comparer les dégâts de l'unité dépend beaucoup de l'armure des unités, le calcul devenant encore plus compliqué car le Chariot-fusée lourd recharge plus vite.",
+  "Dégâts mis à part, le Chariot-fusée lourd a +5 points de vie, +15 % de vitesse de création, -0,5 case (-16,6 %) de portée minimale, et la classe d'armure poudre par rapport à l'Onagre. La classe d'armure poudre fait des Condottières et des Hussards ailés des menaces majeures à surveiller. Par rapport à l'Onagre de siège, ils comblent la moitié de l'écart en points de vie, mais aucune de leurs autres statistiques n'en approche. Les trois unités ont les mêmes statistiques d'armure.",
+  "Chaque civilisation disposant de Chariots-fusées lourds a une variante unique une fois entièrement améliorée, toutes sauf les Khitan ayant accès à une technologie unique de l'Âge impérial qui les affecte. Les Chariots-fusées lourds coréens avec Shinkichon sont les plus puissants, avec 10 de portée et les plus gros dégâts. Cela en fait un solide contre aux Onagres ennemis."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Les Chariots-fusées lourds coûtent 130 de bois, 155 d'or."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les Chariots-fusées lourds coûtent 135 de bois, 155 d'or."
+   ]
+  }
+ ],
+ "trivia": [
+  "En tant qu'unité à poudre, le Chariotfusée ne profite pas de Chimie, bien qu'il utilise des projectiles explosifs.",
+  "Le Chariotfusée est basé sur le « nid d'abeilles » historique (chinois : 一窝蜂 / 一窩蜂 ; Yīwōfēng), un type de lance-roquettes multiple chinois ancien. Son nom fait référence à la volée groupée de flèches enflammées utilisée pour submerger les formations ennemies. De même, les Coréens utilisaient une arme similaire appelée hwacha.",
+  "Le Nid d'abeilles apparaît aussi dans Age of Empires IV.",
+  "Comme les Jürchen et les Khitan n'ont aucune apparition jouable dans les campagnes, le Chariotfusée et son amélioration ne sont disponibles que dans trois Batailles historiques, deux pour les Chinois et une pour les Coréens."
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "tipo": "unidade",
+ "titulo": "Grenadier (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Grenadier_(Age_of_Empires_II)",
+ "visao": [
+  "Le Grenadier est la deuxième unité unique des Jürchen dans Age of Empires II: Definitive Edition - The Three Kingdoms. C'est une unité d'archer à pied à poudre qui peut être entraînée au Camp de tir à l'arc une fois l'Âge des châteaux atteint. Elle n'a pas d'amélioration d'élite.",
+  "Il lance des boulets de fer explosifs sur sa cible, infligeant des dégâts de zone. On peut le décrire comme un Mangonneau organique avec une faible précision et sans capacité d'attaque au sol. Comme les Mangonneaux, les Grenadiers ont une portée minimale et leurs attaques causent des dégâts alliés.",
+  "Le Grenadier sert d'alternative à l'Âge des châteaux au Canonnier à main, avec un bonus important contre l'infanterie, mais plus gourmand en or. Avec ses faibles points de vie, les Grenadiers doivent être protégés, sinon ils subiront facilement des pertes coûteuses. Ils ne se débrouillent pas non plus bien en petit nombre et doivent être massés pour être efficaces, à cause de leur précision extrêmement faible et de leur vitesse d'attaque lente.",
+  "Par rapport au Canonnier à main, le rayon d'explosion de l'attaque du Grenadier le rend bien plus efficace pour détruire des groupes d'infanterie, mais il inflige moins de dégâts sur une seule cible. Les Condottières et les Huskarls restent une menace, car ils peuvent annuler les dégâts du Grenadier et lui infliger des dégâts bonus, mais des Grenadiers en grand nombre peuvent tout de même gagner ce combat avec de la micro-gestion, surtout avec Bombes Tonnerre.",
+  "Avec les technologies de la Forge, les Arbalétriers et les Tirailleurs d'élite surpasseront les Grenadiers en portée, ce qui constitue en théorie un mauvais duel pour les Grenadiers, surtout avec le bonus anti-archer des Tirailleurs et leur forte armure perforante. Cela dit, si les Grenadiers parviennent à s'approcher assez de la plupart des archers ennemis, ils peuvent rapidement les anéantir grâce à leurs dégâts de zone. Les Tirailleurs peuvent aussi être surpassés en dégâts grâce à la forte attaque de base du Grenadier, et, avec ses dégâts de zone, ce dernier les surpassera souvent au combat avant Balistique. Ainsi, les archers ennemis doivent garder leurs distances et attendre les améliorations pour être efficaces. Les Fantassins à arc en rotin sont incroyablement efficaces contre les Grenadiers, et les Jinetes les affrontent aussi de façon très rentable. Les Éléphants archers et les Chariots de guerre sont trop robustes pour que les Grenadiers les affrontent et doivent être évités.",
+  "Contre la cavalerie, les Grenadiers sont terribles à cause de leur coût élevé, de leur faible durabilité et de leur portée minimale ; il faut donc éviter autant que possible la cavalerie ennemie, surtout les Hussards ailés, mais un grand groupe de Grenadiers peut aussi être dangereux pour la cavalerie si la distance est maintenue avec Bombes Tonnerre recherché. Contre les unités de siège, les Grenadiers sont généralement un mauvais choix, bien qu'ils aient quelques dégâts bonus contre les béliers. Les Mangonneaux peuvent les tuer d'un seul tir et les surpassent en portée, et les Scorpions sont aussi très dangereux ; il faut donc les éviter si possible.",
+  "Bombes Tonnerre est une amélioration incroyablement importante pour les Grenadiers, vu leur absence d'amélioration d'élite, car elle leur apporte une amélioration spectaculaire (quoique un peu imprévisible) de leurs dégâts. Elle les rend bien plus efficaces contre divers types d'unités et rend plus risquée l'attaque au corps à corps, puisqu'ils exploseront à leur mort, emportant potentiellement leurs attaquants avec eux.",
+  "Les dégâts de zone des Grenadiers peuvent blesser les unités alliées, mais cela est quelque peu atténué par le bonus des Jürchen qui réduit de moitié les dégâts alliés. Cela ne s'étend toutefois pas aux coéquipiers des Jürchen, qui subiront donc pleins dégâts des Grenadiers alliés (sauf s'ils sont aussi Jürchen).",
+  "Face à des Grenadiers ennemis, il est vivement conseillé de disposer les unités en formation décalée pour minimiser leurs dégâts de zone. Bien que ce soient des unités à poudre, les Grenadiers profitent de Balistique. Cela signifie qu'exploiter leurs projectiles en « distrayant » les Grenadiers avec une unité rapide est bien moins efficace qu'avec les Canonniers à main.",
+  "Les Grenadiers peuvent couvrir les faiblesses des Pagodes de fer, des Hallebardiers et des Lanciers de feu face à l'infanterie, tandis que les autres unités aident à gérer celles que les Grenadiers ont du mal à combattre. Une armée très puissante peut être constituée avec des Hussards (qui attaquent plus vite) et des Canons à bombarde."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "À l'origine, le Grenadier coûtait 35 de nourriture, 70 d'or, avait 35 points de vie et 11 d'attaque perforante. Avec la mise à jour 147949, il coûte 35 de nourriture, 65 d'or, a 40 points de vie et 12 d'attaque perforante."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, le coût du Grenadier passe à 55 de nourriture, 50 d'or."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le Grenadier est la seule unité à poudre qui profite de Balistique.",
+  "Le Grenadier a le plus grand rayon d'explosion en dehors des unités de siège et des héros."
+ ]
+}

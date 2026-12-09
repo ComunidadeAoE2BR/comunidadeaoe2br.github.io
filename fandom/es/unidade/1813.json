@@ -1,0 +1,36 @@
+{
+ "tipo": "unidade",
+ "titulo": "Savar",
+ "url": "https://ageofempires.fandom.com/wiki/Savar",
+ "visao": [
+  "El Savar es una unidad de caballería pesada de Age of Empires II: Definitive Edition - The Mountain Royals disponible solo para los Persas. El Savar es una mejora única del Caballero que reemplaza al Paladín y cumple un papel similar.",
+  "Los Savar están entre las unidades más fuertes. Un grupo grande puede destruir fácilmente cualquier ciudad o ejército mal preparado, pero los Savar siguen siendo contrarrestados por las medidas anticaballería habituales. En combate individual, los Savar pueden matar a Alabarderos, pero pierden en eficiencia de coste por un amplio margen, y pierden contra los Jinetes de camello pesados tanto en eficiencia de población como de coste. Los Savar son vulnerables a los Monjes enemigos por su alto coste de oro y por la falta de Herejía para los Persas.",
+  "Las armas de asedio son ineficaces contra los Savar en la mayoría de las situaciones, pero si se usan con cautela, los Onagros pueden infligir una gran cantidad de daño. Sin embargo, si se usan contra infantería normal, arqueros, unidades de asedio y ciudades desprevenidas, los Savar dominan el campo. Aun así, los Savar siempre deben usarse con cautela, ya que los fallos en el empleo de estas unidades pueden resultar muy costosos.",
+  "Los Savar son claramente superiores a los Caballeros, con +25 de puntos de vida, +2 de ataque cuerpo a cuerpo y +1/+2 de armadura. En comparación con el Paladín al que reemplaza, el Savar sacrifica 15 puntos de vida a cambio de +1/+1 de armadura, +2 de ataque contra Arqueros y una mejor cadencia de disparo (ataca tan rápido como el Caballero). Por último, los Savar son mucho más fáciles de mejorar: cuestan solo 1200 de comida y 600 de oro, frente a los 1300 de comida y 750 de oro del Paladín, y la mejora tarda 160 segundos, 10 segundos menos que la mejora a Paladín. A diferencia del Paladín, un Savar totalmente mejorado puede matar a Arbalesteros que carezcan de la mejora Arm. anillos para arqueros en dos golpes en lugar de tres (gracias a la bonificación de ataque) y aguantar 83 disparos de Arbalestero en lugar de 60, lo que hace a los Savar mucho mejores contra unidades de arqueros enemigas. Sin embargo, los Genoveses ballesteros (que tienen un gran ataque anticaballería), los Arqueros arco compuesto (cuyo ataque ignora la armadura perforante) y los Jinetes con boleadoras (que tienen una bonificación de ataque contra caballería y pueden inmovilizar) pueden suponer una gran amenaza para el Savar."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Originalmente, los Savar tenían +3 de ataque contra Arqueros y generaban 5 de oro por cada unidad militar eliminada. La mejora a Savar tardaba 150 segundos en investigarse.",
+    "Con la actualización 99311:",
+    "Los Savar tienen +2 de ataque contra Arqueros.",
+    "Los Savar ya no generan oro al matar unidades militares.",
+    "La mejora a Savar tarda 160 segundos en investigarse.",
+    "La mejora a Savar cuesta 1000 de comida y 600 de oro."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015, la mejora a Savar cuesta 1200 de comida y 600 de oro."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Savar se basa en el Aswaran sasánida, que también es la base de la Catafracta bizantina. Sin embargo, el primero es resistente a los arqueros, mientras que la segunda es antiinfantería y resistente a los ataques anticaballería.",
+  "Los archivos de sprites del modelo del Savar formaban parte inicialmente de los archivos del juego en el primer lanzamiento de la Definitive Edition, y posteriormente se eliminaron, hasta que se volvieron a añadir como esta unidad.",
+  "El aspecto del Savar es similar al de la Catafracta y al del Centurión, este último también resistente a los arqueros."
+ ]
+}

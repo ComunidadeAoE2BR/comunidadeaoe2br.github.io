@@ -1,0 +1,42 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Scout",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Scout",
+ "visao": [
+  "L'Éclaireur de chamellerie est l'une des trois unités uniques des Gurjaras dans Age of Empires II: Definitive Edition - Dynasties of India. Il peut être entraîné à l'Écurie une fois l'Âge féodal atteint. C'est l'unité d'éclaireur unique des Gurjaras ; il est fort contre la Cavalerie d'éclairage (à l'Âge féodal) et faible contre les Lanciers.",
+  "Comme toutes les améliorations uniques, les Éclaireurs de chamellerie n'ont pas de version d'élite. Les Éclaireurs de chamellerie sont automatiquement améliorés en Chameliers en atteignant l'Âge des châteaux.",
+  "L'Éclaireur de chamellerie de départ commence avec la posture d'unité « Tenir la position ». Tous les Éclaireurs de chamellerie disposent d'une capacité spéciale d'exploration automatique que l'on peut activer ou désactiver. Les Éclaireurs de chamellerie ne peuvent pas non plus attaquer le gibier craintif comme les cerfs, ce qui, avant une mise à jour [Quand ?], n'était une restriction que pour l'Éclaireur de chamellerie de départ.",
+  "À l'Âge sombre, les Éclaireurs de chamellerie servent principalement d'unités d'exploration, car ils n'ont pas une attaque assez puissante pour être une unité de combat efficace. Cela inclut aussi la collecte des moutons et autres animaux d'élevage, ainsi que la localisation des ressources pour extraire l'or et la pierre. Les Éclaireurs de chamellerie valent la Cavalerie d'éclairage pour l'exploration (sauf si cette dernière est alliée aux Mongols). Ils ont la même vitesse de déplacement et le même champ de vision que la Cavalerie d'éclairage. Face aux sangliers ennemis, les deux sont aussi tués en autant de coups. Cependant, les Forums ont besoin de 12 flèches pour tuer des Éclaireurs de chamellerie, ce qui est nettement moins que pour les autres unités d'éclaireurs. Ils n'ont pas non plus de bonus d'attaque à l'Âge sombre, ce qui les rend inutiles pour tuer les animaux d'élevage ennemis (puisqu'ils infligent les 2 dégâts de base). Le seul avantage de l'Éclaireur de chamellerie sur la Cavalerie d'éclairage est que le premier gagne toujours un duel à armes égales.",
+  "Une fois l'Âge féodal recherché, les Éclaireurs de chamellerie sont automatiquement améliorés et gagnent +2 d'attaque, +1 de champ de vision, +0,25 de vitesse de déplacement et un énorme +5 d'attaque contre la cavalerie. Ainsi, les Éclaireurs de chamellerie servent davantage d'unité anti-cavalerie que d'unité d'exploration en repoussant la Cavalerie d'éclairage ennemie. Dans les parties en équipe, les Éclaireurs de chamellerie sont de très bonnes unités du début de l'Âge féodal, car ils peuvent tuer deux Cavaliers d'éclairage d'affilée, et constituent donc un excellent outil défensif pour toute l'équipe. Comme ce sont des chameaux, ils meurent toujours face aux Lanciers et sont faibles contre les archers, mais pas autant qu'à l'Âge des châteaux (car l'Arbalétrier est bien plus fort que l'Archer). Étant des unités rapides avec beaucoup de points de vie, ils sont un bon contre au Tirailleur. À l'Âge féodal, les Éclaireurs de chamellerie sont beaucoup plus difficiles à produire en masse, car ils demandent plus de temps de création, une bonne économie de nourriture et une bonne économie d'or, combinant ainsi toutes les faiblesses de la production de masse d'Éclaireurs aigles et de Cavalerie d'éclairage."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjaras : à l'origine, les Éclaireurs de chamellerie avaient +50 % de dégâts bonus. Avec la mise à jour 66692, cela est passé à +40 %, ce qui n'a rien changé. Avec la mise à jour 73855, cela est passé à 20 %, réduisant tous les bonus d'attaque de 1.",
+    "Seul l'Éclaireur de chamellerie de départ peut explorer automatiquement."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 111772, tous les Éclaireurs de chamellerie ont la capacité d'exploration automatique."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, le temps d'entraînement de base de l'Éclaireur de chamellerie passe de 48 secondes à 22 secondes. L'attaque en atteignant l'Âge féodal passe de 4 à 5."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'Éclaireur de chamellerie est la seule unité unique qui peut être améliorée en unité ordinaire.",
+  "Le Sergent, l'Éclaireur de chamellerie et le Milicien flamand sont les seules unités uniques qui peuvent être entraînées à l'Âge féodal.",
+  "L'Éclaireur de chamellerie est la seule unité unique qui soit aussi une unité d'éclaireur, car les Gurjaras commencent la partie avec l'un d'eux plutôt qu'avec la Cavalerie d'éclairage habituelle.",
+  "Comme le Chamelier impérial, l'Éclaireur de chamellerie n'a pas la classe d'armure des unités uniques et ne reçoit pas de dégâts bonus des Samouraïs. C'est parce qu'ils ne sont pas de pures unités uniques, mais des améliorations uniques.",
+  "La lignée du Chamelier est l'une des trois unités militaires qui ne produisent pas le son militaire habituel lors de leur création, les autres étant les Trébuchets et les Chameliers incendiaires.",
+  "L'Éclaireur de chamellerie émet les mêmes effets sonores que le Chamelier d'Age of Empires."
+ ]
+}

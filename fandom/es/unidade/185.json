@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Slinger (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Slinger_(Age_of_Empires_II)",
+ "visao": [
+  "El Hondero es una unidad de arquero a pie de Age of Empires II HD: The Forgotten. Se puede entrenar en la Galería de tiro con arco una vez alcanzada la Edad de los Castillos. Es una unidad regional de las civilizaciones sudamericanas, a saber, los Incas, los Mapuches, los Muiscas y los Tupís. Los Honderos no se pueden mejorar.",
+  "Antes de The Last Chieftains, era la segunda unidad única de los Incas, siendo la primera el Kamayuk.",
+  "Los Honderos son arqueros a pie con poco ataque base y un alcance mínimo distinto de cero. Son unidades antiinfantería y antimonje. No son tan fuertes en el primer papel como los Artilleros manuales, ni en el segundo como la Caballería ligera. Sin embargo, el Hondero es el único contrarresto para estos tipos de unidades de las civilizaciones sudamericanas, aunque los arqueros tupís pueden ser muy buenos contra todas las unidades.",
+  "Además, los Honderos tienen bonificación de ataque contra unidades de asedio, aunque las unidades de asedio a distancia son un contrarresto de los propios arqueros a pie. Por tanto, el enfrentamiento depende del control manual. Lo que es seguro es que son un buen contrarresto contra las unidades de asedio sin ataque a distancia, a saber, las líneas del Ariete, el Elefante acorazado y la Torre de asedio, por la incapacidad de las unidades de asedio de infligir mucho daño, y contra los Lanzapiedras por su falta de precisión contra unidades. Los Cañones de salvas son una amenaza particular para ellos, ya que infligen daño adicional a la clase de armadura de hostigador.",
+  "Que los Honderos sean unidades de relleno también favorece su causa en la fase final de la partida, pero puede convertirse en un cuello de botella a comienzos de la Edad de los Castillos.",
+  "Como los Hostigadores, tienen un alcance mínimo, lo que significa que la caballería e incluso la infantería veloz pueden aprovecharse fácilmente de ellos. Los Incas pueden mitigar este problema investigando Hondero andino en el Castillo. Sus proyectiles se mueven más lento que los del Artillero manual y los de la mayoría de los arqueros. Esto hace que sean más difíciles de controlar manualmente de forma intensiva y más vulnerables a los arqueros usados por un oponente hábil. Sin embargo, a diferencia de los proyectiles del Artillero manual, los proyectiles de los Honderos se ven afectados por Balística.",
+  "Los Honderos son también el único contrarresto a la infantería de choque que tienen las civilizaciones sudamericanas. Sin embargo, la infantería de choque, al ser unidades rápidas, puede cerrar la distancia fácilmente y contraatacar. Aunque la línea del Explorador champi tiene un ataque base decente y buena velocidad para ser infantería, recibe una escasa bonificación de ataque de +1 contra infantería de choque, que se ve compensada fácilmente por su menor armadura cuerpo a cuerpo en comparación con el Soldado con espada larga y superiores. No obstante, una combinación decente de Guerreros champi y Honderos debería ser buena contra la infantería de choque, por la fortaleza de los primeros para aguantar daño y la de los segundos para infligirlo.",
+  "Cada civilización que tiene acceso a ellos cuenta con especialidades que la benefician, lo que hace que su uso sea distinto:",
+  "Los Honderos cuestan un 25 %/30 % menos de comida en las Edades de los Castillos/Imperial, es decir, solo 38/35 de comida respectivamente, lo que los hace fáciles de costear antes. También reciben grandes ventajas de sus dos tecnologías únicas: Hondero andino elimina su alcance mínimo y otorga +1 de ataque, y Escudos de tela da +1/+1 de armadura. Como resultado, los Honderos incas rinden mejor contra unidades a corta distancia, causan más daño a otras unidades y reciben menos daño. Los Honderos incas quizá sean los mejores y más completos entre las civilizaciones sudamericanas, ya que tienen eficiencia de coste con buenas mejoras para cualquier situación, y son clave para proteger a los Kamayuk y a los Guerreros champi contra otra infantería y armas de asedio.",
+  "Los Honderos mapuches reciben 10/15 puntos de vida adicionales en las Edades de los Castillos/Imperial, siendo los más resistentes de todos, y también pueden infligir daño de atravesamiento con Malón. Esto hace que los Honderos mapuches sean los mejores contra grupos de infantería, además de ser más duraderos. Sin embargo, la falta de Brazal reduce su daño y limita su alcance, quedando por debajo del alcance de los Onagros, por ejemplo, lo que los hace los más débiles contra armas de asedio. A pesar de ello, los Honderos son posiblemente la mejor unidad antiinfantería de los Mapuches y ayudan a proteger a sus unidades montadas y a su infantería.",
+  "Los Honderos muiscas ganan +2/+3 de armadura cuerpo a cuerpo en las Edades de los Castillos/Imperial, lo que les permite recibir menos daño de las unidades cuerpo a cuerpo en general. Sin embargo, en la Edad Imperial, por la falta de Arm. anillos para arqueros, los Honderos muiscas acaban sin +2 de armadura perforante y solo tienen +1 de armadura cuerpo a cuerpo sobre los Honderos incas, lo que los hace mucho más débiles contra la mayoría de los ataques a distancia. Por otro lado, pueden regenerar puntos de vida en Asentamientos cercanos y, tras investigar Huaracas, ganan +1 de alcance y se entrenan un 50 % más rápido. Con el alcance extra, los Honderos muiscas tienen el mismo alcance que los Onagros con Ingenieros de asedio y superan el alcance de los Escorpiones pesados con Ingenieros de asedio, siendo los mejores Honderos para enfrentarse a armas de asedio.",
+  "Los Honderos tupís devuelven el 15 % de su coste al morir, lo que en esencia les da un descuento, y disparan un 25 % más rápido con Caciques, siendo los mejores para infligir daño en general, sobre todo contra infantería, Monjes y armas de asedio. Sin embargo, el papel de los Honderos contra la infantería es mucho menos destacado que en las otras civilizaciones, ya que los arqueros a pie tupís son muy buenos contra la infantería, en especial sus Arqueros de los bosques únicos."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Honderos son una unidad única de los Incas y, como tales, tienen la clase de armadura de unidad única.",
+    "Los Honderos tienen 40 puntos de vida, un ataque de 5 y cuestan 30 de comida y 40 de oro.",
+    "Los Honderos no se benefician de Dactilera.",
+    "Los Honderos tienen bonificaciones de ataque de +10, +3 y +1 contra infantería, arietes y Lanceros, y ninguna bonificación de ataque contra armas de asedio ni Monjes.",
+    "Los Honderos tienen 0 de resistencia base a la conversión.",
+    "Incas: los Honderos requieren un Castillo para estar disponibles en la Galería de tiro con arco.",
+    "Incas: Mensajeros da a los Honderos +10 % de velocidad de movimiento."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Nuevo aspecto de los Honderos.",
+    "Incas: los Honderos ya no requieren un Castillo.",
+    "Incas: Mensajeros da a los Honderos +1 de armadura cuerpo a cuerpo / +2 de armadura perforante en lugar de +10 % de velocidad de movimiento."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Los Honderos tienen un ataque de 4.",
+    "Incas: Mensajeros pasa a llamarse Escudos de tela."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 73855, la implementación interna de Dactilera se hace más limpia y sencilla. Como efecto secundario, los héroes y los Honderos se benefician de ella. Este cambio no se mencionó en las notas del parche. Con la actualización 81058, esto se revirtió y se clasificó como corrección de un error.",
+    "Con la actualización 81058, los Honderos cuestan 40 de comida y 40 de oro para compensar la bonificación de descuento de comida de los Incas.",
+    "Incas: con la actualización 81058, Hondero andino proporciona además +1 de ataque a los Honderos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Los Honderos se rediseñaron con la actualización 169123:",
+    "Los Honderos son una unidad regional de las civilizaciones sudamericanas y, como tales, pierden la clase de armadura de unidad única. En su lugar, ganan la clase de armadura de hostigador.",
+    "Los Honderos tienen 35 puntos de vida y cuestan 70 de comida y 10 de madera.",
+    "Los Honderos tienen bonificaciones de ataque de +4, +4, +3 y +1 contra infantería, Monjes, armas de asedio y Lanceros, y ninguna bonificación de ataque contra arietes.",
+    "Incas: Escudos de tela proporciona solo +1 de armadura cuerpo a cuerpo / +1 de armadura perforante.",
+    "Con la actualización 177723, los Honderos cuestan 50 de comida y 25 de madera, y su tiempo mínimo y máximo de conversión aumenta en 2."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Hondero es la segunda unidad única que se rediseña como unidad regional, siendo la primera el Arquero en elefante (de élite).",
+  "El diseño del Hondero podría haberse inspirado en parte en la representación de Pachacuti como tal por Guamán Poma.",
+  "Históricamente, los Honderos eran hostigadores genéricos desplegados no solo por los Incas, sino también por los Aztecas y los Mayas, entre otras civilizaciones mesoamericanas; en cambio, los Guerreros águila eran exclusivos de los Aztecas. Aun así, los desarrolladores a veces favorecieron consideraciones de jugabilidad sobre la precisión histórica, lo que dio lugar a la exclusividad de los Honderos y a la generalidad del Guerrero águila en el juego. Con The Last Chieftains, el Hondero está disponible para los Mapuches, los Muiscas y los Tupís además de los Incas.",
+  "El escudo del Hondero, llamado hualcanca, se asemeja al icono de la civilización inca.",
+  "Con la actualización 81058, los Honderos ganan un proyectil de fuego tras investigar Química."
+ ]
+}

@@ -62,7 +62,7 @@ TITULOS = re.compile(r"Knights of the Mediterranean|The Last Chieftains|The Last
                      r"Victors and Vanquished|The Three Kingdoms|The Viking Sagas|Battle for Greece|"
                      r"Chronicles: [A-Z][\w ]+|Definitive Edition|HD Edition|"
                      r"House of [A-Z]\w+|House [A-Z]\w+|Royal House|"
-                     r"Architecture style|Chariot Archers?|Chariots?|Sogdian Cataphracts?|Post-Imperial Age|Age [Oo]f Chivalry(?:: Hegemony)?|"
+                     r"Architecture style|Chariot Archers?|Chariots?|Sogdian Cataphracts?|Gate of the Sun|Post-Imperial Age|Age [Oo]f Chivalry(?:: Hegemony)?|"
                      r"Age of Mythology|Age of Empires(?: I{1,3}| IV| Online)?(?=\W)")   # estilo visual; unidades do AoE1   # House = dinastia, não a construção
 
 
@@ -95,6 +95,7 @@ def _item(en, tr, idioma, onde, tab_en, tab):
     if re.search(r"\bAges?\b", en):
         en = re.sub(r"\(?\b(?:Dark|Feudal|Castle|Imperial)\b\)?(?=\s*/)|(?<=/)\s*(?:[\d.]+%\s*)?\(?\b(?:Dark|Feudal|Castle|Imperial)\b\)?",
                     " ", en)
+    en = en.replace("Elephants Archer", "Elephant Archer")   # erro de digitação do wiki
     livre = onde.startswith(("historia", "trivia"))   # texto histórico: "Chinese" adjetivo não exige o nome da civ
     for n in nomes.achados(TITULOS.sub(" ", en), tab_en):
         if livre and n in _civs_en(): continue

@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mounted Trebuchet",
+ "url": "https://ageofempires.fandom.com/wiki/Mounted_Trebuchet",
+ "visao": [
+  "Le Trébuchet monté est la deuxième unité unique des Khitan dans Age of Empires II: Definitive Edition - The Three Kingdoms. C'est une unité de siège de cavalerie à dos de chameau, dotée d'une attaque de zone durable. Il peut être entraîné à l'Atelier de siège une fois l'Âge impérial atteint. Il n'a pas d'amélioration d'élite. L'unité est fonctionnellement similaire à un Canon à bombarde, bien que ce soit un Trébuchet. Contrairement au Trébuchet et comme le Canon à bombarde, il privilégie l'attaque des unités ennemies plutôt que des bâtiments.",
+  "Les Trébuchets montés se traitent au mieux comme une alternative au Canon à bombarde, étant mieux adaptés pour s'en prendre aux unités qu'aux bâtiments, car ils ne peuvent pas surpasser les Châteaux en portée et ont un mauvais bonus de dégâts anti-bâtiment. Leur rayon d'explosion, leurs dégâts de feu persistant et leur mobilité raisonnable les rendent efficaces contre les autres unités de siège, mais comme ils comptent comme siège lourd, ils seront facilement mis hors de combat si un Canon à bombarde ou un Onagre ennemi leur place un tir, même si, grâce à une vitesse de déplacement supérieure à celle du Canon à bombarde, ils sont plus faciles à micro-gérer. Ils profitent aussi des technologies d'armure de cavalerie, ce qui peut compliquer leur élimination par les archers ennemis, mais les Mangudaï font exception à cause de leur bonus d'attaque. Contrairement à la plupart des unités de siège, ils ne sont pas si vulnérables aux unités de mêlée avec leurs cinq d'armure de mêlée, mais les unités à forts dégâts comme les Chameliers lourds, les Hallebardiers et les Hussards hongrois, à cause de leurs bonus d'attaque, ainsi que les Paladins et les Champions, à cause de leur forte attaque de base, peuvent les tuer facilement. Ainsi, leur forte armure de mêlée parmi les unités de siège est surtout utile contre des unités plus faibles comme les Hussards et les Guerriers à karambit.",
+  "Les Trébuchets montés n'ont pas besoin de Chimie pour être débloqués, ce qui leur donne un avantage majeur au début de l'Âge impérial, comme bon moyen de repousser à distance sûre les attaques des armes de siège. Cependant, comme ils coûtent de la nourriture plutôt que du bois, la production sera un goulot d'étranglement pour les joueurs ayant une économie plus modeste."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "À l'origine, le Trébuchet monté ne profitait pas des bonus d'équipe liés aux unités de chameaux. Avec la mise à jour 153015, cela a été corrigé."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286, la zone de feu persistant passe de 0,65 à 0,7 case, et la durée du feu persistant passe de 8 à 10 secondes."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le Trébuchet monté est spécifiquement exclu du gain d'attaque de mêlée des technologies de la lignée Forge, bien que ce soit une unité de cavalerie infligeant des dégâts de mêlée.",
+  "Les Trébuchets montés ne profitent pas non plus de Cavalerie des Ordos, car ils n'ont pas les propriétés définies qui permettent aux autres unités de cavalerie de profiter de la technologie.",
+  "Si le Trébuchet monté est donné à une civilisation avec Lignes de sang via l'éditeur de scénarios, il gagnera +20 points de vie.",
+  "Les unités ennemies de l'IA n'essaient pas d'esquiver les projectiles des Trébuchets montés, contrairement à d'autres unités de siège similaires comme les Trébuchets, la lignée du Canon à bombarde, la lignée du Mangonneau, etc. C'est parce qu'il s'agit d'une cavalerie de mêlée à projectiles, comme le Mamelouk, et non d'une arme de siège.",
+  "L'unité unique n'est pas d'origine khitane. Le Trébuchet monté est en réalité basé sur le régiment militaire tangut Boxi (泼喜, 潑喜), dont les soldats utilisaient des chameaux équipés de catapultes miniatures ou de longues frondes à bâton sur le dos.",
+  "L'unité unique est l'un des deux éléments de la civilisation tangut qui ont été intégrés aux Khitan (l'autre étant le design du Château)."
+ ]
+}

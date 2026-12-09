@@ -1,0 +1,41 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ghulam (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Ghulam_(Age_of_Empires_II)",
+ "visao": [
+  "El Ghulam es una unidad única de los Indostanos en Age of Empires II: Definitive Edition - Dynasties of India, que se entrena en el Castillo. Es una infantería rápida con mucha armadura contra proyectiles, usada como unidad antiarqueros y de incursión.",
+  "Los Ghulam pueden mejorarse a Ghulam de élite en la Edad Imperial.",
+  "El Ghulam es una unidad de infantería peculiar. La mayoría de la infantería es débil contra los arqueros, debido a su baja velocidad de movimiento y su baja armadura contra proyectiles. Los Ghulam tienen mucha armadura contra proyectiles, una gran velocidad de movimiento, una bonificación de ataque contra arqueros, y su ataque inflige daño a la unidad que hay detrás de su objetivo. Los Ghulam destacan abatiendo ejércitos de arqueros, sobre todo si los arqueros están en grupos apretados.",
+  "En su papel de infantería antiarqueros, los Ghulam pueden compararse en algunos aspectos con los Guerreros águila y los Huscarles de los Godos. Los Huscarles tienen un movimiento más lento, pero una mayor bonificación de ataque contra arqueros y edificios, y mejor armadura contra proyectiles. En comparación con los Guerreros águila, ambas unidades tienen una gran velocidad de movimiento (los Guerreros águila de élite siguen moviéndose más rápido que los Ghulam de élite) y buena armadura contra proyectiles (la armadura base contra proyectiles del Ghulam es mejor que la del Guerrero águila), pero en este caso los Guerreros águila carecen de cualquier bonificación de ataque antiarqueros y reciben daño adicional de la infantería de la línea de la Milicia. El ataque de estocada del Ghulam puede compararse en cierto modo con el ataque a distancia de un Kamayuk. Sin embargo, el efecto del ataque del Ghulam solo se aplica si dos unidades enemigas están alineadas en fila, ya que no tienen alcance. Su gran velocidad también potencia su capacidad de hostigar armas de asedio, lo que no ayuda mucho a los Indostanos, ya que de todos modos ya tienen buenas unidades para ese papel. Esta ventaja sigue siendo viable durante la Edad de los Castillos, ya que los Indostanos carecen de Caballeros que pudieran entrenarse en el Establo para contrarrestarlos. Los Ghulam tienen solo un punto menos de ataque que los Caballeros y son algo más lentos, pero son más baratos en precio y mejoras, tienen un tamaño de colisión menor y se entrenan más rápido, lo que puede compensar en gran medida esta desventaja. Como los Indostanos tienen ventajas económicas decentes, construir un Castillo para producir Ghulam en masa no supone un gran problema para ellos.",
+  "Los Ghulam cumplen un papel importante en los ejércitos indostanos, cubriendo una debilidad natural que tienen los Artilleros manuales y los Jinetes de camello contra los arqueros, ya que estas dos unidades están especializadas en contrarrestar a la infantería y a la caballería, respectivamente. Como los Ghulam son muy vulnerables a los ataques cuerpo a cuerpo, deben emparejarse con Jinetes de camello o con Artilleros manuales.",
+  "Una ventaja que se pasa por alto con facilidad en los Ghulam es lo rápido que se mejoran por completo. A diferencia de los Guerreros águila, que necesitan tanto Arm. placas de malla como la mejora de élite, los Indostanos solo necesitan sus mejoras de élite para tener la armadura totalmente mejorada, lo que ahorra tiempo que podría permitirles alcanzar el ataque temprano de arqueros de un enemigo, mientras que la mejora a Ghulam de élite cuesta menos que la combinación de Arm. placas de malla y Guerrero águila de élite. Frente a los Huscarles, los Ghulam siguen costando mucha menos comida con solo algo más de oro, y los primeros no se desenvuelven tan bien como los Ghulam ante los arqueros."
+ ],
+ "historia": [
+  "Los ghilman (غِلْمَان) (singular ghulam (غُلَام), lit. sirvientes o esclavos) eran soldados esclavos y/o mercenarios en los ejércitos de todo el mundo islámico. Los ghilman eran soldados esclavos tomados como prisioneros de guerra de regiones conquistadas o zonas fronterizas, especialmente de entre los pueblos túrquicos de Asia Central y los pueblos del Cáucaso. Luchaban en bandas y exigían una paga elevada por sus servicios.",
+  "El Sultanato de Delhi también hizo un amplio uso de ghilman de caballería turca como sus tropas de choque principales. Tras la caída de Asia Central en manos de los mongoles, pasaron a capturar a muchachos hindúes para convertirlos en soldados esclavos islámicos."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "En el lanzamiento, los Ghulam (de élite) tenían 65 (75) puntos de vida. Con la actualización 66692, tienen 55 (65).",
+    "Los Ghulam (de élite) tienen 8 (10) de ataque."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Con la actualización 87863, los Ghulam (de élite) tienen 9 (11) de ataque y 60 (70) puntos de vida."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Ghulam, las tres líneas de infantería de choque y los Sacerdotes guerreros son las únicas unidades de infantería que cuestan más oro que comida o madera.",
+  "El Ghulam es la tercera unidad única que representa a un soldado esclavo de élite musulmán, después del Mameluco y el Jenízaro del juego base. Cada uno pertenece a una de las tres divisiones principales de unidades humanas: infantería, caballería y arqueros.",
+  "El Ghulam es la única unidad única de infantería que aumenta su velocidad base cuando se ha investigado la mejora de élite.",
+  "Históricamente, los ghilman (plural de \"ghulam\") eran una fuerza de ataque de élite de los califatos islámicos que se usaba para debilitar al enemigo con una serie de ataques rápidos antes de que entrara en combate la fuerza principal. Por tanto, el papel del Ghulam del juego como unidad de incursión rápida es hasta cierto punto históricamente correcto, al igual que el uso de una lanza larga y un escudo redondo. Sin embargo, los ghilman reales solían combatir a caballo y no a pie.",
+  "A pesar de que los Indostanos también representan principalmente a los mogoles, los Ghulam se usaron rara vez durante la era mogola en la vida real.",
+  "Es la única unidad de infantería del juego que empuña una lanza, pero no tiene bonificación de ataque contra la caballería.",
+  "El escudo del Ghulam se parece al icono de la civilización indostana."
+ ]
+}

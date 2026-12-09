@@ -1,0 +1,72 @@
+{
+ "tipo": "unidade",
+ "titulo": "Militia (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Militia_(Age_of_Empires_II)",
+ "visao": [
+  "A Milícia é uma unidade de infantaria de Age of Empires II que pode ser treinada no Quartel. É a primeira unidade militar treinável e a única disponível para criar na Idade das Trevas. Está disponível para todas as civilizações, exceto as civilizações sul-americanas (Incas, Mapuches, Chibchas e Tupi), que em vez disso têm o Campeão Explorador Terrestre.",
+  "O principal e basicamente único uso da Milícia é em um ataque rápido na Idade das Trevas (Drush), que consiste em treinar rapidamente e enviar um pequeno bando de Milícia à base inimiga para assediar, atrapalhar as atividades econômicas e, muitas vezes, impedir a construção antecipada de muralhas. Matar Aldeões não é prioridade. O batedor do jogador é usado para bloquear Aldeões com poucos PV que estejam fugindo, para que a Milícia tente matá-los. Dada a péssima capacidade de defesa da cidade na Idade das Trevas, essa tática é muito viável se o jogador conseguir pegar os oponentes desprevenidos. Os Aldeões inimigos ainda podem atacar, embora sem Tear sejam abatidos muito rapidamente pela Milícia do jogador. No entanto, a cautela continua sendo recomendável, pois Aldeões inimigos com Tear podem derrotar seus agressores se conseguirem acertar o primeiro golpe ou se refugiando no Centro da Cidade.",
+  "Geralmente, o objetivo de um drush é atrapalhar a construção de muralhas inimiga e/ou dar tempo extra para o jogador murar a própria base. No primeiro caso, os jogadores seguem o drush com uma Idade Feudal rápida e pegam a melhoria para Homem de Armas, que ajuda a matar Aldeões, batedores e muralhas mais rápido. Para civilizações focadas em infantaria, como Celtas, Dravidianos, Japoneses ou Malineses, um ataque rápido de Homens de Armas é uma estratégia potente, já que seus bônus de infantaria entram em ação. Os Búlgaros também fazem um ataque rápido de Homens de Armas, mas sem intenção, já que sua Milícia é melhorada de graça. Geralmente, um ataque rápido de Homens de Armas é seguido por Arqueiros, já que os Homens de Armas neutralizam um ataque rápido de batedores e também impedem a construção de muralhas. O segundo caso é uma abordagem um pouco mais passiva, em que o drush é seguido por muralhas e uma Idade dos Castelos rápida, em busca de poder ou de unidades únicas. Essa estratégia é comum com Astecas, Búlgaros, Godos ou Portugueses.",
+  "Dito isso, a Milícia, apesar de ser infantaria, é extremamente ineficaz contra edifícios e unidades melhoradas. Produzir Milícia em massa sem um bom planejamento geralmente é um desperdício de recursos valiosos, que são mais bem empregados em construir a economia e avançar para a Idade Feudal. No geral, a Milícia é fraca e morre com muita facilidade, mas fornece ofensiva inicial."
+ ],
+ "historia": [
+  "Camponeses e trabalhadores locais convocados para o serviço militar em tempos de emergência formavam a milícia. Esses soldados temporários geralmente eram equipados com armas e armaduras de segunda categoria. Voltavam às suas ocupações normais quando a emergência passava. Os recrutamentos de milícia eram muitas vezes usados como tropas de segunda linha quando grandes senhores reuniam seus vassalos para uma campanha. A milícia estava disponível para combates menos exigentes e outras tarefas de apoio ao exército principal. Harold Godwinson, da Inglaterra, manteve sua posição em Hastings, em 1066, apenas com seus vassalos. Se ele tivesse recuado e convocado a milícia anglo-saxã, conhecida como fyrd, alguns historiadores acreditam que não teria perdido seu reino para Guilherme, o Conquistador. Durante boa parte da Idade das Trevas, havia apenas pequenos exércitos profissionais no Ocidente. Milícias lideradas por líderes fortes e seus poucos servidores travaram grande parte dos combates da Idade das Trevas."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "A Milícia tem 0 de armadura de perfuração e custa 60 de comida e 20 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "A Milícia tem 1 de armadura de perfuração."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Incas: A Milícia está disponível."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Malaios: Recrutamento Forçado remove o custo em ouro da Milícia."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Suprimentos é introduzida.",
+    "Malaios: Recrutamento Forçado troca o custo em ouro da Milícia por um custo adicional em comida."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, Perpontes é introduzida."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, Suprimentos é removida, e a Milícia custa 50 de comida e 20 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Incas: Com a atualização 169123, perdem o acesso à Milícia."
+   ]
+  }
+ ],
+ "trivia": [
+  "Embora a Milícia pertença à linha dos espadachins, ela claramente carrega algum tipo de clava, o que deixa sua aparência muito semelhante à do Clubman de Age of Empires. No entanto, o Clubman usa uma clava de madeira com ossos incrustados e visualmente não tem armadura. A Milícia usa uma clava de ferro e visualmente tem armadura de couro.",
+  "Antes da Definitive Edition, a Milícia é uma de quatro unidades militares sem nenhum bônus de ataque inato contra nada (as outras são o Boiardo, o Navio Tartaruga e a linha dos Cavaleiros).",
+  "O equivalente da unidade em Chronicles é o Levy.",
+  "A linha da Milícia é a única linha de unidades do jogo com mais de três estágios.",
+  "A Milícia é a única unidade militar, e uma de apenas duas unidades terrestres (ao lado do Aldeão), disponível na Idade das Trevas."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Houfnice",
+ "url": "https://ageofempires.fandom.com/wiki/Houfnice",
+ "visao": [
+  "El Obús (Houfnice) es la segunda unidad única de los Bohemios en Age of Empires II: Definitive Edition - Dawn of the Dukes. Puede entrenarse en el Taller de asedio en la Edad Imperial una vez investigada Química. Como mejora del Cañón de asedio, es un arma de asedio de pólvora de largo alcance.",
+  "A diferencia de la mayoría de las unidades únicas, el Obús no tiene versión de élite, ya que ya es una mejora única final.",
+  "En comparación con un Cañón de asedio normal, el Obús tiene +10 puntos de vida, +1 de armadura contra proyectiles, +10 de daño cuerpo a cuerpo, +0.2 casillas de radio de explosión (0.7), +10 de daño adicional contra Barcos, Defensa de piedra y Asedio pesado, y +50 de daño adicional contra Todos los edificios. La mejora cuesta unos considerables 1,100 de comida y 800 de oro, pero se amortiza más rápido de lo que parece, ya que los Cañones de asedio ya son caros.",
+  "El Obús puede aguantar hasta 23 virotes de Arbalestero totalmente mejorados, frente a 16 de un Cañón de asedio. También tiene un radio de explosión un 40% mayor, lo que lo hace más eficaz contra infantería en masa y arqueros a pie. Invierte el intercambio contra los Onagros de asedio, que matan al Obús en dos disparos (un disparo si 4–5 proyectiles adicionales del Onagro de asedio alcanzan al Obús con una orden de ataque (no atacar al suelo), según Química) pero solo necesita un disparo del Obús para ser abatido (garantizado al atacar al suelo). Con los Cañones de asedio normales ocurre al revés.",
+  "Su mayor armadura contra proyectiles también significa que recibe 1 de daño de los Hostigadores de élite totalmente mejorados, en lugar de los 2 de daño que recibiría un Cañón de asedio."
+ ],
+ "historia": [
+  "La palabra checa houfnice es el origen de la palabra alemana e inglesa howitzer. A su vez, deriva de la palabra houf, que significa multitud.",
+  "En las guerras husitas de las décadas de 1420 y 1430, los checos usaron cañones houfnice de cañón corto para disparar a corta distancia contra multitudes de infantería, o contra la caballería pesada que cargaba, para hacer que los caballos se espantaran."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Los Obuses cuestan 950 de comida y 750 de oro de mejora, tienen 55 de ataque cuerpo a cuerpo y bonificaciones de ataque contra Barcos y Asedio pesado, y 0.85 de radio de explosión."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 61321, los Obuses tienen 50 de ataque cuerpo a cuerpo y bonificaciones de ataque contra Barcos y Asedio pesado, y 0.80 de radio de explosión.",
+    "Con la actualización 78174, los Obuses cuestan 1,100 de comida y 800 de oro de mejora y su radio de explosión se redujo a 0.7."
+   ]
+  }
+ ],
+ "trivia": [
+  "Junto con unos Alabarderos más fuertes contra la caballería y siendo en general mejor que el Cañón de asedio, el Obús es a menudo objeto de críticas por lo fuerte que resulta en mapas cerrados en cuellos de botella, debido a su alto ataque y su radio de explosión. Este es el motivo por el que la unidad ha visto reducidas varias de sus estadísticas con el tiempo.",
+  "La palabra inglesa \"howitzer\" deriva de Houfnice, el Obús del juego.",
+  "Aunque no es posible verlo en el juego normal, el Obús se ve afectado por la tecnología única Artillería.",
+  "El Obús medieval se usaba como arma antipersona, no para asediar ni dañar edificios."
+ ]
+}

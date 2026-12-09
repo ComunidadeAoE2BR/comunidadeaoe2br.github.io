@@ -1,0 +1,28 @@
+{
+ "tipo": "unidade",
+ "titulo": "Legionary (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Legionary_(Age_of_Empires_II)",
+ "visao": [
+  "El Legionario es una unidad de infantería única de los Romanos en Age of Empires II: Definitive Edition - Return of Rome. Es una mejora única del Soldado con espada larga que reemplaza al Espadachín de mandoble y al Campeón en la Edad Imperial. A diferencia de la mayoría de las unidades únicas, no tiene mejora a élite."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Los Legionarios tienen 0,9 de velocidad y cuestan 60 de comida y 20 de oro.",
+    "Al lanzarse, el Legionario no tenía bonificación de ataque contra los Condotieros. Con la corrección urgente 85208, recibe +4 de ataque contra los Condotieros para igualar el ataque contra la clase de armadura de Infantería."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, los Legionarios tienen 0,96 de velocidad y cuestan 50 de comida y 20 de oro. Además, los Romanos pierden el acceso a Incendiarismo."
+   ]
+  }
+ ],
+ "trivia": [
+  "El aspecto de los Legionarios se basa en las armas y armaduras romanas tardías: llevan un casco de cresta basado en el hallazgo de Berkasovo II, una túnica dalmática, una cota de escamas, una capa paludamentum, pantalones braccae, calzado calceus, grebas ocreae, un escudo basado en el estilo de los corniacenses y una espada celta de la Edad del Hierro en lugar de la espada spatha, tradicional del período posterior.",
+  "El escudo del Legionario aparece en los Castillos romano y bizantino (este último junto con el escudo de la Catafracta)."
+ ]
+}

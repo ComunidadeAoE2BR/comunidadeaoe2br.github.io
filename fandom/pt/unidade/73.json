@@ -1,0 +1,70 @@
+{
+ "tipo": "unidade",
+ "titulo": "Chu Ko Nu (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Chu_Ko_Nu_(Age_of_Empires_II)",
+ "visao": [
+  "O Chu Ko Nu é uma unidade única dos Chineses em Age of Empires II. É um arqueiro a pé que dispara várias flechas em rápida sucessão.",
+  "Apenas a primeira flecha causa dano total, porém. Todas as outras flechas disparadas causam 3 de dano de perfuração e 0 de dano corpo a corpo; isso não é o mesmo que não causar dano corpo a corpo. O resultado é que elas causam dano adicional a aríetes, que têm armadura corpo a corpo negativa. Um Chu Ko Nu comum dispara três flechas por saraivada, e um Chu Ko Nu de Elite dispara cinco.",
+  "Os Chu Ko Nu podem ser melhorados para Chu Ko Nu de Elite na Idade Imperial.",
+  "Os Chu Ko Nu custam mais madeira do que os Arbalesteiros, mas menos ouro. Geralmente são usados em combinação com Alabardeiros e Cavalaria Ligeira como apoio de linha de frente e com Aríetes de Cerco contra edifícios. São razoáveis contra edifícios não defensivos e ótimos contra a maioria das unidades. Unidades sem nenhuma armadura de perfuração (como Monges) ou com armadura corpo a corpo negativa (como aríetes) são especialmente vulneráveis aos projéteis adicionais.",
+  "O Chu Ko Nu, de modo semelhante aos Quipchacos, tem a distinção de ainda se sair razoavelmente bem contra unidades resistentes a arqueiros. Isso porque, embora unidades resistentes a arqueiros (como os Escaramuçadores de Elite) sobrevivam ao fogo de arqueiros graças à armadura de perfuração, o grande número de flechas disparadas pelo Chu Ko Nu (especialmente o de Elite) ainda causa uma quantidade considerável de dano. Eles devem, no entanto, tentar evitar unidades anti-arqueiros se puderem, e se saem particularmente mal contra Huscarls e Ghulams. A maioria dos outros arqueiros tem um de alcance a mais que o Chu Ko Nu e pode atacar e recuar contra eles. Já os Chu Ko Nu não são bons em atacar e recuar, por causa de como seus disparos múltiplos funcionam em termos de recarga e por causa do longo atraso de ataque.",
+  "Os Chu Ko Nu são melhor neutralizados por arqueiros de maior alcance, Huscarls, Ghulams ou armas de cerco que causam dano em área."
+ ],
+ "historia": [
+  "A besta foi inventada na China em tempos antigos, e o chu ko nu era uma besta aperfeiçoada inventada ali durante a Idade Média europeia. O chu ko nu era algo como uma besta semiautomática. Era equipado com um carregador de virotes. Quando o operador puxava a corda para trás, um novo virote era carregado automaticamente. Quando a corda chegava ao limite, a arma disparava automaticamente. O operador puxava o mais rápido que conseguia para manter um tiro rápido. As fraquezas da arma eram o curto alcance e a menor potência em comparação com bestas maiores de tiro único."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Chu Ko Nu sem Elite são treinados em 19 segundos.",
+    "Os Chu Ko Nu de Elite têm um ataque de perfuração básico de 8.",
+    "A melhoria para Chu Ko Nu de Elite tem um custo básico de 950 de comida e 950 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Chu Ko Nu ganham um bônus de ataque de +2 contra Lanceiros.",
+    "Os projéteis principal e secundários também causam 0 de dano corpo a corpo (ou seja, +3 de dano contra aríetes com –3 de armadura corpo a corpo).",
+    "Anel de Arqueria é introduzida.",
+    "Pirotecnia é introduzida."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Chu Ko Nu sem Elite são treinados em 16 segundos."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 50292, os Chu Ko Nu adicionam a quantidade correta de projéteis extras às fortificações quando guarnecidos dentro delas."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935:",
+    "Os Chu Ko Nu de Elite têm um ataque de perfuração básico de 10.",
+    "A melhoria para Chu Ko Nu de Elite tem um custo básico de 1.300 de comida e 1.300 de ouro.",
+    "Não se beneficiam mais de Pirotecnia."
+   ]
+  }
+ ],
+ "trivia": [
+  "O nome Chu Ko Nu (諸葛弩), também romanizado como Zhūgě Nǔ, significa literalmente \"besta de Zhuge\". Zhuge Liang foi um famoso estrategista e tático que viveu e morreu na era dos Três Reinos da China. No entanto, os chineses se referem a ela com mais frequência como Lian Nu (連弩), que significa literalmente \"besta de repetição\".",
+  "\"A Zhuge Nu é uma pequena arma prática que até o estudioso confucionista ou as mulheres do palácio podem usar em autodefesa... Ela dispara com pouca força, então é preciso untar os dardos com veneno. Depois que os dardos são untados com \"veneno mata-tigres\", é possível atirar em um cavalo ou em um homem e, desde que se tire sangue, o adversário morrerá imediatamente. O ponto negativo da arma é o alcance muito limitado.\" - do Gujin Tushu Jicheng, a Enciclopédia Imperial (Dinastia Qing).",
+  "As fechaduras de besta de metal e os virotes de besta mais antigos são de fato encontrados em Shandong, na China, e datam de cerca de 650 a.C.; no entanto, evidências linguísticas indicam possivelmente que as bestas podem ter sido inventadas por antigos falantes de línguas austroasiáticas.",
+  "Apesar do nome, o Chu Ko Nu não foi inventado por Zhuge, já que estava em uso cerca de duzentos anos antes de seu nascimento. No entanto, é provável que ele tenha aperfeiçoado seu projeto para torná-la uma arma de guerra mais eficaz.",
+  "O Chu Ko Nu real tinha uma cadência de tiro de cerca de duas flechas a cada três segundos, o que o tornava a arma de disparo mais rápido existente até a invenção da metralhadora Gatling, 1.800 anos depois.",
+  "Devido a uma peculiaridade do motor do jogo em relação a projéteis duplicados e ao desenho do projétil de flecha, as flechas do Chu Ko Nu causam 0 de dano corpo a corpo, e as extras causam 3 de dano de perfuração. Normalmente isso não faz diferença, mas, como os Aríetes têm -3 de armadura corpo a corpo, cada flecha na verdade causa 3 de dano, e não 1, aos Aríetes. Isso torna o Chu Ko Nu uma das melhores unidades anti-aríete do jogo, já que um Chu Ko Nu de Elite pode causar 15 de dano por saraivada a distância contra aríetes.",
+  "Historicamente, os escritores militares chineses consideravam as bestas de repetição fracas demais para a batalha, sendo antes uma arma de defesa doméstica contra animais selvagens. Ainda assim, há relatos de bestas de repetição sendo usadas até a Primeira Guerra Sino-Japonesa, em 1894.",
+  "Antes de Return of Rome, a melhoria de Elite tinha o segundo maior custo em ouro entre as unidades únicas (valor básico), custando 950. Apenas a melhoria para Elefante de Guerra de Elite custa mais ouro, com 1.200. O bônus de civilização dos Chineses, porém, reduz o custo para 760.",
+  "Desde The Mountain Royals, a melhoria de Elite do Chu Ko Nu passou a ser a mais cara em ouro, em valor básico. O bônus de civilização deles agora reduz o custo em ouro para 807, que é o terceiro maior entre todas as melhorias de unidades únicas em termos de ouro.",
+  "Mesmo que o alvo esteja bem na frente de um Chu Ko Nu, este ainda pode errar todas as flechas da saraivada.",
+  "Com 14 de ataque, um Chu Ko Nu de Elite totalmente melhorado tem o maior ataque de todos os arqueiros a pé, além do segundo maior ataque de todas as unidades de ataque à distância fora da seção de cerco e pólvora (atrás apenas do Arambai de Elite, com 15 de ataque).",
+  "O Chu Ko Nu é a unidade que mais se beneficia de Anel de Arqueria na melhoria da cadência de tiro, com 25%."
+ ]
+}

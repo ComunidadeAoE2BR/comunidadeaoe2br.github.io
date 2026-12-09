@@ -1,0 +1,74 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mangudai (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Mangudai_(Age_of_Empires_II)",
+ "visao": [
+  "Der Mangudai ist die Eliteeinheit der Mongolen in Age of Empires II. Er ist ein berittener Bogenschütze mit einem Angriffsbonus gegen Belagerungswaffen.",
+  "Mangudai können in der Imperialzeit zu Elite-Mangudai aufgewertet werden.",
+  "Mangudai sind wirksam gegen langsame Einheiten wie Mönche, Dorfbewohner und Infanterie. Sie können auch ahnungslose Bogenschützen erledigen. Dank des Bonusschadens gegen Rammböcke können Mangudai diese auch wirksam von hinter Befestigungen aus kontern.",
+  "Trotz ihres Angriffsbonus gegen sie wird jedoch nicht empfohlen, (massenhafte) Skorpione und Mangen anzugreifen, es sei denn, es sind genug Mangudai da, um die Maschine mit einer Salve zu zerstören, und sie lassen sich per Micromanagement den Geschossen ausweichen. Kamelreiter und Mamelucken sind eine Bedrohung. Diese Einheiten haben jedoch eine geringe Durchschlagsrüstung und erleiden daher selbst viel Schaden. Auch Elite-Plänkler und Leichte Kavallerie können Mangudai in ausreichend großer Zahl gefährlich werden. Gegnerische schwere Kavallerie (besonders der Savar) und bestimmte Einheiten wie Ginete und Japanische Schwere berittene Bogenschützen können ebenfalls ohne weitere Unterstützung Mangudai gleichen Wertes besiegen.",
+  "Mangudai werden meist mit Husaren, Steppenreitern und Belagerungswaffen kombiniert, da sie alle jeweils von den Zivilisationsboni der Mongolen und der Eliteeinheit-Technologie Drill profitieren.",
+  "Mangudai haben außerdem eine recht geringe Angriffsverzögerung, sodass Micromanagement bei ihnen viel einfacher ist als bei Berittenen Bogenschützen. Sie haben +20 % Trefferpunkte gegenüber Berittenen Bogenschützen, wodurch es auch viel leichter ist, sie am Leben zu halten.",
+  "Entgegen der offiziellen Beschreibung greifen Mangudai langsamer an als Berittene Bogenschützen. Da Daumenring den Mangudai jedoch einen größeren Bonus auf die Feuerrate verschafft, werden sie bei der Angriffsgeschwindigkeit etwas besser."
+ ],
+ "historia": [
+  "Die Mongolen wurden von Dschingis Khan geeint, der sie auf einen Eroberungsfeldzug führte, der vom Pazifik über das Mittelmeer bis nach Mitteleuropa reichte. Die Mongolen waren hervorragende Reiter, und jeder Krieger hielt einen Stall voller Ponys, damit stets frische Reittiere zur Verfügung standen. Die Stärke der mongolischen Armeen war der berittene Bogenschütze, der vom Sattel aus einen Kompositbogen abfeuerte. Die besten dieser Bogenschützen, Mangudai genannt, nutzten hervorragende Taktiken, um Feinde im Nachteil zu erwischen. Sie setzten Finten und Fallen ein, um die gegnerische Kavallerie zu zermürben und zusammenzuschießen. Langsamere Truppen konnten aus der Distanz mit geringem Risiko zusammengeschossen werden. Feindliche Armeen wurden erschöpft und zerschlagen, ohne je mit den schwer fassbaren Mangudai ins Handgemenge zu kommen. Die Hauptschwäche der mongolischen Armee war, dass nur große Anführer sie zusammenhalten konnten. Als der große Khan oder spätere Anführer starben, löste sich die Armee in Fraktionen auf, die um die Vorherrschaft stritten."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Mangudai haben nur einen einzigen Angriffsbonus von +3 (+5 für Elite) gegen Belagerungswaffen.",
+    "Mangudai haben eine Basis-Nachladezeit von 2,0.",
+    "Mangudai haben eine Genauigkeit von 100 %.",
+    "Mangudai bewegen sich mit einer Geschwindigkeit von 1,43.",
+    "Mangudai haben eine Ausbildungszeit von 21 Sekunden.",
+    "Nicht-Elite- und Elite-Mangudai haben Angriffsverzögerungen von 1 beziehungsweise 0.",
+    "Mangudai erhalten den normalen Anti-Bogenschützen-Angriff von Elite-Plänklern."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Mangudai erhalten einen Angriffsbonus von +1 gegen Speerkämpfer.",
+    "Mangudai erhalten den Anti-Berittene-Bogenschützen-Angriff (+2) von Elite-Plänklern.",
+    "Die Basis-Nachladezeit der Mangudai wurde auf 2,1 erhöht (langsamer gemacht).",
+    "Die Genauigkeit der Mangudai wurde auf 95 % gesenkt.",
+    "Die Geschwindigkeit der Mangudai wurde auf 1,45 erhöht.",
+    "Die Ausbildungszeit der Mangudai wurde auf 26 Sekunden erhöht.",
+    "Zuchtauswahl eingeführt.",
+    "Ketzerei eingeführt.",
+    "Parthisches Manöver eingeführt. Mit Patch 1.0b gibt es Mangudai außerdem einen weiteren Angriffsbonus von +2 gegen Speerkämpfer.",
+    "Daumenring eingeführt."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Der Angriffsbonus der Mangudai gegen Belagerungswaffen wurde auf +1 gesenkt.",
+    "Mangudai erhalten einen Angriffsbonus von +3 (+5 für Elite) gegen Rammböcke.",
+    "Die Angriffsverzögerung der Nicht-Elite-Mangudai wurde auf 0,5 gesenkt."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Mit Patch 4.8 wurde die Angriffsverzögerung der Elite-Mangudai auf 0,5 erhöht.",
+    "Mit Patch 4.8 erhalten Mangudai ihren ursprünglichen Angriffsbonus von +3 (+5 für Elite) gegen Belagerungswaffen zurück. Der Angriffsbonus gegen Rammböcke wird entfernt."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 47820 bewegen sich Mangudai mit einer Geschwindigkeit von 1,4."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Mangudai ist die einzige Eliteeinheit, die dieselben Trefferpunkte wie ihre Elite-Version hat, nämlich 60 Trefferpunkte.",
+  "Historische Mangudai waren die Vorhut der mongolischen Armee und nach den Manghud benannt, einem mongolischen Clan, der mit Dschingis Khans Kiyad-Clan verwandt war.",
+  "Die Mangudai ritten historisch das mongolische Pferd, das viel kleiner ist als ein Streitross anderswo auf der Welt und fast die Größe eines Ponys hat. Die Mangudai im Spiel reiten gleich große Streitrösser wie andere Einheiten.",
+  "Der Elite-Mangudai hat im Vergleich zum normalen eine hochwertigere Rüstung und veränderte Waffen. Bemerkenswert ist, dass er einen Helm aus der Qing-Dynastie trägt, wie er an Exemplaren der frühen Neuzeit zu sehen ist.",
+  "Seit Update 56005 verwandelt der Cheatcode „yes we khan“ in der Dschingis-Khan-Kampagne alle Mangudai des Spielers in Dschingis Khan."
+ ]
+}

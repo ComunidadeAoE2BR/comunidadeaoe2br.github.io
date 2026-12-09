@@ -1,0 +1,36 @@
+{
+ "tipo": "unidade",
+ "titulo": "Grenadier (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Grenadier_(Age_of_Empires_II)",
+ "visao": [
+  "El Granadero es la segunda unidad única de los Yurchen en Age of Empires II: Definitive Edition - The Three Kingdoms. Es una unidad de pólvora de arquero a pie que se puede entrenar en la Galería de tiro con arco una vez alcanzada la Edad de los Castillos. No tiene mejora de élite.",
+  "Lanza bolas de hierro explosivas a su objetivo y causa daño de área. Se lo puede describir como una Mangana orgánica con poca precisión y sin capacidad de atacar el suelo. Como las Manganas, los Granaderos tienen alcance mínimo y sus ataques causan fuego amigo.",
+  "El Granadero sirve como alternativa en la Edad de los Castillos al Artillero manual: tiene un bonus considerable contra la infantería, pero consume más oro. Combinado con sus pocos puntos de vida, los Granaderos necesitan protección o sufrirán pérdidas costosas con facilidad. Tampoco rinden bien en grupos pequeños y hay que usarlos en masa para que sean eficaces, debido a su precisión extremadamente baja y su lenta velocidad de ataque.",
+  "En comparación con el Artillero manual, el radio de explosión del ataque del Granadero lo hace mucho más eficaz para destruir grupos de infantería, pero inflige menos daño a un único objetivo. Los Condotieros y los Huscarles siguen siendo una amenaza, ya que pueden anular el daño del Granadero y causarle daño adicional, pero los Granaderos en gran número aún pueden ganar ese combate con buen control, sobre todo con Bombas trueno.",
+  "Con las tecnologías de la Herrería, los Ballesteros y los Hostigadores de élite superarán en alcance a los Granaderos, lo que en teoría les da un mal enfrentamiento, sobre todo por el bonus antiarqueros y la alta armadura de perforación de los Hostigadores. Dicho esto, si los Granaderos logran acercarse lo suficiente a la mayoría de los arqueros enemigos, pueden eliminarlos rápidamente gracias a su daño en área. A los Hostigadores también se los puede superar en daño gracias al alto ataque base del Granadero, y con su daño en área a menudo rendirán mejor en combate antes de Balística. Por eso los arqueros enemigos deben mantener la distancia y esperar a tener mejoras para ser eficaces. Los Arqueros de ratán son increíblemente eficaces contra los Granaderos, y los Escaramuzadores zenete también intercambian muy bien en coste contra ellos. Los Arqueros en elefante y las Carretas de guerra son demasiado resistentes para que los Granaderos los enfrenten y conviene evitarlos.",
+  "Contra la caballería, los Granaderos son pésimos por su alto coste, su baja resistencia y su alcance mínimo, así que hay que evitar en lo posible a la caballería enemiga, especialmente a los Húsares alados, aunque un gran grupo de Granaderos también puede ser peligroso contra la caballería si se mantiene la distancia con Bombas trueno investigadas. Contra las unidades de asedio, los Granaderos son en general una mala opción, aunque tienen algo de daño adicional contra los arietes. Las Manganas pueden matarlos de un solo disparo y los superan en alcance, y los Escorpiones también son muy peligrosos, así que conviene evitarlos si es posible.",
+  "Bombas trueno es una mejora increíblemente importante para los Granaderos, dado que no tienen mejora de élite, ya que les da un aumento drástico (aunque algo impredecible) de daño. Los hace mucho más eficaces contra varios tipos de unidad y vuelve más arriesgado atacarlos a corta distancia, pues explotan al morir y pueden llevarse consigo a sus atacantes.",
+  "El daño en área de los Granaderos puede perjudicar a las unidades aliadas, pero esto se mitiga en parte con el bonus de los Yurchen, que reduce a la mitad el daño por fuego amigo. Sin embargo, no se extiende a los compañeros de equipo de los Yurchen, que recibirán todo el daño de los Granaderos aliados (a menos que también sean Yurchen).",
+  "Si te enfrentas a Granaderos enemigos, es muy recomendable colocar las unidades en formación escalonada para minimizar su daño en área. Aunque son unidades de pólvora, los Granaderos se benefician de Balística. Esto significa que aprovechar sus proyectiles usando una unidad rápida para «distraerlos» es mucho menos eficaz que con los Artilleros manuales.",
+  "Los Granaderos pueden cubrir las debilidades de las Pagodas de hierro, los Alabarderos y los Lanceros incendiarios contra la infantería, mientras que las otras unidades ayudan a lidiar con las unidades contra las que los Granaderos tienen dificultades. Se puede armar un ejército muy potente con Húsares (que atacan más rápido) y Cañones de asedio."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originalmente, el Granadero costaba 35 de comida y 70 de oro, tenía 35 puntos de vida y 11 de ataque de perforación. Con la actualización 147949, cuesta 35 de comida y 65 de oro, tiene 40 puntos de vida y 12 de ataque de perforación."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, el coste del Granadero cambió a 55 de comida y 50 de oro."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Granadero es la única unidad de pólvora que se beneficia de Balística.",
+  "El Granadero tiene el mayor radio de explosión fuera de las unidades de asedio y los héroes."
+ ]
+}

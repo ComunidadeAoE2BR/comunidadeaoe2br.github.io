@@ -1,0 +1,42 @@
+{
+ "tipo": "unidade",
+ "titulo": "Xianbei Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Xianbei_Raider",
+ "visao": [
+  "El Saqueador xianbei es la segunda unidad única de los Wei en Age of Empires II: Definitive Edition - The Three Kingdoms. Es una unidad de arquero montado antiinfantería que se puede entrenar en la Galería de tiro con arco una vez alcanzada la Edad de los Castillos.",
+  "Sustituye a la línea del Arquero a caballo para los Wei, pero no tiene mejora de élite.",
+  "El Saqueador xianbei es un arquero montado débil, tanto en puntos de vida como en ataque, por lo que no se lo puede comparar directamente con el Arquero a caballo. Sus puntos de vida sin Pureza de sangre son muy parecidos a los de la línea del Arquero. Su ataque es bastante bajo, igual que el del Ballestero. Sin embargo, el Saqueador xianbei tiene +1 de ataque contra infantería, y su ataque de carga tiene cinco proyectiles adicionales. Los proyectiles de la carga son aún más fuertes contra las unidades de lanceros y causan aproximadamente 30 de daño antes de Tácticas de los partias. Por último, el Saqueador xianbei ataca un 11,1% más rápido que el Arquero (y puede mejorar si Cao Cao está cerca). La mayor desventaja de la unidad es su largo retardo de ataque, algo peor que el del Arquero a caballo.",
+  "Cuesta 65 de madera y 35 de oro, que es el coste del Arquero a caballo redistribuido entre madera y oro. La unidad es baratísima en oro, lo que la hace muy asequible en la fase final de la partida, y al ser un arquero montado es muy fácil mantenerla con vida. Por último, se entrena en la Galería de tiro con arco en 29 segundos, muy similar al Ballestero, lo que asegura que la producción esté fácilmente disponible. A diferencia de la mayoría de los arqueros montados, los Saqueadores xianbei pueden obtener alta armadura cuerpo a cuerpo con Armadura de Ming Guang, con un total de 8, lo que los hace muy resistentes contra unidades de poco ataque como los Húsares o los Reclutas con karambit, aunque su poca salud los hace muy vulnerables a las unidades con daño adicional.",
+  "Como la mayoría de los arqueros montados, los Saqueadores xianbei pueden defenderse aceptablemente contra la caballería si usan tácticas de golpear y huir, pero los Paladines y, sobre todo, los Savar y la Caballería tigresa suelen ser demasiado para ellos. Son contrarrestados duramente por los Hostigadores de élite y los Escaramuzadores zenete, y los Jinetes de camello también son mortales contra los Saqueadores xianbei. Los Arqueros en elefante también son muy eficaces para contrarrestarlos. Entre las unidades únicas que los contrarrestan están los Genoveses ballesteros, los Jinetes con boleadoras (especialmente con Malón), los Arqueros en camello y los Mamelucos, todos los cuales infligen daño adicional a los Saqueadores xianbei, además de los Arqueros de ratán por su alta armadura de perforación. La infantería rápida con alta armadura de perforación, como los Huscarles, los Ghulams y los Guerreros águila de élite, también puede darles problemas, aunque no tanto como los otros enemigos naturales, debido a la gran velocidad del Saqueador xianbei y a su daño adicional contra la infantería (aunque el daño se anula contra los Huscarles de élite con todas las mejoras). Su ataque de salva tampoco se usa al apuntar a armas de asedio, por lo que son ineficaces contra Manganas, Escorpiones y arietes.",
+  "Los Monjes son ineficaces contra los Saqueadores xianbei por su coste relativamente barato y porque su ataque de salva les permite eliminar rápidamente a los Monjes cuando los Saqueadores xianbei forman un grupo siquiera modesto. Convertir a un Saqueador xianbei tampoco suele valer la pena, ya que cada uno es débil por sí solo."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originalmente, el Saqueador xianbei no tenía la clase de armadura de unidades únicas y su ataque antiinfantería no se aplicaba al Condotiero. Con la actualización 144358, se corrigieron ambos problemas.",
+    "Con la actualización 147949, el ataque del Saqueador xianbei aumentó de 4 a 5. El ataque de carga ahora también dispara el proyectil principal con 5 de daño, además de los 5 proyectiles existentes de 1 de ataque cada uno, y el ataque de carga ahora se ve afectado correctamente por Tácticas de los partias.",
+    "Originalmente, el Saqueador xianbei tenía +15%/+30% de puntos de vida en la Edad de los Castillos/Imperial, lo que elevaba sus puntos de vida de 30 a 35 y 40 respectivamente (este último por un error de redondeo). Con la actualización 153015, el bonus cambió a +20% en la Edad de los Castillos (los puntos de vida de la Edad de los Castillos aumentaron de 35 a 36) y específicamente a +31,75% en la Edad Imperial para que los puntos de vida del Saqueador xianbei en la Edad Imperial no bajaran a 39.",
+    "Los Saqueadores xianbei cuestan 60 de madera y 25 de oro y se entrenan en 26 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, los Saqueadores xianbei cuestan 65 de madera y 25 de oro y se entrenan en 29 segundos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, los Saqueadores xianbei cuestan 65 de madera y 35 de oro."
+   ]
+  }
+ ],
+ "trivia": [
+  "La unidad lleva el nombre de los xianbei, un pueblo protomongol que gobernó la estepa euroasiática oriental desde aproximadamente el 300 a. C. hasta el 300 d. C., y cuyos descendientes formaron después sus propios reinos en períodos posteriores (por ejemplo, Wei del Norte, Tuyuhun y el Kanato Rouran). Se consideraba a los xianbei antepasados de los kitán y los mongoles.",
+  "Con todas las mejoras, el Saqueador xianbei tiene la mayor armadura cuerpo a cuerpo de todas las unidades de arqueros del juego, con 8.",
+  "El Saqueador xianbei es muy parecido al Centauro de Age of Mythology: Retold. Ambas unidades funcionan como arqueros a caballo normales, y sus habilidades únicas les permiten disparar varios proyectiles en un arco alto."
+ ]
+}

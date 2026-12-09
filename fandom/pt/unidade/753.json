@@ -1,0 +1,103 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Warrior (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Warrior_(Age_of_Empires_II)",
+ "visao": [
+  "O Guerreiro Águia é uma unidade de infantaria batedora de Age of Empires II: The Conquerors que pode ser melhorada a partir do Batedor Águia no Quartel assim que a Idade dos Castelos é alcançada. É uma unidade regional, disponível apenas para os Astecas e os Maias.",
+  "Os Guerreiros Águia substituem a cavalaria para as civilizações nativas americanas. Consequentemente, os Astecas e os Maias começam o jogo em The Conquerors com um Guerreiro Águia como batedor. Desde The Forgotten, eles precisam ser melhorados a partir do seu recém-introduzido predecessor, o Batedor Águia. Como consequência, o Batedor Águia substitui o Guerreiro Águia como unidade inicial de exploração dos nativos americanos. Todos os Guerreiros Águia têm uma habilidade especial de Exploração Automática que pode ser ativada e desativada. Os Guerreiros Águia também não podem atacar caças tímidas, como o Cervo, o que antes de uma atualização[Quando?] era uma restrição apenas do Batedor Águia inicial.",
+  "Os Guerreiros Águia se movem rapidamente e têm longa Linha de Visão, maior resistência à conversão e bônus de ataque contra Monges. Eles também têm bônus de ataque contra armas de cerco e um pequeno bônus anti-cavalaria. No entanto, quase toda outra unidade de infantaria causa dano de bônus contra os Guerreiros Águia. Essencialmente, eles ajudam a compensar a falta de cavalaria dos Astecas e dos Maias.",
+  "Em comparação com o Batedor Águia, o Guerreiro Águia tem +1 de armadura de perfuração e pontos de vida ligeiramente maiores, por um preço razoável, o que faz dele uma melhoria útil, mas não crucial.",
+  "Na Idade dos Castelos, das duas civilizações com acesso a eles, os Astecas têm criação 15% mais rápida, enquanto o Guerreiro Águia maia é genérico. No entanto, as duas civilizações os usarão em boa medida, embora os Arqueiros Plumados maias lhes façam concorrência como unidade de saque."
+ ],
+ "historia": [
+  "Os astecas valorizavam as habilidades de combate, e os soldados ganhavam status elevado na sociedade por distinção em combate e promoção de patente. Uma das patentes mais altas era a de Guerreiro Águia. Esses combatentes usavam grandes cocares coloridos feitos de penas de águia e trajes que realçavam sua postura militar. Por serem levemente blindados e desembaraçados, conseguiam se mover rapidamente. Eram as tropas rápidas e leves dos exércitos astecas, avançando rapidamente sobre os inimigos. No entanto, mostraram estar em grande desvantagem em combate contra europeus que usavam armadura de aço e armas de aço. Os melhores Guerreiros Águia eram promovidos ao status de elite. Eram os campeões das formações de Guerreiros Águia e lideravam as tentativas de incapacitar e capturar inimigos."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "O Guerreiro Águia é a unidade inicial de exploração das civilizações nativas americanas e custa 20 de comida e 50 de ouro.",
+    "Os Guerreiros Águia têm 4 de ataque corpo a corpo antes da Idade dos Castelos e 7 de ataque corpo a corpo desde a Idade dos Castelos, 50 pontos de vida, 2 de armadura de perfuração, levam 35 segundos para ser treinados, se movem a uma velocidade de 1,1 e têm um bônus de ataque de +2 contra cavalaria ao alcançar a Idade dos Castelos.",
+    "Os Guerreiros Águia têm nível 8 de resistência à conversão (o que reduz a chance de conversão do padrão de 25% para 3%)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "O Guerreiro Águia recebe um predecessor, o Batedor Águia, e por isso perde o status de unidade inicial de exploração.",
+    "Como os Guerreiros Águia passam a estar disponíveis na Idade dos Castelos, eles sempre têm 7 de ataque corpo a corpo.",
+    "Os Guerreiros Águia têm 55 pontos de vida, 3 de armadura de perfuração, são treinados em 32 segundos e sempre têm um bônus de ataque de +3 contra cavalaria, e também +1 contra unidades de camelo e navios.",
+    "A melhoria para Guerreiro Águia custa 300 de comida e 200 de ouro.",
+    "Os Guerreiros Águia ganham um novo visual.",
+    "Incas:",
+    "O Guerreiro Águia está disponível.",
+    "Couriers dá aos Guerreiros Águia +10% de velocidade de movimento."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "A melhoria para Guerreiro Águia custa 200 de comida e 200 de ouro.",
+    "A velocidade do Guerreiro Águia mudou de 1,1 para 1,2.",
+    "Incas: Couriers dá +1 de armadura corpo a corpo / +2 de armadura de perfuração em vez de +10% de velocidade de movimento."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Com o patch 5.7:",
+    "Os Guerreiros Águia se movem a uma velocidade de 1,15.",
+    "O tempo de treinamento dos Guerreiros Águia voltou a 35 segundos.",
+    "Os Guerreiros Águia têm +2 de ataque contra unidades de camelo.",
+    "Com o patch 5.8, a classe de armadura do Navio de Pesca é separada da classe de armadura de navios. Os Guerreiros Águia têm o mesmo bônus contra a nova classe de armadura que têm contra a classe de armadura de navios."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Incas: Couriers foi renomeada para Escudos de Tecido."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 56005, os Guerreiros Águia têm a resistência à conversão padrão (nível 0), mas levam +4 segundos mínimos para serem convertidos."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, os Guerreiros Águia custam 25 de comida e 50 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 99311:",
+    "O modificador do tempo de conversão do Guerreiro Águia foi alterado para +3 mín./+1 máx., em linha com outras mudanças relacionadas ao tempo de conversão, garantindo que mantenham a faixa de 8 a 10 segundos de tempo de conversão.",
+    "Os Guerreiros Águia ganham nível 2 de resistência à conversão (o que reduz a chance de conversão do padrão de 38% para 19%)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Com a atualização 162286, o Guerreiro Águia custa 20 de comida e 50 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123:",
+    "Incas: Perdem o acesso ao Guerreiro Águia.",
+    "A classe de armadura do Navio de Pesca se tornou redundante e os Guerreiros Águia não têm mais nenhum bônus contra ela."
+   ]
+  }
+ ],
+ "trivia": [
+  "Em um bug atual, o Guerreiro Águia não está disponível no conjunto de dados do jogo original em Age of Empires II: HD Edition. Ele é substituído pelo Batedor Águia das expansões, apesar de a unidade não existir no jogo original. Ele pode ser melhorado diretamente para Guerreiro Águia de Elite na Idade Imperial.",
+  "Isso ocorre porque, durante o desenvolvimento de Age of Empires II: Forgotten Empires, a linha das Águias era Guerreiro Águia → Guerreiro Águia Pesado (novo) → Guerreiro Águia de Elite. A nomenclatura foi alterada para Batedor Águia → Guerreiro Águia → Guerreiro Águia de Elite, causando confusão em relação ao nome Guerreiro Águia, que ocorre até no conjunto de dados do jogo original da HD Edition.",
+  "O escudo da unidade, assim como o de sua melhoria de Elite, é modelado em um desenho de escudo asteca representado várias vezes no Códice Mendoza (1541).",
+  "Os Guerreiros Águia históricos eram exclusivos da civilização asteca e tinham patente igual à dos Guerreiros Jaguar, ambos conhecidos coletivamente como cuāuhocēlōtl, de cuāuh- \"águia\" e ocēlō- \"jaguar\". Os Guerreiros Águia e os Guerreiros Jaguar diferiam apenas em suas vestimentas e funções religiosas; suas funções militares eram exatamente as mesmas. As contrapartes dos Guerreiros Águia no jogo foram \"rebaixadas\" a batedores e soldados rasos treináveis em todos os Quartéis nativos americanos (Quartéis mesoamericanos desde The Last Chieftains), provavelmente para dar a essas civilizações acesso a substitutos genéricos da cavalaria.",
+  "No entanto, na Porta do Sol da civilização Tiwanaku (da qual os Incas são herdeiros), o deus Wiracocha é mostrado com dois \"homens-pássaro\": um é o Chasqui, os \"mensageiros\", enquanto o outro representava o \"Guerreiro Condor\" conquistador. Desde The Last Chieftains, os Incas não têm mais acesso ao Guerreiro Águia."
+ ]
+}

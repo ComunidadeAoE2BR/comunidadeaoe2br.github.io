@@ -1,0 +1,28 @@
+{
+ "tipo": "unidade",
+ "titulo": "Legionary (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Legionary_(Age_of_Empires_II)",
+ "visao": [
+  "Le Légionnaire est une unité d'infanterie unique des Romains dans Age of Empires II: Definitive Edition - Return of Rome. C'est une amélioration unique du Fantassin à épée longue qui remplace le Fantassin à épée à deux mains et le Champion à l'Âge impérial. Contrairement à la plupart des unités uniques, il n'a pas d'amélioration d'élite."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Les Légionnaires ont une vitesse de 0,9 et coûtent 60 de nourriture, 20 d'or.",
+    "À la sortie, le Légionnaire n'avait pas de bonus d'attaque contre les Condottieri. Avec le correctif 85208, il reçoit +4 d'attaque contre les Condottieri pour correspondre à l'attaque contre la classe d'armure Infanterie."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Légionnaires ont une vitesse de 0,96 et coûtent 50 de nourriture, 20 d'or. De plus, les Romains perdent l'accès à Brasier."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'apparence des Légionnaires s'inspire des armes et armures de l'époque romaine tardive : un casque à crête inspiré de la trouvaille de Berkasovo II, une tunique dalmatique, une cotte d'écailles, une cape paludamentum, des pantalons braccae, des chaussures calceus, des jambières ocreae, un bouclier inspiré du style des corniacenses et une épée celte de l'âge du fer au lieu de la spatha traditionnelle de la période plus tardive.",
+  "Le bouclier du Légionnaire apparaît sur les Châteaux romains et byzantins (ces derniers avec le bouclier du Cataphractaire)."
+ ]
+}

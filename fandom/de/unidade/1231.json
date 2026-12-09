@@ -1,0 +1,46 @@
+{
+ "tipo": "unidade",
+ "titulo": "Kipchak",
+ "url": "https://ageofempires.fandom.com/wiki/Kipchak",
+ "visao": [
+  "Der Kiptschak ist die Eliteeinheit der Kumanen in Age of Empires II: Definitive Edition. Er ist ein berittener Bogenschütze, der mehrere Pfeile in einer einzigen Salve abfeuert.",
+  "Allerdings verursacht nur der erste Pfeil den angegebenen Angriff und wird von Angriffstechnologien beeinflusst. Alle anderen abgefeuerten Pfeile verursachen 3 Durchschlagsangriff und 0 Nahkampfangriff (Letzteres ist im Kampf gegen Rammböcke sehr hilfreich). Ein normaler Kiptschak feuert drei Pfeile pro Salve ab, ein Elite-Kiptschak vier.",
+  "Kiptschaken können in der Imperialzeit zu Elite-Kiptschaken aufgewertet werden.",
+  "Kiptschaken werden genau wie Berittene Bogenschützen eingesetzt. Beide sind hervorragende Störer, besonders in Massen. Gegen langsame Einheiten schneiden sie außergewöhnlich gut ab. Kiptschaken greifen zwar etwas langsamer an, gewinnen aber durch ihre sekundären Pfeile, die dieselben Pfeile sind wie die des Chu Ko Nu, einige zusätzliche Vorteile. Außerdem haben Kiptschaken nur die halbe Angriffsverzögerung von Berittenen Bogenschützen, was beim Micromanagement sehr hilft.",
+  "Da jedes Geschoss mindestens einen Schaden verursacht, beträgt der Mindestschaden der Kiptschaken drei (vier als Elite), im Gegensatz zu einem bei den meisten anderen Bogenschützen. Gegen Bogenschützen resistente Ziele sind Gebäude, Belagerungselefanten, Hussitenwagen, Imperiale Plänkler, Rattanschützen, Huskarl, Hausmacht-Truppen, Elite-Adlerkrieger und Elite-Champi-Krieger (besonders die der Inka). Auch die sekundären Geschosse haben eigene Angriffe, die nicht null sind und manchmal mehr als den Mindestschaden verursachen. Am bedeutsamsten ist das gegen Rammböcke ohne Ironclad, Sturmböcke und nicht-bengalische Mönche, die 3 Nahkampfschaden, 2 Nahkampfschaden beziehungsweise 3 Durchschlagsschaden erhalten.",
+  "Sie sollten trotzdem versuchen, Konter-Einheiten im Allgemeinen zu meiden. Sie sind schwach gegen Kamele, besonders gegen den Kamelbogenschutzen. Während Anti-Kavallerie-Einheiten wie Kamayuks und Hellebardiere aus der Nähe eine Bedrohung darstellen, können sie bei gutem Micromanagement mit Hit-and-run gegen sie vorgehen.",
+  "Kumanische Spieler sollten den Kiptschak in den meisten Fällen dem normalen Berittenen Bogenschützen vorziehen, es sei denn, der Spieler hat nicht genug Burgen, um eine ansehnliche Armee von ihnen auszubilden. Sie haben nicht nur besseren Schaden gegen Einheiten mit hoher Durchschlagsrüstung, Kiptschaken kosten auch weniger Gold als normale Berittene Bogenschützen. Berittene Bogenschützen haben jedoch mehr Trefferpunkte und greifen 9 % schneller an als Kiptschaken und können in Situationen eingesetzt werden, in denen der Spieler Schaden auffangen muss, statt den Gegner zu bedrängen, etwa gegen Bogenschützen. Außerdem werden sie von Steppentierhaltung beeinflusst, die ihre Ausbildungsgeschwindigkeit erhöht, während die Kiptschaken davon nicht betroffen sind.",
+  "Wie alle berittenen Bogenschützen harmonieren Kiptschaken gut mit Leichter Kavallerie (die nur Nahrung kostet, sodass Holz und Gold für Kiptschaken ausgegeben werden können und die Leichte Kavallerie als „Kanonenfutter“ an vorderster Front dienen kann und zudem von Steppentierhaltung beeinflusst wird) oder mit Steppenreitern."
+ ],
+ "historia": [
+  "Die Kiptschaken waren eine Volksgruppe, die in der eurasischen Steppe lebte. Obwohl sie die meiste Zeit verstreut waren, ließen sie sich an Orten wie Georgien und Sibirien nieder. Sie begannen als Teil des Türk-Kaganats und bildeten später mit den Kumanen eine Konföderation. Die Kiptschaken waren berittene Bogenschützen wie die Mongolen, von denen sie und die Kumanen schließlich erobert wurden."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Anfangs haben (Elite-)Kiptschaken 45 (50) Trefferpunkte und 1,8 Nachladezeit. Mit Update 34055 haben sie 40 (45) Trefferpunkte und 2,2 Nachladezeit.",
+    "Anfangs feuern Nicht-Elite- und Elite-Kiptschaken jeweils zwei und vier Pfeile gleichzeitig ab. Mit Update 34055 feuern Elite-Kiptschaken drei Pfeile gleichzeitig ab. Mit Update 36202 feuern sie drei und vier Pfeile gleichzeitig ab.",
+    "Anfangs haben Kiptschaken eine Angriffsverzögerung von 0. Mit Update 42848 wurde sie auf 0,5 erhöht."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 50292 fügen Kiptschaken Befestigungen, in denen sie stationiert sind, nun die korrekte Anzahl zusätzlicher Geschosse hinzu."
+   ]
+  }
+ ],
+ "trivia": [
+  "Dies ist die erste Eliteeinheit in Age of Empires II, die auf einer Eliteeinheit aus einer Mod für dasselbe Spiel basiert: dem Kumanischen Hilfstruppler aus Age of Chivalry: Hegemony. Er ist eine berittene Bogenschützeneinheit, schwach, aber schnell und in der Lage, eine Pfeilsalve abzufeuern; anders als der Kiptschak ist der Kumanische Hilfstruppler jedoch eine stark modifizierte Version des Chu Ko Nu. In Age Of Chivalry: Hegemony steht diese Einheit den Österreichern (modifiziert von den Mongolen) zur Verfügung, die den Kumanischen Hilfstruppler nach der Erforschung der Eliteeinheit-Technologie „Hausmacht“ erhalten.",
+  "Zusammen mit dem Federpfeilschützen und dem Ratha ist der Kiptschak die einzige Eliteeinheit der Burg, deren Elite-Aufwertung kein Gold kostet.",
+  "Das Verhältnis zwischen Kiptschaken und Kumanen ist unklar. Kumanen und Kiptschaken waren möglicherweise ursprünglich zwei verschiedene Völker, die sich später zusammenschlossen und die kumanisch-kiptschakische Konföderation bildeten:",
+  "Wilhelm von Rubruk behauptete, einige Kumanen seien Kiptschaken, behandelte sie an anderer Stelle jedoch als getrennt, „a Commanis et Capchat“;",
+  "Eine weitere Teilgruppe der Konföderation waren die Qanglı (lateinisch Cangle; möglicherweise chinesisch 康曷利 Kānghélì): Laut Kaschgari war Qanglı der Beiname eines Kiptschaken-Häuptlings; und laut Rubruk waren die Qanglı mit den Kumanen verwandt, oder einige Kumanen waren als Qanglı bekannt.",
+  "Kiptschaken werden sicher als Khipshakh im „Buch der Wege und Länder“ des persischen Ethnographen Ibn Chordadbih (um die 840er Jahre n. Chr. verfasst) erwähnt.",
+  "Obwohl unsicher, könnten Kiptschaken in der Moyun-Chur-Inschrift aus dem 8. Jahrhundert als Türk-[Kib]čak genannt sein, 50 Jahre lang Teil des Göktürken-Kaganats, das im Buchara-Szenario von Battles of the Forgotten vorkommt.",
+  "Die Robe des Kiptschaken ist von einer Illustration eines kumanischen Söldners aus dem Buch Byzantine Armies AD 1118–1461 inspiriert. Sie ähnelt stark einem Deel, der traditionellen Kleidung der Mongolen und anderer Nomadenstämme in Zentralasien. Die Frisur des Kiptschaken ist eine Art Linien-und-Pferdeschwanz-Frisur (rasierte und geflochtene Frisuren der turkischen und mongolischen Völker der eurasischen Steppe), die typischerweise bei den Kasachen zu finden war und später von den Kosaken übernommen wurde.",
+  "Bei der Veröffentlichung stand der Kiptschak wegen seiner Feuerrate, seiner Trefferpunkte und seiner Angriffsverzögerung in der Kritik und war umstritten; zudem hatte er 10 % schnellere Bewegungsgeschwindigkeit und Zugang zu Pferdehaltung, was ihn für Hit-and-run-Taktiken extrem geschmeidig machte. Er erlitt außerdem sehr wenig Schaden von schneller Nahkampfkavallerie und Kamelreitern, da er ihnen allen davonlaufen konnte, und verursachte dank der zusätzlichen Pfeile viel Schaden.",
+  "Der Kiptschak ist die einzige Bogenschützen-Eliteeinheit, die zu einer Zivilisation gehört, die Armschutz nicht erforschen kann."
+ ]
+}

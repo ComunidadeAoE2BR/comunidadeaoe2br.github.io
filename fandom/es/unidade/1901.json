@@ -1,0 +1,44 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Lancer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Lancer_(Age_of_Empires_II)",
+ "visao": [
+  "El Lancero incendiario es una unidad de infantería de Age of Empires II: Definitive Edition, añadida con la actualización 141935. Se puede entrenar en los Cuarteles una vez alcanzada la Edad de los Castillos. Es una unidad regional, disponible para los Chinos, los Yurchen, los Kitán, los Coreanos y los Vietnamitas. Se puede mejorar a Lancero incendiario de élite en la Edad Imperial.",
+  "Los Lanceros incendiarios cumplen una función similar a la de los Piqueros en el papel anticaballería, pero con un ataque a distancia cargado al inicio del combate. Sin embargo, no reciben daño adicional de los arqueros y ganan armadura perforante adicional con Gambesones, por lo que son más resistentes que los Piqueros, aunque los arqueros y, en especial, los Artilleros manuales siguen contrarrestándolos en la mayoría de los casos. También se clasifican como infantería de choque, por lo que los Soldados con espada larga y varias unidades únicas de infantería también los contrarrestan. Asimismo, reciben daño adicional de los ataques antipólvora, lo que los hace especialmente débiles contra los Condotieros y los Konas, aunque aun así vencen a los Húsares alados con los mismos recursos.",
+  "Además de su papel anticaballería, su ataque cuerpo a cuerpo y sus puntos de vida decentes, así como su ataque a distancia cargado, ayudan a su potencial de incursión. Sin embargo, como cuestan oro, no son ni de lejos tan prescindibles como los Piqueros. Además, tardan 10 segundos más en entrenarse, por lo que es menos cómodo producirlos en masa en una situación defensiva. Por otro lado, como muchas de las civilizaciones con Lancero incendiario se centran en los arqueros (Chinos, Coreanos y Vietnamitas) o en el asedio (Yurchen), sus economías ya deberían estar centradas en la madera y el oro, lo que les permite producir Lanceros incendiarios como respuesta a la caballería y a los Hostigadores enemigos sin necesidad de reconfigurar su economía hacia la producción de comida. Cabe destacar que también vencen a la línea del Lancero con los mismos recursos, lo que los convierte en un buen contrarresto polivalente de unidades de relleno.",
+  "Como su ataque a distancia tarda bastante en recargarse, por lo general sirve para asestar un golpe fuerte contra una fuerza enemiga antes de entrar en combate cuerpo a cuerpo, lo que da una ligera ventaja en particular contra enemigos con mucha armadura, como la caballería pesada. Combinado con su daño anticaballería y sus sólidas estadísticas generales, esto puede hacerlos más eficaces contra la línea del Caballero que los Piqueros, en particular en lo que respecta a la eficiencia de población, aunque los Piqueros siguen siendo más rentables cuando el oro escasea."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "La mejora a élite cuesta 650 de comida y 400 de oro.",
+    "Los Lanceros incendiarios se entrenan en 32 segundos.",
+    "Originalmente, el Lancero incendiario tenía 8 de ataque y costaba 40 de madera y 50 de oro. Con la actualización 147949, tiene 9 de ataque y cuesta 40 de madera y 45 de oro.",
+    "Vietnamitas: los Lanceros incendiarios (junto con los Kipchak y las unidades de la Galería de tiro con arco) tienen +20 % de puntos de vida."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123:",
+    "Los Lanceros incendiarios cuestan 45 de madera y 45 de oro.",
+    "El coste de la mejora a Lancero incendiario de élite aumenta a 750 de comida y 400 de oro.",
+    "Los Lanceros incendiarios se entrenan en 35 segundos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Vietnamitas: con la actualización 185872, la bonificación de +20 % de puntos de vida ya no se aplica a los Lanceros incendiarios."
+   ]
+  }
+ ],
+ "trivia": [
+  "Esta es la única línea de unidades de los Cuarteles que no cuesta comida.",
+  "Junto con las Tropas del hogar, es la única línea de unidades de infantería que cumple esto.",
+  "Ninguna de las civilizaciones con acceso a la línea del Lancero incendiario tiene acceso a Redención.",
+  "La capacidad de efectuar un disparo cargado antes de atacar es similar a la del Guerrero oromo etíope y el Mosquetero real de Age of Empires III: Definitive Edition, ambos lanzan un ataque a distancia cargado inicial antes de entrar en combate cuerpo a cuerpo."
+ ]
+}

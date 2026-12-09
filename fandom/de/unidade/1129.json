@@ -1,0 +1,31 @@
+{
+ "tipo": "unidade",
+ "titulo": "Rattan Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Rattan_Archer",
+ "visao": [
+  "Der Rattanschütze ist die erste Eliteeinheit der Vietnamesen in Age of Empires II HD: Rise of the Rajas. Er ist ein Bogenschütze zu Fuß mit sehr hoher Durchschlagsrüstung.",
+  "Rattanschützen können in der Imperialzeit zu Elite-Rattanschützen aufgewertet werden.",
+  "Der Rattanschütze hat eine hervorragende Durchschlagsrüstung, die mit der des Huskarls vergleichbar ist. Sie können gegnerische Fernkampfeinheiten zuverlässig abwehren, obwohl sie keine Angriffsboni gegen sie haben; selbst Elite-Plänkler und Ginete haben unter Umständen Mühe, sie zu töten (auch wenn sie dennoch kosteneffizient sind). Sie halten auch Skorpionbolzen und die Pfeile der Grundverteidigung aus.",
+  "Außerdem haben sie für einen Bogenschützen einen guten Angriff sowie eine ordentliche Geschwindigkeit; die zweithöchste unter den Bogenschützen zu Fuß, nur vom Federpfeilschützen übertroffen. Dadurch können sie fliehende Bogenschützeneinheiten verfolgen und sich vor massenhaften Plänklern und Belagerungswaffen zurückziehen. Sie können ihre Geschwindigkeit auch für Raubzüge auf der Suche nach Dorfbewohnern nutzen, wobei ihnen zudem ihre Rüstung hilft, die es ihnen erlaubt, Pfeile von Türmen und Dorfzentren zu überleben.",
+  "Allerdings sind sie anfällig gegen jede Einheit, die ihre Schwächen ausnutzen kann, vor allem ihren Mangel an Nahkampfrüstung. Huskarl, schnelle Infanterie (besonders Adlerkrieger und Ghulams) und natürlich Kavallerie können sie ebenfalls zerfetzen. Außerdem sind sie für eine Bogenschützeneinheit zu Fuß beim Holz ziemlich teuer, sodass ihre Kosten den Bau von Gebäuden, Schiffen und Belagerungswaffen beeinträchtigen können. Am besten sind sie, wenn sie von Elefantenreitern und Infanterieeinheiten begleitet werden, die Schaden auffangen beziehungsweise Nahkampfeinheiten angreifen können.",
+  "Es ist zu beachten, dass Rattanschützen mit Bodkinpfeil anders als Armbrustschützen in der Ritterzeit gegen Mangen tatsächlich 2 Schaden pro Schuss verursachen, während ihre höhere Geschwindigkeit es viel leichter macht, den Geschossen der Mangen auszuweichen. Dafür haben sie 1 Reichweite weniger als der Armbrustschütze. Das bedeutet, dass Rattanschützen mit gutem Micromanagement gute Chancen haben, den bewährten harten Konter gegen frühe massenhafte Bogenschützen zu zerstören. In der Imperialzeit machen mehrere Onager jedoch kurzen Prozess mit massenhaften Rattanschützen und dienen als wirksamer Konter. Kompositbogenschützen ignorieren die Durchschlagsrüstung des Rattanschützen und sind beim Holz etwas billiger, doch weil den Armeniern der Daumenring fehlt, geht der Kampf wegen der höheren Feuerrate und der besseren Reichweite des Elite-Rattanschützen zugunsten der Rattanschützen aus. Tupi-Bogenschützen zu Fuß mit Kurare (besonders Schwarzholz-Bogenschützen) können Rattanschützen rasch überwältigen, da sich der Giftschaden stapeln lässt und die hohe Durchschlagsrüstung der Rattanschützen umgeht.",
+  "Obwohl die offizielle Beschreibung besagt, dass Rattanschützen schwach gegen Kavallerie sind, sind sie tatsächlich stärker als die Bogenschützen-Linie, mit +1 Angriff und 14,6 % höherer Bewegungsgeschwindigkeit. Betrachtet man jedoch die Gesamtkosten, stehen Rattanschützen gegen Kavallerie schlechter da als die normale Bogenschützen-Linie. Ihre im Vergleich zur normalen Bogenschützen-Linie längere Angriffsverzögerung macht es ihnen außerdem schwerer, gegen schnelle Nahkampfeinheiten Hit-and-run zu betreiben."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Anfangs hatten Rattanschützen einen Angriffsbonus von +1 gegen Infanterie. Mit Patch 5.3 wurde der Bonus entfernt.",
+    "Anfangs hatten (Elite-)Rattanschützen 35 (40) Trefferpunkte. Mit Patch 5.8 haben sie 40 (45) Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 haben (Elite-)Rattanschützen 35 (40) Basis-Trefferpunkte und profitieren außerdem vom Zivilisationsbonus, der +20 % Trefferpunkte gibt."
+   ]
+  }
+ ],
+ "trivia": []
+}

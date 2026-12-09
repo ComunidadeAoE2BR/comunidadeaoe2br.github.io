@@ -1,0 +1,40 @@
+{
+ "tipo": "unidade",
+ "titulo": "Coustillier",
+ "url": "https://ageofempires.fandom.com/wiki/Coustillier",
+ "visao": [
+  "Der Coutilier ist die einzigartige Burg-Einheit der Burgunder in Age of Empires II: Definitive Edition - Lords of the West. Er ist eine mittlere Kavallerieeinheit, die ihren Angriff über einen gewissen Zeitraum „auflädt“ und bei ihrem ersten Angriff auf eine feindliche Einheit erhöhten Schaden verursacht.",
+  "Coutiliers können in der Imperialzeit zu Elite-Coutiliers aufgewertet werden.",
+  "Eine Möglichkeit, den Nutzen seines Sturmangriffs zu maximieren, ist, zuzuschlagen und sich zurückzuziehen. So können Coutiliers sogar Armeen aus Hellebardieren dezimieren, wenn das Timing des Sturmangriffs stimmt. Diese Eigenheit macht Coutiliers auch gegen sich langsam bewegende Einheiten äußerst nützlich; Mikromanagement ist dabei jedoch sehr wichtig. Deshalb sind die besten Konter gegen Coutiliers Kamelreiter und Ritter, oder man überwältigt sie zahlenmäßig mit Hellebardieren. Auch Mönche sind ein guter Konter, da ein einzelner Coutilier ohne Elite-Aufwertung immer mindestens drei Angriffe braucht, um einen Mönch mit Heiligkeit zu töten, wobei zwei aufgeladene Angriffe einen Mönch ausschalten. Ein Elite-Coutilier kann einen Mönch mit zwei Schlägen töten (einer aufgeladen, einer normal), aber wenn ein Mönch einen Coutilier erfolgreich bekehrt, greift die frisch bekehrte Einheit mit ihrem Sturmangriff die eigene Kavallerie an und ruiniert damit möglicherweise den Schwung des Angriffs.",
+  "Bei anhaltenden Angriffen sind Coutiliers der Ritter-Linie unterlegen, selbst wenn man den Sturmangriff berücksichtigt. Das liegt an ihrem schwächeren normalen Angriff und ihrer geringeren Feuerrate im Vergleich zur Ritter-Linie. Außerdem haben Coutiliers weniger Trefferpunkte. Berücksichtigt man die Sturmangriffe in einem lang anhaltenden Kampf, kann man der Standardversion +1,19 Angriff und der Elite-Version +1,42 Angriff zurechnen, also insgesamt 10,19 bzw. 12,42. Während der Coutilier mit dem burgundischen Chevalier mithalten kann (dieser hat +5 Trefferpunkte), fällt der Elite-Coutilier im Vergleich zum Paladin steil ab (dieser hat +15 Trefferpunkte und +1 Pfeilrüstung; die Fähigkeit, seinen Wert in lang anhaltenden Kämpfen und gegen Gebäude zu behalten), noch bevor man die günstige Aufwertung zum Paladin berücksichtigt. Coutiliers haben jedoch einen bedeutenden Vorteil, denn ihre niedrigen Kosten machen es leichter, sie in Massen aufzustellen. Außerdem müssen sie in der Ritterzeit nicht aufgewertet werden, während die Aufwertung zum Chevalier einige Zeit zur Erforschung braucht. Obwohl sie den burgundischen Paladinen unterlegen sind, können sie dennoch keltische und byzantinische Paladine besiegen und alle Chevaliers außer den bulgarischen zerschmettern. Gegen manche einzigartige Kavallerie wie Kataphrakte und Tarkane können Coutiliers dennoch gewinnen, und sie kosten sogar weniger.",
+  "Meistens werden in der Ritterzeit Chevaliers bevorzugt, aber wenn der Gegner eine Zivilisation ist, die auf Bogenschützen oder teilweise auf Infanterie setzt, schneiden Coutiliers besser ab als Chevaliers, da ihr Sturmangriff für die meisten Bogenschützen und bis zu einem gewissen Grad für Infanterie tödlich ist. Sie können Armbrustschützen nicht mit einem einzigen Schlag erledigen, wenn für die Armbrustschützen irgendwelche Rüstungstechnologien erforscht sind, aber es reicht aus, um sie mit einem weiteren gewöhnlichen Angriff zu töten. Dasselbe gilt für den Elite-Coutilier gegen den Arbalestenschützen: Wenn der Arbalestenschütze irgendwelche Rüstungstechnologien hat, lässt der aufgeladene Angriff des Elite-Coutiliers den Arbalestenschützen so weit geschwächt zurück, dass ein weiterer normaler Angriff die Sache erledigt. Auch wenn sie langsamer als Berittene Bogenschützen sind, sind Coutiliers weiterhin eine gute Wahl, um Berittene Bogenschützen zu töten, da sie genug Pfeilrüstung haben, um deren Pfeilen zu widerstehen. Zudem verschafft das Kiten der Coutiliers ihnen Zeit, die Aufladezeit zurückzusetzen, was eine potenzielle Gefahr für Berittene Bogenschützen darstellt, die ebenfalls gegen den Sturmangriff anfällig sind.",
+  "Der vielleicht beste Einsatz des Coutiliers ist der als Plünderungseinheit, da sein Sturmangriff es ihm erlaubt, Dorfbewohner mit Webstuhl mit drei Schlägen zu töten (zwei als Elite, oder mit zwei aufgeladenen Angriffen sogar ohne Elite-Aufwertung). Eine starke Strategie ist daher, an einer anderen Front Aufmerksamkeit zu erregen, sodass die gegnerische Armee mit einer Ablenkung beschäftigt ist, und dann mit den Coutiliers die Rückseite der gegnerischen Siedlung anzugreifen. Der Fokus sollte nur auf den Dorfbewohnern liegen und nicht auf den Gebäuden. So kann der Spieler die Wirtschaft des Gegners sehr schnell schwächen."
+ ],
+ "historia": [
+  "Coutiliers begannen in Frankreich als niedrigrangige, aber professionelle Fußsoldaten in einer Lance fournie aus einem Knappen, einem Gewappneten oder einem Ritter. Coutiliers wurden erstmals in einer französischen Verordnung von 1445 erwähnt. Bretonen und Burgunder bildeten später ebenfalls ihre eigenen Coutiliers aus.",
+  "Coutilier leitet sich von Coustille ab, einem Kurzschwert."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Ursprünglich verursachte der Sturmangriff der Coutiliers 35 Angriff (40 für Elite) und doppelten Schaden gegen Einheiten (Fehler) mit der Rüstungsklasse Bogenschützen. Mit Hotfix 45185 verursacht er 25 Angriff (30 für Elite) und verursacht keinen doppelten Schaden mehr gegen Einheiten mit der Rüstungsklasse Bogenschützen."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 66692 verursacht der Sturmangriff der Coutiliers nun 20 Angriff (25 für Elite)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Coutilier ist die einzige einzigartige Kavallerieeinheit, bei der sowohl die Nahrungs- als auch die Goldkosten geringer sind als beim Ritter.",
+  "Ein vollständig aufgewerteter Elite-Coutilier mit Sturmangriff verursacht 40 Angriff vor Rüstung, mehr als jede andere Einheit im Spiel außerhalb der Belagerungseinheiten.",
+  "Die Sturmangriff-Fähigkeit ähnelt denen von Kavallerieeinheiten aus anderen Echtzeitstrategiespielen, etwa den Total-War-Spielen.",
+  "Der Coutilier ist eine von nur zwei einzigartigen Kavallerieeinheiten, deren Zivilisation keine Zuchtauswahl hat; die andere ist der byzantinische Kataphrakt.",
+  "Abgesehen von Kriegselefanten haben Coutiliers die höchsten Trefferpunkte unter den einzigartigen Kavallerieeinheiten ohne Elite-Aufwertung, und der Elite-Coutilier hat die dritthöchsten Basis-Trefferpunkte aller einzigartigen Kavallerie. Da den Burgundern jedoch die Zuchtauswahl fehlt, fallen sie hinter die meisten von ihnen zurück.",
+  "Beim aufgeladenen Angriff ähnelt ihre Angriffsanimation der des Leitis.",
+  "Das Coutilier-Modell im Spiel führt eine Gleve, wie französische Coutiliers im Allgemeinen. Burgundische Coutiliers führten dagegen in der Regel Speere."
+ ]
+}

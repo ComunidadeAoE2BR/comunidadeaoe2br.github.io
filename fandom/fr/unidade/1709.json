@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Houfnice",
+ "url": "https://ageofempires.fandom.com/wiki/Houfnice",
+ "visao": [
+  "La Houfnice est la deuxième unité unique des Bohémiens dans Age of Empires II: Definitive Edition - Dawn of the Dukes. Elle peut être entraînée à l'Atelier de siège à l'Âge impérial une fois la Chimie recherchée. En tant qu'amélioration du Canon à bombarde, c'est une arme de siège à poudre à longue portée.",
+  "Contrairement à la plupart des unités uniques, les Houfnices n'ont pas de version d'élite, car elles constituent déjà une amélioration unique finale.",
+  "Par rapport à un Canon à bombarde ordinaire, la Houfnice a +10 points de vie, +1 d'armure perforante, +10 de dégâts de mêlée, +0,2 case de rayon d'explosion (0,7), +10 de dégâts bonus contre les navires, les défenses en pierre et les armes de siège lourdes, et +50 de dégâts bonus contre tous les bâtiments. L'amélioration coûte une somme conséquente de 1 100 de nourriture et 800 d'or, mais elle est rentabilisée plus vite qu'il n'y paraît, car les Canons à bombarde sont déjà coûteux.",
+  "La Houfnice peut encaisser jusqu'à 23 carreaux d'Arbalétrier lourd entièrement amélioré, contre 16 pour un Canon à bombarde. Elle a aussi un rayon d'explosion 40 % plus grand, ce qui la rend plus efficace contre l'infanterie en masse et les archers à pied. Elle inverse l'échange face aux Onagres de siège, qui tuent la Houfnice en deux tirs (un seul tir si 4 à 5 projectiles supplémentaires de l'Onagre de siège touchent la Houfnice avec un ordre d'attaque (et non d'attaque au sol), selon la Chimie) mais qui n'ont besoin que d'un tir de Houfnice pour être tués (garanti en attaque au sol). C'est l'inverse pour les Canons à bombarde ordinaires.",
+  "Sa plus forte armure perforante signifie aussi qu'elle subit 1 dégât de la part des Tirailleurs d'élite entièrement améliorés, plutôt que 2 dégâts comme un Canon à bombarde."
+ ],
+ "historia": [
+  "Le mot tchèque houfnice est à l'origine du mot allemand et anglais howitzer (obusier). Il dérive lui-même du mot houf, qui signifie foule.",
+  "Pendant les guerres hussites des années 1420 et 1430, les Tchèques utilisaient des canons houfnice à canon court pour tirer à courte distance sur des foules d'infanterie, ou sur de la cavalerie lourde chargeant, afin de faire reculer les chevaux."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Les Houfnices coûtent 950 de nourriture, 750 d'or à améliorer, ont 55 d'attaque de mêlée et des bonus d'attaque contre les navires et les armes de siège lourdes, et 0,85 de rayon d'explosion."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, les Houfnices ont 50 d'attaque de mêlée et des bonus d'attaque contre les navires et les armes de siège lourdes, et 0,80 de rayon d'explosion.",
+    "Avec la mise à jour 78174, les Houfnices coûtent 1 100 de nourriture, 800 d'or à améliorer et leur rayon d'explosion est réduit à 0,7."
+   ]
+  }
+ ],
+ "trivia": [
+  "Associée à des Hallebardiers plus forts contre la cavalerie et au fait d'être globalement meilleure que le Canon à bombarde, la Houfnice est souvent critiquée pour sa puissance sur les cartes fermées aux points d'étranglement, en raison de sa forte attaque et de son rayon d'explosion. C'est la raison pour laquelle plusieurs de ses statistiques ont été réduites au fil du temps.",
+  "Le mot anglais « howitzer » dérive de Houfnice.",
+  "Bien qu'on ne puisse pas le voir en jeu normal, la Houfnice est affectée par la technologie unique Artillerie.",
+  "La Houfnice médiévale était utilisée comme arme antipersonnel, et non pour assiéger ou endommager des bâtiments."
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "tipo": "unidade",
+ "titulo": "Coustillier",
+ "url": "https://ageofempires.fandom.com/wiki/Coustillier",
+ "visao": [
+  "Le Coutilier est l'unité unique du Château des Bourguignons dans Age of Empires II: Definitive Edition - Lords of the West. C'est une unité de cavalerie intermédiaire qui « charge » son attaque pendant un certain temps, infligeant une attaque accrue lors de sa première attaque contre une unité ennemie.",
+  "Les Coutiliers peuvent être améliorés en Coutiliers d'élite à l'Âge impérial.",
+  "Une façon de maximiser l'utilité de son attaque chargée est de frapper et de se replier, et de cette façon les Coutiliers sont capables de réduire même des armées de Hallebardiers si le moment de la charge est bien choisi. Cette particularité rend aussi les Coutiliers extrêmement utiles contre les unités lentes ; toutefois, la microgestion est très importante. Pour cette raison, les meilleurs contres des Coutiliers sont les Chameliers et les Chevaliers, ou bien le fait de les submerger sous le nombre avec des Hallebardiers. Les Moines sont aussi un bon contre, car un Coutilier non-élite isolé aura toujours besoin d'au moins trois attaques pour tuer un Moine doté de Sainteté, même si deux attaques chargées suffisent à éliminer un Moine. Un Coutilier d'élite peut tuer un Moine en deux coups (un chargé, un normal), mais si un Moine parvient à convertir un Coutilier, l'unité nouvellement convertie attaquera sa propre cavalerie avec sa charge, ce qui peut briser l'élan de l'attaque.",
+  "S'ils sont utilisés pour des attaques soutenues, les Coutiliers sont inférieurs à la lignée des Chevaliers, même en tenant compte de l'attaque chargée. Cela tient à leur attaque normale et à leur cadence de tir inférieures à celles de la lignée des Chevaliers. De plus, les Coutiliers ont moins de points de vie. En intégrant les attaques chargées dans un combat soutenu, on peut considérer que la version standard a +1,19 d'attaque et que la version d'élite a +1,42 d'attaque, pour un total de 10,19 et 12,42 respectivement. Si le Coutilier peut rivaliser avec le Cavalier bourguignon (ce dernier a +5 points de vie), le Coutilier d'élite décroche nettement face au Paladin (ce dernier a +15 points de vie et +1 d'armure perforante ; capacité à conserver sa valeur en combat soutenu et contre les bâtiments), avant même de considérer l'amélioration bon marché en Paladin. Cependant, les Coutiliers ont un avantage significatif, car leur faible coût les rend plus faciles à produire en masse. De plus, ils n'ont pas besoin d'être améliorés à l'Âge des châteaux, alors que l'amélioration en Cavalier demande un certain temps de recherche. Bien qu'inférieurs aux Paladins bourguignons, ils peuvent tout de même battre les Paladins celtes et byzantins, et écraser tous les Cavaliers non bulgares. Face à certaines cavaleries uniques comme les Cataphractaires et les Tarkans, les Coutiliers peuvent encore les battre, et ils coûtent même moins cher.",
+  "La plupart du temps, on préfère les Cavaliers à l'Âge des châteaux, mais si l'ennemi est une civilisation d'archers ou d'infanterie, les Coutiliers se comportent mieux que les Cavaliers, car leur attaque chargée sera mortelle pour la plupart des archers, et dans une certaine mesure pour l'infanterie. Ils ne peuvent pas abattre un Arbalétrier d'un seul coup si des technologies d'armure ont été recherchées pour les Arbalétriers, mais cela suffira à les tuer avec une autre attaque ordinaire. Il en va de même pour le Coutilier d'élite contre l'Arbalétrier lourd ; si l'Arbalétrier lourd a des technologies d'armure, l'attaque chargée du Coutilier d'élite le laissera assez bas pour qu'une autre attaque standard termine le travail. Bien qu'ils soient plus lents que les Archers de cavalerie, les Coutiliers restent une bonne option pour tuer les Archers de cavalerie, car ils ont assez d'armure perforante pour résister à leurs flèches. De plus, en les faisant courir, on laisse aux Coutiliers le temps de recharger leur charge, ce qui constitue une menace potentielle pour les Archers de cavalerie, qui sont eux aussi fragiles face à l'attaque chargée.",
+  "L'un des meilleurs usages du Coutilier est sans doute celui d'unité de harcèlement, car son attaque chargée lui permet de tuer des Villageois dotés de Métier à tisser en trois coups (deux pour les élites, ou avec deux attaques chargées même pour les non-élites) ; une stratégie puissante consiste donc à attirer l'attention sur un autre front pour que l'armée ennemie soit occupée à gérer une diversion, puis à attaquer l'arrière de la colonie adverse avec les Coutiliers. Il faut se concentrer uniquement sur les Villageois, et non sur les bâtiments. Ainsi, le joueur peut réduire très rapidement l'économie de l'adversaire."
+ ],
+ "historia": [
+  "Les coutiliers sont apparus en France comme des fantassins professionnels de rang modeste au sein d'une lance fournie composée d'un écuyer, d'un homme d'armes ou d'un chevalier. Les coutiliers sont mentionnés pour la première fois dans une ordonnance française de 1445. Les Bretons et les Bourguignons ont aussi formé plus tard leurs propres coutiliers.",
+  "Coutilier dérive de coutille, une épée courte."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "À l'origine, l'attaque chargée des Coutiliers infligeait 35 d'attaque (40 pour l'élite) et infligeait le double de dégâts aux unités de la classe d'armure Archers (bogue). Avec le correctif 45185, elle infligeait 25 d'attaque (30 pour l'élite) et n'infligeait plus le double de dégâts aux unités de la classe d'armure Archers."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 66692, l'attaque chargée des Coutiliers inflige désormais 20 (25 pour l'élite) d'attaque."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le Coutilier est la seule unité de cavalerie unique dont le coût en nourriture et le coût en or sont tous deux inférieurs à ceux du Chevalier.",
+  "Un Coutilier d'élite entièrement amélioré avec l'attaque chargée inflige 40 d'attaque avant armure, plus que toute autre unité du jeu hors unités de siège.",
+  "La capacité de charge ressemble à celle des unités de cavalerie d'autres jeux de stratégie en temps réel, comme les jeux Total War.",
+  "Le Coutilier est l'une des deux seules unités de cavalerie uniques dont la civilisation n'a pas Lignes de sang, l'autre étant le Cataphractaire byzantin.",
+  "Hormis les Éléphants de guerre, les Coutiliers ont les points de vie les plus élevés parmi les unités de cavalerie uniques non-élite, et le Coutilier d'élite a les troisièmes points de vie de base les plus élevés de toute la cavalerie unique. Mais comme les Bourguignons n'ont pas Lignes de sang, ils restent derrière la plupart d'entre elles.",
+  "Lorsqu'il charge, son animation d'attaque est semblable à celle du Leitis.",
+  "Le modèle du Coutilier en jeu manie une vouge, comme les coutiliers français en général. Les coutiliers bourguignons maniaient généralement plutôt des lances."
+ ]
+}

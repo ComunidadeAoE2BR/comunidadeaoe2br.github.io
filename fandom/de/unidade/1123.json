@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Karambit Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Karambit_Warrior",
+ "visao": [
+  "Der Karambitkämpfer ist die Eliteeinheit der Malaien in Age of Empires II HD: Rise of the Rajas. Er ist eine sehr billige, schnelle und gebrechliche Infanterieeinheit, die nur einen halben Bevölkerungsplatz belegt.",
+  "Karambitkämpfer können in der Imperialzeit zu Elite-Karambitkämpfern aufgewertet werden.",
+  "Karambitkämpfer sind das Paradebeispiel für „Masse statt Klasse“. Sie sind sehr billig und belegen nur den halben Bevölkerungsplatz pro Einheit. Außerdem bewegen sie sich schneller als die meisten anderen Infanterieeinheiten. Sie sollten stets im Schwarm eingesetzt werden, um auszugleichen, dass sie sehr wenige Trefferpunkte haben. Da sie aber trotzdem Gold kosten, ist es nicht ratsam, Karambitkämpfer ohne klaren Zweck und gutes Micromanagement massenhaft zu bauen. Obwohl man sie in Massen produzieren kann, sind sie keineswegs entbehrlich, denn sie haben einen schwächeren Angriff und noch weniger Trefferpunkte als Shotelkrieger, kosten aber drei Viertel des Goldes einer Einheit der Milizsoldaten-Linie. Sie tröpfchenweise in eine gegnerische Armee zu schicken ist eine schlechte Verwendung, denn einzeln werden sie leicht aufgerieben.",
+  "Karambitkämpfer sind eine ausgezeichnete Wahl für Raubzüge. Eine Gruppe Karambitkämpfer kann in eine ungeschützte gegnerische Basis geschickt werden, einige Dorfbewohner töten und sich schnell zurückziehen, wenn gegnerische Truppen eintreffen. Wenn man sie in eine gegnerische Basis schickt, muss man sicherstellen, dass keine Verteidigungsgebäude, Fernkampfeinheiten oder schwere Kavallerie in der Nähe sind, da Karambitkämpfer bei Treffern sehr schnell sterben. Bei dieser Taktik ist interessant, dass ein Karambitkämpfer von Brandstiftung profitiert und (nur als Elite) außerdem einen Angriffsbonus von +1 gegen Standardgebäude besitzt; zudem können Karambitkämpfer Bauwerke dank ihrer schieren Zahl leicht umzingeln und gegnerischen Gebäuden „den Tod durch tausend Schnitte“ zufügen, am besten abseits von Verteidigungsgebäuden. Goldfreie Langschwertkämpfer und billigere Elefantenreiter (je nach vielen Faktoren wie dem Spielabschnitt und den verfügbaren Ressourcen) können zusätzlich dabei helfen, so viel Chaos wie möglich anzurichten, da sie bessere Werte und Angriffsboni gegen Gebäude haben.",
+  "Karambitkämpfer eignen sich auch gut als Notverstärkung. Sie werden sehr schnell ausgebildet und können in kürzester Zeit massenhaft gebaut werden. Das heißt: Wird die Basis des Spielers mit Rammböcken oder Triboks angegriffen und sind keine anderen Militäreinheiten zur Verteidigung in der Nähe, kann der Spieler einfach eine kleine Zahl Karambitkämpfer ausbilden und sie losschicken, um die eindringenden Belagerungseinheiten zu zerstören. Gegen Onager oder Skorpione sollte eine Gruppe Karambitkämpfer gestaffelt oder in Flankenformation geschickt werden, um den erlittenen Flächenschaden zu verringern. Gegen Skorpione wirkt sich ihr Prinzip „Masse statt Klasse“ allerdings gegen sie aus.",
+  "Ebenso kann ein Schwarm Karambitkämpfer mit seiner großen Geschwindigkeit und Zahl leichte Infanterie und leichte Kavallerie umzingeln, um deren Bewegung einzuschränken und sie daran zu hindern, wichtigere Einheiten wie Belagerungskanonen anzugreifen. In Kombination mit Bogenschützen kann diese Taktik unverhältnismäßig großen Schaden an billigen, entbehrlichen Einheiten anrichten, die sonst Ärger bedeuten können. Ihr Bonusschaden gegen Schockinfanterie macht sie außerdem besonders tödlich für Adlerkrieger, Feuerlanzenreiter und Jian-Schwertkämpfer. Zudem sind Mönche wegen ihrer schwachen Einzelwerte, ihrer geringen Kosten und ihrer hohen Geschwindigkeit wirkungslos gegen sie und werden leicht überwältigt.",
+  "Weitere mögliche Einsatzzwecke in einer Partie sind Ablenkung und das Füllen von Rammböcken. Im ersten Fall, ähnlich der oben beschriebenen Raubzug-Taktik, kann der Spieler große Gruppen von Karambitkämpfern und wahrscheinlich Leichter Kavallerie (obwohl die malaiische Kavallerie zu den schlechtesten im Spiel gehört) nutzen, um eine ungeschützte gegnerische Stellung (am besten eine mit vielen Dorfbewohnern) zu bedrängen und dank ihrer Zahl eine panische Reaktion eines anderen Spielers hervorzurufen und ihn zu einem falschen Zug zu verleiten (z. B. könnte eine Armee, die einen nahen Verbündeten angreifen würde, zum Rückzug gezwungen werden). Im zweiten Fall können Karambitkämpfer Rammböcke schnell füllen und die zur Vorbereitung einer Belagerung nötige Zeit sparen oder sogar einen gut gespielten Rammbock-Rush in der Ritterzeit ermöglichen.",
+  "Ein oft übersehener Aspekt der Karambitkämpfer ist, dass sie eine kleinere Kollisionsgröße haben als normale Infanterie: Die meisten haben einen Radius von 0,2 Einheiten, Karambitkämpfer dagegen 0,15 Einheiten. Dadurch können sie dichter zusammenstehen, und es hilft bei der Wegfindung, aber da sie enger beieinander stehen, ist Flächenschaden für sie bedrohlicher."
+ ],
+ "historia": [
+  "Das Karambit oder Kerambit ist ein gebogenes Messer indonesischen Ursprungs. Nach lokalen Überlieferungen wurde die Form des Karambits von einer Tigerkralle inspiriert. Ursprünglich für die Jagd und für landwirtschaftliche Zwecke entworfen, wurde das Karambit später zur Waffe. Dank der einzigartigen Form kann der Träger die Kampfdistanz ohne Körperbewegung wechseln und mit nur einer Armbewegung mehrere Hiebe austeilen."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Anfangs haben Elite-Karambitkämpfer 2 Durchschlagsrüstung. Mit Patch 5.3 wird ihre Durchschlagsrüstung auf 1 gesenkt.",
+    "Nicht-Elite-Karambitkämpfer haben anfangs 5 Basisangriff. Mit Patch 5.5 haben sie nun einen Angriff von 6.",
+    "Elite-Karambitkämpfer haben anfangs 8 Basisangriff. Mit Patch 5.7 haben sie nun einen Angriff von 7.",
+    "Karambitkämpfer kosteten anfangs 25 Nahrung, 10 Gold. Mit Patch 5.8 kosten sie nun 30 Nahrung, 15 Gold."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Fährtenlesen entfernt; stattdessen erhält die gesamte Infanterie ab der Feudalzeit +2 Sichtweite.",
+    "Mit Update 39284 kosten Karambitkämpfer 25 Nahrung, 15 Gold."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 47820 wird der Angriff der Karambitkämpfer (normal/Elite) auf 7/8 erhöht."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 sind als neuer Zivilisationsbonus die Rüstungstechnologien für Infanterie kostenlos."
+   ]
+  }
+ ],
+ "trivia": [
+  "Karambitkämpfer sind die billigsten aller Einheiten (gemessen an den reinen Ressourcen) und kosten nur 40 Ressourcen.",
+  "Der Karambitkämpfer ist die erste Einheit, die nur einen halben Bevölkerungsplatz belegt, und damit auch die erste Einheit, die einen anderen Bevölkerungsplatz als 1 belegt. Seit The Last Chieftains belegen bengalische Dorfbewohner und Mönche 0,9 Bevölkerung, nachdem ihre Eliteeinheit-Technologie der Imperialzeit, Mahayana, erforscht wurde, georgische berittene Einheiten belegen 0,8 Bevölkerung, nachdem ihre Technologie der Imperialzeit, Aznaui-Kavallerie, erforscht wurde, und Tupi-Schwarzholz-Bogenschützen belegen die halbe Bevölkerung.",
+  "Mit 30 hat der Karambitkämpfer (Nicht-Elite) die wenigsten Trefferpunkte aller Militäreinheiten, gleichauf nur mit dem Bogenschützen und dem Plänkler.",
+  "Karambit, Shotelkrieger und Kriegerpriester sind die einzigen Einheiten im Spiel, die mit zwei Waffen gleichzeitig angreifen.",
+  "Die Einheit hält das Karambit im Hammergriff, was für traditionelle Krieger der falsche Griff ist. In den traditionellen Kampfkünsten liegt die Klinge am unteren Ende der Faust und krümmt sich nach vorn, gelegentlich auch nach hinten.",
+  "Das im Spiel gezeigte Karambit ist etwa so groß wie ein menschlicher Unterarm. In Wirklichkeit ist ein Karambit jedoch viel kleiner und nur etwa so groß wie eine menschliche Handfläche.",
+  "Die Elite-Version dieser Einheit trägt eine Kleidung, die aus sinischer und festlandsüdostasiatischer Kriegstracht gemischt ist:",
+  "Der Seitenrock oder Oberschenkelschutz stammt anscheinend aus chinesischer, mongolischer oder vietnamesischer Rüstung; auch manche Darstellungen birmanischer Rüstungen sehen ihm ähnlich.",
+  "Die Brustgurte sehen aus wie die in Angkor Wat dargestellte Khmer-Tracht. Auch eine moderne Rekonstruktion siamesischer oder thailändischer Krieger hat sie.",
+  "Die Schulterpolster oder der Umhang sehen aus wie birmanische oder siamesische Schulterpolster.",
+  "Der Helm scheint dem chinesischen Phönixflügelhelm nachempfunden zu sein, mit einer gewissen Ähnlichkeit zu bestimmten vietnamesischen Helmen.",
+  "Das Spielkonzept der Karambitkämpfer ist sehr wahrscheinlich von Zerglingen inspiriert, einer ikonischen Einheit aus StarCraft. Wie Karambitkämpfer sind Zerglinge sehr billig und belegen nur einen halben Bevölkerungsplatz. Anders als Karambitkämpfer können Zerglinge jedoch schon in sehr frühen Spielphasen erzeugt und für extrem frühe Rushes genutzt werden, während Karambitkämpfer nur in Burgen ausgebildet werden können, die erst in späteren Spielphasen verfügbar sind."
+ ]
+}

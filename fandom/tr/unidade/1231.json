@@ -1,0 +1,46 @@
+{
+ "tipo": "unidade",
+ "titulo": "Kipchak",
+ "url": "https://ageofempires.fandom.com/wiki/Kipchak",
+ "visao": [
+  "Kıpçak, Age of Empires II: Definitive Edition oyununda Kumanlar'ın özel birimidir. Tek bir salvoda birden fazla ok atan atlı bir okçudur.",
+  "Ancak yalnızca ilk ok belirtilen saldırıyı verir ve saldırı teknolojilerinden etkilenir. Atılan diğer tüm oklar 3 delici saldırı ve 0 yakın dövüş saldırısı verir (ikincisi koçbaşlarıyla savaşırken çok yardımcı olur). Normal bir Kıpçak her seferde üç ok atar, Elit Kıpçak ise dört.",
+  "Kıpçaklar, İmparatorluk Çağı'nda Elit Kıpçak'a yükseltilebilir.",
+  "Kıpçaklar tam olarak Okçu Süvariler gibi kullanılır. İkisi de, özellikle kitle halinde, harika taciz birimleridir. Yavaş hareket eden birimlere karşı olağanüstü iyi performans gösterirler. Kıpçaklar biraz daha yavaş saldırsa da, Chu Ko Nu'nun kullandığı oklarla aynı olan ikincil okları sayesinde bazı ek avantajlar kazanırlar. Ayrıca Kıpçakların saldırı gecikmesi Okçu Süvarilerinkinin yarısıdır; bu da mikro yönetimde çok yardımcı olur.",
+  "Her mermi en az bir hasar verdiği için Kıpçakların verdiği minimum hasar üçtür (Elit olduklarında dört); çoğu diğer okçuda ise bir. Okçulara dirençli hedefler arasında binalar, Kuşatma Filleri, Hussit Yük Arabaları, İmparatorluk Akıncıları, Rattan Okçular, Huskarllar, Ateş Birlikleri, Elit Kartal Savaşçılar ve Elit Champi Savaşçıları (özellikle İnkalar'ınkiler) bulunur. İkincil mermilerin de sıfırdan farklı kendi saldırıları vardır ve bunlar bazen minimum hasardan fazlasını verir. Bu, sırasıyla 3 yakın dövüş hasarı, 2 yakın dövüş hasarı ve 3 delici hasar alan Zırhlı Araç'sız Koçbaşları, Metal Koçbaşları ve Bengal olmayan Keşişler karşısında en belirgindir.",
+  "Yine de genel olarak karşı birimlerden kaçınmaya çalışmalıdırlar. Develere, özellikle Develi Okçu'ya karşı zayıftırlar. Kamayuk ve Teberli Piyade gibi süvari karşıtı birimler yakın mesafede tehdit oluştursa da düzgün mikro yönetimle onlara karşı vur-kaç yapılabilir.",
+  "Kuman oyuncular, çoğu durumda normal Okçu Süvari yerine Kıpçak'ı tercih etmelidir; ancak oyuncunun, bunlardan sayıca büyük bir ordu üretecek kadar Kale'si yoksa bu geçerli değildir. Yalnızca yüksek delici zırhlı birimlere karşı daha iyi hasar vermekle kalmaz, Kıpçaklar normal Okçu Süvarilerden daha az altına da mal olur. Ancak Okçu Süvarilerin can puanı daha fazladır ve Kıpçaklardan %9 daha hızlı saldırırlar; rakibi taciz etmek yerine hasar emmenin gerektiği durumlarda, örneğin okçulara karşı, kullanılabilirler. Ayrıca üretim hızlarını artıran Bozkır Hayvancılığı'ndan etkilenirler, Kıpçaklar ise etkilenmez.",
+  "Tüm atlı okçular gibi Kıpçaklar da Hafif Süvari (yalnızca yiyeceğe mal olur, böylece odun ve altın Kıpçaklara harcanabilir; Hafif Süvari ön saflarda \"top yemi\" olarak kullanılabilir ve ayrıca Bozkır Hayvancılığı'ndan etkilenir) veya Bozkır Mızraklıları ile eşleştirildiğinde iyi çalışır."
+ ],
+ "historia": [
+  "Kıpçaklar, Avrasya Bozkırı'nda yaşayan bir halk grubuydu. Çoğu zaman dağınık olsalar da Gürcistan ve Sibirya gibi yerlere yerleştiler. Göktürk Kağanlığı'nın bir parçası olarak başlasalar da daha sonra Kumanlar ile bir konfederasyon kurdular. Kıpçaklar, Moğollar gibi atlı okçulardı; sonunda kendileri ve Kumanlar Moğollar tarafından fethedildi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Başlangıçta (Elit) Kıpçakların 45 (50) can puanı ve 1,8 yeniden doldurma süresi vardı. 34055 güncellemesiyle 40 (45) can puanı ve 2,2 yeniden doldurma süreleri vardır.",
+    "Başlangıçta Elit olmayan ve Elit Kıpçaklar sırasıyla iki ve dört ok birden atıyordu. 34055 güncellemesiyle Elit olanlar üç ok birden atar. 36202 güncellemesiyle üç ve dört ok birden atarlar.",
+    "Başlangıçta Kıpçakların saldırı gecikmesi 0'dı. 42848 güncellemesiyle 0,5'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "50292 güncellemesiyle Kıpçaklar, tahkimatların içine yerleştirildiklerinde onlara doğru miktarda ekstra mermi ekler."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bu, Age of Empires II'de aynı oyun için bir moddaki özel birimi temel alan ilk özel birimdir: Age of Chivalry: Hegemony'deki Kuman Yardımcısı. Zayıf ama hızlı ve bir ok salvosu atabilen bir atlı okçu birimidir; ancak Kıpçak'ın aksine Kuman Yardımcısı aslında Chu Ko Nu'nun büyük ölçüde değiştirilmiş bir sürümüdür. Age Of Chivalry: Hegemony'de bu birim, \"Hausmacht\" özel teknolojisini araştırdıktan sonra Kuman Yardımcısı'nı alan Avusturyalılar'da (Moğollar'dan modlanmış) bulunur.",
+  "Tüylü Okçu ve Ratha ile birlikte Kıpçak, Elit yükseltmesi altına mal olmayan tek Kale özel birimidir.",
+  "Kıpçaklar ile Kumanlar arasındaki ilişki belirsizdir. Kumanlar ve Kıpçaklar başlangıçta ayrı iki halk olup daha sonra güçlerini birleştirerek Kuman-Kıpçak konfederasyonunu kurmuş olabilir:",
+  "Rubrucklu William, bazı Kumanlar'ın Kıpçak olduğunu iddia etmiş, ancak başka bir yerde onları \"a Commanis et Capchat\" diyerek ayrı olarak ele almıştır;",
+  "Konfederasyonun bir diğer bölümü Qanglı idi (Latince Cangle; muhtemelen Çince 康曷利 Kānghélì): Kaşgarlı'ya göre Qanglı bir Kıpçak şefinin soyadıydı; Rubruck'a göre ise Qanglılar Kumanlar'la akrabaydı veya bazı Kumanlar Qanglı olarak biliniyordu.",
+  "Kıpçaklar, Pers etnograf ibn Hurdazbih'in \"Yollar ve Krallıklar Kitabı\"nda (M.S. 840'lar civarında yazılmıştır) kesinlikle Khipshakh olarak anılmıştır.",
+  "Kesin olmasa da Kıpçaklar, 8. yüzyıldan kalma Moyun Çur yazıtında, 50 yıl boyunca Göktürk kağanlığının bir parçası olarak Türk-[Kib]čak şeklinde adlandırılmış olabilir; bu kağanlık Battles of the Forgotten'ın Buhara senaryosunda yer alır.",
+  "Kıpçak'ın cüppesi, Byzantine Armies AD 1118–1461 kitabındaki bir Kuman paralı askeri çiziminden esinlenmiştir. Moğollar ve Orta Asya'daki diğer göçebe kabileler tarafından giyilen geleneksel bir giysi olan deel'e çok benzer. Kıpçak'ın saç stili, genellikle Kazaklar arasında bulunan ve daha sonra Kazaklar tarafından benimsenen bir tür çizgi-ve-atkuyruğu saç stilidir (Avrasya bozkırının Türk ve Moğol halklarının tıraşlı ve örgülü saç stilleri).",
+  "Çıkışta Kıpçak, atış hızı, can puanı ve saldırı gecikmesi nedeniyle eleştiri ve tartışmaların konusuydu; ayrıca %10 daha hızlı hareket hızına ve Hayvancılık'a erişimi vardı, bu da onları vur-kaç taktikleri için son derece akıcı yapıyordu. Ayrıca hızlı yakın dövüş süvarilerinden ve Deve Binicilerinden çok az hasar alıyor, hepsini geride bırakabiliyor ve ekstra oklar sayesinde yüksek miktarda hasar veriyordu.",
+  "Kıpçak, Kol Zırhı araştıramayan bir uygarlığa ait tek özel okçu birimidir."
+ ]
+}

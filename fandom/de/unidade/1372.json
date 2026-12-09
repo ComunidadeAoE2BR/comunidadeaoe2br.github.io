@@ -1,0 +1,65 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Steppe Lancer",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Steppe_Lancer",
+ "visao": [
+  "Der Elite-Steppenreiter ist eine Kavallerieeinheit in Age of Empires II: Definitive Edition, die im Stall vom Steppenreiter aufgewertet werden kann, sobald die Imperialzeit erreicht ist. Er ist eine leichte Kavallerieeinheit, die eine Lanze trägt und aus der Distanz angreifen kann, wenn auch nur mit sehr kurzer Reichweite. Er steht nur den Kumanen, Jurchen, Kitan, Mongolen und Tataren zur Verfügung.",
+  "Die Aufwertung zum Elite-Steppenreiter gibt den Einheiten +20 Trefferpunkte, +2 Angriff, +1 Pfeilrüstung und -4 Sekunden Ausbildungszeit. Das macht die Aufwertung im Allgemeinen lohnenswert, wenn viele Steppenreiter eingesetzt werden, allerdings sind die Kosten der Aufwertung hoch, und der Steppenreiter ist in der Ritterzeit deutlich besser als in der Imperialzeit.",
+  "Elite-Steppenreiter sind in großen Gruppen am effektivsten, da ihre Reichweite es größeren Massen erlaubt, hinter der Frontlinie anzugreifen, ähnlich wie beim Kamayuk der Inka. Mit ihrer Geschwindigkeit und Reichweite können sie wie Berittene Bogenschützen zuschlagen und sich wieder zurückziehen. Massen von Elite-Steppenreitern funktionieren besonders gut an Engpässen und lassen sich gut mit anderen, robusteren Einheiten wie Chevaliers kombinieren, da sie über deren Rücken hinweg angreifen können und dabei sicher bleiben.",
+  "Obwohl er eine leichte Kavallerieeinheit ist, liegen sein Angriff und seine Kosten im Mittelfeld zwischen den Linien der Ritter und des Berittenen Spähers. Einzeln verliert ein Elite-Steppenreiter gegen stark gepanzerte Einheiten wie den Chevalier oder den Paladin, funktioniert aber gut gegen weniger gepanzerte Einheiten oder im Zusammenspiel mit billigeren Einheiten, die als Puffer dienen. Besonders gut können sie mit den verschiedenen Trash-Einheiten (Hellebardier, Elite-Plänkler und Husar) zusammenarbeiten, da ihre Reichweite es den Trash-Einheiten erlaubt, automatisch einen Puffer zwischen den Steppenreitern und gefährlichen Gegnern zu bilden. Mikromanagement ist wichtig, wenn sich der Spieler für Elite-Steppenreiter entscheidet.",
+  "Elite-Steppenreiter sind außerdem effektiv für schnelle Raids und Angriffe mit anschließendem Rückzug. Ihre Reichweite erlaubt es mehreren Steppenreitern, leichter einen einzelnen Dorfbewohner oder Belagerungseinheiten anzugreifen und das Ziel schnell auszuschalten, während andere Kavallerie noch versuchen würde, nahe genug heranzukommen. Elite-Steppenreiter sind auch bei defensiven Strategien nützlich, da sie eine kurze Ausbildungszeit haben. Elite-Steppenreiter sollten daher aufgrund ihrer Vorliebe für Angriffe mit anschließendem Rückzug sowohl offensiv als auch defensiv als Plünderer eingesetzt werden.",
+  "Eine Armee aus Elite-Steppenreitern lässt sich am besten mit Kameleinheiten (besonders Mamelucken und Imperialen Kamelreitern), Genueser Armbrustschützen und Kamayuks kontern. Da sie Kavallerieeinheiten sind, stellen Massen von Hellebardieren und Wikinger-Infanterie (mit Stammesführer) eine starke Bedrohung für Elite-Steppenreiter dar."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Elite-Steppenreiter haben 1 Pfeilrüstung.",
+    "Ursprünglich kosteten Elite-Steppenreiter 70 Nahrung, 30 Gold, hatten 12 Angriff, 1,9 Feuerrate und bewegten sich mit einer Geschwindigkeit von 1,5. Mit Update 34055 kosten sie 70 Nahrung, 45 Gold, haben 10 Angriff, 2,3 Feuerrate und bewegen sich mit einer Geschwindigkeit von 1,45.",
+    "Ursprünglich hatten Elite-Steppenreiter eine kleine Kollisionsgröße, sodass mehrere von ihnen dicht gestapelt werden konnten. Mit Update 34055 wurde ihre Kollisionsgröße verdoppelt.",
+    "Mit Update 36202 haben Elite-Steppenreiter 11 Angriff.",
+    "Kumanen: Mit Update 36202 profitieren Elite-Steppenreiter von Steppentierhaltung.",
+    "Mongolen: Konnten zunächst keine Elite-Steppenreiter ausbilden. Mit Update 35584 wurden sie zu ihrem Technologiebaum hinzugefügt.",
+    "Tataren: Mit Update 36202 profitieren Elite-Steppenreiter von Seidenrüstung."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 47820 kosten Elite-Steppenreiter 70 Nahrung, 40 Gold."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Elite-Steppenreiter haben eine Feuerrate von 2."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Steppenreiter werden vom Teambonus der Hindustani beeinflusst.",
+    "Mit Update 81058 haben Elite-Steppenreiter 2 Pfeilrüstung."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 profitieren Elite-Steppenreiter nicht mehr vom Teambonus der Hindustani, der +2 Angriff gegen Gebäude gewährt."
+   ]
+  }
+ ],
+ "trivia": [
+  "Vor Update 34055 hatten Steppenreiter einen höheren Angriff, eine kleine Kollisionsgröße und bewegten sich mit derselben Geschwindigkeit wie die Leichte Kavallerie, sodass kumanische und tatarische Spieler Massen von Steppenreitern auf sehr kleinem Raum stapeln konnten (wodurch die gestapelten Steppenreiter einem Gegner hohen Schaden zufügen, selbst aber nur geringen Schaden erleiden konnten). Die Community hielt den Steppenreiter deshalb für übermächtig. Dieses Problem führte dazu, dass viele Spieler aus Ranglistenspielen ausstiegen, wenn sie auf einen kumanischen Gegner trafen (da diese in der Release-Version 10 % schneller waren und Pferdehaltung hatten, was die üblichen Kavallerie-Konter wirkungslos machte), und dass Hosts in nicht gewerteten Spielen Spieler hinauswarfen, die Kumanen oder sogar Tataren wählten.",
+  "Das Stapeln von Steppenreitern auf engem Raum ist weiterhin möglich, erfordert jetzt aber intensives Mikromanagement und bestimmte Befehle, etwa das Patrouillieren in einem kompakten Bereich in kompakter Formation.",
+  "Nach der ersten Abschwächung sind die Steppenreiter-Linien die am wenigsten genutzten Einheiten in Wettkampfspielen. Sie sind nicht nur teuer, sondern haben auch einen geringen Angriff, eine langsame Feuerrate und sind anfällig für Pfeilangriffe, was sie in den meisten Fällen zu einer unklugen Wahl macht; das führte zu der kleinen Anpassung ihres Preises und ihrer Feuerrate, um ihre Schwächen auszugleichen. Der Elite-Steppenreiter erhielt mit Update 81058 zusätzlich 1 Pfeilrüstung, wodurch er widerstandsfähiger gegen Fernangriffe wurde.",
+  "Die Steppenreiter-Linie war ursprünglich den neuen zentralasiatischen Zivilisationen vorbehalten, die in der Definitive Edition eingeführt wurden (Kumanen und Tataren). Mit Update 35584 erhielten die Mongolen jedoch Steppenreiter, und die zusätzlichen TP der Leichten Kavallerie wirkten sich auf sie aus.",
+  "Alle fünf Zivilisationen mit Zugang zum Steppenreiter (Kumanen, Jurchen, Kitan, Mongolen und Tataren) haben in ihrem Technologiebaum keine Erlösung.",
+  "Der einzige Fall einer Steppenreiter-Zivilisation mit Erlösung bestand vor Update 36202, als die Kumanen noch Zugang zu ihr hatten.",
+  "Obwohl die Hunnen eine Zivilisation sind, die aus den Steppen Zentralasiens stammt, und obwohl sie Speere häufig einsetzen, haben die Hunnen keinen Zugang zum Steppenreiter. Ebenso erhalten die Bulgaren, Ungarn und Türken, obwohl sie historisch Nomaden waren und ebenfalls aus der Steppe stammen, den Steppenreiter nicht.",
+  "Visuell ist die Lanze des Elite-Steppenreiters kürzer als die des Steppenreiters.",
+  "Während viele der Zivilisationen mit Zugang zu Steppenreitern historisch nomadisch waren, sind die Jurchen eine Ausnahme, da sie historisch sesshafte Bauern waren, die in Dörfern und Städten in den Wäldern der Mandschurei lebten. Ihr Zugang zu Steppenreitern soll möglicherweise die chinesische Fehlvorstellung widerspiegeln, die Jurchen seien im Mittelalter Nomaden gewesen, weil sie mit den Mongolen eine ähnliche Pferdekultur und Clanstruktur teilten.",
+  "Während die meisten Zivilisationen mit Steppenreitern durchschnittliche bis mittelmäßige Verteidigungen haben und keinen Zugang zu wichtigen Schießpulvereinheiten, dafür aber gute berittene Bogenschützen, haben die Jurchen Zugang zu einer Vielzahl von Schießpulvereinheiten und starken Verteidigungen, aber unterdurchschnittliche Berittene Bogenschützen."
+ ]
+}

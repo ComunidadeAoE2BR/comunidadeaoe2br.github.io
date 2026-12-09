@@ -1,0 +1,83 @@
+{
+ "tipo": "unidade",
+ "titulo": "Flemish Militia",
+ "url": "https://ageofempires.fandom.com/wiki/Flemish_Militia",
+ "visao": [
+  "La Milicia flamenca es la segunda unidad única de los Borgoñeses en Age of Empires II: Definitive Edition - Lords of the West, disponible en los Cuarteles a partir de la Edad Feudal. Es una unidad de infantería situada en algún punto intermedio entre las líneas del Lancero y de la Milicia. Obtiene mejoras de estadísticas gratuitas al avanzar de edad. A diferencia de la mayoría de las unidades únicas, no tiene mejora de élite.",
+  "Con 1 punto de ventaja en armadura cuerpo a cuerpo y contra proyectiles sobre los Lanceros (además de una mayor cadencia de disparo), la Milicia flamenca tiene una ventaja decisiva, en términos de combate, contra las unidades de a pie (excepto los Monjes) y las unidades de asedio. Por otro lado, los Lanceros ofrecen mejor valor por recurso gastado, debido al coste de oro de la Milicia flamenca frente al coste de madera del Lancero. En contraste con el Lancero, con estadísticas débiles y una lenta cadencia de disparo de 3, el Lancero rinde mal contra todas las unidades militares no montadas.",
+  "La Milicia flamenca comparte la debilidad habitual de la infantería frente a las unidades de asedio y las fortificaciones. También es ineficaz contra las Catafractas, que absorben todo su daño adicional. Los Samurái también son muy eficaces, ya que la Milicia flamenca se trata como unidades únicas. Los Honderos y los Artilleros manuales también lidian con ella con relativa facilidad."
+ ],
+ "historia": [
+  "En los siglos XII y XIII, las ciudades flamencas se hicieron cada vez más ricas y atrajeron a más y más gente del campo. Las ciudades también empezaban a organizarse militarmente y establecieron milicias urbanas.",
+  "Todos los hombres aptos podían ser llamados a servir en el ejército de la ciudad en tiempos de peligro, y el gobierno de la ciudad llevaba registros de los nombres de los burgueses y artesanos sujetos al servicio militar. A principios del siglo XIII se organizaban sobre todo según el barrio en el que vivían, pero hacia finales de siglo se agruparon según el oficio al que pertenecían. La ciudad proporcionaba el equipo y las armas, pero la mayoría de la gente poseía su propia armadura y la guardaba en casa.",
+  "Una milicia urbana se divide en una serie de pliegues. Un pliegue cuenta con unos 600 hombres y se compone proporcionalmente de contingentes de los burgueses (por distrito) y de los artesanos (por oficio). Cuanto mayor es el grupo de población, más guerreros tiene que aportar. Los tejedores forman tradicionalmente el grupo más grande de un pliegue. En tiempos de guerra, estos pliegues se combinan para formar la milicia. Según el tamaño de la campaña, el gobierno de la ciudad puede movilizar uno o más pliegues. Brujas, por ejemplo, puede desplegar unos 12 pliegues a principios del siglo XIV, y es capaz de reunir una fuerza máxima de más de 7,000 hombres.",
+  "La tarea principal de la milicia urbana es defender las murallas de la ciudad contra los atacantes enemigos. El monarca territorial puede reclamar a las distintas milicias urbanas para defender sus fronteras. Sin embargo, no puede desplegarlas en el extranjero sin el consentimiento de los regidores."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Inicialmente, la Milicia flamenca tiene +12 de ataque contra caballería, +8 contra elefantes y +8 de ataque contra unidades de camello y barcos. Con la actualización 47820, tiene +8 de ataque contra caballería y +6 de ataque contra camellos y barcos.",
+    "Inicialmente, la Milicia flamenca tiene +2 de daño contra edificios estándar. Con la actualización 50292, se eliminó esta bonificación.",
+    "La Milicia flamenca cuesta 60 de comida y 25 de oro, se entrena en el Centro urbano, tiene 75 puntos de vida, 12 de ataque, 1 de armadura contra proyectiles y una velocidad de movimiento de 0.9."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, la Milicia flamenca cuesta 50 de comida y 15 de oro, se entrena en los Cuarteles, tiene 60 puntos de vida, 11 de ataque y 0 de armadura contra proyectiles."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, la Milicia flamenca está disponible desde la Edad Feudal sin ningún requisito previo, cuesta 30 de comida y 30 de oro, y tiene 45 puntos de vida y 1 de armadura contra proyectiles. También obtiene la clase de armadura del Lancero. Sus estadísticas en la Edad Imperial apenas cambian, pero es más débil en la Edad de los Castillos, y más aún en la Edad Feudal, ya que la unidad obtiene mejoras de estadísticas gratuitas al avanzar de edad. La bonificación de ataque contra elefantes se reduce a 6."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015, la Milicia flamenca cuesta 30 de comida y 25 de oro. Se elimina la clase de armadura del Lancero."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, la Milicia flamenca tiene una velocidad de movimiento de 0.94."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, los puntos de vida de la Milicia flamenca de la Edad Feudal se reducen de 45 a 40."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872,",
+    "El coste de la Milicia flamenca aumenta de 30 de comida y 25 de oro a 35 de comida y 25 de oro.",
+    "El tiempo de entrenamiento de la Milicia flamenca de la Edad Feudal aumenta de 14 segundos a 16 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "La unidad está armada con un goedendag, un arma utilizada por el ejército flamenco desde el siglo XII hasta finales del siglo XIV.",
+  "El arma era barata de fabricar y eficaz contra la caballería. La mayoría de las veces se confunde con el mayal o la maza de estrellas. No se ha conservado ningún goedendag; solo se han encontrado unos pocos restos arqueológicos, que se exhiben en el Museo Kortrijk 1302.",
+  "El uso más notable del arma fue en la guerra franco-flamenca, en la que los rebeldes flamencos liderados por Guillermo de Jülich y Guido de Dampierre, con la ayuda de Pieter De Coninck y Jan Breydel, lucharon contra el rey Felipe IV de Francia. Durante la guerra, en la batalla de las Espuelas de Oro en 1302, la infantería flamenca (que empuñaba picas y goedendags) infligió graves bajas a la caballería francesa.",
+  "Normalmente, los caballeros de alto rango eran capturados y rescatados por grandes sumas de dinero. Pero los flamencos habían recibido órdenes estrictas de no perdonar a nadie. Como resultado, los caballeros muertos cubrían el campo de batalla, y los flamencos encontraron unas 500 espuelas de oro en sus cadáveres, lo que dio nombre a la batalla. Golden Spurs es también el nombre del logro del juego que se obtiene al transformar al menos 50 Aldeanos en Milicia flamenca investigando Revolución flamenca.",
+  "El atuendo de la Milicia flamenca parece basarse en el libro publicado por Osprey \"French Medieval Armies 1000–1300\".",
+  "Tanto la Milicia flamenca masculina como la femenina usan el mismo icono, que representa la versión masculina, a diferencia de los Aldeanos.",
+  "La milicia urbana flamenca estaba decentemente protegida para su época, y vestía gambesón hasta la rodilla y cota de malla hasta la rodilla, calzas de malla, cofia de malla y un cerveliere, lo que le daba casi el mismo nivel de protección que los caballeros de las órdenes militares.",
+  "La Milicia flamenca es una de las únicas cuatro unidades terrestres entrenables que tienen múltiples diseños; las otras son el Aldeano, el Monje y la Carreta de mercancías.",
+  "La Milicia flamenca femenina es una de las únicas cuatro unidades femeninas normales del juego; las otras son la Aldeana, la Guardiana gbeto y el Monje sudamericano. Sin embargo, la versión femenina no puede entrenarse, ya que solo procede de Revolución flamenca.",
+  "La Milicia flamenca fue una de las únicas unidades únicas que requerían una tecnología única para desbloquearse; la otra fue el Camello llameante con Tácticas de asedio timúridas.",
+  "Antes de la actualización 81058, la Milicia flamenca era la única unidad militar que podía entrenarse en el Centro urbano.",
+  "La Milicia flamenca es la única mejora de unidad a una unidad normal que recibe daño adicional de los Samurái.",
+  "Antes de la actualización 81058, la Milicia flamenca era la única unidad cuya velocidad de creación no podía mejorarse nunca.",
+  "Aunque hay Milicia femenina en el juego, no existe ninguna prueba ni evidencia histórica de que alguna mujer se uniera a la milicia.",
+  "Aunque la Milicia flamenca habla francés, sería más históricamente exacto que hablara flamenco.",
+  "Desde la actualización 107882, el código de trucos \"grab your pitchforks\" convierte todos los Aldeanos del jugador en Milicia flamenca.",
+  "El Serjeant, el Explorador a camello y la Milicia flamenca son las únicas unidades únicas que pueden entrenarse en la Edad Feudal."
+ ]
+}

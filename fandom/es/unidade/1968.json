@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "El Arquero de fuego es la primera unidad única de los Wu en Age of Empires II: Definitive Edition - The Three Kingdoms. Es una unidad de arquero a pie antiedificios y antibarcos que se puede entrenar en el Castillo una vez alcanzada la Edad de los Castillos. Al atacar barcos y edificios, tiene un alcance muy largo. Contra unidades, su alcance es menor, pero dispara varias flechas que además causan daño de área, aunque sin fuego amigo.",
+  "Los Arqueros de fuego se pueden mejorar a Carros de fuego de élite en la Edad Imperial.",
+  "Los Arqueros de fuego son la única unidad de la Edad de los Castillos capaz de superar en alcance incluso a Castillos y torres mejorados. Combinado con su bonus de ataque contra edificios y su tecnología única Tácticas de los Acantilados Rojos, esto da a los Wu la posibilidad única de asediar fortificaciones en la Edad de los Castillos desde una posición relativamente segura. Siguen pudiendo hacerlo en la Edad Imperial, pero por la presencia de Lanzapiedras y similares, esto suele tener menos impacto.",
+  "Para equilibrar esto, sufren una eficiencia reducida en el combate normal y rendirán sustancialmente peor que un número igual de Ballesteros o Arbalesteros en la mayoría de los enfrentamientos."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Los Arqueros de fuego (de élite) tienen 4 (5) de ataque de perforación.",
+    "Infligen +3 (+4) de daño contra Pesqueros."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123:",
+    "Los Arqueros de fuego (de élite) tienen 5 (6) de ataque de perforación.",
+    "Pierden el bonus de ataque contra Pesqueros."
+   ]
+  }
+ ],
+ "trivia": [
+  "Usa su ataque antiedificios contra todos los animales.",
+  "Aunque tanto los Arqueros de fuego como los Lou Chuan tienen varios tipos de ataque, los Arqueros de fuego usan su ataque antiedificios contra los barcos y su ataque antiunidades contra todas las unidades de asedio, mientras que los Lou Chuan usan su ataque antiunidades contra los barcos y su ataque antiedificios contra las armas de asedio mecánicas."
+ ]
+}

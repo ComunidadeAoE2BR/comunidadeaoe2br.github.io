@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Spearman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Spearman_(Age_of_Empires_II)",
+ "visao": [
+  "O Lanceiro é uma unidade de infantaria de Age of Empires II que pode ser treinada no Quartel (e também nos Donjons, para os Sicilianos) assim que a Idade Feudal é alcançada. É um bom contra-ataque inicial à cavalaria, mas é fraco contra praticamente todo o resto. Se não for melhorado, o Lanceiro é uma das apenas duas unidades militares (a outra é o Escaramuçador) que perdem de forma clara para um Aldeão com Tear. Como não exigem ouro para serem treinados, os Lanceiros são considerados unidades de refugo.",
+  "Os Lanceiros são muito baratos e fáceis de produzir em massa, o que lhes permite subjugar a cavalaria inimiga. São úteis para impedir as primeiras investidas de Batedores a Cavalo, mas têm dificuldade contra a cavalaria da Idade dos Castelos, como Cavaleiros ou Cameleiros. Os jogadores geralmente usam essa unidade para defender a base contra incursões de cavalaria. Como seus atributos são modestos e sofrem com a combinação infeliz de baixa velocidade de movimento e nenhum alcance, não devem ser usados para incursões."
+ ],
+ "historia": [
+  "A infantaria média dos exércitos medievais era, muitas vezes, composta de lanceiros com meia armadura, geralmente um elmo e proteção na parte superior do corpo. À medida que a Idade Média avançava, o papel do lanceiro se tornou mais importante. Os exércitos aprenderam a empregar grandes formações de lanceiros como contra-ataque a investidas da cavalaria pesada, pois os cavalos não avançavam contra um muro eriçado de pontas de lança. Os lanceiros eram mais eficazes ao imitar a antiga falange grega, uma caixa densa de homens que podia estender várias pontas de lança em uma direção escolhida. À medida que as cidades ganhavam importância no fim do período, passaram a mobilizar grandes contingentes de lanceiros treinados. Eram muito eficazes em batalha pelo custo de seu equipamento e treinamento. Os lanceiros eram originalmente empregados em postura defensiva, mas os melhores exércitos de lanceiros, como os suíços, escoceses e flamengos, aprenderam a manobrar e a tomar a ofensiva."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Lanceiros não causam dano bônus contra navios.",
+    "Os Lanceiros recebem o dano bônus anti-infantaria padrão.",
+    "A melhoria para Piqueiro leva 45 segundos e custa 215 de comida e 90 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Como as unidades de camelo foram movidas para a classe de armadura de navio (saindo da classe de armadura de cavalaria), os Lanceiros recebem +7 de bônus de ataque contra essa classe. Assim, o bônus de ataque contra camelos é reduzido de +15 para +7, e o bônus de ataque contra navios aumenta de 0 para +7.",
+    "Os Lanceiros recebem ataque anti-Lanceiros de estruturas defensivas e arqueiros.",
+    "Todos os arqueiros a pé causam +2 de bônus de ataque contra eles.",
+    "Os Arqueiros Montados (Pesados) e os Mangudai (de Elite) causam +1 de bônus de ataque contra eles.",
+    "Torres e Castelos (apenas as flechas principais) causam +2 de bônus de ataque contra eles.",
+    "Com o patch 1.0b, todas as unidades do Campo de Arqueiros causam +1 adicional de bônus de ataque contra eles.",
+    "Com o patch 1.0b, os Arqueiros Montados (Pesados) e os Mangudai (de Elite) com Táticas Partas causam +4 e +2 adicionais de bônus de ataque contra eles."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Lanceiros têm +9 de ataque contra camelos e navios."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Com o patch 5.7, os Lanceiros causam +12 de dano contra unidades de camelo.",
+    "Com o patch 5.8, a classe de armadura Navio de Pesca é separada da classe de armadura de navio. Os Lanceiros têm o mesmo bônus contra a nova classe de armadura que têm contra a classe de armadura de navio."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Lituanos: inicialmente, Escudos-Torre concedia +1 de armadura perfurante. Com a atualização 36906, concede +2 de armadura perfurante."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilianos: com a atualização 81058, os Donjons também podem treinar Lanceiros.",
+    "Com a atualização 81058, a melhoria para Piqueiro custa 160 de comida e 90 de ouro e leva 35 segundos para ser pesquisada."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilianos: com a atualização 153015, os Donjons podem melhorar Lanceiros para Piqueiros."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, a classe de armadura Navio de Pesca se tornou redundante e os Lanceiros não têm mais nenhum bônus contra ela."
+   ]
+  }
+ ],
+ "trivia": [
+  "As unidades da linha do Lanceiro são as segundas mais baratas de todas as unidades militares, empatadas com a linha do Escaramuçador, custando apenas 60 de recursos e nenhum ouro, atrás apenas do Guerreiro de Karambit (que custa 40 de recursos, mas não é uma unidade de refugo).",
+  "As unidades da linha do Lanceiro são as únicas unidades de refugo, e também as únicas unidades de infantaria comuns, que não têm nenhuma armadura perfurante base.",
+  "Os Lanceiros causam dano bônus contra a unidade de trapaça Sabotador (desde The Conquerors) porque ela está na mesma classe de armadura dos navios.",
+  "Os Lanceiros e os Piqueiros usam a mesma animação de ataque dos Hoplitas, Falangistas, Centuriões e dos Aldeões da Idade do Bronze em diante em Age of Empires.",
+  "Embora os Turcos não possam melhorar Lanceiros para Piqueiros, seus Lanceiros totalmente melhorados podem derrotar os Piqueiros malineses."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Shrivamsha Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Shrivamsha_Rider",
+ "visao": [
+  "El Jinete shrivamsha es una de las tres unidades únicas de los Gurjara en Age of Empires II: Definitive Edition - Dynasties of India. Se puede entrenar en el Establo una vez alcanzada la Edad de los Castillos. Es una unidad de caballería veloz capaz de «esquivar» proyectiles enemigos, lo cual se representa con una segunda barra de salud regenerable que debe agotarse por debajo de cierto nivel antes de que la propia unidad reciba daño. La segunda barra se regenera incluso en combate, pero solo protege de ataques con proyectiles; los ataques cuerpo a cuerpo la ignoran por completo. Es fuerte contra arqueros y débil contra Piqueros y Jinetes de camello.",
+  "Los Jinetes shrivamsha se pueden mejorar a Jinetes shrivamsha de élite en la Edad Imperial.",
+  "La mecánica de esquiva del Jinete shrivamsha es su principal atractivo. Cada proyectil que evita consume una parte de su indicador de escudo (20 % para el no élite, aprox. 14 % para el de élite); si el Jinete shrivamsha no tiene suficiente indicador de escudo y recibe un impacto a distancia, el ataque le hará daño. De lo contrario, por fuerte que sea el proyectil, el daño se anula por completo. Esto se aplica a los ataques con proyectiles que infligen daño perforante o cuerpo a cuerpo, pero no a los ataques a distancia sin proyectil, como los de los Kamayuk o los Lanceros esteparios. Frente a grandes cantidades de unidades a distancia, la esquiva del Jinete shrivamsha puede verse desbordada por el volumen de proyectiles, pero un grupo grande de jinetes seguirá rindiendo muy bien contra la mayoría de las unidades a distancia. Los Chu ko nu y los Kipchak, que disparan varios proyectiles, pueden agotar rápidamente la esquiva, sobre todo si se usan en masa. Los Genoveses ballesteros y los Arqueros de los bosques con Curare son extremadamente letales contra ellos una vez agotada la esquiva.",
+  "Sin embargo, si no puede aprovechar su esquiva, el Jinete shrivamsha resulta decepcionante por sus estadísticas mediocres para su coste. Los Jinetes de camello son sus peores enemigos y los Alabarderos son muy rentables contra ellos, por lo que el Jinete shrivamsha debe evitar combatir contra estas unidades siempre que sea posible. También cuentan como unidad única, así que los Samurai les infligen daño adicional. Además, pierden de forma rentable contra los Caballeros, aunque los camellos de los Gurjara pueden acabar con ellos fácilmente. En general, los Jinetes shrivamsha deben evitar las unidades cuerpo a cuerpo por sus estadísticas mediocres y su falta de armadura base contra ataques cuerpo a cuerpo. Por suerte, gracias a su gran velocidad pueden dejar atrás sin problema casi cualquier cosa con la que no quieran pelear.",
+  "Gracias a su mecánica de esquiva y a un daño aceptable (a pesar de carecer de Alto horno), los Jinetes shrivamsha dan a los Gurjara otra buena unidad de asalto. Los Jinetes shrivamsha no tendrán que preocuparse demasiado por las torres defensivas, aunque los Centros urbanos y los Castillos pueden desbordar su esquiva por la cantidad de proyectiles.",
+  "El Jinete shrivamsha es la segunda unidad terrestre más rápida (solo superada por la Caballería de exploración cumana de la Edad Imperial), lo que le da una enorme ventaja para huir de combates desfavorables, hacer incursiones, perseguir a Arqueros a caballo que huyen y, sobre todo, alcanzar Carretas de mercancías.",
+  "Frente a la carga y el ataque de ralentización de los Jinetes con boleadoras, el escudo del Jinete shrivamsha no solo anulará su ataque, sino también su efecto de ralentización y su ataque de carga."
+ ],
+ "historia": [
+  "La especial raza de caballos «shrivamsha» fue un regalo de un jefe gurjara al rey gurjara-pratihara Mihira Bhoja, y se la describía como capaz de cruzar con facilidad mares de arena."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Al lanzarse, los Jinetes shrivamsha (de élite) podían esquivar 5 (7) proyectiles en 15 segundos. Con la actualización 66692, pueden esquivar 5 (7) proyectiles en 20 segundos. Como corrección de un error, los Jinetes shrivamsha (de élite) ahora pueden esquivar el daño de explosión cercana de los proyectiles.",
+    "Al lanzarse, la mejora a Jinete shrivamsha de élite costaba 800 de comida y 600 de oro. Con la actualización 66692, cuesta 850 de comida y 500 de oro.",
+    "Con la actualización 73855, los Jinetes shrivamsha ya no pueden bloquear el daño de salpicadura de unidades cercanas.",
+    "Al lanzarse, los Jinetes shrivamsha (de élite) costaban 70 de comida y 20 de oro. Con la actualización 81058, cuestan 70 de comida y 30 de oro.",
+    "Al lanzarse, los Jinetes shrivamsha (de élite) tenían un tiempo de recarga de 1,75. Con la actualización 81058, tienen un tiempo de recarga de 2 (1,9)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Con una velocidad de 1,76 al investigar Ganadería, el Jinete shrivamsha es en la práctica la unidad terrestre más rápida (en teoría, la segunda más rápida) del juego.",
+  "La mecánica de «esquiva» del Jinete shrivamsha se parece mucho a la mecánica de «escudo» de las unidades protoss de Starcraft y de las unidades con escudo de Star Wars Galactic Battlegrounds, en las que la unidad absorbe el daño entrante con una barra de salud aparte antes de recibir daño real una vez agotada esa barra.",
+  "El arma del Jinete shrivamsha es un bhuj, o cuchillo-hacha indio.",
+  "El escudo del Jinete shrivamsha es un dhal indio (escudo), que puede verse en el icono de la civilización gurjara.",
+  "Originalmente, al combinar la bonificación de civilización de los Gurjara de 50/40 % de bonificación de ataque para unidades montadas con la bonificación de equipo hindustaní de +2 de ataque para la Caballería ligera y las unidades de camello, se aplicaba primero la bonificación de civilización, de modo que el cálculo era (0 ∗ 1,5) + 2 = 2 o (0 ∗ 1,4) + 2 = 2 [y no (0 + 2) ∗ 1,5 = 3 o (0 + 2) ∗ 1,4 = 3].",
+  "Ahora, como la bonificación se aplica de forma escalonada a partir de la Edad Feudal, primero se aplica la bonificación de equipo, pero como el aumento de ataque por edad es inferior a 0,5, el ataque nunca aumenta."
+ ]
+}

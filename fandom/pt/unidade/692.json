@@ -1,0 +1,72 @@
+{
+ "tipo": "unidade",
+ "titulo": "Berserk (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Berserk_(Age_of_Empires_II)",
+ "visao": [
+  "O Berserker é a unidade única do Castelo dos Vikings em Age of Empires II: The Age of Kings. É uma unidade de infantaria pesada com habilidade de regeneração.",
+  "Os Berserkers podem ser melhorados para Berserkers de Elite na Idade Imperial.",
+  "O Berserker é uma unidade de infantaria pesada armada com machado e escudo, e tem a habilidade de regenerar 40 pontos de vida por minuto. Isso permite que aguentem bem entre um combate e outro e os torna eficazes em batalhas campais. Como a maior parte da infantaria, os Berserkers têm um pequeno bônus de ataque contra edifícios comuns e contra infantaria de choque. O bônus de civilização dos Vikings lhes dá +20% de pontos de vida, então um Berserker terá 65 pontos de vida, 14 de ataque e 3/3 de armadura na Idade dos Castelos. Um Berserker de Elite terá 74 pontos de vida, 18 de ataque e 5/5 de armadura com todas as melhorias. Eles também têm boa velocidade para uma unidade de infantaria, o que os torna razoáveis para lutar contra pequenos grupos de arqueiros a pé.",
+  "Em mapas terrestres, o jogador Viking precisa escolher entre treinar Berserkers de Elite ou Campeões. Por causa dos custos de melhorar as duas unidades e do papel que cumprem, é impraticável treinar ambas. As vantagens do Berserker sobre a linha da Milícia estão na regeneração e na velocidade. Em compensação, ele tem menos pontos de vida, menos armadura de perfuração (por causa dos Perpontes), custa 15 de comida a mais (embora o custo em ouro seja o mesmo) e é mais difícil de produzir em massa nos Castelos do que nos Quartéis. A linha da Milícia dos Vikings tem mais pontos de vida do que os Berserkers, já que as duas unidades são afetadas igualmente pelo bônus de pontos de vida dos Vikings, mas os Berserkers ainda têm mais pontos de vida do que a linha da Milícia de outras civilizações, exceto os Armênios. As duas linhas de unidades, junto com a linha dos Lanceiros, são afetadas igualmente por Chefes de Tribo também.",
+  "Os Berserkers compartilham todas as fraquezas da maior parte da infantaria, mas em menor grau. Os Berserkers conseguem alcançar arqueiros a pé, mas ainda assim não devem ser usados contra eles, especialmente em batalhas em massa. Canhoneiros de Mão e Fundeiros devastam completamente os Berserkers. Escorpiões em massa também podem causar perdas enormes contra Berserkers. Samurais (ao contrário dos Campeões) e Guerreiros Jaguar são as unidades corpo a corpo que ameaçam os Berserkers. Catafractários também são um contra aos Berserkers. Como contra quase todas as unidades corpo a corpo, Cavaleiros Teutões e Boiardos também são eficazes contra Berserkers, embora a lentidão dos primeiros seja ainda mais evidente em comparação com a velocidade do Berserker. Os Berserkers devem evitar batalhas contra Leitis, pois o ataque deles ignora a armadura corpo a corpo, mas a regeneração pode lhes dar uma leve vantagem. No entanto, o ataque dos Leitis pode ser devastador com as 4 Relíquias coletadas, causando 22 de dano por golpe. Apesar de a regeneração dar vantagem, um combate prolongado contra Obuchs pode deixar os Berserkers expostos aos ataques de outras unidades, especialmente de arqueiros, porque os ataques dos Obuchs removem armadura. Além disso, os Berserkers ficam quase empatados com os Obuchs em números iguais, enquanto estes são mais baratos. Monaspas podem dominar rapidamente os Berserkers por causa do alto ataque quando em massa, e a própria regeneração deles os ajuda a durar mais. A regeneração não basta para superar o dano de sangramento dos Liao Dao. Por isso, os Liao Dao são extremamente eficazes contra Berserkers."
+ ],
+ "historia": [
+  "No fim do século VIII, saqueadores marítimos vikings da Escandinávia apareceram de repente no norte da Europa. Durante os 150 anos seguintes, eles atacaram e pilharam comunidades costeiras. A maior parte do progresso de Carlos Magno na unificação do norte da Europa e no início de um renascimento da civilização foi apagada pela turbulência que causaram. Os vikings eram conhecidos por sua grande habilidade marítima e por sua ferocidade em combate. Testemunhas afirmavam que os guerreiros vikings às vezes entravam em \"berserk\" e atacavam com um fervor quase inumano, alheios a qualquer perigo. Esse comportamento era aterrorizante de ver e muito difícil de resistir. A capacidade de enlouquecer de sede de combate era um atributo poderoso em uma época de superstição generalizada."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Berserkers têm 48 PV (60 para o de Elite) e regeneram 20 PV por minuto.",
+    "Os Berserkers (de Elite) são treinados em 16 segundos.",
+    "Os Berserkers (de Elite) se movem a uma velocidade de 0,9.",
+    "Os Berserkers têm 0/0 de armadura.",
+    "Os Berserkers têm 9 de ataque.",
+    "Os Berserkers custam 65 de comida e 25 de ouro.",
+    "A melhoria para Berserker de Elite custa 1.300 de comida e 550 de ouro.",
+    "O bônus de civilização dos Vikings dá aos Berserkers (de Elite) +15%/+20% de PV na Idade dos Castelos/Idade Imperial."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Berserkers têm 1 de armadura de perfuração.",
+    "Berserkergang é introduzida.",
+    "Com o patch 1.0b, os Berserkers se movem a uma velocidade de 1,05."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Berserkers têm 54 PV (62 para o de Elite).",
+    "Os Berserkers (de Elite) são treinados em 14 segundos.",
+    "Chefes de Tribo é introduzida."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 56005, os Berserkers têm 12 de ataque e 1 de armadura corpo a corpo, os Berserkers de Elite são treinados em 12 segundos, e a melhoria para Berserker de Elite custa 1.075 de comida e 475 de ouro.",
+    "O bônus de civilização dos Vikings dá aos Berserkers +20% de pontos de vida. Como efeito colateral, os pontos de vida da versão de Elite foram reduzidos de 75 para 74."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, Berserkergang foi removida e a taxa de regeneração do Berserker (de Elite) foi aumentada para 40 PV/minuto. Em outras palavras, Berserkergang passou a ser gratuita desde o início do jogo."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, os Berserkers custam 65 de comida e 20 de ouro."
+   ]
+  }
+ ],
+ "trivia": [
+  "Apesar de os guerreiros vikings nunca terem usado elmos com chifres, os Berserkers são representados com elmos com chifres, muito provavelmente porque assim seriam mais reconhecíveis. Os elmos com chifres só eram usados pelos vikings em certos rituais religiosos.",
+  "Segundo as lendas, os berserkers vikings usavam pouca ou nenhuma armadura ou roupa, indo para a batalha vestidos apenas com peles de urso ou de lobo.",
+  "Os Berserkers foram as primeiras unidades a receber uma habilidade de regeneração (em The Age of Kings). Mais tarde, outras unidades se juntaram a eles, como os heróis (desde The Conquerors), as unidades de camelo berberes com Camelos do Magrebe pesquisada, os Aldeões poloneses, os navios bengaleses, as unidades de elefante dravidianas com Corpo Médico pesquisada, a cavalaria georgiana e a infantaria Wu. As estruturas defensivas jurchens também regeneram com Bastiões Fortificados pesquisada.",
+  "O cálculo original do bônus de pontos de vida da infantaria viking era escalonado por Idade, começando na Idade Feudal. Os Berserkers tinham 75 pontos de vida antes da atualização 56005, devido ao arredondamento após cada Idade. Desde a atualização 56005, os Berserkers têm 62 × 1,2 = 74,4 (arredondado para baixo, 74) pontos de vida, resultando em 1 ponto de vida a menos.",
+  "O Berserker em The Forgotten era único por ter as duas tecnologias únicas afetando-o exclusivamente. Em The African Kingdoms, Chefes de Tribo foi modificada para afetar toda a infantaria."
+ ]
+}

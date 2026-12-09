@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Imperial Skirmisher",
+ "url": "https://ageofempires.fandom.com/wiki/Imperial_Skirmisher",
+ "visao": [
+  "Der Imperiale Plänkler ist eine Bogenschützeneinheit zu Fuß gegen Bogenschützen in Age of Empires II HD: Rise of the Rajas. Er kann von den Vietnamesen und ihren Verbündeten als Besonderheit vom Elite-Plänkler am Schießstand aufgewertet werden, sobald die Imperialzeit erreicht ist.",
+  "Der Imperiale Plänkler ist eine geteilte Eliteeinheit, das heißt, er steht jedem Spieler zur Verfügung, der mit den Vietnamesen verbündet ist (außer den Türken, die keine Elite-Plänkler ausbilden können), als deren Teambonus.",
+  "Plänkler sind sehr schwach gegen alles außer Bogenschützen, einige Schießpulvereinheiten wie Handkanoniere und Konquistadoren sowie (in gewissem Maß) Pikeniere. Mit ihrem schwachen und langsamen Angriff sowie einer Mindestreichweite richten sie gegen Infanterie und Kavallerie fast keinen Schaden an. Dennoch kann ihr Angriffsbonus gegen Bogenschützen sie gegen jeden Gegner, der Bogenschützen einsetzt, wertvoll machen, besonders wenn die Zivilisationsboni des Spielers den Plänklern zugutekommen.",
+  "Im Vergleich zu seinem Vorgänger haben Imperiale Plänkler +1 Angriff, +1 Durchschlagsrüstung, +1 Bonusschaden gegen Bogenschützen und +1 Bonusschaden gegen Berittene Bogenschützen. Das ist eine bemerkenswerte Steigerung gegenüber Arbalestenschützen, bei denen sie nur halb so viel Schaden erleiden und etwa 28,5 % mehr Schaden austeilen. Da Imperiale Plänkler kein Gold kosten, sind sie Trash-Einheiten und werden daher im späten Spiel besonders wichtig, wenn Gold knapp wird. Der Imperiale Plänkler hat außerdem einen Angriffsbonus von +4 gegen Pikeniere, sodass Gruppen von ihnen anrückende Pikeniere rasch ausschalten können, doch ihre Mindestreichweite und ihre geringe Nahkampfrüstung machen sie etwas verwundbar.",
+  "Als Teambonus der Vietnamesen können Imperiale Plänkler nur ausgebildet werden, wenn der Spieler einen vietnamesischen Verbündeten hat (so wie Condottiere und Ginete mit Verbündeten geteilt werden) oder als Vietnamesen spielt. Anders als die anderen geteilten Einheiten muss er jedoch für jeden verbündeten Spieler am Schießstand erforscht werden. Er ist außerdem eine Trash-Einheit, was ihn in Teampartien weniger nützlich macht als in 1-gegen-1-Partien. Da der Imperiale Plänkler als allgemeine Einheit zählt, wird er vom Angriffsbonus der Samurai nicht beeinflusst.",
+  "Leider können die Türken den Imperialen Plänkler nicht nutzen, da er eine Aufwertung des Elite-Plänklers ist, zu dem die Türken keinen Zugang haben. Andere Zivilisationen können diese Einheiten dagegen hervorragend einsetzen, besonders die Azteken, Briten, Byzantiner, Draviden, Inka, Koreaner, Litauer und Maya; vor allem die Azteken, deren Arbalestenschützen etwas schwach sind, während Imperiale Plänkler mit Atlatl in den meisten Bereichen überlegen sind, darunter Kosteneffizienz, Ausbildungszeit und Boni."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "In Partien, in denen die Post-Imperialzeit als Startzeitalter festgelegt ist, wird der Imperiale Plänkler für die Türken erforscht, da die Bedingung für die Erforschung des Elite-Plänklers übersprungen wird.",
+    "Imperiale Plänkler haben keinen besonderen Angriffsbonus gegen Speerkämpfer und Mamelucken."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Türken: Der Imperiale Plänkler ist im Technologiebaum deaktiviert, sodass er überhaupt nicht erforscht werden kann.",
+    "Litauer: Mit Update 36906 gewährt Turmschilde +2 Durchschlagsrüstung statt +1."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: Mit Update 44725 wird Hul’che-Speerschleuderer eingeführt, um Obsidianpfeile zu ersetzen; Hul’che-Speerschleuderer verbessert Imperiale Plänkler, indem sie ein zweites Geschoss werfen."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Inka:",
+    "Mit Update 61321 gibt der neue Teambonus Imperialen Plänklern +2 Sichtweite.",
+    "Mit Update 81058 wird der Teambonus ersetzt.",
+    "Mit Update 81058 erhalten Imperiale Plänkler eine neue Rüstungsklasse Plänkler."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 95810 wurde der Bonusangriff des Imperialen Plänklers gegen Speerkämpfer von 3 auf 4 erhöht."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 wurde der Bonusschaden des Imperialen Plänklers gegen die Rüstungsklasse Mamelucken von 0 auf +3 erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der litauische Imperiale Plänkler hat mit insgesamt 11 die höchste Durchschlagsrüstung aller Einheiten im Spiel, die keine Belagerungseinheiten sind.",
+  "Plänkler sind die drittbilligste aller Militäreinheiten, gleichauf mit der Speerkämpfer-Linie, und kosten nur 60 Ressourcen und kein Gold; nur der Flämische Milizsoldat und der Karambitkämpfer (die 55 beziehungsweise 40 Ressourcen kosten, aber keine Trash-Einheiten sind) sind billiger.",
+  "Mit Update 44725 haben alle indianischen Zivilisationen eine Eliteeinheit-Technologie der Ritterzeit, die die Kampfstärke der Plänkler verbessert."
+ ]
+}

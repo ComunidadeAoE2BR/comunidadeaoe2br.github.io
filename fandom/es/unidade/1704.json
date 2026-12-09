@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hussite Wagon",
+ "url": "https://ageofempires.fandom.com/wiki/Hussite_Wagon",
+ "visao": [
+  "El Carro de guerra husita es la primera unidad única de los Bohemios en Age of Empires II: Definitive Edition - Dawn of the Dukes. Es un arma de asedio de pólvora con muchos puntos de vida y mucha armadura contra proyectiles, y con la capacidad de proteger a las unidades que están detrás de ella reduciendo a la mitad el daño infligido por los proyectiles enemigos que atraviesan el Carro de guerra husita.",
+  "Los Carros de guerra husitas pueden mejorarse a Carros de guerra husitas de élite en la Edad Imperial.",
+  "El Carro de guerra husita puede verse como una 'torre móvil', con su alta armadura contra proyectiles y su capacidad de proteger a las unidades del daño. Para facilitarlo, al seleccionar un grupo mixto de unidades que los incluya y colocarlos en formación, los Carros de guerra husitas se colocarán siempre delante de otras unidades a distancia, pero detrás de las unidades cuerpo a cuerpo. Solo por esta habilidad, esta unidad está diseñada para ser una pareja eficaz de las unidades a distancia bohemias, ya que sirve de protección contra ataques a distancia. La formación de unidades \"Caja\" resulta útil para resguardar unidades detrás de los Carros de guerra husitas (uno de los pocos casos legítimamente útiles, si no el único, de la formación menos usada).",
+  "Aunque tienen un nombre de sonido parecido al de la Carreta de guerra coreana, no se clasifican como Arqueros ni Caballería. Por lo tanto, no reciben daño adicional de los Alabarderos, los Jinetes de camello pesados ni los Hostigadores de élite.",
+  "Especialmente para los jugadores más experimentados, la habilidad del Carro de guerra husita puede ser difícil de aprovechar en una partida real por la falta intencionada de microgestión que requiere, así como por su carácter sacrificable, dado su coste relativamente alto. Además, el Carro de guerra husita normalmente atraerá el fuego de las unidades enemigas por su posición, por lo que su habilidad puede resultar innecesaria. En la práctica, sirve de análogo de un Hostigador o de un ariete, absorbiendo el fuego enemigo, más que como un causante de daño dedicado por derecho propio. En general, aunque puede ser útil contra unidades a distancia, el Carro de guerra husita no es en absoluto una parte necesaria del ejército bohemio de la fase final.",
+  "El Carro de guerra husita puede enviarse a la base de un enemigo para hostigar su economía. Con su gran resistencia, requiere una inversión por parte del enemigo para ocuparse de él, y los problemas de ataque de la unidad son menos notables contra los Aldeanos. Varios carros pueden paralizar por completo la economía de un enemigo durante un breve periodo. Sin embargo, en el parche de The Mountain Royals se otorgó a los Aldeanos una bonificación de +6 contra los Carros de guerra husitas, haciendo que pasaran de 2 a 8 de daño por ataque contra ellos. Con el debilitamiento combinado de los puntos de vida y los valores de ataque del Carro de guerra husita, es aconsejable no enfrentarse a un ataque defensivo masivo de Aldeanos. La perturbación económica podría valer la pena si consigue prolongarse durante algún tiempo, pero para un oponente que produce Aldeanos desde más de 4 Centros urbanos, el daño podría mitigarse rápidamente, lo que significa que probablemente suponga una pérdida neta por el alto coste tanto de mejorar como de desplegar los Carros de guerra husitas. Hay que prestar atención a los carros para sacarles el máximo partido."
+ ],
+ "historia": [
+  "Un carro de guerra europeo medieval se desarrolló en las guerras husitas hacia 1420 por las fuerzas husitas que se rebelaron en Bohemia. Era un carro pesado al que se dotó de laterales protectores con troneras y de una gran potencia de fuego, ya fuera de un cañón o de una fuerza de arcabuceros, arqueros y ballesteros, apoyados por infantería que usaba lanzas, picas y mayales. Grupos de ellos podían formar obras defensivas, pero también se usaban como puntos fuertes de las formaciones o como potencia de fuego en maniobras de pinza. Este uso temprano de la pólvora y las tácticas innovadoras ayudaron a una infantería compuesta en gran parte por campesinos a rechazar los ataques de las fuerzas más numerosas de caballeros montados del Sacro Imperio Romano Germánico.",
+  "Tras las guerras husitas, siguieron en uso como el arma táctica especial de los mercenarios bohemios, que se imponía a los caballeros o a los soldados de a pie."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005:",
+    "Los Carros de guerra husitas reducen correctamente el daño de los ataques de área (daño de explosión) y de los ataques de Escorpión.",
+    "Se reduce la velocidad de movimiento (0.85 → 0.8).",
+    "La bonificación de ataque del Cañón de asedio borgoñés aumenta correctamente el daño infligido a los Carros de guerra husitas.",
+    "Los Carros de guerra husitas tienen un nuevo gráfico de proyectil para diferenciarlos mejor de los proyectiles de Mangana."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 61321, los Carros de guerra husitas ahora son resistentes a los ataques que ignoran la armadura, de forma similar a los edificios."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Con la actualización 87863, el retraso de fotogramas del Carro de guerra husita disminuye de 30 a 20.",
+    "Con la actualización 93001, Carro de guerra husita (de élite):",
+    "Los puntos de vida se reducen de 200 (250) a 180 (230).",
+    "El ataque se reduce de 17 (20) a 11 (13).",
+    "El número de proyectiles secundarios aumenta de 3 a 5.",
+    "El ataque de los proyectiles secundarios aumenta de 2 siempre (que ignora la armadura) a 4 (6) perforante (afectado por la armadura), con una bonificación de +3 contra Todos los edificios y +3 contra Arietes.",
+    "Todos los proyectiles se disparan al mismo tiempo."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 99311, los puntos de vida del Carro de guerra husita se reducen de 180 a 160, el ataque se reduce de 11 a 10, y el tiempo de entrenamiento aumenta de 21 segundos a 26 segundos."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 125283, el tiempo de entrenamiento del Carro de guerra husita aumenta de 26 segundos a 30 segundos."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015, el daño de los proyectiles secundarios del Carro de guerra husita (de élite) se reduce de 4 (6) a 3 (5)."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, el coste del Carro de guerra husita (de élite) aumenta de 110 de madera y 70 de oro a 110 de madera y 80 de oro."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Carro de guerra husita no tiene ningún animal de tiro que lo arrastre.",
+  "En Age of Empires III, aparecen como la Carreta de guerra alemana, así como la unidad mercenaria Carro fortificado.",
+  "Junto con el Elefante con balista, el Carro de guerra husita es la única unidad de asedio a distancia que no tiene alcance mínimo.",
+  "Junto con el Cañón de salvas, el Carro de guerra husita es la única unidad única de Castillo que no puede ser curada por un Monje.",
+  "El Carro de guerra husita es una de las dos únicas unidades a distancia cuyos proyectiles tienen tamaños distintos (la otra es el Lou Chuan de los Wu con Tigre sentado). Su proyectil principal es aproximadamente tan grande como un proyectil individual de Onagro, mientras que sus proyectiles adicionales son aproximadamente tan grandes como los de un Artillero manual.",
+  "A diferencia de la línea de la Mangana o de los Cañones de salvas, que tienen la clase de unidad \"Asedio\", el Carro de guerra husita tiene la clase de unidad \"Balista\" (similar a la línea del Escorpión). Las unidades de la IA están programadas para esquivar los proyectiles de las unidades de \"Asedio\" como las Manganas y los Cañones de asedio, pero no esquivarán los ataques de las unidades de \"Balista\" como los Escorpiones y los Carros de guerra husitas.",
+  "Aunque superficialmente similar, la Carreta de guerra coreana es un arquero montado, y no una unidad de asedio.",
+  "Vehículos similares usados como fortificaciones defensivas móviles aparecieron en Rusia, China y el Imperio otomano entre los siglos XV y XVII."
+ ]
+}

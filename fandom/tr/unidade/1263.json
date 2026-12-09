@@ -1,0 +1,53 @@
+{
+ "tipo": "unidade",
+ "titulo": "Flaming Camel",
+ "url": "https://ageofempires.fandom.com/wiki/Flaming_Camel",
+ "visao": [
+  "Yanan Deve, Age of Empires II: Definitive Edition'da Tatarların ikinci özel birimidir ve 36202 güncellemesiyle eklenmiştir. İmparatorluk Çağı'nda Kuşatma Atölyesi'nde eğitilebilen, binek üzerindeki bir Patlatıcı'dır.",
+  "Yanan Deve, hareket ettiği sürece alev alan saman yığınları taşıyan bir Baktriya devesi görünümündedir. Düşmana saldırdığında ya da öldürüldüğünde Yanan Deve bir patlamayla yok olur ve yakındaki tüm düşmanlara yakın dövüş hasarı verir.",
+  "Çoğu özel birimin aksine Elit yükseltmesi yoktur.",
+  "Yanan Develer süvari birimi olarak değil, yalnızca binekli birim olarak sınıflandırılır. Bu yüzden ne Demir Dövme'den ne de Pullu Donatmalı Zırh'tan yararlanırlar. İpek Zırh da onları etkilemez. Zırhlarını artırmanın hiçbir yolu yoktur.",
+  "Patlayarak yok olmalarına rağmen Yanan Develeri kalabalık binekli birim gruplarına karşı kullanmak akıllıca olur. Bonus hasarları, çoğu binekli birimi iki ya da üç vuruşta öldürmelerini sağlar ve aynı anda yakındaki tüm düşman birimlerine alan hasarı verir.",
+  "Yanan Develer, sıkışık Savaş Fili, Harp Fili, Balistalı Fil, Filli Okçu ve Kuşatma Fili gruplarına karşı en iyi karşı birimlerden biridir; her vuruş bu birimlere karşı toplamda en az 200 saldırı verir (ancak zırh ve patlama mesafesi verilen hasarı azaltabilir). Bu yüzden bir Tatar oyuncusunun, fil birimine erişimi olan medeniyetlere karşı Yanan Deve kullanması çok uygundur. Binekli birimlere karşı kullanılırken, patlamadan sağ kalan birimleri temizlemeleri için yanlarına Ağır Deve Binicisi desteği vermek akıllıca olur.",
+  "Patlatıcılar gibi Yanan Develer de tek kullanımlık birimlerdir. Yine de bina yıkma görevinde onlardan daha zayıftırlar. Ayrıca altına mal olurlar ve yalnızca bir kez kullanılabilirler: nasıl kullanılacakları iyi seçilmeli ve/veya diğer birimlerle yeterince desteklenmelidir. Beklenebileceği gibi Mızraklı Askerler ve Elit Akıncılar onlara karşı maliyet açısından verimli olabilir.",
+  "Yanan Develerin delici zırhı yoktur ve zırh teknolojilerinden yararlanmazlar; bu yüzden menzilli birimler tarafından hızla yok edilirler. Hayvancılık'ı araştırmak bunu büyük ölçüde telafi edebilir ve rakip dikkat etmezse büyük Okçu Süvari gruplarına karşı ciddi bir tehdit oluşturur. Onlara Patlatıcılara göre birim öldürücü olarak üstünlük sağlayan da budur (Ağır İmha Gemisi gibi, ama karada). Benzer şekilde, Yanan Develerin hızından yararlanmak binalara karşı göreceli etkisizliklerini gölgede bırakır; Kale gibi savunma yapılarından yedikleri ok ateşini en aza indirir ve böylece boşa ölümlerin önüne geçilir.",
+  "Yanan Develer, Tüm Binalar zırh sınıfına karşı +200 bonus hasar verdikleri için binalara karşı orta düzeyde iyi performans gösterir. Bir kuşatma birimi olarak, rakibin yerleşimini zayıflatmak ya da bitirmek için destek birimi olarak kullanılmalıdırlar, ancak pek etkili değillerdir. Patlatıcıyla karşılaştırıldığında Yanan Deve binalara yalnızca %40 hasar verir. Başka bir deyişle Patlatıcı, binalara Yanan Deveye göre %250 hasar verir. İkincisinin %23,5 daha fazla kaynağa (%50 daha fazla altına) mal olduğu düşünülürse, binalara karşı maliyet açısından verimli bile değildir. Örnek olarak bir İç Kale 4 Patlatıcıyla ya da 10 Yanan Deveyle yıkılabilir. Surlara ve Kapılara karşı durum daha da kötüdür, çünkü Patlatıcının bunlara karşı fazladan 900 saldırısı vardır."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Başlangıçta Yanan Develer hiçbir medeniyet için mevcut değildi; yalnızca kampanyalarda ve Senaryo Düzenleyici'de bulunan bir birimdi. 36202 güncellemesiyle, ön koşul olarak istatistiklerinin büyük bölümü elden geçirilerek Tatarlar için Timur Kuşatma İşçiliği araştırıldıktan sonra kullanılabilir hale geldiler.",
+    "36906 güncellemesiyle Hint takım bonusu Yanan Develere de etki eder. Yanan Deve düğmesi artık Kale'deki \"İşe geri dön\" düğmesiyle çakışmaz.",
+    "Başlangıçta Yanan Develerin fillere karşı +80 saldırı bonusu ve 1,5 patlama yarıçapı vardı. 39284 güncellemesiyle saldırı bonusu +130'a, patlama yarıçapı 2'ye çıkarıldı.",
+    "Yanan Develer binalara karşı 100 bonus saldırı verir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Yanan Develer kuşatma birimlerine karşı 25, binalara karşı 200 bonus saldırı verir. Ancak Kuşatma Mühendisleri'nin sağladığı saldırı bonusu artışı değiştirilmedi, bu yüzden yüzde artışı %20'ye düştü. 73855 güncellemesiyle bu %40 olarak düzeltildi."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "107882 güncellemesiyle Yanan Deve artık Kalelerde eğitilmek için Timur Kuşatma İşçiliği'ni gerektirmez; bunun yerine İmparatorluk Çağı'na ulaşıldığında Kuşatma Atölyesi'nde anında kullanılabilir hale gelir. Yanan Deve'nin eğitim süresi 20 saniyeden 30 saniyeye çıkarıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Yanan Develer, normal birim haline gelen üçüncü Senaryo Düzenleyici birimidir. Onlardan önce Genitourlar ve Kuşatma Kuleleri, sonra Lejyonerler ve Dragon gemileri geldi.",
+  "107882 güncellemesinden önce Yanan Develer Kale'de eğitildiği için Tatarlar, Kale'de doğal olarak iki farklı özel birim eğitebilen tek medeniyetti.",
+  "Yanan Deve, açılması için bir teknoloji gerektiren ilk özel birimdi (Timur Kuşatma İşçiliği). Ardından Flaman Milis geldi (Flaman Devrimi). Victors and Vanquished ile bu özelliklerini kaybettiler.",
+  "Yanan Deve, olası en az teknolojiden etkilenen birimlerden biridir; yalnızca Nesil, Dindarlık, Hayvancılık ve Kuşatma Mühendisleri'nden etkilenir.",
+  "36202 güncellemesinde, Kale'nin içinde Köylüler barındırılıyorsa \"Yanan Deve oluştur\" düğmesi arayüzde \"Garnizon\" düğmesiyle aynı yuvayı kaplıyordu. Bu, birimin varsayılan kısayol tuşu yeniden atanmış olsa bile Yanan Deve üretme olanağını engelliyordu. Bu hata 36906 güncellemesiyle düzeltildi.",
+  "Sicilyalıların Yanan Develeri, bonus Patlatıcıları etkilediği için gizli hasar direnci bonusundan etkilenir. Dolayısıyla bonusun açıklamasının aksine, standart olmayan oyunlarda bir kuşatma birimini etkiler.",
+  "Dynasties of India'nın çıkışıyla Yanan Develer, başlangıçta hiç zırhları olmamasına rağmen zırh yok sayan saldırılara karşı bağışık hale getirildi.",
+  "Yanan Deve, oluşturulduğunda alışılmış askeri sesi çıkarmayan üç askeri kara biriminden biridir; diğerleri Deve Binicisi hattı ve Katapulttur.",
+  "Bir Yanan Deve bir yapıyı ya da birimi havaya uçurmak için kullanıldığında, oyuncu istatistiklerinde kayıp birim olarak sayılmaz.",
+  "107882 güncellemesinden beri \"cameleon\" hile kodu oyuncunun tüm deve birimlerini Yanan Deveye dönüştürür.",
+  "Birçok değişiklikten sonra bile Yanan Develer en az kullanılan özel birimlerden biridir; çünkü asıl görevleri süvari ve fil birimlerine karşı koymaktır ve bunu Teberli Piyadeler daha rahat yapabilir. Ayrıca intihar birimi olmaları onları genel kullanım için fazla pahalı ve kırılgan yapar."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jian Swordsman",
+ "url": "https://ageofempires.fandom.com/wiki/Jian_Swordsman",
+ "visao": [
+  "El Espadachín de Jian es la segunda unidad única de los Wu en Age of Empires II: Definitive Edition - The Three Kingdoms. Es una unidad de infantería de choque que se puede entrenar en los Cuarteles una vez alcanzada la Edad de los Castillos. No tiene mejora de élite.",
+  "Por su alta armadura de perforación y su armadura adicional contra arqueros, los Espadachines de Jian pueden verse como Guerreros águila mejorados, que rivalizan con los Huscarles como opciones antiarqueros para los Wu, y se puede argumentar que superan a los Huscarles gracias a su regeneración.",
+  "Sin embargo, a diferencia de los Huscarles, tienen la clase de armadura de infantería de choque, lo que los hace extremadamente débiles contra los Soldados con espada larga y los Campeones, así como contra muchas unidades únicas de infantería. Los Samurai y los Guerreros jaguar, en particular, son los peores enfrentamientos para los Espadachines de Jian, ya que ambos infligen daño adicional a la infantería de choque, y los primeros también infligen daño adicional a las unidades únicas, mientras que los segundos además infligen daño adicional a la infantería en general.",
+  "La misma lógica se aplica a la infantería a distancia, ya que puede lograr el primer ataque contra ellos, y todas tienen un bonus de ataque contra la infantería de choque con velocidad relativamente alta y pueden hostigarlos. Además, pese a su alta armadura de perforación, los Espadachines de Jian son malos contra los Artilleros manuales, que superan su armadura y pueden matarlos en cuatro disparos, mientras que los Honderos y los Granaderos son extremadamente eficaces para contrarrestarlos por las mismas razones.",
+  "No obstante, su armadura de perforación base, la segunda más alta entre las unidades de infantería (detrás del Ghulam y el Huscarle), solo necesita Armadura de láminas para llegar a 6 de armadura de perforación, lo que significa que los Ballesteros solo harán 1 de daño por disparo, y con Cota de malla ocurre lo mismo con los Arqueros a caballo. Esto hace que un asalto temprano en la Edad de los Castillos con Espadachines de Jian a las ciudades enemigas sea devastador, aunque su largo tiempo de entrenamiento dificulta producirlos en masa rápidamente en esta etapa. Sin embargo, una armadura de perforación tan alta es inútil contra los Arqueros arco compuesto (que ignoran la armadura de perforación) y tiene menos impacto contra los arqueros a pie tupí con Curare (que infligen daño persistente).",
+  "Los Espadachines de Jian no son particularmente eficaces contra la caballería cuerpo a cuerpo y tienden a perder combates con recursos iguales. Por suerte, los Wu pueden combinarlos con sus propios Piqueros (que también se regeneran) para formar un ejército difícil de detener y a la vez fácil de conseguir.[What?] Si Sun Jian está cerca, su velocidad aumenta un 15%, lo que mejora aún más su ya potente rendimiento contra los arqueros."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originalmente, el Espadachín de Jian no tenía la clase de armadura de unidades únicas. Con la actualización 144358, se corrigió.",
+    "Los Espadachines de Jian se entrenan en 27 segundos.",
+    "Con la actualización 153015:",
+    "La armadura cuerpo a cuerpo (con escudo) se redujo de 3 → 2.",
+    "La armadura de infantería de choque se redujo de 1 → 0."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, los Espadachines de Jian se entrenan en 35 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, la armadura cuerpo a cuerpo del Espadachín de Jian (con escudo) se redujo de 2 a 0."
+   ]
+  }
+ ],
+ "trivia": [
+  "Las dos formas de la unidad se llaman «con escudo» y «sin escudo» en los archivos gráficos. Estos términos no se ven en el juego.",
+  "Aunque no existe una mejora de élite formal para la unidad, gana +2 de ataque y +15 PV/min de regeneración al alcanzar la Edad Imperial, ambos debidos a los bonus de su civilización.",
+  "El archivo «key-value-strings-utf8» indica que se planeó que el Espadachín de Jian fuera una mejora única de los Wu a partir del Soldado de armas."
+ ]
+}
