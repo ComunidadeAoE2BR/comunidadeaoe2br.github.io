@@ -662,5 +662,6 @@ window.I18N = {
 "O que o simulador não mostra": "Simülatörün göstermedikleri",
 "Os dois exércitos andam um contra o outro em campo plano, sem micro, a 10 tiles de distância. Cada luta acaba em 3 minutos. São 10 lutas com começos um pouco diferentes; a típica é a do meio.": "İki ordu düz zeminde, mikro olmadan, 10 kare uzaktan birbirine yürür. Her savaş 3 dakikada biter. Başlangıçları biraz farklı 10 savaş var; tipik olan ortadakidir.",
 "Entram: stats do jogo, melhorias, bônus de combate das civs e descontos de custo. Não entram: atropelamento (trample), dano em área, carga, elevação, Shield Wall, conversão de monge e tecnologias únicas. Flechas que erram não acertam outra unidade.": "Dahil: oyun değerleri, geliştirmeler, civ savaş bonusları ve maliyet indirimleri. Dahil değil: trample, alan hasarı, charge, yükseklik, Shield Wall, keşiş dönüştürmesi ve unique tech'ler. Iskalayan oklar başka birime çarpmaz.",
-"Motor próprio do site.": "Motor sitenin kendisine ait."
+"Motor próprio do site.": "Motor sitenin kendisine ait.",
+"As melhorias das eras anteriores já entram.": "Önceki çağların geliştirmeleri zaten dahil."
 };

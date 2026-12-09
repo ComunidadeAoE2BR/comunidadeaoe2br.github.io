@@ -214,6 +214,29 @@ for civ, m in C["mods"].items():
         r = {x: v[x] for x in ("f", "w", "g", "s") if x in v}
         if r and int(uid) in unidades: custo.setdefault(civ, {})[uid] = r
 
+# nome oficial de cada melhoria nos idiomas do site (strings do jogo, mesma fonte: aoe2techtree/data/locales).
+# A chave do nome é LanguageNameId + 10000. Baixa uma vez pra batalha/_cache/ (fora do git).
+import urllib.request
+LOC = {"pt": "br", "en": "en", "es": "es", "de": "de", "fr": "fr", "tr": "tr", "zh": "zh", "zh-tw": "tw"}
+os.makedirs(os.path.join(R, "_cache"), exist_ok=True)
+TECH = d.load_data_json()["data"]["Tech"]
+for lang, cod in LOC.items():
+    arq = os.path.join(R, "_cache", cod + ".json")
+    if not os.path.exists(arq):
+        urllib.request.urlretrieve(f"https://raw.githubusercontent.com/SiegeEngineers/aoe2techtree/master/data/locales/{cod}/strings.json", arq)
+    st = json.load(io.open(arq, encoding="utf-8"))
+    for tid, m in MELH.items():
+        nome = st.get(str(TECH[str(tid)]["LanguageNameId"] + 10000))
+        if nome:
+            nome = re.sub(r"-\s*<br>\s*(?=[a-zà-ÿ])", "", nome)            # "Daumen-<br>ring" = "Daumenring"
+            nome = re.sub(r"-\s*<br>\s*", "-", nome)                      # "Alto-<br>Forno" = "Alto-Forno"
+            if lang == "de":
+                nome = re.sub(r"\s*<br>\s*(?=[a-zäöüß])(?!für\b|f\.)", "", nome)       # "Schmelz<br>ofen" = "Schmelzofen"
+            nome = re.sub(r"\s*<br>\s*", "" if lang.startswith("zh") else " ", nome)
+            m.setdefault("nl", {})[lang] = re.sub(r"\s+", "" if lang.startswith("zh") else " ", nome).strip()
+for tid, m in MELH.items():
+    assert m.get("nl", {}).get("en"), ("sem nome em inglês", tid)
+
 saida = {"unidades": unidades, "civs": civs, "melh": MELH, "bonus": bonus, "custo": custo, "fora": FORA,
          "fonte": "Dados do jogo: aoe2techtree (update 185872)."}
 io.open(os.path.join(R, "dados.js"), "w", encoding="utf-8").write(

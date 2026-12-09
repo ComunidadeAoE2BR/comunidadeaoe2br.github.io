@@ -644,5 +644,6 @@ window.I18N = {
 "O que o simulador não mostra": "What the simulator doesn't show",
 "Os dois exércitos andam um contra o outro em campo plano, sem micro, a 10 tiles de distância. Cada luta acaba em 3 minutos. São 10 lutas com começos um pouco diferentes; a típica é a do meio.": "Both armies walk at each other on flat ground, no micro, 10 tiles apart. Each fight ends at 3 minutes. There are 10 fights with slightly different starts; the typical one is the middle one.",
 "Entram: stats do jogo, melhorias, bônus de combate das civs e descontos de custo. Não entram: atropelamento (trample), dano em área, carga, elevação, Shield Wall, conversão de monge e tecnologias únicas. Flechas que erram não acertam outra unidade.": "Included: game stats, upgrades, civ combat bonuses and cost discounts. Not included: trample, area damage, charge, elevation, Shield Wall, monk conversion and unique techs. Missed arrows don't hit another unit.",
-"Motor próprio do site.": "Battle engine made by the site."
+"Motor próprio do site.": "Battle engine made by the site.",
+"As melhorias das eras anteriores já entram.": "Upgrades from earlier ages are already included."
 };

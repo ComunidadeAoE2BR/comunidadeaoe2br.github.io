@@ -660,5 +660,6 @@ window.I18N = {
 "O que o simulador não mostra": "Was der Simulator nicht zeigt",
 "Os dois exércitos andam um contra o outro em campo plano, sem micro, a 10 tiles de distância. Cada luta acaba em 3 minutos. São 10 lutas com começos um pouco diferentes; a típica é a do meio.": "Beide Armeen laufen auf flachem Boden aufeinander zu, ohne Micro, 10 Felder entfernt. Jeder Kampf endet nach 3 Minuten. Es gibt 10 Kämpfe mit leicht unterschiedlichem Start; der typische ist der mittlere.",
 "Entram: stats do jogo, melhorias, bônus de combate das civs e descontos de custo. Não entram: atropelamento (trample), dano em área, carga, elevação, Shield Wall, conversão de monge e tecnologias únicas. Flechas que erram não acertam outra unidade.": "Enthalten: Spielwerte, Verbesserungen, Kampfboni der Civs und Kostenrabatte. Nicht enthalten: Trample, Flächenschaden, Charge, Höhenvorteil, Shield Wall, Mönchsbekehrung und Unique Techs. Verfehlte Pfeile treffen keine andere Einheit.",
-"Motor próprio do site.": "Eigene Engine der Seite."
+"Motor próprio do site.": "Eigene Engine der Seite.",
+"As melhorias das eras anteriores já entram.": "Die Verbesserungen früherer Zeitalter sind schon dabei."
 };

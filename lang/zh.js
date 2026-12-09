@@ -669,5 +669,6 @@ window.I18N = {
 "O que o simulador não mostra": "模拟器没有显示的",
 "Os dois exércitos andam um contra o outro em campo plano, sem micro, a 10 tiles de distância. Cada luta acaba em 3 minutos. São 10 lutas com começos um pouco diferentes; a típica é a do meio.": "两支军队在平地上相向前进，没有微操，相距 10 格。每场最多 3 分钟。共 10 场，开局略有不同；典型的是中间那场。",
 "Entram: stats do jogo, melhorias, bônus de combate das civs e descontos de custo. Não entram: atropelamento (trample), dano em área, carga, elevação, Shield Wall, conversão de monge e tecnologias únicas. Flechas que erram não acertam outra unidade.": "包括：游戏属性、升级、文明战斗加成和花费折扣。不包括：践踏（trample）、范围伤害、冲锋、高度、Shield Wall、僧侣转化和独特科技。射偏的箭不会打中其他单位。",
-"Motor próprio do site.": "引擎由本站自制。"
+"Motor próprio do site.": "引擎由本站自制。",
+"As melhorias das eras anteriores já entram.": "之前时代的升级已经包含在内。"
 };

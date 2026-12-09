@@ -763,3 +763,4 @@ body[data-modelo="b"] .bt-res-grade { grid-template-columns: minmax(0, 1fr) minm
   .bt-unid .iu { width: 40px; height: 40px; }
   .bt-runs button { width: 30px; height: 30px; }
 }
+.bt-mel-nota { display: block; margin-top: 8px; color: var(--tx3); font-size: 12.5px; }

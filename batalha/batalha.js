@@ -22,13 +22,19 @@
   const salvar = () => { try { localStorage.setItem("batalha", JSON.stringify(S)); } catch {} };
 
   const disponiveis = (civ) => B.civs[civ].u.filter(([, e]) => e <= S.era).map(([u]) => u);
-  // melhorias que valem pra esse exército (civ tem, era alcança, alguma unidade usa)
-  function melhoriasDo(ex) {
+  // melhorias que valem pra esse exército (civ tem, era alcança, alguma unidade usa), na ordem do jogo:
+  // Blacksmith (ataque, armaduras), University, Stable, Barracks, Archery Range
+  const ORDEM = [67, 68, 75, 199, 200, 201, 74, 76, 77, 81, 82, 80, 211, 212, 219, 47, 435, 39, 215, 875, 437, 436];
+  function todasDo(ex) {
     const ids = new Set();
     for (const it of ex.itens) for (const id of B.unidades[it.uid].mel) { const e = (B.civs[ex.civ].t || {})[id]; if (e && e <= S.era) ids.add(+id); }
-    return [...ids];
+    return ORDEM.filter((id) => ids.has(id));
   }
-  const ligadas = (ex) => new Set(melhoriasDo(ex).filter((id) => !ex.off.includes(id)));
+  // na lista aparecem só as da era escolhida; as das eras anteriores entram sempre
+  const eraDa = (ex, id) => (B.civs[ex.civ].t || {})[id];
+  const melhoriasDo = (ex) => todasDo(ex).filter((id) => eraDa(ex, id) === S.era);
+  const ligadas = (ex) => new Set(todasDo(ex).filter((id) => eraDa(ex, id) < S.era || !ex.off.includes(id)));
+  const nomeMel = (id) => (B.melh[id].nl || {})[window.LANG || "pt"] || B.melh[id].n;
   function exercito(ex) { const on = ligadas(ex); return ex.itens.map((it) => ({ s: M.stats(it.uid, ex.civ, S.era, on), n: it.n })); }
   function custo(ex) { const c = { f: 0, w: 0, g: 0, s: 0 }; for (const { s, n } of exercito(ex)) for (const k in c) c[k] += s.custo[k] * n; return c; }
   const total = (c) => c.f + c.w + c.g + c.s;
@@ -38,8 +44,13 @@
     for (const ex of S.ex) {
       if (!B.civs[ex.civ]) ex.civ = "_";
       const ok = new Set(disponiveis(ex.civ));
-      ex.itens = ex.itens.filter((it) => ok.has(it.uid));
-      if (!ex.itens.length) ex.itens = [{ uid: [...ok][0], n: 10 }];
+      // voltou pra uma era que tem o exército de antes: ele volta
+      if (ex.antes && ex.antes.civ === ex.civ && ex.antes.itens.every((it) => ok.has(it.uid))) { ex.itens = ex.antes.itens; delete ex.antes; }
+      if (ex.itens.some((it) => !ok.has(it.uid))) {
+        if (!ex.antes) ex.antes = { civ: ex.civ, itens: JSON.parse(JSON.stringify(ex.itens)) };
+        ex.itens = ex.itens.filter((it) => ok.has(it.uid));
+        if (!ex.itens.length) ex.itens = [{ uid: [...ok][0], n: 10 }];
+      }
     }
   }
 
@@ -63,7 +74,8 @@
         <button class="btn btn-linha" type="button" data-acao="igualar" title="${t("Põe a quantidade que deixa o custo mais perto do outro exército")}">⚖ ${t("Igualar custo")}</button></div>
       <div class="bt-custo"><span>${t("Custo do exército")}</span>${custoHtml(c)}</div>
       <details class="bt-mel"><summary>${t("Melhorias")} <b>${on} ${t("de")} ${mel.length}</b></summary>
-        <div class="bt-mel-lista">${mel.map((id) => `<label class="${ex.off.includes(id) ? "" : "on"}"><input type="checkbox" data-acao="mel" data-id="${id}" ${ex.off.includes(id) ? "" : "checked"}>${esc(B.melh[id].n)}</label>`).join("") || `<small>${t("Nenhuma melhoria nessa era.")}</small>`}</div>
+        <div class="bt-mel-lista">${mel.map((id) => `<label class="${ex.off.includes(id) ? "" : "on"}"><input type="checkbox" data-acao="mel" data-id="${id}" ${ex.off.includes(id) ? "" : "checked"}>${esc(nomeMel(id))}</label>`).join("") || `<small>${t("Nenhuma melhoria nessa era.")}</small>`}</div>
+        ${S.era > 1 && todasDo(ex).length > mel.length ? `<small class="bt-mel-nota">${t("As melhorias das eras anteriores já entram.")}</small>` : ""}
       </details>
     </div>`;
   }
@@ -111,6 +123,7 @@
     const card = b.closest(".bt-ex"), lado = card ? +card.dataset.lado : -1, ex = S.ex[lado], k = +b.dataset.k;
     const a = b.dataset.acao;
     if (a === "lutar") return lutarA();
+    if (ex && a !== "igualar") delete ex.antes;
     if (a === "trocar") return escolher(lado, k);
     if (a === "add") return escolher(lado, -1);
     if (a === "menos") ex.itens[k].n = Math.max(1, ex.itens[k].n - 1);
