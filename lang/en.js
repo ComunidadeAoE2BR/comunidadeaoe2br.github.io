@@ -543,7 +543,6 @@ window.I18N = {
 "Frutas": "Berries",
 "Civilização": "Civilization",
 "Comida de": "Food from",
-"Custo e tempo de treino padrão, sem desconto de civ ou tecnologia (Conscription, Britons, Huns...). O bônus da civ entra só na coleta.": "Standard cost and training time, no civ or tech discount (Conscription, Britons, Huns...). The civ bonus only affects gathering.",
 "Taxas de coleta:": "Gather rates:",
 "Custos e tempos: dados do jogo.": "Costs and times: game data.",
 "Remover": "Remove",
@@ -587,5 +586,8 @@ window.I18N = {
 "na madeira": "on wood",
 "no ouro": "on gold",
 "na pedra": "on stone",
-"Nada ainda. Toque numa unidade embaixo pra começar.": "Nothing yet. Tap a unit below to start."
+"Nada ainda. Toque numa unidade embaixo pra começar.": "Nothing yet. Tap a unit below to start.",
+"O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "The civ bonus counts in gathering, cost and production speed (each civ's official text, team bonus included). Techs like Conscription and in-game dependent discounts (Saxons per TC) are not counted.",
+"{n}% mais rápido": "{n}% faster",
+"Bônus dos {civ}": "{civ} bonus"
 };

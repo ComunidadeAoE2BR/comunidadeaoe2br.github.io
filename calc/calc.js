@@ -68,11 +68,26 @@
     return { f: comida, w: taxa(w, "wood"), g: taxa(g, "gold"), s: taxa(st, "stone") };
   }
   // fração de aldeões por recurso pra uma lista de melhorias ligadas
+  // custo e tempo da unidade com o bônus da civ na era escolhida (texto oficial de cada civ)
+  function real(uid, p) {
+    const u = C.unidades[uid], m = ((C.mods || {})[S.civ] || {})[`${uid}|${p}`] || {}, e = S.era - 1, x = { n: u.n, m };
+    x.tt = Math.round(u.tt * (m.tt ? m.tt[e] : 1) * 10) / 10;
+    RES.forEach(([k]) => (x[k] = u[k] ? Math.round(u[k] * (m[k] ? m[k][e] : 1)) : 0));
+    return x;
+  }
+  // etiquetas do bônus: "+10% mais rápido", "−20% ouro"
+  function etiquetas(m) {
+    const e = S.era - 1, nomeRes = Object.fromEntries(RES.map(([k, , , n]) => [k, n])), out = [];
+    if (m.tt && m.tt[e] < 1) out.push("+" + t("{n}% mais rápido", { n: Math.round((1 / m.tt[e] - 1) * 100) }));
+    RES.forEach(([k]) => { if (m[k] && m[k][e] < 1) out.push(`−${Math.round((1 - m[k][e]) * 100)}% ${minus(nomeRes[k])}`); });
+    return out;
+  }
+
   function conta(on = S.on, tirar = null) {
     const tx = taxas(efetivo(on, tirar)), soma = { f: 0, w: 0, g: 0, s: 0 };
     S.lista.forEach((it) => {
       if (!temNaCiv(it.u, it.p)) return;
-      const u = C.unidades[it.u];
+      const u = real(it.u, it.p);
       RES.forEach(([k]) => { if (u[k]) soma[k] += (u[k] / (tx[k] * u.tt)) * it.q; });
     });
     const arred = {}; RES.forEach(([k]) => (arred[k] = Math.ceil(soma[k] - 1e-9)));
@@ -112,7 +127,7 @@
       <section class="painel">${cab("⚑", t("Sua produção"))}
         <div id="calc-lista" class="calc-lista"></div>
       </section>
-      <p class="nota calc-aviso">${t("Custo e tempo de treino padrão, sem desconto de civ ou tecnologia (Conscription, Britons, Huns...). O bônus da civ entra só na coleta.")}
+      <p class="nota calc-aviso">${t("O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.")}
         ${t("Taxas de coleta:")} <a href="https://aoe2-de-tools.herokuapp.com/villagers-required/" target="_blank" rel="noopener">AoE2 DE Tools (Survivalist)</a>. ${t("Custos e tempos: dados do jogo.")}</p>
     </aside>`;
 
@@ -163,17 +178,18 @@
     const atual = conta(), tx = atual.tx, soma = { f: 0, w: 0, g: 0, s: 0 };
     desenharMel(atual);
     $("#calc-lista").innerHTML = !S.lista.length ? `<p class="cu-vazio">${t("Nada ainda. Toque numa unidade embaixo pra começar.")}</p>` : S.lista.map((it, i) => {
-      const u = C.unidades[it.u], ok = temNaCiv(it.u, it.p);
+      const u = real(it.u, it.p), base = C.unidades[it.u], ok = temNaCiv(it.u, it.p), bon = etiquetas(u.m);
       const parte = RES.filter(([k]) => u[k]).map(([k, , ic]) => {
         const v = (u[k] / (tx[k] * u.tt)) * it.q;
         if (ok) soma[k] += v;
         return `<span class="cu-ald">${icAld}<b>${Math.ceil(v - 1e-9)}</b> ${NA[k]}</span>`;
       }).join("");
-      const custo = RES.filter(([k]) => u[k]).map(([k, , ic, nome]) => `<span class="cu-val">${ic}<b>${u[k]}</b> ${minus(nome)}</span>`).join("");
+      const custo = RES.filter(([k]) => u[k]).map(([k, , ic, nome]) => `<span class="cu-val">${ic}${u[k] !== base[k] ? `<s>${base[k]}</s>` : ""}<b>${u[k]}</b> ${minus(nome)}</span>`).join("");
       return `<div class="calc-unid${ok ? "" : " fora"}">
         <div class="cu-top">${icU(it.u)}<div class="cu-nome"><b>${esc(u.n)}</b><small>${icB(it.p)} ${esc(it.p)}</small></div><button class="cu-x" data-i="${i}" aria-label="${esc(t("Remover"))}">×</button></div>
         <div class="cu-linha"><span class="cu-rot">${t("Custo")}</span><div class="cu-vals">${custo}</div></div>
-        <div class="cu-linha"><span class="cu-rot">${t("Produção")}</span><div class="cu-vals"><span class="cu-val"><i class="cu-relogio">⏱</i><b>${u.tt}</b> ${t("segundos cada")}</span></div></div>
+        <div class="cu-linha"><span class="cu-rot">${t("Produção")}</span><div class="cu-vals"><span class="cu-val"><i class="cu-relogio">⏱</i>${u.tt !== base.tt ? `<s>${base.tt}</s>` : ""}<b>${u.tt.toLocaleString(window.LOCALE || "pt-BR", { maximumFractionDigits: 1 })}</b> ${t("segundos cada")}</span></div></div>
+        ${bon.length ? `<div class="cu-bonus">${escudo(S.civ)}<span>${t("Bônus dos {civ}", { civ: S.civ })}: <b>${bon.join(" · ")}</b></span></div>` : ""}
         <div class="cu-linha cu-meta"><span class="cu-rot">${t("Aldeões pra produzir sem parar")}</span>
           ${ok ? `<div class="cu-vals">${parte}</div>` : `<div class="cu-vals">${t("Essa civ não tem nessa era")}</div>`}</div>
         <div class="ct"><button data-i="${i}" data-d="-1">−</button><span>${t("{n} prédio(s)", { n: it.q })}</span><button data-i="${i}" data-d="1">+</button></div>

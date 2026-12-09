@@ -561,7 +561,6 @@ window.I18N = {
 "Frutas": "Meyve",
 "Civilização": "Medeniyet",
 "Comida de": "Yiyecek kaynağı",
-"Custo e tempo de treino padrão, sem desconto de civ ou tecnologia (Conscription, Britons, Huns...). O bônus da civ entra só na coleta.": "Standart maliyet ve üretim süresi; civ ya da teknoloji indirimi yok (Conscription, Britons, Huns...). Civ bonusu sadece toplamayı etkiler.",
 "Taxas de coleta:": "Toplama hızları:",
 "Custos e tempos: dados do jogo.": "Maliyet ve süreler: oyun verisi.",
 "Remover": "Kaldır",
@@ -605,5 +604,8 @@ window.I18N = {
 "na madeira": "odunda",
 "no ouro": "altında",
 "na pedra": "taşta",
-"Nada ainda. Toque numa unidade embaixo pra começar.": "Henüz bir şey yok. Başlamak için aşağıdan bir birime dokun."
+"Nada ainda. Toque numa unidade embaixo pra começar.": "Henüz bir şey yok. Başlamak için aşağıdan bir birime dokun.",
+"O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "Medeniyet bonusu toplama, maliyet ve üretim hızında sayılır (her medeniyetin resmi metni, takım bonusu dahil). Conscription gibi teknolojiler ve oyuna bağlı indirimler (TC başına Saxons) sayılmaz.",
+"{n}% mais rápido": "%{n} daha hızlı",
+"Bônus dos {civ}": "{civ} bonusu"
 };

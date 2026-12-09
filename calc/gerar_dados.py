@@ -104,7 +104,76 @@ for civ, v in D["civs"].items():
             if ids: gratis[civ] = sorted(set(gratis.get(civ, []) + ids))
         if "Economic upgrades available one age earlier" in linha: antes[civ] = 1
 print("grátis:", {c: [melhorias[i]["en"] for i in ids] for c, ids in gratis.items()}, "uma era antes:", antes)
-saida = {"melhorias": melhorias, "gratis": gratis, "antes": antes, "unidades": unidades, "civs": civs, "taxas": TAXAS, "bonus": BONUS,
+
+# ---------------------------------------------------------------------------------------------
+# Bônus de custo e de velocidade de produção por civ, tirados do texto oficial de cada civ
+# (help_string_id; inclui o bônus de time, que vale pro próprio jogador). Cada regra:
+# (civ, quem, tipo, valores por era [Dark, Feudal, Castle, Imperial])
+#   tipo "vel": prédio trabalha +x mais rápido (tempo ÷ (1+x));  tipo "f"/"w"/"g"/"s"/"all": custo −x
+# "quem" usa classe de armadura do L0 (1 Infantry, 15 Archer, 8 Cavalry, 28 Cavalry Archer, 23 Gunpowder,
+# 20 Siege, 30 Camel, 5 Elephant, 38 Skirmisher, 60 Warship, 16 Ship, 25 Monk), prédio ou nome.
+ARM = {int(k): [a["Class"] for a in v.get("Armours", [])] for k, v in UN.items()}
+def cl(*cs): return lambda uid, b: any(c in ARM.get(uid, []) for c in cs)
+def pred(*bs): return lambda uid, b: b in bs
+def nomes(*ns): return lambda uid, b: unidades[uid]["n"] in ns
+NAO_MIL = {"Villager", "Trade Cart", "Trade Cog", "Fishing Ship", "Transport Ship", "Monk", "Missionary"}
+militar = lambda uid, b: unidades[uid]["n"] not in NAO_MIL and b not in ("Market",)
+arq_pe = lambda uid, b: 15 in ARM.get(uid, []) and not {8, 23, 28, 38} & set(ARM.get(uid, []))
+SKIRM = ("Skirmisher", "Elite Skirmisher", "Imperial Skirmisher")
+SPEAR = ("Spearman", "Pikeman", "Halberdier")
+SCOUT = ("Scout Cavalry", "Light Cavalry", "Hussar", "Winged Hussar")
+CAMEL = ("Camel Rider", "Heavy Camel Rider", "Imperial Camel Rider")
+T4 = lambda x: [x, x, x, x]
+REGRAS = [
+  # velocidade de produção
+  ("Aztecs", militar, "vel", T4(.15)),
+  ("Britons", pred("Archery Range"), "vel", T4(.10)),
+  ("Goths", pred("Barracks"), "vel", T4(.20)),
+  ("Huns", pred("Stable"), "vel", T4(.20)),
+  ("Celts", pred("Siege Workshop"), "vel", T4(.20)),
+  ("Lithuanians", pred("Monastery"), "vel", T4(.20)),
+  ("Bohemians", pred("Market"), "vel", T4(.80)),
+  ("Magyars", cl(28), "vel", T4(.25)),
+  ("Gurjaras", cl(30, 5), "vel", T4(.25)),
+  ("Turks", cl(23), "vel", T4(.25)),
+  ("Khitans", nomes(*SKIRM, *SPEAR, *SCOUT), "vel", T4(.15)),
+  ("Persians", pred("Town Center", "Dock"), "vel", [.05, .10, .15, .20]),
+  # custo
+  ("Hindustanis", nomes("Villager"), "all", [.08, .13, .18, .23]),
+  ("Berbers", pred("Stable"), "all", [0, 0, .15, .20]),
+  ("Byzantines", nomes(*CAMEL, *SKIRM, *SPEAR), "all", T4(.25)),
+  ("Goths", cl(1), "all", [.15, .20, .25, .30]),
+  ("Huns", cl(28), "all", [0, 0, .10, .20]),
+  ("Incas", militar, "f", [.15, .20, .25, .30]),
+  ("Italians", cl(23), "all", T4(.20)),
+  ("Italians", nomes("Fishing Ship"), "all", T4(.15)),
+  ("Koreans", cl(15, 1), "w", T4(.50)),
+  ("Koreans", cl(60), "w", T4(.20)),
+  ("Magyars", nomes(*SCOUT), "all", T4(.15)),
+  ("Malay", nomes("Battle Elephant", "Elite Battle Elephant"), "all", [0, 0, .25, .35]),
+  ("Mayans", arq_pe, "all", [0, .10, .20, .30]),
+  ("Portuguese", lambda uid, b: True, "g", T4(.20)),
+  ("Romans", nomes("Scorpion", "Heavy Scorpion"), "g", T4(.50)),
+  ("Slavs", pred("Siege Workshop"), "all", T4(.15)),
+  ("Vikings", cl(60), "all", [0, .10, .15, .20]),
+  ("Dravidians", cl(20), "w", T4(.33)),
+  ("Wei", nomes("Traction Trebuchet", "Lou Chuan"), "all", T4(.25)),
+]
+mods = {}
+for civ, lista in civs.items():
+    for uid, e, b in lista:
+        m = {}
+        for c2, quem, tipo, vals in REGRAS:
+            if c2 != civ or not quem(uid, b) or not any(vals): continue
+            if tipo == "vel":
+                m["tt"] = [round(x * (1 / (1 + v)), 4) for x, v in zip(m.get("tt", T4(1)), vals)]
+            else:
+                for k in (["f", "w", "g", "s"] if tipo == "all" else [tipo]):
+                    if unidades[uid][k]: m[k] = [round(x * (1 - v), 4) for x, v in zip(m.get(k, T4(1)), vals)]
+        if m: mods.setdefault(civ, {})[f"{uid}|{b}"] = m
+print("bônus de custo/tempo:", {c: len(v) for c, v in mods.items()})
+
+saida = {"melhorias": melhorias, "gratis": gratis, "mods": mods, "antes": antes, "unidades": unidades, "civs": civs, "taxas": TAXAS, "bonus": BONUS,
          "fonte_jogo": "aoe2techtree (update 185872)", "fonte_coleta": "AoE2 DE Tools (Survivalist), 08/12/2026"}
 io.open(os.path.join(R, "dados.js"), "w", encoding="utf-8").write(
     "// gerado por calc/gerar_dados.py; não editar à mão\nwindow.CALC = " + json.dumps(saida, ensure_ascii=False, separators=(",", ":")) + ";\n")

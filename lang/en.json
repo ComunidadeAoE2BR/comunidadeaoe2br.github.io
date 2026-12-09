@@ -725,5 +725,8 @@
  "na madeira": "on wood",
  "no ouro": "on gold",
  "na pedra": "on stone",
- "Nada ainda. Toque numa unidade embaixo pra começar.": "Nothing yet. Tap a unit below to start."
+ "Nada ainda. Toque numa unidade embaixo pra começar.": "Nothing yet. Tap a unit below to start.",
+ "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "The civ bonus counts in gathering, cost and production speed (each civ's official text, team bonus included). Techs like Conscription and in-game dependent discounts (Saxons per TC) are not counted.",
+ "{n}% mais rápido": "{n}% faster",
+ "Bônus dos {civ}": "{civ} bonus"
 }

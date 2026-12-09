@@ -725,5 +725,8 @@
  "na madeira": "采木材",
  "no ouro": "采黄金",
  "na pedra": "采石头",
- "Nada ainda. Toque numa unidade embaixo pra começar.": "还没有。点下方的单位开始。"
+ "Nada ainda. Toque numa unidade embaixo pra começar.": "还没有。点下方的单位开始。",
+ "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "文明加成计入采集、花费和生产速度（各文明官方说明，含团队加成）。Conscription 等科技和随对局变化的折扣（Saxons 按城镇中心）不计入。",
+ "{n}% mais rápido": "快 {n}%",
+ "Bônus dos {civ}": "{civ} 加成"
 }

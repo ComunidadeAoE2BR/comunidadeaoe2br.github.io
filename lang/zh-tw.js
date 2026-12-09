@@ -562,7 +562,6 @@ window.I18N = {
 "Frutas": "漿果",
 "Civilização": "文明",
 "Comida de": "食物來源",
-"Custo e tempo de treino padrão, sem desconto de civ ou tecnologia (Conscription, Britons, Huns...). O bônus da civ entra só na coleta.": "使用標準造價和訓練時間，不含文明或科技折扣（Conscription、Britons、Huns 等）。文明加成只影響採集。",
 "Taxas de coleta:": "採集速率：",
 "Custos e tempos: dados do jogo.": "造價和時間：遊戲資料。",
 "Remover": "移除",
@@ -606,5 +605,8 @@ window.I18N = {
 "na madeira": "採木材",
 "no ouro": "採黃金",
 "na pedra": "採石頭",
-"Nada ainda. Toque numa unidade embaixo pra começar.": "還沒有。點下方的單位開始。"
+"Nada ainda. Toque numa unidade embaixo pra começar.": "還沒有。點下方的單位開始。",
+"O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "文明加成計入採集、花費和生產速度（各文明官方說明，含團隊加成）。Conscription 等科技和隨對局變化的折扣（Saxons 按城鎮中心）不計入。",
+"{n}% mais rápido": "快 {n}%",
+"Bônus dos {civ}": "{civ} 加成"
 };

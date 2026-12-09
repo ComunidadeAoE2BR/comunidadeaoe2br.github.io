@@ -559,7 +559,6 @@ window.I18N = {
 "Frutas": "Beeren",
 "Civilização": "Zivilisation",
 "Comida de": "Nahrung aus",
-"Custo e tempo de treino padrão, sem desconto de civ ou tecnologia (Conscription, Britons, Huns...). O bônus da civ entra só na coleta.": "Standardkosten und -ausbildungszeit, ohne Rabatt durch Zivilisation oder Technologie (Conscription, Britons, Huns...). Der Zivilisationsbonus wirkt nur beim Sammeln.",
 "Taxas de coleta:": "Sammelraten:",
 "Custos e tempos: dados do jogo.": "Kosten und Zeiten: Spieldaten.",
 "Remover": "Entfernen",
@@ -603,5 +602,8 @@ window.I18N = {
 "na madeira": "auf Holz",
 "no ouro": "auf Gold",
 "na pedra": "auf Stein",
-"Nada ainda. Toque numa unidade embaixo pra começar.": "Noch nichts. Tippe unten auf eine Einheit, um zu starten."
+"Nada ainda. Toque numa unidade embaixo pra começar.": "Noch nichts. Tippe unten auf eine Einheit, um zu starten.",
+"O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "Der Zivi-Bonus zählt beim Sammeln, bei Kosten und Produktionstempo (offizieller Text jeder Zivi, Teambonus inklusive). Techs wie Conscription und spielabhängige Rabatte (Saxons pro TC) zählen nicht.",
+"{n}% mais rápido": "{n}% schneller",
+"Bônus dos {civ}": "Bonus der {civ}"
 };
