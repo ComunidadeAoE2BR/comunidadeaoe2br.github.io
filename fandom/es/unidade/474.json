@@ -1,0 +1,122 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Cavalry Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Cavalry_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "El Arquero de caballería pesada es una unidad de arquero montado de Age of Empires II que se puede mejorar desde el Arquero a caballo en la Galería de tiro con arco al llegar a la Edad Imperial.",
+  "Para los Kitán, la mejora está disponible en la Edad de los Castillos.",
+  "Muchas civilizaciones europeas tienen el Ballestero montado pesado como alternativa y sustituto.",
+  "Usar Arqueros de caballería pesada es caro, ya que son fuertes en gran número, no en solitario. Pueden golpear y huir de las unidades gracias a su velocidad de movimiento, y también tienen una gran durabilidad cuando se traban en combate. Sin embargo, los Hostigadores de élite y los Onagros son devastadores contra los arqueros montados. Los Jinetes de camello pesados también son excelentes contra los arqueros montados, dado que son más rápidos e infligen daño adicional contra todas las unidades montadas, siempre que no se los abata con microgestión. En teoría, los Alabarderos pueden hacer frente a los Arqueros de caballería pesada, aunque en la práctica suelen morir antes de poder atacar, incluso sin microgestión.",
+  "En comparación con su predecesor, el Arquero de caballería pesada tiene +10 puntos de vida, +1 de ataque, +2 de ataque contra Lanceros, +1 de armadura cuerpo a cuerpo, +30% de precisión y -7 segundos de tiempo de entrenamiento (un entrenamiento un 26% más rápido). Esto lo convierte en una mejora importante al enfrentarse a unidades de la línea del Lancero enemigas. El aumento de la precisión base importa especialmente a las civilizaciones sin Dactilera (que eleva su precisión al 100%) o si se usan Arqueros de caballería pesada antes de investigar la Dactilera. Los Georgianos y los Jemeres son los mayores beneficiados, ya que los primeros tienen otras bonificaciones destacadas y los segundos tienen Arqueros a caballo que de otro modo se podrían mejorar por completo.",
+  "Su armadura se mejora a través de la línea del arquero, pero en cuanto al daño adicional recibido cuentan como arqueros y como caballería a la vez. Además, también se cuentan en una clase especial de \"arquero a caballo\" contra la que los Hostigadores de élite y los Arqueros en camello infligen daño adicional.",
+  "La combinación más popular con Arqueros de caballería pesada es con Húsares, que es la combinación preferida de varias civilizaciones. Como los Arqueros de caballería pesada cuestan madera y oro, la comida puede invertirse en Húsares, que pueden servir de apoyo cuerpo a cuerpo al ejército de Arqueros de caballería pesada para crear una fuerza móvil pero devastadora. Como sustituto del Húsar se pueden usar unidades de caballería pesada si hay suficiente oro. No obstante, eso es poco habitual, ya que ambas unidades tienen costes de oro considerables."
+ ],
+ "historia": [
+  "Los arqueros a caballo podían ser una fuerza devastadora si eran hábiles y se empleaban bien, pero eran tan vulnerables al fuego de flechas como sus enemigos. Una innovación pensada para hacerlos menos vulnerables fue equiparlos con cascos y protección para el pecho. Así se creó el arquero de caballería pesada, menos ágil que sus equivalentes sin armadura pero capaz de entrar en combate sufriendo menos bajas. Los bizantinos hicieron un amplio uso de arqueros de caballería pesada en los enfrentamientos con los jinetes de Persia y de las grandes llanuras al norte."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Arqueros de caballería pesada cuestan 40 de madera y 70 de oro.",
+    "Los Arqueros de caballería pesada se mueven a una velocidad de 1,43.",
+    "Los Arqueros de caballería pesada se entrenan en 34 segundos.",
+    "Los Arqueros de caballería pesada tienen una precisión base del 50%.",
+    "Los Arqueros de caballería pesada reciben la bonificación de ataque estándar contra Arqueros de los Hostigadores de élite.",
+    "Está disponible para los Britanos, los Celtas, los Chinos y los Francos.",
+    "Sarracenos: Los Arqueros de caballería pesada tienen +4 de bonificación de ataque contra edificios estándar."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Arqueros de caballería pesada se mueven a una velocidad de 1,4.",
+    "Los Arqueros de caballería pesada se entrenan en 27 segundos.",
+    "Los Arqueros de caballería pesada infligen una bonificación de ataque de +1 contra Lanceros. Con el parche 1.0b, aumenta a +2.",
+    "Los Arqueros a caballo reciben una bonificación de ataque (+2) contra Arqueros a caballo de los Hostigadores de élite.",
+    "Se introducen las Tácticas de los partias. Con el parche 1.0b, también dan a los Arqueros de caballería pesada +4 de bonificación de ataque contra Lanceros.",
+    "Hunos: Los Arqueros de caballería pesada son un 30% más baratos.",
+    "Españoles: Pueden entrenar Arqueros de caballería pesada."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Arqueros de caballería pesada cuestan 40 de madera y 65 de oro.",
+    "Hunos: Los Arqueros de caballería pesada son un 25% más baratos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Los Arqueros de caballería pesada cuestan 40 de madera y 60 de oro.",
+    "Hunos: Los Arqueros de caballería pesada son un 20% más baratos."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamitas: Inicialmente, los Arqueros de caballería pesada tienen +15%/+20% de puntos de vida en la Edad de los Castillos/Edad Imperial. Con el parche 5.8, tienen +20% de puntos de vida."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Sarracenos: Los Arqueros de caballería pesada tienen +3 de bonificación de ataque contra edificios estándar."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Con la actualización 44725, la duración de la animación de ataque de los Arqueros de caballería pesada se ha reducido de 1,3 a 1,15, reduciendo el retraso de ataque un 13%. Con la actualización 50292, la duración de la animación de ataque de los Arqueros de caballería pesada se ha aumentado de 1,15 a 1,17, aumentando el retraso de ataque un 1,7%.",
+    "Sarracenos: Con la actualización 44725, los Arqueros de caballería pesada ya no ganan ataque adicional contra edificios estándar."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polacos: Pueden entrenar Arqueros de caballería pesada."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 73855, la bonificación de ataque de los Arqueros de caballería pesada contra Lanceros aumentó a +4 y el efecto de las Tácticas de los partias contra ellos se redujo a +2."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Magiares (nueva bonificación de equipo): Con la actualización 87863, los Arqueros de caballería pesada se crean un 25% más rápido.",
+    "Con la actualización 93001, los Arqueros de caballería pesada tienen una precisión base del 80%."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Japoneses: Con la actualización 95810, recibieron una nueva bonificación: los Arqueros de caballería pesada tienen +2 de ataque contra arqueros. Desde la actualización 99311, esta bonificación excluye a los Hostigadores.",
+    "Persas: Con la actualización 95810, matar unidades militares con un Arquero de caballería pesada proporciona 5 de oro por unidad. Con la actualización 99311, esta bonificación se elimina."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, los Arqueros de caballería pesada se entrenan en 30 segundos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Se elimina de los árboles tecnológicos de los Britanos, los Celtas, los Francos, los Polacos y los Españoles, y se sustituye por el Ballestero montado pesado.",
+    "Chinos: Se elimina del árbol tecnológico.",
+    "Vietnamitas: Los Arqueros de caballería pesada ya no tienen más puntos de vida."
+   ]
+  }
+ ],
+ "trivia": [
+  "Todas las civilizaciones nuevas introducidas en The Last Khans tienen acceso a los Arqueros de caballería pesada.",
+  "Ninguna de las dos civilizaciones introducidas en Lords of the West tiene acceso al Arquero de caballería pesada.",
+  "El Arquero de caballería pesada tártaro empata con el Ratha de élite y el Arquero en elefante de élite gurjara en la segunda mayor armadura cuerpo a cuerpo de todas las unidades de arquero del juego, con un total de 6.",
+  "Todas las civilizaciones con los conjuntos de arquitectura africana, de Oriente Medio y de Asia Central tienen acceso al Arquero de caballería pesada."
+ ]
+}

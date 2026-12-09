@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Teutonic Knight (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Teutonic_Knight_(Age_of_Empires_II)",
+ "visao": [
+  "Töton Şövalyesi, Age of Empires II: The Age of Kings'te Tötonların özel birimidir. Güçlü bir saldırıya ve yüksek yakın dövüş zırhına sahip, yavaş ve ağır zırhlı bir piyade birimidir.",
+  "Töton Şövalyeleri İmparatorluk Çağı'nda Elit Töton Şövalyesine geliştirilebilir.",
+  "Töton Şövalyesi oyundaki en güçlü piyade birimidir. Tamamen geliştirildiğinde 110 can puanına, 21 saldırıya, 13 yakın dövüş zırhına ve 6 delici zırha sahiptir. Tamamen geliştirilmiş Paladinleri, tamamen geliştirilmiş Teberli Piyadelerden daha etkili biçimde yenebilirler, ancak süvarilere karşı yine de Teberli Piyadeler maliyet açısından çok daha verimlidir.",
+  "Töton Şövalyeleri, menzilsiz hemen her birimi bire bir çatışmada yenecek kadar sağlamdır, ancak yüksek yakın dövüş zırhlarına, yüksek can puanlarına ve güçlü saldırılarına rağmen Savaş Fili ve Zırhlı Atlı gibi birimlere karşı ve ayrıca Samuray veya Jaguar Savaşçı gibi onlara karşı bonusu olan piyadelerin ikili hamlelerine karşı savunmasız oldukları görülür; bu ikisi de kitlesel savaşlarda Töton Şövalyesini yenebilir. Leitis burada ayrıca anılmayı hak eder, çünkü saldırısı yakın dövüş zırhını yok sayar ve bu da Töton Şövalyesini ona karşı temelde çaresiz ve savunmasız bırakır. Obuch da onlar için büyük bir tehdittir, çünkü her Obuch saldırısı zırhı azaltır; böylece Obuchlar Töton Şövalyelerinin en büyük avantajını kolayca azaltıp onları diğer birimlerin saldırılarına açık bırakabilir, ancak Töton Şövalyeleri tek başına Obuchları yener. Hücum saldırısına ve Wootz Çeliği ile tüm Dravid yakın dövüş birimlerini etkileyen, zırhı yok sayabilen saldırıya sahip Urumi Savaşçısı da Töton Şövalyeleri için bir başka dertdir. Son olarak Liao Dao da, zırhı yok sayan kanama hasarı ve Lamel Zırh ile hasar yansıtmasıyla başka bir büyük tehdittir ve yüksek yakın dövüş zırhlarını esasen değersiz kılar.",
+  "Ancak en büyük dezavantajları yavaş hızlarıdır. Oyundaki neredeyse her diğer Keşiş/kuşatma dışı birimden daha yavaştırlar. Bu onları menzilli birimlere karşı dezavantajlı kılar, çünkü hepsi onlara vur-kaç yapabilir; yine de Elit Akıncılar düşük hasarları nedeniyle onlara karşı etkisizdir. Yavaş hızları, menzile girmeden önce onları öldürebilen birimler dışında (çoğu yakın dövüş birimi tarafından kolayca karşılanan koçbaşları/Zırhlı Filler hariç) çatışmaları zorlayamamalarına da yol açar. Bu da, baskın potansiyellerinin olmamasıyla birleştiğinde, onları ordu kompozisyonlarının etrafında kurulacağı zayıf bir saldırı birimi yapar. Ayrıca oyundaki en pahalı piyade birimlerinden biridirler.",
+  "Keşişlere karşı, Töton Şövalyeleri Tötonların takım bonusu sayesinde bir miktar dönüşüm direncine sahip olabilir, ancak yavaş hızları yine de dönüştürülmelerini olası kılar. Tötonların Hafif Süvarisi olmaması ve zayıf okçularının bulunması bunu daha da kötüleştirir, ancak gerekirse Dalalet kullanılabilir. Bunu ele almak için, Töton Şövalyelerinin doğal dönüşüm direnci güncelleme 141935 ile zaten var olan takım bonuslarının üzerine 0'dan 3'e çıkarıldı ve Keşişler daha az etkili bir karşı birim oldu. Sonuç olarak 11. dönüşüm aralığından önce hiçbir dönüşüm gerçekleşemez ve 13. aralıkta dönüşüm garantilidir.",
+  "Töton Şövalyesi için en iyi ortak kuşatma silahlarıdır. Zırhlı Araç sayesinde artan yakın dövüş zırhlarıyla, Töton Şövalyelerini hemen her tür tehdide karşı destekleyebilirler. Akrepler ve Mancınıklar okçularla uğraşır, Bombardıman Topları ise kuşatmaya karşı iyi çalışır. Ne yazık ki bu rol için daha ucuz olan Teberli Piyade ile rekabet ederler. Bu kombinasyon için en büyük tehdit karşı taraftaki kuşatma silahlarıdır, özellikle diğer Bombardıman Topları ve uzun menzilli Ağır Mancınıklar, çünkü tüm orduya çok sert vurur ve ayrıca yavaş hızları nedeniyle yaklaşan Töton Şövalyelerine daha onlara ulaşılmadan vurabilirler."
+ ],
+ "historia": [
+  "Hıristiyan Haçlı Seferlerinin Kutsal Topraklar'a yöneldiği dönemin zirvesinde, Alman haçlılar Töton Şövalyeleri adı verilen savaşçı rahipler tarikatını kurdu. Bu tarikat Doğu Akdeniz'deki haçlı seferlerini bırakıp dikkatini Doğu Avrupa'ya çevirdi. Fetihler yoluyla Hıristiyanlığı Baltık bölgesine ve sonradan Prusya olacak ormanlara getirdiler. Çevredeki kırsalı kontrol edebilecekleri kaleler inşa ettiler. Töton Şövalyeleri, yirminci yüzyıla kadar süren bir imparatorluk oluşturan kararlı savaşçılardı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "(Elit) Töton Şövalyeleri 85 yiyecek, 40 altına mal olur, 70 (100) can puanına ve 0.65 hıza sahiptir ve 19 saniyede eğitilir.",
+    "Elit olmayan Töton Şövalyelerinin 12 yakın dövüş saldırısı ve 5 yakın dövüş zırhı vardır.",
+    "Elit Töton Şövalyelerinin 10 yakın dövüş zırhı vardır.",
+    "Elit Töton Şövalyesi gelişiminin maliyeti 1.200 yiyecek, 600 altındır.",
+    "(Elit) Töton Şövalyelerinin temel dönüşüm direnci seviyesi 0'dır ve takım bonuslarıyla 2'ye çıkar.",
+    "Her saldırı döngüsünden sonra (diğer tüm birimler gibi) boşta ve saldırı animasyonları arasında geçiş yaparlar; her saldırıdan sonra kılıçlarını kınına koyup tekrar çekerler."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "(Elit) Töton Şövalyeleri 12 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Elit olmayan Töton Şövalyelerinin can puanı 80'e yükseltilir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Yama 4.8 ile (Elit) Töton Şövalyelerinin hareket hızı 0.7'ye yükseltilir."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Güncelleme 36906 ile (Elit) Töton Şövalyelerinin hareket hızı 0.8'e yükseltilir."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Güncelleme 56005 ile:",
+    "Elit olmayan Töton Şövalyelerinin saldırısı ve yakın dövüş zırhı sırasıyla 14 ve 7'ye yükseltilir.",
+    "Elit Töton Şövalyesi gelişiminin maliyeti 950 yiyecek, 500 altındır."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Güncelleme 81058 ile (Elit) Töton Şövalyeleri 85 yiyecek, 30 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Güncelleme 99311 ile takım bonusları, dönüşüm direnci seviyesini artırmak yerine asgari dönüşüm süresini 3, azami süreyi ise 1 artırır."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Güncelleme 141935 ile:",
+    "(Elit) Töton Şövalyelerinin 90 (110) can puanı vardır.",
+    "Dönüşüm direnci 0 → 3 olarak yükseltilir.",
+    "Saldırılar arasında yeni bir geçiş animasyonu kullanılır."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Güncelleme 185872 ile:",
+    "Töton Şövalyeleri, Kale Çağı'nda +1/0 zırh ve İmparatorluk Çağı'nda +2/0 zırh veren Töton medeniyet bonusundan yararlanır.",
+    "Elit Töton Şövalyesinin yakın dövüş zırhı 8'e düşürülür, dolayısıyla medeniyet bonusuyla değişmez."
+   ]
+  }
+ ],
+ "trivia": [
+  "Töton Şövalyeleri gerçek hayattaki Töton Tarikatı şövalyelerine dayanır. Ancak oyun birimi yaya savaşırken tasvir eder, oysa tarihsel olarak Töton şövalyeleri neredeyse her zaman atlı savaşırdı. Bu muhtemelen oynanış hesaplarıyla ve aksi halde Paladin'e büyük ölçüde benzeyeceği için yapıldı.",
+  "Senaryo Editöründe, Haçlı Şövalyesi adlı atlı bir versiyonları vardır; bu birim bir Paladin'den daha az hıza ve can puanına, ancak yüksek saldırıya ve zırha (bir Töton Şövalyesinden daha az yakın dövüş zırhı olsa da) ve dönüşüme karşı bağışık olma özelliğine sahiptir.",
+  "Töton Şövalyesi bir zincir hauberk (bir sürkot ve pelerinin altında) giyiyor gibi görünür. Zincir zırh, Orta Doğulu askerlerin kullandığı kavisli kılıçlar gibi kesici silahların darbelerini savuşturmakta çok iyiydi, ancak oklar, saplama silahları ve ateşli silahlar kullanıma girdiğinde bunlar tarafından delinebiliyordu.",
+  "110 can puanıyla Elit Töton Şövalyesi, Savaşçı Rahip'in ardından oyundaki en dayanıklı ikinci piyade birimi olarak, Casuslar teknolojisine sahip Ermeni Condottiero ile aynı seviyededir. Güncelleme 141935'ten önce, hepsi 100 can puanına sahip olan Holkanlar teknolojisine sahip Maya Elit Kartal Savaşçısı ve Casuslar teknolojisine sahip Ermeni Şampiyonu ile aynı seviyedeydi.",
+  "13 yakın dövüş zırhıyla Elit Töton Şövalyesi, oyundaki tüm birimlerin en yüksek yakın dövüş zırhına sahiptir.",
+  "21 saldırıyla Elit Töton Şövalyesi, tüm piyade birimleri arasında yalnızca Elit Shotel Savaşçısı ve Elit Jaguar Savaşçının ardından üçüncü en yüksek saldırıya sahiptir.",
+  "Got Huskarl'ının maliyeti güncelleme 141935'te düşürüldüğünden The Viking Sagas'ın çıkışına kadar Töton Şövalyesi, 85 yiyecek, 30 altınla oyundaki en yüksek temel maliyetli kahraman olmayan piyade birimi olma ayrıcalığını taşıdı. The Viking Sagas'tan beri bu ayrıcalığı Sakson Ateş Birliği (80 odun, 35 altın) ile paylaşır. Ancak sonrakinin maliyeti her zaman en az %5 düşürüldüğünden, uygulamada Töton Şövalyesi en pahalı kahraman olmayan piyade birimidir.",
+  "Töton Şövalyesi, Age of Empires'taki Hoplit hattıyla karşılaştırılabilir; ikisi de yavaş hareket eder, yüksek can puanına, çok yüksek saldırıya ve yakın dövüş zırhına, hatta kayda değer miktarda delici zırha sahiptir, ancak yalnızca Makedon olanın medeniyet bonusları sayesinde dönüşüme direnci ve daha yüksek delici zırhı vardır.",
+  "Elit Töton Şövalyesi, Pranckh büyük miğferinden, ortaçağ Alman armacılığından ve Şövalyelerin sanat eserlerinden ve diğer popüler medyadan esinlenen boynuzlu bir miğfer takar. Ayrıca zincir halkalı kürk omuzluk, eldiven ve kol koruyucu (rerebrace) giyer ve pelerininde sıradan birimdeki siyah haç yerine gümüş bir haç bulunur.",
+  "Çekici değerlere sahip olmasına rağmen Töton Şövalyesi, nispeten yavaş hızı nedeniyle en az kullanılan özel birimlerden biriydi; bu hız onu menzilli birimlere karşı savunmasız kılar (özellikle Tötonların özellikle iyi Elit Akıncıları olmadığından). Hızı, diğer değerleriyle birlikte sonraki yamalarda iyileştirildi.",
+  "Güncelleme 56005'ten beri \"put on your capes\" hile kodu oyuncunun tüm piyade birimlerini Elit Töton Şövalyesine dönüştürür."
+ ]
+}

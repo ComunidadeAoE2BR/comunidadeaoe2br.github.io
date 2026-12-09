@@ -1,0 +1,59 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "Elit Akıncı, Age of Empires II'de okçulara karşı etkili bir yaya okçu birimidir. Kale Çağı'na ulaşıldığında Okçuluk Binası'nda Akıncı birimi geliştirilerek elde edilir. Okçulara karşı saldırı bonusu vardır ve selefinden farklı olarak Okçu Süvarilere karşı ek bir saldırı bonusu da taşır. Ayrıca can puanı, saldırısı ve delici zırhı artmıştır. Bu sayede Elit Akıncılar, Kale Çağı'nın ötesinde de diğer menzilli birimlere karşı daha kullanışlı hale gelir.",
+  "Elit Akıncı, Türkler hariç tüm medeniyetlerde bulunur.",
+  "İmparatorluk Akıncısı, Vietnamlılar ve müttefiklerine özel geliştirmedir.",
+  "Elit Akıncı geliştirmesi özellikle +1 saldırı, +1 okçu karşıtı bonus hasar, +2 okçu süvari karşıtı bonus hasar, +1 delici zırh ve +1 menzil kazandırır. Geliştirmenin fiyatı makul ölçüde düşük olduğundan, neredeyse her zaman erken almaya değer.",
+  "Akıncılar çoğu zaman Okçu, Tüfekçi ve (bir dereceye kadar) Mızraklı Asker dışında her şeye karşı çok zayıftır. Saldırıları zayıf ve yavaş olduğu gibi bir de asgari menzilleri vardır; bu yüzden piyade ve süvariye neredeyse hiç hasar veremezler. Yine de okçulara karşı saldırı bonusları ve yüksek delici dayanıklılıkları, özellikle oyuncunun medeniyet bonusları piyadeye veya ağır süvariye fayda sağlıyorsa, okçu kullanan her rakibe karşı onları değerli kılabilir. Düşman okçularına karşılık vermek için üretilmedikleri sürece, her birim zayıf hasar verir. Elit Akıncıların Mızraklı Asker'e karşı da +4 saldırı bonusu vardır; bu sayede gruplar halinde yaklaşan Mızraklı Askerleri hızla eritebilirler, ama asgari menzilleri yine de onları savunmasız bırakır. Buna ve ucuz maliyetlerine bakılırsa, süvariye destek olarak çok iyi iş görürler.",
+  "Elit Akıncılar az sayıda olduklarında zayıf bir menzilli destek olsalar da son derece ucuzdur. Altın harcamadıkları için ıskarta birim sayılırlar ve tek bir salvoda birimleri öldürmeye yetecek kadar kalabalık gruplar halinde kolayca yığılabilirler. Birim kalabalığının büyüklüğü, düşman birimlerinin hepsine birden yaklaşmasını da engelleyerek geri kalanların ateş etmeye devam etmesini sağlar. Bu nedenle Elit Akıncı, altının azaldığı ve oyuncuların odun ile yiyecek ekonomisine güvenmek zorunda kaldığı geç oyunda özellikle önem kazanır. Ucuz birimlerin çatıştığı bir savaşta, Mızraklı Adam hattına karşı bonusları da daha da işe yarar hale gelir."
+ ],
+ "historia": [
+  "Orta Çağ ordularının çoğunda akıncılar, savaşın başında ileri sürülen ve çoğu zaman iki tarafın ağır süvarisi tarafından ezilen ayak takımıydı. Birkaç ordu ise düşman düzenini bozabilen, geri çekilebilen ve ana kuvveti yanlardan destekleyebilen seçkin akıncılar yetiştirirdi. Ana ordusunu destekleyecek seçkin akıncıları sahaya sürebilen bir ordu, bunu yapamayan bir orduya göre üstünlük sağlardı. Örneğin İsviçreliler, güçlerinin dörtte birine varan kısmını sık sık akıncı rolünde kullanırdı. Seçkin İsviçreli akıncılar, mızraklı piyadelerin saldırısından önce düşman birliklerinin düzenini bozarak İsviçreli mızraklı piyadelerin sıkı falanjlarına destek olurdu. Acil durumlarda akıncılar sıra sıra dizilmiş sivri mızrakların altına siper alabilir, ardından geri çekilen düşmanla çatışmak için yeniden ayağa kalkabilirdi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Elit Akıncıların Mızraklı Adam, Memluk veya Okçu Süvarilere karşı özel saldırı bonusları yoktur."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Elit Akıncılar Mızraklı Adam'a karşı +2 saldırı bonusu alır. 1.0b yamasıyla bu bonus +3'e çıkarıldı.",
+    "Elit Akıncılar Okçu Süvarilere karşı +2 saldırı bonusu alır."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle Elit Akıncılar yeni bir Akıncı zırh sınıfı kazanır."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle İmparatorluk Akıncısı geliştirmesinin maliyeti 300 odun, 450 altından 300 odun, 300 altına düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "95810 güncellemesiyle Elit Akıncının Mızraklı Adam'a karşı bonus saldırısı 3'ten 4'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Elit Akıncılar Memluklara karşı +2 bonus saldırı kazanır."
+   ]
+  }
+ ],
+ "trivia": [
+  "Akıncılar, yalnızca 60 kaynak maliyetiyle ve hiç altın harcamadan, Mızraklı Adam hattıyla birlikte tüm askeri birimler arasında en ucuz üçüncü birimdir; yalnızca Flaman Milis ve Karambit Savaşçısı'ndan (sırasıyla 55 ve 40 kaynak maliyetli, ancak ıskarta birim değiller) daha pahalıdır.",
+  "44725 güncellemesiyle tüm Yerli Amerikan medeniyetlerinin, Akıncıların savaş gücüne fayda sağlayan bir Kale Çağı özel teknolojisi vardır."
+ ]
+}

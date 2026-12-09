@@ -1,0 +1,170 @@
+{
+ "tipo": "unidade",
+ "titulo": "Villager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Villager_(Age_of_Empires_II)",
+ "visao": [
+  "El Aldeano es una unidad económica de Age of Empires II que se puede entrenar en el Centro urbano. Los Aldeanos son la columna vertebral de la economía de todas las civilizaciones y realizan tareas clave como recolectar recursos y construir edificios.",
+  "Es la única unidad económica que puede ser hombre o mujer: a cada Aldeano nuevo se le asigna el sexo al azar en el Centro urbano. Todas las civilizaciones, salvo los Chinos y los Mayas (que empiezan con seis y cuatro Aldeanos, respectivamente), comienzan una partida estándar con tres Aldeanos.",
+  "Como los Aldeanos son la columna vertebral de la economía, normalmente se recomienda crear Aldeanos hasta que su número llegue al 50% del límite de población (100 con las reglas estándar), aunque en las estrategias de boom es habitual llegar hasta el 65% (130 con las reglas estándar).",
+  "Al ser la columna vertebral de la economía, es importante salvar a los Aldeanos. Cuando los atacan unidades cuerpo a cuerpo, los jugadores pueden construir rápidamente cimientos alrededor de los Aldeanos para evitar que los golpeen. Cuando unidades a distancia atacan a los Aldeanos, se recomienda retirarse o refugiarse en un edificio cercano. Los Centros urbanos también tienen una función de Campana de la ciudad que hace que todos los Aldeanos en un radio de 23 casillas se refugien en el refugio más cercano. Al pulsar de nuevo la Campana de la ciudad, los Aldeanos de ese edificio vuelven al trabajo. La orden Todos de vuelta al trabajo envía de vuelta al trabajo a los Aldeanos refugiados en ese edificio y en los edificios cercanos.",
+  "Los Aldeanos tienen dos órdenes propias, Dejar recursos y Buscar refugio. Dejar recursos ordena al Aldeano que deposite los recursos que lleva en el punto de entrega válido más cercano y vuelva inmediatamente al trabajo. Esto agiliza el comienzo de la partida, sobre todo si el orden de construcción exige depositar recursos a la fuerza. Buscar refugio se comporta como la Campana de la ciudad, pero solo para los Aldeanos seleccionados.",
+  "Aunque rinden poco en condiciones de combate y dejan sus tareas cuando los atacan, unos pocos pueden resultar útiles si se colocan en la retaguardia de un ejército, ya que pueden reparar armas de asedio mecánicas y barcos dañados, o construir edificios militares para reforzar al ejército. Los Aldeanos españoles con Supremacía reciben un gran aumento en sus estadísticas de combate, lo que los hace viables para el combate a comienzos de la Edad Imperial.",
+  "Los Aldeanos tienen una potencia de fuego de guarnición de 2,5, lo que significa que cada Aldeano añade 2,5 puntos de ataque al edificio en el que se refugia. Cada vez que se supera un múltiplo de la potencia de fuego del edificio se añade otra flecha. Por ejemplo, la Torre de guardia también tiene una potencia de fuego de 2,5 (5 de ataque perforante cada 2 segundos), lo que significa que cada Aldeano refugiado en ella añade una flecha. Una Fortaleza tiene una potencia de fuego de 4 (8 de ataque perforante cada 2 segundos), lo que significa que añadir uno, dos, tres, cuatro y cinco Aldeanos puede añadir 0,625, 1,25, 1,875, 2,5 y 3,125 flechas, que luego se redondean hacia abajo para obtener el número real de flechas añadidas, que son 0, 1, 1, 2 y 3.",
+  "Desde la actualización 141935, investigar tecnologías que aumentan el ataque de todos los edificios también aumenta en la misma cantidad la potencia de fuego de guarnición de los Aldeanos, lo que garantiza que refugiar Aldeanos no dé un rendimiento desproporcionado. Esto es especialmente útil al refugiar Aldeanos en Centros urbanos e Iglesias fortificadas, que no solo son el lugar de refugio principal de los Aldeanos, sino que además tienen la misma potencia de fuego que la potencia de fuego de guarnición del Aldeano, lo que garantiza una flecha extra por cada Aldeano."
+ ],
+ "historia": [
+  "El gran porcentaje de la población de la Edad Media eran campesinos, siervos y humildes aldeanos que recogían los alimentos y hacían la mayor parte del trabajo. Sostenían a una clase relativamente pequeña de líderes religiosos y nobles que controlaban la riqueza y el poder de la comunidad. La vida del campesino y del siervo era dura, pero mejoró a medida que el feudalismo dio paso a sistemas sociales que permitían a los trabajadores conservar una mayor parte de su producción. Muchos campesinos pasaron a la clase media de las ciudades en crecimiento. Quienes se quedaron en las granjas vieron aumentar su producción y su riqueza gracias a la especialización y a muchas mejoras tecnológicas en la agricultura."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Aldeanos tienen +3 de ataque contra defensas de piedra.",
+    "Mongoles: los Cazadores trabajan un 50% más rápido.",
+    "Turcos: los Mineros de oro trabajan un 15% más rápido.",
+    "Godos: los Aldeanos tienen +6 de ataque contra armas de asedio. Los Aldeanos tienen +5 contra Jabalíes, Elefantes y Rinocerontes.",
+    "Los Aldeanos añaden 2,5 puntos de daño a los edificios cuando están refugiados. Este valor no se puede aumentar."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Aldeanos tienen +6 de ataque contra defensas de piedra.",
+    "Se introduce la Herejía.",
+    "Aztecas: los Aldeanos llevan +5 recursos.",
+    "Godos: los Aldeanos pierden el bonus de ataque contra armas de asedio.",
+    "Coreanos: al principio, los Aldeanos tienen +2 de línea de visión. Con el parche 1.0b, los Aldeanos tienen +3 de línea de visión.",
+    "Mayas: los recursos naturales duran un 20% más."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Aldeanos se pueden refugiar en arietes.",
+    "Francos: los Recolectores trabajan un 25% más rápido.",
+    "Incas: los Aldeanos se ven afectados por las tecnologías de la Herrería.",
+    "Indios: los Aldeanos son un 5%/10%/15%/20% más baratos en la Alta Edad Media/Edad Feudal/Edad de los Castillos/Edad Imperial. Los Pescadores trabajan un 15% más rápido y llevan +15 de comida.",
+    "Coreanos: los Aldeanos construyen fortificaciones un 33% más rápido.",
+    "Mayas: los recursos naturales duran un 15% más.",
+    "Eslavos: los Granjeros trabajan un 15% más rápido."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Indios: los Aldeanos son un 10%/15%/20%/25% más baratos en la Alta Edad Media/Edad Feudal/Edad de los Castillos/Edad Imperial.",
+    "Turcos: los Mineros de oro trabajan un 20% más rápido."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Coreanos: con el parche 5.8, las torres se construyen un 5% más rápido."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Coreanos: los Aldeanos ya no construyen fortificaciones más rápido.",
+    "Persas: en el lanzamiento, los Aldeanos de la Alta Edad Media se crean un 5% más rápido y el Telar se investiga un 5% más rápido en la Alta Edad Media. Con la actualización 36906, se revierten ambos cambios.",
+    "Eslavos: los Granjeros trabajan un 10% más rápido.",
+    "Jemeres: con la actualización 34699, los Granjeros ya no necesitan depositar su comida, sino que se suma automáticamente a las reservas del jugador. Este bonus también se aplica en las partidas con árbol tecnológico completo. Con la actualización 35584, el bonus ya no se aplica en las partidas con árbol tecnológico completo. Con la actualización 36906, los granjeros trabajan un 3% más despacio. Con la actualización 42848, los granjeros trabajan un 5% más despacio.",
+    "Vietnamitas: con la actualización 35584, las tecnologías que benefician la velocidad de trabajo y la capacidad de carga de los Aldeanos no cuestan madera.",
+    "Mongoles: con la actualización 35584, los Cazadores trabajan un 40% más rápido.",
+    "Con la actualización 36906, los Pescadores pueden dejar su comida en los Muelles.",
+    "Indios: con la actualización 36906, los Pescadores trabajan un 10% más rápido en lugar de un 15% y ya no llevan +15 de comida.",
+    "Con la actualización 37650, los Aldeanos y las Aldeanas tienen la misma duración de animación de ataque, de 1,275 segundos (ajustada desde 1,05 y 1,5 segundos, respectivamente).",
+    "Aztecas: con la actualización 42848, los Aldeanos llevan +3 recursos.",
+    "Portugueses: con la actualización 42848, las tecnologías que benefician a los Aldeanos se investigan un 30% más rápido como bonus de civilización."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Francos: los Recolectores trabajan un 15% más rápido.",
+    "Borgoñeses: al principio, las tecnologías económicas costaban los recursos normales. Con la actualización 47820, cuestan un 50% menos de comida.",
+    "Incas: con la actualización 47820, los Aldeanos solo se ven afectados por las tecnologías de la Herrería a partir de la Edad de los Castillos."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polacos: los Mineros de piedra generan un goteo de 0,5 de oro por piedra."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Borgoñeses: con la actualización 66692, las tecnologías económicas cuestan un 40% menos de comida. Con la actualización 78174, las tecnologías económicas cuestan un 33% menos de comida.",
+    "Polacos: con la actualización 73855, los Mineros de piedra generan un goteo de 0,33 de oro por piedra.",
+    "Portugueses: con la actualización 73855, los Recolectores generan un goteo de 0,33 de madera por comida. Como bonus de equipo, las tecnologías que benefician a los Aldeanos se investigan un 25% más rápido, lo que sustituye al bonus de civilización correspondiente.",
+    "Indostanos: originalmente, los Aldeanos costaban un 10/15/20/25% menos en la Alta Edad Media/Edad Feudal/Edad de los Castillos/Edad Imperial. Con la actualización 78174, los Aldeanos cuestan un 5/10/15/20% menos en la Alta Edad Media/Edad Feudal/Edad de los Castillos/Edad Imperial.",
+    "Bereberes: con la actualización 81058, el bonus de velocidad de movimiento de los Aldeanos se ajusta al 5% en la Alta Edad Media y al 10% de la Edad Feudal en adelante.",
+    "Con la actualización 81058, la investigación de Zapadores también añade +3 de daño adicional contra Arietes.",
+    "Malíes: con la actualización 81058, el bonus de que las Minas de oro duren un 30% más se cambia por que los Aldeanos dejen un 15% más de oro."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Malíes: con la actualización 87863, el bonus de que los Mineros de oro dejen más oro se reduce del 15% al 10%.",
+    "Con la actualización 93001, los Aldeanos ganan +6 de ataque contra la clase de armadura Asedio pesado."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Eslavos: con la actualización 95810, los Granjeros trabajan un 15% más rápido.",
+    "Persas: con la actualización 95810, los Aldeanos se crean un 5% más rápido en la Alta Edad Media y el Telar se investiga un 5% más rápido en la Alta Edad Media.",
+    "Indostanos: con la actualización 99311, los Aldeanos cuestan un -8%/-13%/-18%/-23% en la Alta Edad Media/Edad Feudal/Edad de los Castillos/Edad Imperial.",
+    "Con la actualización 99311, se introduce la Devoción."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Se introducen las órdenes Dejar recursos y Buscar refugio y se añaden al panel de órdenes del Aldeano."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Un Aldeano que recolecta de Ostras se llama Recolector de ostras.",
+    "Con la actualización 128442, está disponible la casilla Modo Antigüedad. Si se activa, pueden aparecer Ostras en los mapas aleatorios. Los Aldeanos pueden recolectar las Ostras y dejarlas en Muelles o en Campamentos mineros.",
+    "Con la actualización 141935, los Aldeanos añaden 2,5 puntos de daño a los edificios cuando están refugiados. Este valor aumenta al investigar la línea de tecnologías de Emplumado de flechas, Química y Torres esvanas.",
+    "Coreanos: con la actualización 141935, el bonus de civilización de línea de visión extra se convirtió en bonus de equipo."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Godos: con la actualización 153015, los Aldeanos ya no tienen +5 de ataque contra Jabalíes, Elefantes y Rinocerontes."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Turcos: con la actualización 162286, el bonus de civilización de que los Mineros de oro trabajen más rápido aumenta del 20% al 25%.",
+    "Shu: con la actualización 162286, el bonus de civilización de que los Leñadores generen comida además de madera se reduce del 9% al 7%."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Un Aldeano que recolecta de Ostras se llama Perlero."
+   ]
+  }
+ ],
+ "trivia": [
+  "El estado predeterminado del Aldeano es cuando su nombre es simplemente Aldeano, algo que solo se ve cuando se produce un Aldeano por primera vez (sin fijar un punto de reunión con una tarea) y mientras ataca a un enemigo o a un animal no cazable. Como los Aldeanos no recolectan recursos mientras atacan y cambian a otro estado si se les asigna cualquier otra tarea, este estado suele ser irrelevante. Este estado muestra una tasa de trabajo de 60, que se explica en la sección anterior.",
+  "Los Aldeanos asignados a zorros también se llamarán simplemente Aldeano. Atacan a los zorros con su ataque cuerpo a cuerpo y no con su arco y flecha como con los animales cazados, pero luego cambian al modelo de arco y flecha mientras recolectan oro del zorro, que es el que se usa al recolectar de animales cazados, y siguen llamándose Aldeano.",
+  "La tasa de trabajo del constructor representa cuántos segundos de construcción transcurren mientras el Aldeano trabaja. De forma predeterminada, la tasa es 1 (60 por minuto). Tecnologías como la Grúa la cambian a 1,2 (72 por minuto). Para los Españoles, la tasa es 1,3 (78 por minuto).",
+  "Los Aldeanos eran la única unidad del juego que podía ser hombre o mujer. Sin embargo, con el lanzamiento de Lords of the West, este rasgo exclusivo pasó a compartirse con la Milicia flamenca.",
+  "El Aldeano es una de las solo cuatro unidades terrestres entrenables que tienen dos o más diseños distintos; las otras son el Monje, la Carreta de mercancías y la Milicia flamenca.",
+  "Los Aldeanos y las Aldeanas usan armas diferentes cuando luchan o recolectan. Los Aldeanos usan un puñal, mientras que las Aldeanas usan un cuchillo. En la Definitive Edition, los Aldeanos usan una espada makhaira.",
+  "La Aldeana es una de las solo cuatro unidades femeninas normales del juego; las otras son la Guardiana gbeto, la Milicia flamenca femenina y el Monje sudamericano.",
+  "Con solo 25 puntos de vida base, el Aldeano es la más débil de todas las unidades.",
+  "Desde la actualización 81058, se añade una nueva opción en los ajustes, en la pestaña Juego, con la que el jugador puede activar los \"Indicadores de inactividad\", que cambia los sprites de los Aldeanos inactivos añadiéndoles un llamativo signo de exclamación encima. Se puede activar o desactivar en partidas en curso. Antes de esto, había cambios gráficos similares solo como mods creados por usuarios.",
+  "Desde la actualización 107882, el código de trucos \"grab your pitchforks\" convierte a todos los Aldeanos del jugador en Milicia flamenca, mientras que el código \"flemish reformation\" convierte a todos los Aldeanos del jugador en Monjes."
+ ]
+}

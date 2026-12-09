@@ -1,0 +1,52 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champi Scout",
+ "url": "https://ageofempires.fandom.com/wiki/Champi_Scout",
+ "visao": [
+  "Champi Öncüsü, Age of Empires II: Definitive Edition - The Last Chieftains'te Kışla'da eğitilebilen bir piyade öncü birimidir. Hızlı, okçulara karşı dayanıklı bir genelci birimdir ve ayrıca Karakol inşa edebilir. Yalnızca İnkalarda, Mapuçelerde, Muiscalarda ve Tupilerde bulunan bölgesel bir birimdir.",
+  "Sıradan karşılığı olan Milis'in aksine, Champi Öncüsüne erişimi olan medeniyetler başlangıç keşif birimi olarak bir tane alır. Bu rolde Champi Öncüleri hareket hızı ve Görüş Alanı bakımından Öncü Kartallarla karşılaştırılabilir, ancak Milis veya Öncü Kartallardan farklı olarak Champi Öncüsü Karakol inşa edebilir.",
+  "Askeri açıdan Champi Öncüsü, bazı farklarla Milis'e benzer şekilde Karanlık Çağ baskını için kullanılabilir. Champi Öncüsü drush'ı, küçük bir Champi Öncüsü grubunu hızla eğitip düşman üssüne göndererek onları rahatsız etmeyi, ekonomik faaliyetlerini aksatmayı ve çoğu zaman erken sur yapımını engellemeyi içerir. Köylüleri öldürmek öncelik değildir. Oyuncunun öncüsü, kaçan düşük can puanlı Köylülerin yolunu kesmek için kullanılır; böylece Champi Öncüleri onları öldürmeye çalışabilir. Karanlık Çağ'ın son derece zayıf kasaba savunma yetenekleri düşünüldüğünde, oyuncu rakiplerine baskın yapabilirse bu taktik uygulanabilirdir. Düşman Köylüleri yine de saldırabilir, ancak Dokuma Tezgahı olmadan oyuncunun Champi Öncüleri tarafından çok hızlı biçimde devrilirler. Yine de dikkatli olmak tavsiye edilir, çünkü Dokuma Tezgahı olan düşman Köylüleri ilk darbeyi indirmeyi başarırsa veya Şehir Merkezi'ne sığınırsa saldırganlarını yenebilir. Genellikle bir drush'ın amacı düşmanın sur örmesini aksatmak ve/veya oyuncunun sur örmesi için ekstra zaman kazandırmaktır. İlk durumda oyuncular drush'larının ardından hızlı bir Feodal Çağ'a geçmeli ve Köylüleri, öncüleri ve surları daha hızlı öldürmeye yardımcı olan Champi Koşucusu gelişimini almalıdır.",
+  "Champi Öncüleri, bir fazla delici zırha, daha iyi hareket hızına ve geniş bir Görüş Alanına sahip olduklarından menzilli saldırılara karşı Milisten daha iyidir, ancak daha az can puanları olduğundan diğer yakın dövüş birimlerine karşı genellikle daha kötü performans gösterir. Altın maliyeti ve eğitim süreleri, Champi Öncüsü baskınını Milis baskınından biraz daha zor hale getirir.",
+  "Champi Öncüsüne erişimi olan her medeniyetin, kullanımlarını biraz farklılaştırabilecek özellikleri vardır.",
+  "İnka Champi Öncüleri Karanlık Çağ'da %15 daha az yiyeceğe mal olur ve bu da onları eğitmeyi biraz kolaylaştırır. İnkaların Karakol için taş indirimi vardır.",
+  "Mapuçe Champi Öncüleri Karanlık Çağ'da en genel olanlardır, çünkü birime uygulanan tüm bonuslar sonraki çağlarda gelir.",
+  "Muisca Champi Öncülerinin Karanlık Çağ'da doğrudan bonusları yoktur, ancak dakikada 5 can puanı iyileştirebilen Yerleşimleri vardır ve bu, oyuncunun drush'ını gerçekleştirmesine yardımcı olur, çünkü Champi Öncüleri biraz hasar alıp en yakın Yerleşim'e çekilerek iyileşebilir.",
+  "Tupi Champi Öncüleri, kendilerine yatırılan kaynakların %15'ini geri verir; bu yüzden drush başarısız olursa ve oyuncu Champi Öncülerini kaybederse yatırımının bir kısmını geri alır."
+ ],
+ "historia": [
+  "Genellikle taş, bakır, tumbaga veya hatta saf altından yapılmış yuvarlak veya yıldız biçimli bir başlığa sahip champi gürzü, popüler bir yakın dövüş silahıydı. Ağır hasar verir ama taşıyıcısını yavaşlatmayacak kadar küçük kalırdı. Bu savaşçılar çevikti; baskınlarda ağır hasar verir ve cephe hattında güvenilir biçimde görev yaparlardı. Pamuktan veya lama yününden yapılmış zırhlar ve kalkanlarla korunan bu savaşçılar, sıradan yayların veya sapanla atılan taşların menzilli saldırılarına karşı dayanıklıydı ve bu da onları çok yönlü ve ürkütücü savaşçılar kılıyordu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Çıkışta Champi Öncüleri 45 yiyecek, 25 altına mal olur ve 30 saniyede eğitilir.",
+    "Champi Öncülerinin 4 saldırısı, şok piyadelere karşı +1 saldırısı vardır ve süvarilere ve deve birimlerine karşı saldırı bonusları yoktur. Hareket hızları 1.1'dir.",
+    "Champi Öncüleri 15 saniyede bir Karakol inşa edebilir.",
+    "Champi Koşucusu gelişiminin maliyeti 100 yiyecek, 60 altındır ve araştırılması 40 saniye sürer.",
+    "Güncelleme 170934 ile:",
+    "Champi Öncüleri 50 yiyecek, 25 altına mal olur ve 45 saniyede eğitilir.",
+    "Champi Öncülerinin 3 saldırısı, şok piyadelere karşı +3 saldırısı, süvarilere karşı +1 ve deve birimlerine karşı +1 saldırısı vardır.",
+    "Hareket hızı 1.0'a düşürülür.",
+    "Champi Öncüleri bir Karakolu 30 saniyede inşa edebilir.",
+    "Champi Koşucusu gelişiminin maliyeti 120 yiyecek, 60 altındır ve araştırılması 50 saniye sürer.",
+    "Güncelleme 177723 ile:",
+    "Champi Öncüleri 42 saniyede eğitilir.",
+    "Champi Koşucusu gelişiminin maliyeti 90 yiyecek, 60 altındır ve araştırılması 40 saniye sürer."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Güncelleme 188329 ile Champi Öncüleri süvarilere ve deve birimlerine karşı +2 saldırıya sahiptir."
+   ]
+  }
+ ],
+ "trivia": [
+  "Champi Öncüsü hattı, Karanlık Çağ'da başlayan ilk bölgesel birim hattıdır.",
+  "Milis hattının yerine geçtiği için Champi Öncüsü, Karanlık Çağ'da eğitilebilen tek öncüdür. Dolayısıyla Feodal Çağ'da aktif olarak geliştirilebilen tek başlangıç öncüsüdür.",
+  "Güncelleme 188329 ile Champi Öncüleri ve Koşucuları, çoğu şok piyadeye ve atlı birime karşı aynı saldırıya sahiptir. Bunun nedeni, birincisinin 3 (temel) + 3 (şok piyadelere karşı saldırı bonusu)/2 (atlı birimlere karşı saldırı bonusu) saldırıya, ikincisinin ise 5 + 1/0 saldırıya sahip olmasıdır.",
+  "Champi Koşucusunun saldırı değerleri Zırhlı Atlılara, Sicilya atlı birimlerine ve Bengal fillerine karşı daha iyidir.",
+  "Champi Öncüsünün saldırı değerleri ağır zırhlı birimlere karşı daha iyidir."
+ ]
+}

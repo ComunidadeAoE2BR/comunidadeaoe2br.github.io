@@ -1,0 +1,48 @@
+{
+ "tipo": "unidade",
+ "titulo": "Longbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Longbowman_(Age_of_Empires_II)",
+ "visao": [
+  "Der Langbogenschütze ist die einzigartige Einheit der Briten in Age of Empires II. Er ist ein Bogenschütze zu Fuß mit zusätzlichem Angriff.",
+  "Langbogenschützen können in der Imperialzeit zu Elite-Langbogenschützen aufgerüstet werden.",
+  "Langbogenschützen und britische Arbalestenschützen funktionieren sehr ähnlich. Daher gelten die Taktiken für beide, sofern nichts anderes angegeben ist.",
+  "Wie alle Bogenschützeneinheiten arbeiten Langbogenschützen am besten in der Gruppe. Ein einzelner Langbogenschütze stellt keine große Bedrohung dar, eine Gruppe jedoch kann eine tödliche Streitmacht sein, da sie gegnerische Truppen aus großer Entfernung niedermähen kann, bevor diese überhaupt angreifen können. Langbogenschützen, die hinter Mauern feuern, können sich bei der Verteidigung der Basis als wertvoll erweisen.",
+  "Mit dem Schutz von Infanterie oder Kavallerie können britische Bogenschützen zu Fuß gegen die meisten Einheiten die Stellung halten und den gegnerischen Truppen furchtbare Verluste zufügen, während sie die Frontkämpfer unterstützen. Eine Gruppe von ihnen kann auch Hit-and-Run-Techniken anwenden und den nächsten Gegner töten, während sie sich ständig zurückziehen. Natürlich können sie das nicht so wirksam wie Berittene Bogenschützen, und besonders gegen Kavallerie werden sie Mühe haben.",
+  "Da den Briten der Daumenring fehlt, schießen sie langsamer als die Bogenschützen anderer Zivilisationen und haben nicht die 100 % Treffsicherheit, was ein beträchtlicher Nachteil sein kann. Andererseits kann das Fehlen des Daumenrings verhindern, dass ein Ziel überkillt wird, wenn die Gruppe das Feuer auf einzelne Ziele konzentriert. Die meisten Pfeile treffen ihr Ziel, während verirrte Pfeile nahe Gegner beschädigen können. Diese Ungenauigkeit kann den britischen Bogenschützen zu Fuß einen schwachen Angriff ähnlich einem Flächenschaden verleihen.",
+  "Gegen massierte schwere Belagerungswaffen wie Belagerungsonager oder Schwere Skorpione kann die große Reichweite der Bogenschützen genutzt werden, um eine Belagerungswaffe nach der anderen zu zerstören, statt sie nach Belieben feuern zu lassen. Andernfalls machen die Belagerungsmaschinen die Bogenschützen mit wenigen Schüssen schnell platt, sobald sie in Schussweite kommen.",
+  "Eine Gruppe britischer Bogenschützen zu Fuß kann als Belagerungsoption dienen, wenn der Spieler mit einem Sarazenen im Team ist, da die Bogenschützen einen zusätzlichen Angriffsbonus gegen normale Gebäude erhalten und sie schneller niederreißen können, während sie sie zugleich an Reichweite übertreffen. Teutonische Burgen, koreanische Haupttürme und türkische Kanonentürme sind die einzigen Verteidigungsbauten, die das Feuer erwidern können. Dennoch sollten zu Belagerungen immer Triboks mitgebracht werden, zumal seit der Einführung von Warwolf in The Forgotten.",
+  "Normale Langbogenschützen haben dieselbe Reichweite wie Armbrustschützen, aber ihre Elite-Version bringt im Vergleich zum Arbalestenschützen +1 Angriff, Reichweite und Fernkampfrüstung mit. Mit weiteren Reichweitenerhöhungen durch Technologien der Schmiede, Freisassen und den Bonus der britischen Zivilisation (+1 Reichweite in der Ritterzeit und weitere +1 in der Imperialzeit, insgesamt +2) können Elite-Langbogenschützen bis zu 12 Reichweite erreichen, ein beispielloser Wert unter den Bogenschützeneinheiten. Das ermöglicht es ihnen, Burgen, Türme, Onager, Galeonen und alle anderen Bogenschützeneinheiten zu übertreffen. Der zusätzliche Angriff und der Reichweitenvorteil sind angenehm, doch weil sie Burgen benötigen und die Briten schneller arbeitende Schießstände haben, sind Langbogenschützen schwerer massenhaft zu produzieren und werden nur im sehr späten Spiel eingesetzt, wenn die Spieler über genügend Burgen verfügen."
+ ],
+ "historia": [
+  "Der Langbogen war sehr groß, 5 bis 6 Fuß lang, und wurde aus einem einzigen Stück Holz gefertigt, meist Eibe. Er verschoss 3 Fuß lange Pfeile über große Entfernung und konnte in den Händen eines Meisters äußerst treffsicher sein. Eduard I. (Langbein) von England erkannte den Wert dieser Waffe, und die Engländer setzten danach in ihren mittelalterlichen Heeren große Kontingente von Langbogenschützen ein. Alle Sportarten außer dem Bogenschießen waren in Britannien sonntags verboten, damit die Bogenschützen übten. Der Langbogen wurde wirksam für Salven auf große Entfernung gegen massierte Truppen eingesetzt und verschoss dünne, spitze Pfeile, sogenannte Bodkins, die Rüstungen durchschlagen konnten. Die Pfeile wurden von Tausenden Bogenschützen gleichzeitig abgefeuert und auf ein weit entferntes Gebiet statt auf ein bestimmtes Ziel gerichtet. Gegnerische Truppen in diesem Gebiet mussten die Salve ohne Deckung außer ihren Rüstungen und Schilden hinnehmen. Die Salve verursachte Verluste und senkte die Moral des Feindes. Die berühmtesten Beispiele dieser Taktik waren die großen englischen Siege bei Crécy, Poitiers und Azincourt im Hundertjährigen Krieg. Französische Ritter erinnerten sich mit Grauen an das entsetzliche Geräusch Tausender fliegender Pfeile und an den Himmel, der von ihren Schäften dunkel wurde."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Langbogenschützen werden in 19 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Langbogenschützen erhalten einen Angriffsbonus von +2 gegen Speerkämpfer.",
+    "Freisassen wurde eingeführt. Es ist in der Imperialzeit verfügbar."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Langbogenschützen werden in 18 Sekunden ausgebildet.",
+    "Freisassen wurde in die Ritterzeit verschoben."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mittelalterliche englische Langbögen erforderten wegen ihrer sehr hohen Zugkraft viel Kraft beim Spannen: Sie reichte von 100 bis 200 Pfund, der durchschnittliche Bogen lag bei 120 bis 160 Pfund. Diese Zugkraft erklärt die unglaubliche Durchschlagskraft des Langbogens in der Schlacht.",
+  "Die Langbogenschützen in Age of Empires II werden fälschlicherweise mit Köchern auf dem Rücken dargestellt, obwohl historische englische Langbogenschützen ihre Pfeiltaschen hinter der Hüfte trugen oder die Pfeile einfach in den Gürtel steckten (aber nie auf dem Rücken).",
+  "Der Langbogenschütze war der einzige einzigartige Bogenschütze, dessen Zivilisation keinen Zugang zum Daumenring hatte, bis mit The Mountain Royals der Kompositbogenschütze eingeführt wurde.",
+  "Langbogenschützen waren die Bogenschützen Englands und von Wales und zeichneten sich durch mächtigen Schaden und sehr große Reichweite aus. Diese Soldaten waren oft entscheidend für ihre Siege.",
+  "In Wirklichkeit hatte der englische Langbogen keine größere Reichweite als der asiatische Kompositbogen. Langbogenschützen haben im Spiel nur aus Gründen des Spielverlaufs eine so große Reichweite."
+ ]
+}

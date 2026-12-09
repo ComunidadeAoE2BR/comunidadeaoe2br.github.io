@@ -1,0 +1,140 @@
+{
+ "tipo": "unidade",
+ "titulo": "Pikeman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Pikeman_(Age_of_Empires_II)",
+ "visao": [
+  "Mızraklı Asker, Age of Empires II'de Kale Çağı'na ulaşıldığında Kışla'da Mızraklı Adam'dan geliştirilebilen bir piyade birimidir. Kışla'da ve Sicilyalılar tarafından Donjon'larda da eğitilebilirler. Mükemmel bir süvari karşıtıdır, ancak süvari dışındaki her şeye, özellikle okçulara karşı zayıftır; bunu, oyundaki en ucuz askeri birimlerden biri olarak telafi eder. Ayrıca eğitilmeleri için altın gerekmez, bu da onları değersiz (trash) birimler yapar.",
+  "Mızraklı Askerler, Gurjaralar ve Türkler hariç tüm medeniyetlerde mevcuttur.",
+  "Mızraklı Asker, süvarilere karşı olağanüstü performans gösterir: Şövalyelere +22, Deve Binicilerine +18 ve Savaş Fillerine +47 bonus hasar verir. Bu, saldırıda %45'ten fazla artıştır (Mızraklı Adam sırasıyla +15/+12/+30 verir) ve sağlam +10 can puanıyla birleştiğinde Mızraklı Adamlardan geliştirilmelerini son derece önemli kılar. Ancak yine de Mızraklı Adam'ın düşman süvarilerini (filler hariç) savaşa zorlayamama özelliğini korurlar. Bu nedenle, Deve Binicilerine erişimi olan medeniyetler için Şövalyelere karşı Deve Binicileri tercih edilir.",
+  "Mızraklı Askerler, ordusunu süvari birimlerine dayandıran oyunculara saldırırken veya süvari baskınlarına karşı savunma yaparken faydalıdır. Ancak kırılganlıkları nedeniyle gruplar halinde hareket etmelidirler. Kuşatma silahlarını düşman yakın dövüş süvarilerine karşı koruyabildikleri için onlara mükemmel bir tamamlayıcıdır. Süvari dışındaki düşman birimlerini yenmek için saldırı güçleri yetersiz olabilse de bir askeri birimin olabileceği kadar ucuz oldukları için top yemi olarak hizmet edebilirler."
+ ],
+ "historia": [
+  "Mızraklıların süvarilere karşı başarısı, kullandıkları teçhizatta ve taktiklerde yeniliklere yol açtı. Mızraklı Askerler, büyük ağır süvari orduları çıkaracak kaynağa sahip olmayan kasabaların ve toplulukların bir yeniliğiydi. Pike'lar ucuzdu ve eğitimle oldukça etkili olabilirdi. Önemli bir değişiklik, silah sapının uzatılmasıydı. Mızrak 6 ila 8 fit uzunluğundayken pike'ın sapı 18 fit'e kadar uzanırdı. Daha uzun silah, ön saftaki adamların bedenlerinin ötesine daha fazla mızrak ucunun uzatılabilmesi anlamına geliyordu. Mızraklı Askerler, Kundaklı Yaycılar veya Tüfekçilerle birleşerek kullanışlı bir birleşik silah birimi oluşturdu. Mızraklı Askerler süvarilerin grubu ezip geçmesini engellerken, menzilli birlikler düşmana uzaktan kayıp verdirdi. Birlikte çalışan bu kombinasyon, çağın sonunda savaş alanlarına hâkim oldu. Ateşli silahlar Orta Çağ'dan sonra geliştikçe Mızraklı Asker bileşenine duyulan ihtiyaç azaldı. Süngü, pike bileşenini eskitti ve tüfekçinin kendini süvarilere karşı savunmasına imkân tanıdı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Mızraklı Askerlerin gemilere karşı saldırı bonusu yoktur.",
+    "Mızraklı Askerler standart piyade karşıtı bonus hasarı alır.",
+    "Gotlar: Mızraklı Askerler Kale/İmparatorluk Çağı'nda %15/%25 daha ucuzdur ve Standart Binalara karşı ekstra +1 saldırıya sahiptir.",
+    "Vikingler: Mızraklı Askerlerin Kale/İmparatorluk Çağı'nda %15/%20 daha fazla can puanı vardır."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Deve birimleri gemi zırh sınıfına taşındığı (süvari zırh sınıfından) için Mızraklı Askerler bu sınıfa karşı +11 saldırı bonusu alır. Dolayısıyla deve birimlerine karşı saldırı bonusu +22'den +11'e düşürüldü, gemilere karşı saldırı bonusu ise 0'dan +11'e çıkarıldı.",
+    "Mızraklı Askerler, savunma yapılarından ve okçulardan Mızraklı Adam karşıtı hasar alır.",
+    "Tüm yaya okçular onlara karşı +2 saldırı bonusu verir.",
+    "(Ağır) Okçu Süvariler ve (Elit) Mangudai onlara karşı +1 saldırı bonusu verir.",
+    "Kuleler ve Kaleler (yalnızca ana oklar) onlara karşı +2 saldırı bonusu verir.",
+    "1.0b yamasıyla tüm Okçuluk Binası birimleri onlara karşı ek +1 saldırı bonusu verir.",
+    "1.0b yamasıyla Parthialı Taktikleri'ne sahip (Ağır) Okçu Süvariler ve (Elit) Mangudai onlara karşı ek +4 ve +2 saldırı bonusu verir.",
+    "Dalalet eklendi.",
+    "Aztekler: Süs Savaşları eklendi.",
+    "Gotlar: 1.0b yamasıyla Mızraklı Askerler %35 daha ucuzdur. Perfüzyon eklendi."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Mızraklı Askerlerin gemilere karşı +16 saldırısı vardır."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Kundakçılık eklendi.",
+    "Etiyopyalılar: Teberli Piyade geliştirmesi ücretsizdir.",
+    "Vikingler: 4.8 yamasıyla Klan Şefleri Mızraklı Askerleri etkiler. Mızraklı Askerlere deve birimlerine karşı +2 saldırı verir."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.7 yamasıyla:",
+    "Mızraklı Askerler deve birimlerine karşı +18 hasar verir.",
+    "Etiyopyalılar: Teberli Piyade geliştirmesi artık ücretsiz değildir.",
+    "Vikingler: Klan Şefleri, Mızraklı Askerlere deve birimlerine karşı ekstra +4 saldırı verir.",
+    "5.8 yamasıyla Balıkçı Gemisi zırh sınıfı gemi zırh sınıfından ayrıldı. Mızraklı Askerlerin yeni zırh sınıfına karşı bonusu, gemi zırh sınıfına karşı olanla aynıdır."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "İz Sürme kaldırıldı; bunun yerine tüm piyadeler Feodal Çağ'dan itibaren +2 Görüş Alanı alır.",
+    "Bulgarlar: Başlangıçta takım bonusu Demirci'ye %50 çalışma hızı artışı veriyordu. 42848 güncellemesiyle bu %80 çalışma hızı artışına değiştirildi.",
+    "Ayrıca 42848 güncellemesiyle Mızraklı Askerlere fayda sağlayan Demirci teknolojileri -%50 yiyeceğe mal olur.",
+    "Koreliler: Mızraklı Askerler -%15 odun maliyetindedir. 39284 güncellemesiyle -%20 odun maliyetindedir.",
+    "Gotlar: 36202 güncellemesiyle maliyet bonusu Kale/İmparatorluk Çağı'nda %30/%35'tir ve Standart Binalara karşı bonus hasar Kale/İmparatorluk Çağı'nda +2/+3'tür. Gotlar Kundakçılığa erişimi kaybeder.",
+    "Tötonlar: 35584 güncellemesiyle Kale Çağı'ndan başlayarak Kışla birimleri +1 zırh kazanır. 36906 güncellemesiyle İmparatorluk Çağı'nda bir +1 zırh daha alırlar.",
+    "Litvanyalılar: Başlangıçta Kule Kalkanları +1 delici zırh veriyordu. 36906 güncellemesiyle +2 delici zırh verir.",
+    "Portekizliler: 42848 güncellemesiyle Mızraklı Askerlere fayda sağlayan teknolojiler, medeniyet bonusu olarak %30 daha hızlı araştırılır."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Vikingler: 56005 güncellemesiyle Mızraklı Askerlerin %20 daha fazla can puanı vardır."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilyalılar: 66692 güncellemesiyle Mızraklı Askerler yalnızca %33 bonus hasara direnir.",
+    "Portekizliler: 73855 güncellemesiyle Mızraklı Askerlere fayda sağlayan teknolojiler, takım bonusu olarak %25 daha hızlı araştırılır.",
+    "81058 güncellemesiyle:",
+    "Mızraklı Asker geliştirmesi 35 saniye sürer ve 160 yiyecek, 90 altına mal olur.",
+    "Inca: Mızraklı Askerler Kale/İmparatorluk Çağı'nda -%25/-%30 yiyeceğe mal olur.",
+    "Malaylar: Piyade zırh geliştirmeleri ücretsizdir.",
+    "Sicilyalılar: Donjon'lar artık Mızraklı Asker eğitebilir."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Çinliler: 87863 güncellemesiyle Mızraklı Askerlere fayda sağlayan teknolojiler Feodal/Kale/İmparatorluk Çağı'nda %5/%10/%15 daha ucuzdur.",
+    "Koreliler: 87863 güncellemesiyle Mızraklı Askerler -%50 odun maliyetindedir."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Inca: 99311 güncellemesiyle Mızraklı Askerler Kale/İmparatorluk Çağı'nda -%20/-%25 yiyeceğe mal olur."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle:",
+    "Gotlar: Mızraklı Askerler Kale/İmparatorluk Çağı'nda %25/%30 daha ucuzdur.",
+    "Slavlar: Kundakçılık ücretsizdir."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle:",
+    "Donjon'lar Mızraklı Askerleri Teberli Piyadelere geliştirebilir.",
+    "Mızraklı Askerin Memluk zırh sınıfına karşı bonus hasarı 11'den 7'ye düşürüldü.",
+    "Sicilyalılar: Mızraklı Askerler %40 bonus hasara direnir."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Balıkçı Gemisi zırh sınıfı gereksiz hale getirildi ve Mızraklı Askerlerin buna karşı artık hiçbir bonusu yoktur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mızraklı Adam hattı birimleri, yalnızca 60 kaynağa mal olan ve altın gerektirmeyen, Akıncı hattıyla birlikte tüm askeri birimler arasında ikinci en ucuz birimdir; yalnızca Karambit Savaşçısı'nın (40 kaynağa mal olur ancak değersiz bir birim değildir) gerisindedir.",
+  "Mızraklı Adam hattı birimleri, hiçbir temel delici zırhı olmayan tek değersiz (trash) birimler ve aynı zamanda tek sıradan piyade birimleridir.",
+  "Mızraklı Asker bir Kale Çağı birimi olsa da hiçbir geliştirmesi yoksa Dokuma Tezgahı'na sahip bir Köylüye açık ara yenilir.",
+  "Adları Mızraklı Asker olsa da silahları aslında bir pike değil, glaive-guisarme'dir; bunu silahın geniş bıçağı ve kancası açıkça gösterir. Gerçek pike'lar mızraklara benzer ancak belirgin biçimde daha uzundur.",
+  "Mızraklı Askerler, gemilerle aynı zırh sınıfında olduğu için hile birimi Saboteur'a karşı bonus hasar verir (The Conquerors'tan beri).",
+  "Mızraklı Adamlar ve Mızraklı Askerler, Age of Empires'taki Demir Çağı Köylüleriyle aynı saldırı animasyonunu kullanır.",
+  "Tam geliştirilmiş Malili Mızraklı Asker, tam geliştirilmiş Türk Mızraklı Adamı tarafından yenilebilir."
+ ]
+}

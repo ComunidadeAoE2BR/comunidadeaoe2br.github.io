@@ -1,0 +1,87 @@
+{
+ "tipo": "unidade",
+ "titulo": "Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "Akıncı, Age of Empires II'de Okçuluk Binası'nda üretilebilen, okçulara karşı etkili bir yaya okçu birimidir. Akıncılar, Age of Empires'taki Sapancı'ya benzer.",
+  "Akıncılar okçular ve mızraklı adamlar dışında her şeye karşı çok zayıftır. Saldırıları zayıf ve yavaş olduğu gibi bir de asgari menzilleri vardır; bu yüzden piyade ve süvariye neredeyse hiç hasar veremezler. Ancak okçulara karşı saldırı bonusları, özellikle oyuncunun medeniyet bonusları piyadeye veya ağır süvariye fayda sağlıyorsa, okçu kullanan her rakibe karşı onları değerli kılabilir. Okçu karşıtı rollerine, düşmanın delici saldırılarından gelen hasarı büyük ölçüde azaltabilen etkileyici temel delici zırhları büyük katkı sağlar.",
+  "Düşman okçularına karşılık vermek için üretilmedikleri sürece Akıncılar zayıf bir menzilli destektir. Bu yüzden rakipler ağırlıklı olarak okçu birimlerine yönelmedikçe Akıncı üretmekten kaçınılmalıdır.",
+  "Akıncılar altın harcamadıkları için ıskarta birim sayılırlar ve bu nedenle altının azaldığı, oyuncuların odun ile yiyecek ekonomisine güvenmek zorunda kaldığı geç oyunda özellikle önem kazanırlar. Ayrıca ucuz maliyetleri ve hızlı üretim süreleri sayesinde (bazı durumlarda) salt çokluk yoluyla rakibi ezmek mümkündür.",
+  "Akıncılar Mızraklı Adam'a karşı bonus hasar verse de Mızraklı Adamlar onların asgari menzilinden yararlanabilir. Az sayıda olduklarında Mızraklı Adamlar Akıncıları yenebilir, ancak büyük gruplarda Akıncılar kazanır."
+ ],
+ "historia": [
+  "Orta Çağ'ın birçok ordusu, zırhlı savaşçılardan oluşan ana kuvvete destek olarak hafif zırhlı akıncılar kullanırdı. Bunların kontrolü zor olabilir ve savaş alanında pek bir değerleri olmayabilirdi, ama bazı ordular onları etkili biçimde kullandı. Akıncılar ana savaş hattının önüne yerleştirilir ve düşmanla yaylar, sapanlar ve cirit ile çatışırdı. Amaç, ana savaş hatları çarpışmadan önce düşman gücünün düzenini bozmak ve kayıp verdirmekti. Akıncılar sonra ana savaşın yan tarafına çekilir ve uygun düştükçe düşmanı rahatsız ederdi. Zırhlı adamlardan daha hızlı hareket edebildikleri için yenilmiş bir düşmanın takibinde de işe yarayabilirlerdi. Ancak silahşorlara karşı savaşta yakalanırlarsa direnemez, çabucak bozguna uğrarlardı.",
+  "Akıncılar, kendi saflarındaki çok daha büyük bir birliğin önünde veya yanında kullanılan, düşmanı rahatsız etmek ya da kendi birliklerini düşmanın benzer saldırılarından korumak için akıncı hattına dizilen piyade ve hatta süvari askerleriydi. Savaş alanında hızlı hareket edebilmeleri için genellikle hafif zırhlı olurlardı ve çoğunlukla daha uzun menzilli ateşli silahlar taşırlardı. Daha eski savaşlarda akıncılar çoğu zaman savaşın başında sahaya sürülen ve sonra iki tarafın süvarisi tarafından ezilen ayak takımıydı. Ancak savaş geliştikçe akıncılar, kaçan orduları rahatsız eden ve ganimet ele geçiren değerli bir unsur haline geldi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Akıncıların Mızraklı Adam, Okçu Süvari ve Memluklara karşı özel bir saldırı bonusu yoktur.",
+    "Elit Akıncı geliştirmesi 250 odun, 160 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Akıncılar Mızraklı Adam'a karşı +2 saldırı bonusu alır. 1.0b yamasıyla bu bonus +3'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "İtalyanlar: Pavise, Akıncılara +1 yakın dövüş / +1 delici zırh verir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "4.8 yamasıyla Elit Akıncı geliştirmesi 200 odun, 100 altına mal olur.",
+    "Etiyopyalılar: Başlangıçta tüm yaya okçular %15 daha hızlı ateş ediyordu. 4.8 yamasıyla Akıncıların ateş hızı artık yükselmiyor.",
+    "İtalyanlar: 4.8 yamasıyla Pavise artık Akıncıları etkilemiyor."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Elit Akıncı geliştirmesinin maliyeti 230 odun, 130 altına çıkarıldı.",
+    "Litvanyalılar: Başlangıçta Kule Kalkanları +1 delici zırh veriyordu. 36906 güncellemesiyle +2 delici zırh verir."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mayalar: Obsidyen Oklar'ın yerini almak üzere Hul'che Mızraklıları eklendi; Hul'che Mızraklıları, Akıncıların ikinci bir mermi fırlatmasını sağlayarak onları güçlendirir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Akıncıların artık Okçu Süvarilere karşı 0 bonus saldırısı vardır; bu da Filli Okçular gibi negatif Okçu Süvari zırhı değerine sahip birimlere saldırırken ek hasarla sonuçlanır.",
+    "İnkalar:",
+    "61321 güncellemesiyle yeni takım bonusu Akıncılara +2 Görüş Alanı verir.",
+    "81058 güncellemesiyle takım bonusu değiştirildi.",
+    "81058 güncellemesiyle Akıncılar, kendi adını taşıyan yeni bir Akıncı zırh sınıfı kazanır."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle Akıncı üretim süresi 22 saniyeden 26 saniyeye çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Akıncılar Memluklara karşı +2 bonus saldırı kazanır."
+   ]
+  }
+ ],
+ "trivia": [
+  "Akıncılar, yalnızca 60 kaynak maliyetiyle ve hiç altın harcamadan, Mızraklı Adam hattıyla birlikte tüm askeri birimler arasında en ucuz üçüncü birimdir; yalnızca Flaman Milis ve Karambit Savaşçısı'ndan (sırasıyla 55 ve 40 kaynak maliyetli, ancak ıskarta birim değiller) daha pahalıdır.",
+  "2 ile Akıncı, Koçbaşı ile birlikte tüm kara birimleri arasında en zayıf temel saldırıya sahiptir.",
+  "30 ile Akıncı, tüm askeri birimler arasında en az ikinci can puanına da sahiptir; 20 can puanlı Karaodun Okçusu'ndan sonra gelir ve Okçu ile Karambit Savaşçısı ile aynı değerdedir.",
+  "Orta Çağ akıncıları genellikle tatar yayı ve uzun yayla donanmıştı. Birim için daha doğru bir ad \"Cirit Atıcı\" olurdu.",
+  "The Last Chieftains itibarıyla Muisca ve Tupi hariç tüm Yerli Amerikan medeniyetlerinin, Akıncıların savaş gücüne fayda sağlayan bir Kale Çağı özel teknolojisi vardır."
+ ]
+}

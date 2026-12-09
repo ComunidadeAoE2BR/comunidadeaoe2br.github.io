@@ -1,0 +1,125 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hussar (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Hussar_(Age_of_Empires_II)",
+ "visao": [
+  "Hüssar, Age of Empires II: The Conquerors içinde yer alan bir hafif süvari birimidir. İmparatorluk Çağı'na ulaşıldığında Ahır'da Hafif Süvari'den yükseltilebilir.",
+  "Hızlıdırlar; makul bir delici zırhları, yüksek Görüş Alanları, doğuştan gelen bir dönüştürülme direnci ve Keşişlere karşı saldırı bonusları vardır. Tüm Hüssarlar, açılıp kapatılabilen özel bir Otomatik Keşif yeteneğine sahiptir. Hüssarlar ayrıca Geyik gibi ürkek avlanabilir hayvanlara saldıramaz; bir güncellemeden önce[Ne zaman?] bu kısıtlama yalnızca başlangıçtaki Gözcü Süvari için geçerliydi.",
+  "Hüssar yükseltmesinin asıl avantajı yükseltmeden sonra gelen fazladan 15 can puanıdır, ancak oyunda gösterilmeyen başka önemli savaş farkları da vardır. Birincisi, Hüssarların Keşişlere karşı saldırı bonusu 12'dir; bu, Hafif Süvari'nin 10'luk bonusundan 2 fazladır. İkincisi, Hüssarların saldırı hızı biraz daha yüksektir: Hafif Süvari 2 saniyede bir saldırırken Hüssar 1,9 saniyede bir saldırır. Daha hızlı saldırmaları sayesinde, Nesil araştırılmamış bir Hüssar, 5 can puanı dezavantajına rağmen Nesil araştırılmış bir Hafif Süvari'yi yenebilir. Ancak yükseltmenin yüksek maliyeti, onun yalnızca tüm Demirci yükseltmelerinden sonra araştırılması gerektiği anlamına gelir; o zaman bile yalnızca Hüssar sık sık kullanılacaksa edinilmelidir.",
+  "Gözcü Süvari hattının zayıf savaş gücü yüzünden faydası kolayca gözden kaçabilir. Ancak Hüssarın yüksek hareket hızı ve ucuz maliyeti onu çok kullanışlı kılar. Hüssarlar düşmanın ekonomisine baskın yapmak için kullanılabilir, kuşatma silahlarına ve Keşişlere karşı da savunma yapabilirler. Altının az olduğu ya da tükendiği durumlarda Hüssarlar bazı süvari medeniyetlerinin dayanak noktasıdır. Maliyetleri yalnızca yiyecek olduğu için “çöp birim” sayılırlar ve oyuncuların odun ve yiyecek ekonomisine güvenmek zorunda kaldığı geç oyunda özellikle önem kazanırlar. Diğer çöp birimlerle klasik bir taş-kağıt-makas dengesi oluştururlar: Elit Akıncılara karşı üstündürler, Teberli Piyadelere karşı zayıftırlar. Üçü arasında en çok yönlü olan Hüssardır; çünkü kuşatmaya karşı da koyabilir ve baskın yapabilir.",
+  "Hüssarları içeren tercih edilen bir ordu bileşimi, onları atlı okçularla eşleştirmektir. Hüssarlar yalnızca yiyecek maliyetli olduğundan, değerli altın okçulara ve kuşatma silahlarına yatırılarak hareketli ve yıkıcı bir güç oluşturulabilir. Hüssarın bu bileşimdeki rolü esas olarak Elit Akıncıları, kuşatma silahlarını ve Keşişleri etkisiz hale getirmektir. Ayrıca piyadeleri, ağır süvarileri ve Ağır Deve Binicilerini oyalamak ve engellemek için ucuz bir yem görevi görebilirler; bu sırada okçular siper alarak onları güvenle eler.",
+  "Berberiler: Ahır birimlerinde %20 indirimle Berberiler oyundaki ikinci en ucuz Hüssarlara sahiptir; yalnızca 64 yiyeceğe mal olurlar. Genellikle Develi Okçu ile eşleştirilirler, böylece birbirlerinin zayıflıklarını kapatıp tehlikeli bir ordu oluştururlar.",
+  "Bulgarlar: Demirci teknolojilerinde %50 yiyecek indirimi, bunların %80 daha hızlı araştırılması ve saldırı hızını %33 artıran Üzengiler teknolojisi sayesinde Bulgarlar, yakın dövüşte açık ara en güçlü Hüssarlara sahiptir (ancak genel olarak en güçlü Hafif Süvari birimi değil). Bu, diğer birimleri diğer Hüssarlardan çok daha iyi savuşturan güçlü bir süvari birimi ortaya çıkarır.",
+  "Birmanlar: Hüssarları, tüm süvari birimlerine okçulara karşı +4 saldırı veren Manipur Süvarisi teknolojisi sayesinde okçulara karşı en etkili olanlar arasındadır. Sonuç olarak çoğu okçuyu bir vuruş daha azla öldürebilirler.",
+  "Kumanlar: Hayvancılık teknolojisi olmamasına rağmen Kumanlar, tüm süvarilerin %15 daha hızlı hareket etmesini sağlayan medeniyet bonusları sayesinde oyundaki en hızlı Hüssarlara sahiptir. Bozkır Hayvancılığı araştırıldığında eğitim süresini %100 hızlandırdığı için en hızlı eğitilen Hüssar da onlarındır. Özellikle zaten hızlı hareket eden ve hızlı eğitilen Kuman Okçu Süvarileriyle, özellikle de Kıpçak ile eşleştirildiğinde Kumanlar için çok ölümcül bir hareketli ordu oluşturan kilit birimlerdir.",
+  "Gürcistanlılar: Oyundaki en taktiksel Hüssarlardan birine sahiptirler; yüksek zeminden normal Hüssarlara göre %15 daha az hasar alırlar ve dakikada 14 can puanı yenilerler, bu da onlara önemli bir dayanıklılık kazandırır. Aznauri Süvarisi araştırıldıktan sonra %20 daha az nüfus alanı kaplarlar; bu da nüfus sınırına ulaşılsa bile bunların kitleler halinde üretilmesine yardımcı olur.",
+  "Hindistanlılar: Hindistanlı Hüssarlar takım bonusları sayesinde binalara daha fazla hasar verir. Bu bir takım bonusu olduğundan genellikle 1v1 oyunlardan çok takım oyunlarında daha faydalıdır. Yine de toplu Hüssarların düşman binalarını yıkmak için kullanılabileceği çöp birim savaşlarında vazgeçilmezdir.",
+  "Hunlar: Hunlar, Ahırların %20 daha hızlı çalıştığı takım bonusları sayesinde oyundaki üçüncü en hızlı eğitilen Hüssarlara sahiptir. Bu, Hüssar yükseltmesinin araştırma süresini de etkiler; yükseltme diğer medeniyetlere göre daha çabuk gelir.",
+  "Curçenler: Üzengili Bulgar Hüssarlarından sonra Curçenler, atlı birimlerinin %25 daha hızlı saldırmasını sağlayan medeniyet bonusları sayesinde yakın dövüşte ikinci en iyi Hüssarlara sahiptir. Bulgarlardan farklı olarak Curçenler bu saldırı hızı artışından bedavaya yararlanır. Ayrıca ordularında El Bombacıları ve Roket Arabaları varsa, tüm birimlerinin dost ateşinden %50 daha az hasar aldığı diğer medeniyet bonusları sayesinde Curçen Hüssarları olası dost ateşinden daha az zarar görür.",
+  "Hıtaylar: Hıtaylar, birimlerinin %15 daha hızlı oluşturulmasını ve yükseltilmesini sağlayan medeniyet bonusları sayesinde ikinci en hızlı eğitilen Hüssarlara sahiptir (yükseltmeleri Hunlardan bile daha çabuk gelir). Hıtay Hüssarları ayrıca, süvarilerinin kuşatma olmayan diğer birimlerle savaşırken can puanı yenilemesine izin veren Ordo Süvarisi sayesinde savaşta dayanıklıdır; bu da Hüssarlarının tam yükseltilmiş diğer Hüssarlara karşı kazanabilmesini sağlar. Ancak Nesil teknolojisinden belirgin biçimde yoksundurlar; bu da Hüssarlarını menzilli birimlere karşı daha az ideal kılar. Yakın dövüş saldırı yükseltmelerinin iki kat etki verdiği medeniyet bonusları, İmparatorluk Çağı'nda Maden Eritme Ocağı eksikliğini tamamen telafi eder ve söz konusu teknolojinin maliyetinden ve araştırma süresinden tasarruf sağlar.",
+  "Macarlar: Gözcü Süvari hattında %15 indirim sayesinde, yalnızca 68 yiyeceğe mal olan, oyundaki üçüncü en ucuz Hüssarlara sahiptirler. Saldırı yükseltmeleri de bedavadır; bu da hatırı sayılır miktarda kaynak tasarrufu sağlar. Özellikle geç İmparatorluk Çağı'nda istisnai Okçu Süvarileriyle birlikte kullanmak yaygındır. Harika Hüssarlara sahip olsalar da Macarlar neredeyse aynı rolü daha iyi yerine getiren özel birimlerini tercih edebilir. Ancak o birimin üretilmesi için bir Kale gerektiğinden, standart Hüssarı yine de kullanmak gerekebilir.",
+  "Moğollar: Medeniyet bonusları sayesinde %30 fazladan can puanı aldıkları için Tatarlarla birlikte yakın dövüşte en dayanıklı Hüssarlara sahiptirler. Ancak Plaka Donatmalı Zırh eksikliği, ok ateşine karşı da daha zayıf oldukları anlamına gelir. Buna rağmen özellikle geç İmparatorluk Çağı'nda güçlü Mangudailarıyla birlikte kullanmak yaygındır.",
+  "Tatarlar: Hem yakın dövüş hem delici zırhı 1'er artıran İpek Zırh teknolojisi sayesinde en zırhlı Hüssarlara sahiptirler. Ayrıca yüksek zeminde normal Hüssarlara göre %20 daha fazla hasar verirler. Zırhlı Tatar Okçu Süvarileriyle birleştiğinde Tatar Hüssarları karşı konulması zor bir güçtür ve baskın yapmakta ve okçuları yok etmekte üstündürler. Litvanya Kanatlı Hüssarı ile birlikte Tatar Hüssarı ve Tatar Bozkır Mızraklısı, herhangi bir hafif süvari biriminin sahip olduğu en yüksek yakın dövüş zırhına sahiptir. Moğollar ve Tatarlar, yakın dövüşte çatışmaya girmek için en iyi hafif süvari birimlerinden bazılarına sahiptir; ancak yine de hem Polonya hem Litvanya Kanatlı Hüssarları ve Üzengili Bulgar Hüssarları tarafından geride bırakılırlar.",
+  "Türkler: Bedava Hafif Süvari ve Hüssar yükseltmeleri sayesinde oyundaki en pratik ve kullanışlı Hüssarlara sahiptirler. Ayrıca +1 delici zırh alırlar; bu da baskın yapmada onları daha da iyi kılar. Türkler, Akıncılarını yükseltemedikleri için Hüssarlara büyük ölçüde bağımlıdır ve bu yüzden okçu medeniyetlerine karşı çok savunmasızdırlar; yine de Hüssarları bunu telafi edebilir. Tatarlar gibi Türklerin de çok dayanıklı Okçu Süvarileri vardır ve bu çekici bir kombinasyon oluşturur. Türkler ve Tatarlar, okçulara karşı kullanılacak en iyi hafif süvari birimine sahiptir; hatta Birman benzerlerini bile geride bırakırlar.",
+  "Wei: Plaka Donatmalı Zırh eksikliğine rağmen Wei Hüssarları, tüm atlı birimlere +4 yakın dövüş zırhı veren Ming Guang Zırhı sayesinde en yüksek yakın dövüş zırhına sahiptir. Wei Hüssarları Moğolların Hüssarlarına benzer; yakın dövüşte daha dayanıklıdırlar, ok ateşine karşı ise daha az dayanırlar ve yakın dövüşteki performansları çok benzerdir. Wei Hüssarları ayrıca Tuntian sayesinde az miktarda yiyecek üretebilir ve takım bonusları sayesinde kuşatmaya karşı +2 saldırı kazanır; bu da Wei Hüssarlarını kuşatma silahlarını yıkmada daha etkili kılar."
+ ],
+ "historia": [
+  "15. yüzyılda Macarlar, Hüssar olarak bilinecek bir hafif süvari birliği görevlendirdi. Bunlar, gençliklerinden itibaren Macar ovasının otlaklarında ata binmek üzere eğitilmiş mükemmel atlılardı. Onlara ek bir atılganlık ve seçkinlik katan parlak renkli üniformalar giyerlerdi. Yürüyüş sırasında gerektiğinde keşif yapar ve baskın düzenlerlerdi. Acil durumlarda savaşta hücuma geçebilirlerdi, ancak ağır süvari ya da piyadelerle çatışmak için genellikle fazla hafif silahlı ve zırhlıydılar. Özellikle bir düşman bozguna uğrayıp dağıldıktan sonra çok işe yararlardı; çünkü hızlı Hüssar, disiplinsiz birliklerin üzerine kolayca koşup onları biçebilirdi. Parlak üniformalar ve atılgan duruş diğer uluslar için çok cazipti ve Hüssarlar, özellikle Napolyon dönemi olmak üzere sonraki ordularda öne çıktı. Bir İngiliz Hüssar birliği Kore Savaşı'nda görevlendirildi, ancak o zamana kadar tanklarla savaşıyordu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Hüssarların dönüştürülme direnci seviyesi 8'dir (bu, dönüştürülme şansını standart %25'ten %3'e düşürür)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "İtalyanlar: Hüssar eğitemez.",
+    "Macarlar: Hüssarlar %10 daha ucuzdur.",
+    "Hintliler: Hüssarlar standarttır."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "İtalyanlar: Hüssar teknoloji ağacına eklendi."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmanlar: Başlangıçta Manipur Süvarisi, Hüssarlara Tüm Binalara karşı +6 saldırı veriyordu. 5.3 yamasıyla bonus, iki bina sınıfına (bina ve Standart Binalar) eşit olarak dağıtıldı.",
+    "Kmerler: Hüssar eğitemez.",
+    "Macarlar: 5.5 yamasıyla Hüssarlar %15 daha ucuzdur."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "37650 güncellemesiyle Hüssarın saldırı animasyonu kısaldı (1,89 → 1,35 sn). Bu durum hasarı duruma göre etkiler (ilk saldırı biraz daha çabuk gerçekleşir), ancak birimleri daha iyi kovalamasına olanak tanır.",
+    "Bulgarlar: 42848 güncellemesiyle Hüssarlara fayda sağlayan Demirci yükseltmelerinin maliyeti -%50 yiyecektir.",
+    "Başlangıçta takım bonusu Demircilerin %50 daha hızlı çalışmasıydı. 42848 güncellemesiyle %80 daha hızlı çalışırlar.",
+    "Birmanlar: 37650 güncellemesiyle Manipur Süvarisi, Hüssarlara Standart Binalara karşı +6 saldırı verir ve Tüm Binalara karşı hasar vermez.",
+    "Kumanlar: Başlangıçta Hüssarlar %10 daha hızlı hareket ediyordu ve Hayvancılık teknolojisine erişimleri vardı; Bozkır Hayvancılığı oluşturma hızlarını %400 artırıyordu. 34055 güncellemesiyle %15 daha hızlı hareket ederler ancak Hayvancılık teknolojisine erişimi kaybettiler; 36202 güncellemesiyle Bozkır Hayvancılığı oluşturma hızlarını %100 artırır.",
+    "Hintliler: 42848 güncellemesiyle Hüssarların +2 delici zırhı vardır. Hintliler Plaka Donatmalı Zırh erişimini kaybeder.",
+    "Kmerler: Hüssar teknoloji ağaçlarına eklendi.",
+    "Litvanyalılar: Hüssar eğitebilir. Başlangıçta Hüssarlar, garnizondaki her Kalıntı için +1 saldırı kazanıyordu ve bu en fazla +5'e kadar çıkıyordu. 34055 güncellemesiyle bu bonus artık Hüssarları etkilemez.",
+    "Tatarlar: Başlangıçta İpek Zırh araştırmak Hüssarlara +0 yakın dövüş / +1 delici zırh veriyordu. 42848 güncellemesiyle İpek Zırh araştırmak Hüssarlara +1 yakın dövüş / +1 delici zırh verir.",
+    "Türkler: 42848 güncellemesiyle Hüssarların +1 delici zırhı vardır."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle Hüssarlar standart dönüştürülme direncine (seviye 0) sahiptir, ancak dönüştürülmeleri en az +4 saniye sürer.",
+    "Birmanlar: 56005 güncellemesiyle Manipur Süvarisi, Hüssarlara Okçulara karşı +5 saldırı verir.",
+    "Litvanyalılar: 51737 güncellemesiyle Hüssar erişimini kaybettiler; Hüssarların yerini Kanatlı Hüssarlar aldı."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjaralar: Başlangıçta atlı birimlerin +%50 bonus hasarı vardı, bu yüzden Hüssarlarının Keşişlere karşı ek +6 saldırısı vardı. 66692 güncellemesiyle bonus +%40'a düşürüldü, böylece Hüssarlarının Keşişlere karşı ek +5 saldırısı vardır."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persler: 95810 güncellemesiyle Hüssarlar öldürdükleri her askeri birim için 5 altın alır. 99311 güncellemesiyle bu bonus kaldırıldı.",
+    "99311 güncellemesiyle:",
+    "Hüssarın dönüştürülme süresi değiştiricisi, dönüştürülme süresiyle ilgili diğer değişikliklere uygun olarak +3 en az/+1 en fazla olarak değiştirildi; böylece 8 ila 10 saniyelik dönüştürülme süresi aralığını korurlar.",
+    "Hüssarlar 2 seviyesinde bir dönüştürülme direnci kazanır (bu, dönüştürülme şansını standart %38'den %19'a düşürür)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Hıtaylar: Hüssarlar savaşırken dakikada 112,5 can puanı yeniler."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Hıtaylar: Hüssarlar savaşırken dakikada 118,42 can puanı yeniler."
+   ]
+  }
+ ],
+ "trivia": [
+  "Hüssarların görünümü tamamen anakronik olmasa da yanlıştır; çünkü Rönesans dönemi Polonya Ordusuna özgü bir asker olan Polonya Kanatlı Hüssarlarına benzerler. “Hüssar” terimi de tamamen Doğu-Orta Avrupa etnik gruplarına (Sırplar, Macarlar, Polonyalılar vb.) özgüdür ve Batı Avrupa (Kelt kökenli İrlandalı Hobelarlar da bunların arasında ortaya çıkmıştır), Bizans, Orta Doğu ya da Asya medeniyetleri için uygun değildir. Daha doğru ve kapsayıcı bir terim basitçe Elit Hafif Süvari olurdu.",
+  "Polonya Kanatlı Hüssarı hafif süvari birimi yerine ağır süvari birimi olarak görülüyordu; ancak Doğu Avrupa Hüssarları (Huszar olarak da adlandırılır) baskın yapmak için tasarlanmıştı.",
+  "Simgesinde kılıcı sol elinde tutarken görünür, oyunda ise sağ elinde tutar.",
+  "The Conquerors'ta Hüssarlar genellikle İspanyollar ya da Türkler gibi altın bonusu olan medeniyetlerin elindeydi. Yiyecek ya da tarla bonusu olan medeniyetlerin genellikle erişimi yoktu.",
+  "118 can puanıyla Moğol Hüssarı tüm çöp birimler arasında en yüksek can puanına sahiptir.",
+  "Üzengilerle Bulgar Hüssarı, 1,43'lük yeniden yükleme süresiyle oyundaki ikinci en hızlı saldıran süvari birimidir; yalnızca 1,35 ile Bulgar Süvarisi'nin gerisindedir.",
+  "Definitive Edition'ın çıkışında, yeni eklenen tüm medeniyetler Hüssarlarını tamamen yükseltebiliyordu ve savaş güçlerine fayda sağlayan bir bonus ya da özel teknoloji alıyordu. Ancak Kumanlar Hayvancılık teknolojisini kaybetti (yine de medeniyet bonuslarının onlara +%15 hız vermesi sayesinde oyundaki en hızlı Hüssarlara sahiptirler) ve Litvanya Hüssarları artık Kalıntı saldırı bonusundan yararlanmıyordu. Dawn of the Dukes ile Litvanyalılar Hüssar erişimini kaybetti ve yerine Kanatlı Hüssar geldi.",
+  "5 Kalıntının hepsi toplandığında Litvanya Hüssarları 16 saldırıyla tüm çöp birimler arasında en yüksek saldırıya sahipti.",
+  "Dynasties of India itibarıyla 1,74'lük hızıyla Kuman Hüssarı, oyundaki tam yükseltilmiş ikinci en hızlı kara birimidir; yalnızca Shrivamsha Atlısı'nın gerisindedir.",
+  "37650 güncellemesinden önce Hüssar yükseltmesini araştırmak küçük bir dezavantajla geliyordu; çünkü birimin kendisi neredeyse 1 saniyelik (0,95 sn) bir saldırı gecikmesi alıyordu. Karşılaştırma için bir Gözcü / Hafif Süvari biriminde bu 0,7 saniye, bir Mızraklı Adam hattı biriminde 0,5 saniyeydi. Bu, Hüssarın çatıştığı bir yakın dövüş biriminin, Hüssarı hedef almışsa ilk darbeyi her zaman vuracağı anlamına geliyordu. Ayrıca Hüssarın baskın ve mikro yönetim kabiliyetlerini biraz sınırlıyordu.",
+  "Hüssarı olan çoğu medeniyet, tüm teknolojiler araştırıldığında Malili Hafif Süvarisi'ne karşı kaybeder.",
+  "Dawn of the Dukes ile eklenen iki medeniyetin hiçbirinin Hüssar erişimi yoktur, ancak Polonyalıların kendilerine özgü Kanatlı Hüssarı vardır.",
+  "Hüssara erişimi olan ancak Nesil teknolojisinden yoksun medeniyetlerin çoğu, onlar için İmparatorluk Çağı Demirci yükseltmelerinden en az birine de erişemez. Bizanslılarda Maden Eritme Ocağı yoktur; Keltlerde ve Etiyopyalılarda Plaka Donatmalı Zırh yoktur. Koreliler, üç ortak yükseltmenin hepsinden yoksun olduğu için en kötü Hüssarlara sahiptir. Lords of the West ile gelen Burgonyalılar ve The Three Kingdoms ile gelen Hıtaylar, Hüssarları için Nesil dışındaki tüm yükseltmelere erişimi olan tek iki medeniyettir.",
+  "Moğollar ve Gurjaralar, Hüssarlar için bonusları olan ancak Hüssarları tam yükseltilemeyen tek medeniyetlerdir. Kumanlar, medeniyet bonuslarının eksik Hayvancılık teknolojisini karşıladığı için hariç tutulmuştur."
+ ]
+}

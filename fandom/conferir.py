@@ -62,7 +62,7 @@ TITULOS = re.compile(r"Knights of the Mediterranean|The Last Chieftains|The Last
                      r"Victors and Vanquished|The Three Kingdoms|The Viking Sagas|Battle for Greece|"
                      r"Chronicles: [A-Z][\w ]+|Definitive Edition|HD Edition|"
                      r"House of [A-Z]\w+|House [A-Z]\w+|Royal House|"
-                     r"Architecture style|Chariot Archers?|Chariots?|Sogdian Cataphracts?|Gate of the Sun|Post-Imperial Age|Age [Oo]f Chivalry(?:: Hegemony)?|"
+                     r"Architecture style|Chariot Archers?|Chariots?|Sogdian Cataphracts?|Gate of the Sun|[Ff]ast[- ]Castle|Castle[- ]drop|Post-Imperial Age|Age [Oo]f Chivalry(?:: Hegemony)?|"
                      r"Age of Mythology|Age of Empires(?: I{1,3}| IV| Online)?(?=\W)")   # estilo visual; unidades do AoE1   # House = dinastia, não a construção
 
 

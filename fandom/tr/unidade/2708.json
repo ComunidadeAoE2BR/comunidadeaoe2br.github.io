@@ -1,0 +1,31 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jarl (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Jarl_(Age_of_Empires_II)",
+ "visao": [
+  "Jarl, Age of Empires II: Definitive Edition - The Viking Sagas'ta Varegler'in özel birimidir. Düşman birimlerine balta fırlatan, menzilli yakın dövüş saldırısına sahip ve piyadelere karşı iyi olan bir süvari birimidir.",
+  "Jarllar İmparatorluk Çağı'nda Elit Jarl'a yükseltilebilir.",
+  "Jarllar, Memluk'lara benzer şekilde kullanılır; yakın dövüş hasarı veren menzilli bir süvaridirler, ancak süvarilere değil piyadelere karşı bonus hasarları vardır. Bu yüzden vur-kaç taktikleriyle piyadeler genellikle onlar için tehdit değildir, ancak Jarllar yerlerinde durursa Mızraklı Asker yine de tehdit olur. Yakın dövüş saldırıları ayrıca kuşatma silahlarına önemli hasar vermelerini sağlar, yine de bir Ağır Mancınık'a ya da bir grup Akrep'e saldırmak hâlâ risklidir. Özünde Jarllar hemen her durumda Vareg Atlı Okçu'dan daha iyi performans gösterir; ancak odun maliyetleri ve Okçuluk Binası'nda eğitilmeleri nedeniyle, kitle hâlinde üretilmek ve daha erken kullanılmak için Vareg Atlı Okçu hâlâ daha iyi bir seçimdir.",
+  "Diğer birimlere karşı, bir süvari birimi için ortalama saldırıları ve ortalamanın altındaki delici zırhları nedeniyle Jarllar o kadar etkileyici değildir. Yaya okçular ve atlı okçular üstün menzilleri sayesinde onlara karşı etkilidir; ağır süvariler ise genellikle hasara dayanıp onlara yetişebilir. Ancak büyük gruplarda Jarllar her ikisi için de önemli bir tehdit olmaya başlar; çünkü çoğu menzilli birim ve süvarinin yakın dövüş zırhı düşüktür, Jarllar ise savaşı zorlamak ve elverişsiz çatışmalardan çekilmek için hareket kabiliyeti avantajına sahiptir; makul menzilleri de güvenli bir mesafeden hasar vermeye yardımcı olur. Örneğin 16 Elit Jarl sıradan bir Süvari'yi tek atışta öldürebilir, 20 Elit Jarl ise genel bir Paladin için aynısını yapabilir; bu, Okçu Süvari'nin (ya da Bolas Binicisi'nin) gerektirdiğinden hayli düşüktür. Arbaletçi'lere karşı Elit Jarllar yalnızca dört vuruşa ihtiyaç duyar.",
+  "Deve Binicisi, bonus hasarı ve yüksek hızı sayesinde ciddi bir tehdittir; Memluk ve Cenevizli Kundaklı Yaycı gibi çeşitli özel birimler de (bonus hasar nedeniyle) öyledir; Boyar ise yüksek yakın dövüş zırhı sayesinde bir başka dikkate değer karşı birimdir. Ancak Jarllar, daha yüksek hızları sayesinde çoğu durumda Boyar'ları yine de oyalayabilir. Monaspa'lar yalnızca yakın dövüş zırhları nedeniyle değil, kitle hâlinde ulaşabildikleri yüksek hasar, yenilenme ve hareket hızları nedeniyle de Jarllar'ın başlıca karşı birimlerinden biridir. Keşişler de Jarllar için büyük bir tehdittir; Kutsallık'lı bir Keşiş'i öldürmek için en az 4 atış gerekir, bu da onları bunları etkisiz hâle getirmeden önce dönüştürülme riskiyle karşı karşıya bırakır.",
+  "Jarllar, menzilli yakın dövüş hasarları nedeniyle Okçu Süvari'ye benzer şekilde güçlü bir akın birimi olarak kullanılabilir; Köylüler 4 vuruşta (Elit için 3) ölür ve Varegler Nesil'den daha fazla yararlanır; ancak düşman savunma yapılarının ateşi altındayken düşük delici zırhları sorun olur. Yüksek yiyecek maliyetleri (özellikle Kale Çağı'nda), Kale gerekliliği ve özel bir birim için uzun eğitim süreleri nedeniyle Jarlları kitle hâlinde üretmek zor olabilir. Ancak Memluk ile kıyaslandığında daha düşük altın maliyeti, Jarlları İmparatorluk Çağı'nda üretmeyi ve sürdürmeyi çok daha kolay kılar.",
+  "Jarllar, Nesil'den daha fazla yararlanan Varegler'in güçlü Ahır birimleriyle desteklenebilir; Vendel Mirası'ndan kazanılan ezme hasarıyla Süvariler güçlü bir seçenektir."
+ ],
+ "historia": [
+  "Jarllar, gücü çoğu zaman yerel kralların gücüne rakip olan karizmatik şeflerdi. İskandinav savaşçı kültürünün örnekleri olan bu şefler savaş alanında örnek göstererek liderlik ederdi; yaptıkları savaş gruplarına ilham verir, rakiplerinin moralini bozardı. Skeggox (\"sakallı balta\") savurulabilen ya da fırlatılabilen çok yönlü bir silahtı ve özellikle rakiplerin kalkanlarına, silahlarına ya da uzuvlarına takılarak onları engellemek için tasarlanmıştı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Çıkışta (Elit) Jarllar kahraman zırh sınıfına sahipti. 188329 güncellemesiyle bu kaldırıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Kahraman olmamasına rağmen Jarl başlangıçta kahraman zırh sınıfına sahipti. Bunun nedeni, The Viking Sagas'ın çıkışıyla Norse Chieftain olarak yeniden adlandırılan, önceden var olan Jarl kahraman biriminden esinlenmiş olmasıydı.",
+  "Eğitilebilen hiçbir birimin bu sınıfa karşı bonusu bulunmadığından bunun standart oyunlarda oynanışa etkisi yoktu.",
+  "Boşta bırakıldığında Elit sürüm bazen baltasını havaya atıp yakalar.",
+  "Elit Jarl, Vendel miğferi, bozkır göçebe tarzı lamel zırh ve Vareg medeniyet simgesine çok benzeyen bir skjöld kalkanı giyer."
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Bombard Cannon",
+ "url": "https://ageofempires.fandom.com/wiki/Bombard_Cannon",
+ "visao": [
+  "El Cañón de asedio es un arma de asedio de pólvora y largo alcance de Age of Empires II que se puede entrenar en el Taller de asedio en la Edad Imperial una vez investigada Química.",
+  "Los Bohemios tienen una mejora única para la unidad: el Obús.",
+  "El Cañón de asedio es muy poderoso y muy versátil. Supera en alcance a todos los edificios genéricos a distancia y, aunque no es el mejor asedio contra edificios en términos de daño bruto, tiene potencia de fuego suficiente para ser eficaz en ese papel. Los Cañones de asedio son un potente contraataque a unidades de asedio como los Escorpiones y los Onagros, y pueden usarse con eficacia contra la mayoría de las unidades, siempre que estén lo bastante lejos para evitar cualquier daño. También son un gran contraataque a los Lanzapiedras, pero deben mantenerse en movimiento al enfrentarse a ellos para no ser alcanzados. Como las Manganas, los Cañones de asedio causan daño de área a las unidades aliadas y deben usarse con precaución.",
+  "Su mayor desventaja es que son increíblemente caros: 225 de madera y 225 de oro. Además, son muy lentos y de durabilidad mediocre, por lo que flaquean rápidamente si los atacan. También son difíciles de producir en masa, no solo por su alto costo, sino también por su tiempo de entrenamiento de 56 segundos. Por suerte, incluso en poca cantidad pueden ser un apoyo eficaz para un ejército contra edificios y asedio.",
+  "El Cañón de asedio y el Lanzapiedras son los de mayor alcance y están entre las armas de asedio más caras del juego. El Cañón de asedio es más maniobrable que el Lanzapiedras, ya que no requiere el empaquetado y desempaquetado que sí necesita el Lanzapiedras. Sin embargo, los Lanzapiedras son algo más baratos, con 25 de madera y 25 de oro menos que los Cañones de asedio, y están disponibles para todas las civilizaciones (salvo los Shu, los Wei y los Wu, que tienen en su lugar Mangonel), a diferencia de los Cañones de asedio, que solo están disponibles para algunas civilizaciones y requieren Química. Los Lanzapiedras también son más resistentes, sobre todo ante los atacantes a distancia, y pueden usarse para destruir árboles.",
+  "Comparando sus ataques, los Cañones de asedio son más precisos y causan daño de área contra unidades, pero tienen menos alcance y pueden dañar a las unidades aliadas. Infligen bastante menos daño a sus objetivos que los Lanzapiedras, pero disparan más rápido y con proyectiles mucho más veloces.",
+  "En conjunto, los Cañones de asedio son superiores a los Lanzapiedras en versatilidad, ya que son eficaces tanto contra edificios como contra unidades, pero el mayor alcance y ataque del Lanzapiedras no tiene rival a la hora de derribar edificios enemigos, sobre todo a comienzos de la Edad Imperial, ya que Química tarda 100 segundos en investigarse.",
+  "Cabe señalar que varias civilizaciones tienen bonificaciones para los Cañones de asedio, lo que los hace mejores en esta comparación. Los Italianos y los Portugueses obtienen un descuento, los Turcos obtienen mejor durabilidad, alcance y Química gratis, los Borgoñeses obtienen ataque adicional y los Bohemios obtienen la mejora del Obús."
+ ],
+ "historia": [
+  "La pólvora llegó a Europa desde China en el siglo XIII, y los primeros cañones primitivos aparecieron en el siglo XIV. Los cañones de asedio eran grandes, pesados y peligrosos de disparar, porque las armas tendían a romperse y porque la pólvora era de calidad irregular. Se usaban sobre todo en asedios, donde había tiempo para montarlos y dispararlos contra un objetivo fijo. En el siglo XV, los cañones de asedio que disparaban proyectiles de piedra o hierro estaban dejando obsoletos a los castillos. Los cañones podían derribar rápidamente muros verticales de piedra disparando proyectiles a gran velocidad directamente contra las secciones inferiores del muro. Los gigantescos cañones de asedio manejados por mercenarios europeos fueron fundamentales en el ataque turco que por fin conquistó Constantinopla en 1453."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "La tecnología Cañón de asedio debe investigarse antes de poder entrenar Cañones de asedio.",
+    "Los Cañones de asedio tienen 50 puntos de vida.",
+    "Los Cañones de asedio tienen una bonificación de ataque de +120 y 0 contra todos los edificios y las armas de asedio, respectivamente.",
+    "Los Cañones de asedio tienen un 92% de precisión."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "La tecnología Cañón de asedio se elimina del juego, y los Cañones de asedio pasan a estar disponibles en cuanto se investiga Química.",
+    "Los Cañones de asedio tienen 80 puntos de vida.",
+    "Los Cañones de asedio tienen +20 de bonificación de ataque contra armas de asedio.",
+    "Con el parche 1.0b, los Cañones de asedio tienen +200 de bonificación de ataque contra todos los edificios.",
+    "Los proyectiles de los Cañones de asedio son más rápidos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Portugueses: Arcabuz aumenta en +0,5 la velocidad de los proyectiles de los Cañones de asedio."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Portugueses: Arcabuz tiene un efecto menor en las unidades de pólvora, y el modificador de velocidad se reduce un 75%. Con el parche 5.3, se elimina el modificador de velocidad para los Cañones de asedio. Con el parche 5.7, el modificador de velocidad para los Cañones de asedio es de +0,2 casillas por segundo.",
+    "Con el parche 5.8, la clase de armadura del Pesquero se separa de la clase de armadura de barcos. Los Cañones de asedio tienen la misma bonificación contra la nueva clase de armadura que contra la clase de armadura de barcos."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Los Cañones de asedio tienen un 100% de precisión (es decir, siempre se inflige el daño de la explosión).",
+    "Jemeres: Con la actualización 36906, el Cañón de asedio deja de estar disponible."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Bohemios: Se introduce el Obús como mejora única del Cañón de asedio. La mejora cuesta 950 de comida y 750 de oro."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Dravídicos: Al lanzamiento no tenían acceso al Cañón de asedio. Con la actualización 66692, obtienen acceso a la unidad.",
+    "Con la actualización 81058, los Cañones de asedio cuestan un 33% menos de madera.",
+    "Bohemios: Con la actualización 78174, la mejora del Obús cuesta 1.100 de comida y 800 de oro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, la clase de armadura del Pesquero se vuelve redundante y el Cañón de asedio ya no tiene ninguna bonificación contra ella."
+   ]
+  }
+ ],
+ "trivia": [
+  "Aunque los Chinos inventaron el cañón en la vida real, su civilización en el juego no tiene acceso a él por motivos de equilibrio.",
+  "En el escenario Into China, los Mongoles pueden capturar Cañones de asedio de los ingenieros chinos, y el guion de la IA de los Jin les ordena construir cañones a pesar de ser chinos, lo que sugiere que la civilización tenía acceso a ellos durante el desarrollo.",
+  "La historia descrita en el manual del juego es incorrecta. El artefacto de cañón de metal más antiguo descubierto hasta ahora se encontró en China y data de 1298.",
+  "En términos de oro y madera, el Cañón de asedio es la segunda unidad más cara del juego, después del Lou Chuan (250 de madera y 225 de oro).",
+  "También era la segunda unidad más cara en The African Kingdoms, cuando la Torre de asedio era la más cara. La Torre de asedio se abarató en Rise of the Rajas.",
+  "Antes del lanzamiento de The African Kingdoms, el Cañón de asedio era la única arma de asedio creada en el Taller de asedio que no tenía mejora. En The African Kingdoms se añadió la Torre de asedio.",
+  "Al lanzamiento, todas las civilizaciones nuevas introducidas en The African Kingdoms y Rise of the Rajas tenían acceso al Cañón de asedio. Sin embargo, los Jemeres perdieron el acceso al Cañón de asedio en la actualización 36906, lo que los convirtió en la única civilización que ha perdido el acceso al Cañón de asedio.",
+  "Las dos civilizaciones introducidas en Dawn of the Dukes tienen acceso al Cañón de asedio.",
+  "Ninguna de las civilizaciones de Asia Central tiene acceso al Cañón de asedio.",
+  "Ninguna de las dos civilizaciones introducidas en The Mountain Royals tiene acceso al Cañón de asedio.",
+  "El Cañón de asedio es una de las dos únicas unidades de asedio terrestres (junto con el Mangonel) que es una unidad móvil, a distancia y anti-edificios. Lo móvil y a distancia también lo hace antiasedio, un papel que desempeñan mejor que los Onagros por tener más alcance. Estos tres rasgos también pueden lograrse con Onagros de asedio en masa con civilizaciones como los Celtas, los Mongoles y los Sarracenos, y con Carros de cohetes pesados en masa con los Coreanos.",
+  "Con la excepción de Blindaje y Furor celta (esta última desde la actualización 153015), las tecnologías únicas y la mayoría de las bonificaciones de civilización afectan a los Arietes-Manganas-Escorpiones, a los Lanzapiedras o a los Cañones de asedio (y otras armas de asedio de pólvora). Blindaje y Furor celta son las únicas tecnologías únicas que afectan a todas las armas de asedio.",
+  "En teoría, los Cañones de asedio se ven afectados por Instrucción militar, el descuento de asedio eslavo, etc. (nada de lo cual afecta a los Lanzapiedras).",
+  "Mecanismos de torsión afecta a los Arietes-Manganas-Escorpiones y también a los Cañones de asedio, pero no a los Lanzapiedras.",
+  "La bonificación de disparo más rápido de los Celtas afecta también a todos los tipos de armas de asedio, pero los Celtas no tienen Cañones de asedio. Esto la convierte en la única bonificación de civilización específica de asedio que afecta tanto a los Arietes-Manganas-Escorpiones como a los Lanzapiedras.",
+  "La tecnología Furia Nórdica de los Daneses afecta igualmente a todas las armas de asedio, aunque los Daneses no tienen acceso al Cañón de asedio."
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "tipo": "unidade",
+ "titulo": "Scout Cavalry (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Scout_Cavalry_(Age_of_Empires_II)",
+ "visao": [
+  "La Cavalerie d'éclairage est une unité de cavalerie légère d'Age of Empires II qui peut être entraînée à l'Écurie. Dans une partie standard avec une civilisation non américaine, hors Gurjaras, le joueur démarre avec une Cavalerie d'éclairage.",
+  "Elle a une attaque faible, mais elle est rapide et efficace contre les Villageois et les Archers ennemis à partir de l'Âge féodal. Elle possède une résistance innée à la conversion et un bonus d'attaque de +6 contre les Moines. La Cavalerie d'éclairage de départ commence avec la posture d'unité « Tenir la position ». Toute la Cavalerie d'éclairage dispose d'une capacité spéciale d'exploration automatique que l'on peut activer ou désactiver. La Cavalerie d'éclairage ne peut pas non plus attaquer les animaux craintifs à chasser, comme les cerfs, ce qui, avant une mise à jour[Quand ?], n'était une restriction que pour la Cavalerie d'éclairage de départ.",
+  "À l'Âge sombre, la Cavalerie d'éclairage sert principalement d'unité de reconnaissance, car son attaque n'est pas assez puissante pour en faire une unité de combat efficace. Cela inclut aussi la collecte des moutons et des autres animaux d'élevage, ainsi que le repérage de ressources comme les buissons de baies proches, les forêts, le gibier, les mines d'or et les mines de pierre. Elle devrait aussi servir à repérer un bon emplacement pour construire un Port sur les cartes maritimes. Plus tard, elle doit explorer d'autres parties de la carte pour trouver l'emplacement de l'ennemi, ses ressources et les reliques.",
+  "Cependant, dès la recherche de l'Âge féodal, la Cavalerie d'éclairage est automatiquement améliorée et gagne +2 d'attaque, +2 de ligne de vue et +0,35 de vitesse de déplacement. Elle sert alors souvent à harceler les Villageois ennemis. Des civilisations comme les Lituaniens (nourriture supplémentaire), les Magyars (coût réduit et améliorations d'attaque gratuites) et les Mongols (chasseurs qui collectent plus vite, vision supplémentaire et points de vie supplémentaires pour leur lignée de Cavalerie d'éclairage) excellent dans la ruée d'éclaireurs. Elle peut rester utile jusqu'un peu après l'arrivée de l'Âge des châteaux grâce à sa mobilité, mais l'arrivée des Piquiers et le nombre toujours croissant d'Archers (qui peuvent aussi les abattre facilement en nombre suffisant), bientôt améliorés en Arbalétriers, rendent les éclaireurs de plus en plus décevants.",
+  "À l'Âge des châteaux, les Écuries servent souvent à entraîner des Chevaliers à la place, des unités bien plus fortes pour le même temps d'entraînement. Cependant, dans les parties de haut niveau, la Cavalerie d'éclairage est souvent utilisée au début de l'Âge des châteaux, grâce à sa capacité à contrer les Moines. Sur Arena et les cartes fermées similaires, où l'ennemi peut passer rapidement à l'âge suivant sans risque, les poussées Moines-siège sont courantes, et seules la lignée de la Cavalerie d'éclairage et celle de l'Éclaireur aigle les contrent efficacement. L'amélioration en Cavalerie légère est disponible pour toutes les civilisations non américaines (hors les Teutons) et vaut largement la peine pour remplir les rôles ci-dessus, d'autant que la Cavalerie légère est plus utile comme unité bon marché que la Cavalerie d'éclairage en fin de partie."
+ ],
+ "historia": [
+  "L'importance des unités de chevaux rapides pour la reconnaissance était connue dès l'Antiquité et s'est perpétuée jusqu'au Moyen Âge. Même les armées médiévales bâties autour de chevaliers lourds entretenaient une force de cavalerie d'éclaireurs légèrement protégée, qui servait d'yeux à l'armée en marche. La cavalerie d'éclairage employait des chevaux sélectionnés pour leur endurance et leur vitesse. Elle s'aventurait loin devant l'armée et sur ses flancs pour recueillir des informations sur les mouvements de l'ennemi. La cavalerie d'éclairage était moins utile au combat, car les hommes portaient peu d'armure et des armes légères. Elle était toutefois très utile une fois l'ennemi vaincu et en déroute. La cavalerie d'éclairage était alors efficace pour rattraper les survivants en fuite et capturer l'équipement, les chariots et les prisonniers."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "La Cavalerie d'éclairage a un niveau de résistance à la conversion de 3 (ce qui réduit les chances de conversion de 25 % en standard à 8 %).",
+    "La Cavalerie d'éclairage a toujours 3 d'attaque."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "La Cavalerie d'éclairage a un niveau de résistance à la conversion de 8 (ce qui réduit les chances de conversion de 25 % en standard à 3 %).",
+    "La Cavalerie d'éclairage reçoit un bonus d'attaque de +6 contre les Moines.",
+    "Avec le patch 1.0b, la Cavalerie d'éclairage gagne automatiquement +2 d'attaque en atteignant l'Âge féodal.",
+    "Hérésie est introduite.",
+    "Lignes de sang est introduite.",
+    "Francs : la Cavalerie d'éclairage est générique."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Francs : Chevalerie est introduite.",
+    "Magyars : la Cavalerie d'éclairage est 10 % moins chère.",
+    "Indiens : la Cavalerie d'éclairage est générique."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Berbères : au départ, la Cavalerie d'éclairage était 20 % moins chère à partir de l'Âge des châteaux. Avec le patch 4.8, le bonus a été échelonné à 15 %/20 % à l'Âge des châteaux/à l'Âge impérial.",
+    "Francs : la Cavalerie d'éclairage profite du bonus de civilisation et a +20 % de PV."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmans : au départ, Cavalerie du Manipur donne à la Cavalerie d'éclairage +6 d'attaque contre tous les bâtiments. Avec le patch 5.3, le bonus est réparti également entre les deux classes de bâtiments (bâtiment et bâtiments standard).",
+    "Magyars : avec le patch 5.5, la Cavalerie d'éclairage est 15 % moins chère."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgares : avec la mise à jour 42848, les technologies de la Forge qui profitent à la Cavalerie d'éclairage coûtent -50 % de nourriture.",
+    "Au départ, le bonus d'équipe est que les Forges travaillent 50 % plus vite. Avec la mise à jour 42848, les Forges travaillent 80 % plus vite.",
+    "Birmans : avec la mise à jour 37650, Cavalerie du Manipur donne à la Cavalerie d'éclairage +6 d'attaque contre les bâtiments standard et aucun dégât contre tous les bâtiments.",
+    "Coumans : au départ, la Cavalerie d'éclairage se déplace 10 % plus vite. Avec la mise à jour 34055, le bonus a été échelonné à 5 %/10 %/15 % à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial et les Coumans ont perdu l'accès à Élevage.",
+    "Francs : le bonus de +20 % de PV de la cavalerie n'est disponible qu'à partir de l'Âge féodal ; la Cavalerie d'éclairage a donc des PV normaux à l'Âge sombre.",
+    "Avec la mise à jour 35584, la capacité d'exploration automatique a été introduite et n'est disponible que pour l'unité d'éclaireur de départ.",
+    "Indiens : avec la mise à jour 42848, la Cavalerie d'éclairage a +1/+2 d'armure perforante à l'Âge des châteaux/à l'Âge impérial. Les Indiens perdent l'accès à Barde plaquée.",
+    "Lituaniens : au départ, la Cavalerie d'éclairage gagnait +1 d'attaque par relique en garnison, jusqu'à +5. Avec la mise à jour 34055, ce bonus n'affecte plus la Cavalerie d'éclairage.",
+    "Portugais : avec la mise à jour 42848, les technologies qui profitent à la Cavalerie d'éclairage sont recherchées 30 % plus vite, en tant que bonus de civilisation.",
+    "Teutons : avec la mise à jour 36906, les unités d'Écurie obtiennent +1/+2 d'armure de mêlée à l'Âge des châteaux/à l'Âge impérial.",
+    "Turcs : avec la mise à jour 42848, la Cavalerie d'éclairage a +1 d'armure perforante."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Siciliens : la Cavalerie d'éclairage résiste à 50 % des dégâts bonus."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005, la Cavalerie d'éclairage a la résistance à la conversion standard (niveau 0), mais sa conversion prend au minimum +4 secondes.",
+    "Birmans : avec la mise à jour 56005, Cavalerie du Manipur donne à la Cavalerie d'éclairage +5 d'attaque contre les archers, tout en lui retirant son bonus d'attaque contre les bâtiments standard."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjaras : au départ, les unités montées avaient +50 % de dégâts bonus, de sorte que leur Cavalerie d'éclairage avait +3 d'attaque supplémentaire contre les Moines. Avec la mise à jour 66692, le bonus a été réduit à +40 %, de sorte que leur Cavalerie d'éclairage a +2 d'attaque supplémentaire contre les Moines. Avec la mise à jour 73855, le bonus a été réduit à +20 %/+30 % à l'Âge féodal/à l'Âge des châteaux, de sorte que le bonus supplémentaire à l'Âge féodal est réduit à +1 d'attaque contre les Moines.",
+    "Siciliens : avec la mise à jour 66692, la Cavalerie d'éclairage résiste à 33 % des dégâts bonus.",
+    "Portugais : avec la mise à jour 73855, les technologies qui profitent à la Cavalerie d'éclairage sont recherchées 25 % plus vite, en tant que bonus d'équipe.",
+    "Bengalis : avec la mise à jour 81058, la Cavalerie d'éclairage obtient +2 d'attaque contre les Tirailleurs."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Perses : avec la mise à jour 95810, la Cavalerie d'éclairage obtient 5 d'or pour chaque unité militaire tuée. Avec la mise à jour 99311, ce bonus est retiré.",
+    "Avec la mise à jour 99311 :",
+    "Le modificateur du temps de conversion de la Cavalerie d'éclairage passe à +3 min/+1 max, en cohérence avec les autres changements liés au temps de conversion, afin de conserver une plage de temps de conversion de 8 à 10 secondes.",
+    "La Cavalerie d'éclairage gagne un niveau de résistance à la conversion de 2 (ce qui réduit les chances de conversion de 38 % en standard à 19 %)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Polonais : avec la mise à jour 125283, les améliorations de la lignée de la Cavalerie d'éclairage coûtent -50 % de nourriture."
+   ]
+  }
+ ],
+ "trivia": [
+  "Une fois l'Âge féodal atteint, la Cavalerie d'éclairage gagne +0,35 de vitesse, ce qui en fait la deuxième unité terrestre la plus rapide du jeu, plus rapide même que ses successeurs, la Cavalerie légère et le Hussard. La seule unité terrestre plus rapide est le Pillard Shrivamsha.",
+  "La Cavalerie d'éclairage coumans à l'Âge impérial est l'unité terrestre la plus rapide du jeu, avec une vitesse de 1,7825.",
+  "Son icône le montre tenant son épée de la main gauche, alors qu'il la tient de la main droite en jeu.",
+  "La Cavalerie d'éclairage teutonne entièrement améliorée à l'Âge impérial est à égalité avec le Hallebardier teuton pour la plus haute armure de mêlée de toutes les unités bon marché, avec 5 d'armure de mêlée.",
+  "Dans le manuel de The Age of Kings, la liste des améliorations indique que la Cavalerie d'éclairage est affectée par Métallurgie. Or il n'existe aucune technologie de ce nom dans Age of Empires II. Soit c'était une technologie supprimée de l'alpha ou de la bêta, soit les développeurs ont été négligents en rédigeant le manuel, la confondant avec la technologie du même nom d'Age of Empires.",
+  "Avant la mise à jour 34055, la Cavalerie d'éclairage lituanienne gagnait +1 d'attaque par relique en garnison, jusqu'à +5.",
+  "Ses sons d'attaque sont les mêmes que ceux du Villageois.",
+  "La lignée de la Cavalerie d'éclairage sicilienne avec les technologies Foi et Première croisade recherchées et avec un allié teuton est l'unité la plus difficile à convertir."
+ ]
+}

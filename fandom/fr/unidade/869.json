@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Magyar Huszar",
+ "url": "https://ageofempires.fandom.com/wiki/Magyar_Huszar",
+ "visao": [
+  "Le Hussard hongrois est l'unité unique des Magyars dans Age of Empires II HD: The Forgotten. C'est une unité de cavalerie légère avec un bonus d'attaque contre les armes de siège.",
+  "Comme son coût de 45 or peut être converti en nourriture grâce à la recherche de la technologie Armée corvinienne, les Hussards hongrois sont considérés comme des unités bon marché.",
+  "Les Hussards hongrois peuvent être améliorés en Hussards hongrois d'élite à l'Âge impérial.",
+  "Les Hussards hongrois sont relativement bon marché. Malgré cela, ils ont une attaque considérable, sont rapides et ont un bonus d'attaque contre les armes de siège, ce qui en fait un contre idéal aux unités de siège. De plus, ils attaquent rapidement, frappant une fois toutes les 1,8 secondes. Dans la branche de la cavalerie, seuls les Chevaliers et les Cataphractaires égalent cette valeur. Ils sont aussi formés rapidement, même s'il reste plus facile de produire des Hussards dans plusieurs Écuries que de produire des Hussards hongrois dans des Châteaux.",
+  "Les Hussards hongrois sont un excellent complément des Archers de cavalerie. Ils peuvent facilement s'occuper des armes de siège ennemies et des Tirailleurs d'élite, qui sont de grandes faiblesses des Archers de cavalerie, ce qui laisse les Archers de cavalerie s'occuper de tout le reste. Les Chameliers, en revanche, peuvent être une menace. Les Piquiers infligent naturellement d'énormes dégâts bonus à l'Archer de cavalerie comme au Hussard hongrois, mais ne peuvent généralement pas faire plus que les faire fuir à cause de leur faible vitesse et de leur portée nulle.",
+  "Au combat contre des unités de mêlée, cependant, l'attaque et l'armure médiocres du Hussard hongrois le rendent presque incapable de vaincre quoi que ce soit en un contre un. Mais vu leur faible coût, ils restent néanmoins relativement rentables contre la plupart d'entre elles.",
+  "Leur faible coût, leur grande vitesse et leur attaque correcte les rendent idéaux pour les raids. Le Hussard leur fait concurrence ici en raison de son énorme champ de vision, de sa facilité de production dans les Écuries et de son coût plus faible. Les Hussards hongrois sont aussi bien moins efficaces contre les Moines que les Hussards ordinaires, faute de leur résistance à la conversion et de leurs dégâts bonus contre les Moines. En raison de la différence de taux de collecte entre l'or et la nourriture, les Hussards hongrois sont une unité de raid plus efficace que la Cavalerie légère à l'Âge des châteaux. Ils tuent aussi un Villageois avec Métier à tisser en 4 attaques, alors que la Cavalerie légère en demande 5. À l'Âge impérial, les Hussards hongrois d'élite sont meilleurs que les Hussards ordinaires pour le raid, tuant un Villageois avec Métier à tisser en 3 coups au lieu des 4 du Hussard, et bénéficiant probablement d'Armée corvinienne à ce moment-là."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Hussards hongrois (d'élite) ont 70 (85) points de vie et 9 (10) d'attaque.",
+    "Les Hussards hongrois sont formés en 16 secondes et coûtent 80 nourriture, 10 or.",
+    "Mercenaires supprime le coût en or des Hussards hongrois."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Mercenaires est renommée Armée corvinienne."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 95810 :",
+    "Les Hussards hongrois sont formés en 14 secondes et coûtent 35 nourriture, 45 or.",
+    "Les Hussards hongrois non élites ont 75 points de vie.",
+    "L'effet d'Armée corvinienne passe de Hussards hongrois ne coûtant pas d'or à un coût en or des Hussards hongrois remplacé par un coût supplémentaire en nourriture (le résultat net de 80 nourriture est inchangé)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015 :",
+    "Les Hussards hongrois (d'élite) ont 80 (90) points de vie et 10 (11) d'attaque.",
+    "Les Hussards hongrois sont formés en 12 secondes."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, le temps de formation du Hussard hongrois passe à 18 secondes (inchangé pour l'élite)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le bouclier du Hussard hongrois ressemble beaucoup à l'icône de la civilisation magyare.",
+  "Dans la bêta, ils avaient 1 d'attaque de plus qu'à la sortie. Cela a été annulé dans la mise à jour 153015.",
+  "Avec une vitesse de 1,65 lorsque Élevage est recherchée, le Hussard hongrois est la deuxième unité terrestre unique la plus rapide, derrière seulement le Pillard Shrivamsha.",
+  "Avec 15 d'attaque et Armée corvinienne recherchée, le Hussard hongrois d'élite a la deuxième attaque la plus élevée de toutes les unités bon marché, derrière seulement le Fant. à épée à deux mains malais avec Enrôlement de force (avec 16 d'attaque).",
+  "Le Hussard hongrois a sur le côté un arc (peut-être un Arc recourbé) qui n'est là que pour le décor (il n'utilise pas la mécanique du Ratha consistant à changer d'arme d'attaque).",
+  "Le tout premier modèle du Hussard hongrois a probablement inspiré celui de Pyrrhus dans Return of Rome."
+ ]
+}

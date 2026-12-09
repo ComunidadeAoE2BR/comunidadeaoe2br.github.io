@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "Blackwood Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Blackwood_Archer",
+ "visao": [
+  "Karaodun Okçusu, Age of Empires II: Definitive Edition - The Last Chieftains'te Tupilerin ilk özel birimidir. Düşük hasarlı ve yüksek saldırı hızlı bir yaya okçudur; Kale'de çiftler halinde eğitilir ve her biri nüfus yuvasının yalnızca yarısını kaplar.",
+  "İmparatorluk Çağı'nda Elit Karaodun Okçusuna geliştirilebilir.",
+  "Karaodun Okçuları tek tek inanılmaz derecede zayıftır; oyundaki en düşük can puanına (bazı hile birimleri dışında) ve zayıf bir delici saldırıya sahiptirler, ancak bunu sayıları ve nispeten ucuz maliyetleriyle telafi ederler. Hızlı saldırı hızları, düşük hasarlarını, özellikle başka bir okçunun hasarını sıfırlayabilecek yüksek delici zırhlı birimlere (Huskarllar gibi) karşı telafi edebilir. Karambit Savaşçılarında olduğu gibi onları çatışmaya damla damla göndermek tavsiye edilmez, çünkü az sayıdayken kolayca avlanabilirler; önce sayılarını artırın, sonra savaşa gönderin.",
+  "Bonus hasarları sayesinde Mızraklı Askerlere ve Teberli Piyadelere karşı çok iyidirler ve makul derecede iyi hareket hızları yavaş piyadelere vur-kaç yapmalarını sağlar, ancak Elit Akıncılar ve Genitourlar tarafından kolayca katledilirler. Diğer okçulara karşı, sayısal üstünlük, düşman okçuların onları gereğinden fazla vurup atışları boşa harcama olasılığı ve Tupilere savaşta kaybettikleri birimler için kısmi iade yapılması sayesinde genellikle iyi iş çıkarırlar. Ancak Rattan Okçulara, Savaş Vagonlarına ve Filli Okçulara karşı çok etkisizdirler.",
+  "Düşük can puanları ve zayıf hasarları nedeniyle ağır süvarilere karşı kaybederler ve mikro yönetimle bile Şövalyelere karşı iyi performans göstermezler. Hafif Süvari bile onlara karşı makul derecede maliyet açısından verimli olacaktır. Ayrıca onlara alan hasarı verebilecek her şeye, özellikle Mancınıklar ve Akrepler gibi menzilli kuşatma silahlarına karşı berbattırlar.",
+  "Karaodun Okçusunun Elit gelişimi, çok sayıda eğitirken değerlidir, çünkü 5 can puanı ekler ve isabetliliklerini biraz artırır, ayrıca eğitim sürelerini 4 saniye kısaltarak kitlesel olarak çoğaltılmalarını daha da kolaylaştırır. Bazı düşmanlara karşı ekstra can puanı fark yaratmayabilir (Mancınıklara veya Ağır Mancınıklara karşı gibi), ancak diğerlerine karşı Karaodun Okçularının fazladan bir vuruş daha dayanmasına izin verebilir; örneğin gelişmemiş bir Karaodun Okçusunu tek vuruşta öldürebilen ama Elit Karaodun Okçusu için iki vuruş gerektiren Elit Huskarl'a karşı.",
+  "Kürar teknolojisi, Karaodun Okçusunu yüksek delici zırhlı birimlere karşı çok daha ölümcül yapar, çünkü zehir hasarı zırhı yok sayar ve birden fazla okçu tarafından uygulanırsa birikebilir. Yüksek delici zırhlı en güçlü birimlerden bazıları bile (Paladinler, Rattan Okçular, Huskarllar, Ghulamlar ve Kaplan Süvariler gibi) Kürar'lı Karaodun Okçularından diğer okçu birimlerinden aldıklarından daha yüksek hasar alır; böylece geleneksel karşı birimlerine karşı kendilerini daha iyi savunabilirler. Ancak hedef zaten mahkumsa gereğinden fazla vuruşa da yol açabilir veya bazı rakiplere karşı yeterince hızlı çalışmayabilir. Zehir ayrıca kuşatma silahlarını, gemileri veya binaları etkilemez.",
+  "Sarazen bir takım arkadaşına sahip olmak, her okçu yapılara bonus hasar vereceğinden Karaodun Okçularını binalara karşı şaşırtıcı derecede ölümcül yapabilir. Yüksek sayıları ve hızlı Atış Hızlarıyla bu bonustan yararlanarak daha zayıf binaları yıkabilirler. Yine de Kaleler ve İç Kaleler gibi savunma yapılarından kaçınmalıdırlar."
+ ],
+ "historia": [
+  "Yoğun Brezilya yağmur ormanlarında yaşayan Tupi savaşçıları, kendilerine özgü becerilerine ve çevreyi derinlemesine bilmelerine güvenerek sayısal güçleri ve olağanüstü okçulukları ile ünlüydü. Rengârenk tüy elbiseler giyen savaşçılar, ölümcül zehirli okları yüksek sıklıkla atmalarını sağlayan siyah ağaçtan yapılmış büyük yaylar kullanmalarıyla ünlüydü. Avrupa kaynakları Tupi savaşını olağanüstü cesaret ve kısa mesafe okçuluğu olarak vurgular ve Tupi okçularını Yeni Dünya'da ürkütücü bir güç olarak tanımlar."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Başlangıçta her Karaodun Okçusu öldürüldüğünde maliyetinin %15'ini kaynak olarak iade ediyordu; bu, iki Karaodun Okçusu öldürüldüğünde %30 iade sonucunu veriyordu. Güncelleme 170934 ile her Karaodun Okçusu maliyetinin %7.5'ini iade eder; bu da iki tanesi öldürüldüğünde %15 iade sonucunu verir.",
+    "Başlangıçta (Elit) Karaodun Okçuları 14 saniyede eğitilir. Güncelleme 177723 ile Karaodun Okçusunun eğitim süresi 18 saniyeye yükseltilir (Elit değişmedi).",
+    "Bir çift (Elit) Karaodun Okçusu 35 odun, 45 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Güncelleme 185872 ile bir çift (Elit) Karaodun Okçusu 40 odun, 45 altına mal olur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Tupi Karaodun Okçusu, Age of Empires III'te Tupi küçük medeniyeti tarafından sağlanan benzer bir yerli savaşçıdır. \"Tupi Blackwood Archers\" Ana Şehir Kartı gönderildikten sonra Brezilya'da da bulunur.",
+  "Karaodun Okçusu ve Karambit Savaşçısı, nüfus yuvasının yarısını kaplayan tek birimlerdir.",
+  "Aynı anda birden fazla birim eğitebilme yeteneği, askeri birimlerin toplu olarak eğitildiği Age of Empires III'ü ve Age of Empires IV'teki Moğolların Ovoo mekaniğini anımsatır.",
+  "Karaodun Okçusu, aynı genişlemede eklenen Guecha Savaşçısı ve Bolas Binicisi ile birlikte Evler ve Çit Surları ile kullanılmayan 40 numaralı zırh sınıfını paylaşır, ancak hiçbir birimin bu sınıfa karşı saldırı bonusu yoktur.",
+  "Karaodun Okçusu 40 odun, 45 altına çiftler halinde eğitilse de, puan hesabı için her biri maliyetin tamamı olarak sayılır, ancak Tupi iade bonusu için sayılmaz.",
+  "İade bonusu için dört Karaodun Okçusu eğitmek 40 odun, 45 altın × 2 = 80 odun, 90 altına mal olur. Güncelleme 170934'ten önce, dört birimin hepsi öldüğünde oyuncu başlangıç yatırımının (güncelleme 170934'ten önce 70 odun, 90 altın) %30'u olan 21 odun, 27 altın geri alıyordu.",
+  "Puan hesabı için hem oyuncu (hayattayken kalan birimlerin değeri) hem de düşmanlar (öldürülen birimlerin değeri) başlangıç maliyetinin iki katı değer elde eder. Dolayısıyla oyuncu iki birim için 90 kaynak ödese de her birim için 90 kaynak değerinde puan kazandı."
+ ]
+}

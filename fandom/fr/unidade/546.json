@@ -1,0 +1,124 @@
+{
+ "tipo": "unidade",
+ "titulo": "Light Cavalry (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Light_Cavalry_(Age_of_Empires_II)",
+ "visao": [
+  "La Cavalerie légère est une unité de cavalerie légère d'Age of Empires II, qui s'obtient en améliorant la Cavalerie d'éclairage à l'Écurie dès l'Âge des châteaux.",
+  "C'est une unité rapide, résistante à la conversion, qui excelle à éliminer les Moines et les armes de siège, et se montre efficace contre les archers. En revanche, ses capacités de combat contre les autres unités de mêlée comme la cavalerie lourde, les chameaux ou l'infanterie sont très limitées.",
+  "La Cavalerie légère ne coûte que de la nourriture, ce qui en fait une alternative viable lorsque le joueur manque des autres ressources. Toute la lignée de la Cavalerie d'éclairage a le même champ de vision. Toutes gagnent +2 de champ de vision à chaque changement d'âge, pour un total de 10 en Âge impérial. Toute la Cavalerie légère dispose d'une capacité spéciale d'exploration automatique, que l'on peut activer ou désactiver. La Cavalerie légère ne peut pas non plus attaquer le gibier craintif comme les cerfs, ce qui, avant une mise à jour[Quand ?], n'était une restriction que pour la Cavalerie d'éclairage de départ.",
+  "La Cavalerie légère possède un champ de vision et une vitesse de déplacement exceptionnellement élevés, ainsi qu'une bonne résistance aux projectiles perforants, mais de piètres capacités de combat. Face à des groupes d'armes de siège, de Tirailleurs d'élite ou de Moines, elle a la vitesse et l'attaque nécessaires pour les rattraper et les éliminer, mais il faut éviter le combat contre les unités de mêlée.",
+  "En tant qu'amélioration, la Cavalerie légère a +15 points de vie, +2 d'attaque et +4 d'attaque contre les Moines, ce qui, pour son faible coût, la rend très précieuse.",
+  "À l'Âge des châteaux, la Cavalerie légère est généralement surclassée par le Chevalier, dont les statistiques sont bien meilleures. Mais à mesure que l'or devient plus précieux, la Cavalerie légère devient utile comme unité de raid grâce à son faible coût."
+ ],
+ "historia": [
+  "À mesure que les armées du Moyen Âge grossissaient et faisaient campagne plus loin, l'importance de la reconnaissance augmenta. De nombreuses civilisations mirent au point la cavalerie légère, une amélioration de la cavalerie d'éclairage, pour ce rôle. La cavalerie légère était mieux entraînée et mieux équipée pour le combat. Au combat, elle pouvait harceler ou charger l'infanterie ennemie, ou soutenir la charge de ses propres chevaliers. Elle ne portait qu'une armure partielle et un bouclier, et combattait le plus souvent à la lance. Les civilisations qui ne pouvaient pas offrir d'armures complètes à leurs guerriers, comme les peuples barbares d'Orient, alignaient de grands contingents de cavalerie légère."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "La Cavalerie légère est affectée deux fois par l'Élevage (multiplicateur de vitesse de déplacement 1,1 ∗ 1,1 = 1,21) : directement en tant qu'unité et indirectement en tant que membre de la classe d'unités Cavalerie. La Cavalerie d'éclairage fait partie de la classe d'unités Éclaireur et n'est donc affectée qu'une fois par l'Élevage (directement en tant qu'unité).",
+    "La Cavalerie légère a un niveau de résistance à la conversion de 3 (ce qui réduit les chances de conversion de 25 % standard à 8 %)."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "La Cavalerie légère a un niveau de résistance à la conversion de 8 (ce qui réduit les chances de conversion de 25 % standard à 3 %).",
+    "La Cavalerie légère reçoit un bonus d'attaque de +10 contre les Moines.",
+    "L'Élevage n'affecte la Cavalerie légère qu'une seule fois (multiplicateur de vitesse de déplacement de 1,1).",
+    "Introduction de l'amélioration Hussard.",
+    "Introduction des Lignes de sang.",
+    "Introduction de l'Hérésie.",
+    "Francs : la Cavalerie légère est générique."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Francs : introduction de la Chevalerie.",
+    "Magyars : la Cavalerie légère coûte 10 % moins cher.",
+    "Indiens : la Cavalerie légère est générique."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Berbères : au départ, la Cavalerie légère coûtait 20 % moins cher à partir de l'Âge des châteaux. Avec le patch 4.8, le bonus a été échelonné à 15 %/20 % à l'Âge des châteaux/Âge impérial.",
+    "Francs : la Cavalerie légère profite du bonus de civilisation et a +20 % de PV."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmans : au départ, la Cavalerie du Manipur donnait à la Cavalerie légère +6 d'attaque contre tous les bâtiments. Avec le patch 5.3, le bonus est réparti à parts égales entre les deux classes de bâtiments (bâtiment et bâtiments standard).",
+    "Magyars : avec le patch 5.5, la Cavalerie légère coûte 15 % moins cher."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgares : avec la mise à jour 42848, les améliorations de la Forge qui profitent à la Cavalerie légère coûtent -50 % de nourriture.",
+    "Bulgares (bonus d'équipe) : au départ, les Forges travaillent 50 % plus vite. Avec la mise à jour 42848, elles travaillent 80 % plus vite.",
+    "Birmans : avec la mise à jour 37650, la Cavalerie du Manipur donne à la Cavalerie légère +6 d'attaque contre les bâtiments standard et aucun dégât contre tous les bâtiments.",
+    "Coumans : au départ, la Cavalerie légère se déplaçait 10 % plus vite. Avec la mise à jour 34055, le bonus a été échelonné à 10 %/15 % à l'Âge des châteaux/Âge impérial et les Coumans ont perdu l'accès à l'Élevage.",
+    "Indiens : avec la mise à jour 42848, la Cavalerie légère a +1/+2 d'armure perforante à l'Âge des châteaux/Âge impérial. Les Indiens perdent l'accès à la Barde plaquée.",
+    "Lituaniens : au départ, la Cavalerie légère gagnait +1 d'attaque par relique en garnison, jusqu'à +5. Avec la mise à jour 34055, ce bonus n'affecte plus la Cavalerie légère. L'amélioration Hussard est disponible.",
+    "Portugais : avec la mise à jour 42848, les technologies sont recherchées 30 % plus vite.",
+    "Tatars : au départ, la recherche de l'Armure de soie donnait à la Cavalerie légère +0 d'armure de mêlée / +1 d'armure perforante. Avec la mise à jour 42848, elle lui donne +1 d'armure de mêlée / +1 d'armure perforante.",
+    "Turcs : avec la mise à jour 42848, la Cavalerie légère a +1 d'armure perforante."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Siciliens : la Cavalerie légère résiste à 50 % des dégâts bonus."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Introduction de l'amélioration Hussard ailé.",
+    "Lituaniens : l'amélioration Hussard est remplacée par l'amélioration Hussard ailé, plus puissante.",
+    "Avec la mise à jour 56005, la Cavalerie légère a la résistance à la conversion standard (niveau 0), mais sa conversion prend au minimum +4 secondes de plus.",
+    "Birmans : avec la mise à jour 56005, la Cavalerie du Manipur donne à la Cavalerie légère +5 d'attaque contre les archers, mais elle perd son bonus d'attaque contre les bâtiments standard."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjaras : au départ, les unités montées avaient +50 % de dégâts bonus, si bien que leur Cavalerie légère avait +5 d'attaque supplémentaire contre les Moines. Avec la mise à jour 66692, le bonus a été réduit à +40 %, donc leur Cavalerie légère a +4 d'attaque supplémentaire contre les Moines. Avec la mise à jour 73855, le bonus a été réduit à +30 % à l'Âge des châteaux, donc le bonus supplémentaire est passé à +3 à cet âge.",
+    "Siciliens : avec la mise à jour 66692, la Cavalerie légère résiste à 33 % des dégâts bonus.",
+    "Bengalis : avec la mise à jour 81058, la Cavalerie légère gagne +2 d'attaque contre les Tirailleurs."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Perses : avec la mise à jour 95810, la Cavalerie légère rapporte 5 d'or pour chaque unité militaire tuée. Avec la mise à jour 99311, ce bonus est supprimé.",
+    "Avec la mise à jour 99311 :",
+    "Le modificateur de temps de conversion de la Cavalerie légère passe à +3 min/+1 max, en cohérence avec les autres changements liés au temps de conversion, ce qui lui garantit de conserver une fourchette de 8 à 10 secondes de temps de conversion.",
+    "La Cavalerie légère gagne un niveau de résistance à la conversion de 2 (ce qui réduit les chances de conversion de 38 % standard à 19 %)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Polonais : avec la mise à jour 125283, l'amélioration Hussard ailé coûte -50 % de nourriture."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Siciliens : avec la mise à jour 153015, la Cavalerie légère résiste à 40 % des dégâts bonus."
+   ]
+  }
+ ],
+ "trivia": [
+  "Avec 14 d'attaque, la Cavalerie légère malienne avec Farimba est à égalité avec le Hussard hongrois d'élite avec Armée corvinienne pour la deuxième attaque la plus élevée parmi toutes les unités bon marché, derrière seulement le Fantassin à épée à deux mains malais avec Enrôlement de force (16 d'attaque).",
+  "Son icône le montre tenant son épée dans la main gauche, alors qu'il la tient dans la main droite en jeu.",
+  "La Cavalerie légère est la première de seulement quatre unités à pouvoir être améliorée en deux unités différentes, via le Hussard ou le Hussard ailé. Les seules autres unités pouvant évoluer en deux unités différentes sont le Fantassin à épée longue, le Cavalier et le Navire d'incendie.",
+  "La Cavalerie légère est la seule unité qui se déplace plus lentement que sa précédente (1,5 contre 1,55 pour la Cavalerie d'éclairage).",
+  "Au début du développement, la Cavalerie d'éclairage n'avait pas d'amélioration : une unité autonome appelée Cavalerie à lance pouvait aussi être entraînée à l'Écurie. Cette unité devait ressembler aux chevaliers normands tels qu'ils sont représentés sur la tapisserie de Bayeux. Son modèle fut finalement donné à la Cavalerie légère dans la version alpha, tandis que la Cavalerie à lance fut supprimée, bien qu'elle reste dans les fichiers du jeu, avec le sprite du Chamelier. Le joueur commence avec plusieurs Cavaliers à lance dans le scénario de l'E3 1998."
+ ]
+}

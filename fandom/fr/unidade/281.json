@@ -1,0 +1,83 @@
+{
+ "tipo": "unidade",
+ "titulo": "Throwing Axeman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Throwing_Axeman_(Age_of_Empires_II)",
+ "visao": [
+  "Le Lanceur de hache est l'unité unique des Francs dans Age of Empires II: The Age of Kings. C'est une unité d'infanterie dotée d'une attaque de mêlée à distance.",
+  "Les Lanceurs de hache peuvent être améliorés en Lanceurs de hache d'élite à l'Âge impérial.",
+  "Le Lanceur de hache inflige des dégâts de mêlée à distance. Cela signifie que, s'il fonctionne comme une infanterie standard pour ce qui est des contres, il peut tenir un rôle d'arrière-garde semblable à celui des archers. C'est particulièrement utile pour les Francs, dont les Arbalétriers sont pitoyables. Comparé au Canonnier à main, il est nettement moins cher tout en se comportant aussi bien au combat. Le fait qu'il inflige des dégâts de mêlée est avantageux, car peu d'unités ont une armure de mêlée particulièrement élevée par rapport à leur armure perforante.",
+  "Ils infligent de gros dégâts pour une unité à distance, en particulier aux bâtiments, et peuvent encaisser plus de coups que l'archer moyen. Cependant, leur portée inférieure les rend vulnérables aux autres unités à distance. Les Lanceurs de hache peuvent tuer facilement des armes de siège grâce à leurs dégâts de mêlée, tant qu'ils évitent d'être touchés et peuvent combler la distance. Les unités de cavalerie lourde comme les Paladins sont aussi assez efficaces contre eux.",
+  "Comme les Francs dépendent de leurs Paladins, utiliser des Lanceurs de hache contre les contres de la cavalerie tels que les Chameliers et les Hallebardiers est une tactique prometteuse, car ces deux unités ont une faible armure de mêlée. Associés aux Paladins, ils peuvent couvrir mutuellement leurs faiblesses.",
+  "Il n'est pas conseillé d'essayer de harceler des unités de mêlée à distance avec des Lanceurs de hache, car leur délai d'attaque est long."
+ ],
+ "historia": [
+  "Les Francs tiraient leur nom de la hache, qui était leur arme de prédilection dans l'Antiquité. Ils continuèrent à l'utiliser jusqu'à l'Âge sombre, et leurs guerriers étaient particulièrement réputés pour leur capacité à la lancer au combat. La hache était bien équilibrée et pouvait être projetée à bonne distance par un homme robuste. Les Francs emportaient plusieurs haches au combat, en gardant une pour le corps à corps. En avançant, ils pouvaient ramasser les haches lancées précédemment pour reconstituer leur réserve de projectiles. Les lanceurs de hache étaient particulièrement efficaces contre les troupes légères peu protégées. Porter des haches servait aussi à démanteler des fortifications."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Lanceurs de hache ont 50 points de vie (60 pour l'élite).",
+    "Les Lanceurs de hache se déplacent à une vitesse de 0,9.",
+    "Les Lanceurs de hache (d'élite) ont 3 (4) de portée.",
+    "Les Lanceurs de hache sont entraînés en 17 secondes.",
+    "Les Lanceurs de hache non élite ont un délai d'attaque de 1,23.",
+    "L'amélioration en Lanceur de hache d'élite coûte 1 000 de nourriture, 850 d'or."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Hérésie est introduite.",
+    "Hache francisque est introduite. C'est une technologie unique de l'Âge impérial, qui coûte 400 de nourriture, 400 d'or et accorde +1 de portée."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Lanceurs de hache non élite ont un délai d'attaque de 1.",
+    "L'amélioration en Lanceur de hache d'élite coûte 1 000 de nourriture, 750 d'or."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Les Lanceurs de hache se déplacent à une vitesse de 1.",
+    "Brasier est introduite.",
+    "Avec le patch 4.8, les Lanceurs de hache ont 60 PV (70 pour l'élite)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Pistage est retirée ; toute l'infanterie reçoit désormais à la place +2 de ligne de vue à partir de l'Âge féodal."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 47820, Hache francisque est une technologie unique de l'Âge des châteaux et coûte 300 de nourriture, 300 d'or."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015 :",
+    "Les Lanceurs de hache sont entraînés en 13 secondes.",
+    "L'amélioration en Lanceur de hache d'élite coûte 850 de nourriture, 550 d'or.",
+    "Hache francisque donne +2 de portée."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Hache francisque est retirée et les Lanceurs de hache (d'élite) ont 5 (6) de portée."
+   ]
+  }
+ ],
+ "trivia": [
+  "La hache de jet n'était plus utilisée par les Francs à l'époque de Saladin, de Barberousse, des grands-ducs et de Jeanne d'Arc.",
+  "En réalité, la francisque tire son nom du fait qu'elle était utilisée par les Francs (dont le nom signifie « lance », apparenté au vieux slave d'Église prǫžь, « perche »), et non l'inverse.",
+  "Dans la réalité, la francisque n'avait qu'une seule lame et était bien plus petite et légère ; sa longueur moyenne était de 17 pouces (~43 cm) pour un poids d'environ 1,3 livre (~0,6 kg). Chaque guerrier franc n'en portait qu'une, avec une épée et un bouclier."
+ ]
+}

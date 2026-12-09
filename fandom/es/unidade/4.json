@@ -1,0 +1,88 @@
+{
+ "tipo": "unidade",
+ "titulo": "Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Archer_(Age_of_Empires_II)",
+ "visao": [
+  "El Arquero es una unidad de arquero a pie de Age of Empires II que se puede entrenar en la Galería de tiro con arco. A pesar de su bajo ataque, sus pocos puntos de vida y su escasa armadura, lo compensa con un ataque a distancia que puede diezmar fácilmente a la mayor parte de la infantería enemiga con mejoras equivalentes.",
+  "Los Arqueros son unidades de incursión extremadamente competentes en la Edad Feudal gracias a su ataque a distancia. Con él, pueden eliminar fácilmente a la infantería enemiga, como los Hombres de armas o los Lanceros, y perturbar la economía enemiga hostigando a sus Aldeanos. Sin embargo, son extremadamente ineficaces contra todos los edificios, la Caballería de exploración y los Hostigadores. Los Arqueros suelen ser la unidad elegida para el ataque temprano en la Edad Feudal, porque son la unidad más eficaz de la Edad Feudal contra los Aldeanos (gracias a su alcance, que permite eliminarlos rápido y anula los pequeños muros rápidos) y no cuestan comida, lo que permite al jugador acumular comida para avanzar a la Edad de los Castillos. Sin embargo, como requieren más inversión y mayor cantidad que los Hombres de armas o la Caballería de exploración, la mayoría de las civilizaciones abrirán con estas últimas unidades en las primeras etapas de la Edad Feudal.",
+  "Los contraataques a los Arqueros en la Edad Feudal (Exploradores y Hostigadores) consumen bastante comida, lo que retrasa considerablemente el avance a la Edad de los Castillos del jugador que se defiende, si no está preparado. Los grupos de Arqueros de tamaño medio a grande son soldados de hostigamiento temprano extremadamente buenos debido a la ausencia de Caballeros en ambos bandos. Aún pueden ser eficaces a mitad de partida, pero su poder disminuye rápidamente con la introducción no solo de los Caballeros, sino también de los Escorpiones y las Manganas. Muchas estrategias tempranas de ataque, como el ataque con torres, pueden tener más éxito si se apoyan con Arqueros, ya que pueden guarnecerse en las Torres atacantes y aumentar el número de flechas disparadas.",
+  "Su ataque a distancia también puede resultar útil al defenderse de una incursión temprana. Cuando están guarnecidos dentro de Torres de guardia o colocados detrás de un Muro, pueden ser muy eficaces."
+ ],
+ "historia": [
+  "El arco siguió siendo un arma militar importante tras la caída de Roma, aunque menos en las zonas de Europa cubiertas por bosques densos. Los arqueros podían combatir a distancia, desde detrás de muros u otras coberturas, y desde emboscadas. Por lo general, no eran decisivos en el ataque durante la batalla porque no podían tomar terreno al enemigo físicamente como lo hacía la infantería. Actuaban sobre todo como tropas defensivas y como tropas ligeras que alteraban las formaciones enemigas antes del momento decisivo en que los ejércitos chocaban cuerpo a cuerpo. Si las descargas de flechas lograban causar bajas y minar el ánimo de combate del enemigo antes del choque, las tropas propias tenían más posibilidades de quebrar la voluntad del enemigo y vencer. Los arqueros también eran muy útiles tanto para defender como para atacar un castillo."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Arqueros se entrenan en 27 segundos.",
+    "La mejora a Ballestero cuesta 125 de comida y 75 de oro.",
+    "Los Arqueros no tienen una bonificación de ataque especial contra Lanceros."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Arqueros se entrenan en 35 segundos.",
+    "Los Arqueros reciben una bonificación de ataque de +2 contra Lanceros. Con el parche 1.0b, aumentó a +3."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italianos: Escudo pavés no afecta a los Arqueros.",
+    "Mayas: Se introduce Flechas de obsidiana. Da a los Arqueros +4 de ataque contra edificios estándar."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italianos: Escudo pavés afecta a los Arqueros.",
+    "Mayas: Flechas de obsidiana da a los Arqueros +6 de ataque contra edificios estándar. Con el parche 4.8, los Arqueros también ganan +6 de ataque contra defensas de piedra."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Persas: Se introduce Kamandaran, que hace que los Arqueros cuesten 50 de madera. Con la actualización 34699, Kamandaran hace que los Arqueros cuesten 60 de madera."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mayas: Se elimina Flechas de obsidiana."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 66692, la mejora a Ballestero cuesta 175 de comida y 125 de oro."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 125283, la mejora a Ballestero cuesta 175 de comida y 100 de oro."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Italianos: Con la actualización 141935, se elimina Escudo pavés y su efecto pasa a ser una bonificación de civilización."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, Kamandaran hace que los Arqueros cuesten 50 de madera."
+   ]
+  }
+ ],
+ "trivia": [
+  "En términos de madera, las unidades de la línea del Arquero son los arqueros más baratos del juego.",
+  "Con 30, el Arquero tiene la menor cantidad de puntos de vida de todas las unidades militares, empatado con el Hostigador y la Recluta con karambit; el Aldeano es la única unidad entrenable con menos puntos de vida (25 sin Telar).",
+  "Las unidades de la línea del Arquero son las únicas unidades de arquero comunes que no tienen armadura cuerpo a cuerpo ni perforante base.",
+  "En las versiones previas al lanzamiento de Age of Empires II, los Arqueros y los Ballesteros eran dos líneas separadas. Los Arqueros eran unidades basura baratas, de disparo rápido, imprecisas y débiles, y comprendían al propio Arquero y al Arquero arco compuesto. Los Ballesteros eran caros, costaban madera y oro, disparaban más lento, eran más precisos y tenían un gran daño.",
+  "En la vida real, el entrenamiento de un arquero consume más tiempo y recursos que el de un ballestero."
+ ]
+}

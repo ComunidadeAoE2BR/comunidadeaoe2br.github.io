@@ -1,0 +1,114 @@
+{
+ "tipo": "unidade",
+ "titulo": "Long Swordsman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Long_Swordsman_(Age_of_Empires_II)",
+ "visao": [
+  "Der Langschwertkämpfer ist eine Infanterieeinheit in Age of Empires II, die in der Kaserne vom Schwertkämpfer aufgerüstet werden kann, sobald die Ritterzeit erreicht ist. Er ist die dritte Ausbaustufe der Milizsoldat-Linie und steht allen Zivilisationen mit Schwertkämpfer zur Verfügung, mit Ausnahme der Jurchen. Daher ist er auch für die südamerikanischen Zivilisationen nicht verfügbar, nämlich Inka, Mapuche, Muisca und Tupi, die stattdessen den Champi-Krieger haben."
+ ],
+ "historia": [
+  "Die bevorzugte Waffe adliger Krieger war das Langschwert. Der Umgang mit dem Schwert war ein soziales Unterscheidungsmerkmal, denn gute Schwerter waren teuer und schwer herzustellen. Schwertkämpfer niedrigerer Stände übten mit kürzeren und billigeren Waffen. Langschwerter blieben dem Adel vorbehalten. Zur Zeremonie der Ritterwerdung gehörte, dass der Lehnsherr den neuen Ritter mit einem Langschwert zum Ritter schlug."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Langschwertkämpfer haben 55 Trefferpunkte, 0 Nahkampf-/0 Fernkampfrüstung und 0,9 Geschwindigkeit und kosten 60 Nahrung, 20 Gold.",
+    "Langschwertkämpfer haben +2 Angriff gegen normale Gebäude.",
+    "Die Verbesserung zum Zweihandschwertkämpfer dauert 75 Sekunden in der Erforschung und kostet 300 Nahrung, 100 Gold.",
+    "Kelten: Langschwertkämpfer bewegen sich 15 % schneller.",
+    "Goten: Langschwertkämpfer sind in der Ritterzeit/Imperialzeit 15 %/25 % billiger und haben einen zusätzlichen Bonus von +1 Angriff gegen normale Gebäude.",
+    "Wikinger: Langschwertkämpfer haben in der Ritterzeit/Imperialzeit +15 %/+20 % Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Langschwertkämpfer haben +4 Angriff gegen Stoßinfanterie.",
+    "Langschwertkämpfer haben 0 Nahkampf-/1 Fernkampfrüstung.",
+    "Die Technologie Ketzerei wurde eingeführt.",
+    "Azteken: Blumenkriege wurde eingeführt.",
+    "Goten: Mit dem Patch 1.0b sind Langschwertkämpfer 35 % billiger. Die Technologie Mobilität wurde eingeführt."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Langschwertkämpfer haben 60 Trefferpunkte.",
+    "Langschwertkämpfer haben +3 Angriff gegen normale Gebäude.",
+    "Langschwertkämpfer haben +6 Angriff gegen Stoßinfanterie.",
+    "Inka: Der Langschwertkämpfer ist verfügbar."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Fährtenlesen ist kostenlos.",
+    "Versorgung wurde eingeführt.",
+    "Goten: Mit dem Update 36202 beträgt der Kostenbonus in der Ritterzeit/Imperialzeit 30 %/35 %, und der Bonusschaden gegen normale Gebäude beträgt in der Ritterzeit/Imperialzeit +2/+3. Die Goten verlieren den Zugang zu Brandstiftung.",
+    "Teutonen: Mit dem Update 35584 haben Langschwertkämpfer in der Ritterzeit +1 Nahkampfrüstung. Mit dem Update 36906 erhalten Langschwertkämpfer in der Imperialzeit weitere +1 Nahkampfrüstung."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sizilianer: Langschwertkämpfer widerstehen 50 % Bonusschaden."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit dem Update 54480 haben Langschwertkämpfer 1 Nahkampf-/1 Fernkampfrüstung.",
+    "Wikinger: Mit dem Update 56005 haben Langschwertkämpfer +20 % Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sizilianer: Mit dem Update 66692 widerstehen Langschwertkämpfer nur noch 33 % Bonusschaden.",
+    "Mit dem Update 81058 dauert die Erforschung der Verbesserung zum Zweihandschwertkämpfer 60 Sekunden, und Gambesons wird eingeführt.",
+    "Inka: Mit dem Update 81058 kosten Langschwertkämpfer in der Ritterzeit/Imperialzeit -25 %/-30 % Nahrung."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Inka: Mit dem Update 99311 kosten Langschwertkämpfer in der Ritterzeit/Imperialzeit -20 %/-25 % Nahrung."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit dem Update 141935:",
+    "Versorgung wird entfernt.",
+    "Langschwertkämpfer haben 0,96 Geschwindigkeit und kosten 50 Nahrung, 20 Gold.",
+    "Die Verbesserung zum Zweihandschwertkämpfer dauert 45 Sekunden und kostet 200 Nahrung, 100 Gold.",
+    "Kelten: Langschwertkämpfer bewegen sich in der Ritterzeit/Imperialzeit 15 %/20 % schneller.",
+    "Goten: Langschwertkämpfer sind in der Ritterzeit/Imperialzeit 25 %/30 % billiger."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sizilianer: Mit dem Update 153015 widerstehen Langschwertkämpfer 40 % Bonusschaden."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inka: Mit dem Update 169123 verlieren sie den Zugang zum Langschwertkämpfer."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit dem Update 185872 haben Langschwertkämpfer +8 Angriff gegen Stoßinfanterie."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bis zur Veröffentlichung von The Three Kingdoms war der Langschwertkämpfer eine von nur vier verbesserten Formen militärischer Einheiten (die anderen drei sind der Schwertkämpfer, der Sturmbock und die Kriegsgaleere), die allen Zivilisationen mit der Vorgängereinheit zur Verfügung standen. Die Erweiterung brachte die Jurchen, die als einzige Zivilisation diese Verbesserung nicht erforschen können.",
+  "Die Milizsoldat-Linie ist die einzige Einheitenlinie im Spiel mit mehr als zwei (nicht einzigartigen) Verbesserungen.",
+  "Die Malaien sind die einzige Zivilisation, bei der die Milizsoldat-Linie (außer dem Elitekämpfer) nach der Erforschung von Zwangsrekrutierung zu den Trash-Einheiten zählt.",
+  "Obwohl er \"Langschwertkämpfer\" heißt, benutzt der Langschwertkämpfer kein Langschwert, denn ein Langschwert ist in Wirklichkeit ein Zweihänder und keine einhändige Waffe (die Art von Schwert, die der Zweihandschwertkämpfer und der Elitekämpfer im Spiel führen). Die Art von Schwert, die der \"Langschwertkämpfer\" tatsächlich zu benutzen scheint, ist ein Gürtelschwert, das typische einhändige, zweischneidige mittelalterliche Schwert."
+ ]
+}

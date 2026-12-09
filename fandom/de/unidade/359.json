@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Halberdier (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Halberdier_(Age_of_Empires_II)",
+ "visao": [
+  "Der Hellebardier ist eine Infanterieeinheit in Age of Empires II: The Conquerors, die sich in der Kaserne, im Donjon (der nur den Sizilianern zur Verfügung steht) und in der Siedlung (Letzteres nur bei den Mapuche) aus dem Pikenier verbessern lässt, sobald die Imperialzeit erreicht ist.",
+  "Hellebardiere sind schwach gegen alle Einheiten außer Kavallerie, gleichen das aber aus, indem sie pro Bevölkerungsplatz eine der billigsten Militäreinheiten im Spiel sind. Zudem wird zu ihrer Ausbildung kein Gold benötigt, wodurch sie Trash-Einheiten sind.",
+  "Wie ihre Vorgänger, die Pikeniere, besteht der Hauptzweck der Hellebardiere darin, Kavallerieeinheiten zu kontern. Die Verbesserung gibt ihnen +10 gegen Kavallerie, +8 gegen Kameleinheiten und insgesamt +13 zusätzlichen Bonusschaden gegen Elefanteneinheiten. Das macht die Verbesserung fast immer lohnenswert, auch wenn die hohen Kosten der Verbesserung sie je nach Menge der vom Gegner eingesetzten Kavallerie schwer zu rechtfertigen machen können. Ihr Angriffsbonus gegen Kavallerie von 32 ist so riesig, dass zwei Hellebardiere sogar einen Paladin erledigen können. Sie behalten allerdings die Unfähigkeit ihrer Vorgänger, einen Kampf zu erzwingen, und eignen sich daher nur zur Verteidigung anderer Einheiten, die gegen Kavallerie sonst versagen würden. Sie lassen sich mit Belagerungseinheiten kombinieren und schützen diese vor Nahkampfangriffen der Kavallerie. In der späten Imperialzeit werden sie viel wertvoller, da zu dieser Zeit das Gold meist sehr knapp wird, was oft zu Trash-Kriegen führt. Dort haben Hellebardiere einen Vorteil gegen Husaren.",
+  "Hellebardiere müssen in Massen eingesetzt werden, um wirksam zu sein, sind aber gegen alle Kavallerieeinheiten kosteneffizient, sogar gegen Kataphrakten. Berittene Fernkämpfer wie Berittene Bogenschützen werden mit ihnen bei richtigem Mikromanagement jedoch fertig. Gegen alle andere Infanterie schlagen sich Hellebardiere schlecht, da sie einen sehr niedrigen Grundschaden haben und keinen Bonusschaden gegen Infanterie. Bogenschützen, besonders in Massen, machen kurzen Prozess mit ihnen, nicht nur wegen ihrer niedrigen Durchschlagsrüstung und Trefferpunkte, sondern auch, weil sie von Bogenschützen Anti-Speerkämpfer-Schaden erleiden."
+ ],
+ "historia": [
+  "Die Hellebarde war eine Stangenwaffe, die im Mittelalter für den Einsatz gegen gepanzerte Männer, besonders zu Pferd, erfunden wurde. Sie bestand aus einem sechs Fuß langen Schaft mit einem Axtkopf vorn, einer Speerspitze oben und einer dünnen Spitze hinten. Der Speer diente dazu, Kavallerie abzuwehren. Die dünne hintere Spitze konnte auf einen gepanzerten Mann niedergehackt werden, um selbst die stärkste Rüstung zu durchdringen. Der mit beiden Händen herabgeführte Axtkopf konnte durch Rüstung, Arme und Helme hacken. Das Führen der Hellebarde ließ den Soldaten für einen Augenblick ungeschützt, daher wurde sie am besten in Formation eingesetzt, mit anderen Männern in der Nähe zum Schutz."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Der Hellebardier wird als Verbesserung des Pikeniers eingeführt.",
+    "Hellebardiere haben +16 Angriffsbonus gegen Schiffe.",
+    "Mit dem Patch 1.0b verursachen alle Einheiten des Schießstands zusätzlich +1 Angriffsbonus gegen Speerkämpfer.",
+    "Ursprünglich erhöhte das Parthische Manöver nur die Rüstung berittener Bogenschützen. Mit dem Patch 1.0b verursachen (Schwere) Berittene Bogenschützen und (Elite-)Mangudai mit Parthischem Manöver zusätzlich +4 bzw. +2 Angriffsbonus gegen Hellebardiere.",
+    "Franken: Anfangs können sie keine Hellebardiere ausbilden. Mit dem Patch 1.0b wird er ihrem Technologiebaum hinzugefügt.",
+    "Sarazenen: Hellebardiere haben +21 Angriff gegen Mamelucken, da Erstere +32 Angriff gegen Kavallerie haben und Letztere +11 Kavallerierüstung. Das gilt zusätzlich zum Bonusschaden gegen Schiffe und Kameleinheiten."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Hellebardiere haben +17 Angriffsbonus gegen Schiffe."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Malier: Anfangs können sie Hellebardiere ausbilden. Mit dem Patch 4.8 wird er aus ihrem Technologiebaum entfernt."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Mit dem Patch 5.7 haben Hellebardiere +26 Angriffsbonus gegen Kameleinheiten.",
+    "Mit dem Patch 5.8:",
+    "Die Rüstungsklasse Fischkutter wird von der Rüstungsklasse Schiffe getrennt. Hellebardiere haben gegen die neue Rüstungsklasse denselben Bonus wie gegen die Rüstungsklasse Schiffe.",
+    "Sarazenen: Der Angriffsbonus gegen Kavallerie wurde auf +16 gesenkt, indem die Kavallerierüstungsklasse der Mamelucken durch eine eigene Rüstungsklasse Mameluck ersetzt wurde. Das gilt zusätzlich zum Bonusschaden gegen Kameleinheiten."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Fährtenlesen entfernt; stattdessen erhält die gesamte Infanterie beim Erreichen der Feudalzeit +2 Sichtweite.",
+    "Sarazenen: Hellebardiere haben +11 Angriffsbonus gegen Mamelucken.",
+    "Tataren: Anfangs können sie keine Hellebardiere ausbilden. Mit dem Update 35584 wird er ihrem Technologiebaum hinzugefügt."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Hindustani: Anfangs können sie Hellebardiere ausbilden. Mit dem Update 66692 wird er aus ihrem Technologiebaum entfernt.",
+    "Sizilianer: Mit dem Update 81058 können Donjons jetzt Hellebardiere ausbilden."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sarazenen: Mit dem Update 153015 haben Hellebardiere +7 Angriffsbonus gegen Mamelucken."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit dem Update 169123 wird die Rüstungsklasse Fischkutter überflüssig, und Hellebardiere haben keinen Bonus mehr gegen sie."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Einheiten der Speerkämpfer-Linie sind zusammen mit der Plänkler-Linie die zweitbilligsten aller Militäreinheiten. Sie kosten nur 60 Ressourcen und kein Gold und werden nur vom Karambitkämpfer unterboten (der 40 Ressourcen kostet, aber keine Trash-Einheit ist).",
+  "Die Einheiten der Speerkämpfer-Linie sind die einzigen Trash-Einheiten und zugleich die einzigen gewöhnlichen Infanterieeinheiten ohne Grunddurchschlagsrüstung.",
+  "Der Hellebardier in einer Alphaversion von The Age of Kings kostet Gold und ist als „Halberdman“ bekannt.",
+  "Hellebardiere verursachen insgesamt 129 (131 mit Brandstiftung) Bonusschaden gegen Einheiten mit 0 Grundrüstung (wie Ornlu der Wolf).",
+  "Der Birmanische Hellebardier teilt sich mit dem Polnischen Flügelhusaren den vierthöchsten Angriff aller Trash-Einheiten (mit 13 Angriff); übertroffen wird er von der Malischen Leichten Kavallerie mit Farimba (mit 14 Angriff), dem Ungarischen Elite-Husaren mit Heeresreform (mit 15 Angriff) und dem Malaiischen Zweihandschwertkämpfer mit Zwangsrekrutierung (mit 16 Angriff).",
+  "Teutonische Hellebardiere haben zusammen mit dem Teutonischen Berittenen Späher mit 5 Nahkampfrüstung die höchste Nahkampfrüstung unter den Trash-Einheiten.",
+  "Die Franken und Tataren sind die einzigen Zivilisationen, die in Updates nach dem Start Zugang zum Hellebardier erhalten haben.",
+  "Die Franken waren im Patch 1.0 die einzige Paladin-Zivilisation ohne Hellebardiere. Seitdem gab es keine solche Zivilisation mehr.",
+  "Seit dem Update 35584 haben die Tataren Zugang zu Hellebardieren, sodass er allen in The Last Khans eingeführten Zivilisationen zur Verfügung steht.",
+  "Die Malier und Hindustani sind die einzigen Zivilisationen, die in späteren Updates den Zugang zum Hellebardier verloren haben.",
+  "Die meisten Zivilisationen mit direkten Boni oder einzigartigen Technologien für ihre Schweren Kamelreiter (also Kitan, Malier, Sarazenen, Gurjara, Berber und Hindustani) haben keinen Zugang zu Hellebardieren. Die Byzantiner und Äthiopier sind die einzigen Ausnahmen, hauptsächlich weil ihnen für ihre Schweren Kamelreiter Zuchtauswahl und andere wichtige Technologien der Schmiede fehlen (Schmelzofen bei den Ersteren und Plattenpanzer für Pferde bei den Letzteren).",
+  "Ursprünglich hatten die Malier auch Zugang zu Hellebardieren und Schweren Kamelreitern, mit einem Bonus und einer einzigartigen Technologie, die die Kampfstärke verbesserte. Das wurde entfernt, weil Hellebardiere mit zusätzlicher Durchschlagsrüstung Plänkler viel weniger wirksam machten, bei Überfällen zu stark waren und den Malischen Schweren Kamelreiter mit zusätzlichem Angriff in den Schatten stellten, außerdem wegen anderer Balance-Bedenken wie frühen Vorstößen in der Imperialzeit mit Hellebardieren und Sturmböcken und Armeen, denen wirksame Konter gegen Elitekämpfer und Hellebardiere fehlten. Die Malier verloren die Hellebardier-Verbesserung mit dem Patch 4.8.",
+  "Die Inder und später sowie ursprünglich die Hindustani waren die einzigen Zivilisationen, die Zugang zu Hellebardieren und starken Kamelreitern hatten, was einige Kritik an der Balance der Zivilisation hervorrief, da sie zwei äußerst wirksame Anti-Kavallerie-Einheiten hatten. Schließlich verloren die Hindustani mit dem Update 66692 die Hellebardier-Verbesserung.",
+  "Die Azteken, Italiener, Muisca, Polen und Wikinger sind die einzigen fünf Zivilisationen, die weder Hellebardiere noch Schwere Kamelreiter haben. Unter ihnen sind die Polen die einzige Zivilisation, der zudem eine einzigartige Anti-Kavallerie-Einheit oder ein stärkerer Pikenier als der gewöhnliche fehlt; der Obuch ist jedoch dank seines Rüstungsabbaus und der geringen Kosten stark genug, um die meiste Kavallerie zu kontern.",
+  "Die einzigartige Technologie der Azteken in der Imperialzeit gibt ihrer Infanterie +4 Angriff. Außerdem hat der Jaguarkrieger einen hohen Angriff, der stark genug ist, um stärkere Kavallerieeinheiten kosteneffizient zu bekämpfen.",
+  "Eine der einzigartigen Einheiten der Italiener, der (Elite-)Genueser Armbrustschütze, hat +5 (+7) Angriff gegen Kavallerie.",
+  "Eine der einzigartigen Einheiten der Muisca, der (Elite-)Tempelwächter, hat +5 (+8) Angriff gegen Kavallerie.",
+  "Die einzigartige Technologie der Wikinger in der Ritterzeit gibt ihrer Infanterie zusätzlich +5 Angriff gegen Kavallerie.",
+  "Die Tataren haben die schlechtesten Hellebardiere, da ihnen Kettenpanzer und Plattenpanzer fehlen. Ihre Brandkamele gleichen das jedoch etwas aus, besonders gegen Elefanten.",
+  "Seit The Three Kingdoms sind die Perser die einzige Zivilisation mit sowohl vollständig verbesserten Hellebardieren als auch Schweren Kamelreitern. Zuvor galt diese Auszeichnung auch für die Chinesen."
+ ]
+}

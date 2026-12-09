@@ -1,0 +1,140 @@
+{
+ "tipo": "unidade",
+ "titulo": "Pikeman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Pikeman_(Age_of_Empires_II)",
+ "visao": [
+  "Der Pikenier ist eine Infanterieeinheit in Age of Empires II, die sich in der Kaserne aus dem Speerkämpfer verbessern lässt, sobald die Ritterzeit erreicht ist. Er kann in der Kaserne und bei den Sizilianern auch in Donjons ausgebildet werden. Er ist ein hervorragender Konter gegen Kavallerie, aber schwach gegen alles außerhalb der Kavallerie, besonders gegen Bogenschützen. Das gleicht er aus, indem er eine der billigsten Militäreinheiten im Spiel ist. Zudem wird zu seiner Ausbildung kein Gold benötigt, wodurch er eine Trash-Einheit ist.",
+  "Pikeniere stehen allen Zivilisationen außer den Gurjara und den Türken zur Verfügung.",
+  "Der Pikenier schlägt sich gegen Kavallerie hervorragend: Er verursacht +22 Bonusschaden gegen Ritter, +18 gegen Kamelreiter und +47 gegen Kriegselefanten. Das ist eine Steigerung des Angriffs um mehr als 45 % (Speerkämpfer verursachen +15/+12/+30), und zusammen mit soliden +10 Trefferpunkten ist die Verbesserung vom Speerkämpfer äußerst wichtig. Allerdings behalten sie die Unfähigkeit des Speerkämpfers, Gefechte gegen gegnerische Kavallerie zu erzwingen (außer gegen Elefanten). Deshalb sind für Zivilisationen, die Zugang zu ihnen haben, Kamelreiter gegen Ritter vorzuziehen.",
+  "Pikeniere sind nützlich, wenn man Spieler angreift, die ihre Armee auf Kavallerieeinheiten stützen, oder wenn man sich gegen Kavallerieüberfälle verteidigt. Wegen ihrer Zerbrechlichkeit sollten sie jedoch in Gruppen agieren. Sie sind eine hervorragende Ergänzung für Belagerungswaffen, da sie diese gegen gegnerische Nahkampf-Kavallerie schützen können. Auch wenn ihnen die Offensivkraft fehlt, um gegnerische Einheiten außerhalb des Kavalleriebereichs zu besiegen, können sie als Kanonenfutter dienen, da sie so billig sind, wie eine Militäreinheit nur sein kann."
+ ],
+ "historia": [
+  "Der Erfolg von Speerkämpfern gegen Kavallerie führte zu Neuerungen bei ihrer Ausrüstung und Taktik. Pikeniere waren eine Neuerung von Städten und Gemeinden, die nicht die Mittel hatten, große Heere schwerer Kavallerie aufzustellen. Piken waren billig und konnten im Training recht wirksam sein. Eine wichtige Änderung war die Verlängerung des Waffenschafts. Wo der Speer 6 bis 8 Fuß lang gewesen war, hatte die Pike einen Schaft von bis zu 18 Fuß Länge. Die längere Waffe bedeutete, dass mehr Speerspitzen über die Körper der Männer in der vorderen Reihe hinausragen konnten. Pikeniere kombinierten sich mit Armbrustschützen oder Handkanonieren zu einer nützlichen Einheit der verbundenen Waffen. Die Pikeniere verhinderten, dass Kavallerie die Gruppe überrannte, während die Schusstruppen dem Feind aus der Distanz Verluste zufügten. Gemeinsam beherrschte diese Kombination am Ende des Zeitalters die Schlachtfelder. Als sich die Feuerwaffen nach dem Mittelalter verbesserten, wurde die Pikenier-Komponente weniger nötig. Das Bajonett machte die Pike überflüssig und ermöglichte es dem Musketier, sich selbst gegen Kavallerie zu verteidigen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Pikeniere haben keinen Angriffsbonus gegen Schiffe.",
+    "Pikeniere erhalten den üblichen Anti-Infanterie-Bonusschaden.",
+    "Goten: Pikeniere sind in der Ritterzeit/Imperialzeit 15 %/25 % billiger und haben +1 zusätzlichen Angriff gegen normale Gebäude.",
+    "Wikinger: Pikeniere haben in der Ritterzeit/Imperialzeit +15 %/+20 % Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Da Kameleinheiten aus der Rüstungsklasse Kavallerie in die Rüstungsklasse Schiffe verschoben wurden, erhalten Pikeniere +11 Angriffsbonus gegen diese Klasse. Ihr Angriffsbonus gegen Kameleinheiten sinkt daher von +22 auf +11, und der Angriffsbonus gegen Schiffe steigt von 0 auf +11.",
+    "Pikeniere erleiden den Anti-Speerkämpfer-Schaden von Verteidigungsanlagen und Bogenschützen.",
+    "Alle Fußbogenschützen verursachen +2 Angriffsbonus gegen sie.",
+    "(Schwere) Berittene Bogenschützen und (Elite-)Mangudai verursachen +1 Angriffsbonus gegen sie.",
+    "Türme und Burgen (nur die Hauptpfeile) verursachen +2 Angriffsbonus gegen sie.",
+    "Mit dem Patch 1.0b verursachen alle Einheiten des Schießstands zusätzlich +1 Angriffsbonus gegen sie.",
+    "Mit dem Patch 1.0b verursachen (Schwere) Berittene Bogenschützen und (Elite-)Mangudai mit Parthischem Manöver zusätzlich +4 bzw. +2 Angriffsbonus gegen sie.",
+    "Ketzerei eingeführt.",
+    "Azteken: Blumenkriege eingeführt.",
+    "Goten: Mit dem Patch 1.0b sind Pikeniere 35 % billiger. Mobilität eingeführt."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Pikeniere haben +16 Angriff gegen Schiffe."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Brandstiftung eingeführt.",
+    "Äthiopier: Die Verbesserung zum Hellebardier ist kostenlos.",
+    "Wikinger: Mit dem Patch 4.8 wirkt Stammesführer auf Pikeniere. Es gibt Pikenieren +2 Angriff gegen Kameleinheiten."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Mit dem Patch 5.7:",
+    "Pikeniere verursachen +18 Schaden gegen Kameleinheiten.",
+    "Äthiopier: Die Verbesserung zum Hellebardier ist nicht mehr kostenlos.",
+    "Wikinger: Stammesführer gibt Pikenieren zusätzlich +4 Angriff gegen Kameleinheiten.",
+    "Mit dem Patch 5.8 wird die Rüstungsklasse Fischkutter von der Rüstungsklasse Schiffe getrennt. Pikeniere haben gegen die neue Rüstungsklasse denselben Bonus wie gegen die Rüstungsklasse Schiffe."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Fährtenlesen entfernt; stattdessen erhält die gesamte Infanterie ab der Feudalzeit +2 Sichtweite.",
+    "Bulgaren: Anfangs gab der Teambonus der Schmiede eine um 50 % höhere Arbeitsgeschwindigkeit. Mit dem Update 42848 wurde dies auf eine um 80 % höhere Arbeitsgeschwindigkeit geändert.",
+    "Zusätzlich kosten mit dem Update 42848 Technologien der Schmiede, die Pikenieren zugutekommen, -50 % Nahrung.",
+    "Koreaner: Pikeniere kosten -15 % Holz. Mit dem Update 39284 kosten sie -20 % Holz.",
+    "Goten: Mit dem Update 36202 beträgt der Kostenbonus 30 %/35 % in der Ritterzeit/Imperialzeit, und der Bonusschaden gegen normale Gebäude beträgt +2/+3 in der Ritterzeit/Imperialzeit. Die Goten verlieren den Zugang zu Brandstiftung.",
+    "Teutonen: Mit dem Update 35584 erhalten Einheiten der Kaserne ab der Ritterzeit +1 Rüstung. Mit dem Update 36906 erhalten sie in der Imperialzeit weitere +1 Rüstung.",
+    "Litauer: Anfangs gewährten Turmschilde +1 Durchschlagsrüstung. Mit dem Update 36906 gewähren sie +2 Durchschlagsrüstung.",
+    "Portugiesen: Mit dem Update 42848 werden Technologien, die Pikenieren zugutekommen, als Zivilisationsbonus 30 % schneller erforscht."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Wikinger: Mit dem Update 56005 haben Pikeniere +20 % Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sizilianer: Mit dem Update 66692 widerstehen Pikeniere nur 33 % Bonusschaden.",
+    "Portugiesen: Mit dem Update 73855 werden Technologien, die Pikenieren zugutekommen, als Teambonus 25 % schneller erforscht.",
+    "Mit dem Update 81058:",
+    "Die Verbesserung zum Pikenier dauert 35 Sekunden und kostet 160 Nahrung und 90 Gold.",
+    "Inka: Pikeniere kosten -25 %/-30 % Nahrung in der Ritterzeit/Imperialzeit.",
+    "Malaien: Rüstungsverbesserungen für Infanterie sind kostenlos.",
+    "Sizilianer: Donjons können jetzt Pikeniere ausbilden."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Chinesen: Mit dem Update 87863 sind Technologien, die Pikenieren zugutekommen, in der Feudalzeit/Ritterzeit/Imperialzeit 5 %/10 %/15 % billiger.",
+    "Koreaner: Mit dem Update 87863 kosten Pikeniere -50 % Holz."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Inka: Mit dem Update 99311 kosten Pikeniere -20 %/-25 % Nahrung in der Ritterzeit/Imperialzeit."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit dem Update 141935:",
+    "Goten: Pikeniere sind in der Ritterzeit/Imperialzeit 25 %/30 % billiger.",
+    "Slawen: Brandstiftung ist kostenlos."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit dem Update 153015:",
+    "Donjons können Pikeniere zu Hellebardieren verbessern.",
+    "Der Bonusschaden des Pikeniers gegen die Rüstungsklasse Mameluck wurde von 11 auf 7 gesenkt.",
+    "Sizilianer: Pikeniere widerstehen 40 % Bonusschaden."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit dem Update 169123 wird die Rüstungsklasse Fischkutter überflüssig, und Pikeniere haben keinen Bonus mehr gegen sie."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Einheiten der Speerkämpfer-Linie sind zusammen mit der Plänkler-Linie die zweitbilligsten aller Militäreinheiten. Sie kosten nur 60 Ressourcen und kein Gold und werden nur vom Karambitkämpfer unterboten (der 40 Ressourcen kostet, aber keine Trash-Einheit ist).",
+  "Die Einheiten der Speerkämpfer-Linie sind die einzigen Trash-Einheiten und zugleich die einzigen gewöhnlichen Infanterieeinheiten ohne Grunddurchschlagsrüstung.",
+  "Obwohl der Pikenier eine Einheit der Ritterzeit ist, verliert er ohne eigene Verbesserungen glatt gegen einen Dorfbewohner mit Webstuhl.",
+  "Obwohl er Pikenier heißt, ist seine Waffe eigentlich eine Glefen-Gisarme und keine Pike, wie die breite Klinge und der Haken der Waffe deutlich zeigen. Echte Piken ähneln Speeren, sind aber deutlich länger.",
+  "Pikeniere verursachen Bonusschaden gegen die Cheat-Einheit Saboteur (seit The Conquerors), da sie in derselben Rüstungsklasse wie Schiffe ist.",
+  "Speerkämpfer und Pikeniere verwenden dieselbe Angriffsanimation wie Dorfbewohner in der Eisenzeit in Age of Empires.",
+  "Der vollständig verbesserte Malische Pikenier kann vom vollständig verbesserten Türkischen Speerkämpfer besiegt werden."
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "Le Tirailleur d'élite est un archer à pied anti-archers d'Age of Empires II, qui s'obtient en améliorant le Tirailleur au Camp de tir à l'arc dès l'Âge des châteaux. Il a un bonus d'attaque contre les archers et, contrairement à son prédécesseur, un bonus d'attaque supplémentaire contre les Archers de cavalerie. Il a aussi plus de points de vie, d'attaque et d'armure perforante. Cela rend les Tirailleurs d'élite plus utiles contre les autres unités à distance, même au-delà de l'Âge des châteaux.",
+  "Le Tirailleur d'élite est disponible pour toutes les civilisations sauf les Turcs.",
+  "Le Tirailleur impérial est l'amélioration unique des Vietnamiens et de leurs alliés.",
+  "L'amélioration Tirailleur d'élite apporte notamment +1 d'attaque, +1 de dégâts bonus contre les archers, +2 de dégâts bonus contre les archers de cavalerie, +1 d'armure perforante et +1 de portée. Vu le prix modérément bas de l'amélioration, elle vaut presque toujours la peine d'être obtenue tôt.",
+  "La plupart du temps, les Tirailleurs sont très faibles face à tout, sauf les Archers, les Canonniers à main et (dans une certaine mesure) les Piquiers. Avec une attaque faible et lente, ainsi qu'une portée minimale, ils n'infligent presque aucun dégât à l'infanterie et à la cavalerie. Néanmoins, leur bonus d'attaque contre les archers et leur forte résistance aux projectiles perforants peuvent les rendre précieux contre tout adversaire qui utilise des archers, surtout si les bonus de civilisation du joueur profitent à l'infanterie ou à la cavalerie lourde. À moins d'être créée pour riposter à des archers ennemis, chaque unité inflige de piètres dégâts. Les Tirailleurs d'élite ont aussi un bonus d'attaque de +4 contre les Piquiers, ce qui permet à des groupes d'éliminer rapidement les Piquiers qui approchent, mais leur portée minimale les laisse vulnérables. Ils font cependant d'excellents soutiens pour la cavalerie, grâce à cela et à leur faible coût.",
+  "Si les Tirailleurs d'élite font de piètres soutiens à distance en petit nombre, ils sont extrêmement bon marché. Comme ils ne coûtent pas d'or, ils sont considérés comme des unités bon marché et peuvent facilement être produits en masse, en nombre suffisant pour tuer des unités en une seule volée. La taille de la foule d'unités devrait aussi empêcher les unités ennemies de s'approcher de toutes, ce qui leur permet de continuer à tirer. Le Tirailleur d'élite devient donc particulièrement important en fin de partie, quand l'or se raréfie et que les joueurs doivent compter sur une économie de bois et de nourriture. Dans une guerre d'unités bon marché, leur bonus contre la lignée du Lancier devient aussi plus utile."
+ ],
+ "historia": [
+  "Dans de nombreuses armées du Moyen Âge, les tirailleurs formaient la populace que l'on jetait au début d'une bataille et que la cavalerie lourde des deux camps submergeait souvent. Quelques armées entraînaient des tirailleurs d'élite capables de désorganiser les formations ennemies, de se replier et de soutenir par les flancs la force de combat principale. Une armée capable d'aligner des tirailleurs d'élite pour soutenir son corps principal avait l'avantage sur une armée qui n'en avait pas. Les Suisses, par exemple, employaient souvent jusqu'à un quart de leurs forces dans un rôle d'escarmouche. Les tirailleurs d'élite suisses soutenaient les denses phalanges de piquiers suisses en désorganisant les troupes ennemies avant l'attaque des piques. En cas d'urgence, les tirailleurs pouvaient se mettre à couvert sous les rangs de piques pointées, puis se relever pour affronter un ennemi qui se retirait."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Tirailleurs d'élite n'ont pas de bonus d'attaque spécial contre les Lanciers, les Mamelouks ou les Archers de cavalerie."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Tirailleurs d'élite reçoivent un bonus d'attaque de +2 contre les Lanciers. Avec le patch 1.0b, il a été porté à +3.",
+    "Les Tirailleurs d'élite reçoivent un bonus d'attaque de +2 contre les Archers de cavalerie."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, les Tirailleurs d'élite reçoivent une nouvelle classe d'armure Tirailleurs."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863, le coût de l'amélioration Tirailleur impérial passe de 300 de bois, 450 d'or à 300 de bois, 300 d'or."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 95810, le bonus d'attaque du Tirailleur d'élite contre les Lanciers passe de 3 à 4."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les Tirailleurs d'élite gagnent +2 d'attaque bonus contre les Mamelouks."
+   ]
+  }
+ ],
+ "trivia": [
+  "Les Tirailleurs sont la troisième unité militaire la moins chère, à égalité avec la lignée du Lancier, ne coûtant que 60 ressources et aucun or, derrière seulement le Milicien flamand et le Guerrier à karambit (qui coûtent respectivement 55 et 40 ressources, mais ne sont pas des unités bon marché).",
+  "Avec la mise à jour 44725, toutes les civilisations amérindiennes ont une technologie unique de l'Âge des châteaux qui améliore la force de combat des Tirailleurs."
+ ]
+}

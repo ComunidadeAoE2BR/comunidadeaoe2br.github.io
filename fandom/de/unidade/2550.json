@@ -1,0 +1,52 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champi Scout",
+ "url": "https://ageofempires.fandom.com/wiki/Champi_Scout",
+ "visao": [
+  "Der Champi-Späher ist eine Infanterie-Späher-Einheit in Age of Empires II: Definitive Edition - The Last Chieftains, die in der Kaserne ausgebildet werden kann. Er ist ein schneller, gegen Bogenschützen widerstandsfähiger Allrounder und kann auch Außenposten errichten. Er ist eine regionale Einheit, die nur den Inka, Mapuche, Muisca und Tupi zur Verfügung steht.",
+  "Anders als sein regulärer Gegenpart, der Milizsoldat, erhalten Zivilisationen mit Zugang zum Champi-Späher einen davon als ihre anfängliche Späheinheit. In dieser Rolle sind Champi-Späher hinsichtlich Bewegungsgeschwindigkeit und Sichtweite mit Adlerspäher vergleichbar, doch anders als Milizsoldat oder Adlerspäher kann der Champi-Späher Außenposten bauen.",
+  "Militärisch gesehen kann der Champi-Späher ähnlich wie der Milizsoldat für einen Rush in der Dunklen Zeit eingesetzt werden, mit einigen Unterschieden. Bei einem Champi-Späher-Drush wird schnell eine kleine Gruppe von Champi-Spähern ausgebildet und in die gegnerische Basis geschickt, um zu schikanieren, die Wirtschaftsaktivitäten zu stören und oft frühes Mauernbauen zu verhindern. Dorfbewohner zu töten hat keine Priorität. Der Späher des Spielers wird eingesetzt, um fliehende Dorfbewohner mit wenigen Trefferpunkten zu blockieren, damit die Champi-Späher versuchen können, sie zu töten. Angesichts der extrem schlechten Verteidigungsfähigkeiten einer Stadt in der Dunklen Zeit ist diese Taktik praktikabel, wenn der Spieler seine Gegner überrumpeln kann. Gegnerische Dorfbewohner können dennoch angreifen, werden ohne Webstuhl aber trotzdem sehr schnell von den Champi-Spähern des Spielers niedergestreckt. Dennoch ist Vorsicht ratsam, da gegnerische Dorfbewohner mit Webstuhl ihre Angreifer möglicherweise besiegen können, wenn sie den ersten Schlag landen oder sich im Dorfzentrum verschanzen. Üblicherweise besteht das Ziel eines Drush darin, das gegnerische Mauernbauen zu stören und/oder dem Spieler zusätzliche Zeit zum Mauernbauen zu verschaffen. Im ersten Fall sollten Spieler ihrem Drush mit einem schnellen Aufstieg in die Feudalzeit folgen und das Upgrade zum Champi-Läufer holen, das hilft, Dorfbewohner, Späher und Mauern schneller zu töten.",
+  "Champi-Späher sind besser als Milizsoldat gegen Fernangriffe, da sie eine Durchschlagsrüstung mehr, eine bessere Bewegungsgeschwindigkeit und eine beträchtliche Sichtweite haben, schneiden aber gegen andere Nahkampfeinheiten im Allgemeinen schlechter ab, da sie weniger Trefferpunkte haben. Ihre Goldkosten und ihre Ausbildungszeit machen einen Champi-Späher-Rush etwas schwieriger als einen Milizsoldaten-Rush.",
+  "Jede Zivilisation mit Zugang zum Champi-Späher hat Besonderheiten, die ihre Verwendung leicht unterschiedlich machen können.",
+  "Champi-Späher der Inka kosten in der Dunklen Zeit 15 % weniger Nahrung, wodurch sie etwas leichter auszubilden sind. Die Inka haben einen Steinrabatt auf den Außenposten.",
+  "Die Champi-Späher der Mapuche sind in der Dunklen Zeit die allgemeinsten, da alle Boni, die für die Einheit gelten, erst in späteren Zeitaltern kommen.",
+  "Champi-Späher der Muisca haben in der Dunklen Zeit keine direkten Boni, aber sie haben Siedlungen, die 5 Trefferpunkte pro Minute heilen können, und das hilft dem Spieler bei seinem Drush, da seine Champi-Späher etwas Schaden einstecken, sich dann zur nächsten Siedlung zurückziehen und heilen können.",
+  "Champi-Späher der Tupi geben 15 % der in sie investierten Ressourcen zurück. Schlägt der Drush also fehl und der Spieler verliert seine Champi-Späher, erhält er einen Teil seiner Investition zurück."
+ ],
+ "historia": [
+  "Die Champi-Keule, typischerweise mit einem runden oder sternförmigen Kopf aus Stein, Kupfer, Tumbaga oder sogar purem Gold, war eine beliebte Nahkampfwaffe. Sie richtete schweren Schaden an, blieb aber klein genug, um den Träger nicht zu verlangsamen. Diese Krieger waren flink, richteten bei Überfällen großen Schaden an und dienten zuverlässig an der Front. Geschützt durch Rüstungen und Schilde aus Baumwolle oder Lamawolle waren sie widerstandsfähig gegen Fernangriffe von gewöhnlichen Bögen oder Steinschleudern, was sie zu vielseitigen und gefürchteten Kriegern machte."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Bei Release kosteten Champi-Späher 45 Nahrung und 25 Gold und wurden in 30 Sekunden ausgebildet.",
+    "Champi-Späher haben 4 Angriff, +1 Angriff gegen Stoßinfanterie und keine Angriffsboni gegen Kavallerie und Kameleinheiten. Sie haben eine Bewegungsgeschwindigkeit von 1,1.",
+    "Champi-Späher können einen Außenposten in 15 Sekunden errichten.",
+    "Das Upgrade zum Champi-Läufer kostet 100 Nahrung und 60 Gold und braucht 40 Sekunden zur Erforschung.",
+    "Mit Update 170934:",
+    "Champi-Späher kosten 50 Nahrung und 25 Gold und werden in 45 Sekunden ausgebildet.",
+    "Champi-Späher haben 3 Angriff, +3 Angriff gegen Stoßinfanterie, +1 gegen Kavallerie und +1 gegen Kameleinheiten.",
+    "Bewegungsgeschwindigkeit auf 1,0 verringert.",
+    "Champi-Späher können einen Außenposten in 30 Sekunden errichten.",
+    "Das Upgrade zum Champi-Läufer kostet 120 Nahrung und 60 Gold und braucht 50 Sekunden zur Erforschung.",
+    "Mit Update 177723:",
+    "Champi-Späher werden in 42 Sekunden ausgebildet.",
+    "Das Upgrade zum Champi-Läufer kostet 90 Nahrung und 60 Gold und braucht 40 Sekunden zur Erforschung."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 188329 haben Champi-Späher +2 Angriff gegen Kavallerie und Kameleinheiten."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Champi-Späher-Linie ist die erste regionale Einheitenlinie, die in der Dunklen Zeit beginnt.",
+  "Da er ein Ersatz für die Milizsoldat-Linie ist, ist der Champi-Späher der einzige Späher, der in der Dunklen Zeit ausgebildet werden kann. Folglich ist er auch der einzige Start-Späher, der in der Feudalzeit aktiv aufgewertet werden kann.",
+  "Mit Update 188329 haben Champi-Späher und Champi-Läufer denselben Angriff gegen die meiste Stoßinfanterie und berittene Einheiten. Das liegt daran, dass Ersterer 3 (Basis) + 3 (Angriffsbonus gegen Stoßinfanterie)/2 (Angriffsbonus gegen berittene Einheiten) Angriff hat, während Letzterer 5 + 1/0 Angriff hat.",
+  "Die Angriffswerte des Champi-Läufers sind besser gegen Kataphrakt, sizilianische berittene Einheiten und bengalische Elefanten.",
+  "Die Angriffswerte des Champi-Spähers sind besser gegen schwer gepanzerte Einheiten."
+ ]
+}

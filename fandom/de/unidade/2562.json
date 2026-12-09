@@ -1,0 +1,29 @@
+{
+ "tipo": "unidade",
+ "titulo": "Guecha Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Guecha_Warrior",
+ "visao": [
+  "Der Guecha-Krieger ist die einzigartige Burgeinheit der Muisca in Age of Empires II: Definitive Edition - The Last Chieftains. Er ist ein Fußbogenschütze mit hoher Durchschlagsrüstung, der Wurfspeere auf kurze Reichweite wirft und, ähnlich einem Plänkler, effektiv gegen Bogenschützen ist.",
+  "Er kann in der Imperialzeit zum Elite-Guecha-Krieger aufgewertet werden.",
+  "Der Guecha-Krieger lässt sich als vielseitiger, aber teurer Plänkler verstehen, der Reichweite und Durchschlagsrüstung gegen mehr Trefferpunkte und einen deutlich höheren Angriff gegen jede andere Einheit eintauscht und dabei seine Rolle als Anti-Bogenschützen-Einheit behält. Die höhere Bewegungsgeschwindigkeit ist der Schlüssel zum Mikromanagement und zur Wahl der Gefechte. Die Fähigkeit, beim Sterben andere Guechas zu heilen, macht eine große Gruppe von ihnen in den meisten Situationen zu einer widerstandsfähigen Armee.",
+  "Um diese Vorteile auszugleichen, haben Guecha-Krieger weniger Reichweite als Elite-Plänkler, was bedeutet, dass sie in der Ritterzeit nicht so gut gegen Armbrustschützen sind. Die höhere Bewegungsgeschwindigkeit kann das aber ausgleichen und erlaubt es ihnen zudem, Mangen-Schüssen besser auszuweichen als andere Fernkampfeinheiten.",
+  "Guecha-Krieger haben dieselben Schwächen wie jede andere Fernkampfeinheit gegenüber Plänklern, Huskarlen, Ghulams und anderen Anti-Bogenschützen-Einheiten und sind wegen des zusätzlichen Bonusschadens gegen Plänkler sogar gegenüber bengalischen berittenen Nahkampfeinheiten schwach. In Massen schneiden Guecha-Krieger dank ihres höheren Grundangriffs gegen andere Infanterie besser ab als sogar Armbrustschützen. Gegen Kavallerie sind Guecha-Krieger durch ihre langsame Angriffsgeschwindigkeit, ihre niedrige Nahkampfrüstung und ihre Mindestreichweite im Nachteil. Dennoch kann eine Gruppe von 36 Elite-Guecha-Kriegern einen Paladin mit einer Salve töten, was knapp mehr als die Hälfte der Arbalestenschützen ist, die dafür nötig sind, nämlich 60. Trotzdem werden sie von schwerer Kavallerie weiterhin wirksam gekontert, wobei Savar und Tiger-Kavallerie nennenswerte Bedrohungen sind.",
+  "Guecha-Krieger sind nützlich, wenn man sie ähnlich wie berittene Bogenschützen einsetzt: Sie nutzen ihre Geschwindigkeit, um langsame Infanterie per Hit-and-Run zu bearbeiten und Dorfbewohner zu überfallen, trotz ihrer langsamen Feuerrate. Anders als Berittene Bogenschützen erleiden sie keinen Bonusschaden von Anti-Kavallerie-Einheiten, und ihre Fähigkeit, beim Tod zu heilen, kann die Überlebensfähigkeit der ganzen Gruppe verbessern."
+ ],
+ "historia": [
+  "Die für ihre Zähigkeit und Kampfkunst bekannten Guecha-Krieger hatten in der Gesellschaft der Muisca einen mächtigen Elitestatus. Sie genossen hohes Ansehen, trugen ihr Haar sehr kurz und erwarben sich das Recht, Schmuck aus Gold, Smaragden und Federn zu tragen. Da sie die vornehmsten Krieger der Zivilisation inmitten einer Bevölkerung aus Bauern und Händlern waren, wurden diese Männer mit dicken Baumwollrüstungen, langen Schilden und verschiedenen Waffen wie Wurfspeeren, Speeren oder Keulen ausgerüstet. Im Kampf gegen Feinde, ob Eindringlinge oder lokale Rivalen, stützten sich diese Krieger auf ein reiches Wissen über Kräuterkunde und starke religiöse Praktiken. Außerdem ehrten die Muisca ihre Toten, weshalb Guecha-Krieger häufig mumifizierte Vorfahren in die Schlacht trugen, um sich inspirieren zu lassen oder Feinde einzuschüchtern."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Bei Veröffentlichung haben Guecha-Krieger 50 Trefferpunkte. Mit Update 177723 haben (Elite-)Guecha-Krieger 55 (60) Trefferpunkte."
+   ]
+  }
+ ],
+ "trivia": [
+  "Er ist die einzige einzigartige Plänkler-Einheit, die in der Burg ausgebildet wird, und zugleich die einzige, die Verbündeten nicht als Teambonus zur Verfügung steht.",
+  "Guecha-Krieger teilen zusammen mit dem Schwarzholz-Bogenschützen und dem Bolasreiter, die in derselben Erweiterung eingeführt wurden, die ungenutzte Rüstungsklasse 40 mit Häusern und Palisadenwällen, aber keine Einheit hat einen Angriffsbonus gegen diese Klasse.",
+  "Der Guecha-Krieger war vor der Veröffentlichung billiger, aber die Kosten wurden bei internen Balancetests erhöht."
+ ]
+}

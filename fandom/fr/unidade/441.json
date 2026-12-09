@@ -1,0 +1,125 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hussar (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Hussar_(Age_of_Empires_II)",
+ "visao": [
+  "Le Hussard est une unité de cavalerie légère d'Age of Empires II: The Conquerors, qui peut être obtenue en améliorant la Cavalerie légère à l'Écurie une fois l'Âge impérial atteint.",
+  "Il est rapide et possède une armure perforante correcte, une grande ligne de vue, une résistance innée à la conversion et un bonus d'attaque contre les Moines. Tous les Hussards ont une capacité spéciale d'exploration automatique que l'on peut activer ou désactiver. Les Hussards ne peuvent pas non plus attaquer les animaux craintifs à chasser, comme les cerfs, ce qui, avant une mise à jour[Quand ?], n'était une restriction que pour la Cavalerie d'éclairage de départ.",
+  "Le principal avantage de l'amélioration en Hussard est les 15 points de vie supplémentaires obtenus, mais il existe d'autres différences de combat importantes qui ne sont pas affichées en jeu. Premièrement, les Hussards ont un bonus d'attaque plus élevé contre les Moines : 12, soit 2 de plus que le bonus de 10 de la Cavalerie légère. Deuxièmement, les Hussards attaquent un peu plus vite, une fois toutes les 1,9 secondes au lieu de toutes les 2 secondes pour la Cavalerie légère. Grâce à leur attaque plus rapide, un Hussard sans Lignes de sang peut battre une Cavalerie légère avec Lignes de sang, malgré un désavantage de 5 points de vie. Toutefois, le coût élevé de l'amélioration signifie qu'il faut ne la rechercher qu'après toutes les améliorations de la Forge, et même alors, seulement si le Hussard sera fréquemment utilisé.",
+  "Il est facile de négliger l'utilité de la lignée de la Cavalerie d'éclairage à cause de son faible niveau de combat. Pourtant, le Hussard a une grande vitesse de déplacement et un coût réduit, deux atouts qui le rendent très utile. Les Hussards peuvent servir à harceler l'économie adverse, et ils peuvent se défendre contre les attaques d'armes de siège ou de Moines. Les Hussards sont le pilier de certaines civilisations de cavalerie quand l'or est rare ou épuisé. Comme ils ne coûtent que de la nourriture, ils sont considérés comme des « unités bon marché » et deviennent donc particulièrement importants en fin de partie, quand les joueurs doivent compter sur leur économie de bois et de nourriture. Ils forment avec les autres unités bon marché un classique pierre-papier-ciseaux tactique : ils contrent les Tirailleurs d'élite et sont contrés par les Hallebardiers. Des trois, le Hussard est le plus polyvalent, car il peut aussi contrer le siège et mener des raids.",
+  "Une composition d'armée appréciée avec des Hussards consiste à les associer à des archers montés. Comme les Hussards ne coûtent que de la nourriture, l'or précieux peut être investi dans des archers et des armes de siège afin de former une force mobile et dévastatrice. Le rôle du Hussard dans cette composition consiste surtout à neutraliser les Tirailleurs d'élite, les armes de siège et les Moines. Ils peuvent aussi servir de chair à canon bon marché pour engager et bloquer l'infanterie, la cavalerie lourde et les Chameliers lourds, pendant que les archers les éliminent en toute sécurité, à couvert.",
+  "Berbères : avec une réduction de 20 % sur les unités d'Écurie, les Berbères ont les deuxièmes Hussards les moins chers du jeu, à seulement 64 de nourriture. On les associe généralement à l'Archer de chamellerie pour couvrir mutuellement leurs faiblesses, ce qui donne une armée dangereuse.",
+  "Bulgares : avec une réduction de 50 % de nourriture pour les technologies de la Forge, qui sont aussi toutes recherchées 80 % plus vite, et avec la technologie Étriers pour augmenter la cadence d'attaque de 33 %, les Bulgares obtiennent de loin les Hussards les plus forts au corps à corps (mais pas la meilleure unité de cavalerie légère en général), ce qui donne une unité de cavalerie puissante, capable de repousser les autres unités bien mieux que les autres Hussards.",
+  "Birmans : leurs Hussards comptent parmi les plus efficaces contre les archers, grâce à la technologie Cavalerie du Manipur, qui accorde à toutes les unités de cavalerie +4 d'attaque contre les archers. Ils peuvent ainsi tuer la plupart des archers avec un coup de moins.",
+  "Coumans : bien qu'ils n'aient pas Élevage, les Coumans ont les Hussards les plus rapides du jeu, grâce à leur bonus de civilisation qui fait se déplacer toute la cavalerie 15 % plus vite. Ils ont aussi le Hussard entraîné le plus vite une fois Élevage des steppes recherchée, car elle leur fait entraîner les unités 100 % plus vite. Ce sont des unités clés pour les Coumans, surtout associées aux Archers de cavalerie coumans, déjà rapides et entraînés rapidement, mais plus particulièrement avec les Kipchak, ce qui donne une armée mobile très mortelle.",
+  "Géorgiens : ils ont parmi les Hussards les plus tactiques du jeu, car ils subissent 15 % de dégâts en moins depuis les hauteurs que les Hussards ordinaires et régénèrent 14 points de vie par minute, ce qui leur donne une durabilité essentielle. Après la recherche de Cavalerie aznaurie, ils occupent 20 % de population en moins, ce qui aide à les produire en masse même à l'approche de la limite de population.",
+  "Hindoustanis : les Hussards hindoustanis infligent plus de dégâts aux bâtiments grâce à leur bonus d'équipe. S'agissant d'un bonus d'équipe, il sera généralement plus utile dans les parties par équipes qu'en 1 contre 1. Il est néanmoins indispensable dans les guerres d'unités bon marché, où des Hussards en masse peuvent servir à détruire les bâtiments ennemis.",
+  "Huns : les Huns ont les troisièmes Hussards entraînés le plus vite du jeu grâce à leur bonus d'équipe, qui fait travailler les Écuries 20 % plus vite. Cela affecte aussi le temps de recherche de l'amélioration en Hussard, qui arrive plus vite que chez les autres civilisations.",
+  "Jürchen : après les Hussards bulgares avec Étriers, les Jürchen ont les deuxièmes meilleurs Hussards au corps à corps, grâce à leur bonus de civilisation qui fait attaquer leurs unités montées 25 % plus vite. Contrairement aux Bulgares, les Jürchen profitent gratuitement de cette hausse de cadence d'attaque. De plus, si des Grenadiers et des Chariotfusées figurent dans leurs armées, les Hussards jürchen souffrent moins des éventuels tirs alliés grâce à l'autre bonus de civilisation, qui fait subir à toutes leurs unités 50 % de dégâts alliés en moins.",
+  "Khitan : les Khitan ont les deuxièmes Hussards entraînés le plus vite (et leur amélioration arrive même plus vite que celle des Huns) grâce à leur bonus de civilisation qui les fait créer et améliorer 15 % plus vite. Les Hussards khitan sont aussi durables au combat grâce à la Cavalerie des Ordos, qui permet à leur cavalerie de régénérer des points de vie en combattant d'autres unités qui ne sont pas de siège, ce qui leur permet de battre d'autres Hussards entièrement améliorés. Ils n'ont cependant pas Lignes de sang, ce qui rend leurs Hussards moins idéaux contre les unités à distance. Leur bonus de civilisation, selon lequel les améliorations d'attaque de mêlée donnent le double d'effet, compense entièrement l'absence de Haut fourneau à l'Âge impérial, économisant le coût et le temps de recherche de cette technologie.",
+  "Magyars : ils ont les troisièmes Hussards les moins chers du jeu, à seulement 68 de nourriture, grâce à la réduction de 15 % sur la lignée de la Cavalerie d'éclairage. Ils ont aussi les améliorations d'attaque gratuitement, ce qui économise un nombre appréciable de ressources. On les utilise couramment avec leurs exceptionnels Archers de cavalerie, surtout en fin d'Âge impérial. Malgré d'excellents Hussards, les Magyars peuvent préférer leur unité unique, qui joue presque le même rôle, mais en mieux. Toutefois, comme cette unité exige un Château pour être créée, le Hussard standard peut malgré tout devoir être utilisé.",
+  "Mongols : ils ont les Hussards les plus résistants au corps à corps, avec les Tatars, car ils obtiennent 30 % de points de vie supplémentaires grâce à leur bonus de civilisation. Cependant, l'absence de Barde plaquée signifie qu'ils tiennent aussi moins bien sous les tirs de flèches. Malgré cela, on les utilise couramment avec leurs puissants Mangudaïs, surtout en fin d'Âge impérial.",
+  "Tatars : ils ont les Hussards les plus blindés, grâce à la technologie Armure de soie qui augmente de 1 l'armure de mêlée et de 1 l'armure perforante. Ils infligent aussi 20 % de dégâts en plus depuis les hauteurs que les Hussards ordinaires. Combinés aux Archers de cavalerie tatars blindés, les Hussards tatars sont une force difficile à repousser et excellent à harceler et à éliminer les archers. Avec le Hussard ailé lituanien, le Hussard tatar et le Lancier des steppes tatar ont l'armure de mêlée la plus élevée de toutes les unités de cavalerie légère. Les Mongols et les Tatars ont parmi les meilleures unités de cavalerie légère pour livrer des combats au corps à corps ; ils restent cependant surpassés par les Hussards ailés polonais et lituaniens, ainsi que par les Hussards bulgares avec Étriers.",
+  "Turcs : ils ont les Hussards les plus pratiques et les plus utilisables du jeu, grâce aux améliorations gratuites en Cavalerie légère et en Hussard. Ils obtiennent aussi +1 d'armure perforante, ce qui les rend encore meilleurs pour le harcèlement. Les Turcs dépendent fortement des Hussards, car ils ne peuvent pas améliorer leurs Tirailleurs, ce qui les rend très vulnérables aux civilisations d'archers, même si leurs Hussards peuvent compenser cela. Comme les Tatars, les Turcs ont aussi des Archers de cavalerie très résistants, ce qui donne une combinaison attrayante. Les Turcs et les Tatars ont la meilleure unité de cavalerie légère à utiliser contre les archers, surpassant même leurs homologues birmans.",
+  "Wei : bien qu'ils n'aient pas Barde plaquée, les Hussards des Wei ont la plus haute armure de mêlée, grâce à l'Armure Ming Guang, qui accorde +4 d'armure de mêlée à toutes les unités montées. Les Hussards des Wei ressemblent à ceux des Mongols : plus durables dans les combats de mêlée au prix d'une moindre résistance aux tirs de flèches, avec des performances très proches au corps à corps. Les Hussards des Wei peuvent aussi générer un mince filet de nourriture grâce à Tuntian, et gagnent +2 d'attaque contre le siège grâce à leur bonus d'équipe, ce qui les rend plus efficaces pour éliminer les armes de siège."
+ ],
+ "historia": [
+  "Au XVe siècle, les Hongrois déployèrent un corps de soldats de cavalerie légère qui en vint à être connu sous le nom de hussards. C'étaient d'excellents cavaliers, formés dès leur jeunesse à monter sur les herbages de la plaine hongroise. Ils portaient des uniformes aux couleurs vives qui leur donnaient plus d'allure et de prestige. En marche, ils faisaient de la reconnaissance et des raids selon les besoins. En cas d'urgence, ils pouvaient charger au combat, mais ils étaient généralement trop légèrement armés et protégés pour affronter la cavalerie lourde ou l'infanterie. Ils étaient particulièrement utiles après qu'un ennemi avait été mis en déroute et désorganisé, car le hussard rapide pouvait aisément rattraper et sabrer les troupes indisciplinées. Les uniformes éclatants et l'allure fringante séduisirent d'autres nations et les hussards occupèrent une place importante dans les armées ultérieures, surtout à l'époque napoléonienne. Une unité de hussards britannique fut déployée pendant la guerre de Corée, bien qu'elle combattît alors dans des chars."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Hussards ont un niveau de résistance à la conversion de 8 (ce qui réduit les chances de conversion de 25 % en standard à 3 %)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italiens : ne peuvent pas entraîner de Hussards.",
+    "Magyars : les Hussards sont 10 % moins chers.",
+    "Indiens : les Hussards sont génériques."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italiens : les Hussards sont ajoutés à l'arbre technologique."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmans : au départ, Cavalerie du Manipur donne aux Hussards +6 d'attaque contre tous les bâtiments. Avec le patch 5.3, le bonus est réparti également entre les deux classes de bâtiments (bâtiment et bâtiments standard).",
+    "Khmers : ne peuvent pas entraîner de Hussards.",
+    "Magyars : avec le patch 5.5, les Hussards sont 15 % moins chers."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Avec la mise à jour 37650, l'animation d'attaque du Hussard est plus courte (1,89 → 1,35 s). Cela affecte les dégâts selon les situations (la première attaque est infligée un peu plus vite), mais lui permet de mieux poursuivre les unités.",
+    "Bulgares : avec la mise à jour 42848, les améliorations de la Forge qui profitent aux Hussards coûtent -50 % de nourriture.",
+    "Au départ, le bonus d'équipe est que les Forges travaillent 50 % plus vite. Avec la mise à jour 42848, elles travaillent 80 % plus vite.",
+    "Birmans : avec la mise à jour 37650, Cavalerie du Manipur donne aux Hussards +6 d'attaque contre les bâtiments standard et aucun dégât contre tous les bâtiments.",
+    "Coumans : au départ, les Hussards se déplaçaient 10 % plus vite et avaient accès à Élevage, et Élevage des steppes augmentait leur vitesse de création de 400 %. Avec la mise à jour 34055, ils se déplacent 15 % plus vite mais perdent l'accès à Élevage, et avec la mise à jour 36202, Élevage des steppes augmente leur vitesse de création de 100 %.",
+    "Indiens : avec la mise à jour 42848, les Hussards ont +2 d'armure perforante. Les Indiens perdent l'accès à Barde plaquée.",
+    "Khmers : le Hussard est ajouté à leur arbre technologique.",
+    "Lituaniens : peuvent entraîner des Hussards. Au départ, les Hussards gagnaient +1 d'attaque par relique en garnison, jusqu'à +5. Avec la mise à jour 34055, ce bonus n'affecte plus les Hussards.",
+    "Tatars : au départ, la recherche d'Armure de soie donnait aux Hussards +0 d'armure de mêlée / +1 d'armure perforante. Avec la mise à jour 42848, elle leur donne +1 d'armure de mêlée / +1 d'armure perforante.",
+    "Turcs : avec la mise à jour 42848, les Hussards ont +1 d'armure perforante."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005, les Hussards ont la résistance à la conversion standard (niveau 0), mais leur conversion prend au minimum +4 secondes.",
+    "Birmans : avec la mise à jour 56005, Cavalerie du Manipur donne aux Hussards +5 d'attaque contre les archers.",
+    "Lituaniens : avec la mise à jour 51737, ils ont perdu l'accès aux Hussards, remplacés par les Hussards ailés."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjaras : au départ, les unités montées avaient +50 % de dégâts bonus, de sorte que leurs Hussards avaient +6 d'attaque supplémentaire contre les Moines. Avec la mise à jour 66692, le bonus a été réduit à +40 %, de sorte que leurs Hussards ont +5 d'attaque supplémentaire contre les Moines."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Perses : avec la mise à jour 95810, les Hussards obtiennent 5 d'or pour chaque unité militaire tuée. Avec la mise à jour 99311, ce bonus est retiré.",
+    "Avec la mise à jour 99311 :",
+    "Le modificateur du temps de conversion du Hussard passe à +3 min/+1 max, en cohérence avec les autres changements liés au temps de conversion, afin de conserver une plage de temps de conversion de 8 à 10 secondes.",
+    "Les Hussards gagnent un niveau de résistance à la conversion de 2 (ce qui réduit les chances de conversion de 38 % en standard à 19 %)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Khitan : les Hussards régénèrent 112,5 PV/min en combat."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Khitan : les Hussards régénèrent 118,42 PV/min en combat."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'apparence des Hussards, sans être entièrement anachronique, est incorrecte, car ils ressemblent aux Hussards ailés polonais, un soldat propre à l'armée polonaise de la Renaissance. Le terme « hussard » est aussi entièrement propre aux ethnies d'Europe centrale et orientale (Serbes, Magyars, Polonais, etc.) et ne convient pas aux civilisations d'Europe occidentale (parmi lesquelles sont apparus les hobelars irlandais celtes), byzantines, du Moyen-Orient ou d'Asie. Un terme plus juste et plus englobant serait simplement Cavalerie légère d'élite.",
+  "Le Hussard ailé polonais était considéré comme une unité de cavalerie lourde plutôt que légère ; en revanche, les hussards d'Europe de l'Est (aussi appelés huszars) étaient destinés au harcèlement.",
+  "Son icône le montre tenant son épée de la main gauche, alors qu'il la tient de la main droite en jeu.",
+  "Les Hussards étaient généralement disponibles pour les civilisations dotées de bonus d'or dans The Conquerors, comme les Espagnols ou les Turcs. Ils n'étaient généralement pas disponibles pour les civilisations dotées de bonus de nourriture ou de fermes.",
+  "Avec 118 PV, le Hussard mongol a le plus de points de vie de toutes les unités bon marché.",
+  "Avec Étriers, le Hussard bulgare est la deuxième unité de cavalerie qui attaque le plus vite du jeu, avec un temps de recharge de 1,43, juste derrière le Cavalier bulgare avec 1,35.",
+  "À la sortie de la Definitive Edition, toutes les civilisations nouvellement introduites pouvaient entièrement améliorer leurs Hussards et recevaient un bonus ou une technologie unique pour renforcer leur puissance au combat. Cependant, les Coumans ont perdu Élevage (même s'ils ont toujours les Hussards les plus rapides du jeu grâce à leur bonus de civilisation de +15 % de vitesse), et les Hussards lituaniens ne profitent plus du bonus d'attaque des reliques. Dans Dawn of the Dukes, les Lituaniens ont perdu l'accès au Hussard, remplacé par le Hussard ailé.",
+  "Avec les 5 reliques collectées, les Hussards lituaniens avaient la plus haute attaque de toutes les unités bon marché, avec 16 d'attaque.",
+  "Depuis Dynasties of India, avec une vitesse de 1,74, le Hussard coumans est la deuxième unité terrestre entièrement améliorée la plus rapide du jeu, derrière seulement le Pillard Shrivamsha.",
+  "Avant la mise à jour 37650, rechercher le Hussard s'accompagnait d'un léger désavantage, car l'unité recevait elle-même un délai d'attaque de presque 1 seconde (0,95 s), contre 0,7 seconde pour une unité d'éclaireur / de Cavalerie légère et 0,5 seconde pour une unité de la lignée du Lancier. Cela signifiait qu'une unité de mêlée qu'un Hussard engageait portait toujours le premier coup, pourvu qu'elle ait ciblé le Hussard qui l'engageait. Cela limitait aussi légèrement les capacités de harcèlement et de micro-gestion du Hussard.",
+  "La plupart des civilisations qui ont le Hussard perdent contre la Cavalerie légère malienne lorsque toutes les technologies sont recherchées.",
+  "Aucune des deux civilisations introduites dans Dawn of the Dukes n'a accès au Hussard, même si les Polonais ont leur Hussard ailé unique.",
+  "Parmi les civilisations qui ont accès au Hussard mais n'ont pas Lignes de sang, la plupart n'ont pas non plus accès à au moins une amélioration de la Forge de l'Âge impérial pour lui. Les Byzantins n'ont pas Haut fourneau, tandis que les Celtes et les Éthiopiens n'ont pas Barde plaquée. Les Coréens ont les pires Hussards, car il leur manque les trois améliorations communes. Les Bourguignons introduits dans Lords of the West et les Khitan introduits dans The Three Kingdoms sont les deux seules civilisations qui ont accès à toutes les améliorations de leurs Hussards, sauf Lignes de sang.",
+  "Les Mongols et les Gurjaras sont les seules civilisations ayant des bonus pour les Hussards sans avoir des Hussards entièrement améliorés. Les Coumans sont exclus, car leur bonus de civilisation couvre la technologie manquante Élevage."
+ ]
+}

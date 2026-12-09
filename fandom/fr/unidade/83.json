@@ -1,0 +1,170 @@
+{
+ "tipo": "unidade",
+ "titulo": "Villager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Villager_(Age_of_Empires_II)",
+ "visao": [
+  "Le Villageois est une unité économique d'Age of Empires II qui peut être formée au Forum. Les Villageois sont la colonne vertébrale de l'économie de toutes les civilisations et accomplissent des tâches essentielles comme la collecte de ressources et la construction de bâtiments.",
+  "C'est la seule unité économique qui peut être masculine ou féminine ; le sexe d'un nouveau Villageois est attribué au hasard au Forum. Toutes les civilisations, sauf les Chinois et les Mayas (qui commencent respectivement avec six et quatre Villageois), débutent une partie standard avec trois Villageois.",
+  "Comme les Villageois sont la colonne vertébrale de l'économie, il est couramment recommandé d'en créer jusqu'à ce que leur nombre atteigne 50 % de la limite de population (100 avec les règles standard), même si l'on voit couramment monter jusqu'à 65 % (130 avec les règles standard) dans les stratégies de boom.",
+  "Comme ils sont la colonne vertébrale de l'économie, il est important de sauver les Villageois. Lorsqu'ils sont attaqués par des unités de mêlée, les joueurs peuvent rapidement poser des fondations de bâtiments autour d'eux pour éviter qu'ils soient touchés. Face à des unités à distance, il est recommandé de battre en retraite ou de se réfugier dans un bâtiment proche. Les Forums disposent aussi d'une fonction Cloche de la ville, qui fait se réfugier tous les Villageois situés à moins de 23 cases dans l'abri le plus proche. En appuyant à nouveau sur la Cloche de la ville, les Villageois sortent de ce bâtiment et retournent au travail. La commande Tous au travail renvoie au travail les Villageois réfugiés dans ce bâtiment ainsi que dans les bâtiments proches.",
+  "Les Villageois ont deux commandes propres, Déposer et Chercher un abri. Déposer ordonne au Villageois de déposer les ressources qu'il porte au point de dépôt valide le plus proche, puis de retourner immédiatement au travail. Cela fluidifie le début de partie, surtout si l'ordre de construction exige de forcer le dépôt des ressources. Chercher un abri se comporte comme la Cloche de la ville, mais uniquement pour les Villageois sélectionnés.",
+  "Bien qu'ils soient peu efficaces au combat et cessent leurs tâches lorsqu'on les attaque, quelques-uns peuvent être utiles placés à l'arrière d'une armée, car ils réparent les armes de siège mécaniques et les navires endommagés, ou construisent des bâtiments militaires pour renforcer une armée. Les Villageois espagnols avec Suprématie reçoivent un fort bonus à leurs statistiques de combat, ce qui les rend viables au combat au début de l'Âge impérial.",
+  "Les Villageois ont une puissance de feu en garnison de 2,5, ce qui signifie que chaque Villageois ajoute 2,5 points d'attaque au bâtiment dans lequel il se réfugie. Chaque fois que l'on franchit un multiple de la puissance de feu du bâtiment, une flèche supplémentaire est ajoutée. Par exemple, la Tour de guet a elle aussi une puissance de feu de 2,5 (5 d'attaque perforante toutes les 2 secondes), ce qui signifie que chaque Villageois en garnison ajoute une flèche. Un Donjon a une puissance de feu de 4 (8 d'attaque perforante toutes les 2 secondes), ce qui signifie qu'ajouter un, deux, trois, quatre et cinq Villageois peut ajouter 0,625, 1,25, 1,875, 2,5 et 3,125 flèches, arrondies à l'inférieur pour obtenir le nombre réel de flèches ajoutées, soit 0, 1, 1, 2 et 3.",
+  "Depuis la mise à jour 141935, la recherche de technologies qui augmentent l'attaque de tous les bâtiments augmente aussi de la même valeur la puissance de feu en garnison des Villageois, ce qui garantit que mettre des Villageois en garnison ne procure pas de gains disproportionnés. C'est particulièrement utile pour la garnison de Villageois dans les Forums et les Églises fortifiées, qui sont non seulement les principaux lieux de garnison des Villageois, mais ont aussi la même puissance de feu que la puissance de feu en garnison du Villageois, ce qui garantit une flèche supplémentaire par Villageois."
+ ],
+ "historia": [
+  "Au Moyen Âge, la grande majorité des gens étaient des paysans, des serfs et de modestes villageois qui récoltaient la nourriture et faisaient l'essentiel du travail. Ils faisaient vivre une classe relativement restreinte de chefs religieux et de nobles qui contrôlaient la richesse et le pouvoir de la communauté. La vie des paysans et des serfs était dure, mais elle s'améliora à mesure que la féodalité cédait la place à des systèmes sociaux permettant aux travailleurs de conserver une plus grande part de leur production. De nombreux paysans entrèrent dans la classe moyenne des villes en croissance. Ceux qui restèrent dans les fermes virent leur production et leur richesse augmenter grâce à la spécialisation et aux nombreuses améliorations techniques de l'agriculture."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Villageois ont +3 d'attaque contre les défenses en pierre.",
+    "Mongols : les chasseurs travaillent 50 % plus vite.",
+    "Turcs : les mineurs d'or travaillent 15 % plus vite.",
+    "Goths : les Villageois ont +6 d'attaque contre les armes de siège. Les Villageois ont +5 contre les sangliers sauvages, les éléphants et les rhinocéros.",
+    "Les Villageois ajoutent 2,5 points de dégâts aux bâtiments lorsqu'ils sont en garnison. Cette valeur ne peut pas être augmentée."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Villageois ont +6 d'attaque contre les défenses en pierre.",
+    "Hérésie est introduite.",
+    "Aztèques : les Villageois portent +5 ressources.",
+    "Goths : les Villageois perdent le bonus d'attaque contre les armes de siège.",
+    "Coréens : au départ, les Villageois ont +2 de champ de vision. Avec le patch 1.0b, les Villageois ont +3 de champ de vision.",
+    "Mayas : les ressources naturelles durent 20 % plus longtemps."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Villageois peuvent être mis en garnison dans les béliers.",
+    "Francs : les cueilleurs travaillent 25 % plus vite.",
+    "Incas : les Villageois sont affectés par les technologies de la Forge.",
+    "Indiens : les Villageois coûtent 5 %/10 %/15 %/20 % moins cher à l'Âge sombre/à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial. Les pêcheurs travaillent 15 % plus vite et portent +15 nourriture.",
+    "Coréens : les Villageois construisent les fortifications 33 % plus vite.",
+    "Mayas : les ressources naturelles durent 15 % plus longtemps.",
+    "Slaves : les fermiers travaillent 15 % plus vite."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Indiens : les Villageois coûtent 10 %/15 %/20 %/25 % moins cher à l'Âge sombre/à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial.",
+    "Turcs : les mineurs d'or travaillent 20 % plus vite."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Coréens : avec le patch 5.8, les tours sont construites 5 % plus vite."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Coréens : les Villageois ne construisent plus les fortifications plus vite.",
+    "Perses : à la sortie, les Villageois sont créés 5 % plus vite à l'Âge sombre, et Métier à tisser est recherchée 5 % plus vite à l'Âge sombre. Avec la mise à jour 36906, ces deux changements sont annulés.",
+    "Slaves : les fermiers travaillent 10 % plus vite.",
+    "Khmers : avec la mise à jour 34699, les fermiers n'ont plus besoin de déposer leur nourriture, qui s'ajoute automatiquement au stock du joueur. Ce bonus s'applique aussi dans les parties Arbre technologique complet. Avec la mise à jour 35584, le bonus ne s'applique plus dans les parties Arbre technologique complet. Avec la mise à jour 36906, les fermiers travaillent 3 % plus lentement. Avec la mise à jour 42848, les fermiers travaillent 5 % plus lentement.",
+    "Vietnamiens : avec la mise à jour 35584, les technologies qui améliorent la vitesse de travail et la capacité de transport des Villageois ne coûtent pas de bois.",
+    "Mongols : avec la mise à jour 35584, les chasseurs travaillent 40 % plus vite.",
+    "Avec la mise à jour 36906, les pêcheurs peuvent déposer leur nourriture aux Ports.",
+    "Indiens : avec la mise à jour 36906, les pêcheurs travaillent 10 % plus vite au lieu de 15 % et ne portent plus +15 nourriture.",
+    "Avec la mise à jour 37650, les Villageois et Villageoises ont la même durée d'animation d'attaque de 1,275 seconde (ajustée à partir de 1,05 et 1,5 seconde, respectivement).",
+    "Aztèques : avec la mise à jour 42848, les Villageois portent +3 ressources.",
+    "Portugais : avec la mise à jour 42848, les technologies qui profitent aux Villageois sont recherchées 30 % plus vite en tant que bonus de civilisation."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Francs : les cueilleurs travaillent 15 % plus vite.",
+    "Bourguignons : au départ, les technologies économiques coûtent les ressources normales. Avec la mise à jour 47820, elles coûtent -50 % de nourriture.",
+    "Incas : avec la mise à jour 47820, les Villageois ne sont affectés par les technologies de la Forge qu'à partir de l'Âge des châteaux."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polonais : les mineurs de pierre génèrent un filet de 0,5 or par pierre."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Bourguignons : avec la mise à jour 66692, les technologies économiques coûtent -40 % de nourriture. Avec la mise à jour 78174, les technologies économiques coûtent -33 % de nourriture.",
+    "Polonais : avec la mise à jour 73855, les mineurs de pierre génèrent un filet de 0,33 or par pierre.",
+    "Portugais : avec la mise à jour 73855, les cueilleurs génèrent un filet de 0,33 bois par nourriture. En tant que bonus d'équipe, les technologies qui profitent aux Villageois sont recherchées 25 % plus vite, ce qui remplace le bonus de civilisation correspondant.",
+    "Hindoustanis : à l'origine, les Villageois coûtent -10/15/20/25 % à l'Âge sombre/à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial. Avec la mise à jour 78174, les Villageois coûtent -5/10/15/20 % à l'Âge sombre/à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial.",
+    "Berbères : avec la mise à jour 81058, le bonus de vitesse de déplacement des Villageois est ajusté à 5 % à l'Âge sombre et à 10 % à partir de l'Âge féodal.",
+    "Avec la mise à jour 81058, la recherche Artificiers ajoute aussi +3 de dégâts bonus contre les Béliers.",
+    "Maliens : avec la mise à jour 81058, le bonus de Mines d'or durant 30 % plus longtemps est remplacé par des Villageois déposant 15 % d'or en plus."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Maliens : avec la mise à jour 87863, le bonus de dépôt d'or supplémentaire des mineurs d'or passe de 15 % à 10 %.",
+    "Avec la mise à jour 93001, les Villageois gagnent +6 d'attaque contre la classe d'armure des armes de siège lourdes."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Slaves : avec la mise à jour 95810, les fermiers travaillent 15 % plus vite.",
+    "Perses : avec la mise à jour 95810, les Villageois sont créés 5 % plus vite à l'Âge sombre et Métier à tisser est recherchée 5 % plus vite à l'Âge sombre.",
+    "Hindoustanis : avec la mise à jour 99311, les Villageois coûtent -8 %/-13 %/-18 %/-23 % à l'Âge sombre/à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial.",
+    "Avec la mise à jour 99311, Dévotion est introduite."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Les commandes Déposer et Chercher un abri sont introduites et ajoutées au panneau de commandes du Villageois."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Un Villageois qui récolte des huîtres est appelé Ramasseur d'huîtres.",
+    "Avec la mise à jour 128442, la case Mode Antiquité est disponible. Si elle est activée, des huîtres peuvent apparaître sur les cartes aléatoires. Les huîtres peuvent être récoltées par les Villageois et déposées aux Ports ou aux Camps de mineurs.",
+    "Avec la mise à jour 141935, les Villageois ajoutent 2,5 points de dégâts aux bâtiments lorsqu'ils sont en garnison. Cette valeur est augmentée par la recherche de la lignée de technologies Empennage, de Chimie et de Tours svanes.",
+    "Coréens : avec la mise à jour 141935, le bonus de civilisation de champ de vision supplémentaire a été converti en bonus d'équipe."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Goths : avec la mise à jour 153015, les Villageois n'ont plus +5 d'attaque contre les sangliers sauvages, les éléphants et les rhinocéros."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Turcs : avec la mise à jour 162286, le bonus de civilisation des mineurs d'or qui travaillent plus vite passe de 20 % à 25 %.",
+    "Shu : avec la mise à jour 162286, le bonus de civilisation des bûcherons qui génèrent de la nourriture en plus du bois passe de 9 % à 7 %."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Un Villageois qui récolte des huîtres est appelé Pêcheur de perles."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'état par défaut du Villageois est celui où son nom est simplement Villageois, que l'on ne voit que lorsqu'un Villageois vient d'être produit (sans point de ralliement assigné à une tâche) et lorsqu'il attaque un ennemi ou un animal non chassable. Comme les Villageois ne collectent pas de ressources pendant qu'ils attaquent et passent à un autre état si on leur confie une autre tâche, cet état est généralement sans importance. Cet état affiche un taux de travail de 60, expliqué dans la section ci-dessus.",
+  "Les Villageois affectés aux renards sont eux aussi simplement nommés Villageois. Ils attaquent les renards avec leur attaque de mêlée et non avec leur arc et leurs flèches comme pour les animaux chassés, mais passent ensuite au modèle avec arc et flèches pendant la collecte d'or sur le renard, celui utilisé pour la collecte sur les animaux chassés, tout en continuant de s'appeler Villageois.",
+  "Le taux de travail du bâtisseur représente le nombre de secondes de construction écoulées pendant que le Villageois travaille. Par défaut, le taux est de 1 (60 par minute). Des technologies comme Grue à poulie le font passer à 1,2 (72 par minute). Pour les Espagnols, le taux est de 1,3 (78 par minute).",
+  "Les Villageois étaient la seule unité du jeu à pouvoir être masculine ou féminine. Avec la sortie de Lords of the West, cependant, ce trait exclusif a été partagé avec le Milicien flamand.",
+  "Le Villageois est l'une des quatre seules unités terrestres formables à avoir deux apparences ou plus, les autres étant le Moine, la Charrette de commerce et le Milicien flamand.",
+  "Les Villageois et Villageoises utilisent des armes différentes lorsqu'ils se battent ou collectent. Les Villageois utilisent un poignard, tandis que les Villageoises utilisent un couteau. Dans la Definitive Edition, les Villageois utilisent une épée makhaira.",
+  "La Villageoise est l'une des quatre seules unités féminines ordinaires du jeu, les autres étant la Gbeto, la Milicienne flamande et la Moine sud-américaine.",
+  "Avec seulement 25 points de vie de base, le Villageois est la plus faible de toutes les unités.",
+  "Depuis la mise à jour 81058, une nouvelle option a été ajoutée dans les paramètres, sous l'onglet Jeu, où le joueur peut activer les « Indicateurs d'inactivité », qui modifient les sprites des Villageois inactifs en ajoutant un point d'exclamation criard au-dessus. On peut l'activer ou le désactiver pendant les parties en cours. Des changements graphiques similaires n'existaient auparavant que sous forme de mods créés par les joueurs.",
+  "Depuis la mise à jour 107882, le code de triche « grab your pitchforks » transforme tous les Villageois du joueur en Miliciens flamands, tandis que le code « flemish reformation » transforme tous les Villageois du joueur en Moines."
+ ]
+}

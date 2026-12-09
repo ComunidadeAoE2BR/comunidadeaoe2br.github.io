@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Bombard Cannon",
+ "url": "https://ageofempires.fandom.com/wiki/Bombard_Cannon",
+ "visao": [
+  "Le Canon à bombarde est une arme de siège à poudre à longue portée d'Age of Empires II, qui peut être entraînée à l'Atelier de siège à l'Âge impérial une fois Chimie recherchée.",
+  "Les Bohémiens disposent d'une amélioration unique pour cette unité, la Houfnice.",
+  "Le Canon à bombarde est très puissant et très polyvalent. Il surpasse en portée tous les bâtiments à distance génériques et, même s'il n'est pas la meilleure arme de siège contre les bâtiments en matière de dégâts bruts, il possède assez de puissance de feu pour y être efficace. Les Canons à bombarde sont un puissant contre aux unités de siège comme les Scorpions et les Onagres, et peuvent s'utiliser efficacement contre la plupart des unités, à condition qu'elles soient assez éloignées pour éviter tout dégât. Ce sont aussi d'excellents contres aux Trébuchets, mais ils doivent rester en mouvement pour ne pas être touchés. Comme les Mangonneaux, les Canons à bombarde infligent des dégâts de zone aux unités alliées et doivent être utilisés avec prudence.",
+  "Leur plus gros inconvénient est leur coût incroyablement élevé : 225 de bois et 225 d'or. De plus, ils sont très lents et peu résistants, et flanchent donc vite s'ils sont attaqués. Ils sont aussi difficiles à produire en masse, à cause non seulement de leur coût élevé, mais aussi de leur temps d'entraînement de 56 secondes. Heureusement, même en petit nombre, ils constituent un soutien efficace pour une armée face aux bâtiments et aux machines de siège.",
+  "Le Canon à bombarde et le Trébuchet ont la plus longue portée et figurent parmi les armes de siège les plus chères du jeu. Le Canon à bombarde est plus maniable que le Trébuchet, car il n'a pas besoin d'être replié et déployé comme celui-ci. Cependant, les Trébuchets sont légèrement moins chers (25 de bois et 25 d'or de moins que les Canons à bombarde) et sont disponibles pour toutes les civilisations (sauf les Shu, les Wei et les Wu, qui ont à la place des Trébuchets à traction), contrairement aux Canons à bombarde, qui ne sont disponibles que pour certaines civilisations et exigent Chimie. Les Trébuchets sont aussi plus résistants, surtout face aux attaquants à distance, et peuvent servir à détruire les arbres.",
+  "En comparant leurs attaques, les Canons à bombarde sont plus précis et infligent des dégâts de zone contre les unités, mais ont une portée plus courte et peuvent blesser les unités alliées. Ils infligent nettement moins de dégâts à leurs cibles que les Trébuchets, mais tirent plus vite et avec des projectiles bien plus rapides.",
+  "Dans l'ensemble, les Canons à bombarde sont supérieurs aux Trébuchets en polyvalence, puisqu'ils sont efficaces à la fois contre les bâtiments et contre les unités, mais la portée et l'attaque supérieures du Trébuchet n'ont pas d'égal pour abattre les bâtiments ennemis, surtout au début de l'Âge impérial, puisque Chimie prend 100 secondes à rechercher.",
+  "Notons que plusieurs civilisations ont des bonus pour les Canons à bombarde, ce qui les avantage dans cette comparaison. Les Italiens et les Portugais bénéficient d'une réduction de coût, les Turcs obtiennent une meilleure résistance, une meilleure portée et Chimie gratuite, les Bourguignons obtiennent de l'attaque supplémentaire, et les Bohémiens obtiennent l'amélioration Houfnice."
+ ],
+ "historia": [
+  "La poudre à canon arriva en Europe depuis la Chine au XIIIe siècle, et les premiers canons primitifs apparurent au XIVe siècle. Les bombardes étaient grandes, lourdes et dangereuses à tirer, car les pièces avaient tendance à se rompre et la poudre était de qualité inégale. Elles servaient surtout lors des sièges, où l'on avait le temps de les mettre en place et de tirer sur une cible fixe. Au XVe siècle, les bombardes tirant des boulets de pierre ou de fer rendaient les châteaux obsolètes. Les canons pouvaient abattre rapidement des murs de pierre verticaux en tirant à grande vitesse directement dans leurs sections inférieures. D'immenses bombardes servies par des mercenaires européens jouèrent un rôle décisif dans l'attaque turque qui finit par prendre Constantinople en 1453."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "La technologie Canon à bombarde doit être recherchée avant de pouvoir entraîner des Canons à bombarde.",
+    "Les Canons à bombarde ont 50 points de vie.",
+    "Les Canons à bombarde infligent respectivement +120 et 0 de bonus d'attaque contre tous les bâtiments et les armes de siège.",
+    "Les Canons à bombarde ont 92 % de précision."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "La technologie Canon à bombarde est retirée du jeu, et les Canons à bombarde deviennent disponibles dès que Chimie est recherchée.",
+    "Les Canons à bombarde ont 80 points de vie.",
+    "Les Canons à bombarde infligent +20 de bonus d'attaque contre les armes de siège.",
+    "Avec le correctif 1.0b, les Canons à bombarde infligent +200 de bonus d'attaque contre tous les bâtiments.",
+    "Les projectiles des Canons à bombarde sont plus rapides."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Portugais : Arquebuse augmente de +0,5 la vitesse des projectiles des Canons à bombarde."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Portugais : Arquebuse a un effet plus faible sur les unités à poudre, le modificateur de vitesse est réduit de 75 %. Avec le correctif 5.3, le modificateur de vitesse pour les Canons à bombarde est supprimé. Avec le correctif 5.7, le modificateur de vitesse pour les Canons à bombarde est de +0,2 case par seconde.",
+    "Avec le correctif 5.8, la classe d'armure des Navires de pêche est séparée de la classe d'armure des navires. Les Canons à bombarde ont le même bonus contre la nouvelle classe d'armure que contre la classe d'armure des navires."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Les Canons à bombarde ont 100 % de précision (c'est-à-dire que les dégâts de zone sont toujours infligés).",
+    "Khmers : avec la mise à jour 36906, le Canon à bombarde n'est plus disponible."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Bohémiens : la Houfnice est introduite comme amélioration unique du Canon à bombarde. L'amélioration coûte 950 de nourriture et 750 d'or."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Dravidiens : à la sortie, ils n'avaient pas accès au Canon à bombarde. Avec la mise à jour 66692, ils obtiennent l'accès à l'unité.",
+    "Avec la mise à jour 81058, les Canons à bombarde coûtent 33 % de bois en moins.",
+    "Bohémiens : avec la mise à jour 78174, l'amélioration Houfnice coûte 1 100 de nourriture et 800 d'or."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, la classe d'armure des Navires de pêche devient redondante et le Canon à bombarde n'a plus aucun bonus contre elle."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bien que les Chinois aient inventé le canon dans la réalité, leur civilisation en jeu n'y a pas accès pour des raisons d'équilibrage.",
+  "Dans le scénario Into China, les Mongols peuvent capturer des Canons à bombarde aux ingénieurs chinois, et le script de l'IA pour les Jin leur ordonne de construire des canons bien qu'ils soient chinois, ce qui laisse entendre que la civilisation y avait accès pendant le développement.",
+  "L'histoire décrite dans le manuel du jeu est incorrecte. Le plus ancien canon en métal découvert à ce jour a été trouvé en Chine et date de 1298.",
+  "En or et en bois, le Canon à bombarde est la deuxième unité la plus chère du jeu, après le Lou chuan (250 de bois, 225 d'or).",
+  "Il était aussi la deuxième unité la plus chère dans The African Kingdoms, quand la Tour de siège était la plus chère. La Tour de siège a été rendue moins chère dans Rise of the Rajas.",
+  "Avant la sortie de The African Kingdoms, le Canon à bombarde était la seule arme de siège créée à l'Atelier de siège qui n'avait aucune amélioration. Dans The African Kingdoms, la Tour de siège a été ajoutée.",
+  "À la sortie, toutes les nouvelles civilisations introduites dans The African Kingdoms et Rise of the Rajas avaient accès au Canon à bombarde. Cependant, les Khmers ont perdu l'accès au Canon à bombarde avec la mise à jour 36906, ce qui en fait la seule civilisation à l'avoir perdu.",
+  "Les deux civilisations introduites dans Dawn of the Dukes ont accès au Canon à bombarde.",
+  "Aucune des civilisations d'Asie centrale n'a accès au Canon à bombarde.",
+  "Aucune des deux civilisations introduites dans The Mountain Royals n'a accès au Canon à bombarde.",
+  "Le Canon à bombarde est l'une des deux seules unités de siège terrestres (avec le Trébuchet à traction) à être une unité anti-bâtiments mobile et à distance. Son aspect mobile et à distance en fait aussi une unité anti-siège, un rôle qu'il remplit mieux que les Onagres grâce à sa plus grande portée. Ces trois traits peuvent aussi être obtenus avec des Onagres de siège en masse chez des civilisations comme les Celtes, les Mongols et les Sarrasins, et avec des Chariots-fusées lourds en masse chez les Coréens.",
+  "À l'exception de Cuirasses et de Fureur celte (cette dernière depuis la mise à jour 153015), les technologies uniques et la plupart des bonus de civilisation affectent soit les Béliers-Mangonneaux-Scorpions, soit les Trébuchets, soit les Canons à bombarde (et les autres armes de siège à poudre). Cuirasses et Fureur celte sont les seules technologies uniques qui affectent toutes les armes de siège.",
+  "En théorie, les Canons à bombarde sont affectés par Manœuvres, par la réduction de coût des machines de siège slaves, etc. (rien de tout cela n'affecte les Trébuchets).",
+  "Mécanismes à torsion affecte les Béliers-Mangonneaux-Scorpions ainsi que les Canons à bombarde, mais pas les Trébuchets.",
+  "Le bonus de tir plus rapide des Celtes affecte lui aussi tous les types d'armes de siège, mais les Celtes n'ont pas de Canons à bombarde. C'est donc le seul bonus de civilisation propre au siège qui affecte à la fois les Béliers-Mangonneaux-Scorpions et les Trébuchets.",
+  "La technologie danoise Furie nordique affecte de même toutes les armes de siège, bien que les Danois n'aient pas accès au Canon à bombarde."
+ ]
+}

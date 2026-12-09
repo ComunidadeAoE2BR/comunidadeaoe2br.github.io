@@ -1,0 +1,80 @@
+{
+ "tipo": "unidade",
+ "titulo": "War Elephant (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/War_Elephant_(Age_of_Empires_II)",
+ "visao": [
+  "Der Kriegselefant ist eine einzigartige Einheit der Perser in Age of Empires II: The Age of Kings. Es ist eine langsame, aber sehr mächtige und widerstandsfähige Kavallerieeinheit mit einem Angriffsbonus gegen Gebäude. Sie ist außerdem eine Elefanteneinheit. Kriegselefanten verursachen Trampelschaden.",
+  "Kriegselefanten können in der Imperialzeit zu Elite-Kriegselefanten aufgewertet werden.",
+  "Kriegselefanten gehören mit 620 Trefferpunkten im voll aufgewerteten Zustand (über dreimal so viele wie ein Paladin) sowie hohem Nahkampfangriff (24) und Trampelschaden zu den widerstandsfähigsten Einheiten im Spiel. Zusammengenommen machen diese Faktoren die Einheit zur bevölkerungseffizientesten im Spiel. Sie bewegen sich jedoch langsam und sind dadurch anfällig für Einheiten, die aus großer Entfernung Schaden verursachen. Selbst gegen Nahkampfeinheiten haben sie oft Mühe, einen Kampf zu erzwingen, da selbst Infanterie vor Kriegselefanten davonlaufen kann. Sie gehören außerdem zu den teuersten Einheiten im Spiel und haben für eine Einheit aus der Burg eine sehr lange Ausbildungszeit. Gegnerische Pikenier können sie kosteneffizient besiegen, auch wenn es dafür eine große Gruppe braucht. Ihre geringe Geschwindigkeit macht sie auch anfällig für Berittene Bogenschützen, wobei die Bogenschützen wegen der hohen Trefferpunkte und der ordentlichen Durchschlagsrüstung der Elefanten eine Weile brauchen, um sie zu töten. Mameluck sind mit ihrer hohen Geschwindigkeit und ihrem Anti-Kavallerie-Bonus ein wirksames Mittel im Kampf gegen Kriegselefanten.",
+  "Weil sie groß sind, sich langsam bewegen und nur einen Nahkampfangriff haben, können Belagerungswaffen wirksam sein. Besonders Skorpion verursachen +6 (+8 für Schwere) Bonusschaden gegen Kriegselefanten. Mange sind wirksam gegen sie, weil die massigen Elefanten den Projektilen kaum ausweichen können. Der Kriegselefant ist widerstandsfähig genug, um es manchmal bis zur Belagerungswaffe zu schaffen, deshalb sollte diese immer von Pikenier unterstützt werden. Sie können von gegnerischen Mönche bekehrt werden, und die Perser haben keinen Zugang zur Ketzerei, weshalb sie immer zusammen mit Fernkampfeinheiten oder Leichte Kavallerie eingesetzt werden sollten. Auch Kamayuk tauschen kosteneffizient gegen Kriegselefanten. Außerdem verursachen Brandkamele Bonusschaden gegen Elefanteneinheiten, insgesamt 200 Schaden (bevor Rüstung und Explosionsentfernung berücksichtigt werden), und sind daher extrem tödlich gegen dicht gedrängte Gruppen von Kriegselefanten.",
+  "All diese Faktoren machen den Kriegselefanten zu einer der situationsabhängigsten einzigartigen Einheiten im Spiel. Wenn jedoch die Einheiten ausgeschaltet sind, die zum Kontern nötig sind, sind Kriegselefanten praktisch unschlagbar. Zusammen mit ihrer hohen Widerstandsfähigkeit macht sie das hervorragend für offene Feldschlachten geeignet. Es hilft ihnen auch dabei, Gebäude und Verteidigungsanlagen niederzureißen, gegen die sie praktisch immun sind."
+ ],
+ "historia": [
+  "Die letzte Zivilisation im Nahen Osten, die Kriegselefanten einsetzte, war Persien, das seine Elefanten aus Indien bezog. Der Kriegselefant war eine mächtige Ergänzung für ein Heer, besonders gegen Truppen ohne Erfahrung mit ihnen. Sie waren sehr schwer zu töten, aber auch schwer zu kontrollieren. Konnten sie in eine feindliche Formation gelenkt werden, wich die gegnerische Truppe fast immer in Unordnung zurück."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Kriegselefanten kosten 200 Nahrung und 75 Gold, haben 4 (5) Sichtweite, haben 0,6 Geschwindigkeit, werden in 31 Sekunden ausgebildet und haben die üblichen Bekehrungswiderstandsstufen.",
+    "Nur Elite-Kriegselefanten verursachen Trampelschaden.",
+    "(Elite-)Kriegselefanten haben 7 (10) Angriff gegen alle Gebäude und Steinverteidigung."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Mahouts eingeführt. Sie erhöhen die Geschwindigkeit um 30 % (auf 0,78 ohne Pferdehaltung)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Sowohl Kriegselefanten als auch Elite-Kriegselefanten verursachen jetzt Trampelschaden."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 50292 kosten Kriegselefanten 170 Nahrung und 85 Gold und werden in 25 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863 haben (Elite-)Kriegselefanten 7 (8) Sichtweite."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 95810,",
+    "Mahouts entfernt. Die Geschwindigkeit des Kriegselefanten um 33 % erhöht (von 0,6 auf 0,8).",
+    "(Elite-)Kriegselefanten haben 30 Angriff gegen alle Gebäude und Steinverteidigung.",
+    "Die Kosten für das Upgrade zum Elite-Kriegselefanten wurden von 1.600 Nahrung und 1.200 Gold auf 1.350 Nahrung und 800 Gold verringert."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 125283 haben (Elite-)Kriegselefanten Bekehrungswiderstandsstufe 2."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mit 620 haben Elite-Kriegselefanten mit Abstand die meisten Trefferpunkte aller Einheiten.",
+  "Mit 20 haben Elite-Kriegselefanten den stärksten Grundangriff aller Einheiten außerhalb des Bereichs der Belagerungswaffen und Schießpulvereinheiten.",
+  "Diese Version des Kriegselefanten (ebenso wie die Linie der Gepanzerten Elefanten) ist die einzige in der gesamten Serie, die keinen Reiter hat.",
+  "Das Symbol der Einheit hat eine klaffende Lücke im Stoff des \"Jhul\" auf ihrem Rücken.",
+  "Seit Update 37650 erscheinen Elefantenköpfe, die aus Transportschiffen herausschauen, die mit 10 Kriegselefanten oder anderen Elefanteneinheiten beladen sind.",
+  "Das Persische Reich setzte zur Zeit der Feldzüge von Saladin und Barbarossa keine Kriegselefanten ein. Es stimmt jedoch, dass das Heer der Choresmier beim Einfall der Mongolen in Samarkand Kriegselefanten gegen sie aufbot; die Mongolen besiegten sie mit Katapulten.",
+  "Historisch wurden Kriegselefanten hauptsächlich von den sassanidischen Persern eingesetzt, doch ihre Verwendung starb in der Region mit der muslimischen Eroberung aus. Außerhalb von Indien und Südostasien war ihr Einsatz fast nicht vorhanden, und nur wenige persisch geprägte Staaten im Mittelalter (wie die Saffariden, Ghaznawiden, Ghuriden, Choresmier und Timuriden) setzten sie in ganz bestimmten Fällen ein, etwa in der Schlacht bei Ankara.",
+  "Trotz der Behauptung im Handbuch, die Perser hätten \"ihre Elefanten aus Indien bezogen\", scheint die Einheit selbst einen afrikanischen Elefanten darzustellen, wie die großen Ohren und die abfallende Stirn zeigen, die der Krone keine Kuppelform verleiht. Afrikanische Elefanten haben größere Ohren als indische Elefanten. Das ist entweder ein Versehen der Entwickler oder eine bewusste Designentscheidung, da afrikanische Elefanten für die meisten amerikanischen Spieler leichter erkennbar sind als asiatische Elefanten.",
+  "In der Mod-Version vor Age of Empires II HD: The Forgotten wurde der Sprite des eigenen Elefantenbogenschütze der Inder aus dem Persischen Kriegselefanten abgewandelt, doch in der Version der HD Edition erhält er einen eigenen Sprite (basierend auf einem asiatischen Elefanten).",
+  "Obwohl afrikanische Elefanten (auf denen Kriegselefanten basieren) größer sind als asiatische Elefanten, sind die Einheiten auf Basis asiatischer Elefanten (Elefantenreiter und Ballistenelefant) ungefähr so groß wie Kriegselefanten.",
+  "Wie in diesem Video zu sehen ist, haben Kriegselefanten eine Kollisionsgröße von 0,25, dieselbe wie der Ritter.",
+  "Das Upgrade zum Elite-Kriegselefanten war vom ursprünglichen Release von The Age of Kings bis zum Release von The Mountain Royals das teuerste Upgrade in Age of Empires II. Seit Update 95810 ist das teuerste Upgrade nun der Belagerungsonager.",
+  "Der Kriegselefant ist hinsichtlich des Bevölkerungsplatzes (auch Bevölkerungseffizienz genannt) eine sehr wirksame Einheit, da die Einheit einzeln stärker ist als jede andere Einheit im Spiel. Das ist in sehr späten Partien (besonders Teampartien) sehr wichtig, wo die meisten Spieler eine Bevölkerung von über 100 Dorfbewohner haben, was den Platz für Konter-Einheiten deutlich einschränkt. Um den Elite-Kriegselefanten zu besiegen, muss man ihn zahlenmäßig stark übertreffen (voll aufgewertete Elite-Kriegselefanten können Hellebardier in drei Treffern töten).",
+  "Obwohl es im normalen Spiel nicht vorkommen kann, werden Kriegselefanten von mehreren einzigartigen Technologien beeinflusst, die Elefantenreiter betreffen, wie Wootz-Stahl, Chatras, Stoßzahnschwerter, Howdah und Medizintruppen."
+ ]
+}

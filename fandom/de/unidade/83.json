@@ -1,0 +1,170 @@
+{
+ "tipo": "unidade",
+ "titulo": "Villager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Villager_(Age_of_Empires_II)",
+ "visao": [
+  "Der Dorfbewohner ist eine Wirtschaftseinheit in Age of Empires II, die im Dorfzentrum ausgebildet werden kann. Dorfbewohner sind das Rückgrat der Wirtschaft jeder Zivilisation und übernehmen zentrale Aufgaben wie das Sammeln von Ressourcen und den Bau von Gebäuden.",
+  "Als einzige Wirtschaftseinheit kann der Dorfbewohner männlich oder weiblich sein; einem neu erschaffenen Dorfbewohner wird im Dorfzentrum zufällig ein Geschlecht zugewiesen. Alle Zivilisationen außer den Chinesen und den Maya (die mit sechs bzw. vier Dorfbewohnern starten) beginnen ein Standardspiel mit drei Dorfbewohnern.",
+  "Da Dorfbewohner das Rückgrat der Wirtschaft sind, wird allgemein empfohlen, Dorfbewohner zu erschaffen, bis ihre Zahl 50 % des Bevölkerungslimits erreicht (100 nach Standardregeln); bei Boom-Strategien sind jedoch oft auch bis zu 65 % (130 nach Standardregeln) zu sehen.",
+  "Da sie das Rückgrat der Wirtschaft sind, ist es wichtig, Dorfbewohner zu retten. Werden sie von Nahkampfeinheiten angegriffen, können Spieler schnell Fundamente um die Dorfbewohner herum bauen, damit sie nicht getroffen werden. Werden Dorfbewohner von Fernkampfeinheiten angegriffen, wird empfohlen, sich zurückzuziehen oder sich in einem nahen Gebäude zu verschanzen. Dorfzentren haben außerdem die Funktion Stadtglocke, die alle Dorfbewohner im Umkreis von 23 Feldern dazu bringt, sich im nächstgelegenen Schutz zu verschanzen. Erneutes Drücken der Stadtglocke schickt die Dorfbewohner aus diesem Gebäude zurück an die Arbeit. Der Befehl Alle zurück an die Arbeit schickt verschanzte Dorfbewohner aus diesem Gebäude sowie aus nahen Gebäuden zurück an die Arbeit.",
+  "Dorfbewohner haben zwei einzigartige Befehle, Abliefern und Schutz suchen. Abliefern weist den Dorfbewohner an, die getragenen Ressourcen am nächsten gültigen Abgabeort abzuliefern und sofort wieder an die Arbeit zu gehen. Das strafft die frühe Spielphase, besonders wenn die Bauordnung ein erzwungenes Abliefern erfordert. Schutz suchen verhält sich wie die Stadtglocke, aber nur für die ausgewählten Dorfbewohner.",
+  "Im Kampf sind sie wenig wirksam und stellen ihre Aufgaben ein, wenn sie angegriffen werden, doch einige können nützlich sein, wenn sie im hinteren Teil einer Armee positioniert werden: Sie können dort beschädigte mechanische Belagerungswaffen und Schiffe reparieren oder Militärgebäude errichten, um eine Armee zu verstärken. Spanische Dorfbewohner mit Überlegenheit erhalten einen starken Schub ihrer Kampfwerte, was sie in der frühen Imperialzeit kampftauglich macht.",
+  "Dorfbewohner haben eine Verschanzungs-Feuerkraft von 2,5, das heißt, jeder Dorfbewohner fügt dem Gebäude, in dem er sich verschanzt, 2,5 Angriffspunkte hinzu. Jedes Mal, wenn ein Vielfaches der Feuerkraft des Gebäudes überschritten wird, kommt ein weiterer Pfeil hinzu. Der Beobachtungsturm zum Beispiel hat ebenfalls eine Feuerkraft von 2,5 (5 Fernkampfangriff, alle 2 Sekunden), sodass jeder darin verschanzte Dorfbewohner einen Pfeil hinzufügt. Ein Hauptturm hat eine Feuerkraft von 4 (8 Fernkampfangriff, alle 2 Sekunden), sodass ein, zwei, drei, vier und fünf Dorfbewohner 0,625, 1,25, 1,875, 2,5 bzw. 3,125 Pfeile hinzufügen können; diese Zahl wird abgerundet, um die tatsächlich hinzugefügte Pfeilzahl zu erhalten, nämlich 0, 1, 1, 2 und 3.",
+  "Seit dem Update 141935 erhöht die Erforschung von Technologien, die den Angriff aller Gebäude steigern, auch die Verschanzungs-Feuerkraft der Dorfbewohner um denselben Betrag, sodass das Verschanzen von Dorfbewohnern keinen unverhältnismäßigen Ertrag liefert. Das ist besonders hilfreich, wenn Dorfbewohner in Dorfzentren und Befestigten Kirchen verschanzt werden, die nicht nur die wichtigsten Verschanzungsorte für Dorfbewohner sind, sondern auch dieselbe Feuerkraft wie die Verschanzungs-Feuerkraft des Dorfbewohners haben, sodass jeder Dorfbewohner einen zusätzlichen Pfeil garantiert."
+ ],
+ "historia": [
+  "Der große Teil der Menschen im Mittelalter waren Bauern, Leibeigene und einfache Dorfbewohner, die die Nahrung sammelten und den Großteil der Arbeit verrichteten. Sie versorgten eine verhältnismäßig kleine Schicht von Geistlichen und Adligen, die den Reichtum und die Macht der Gemeinschaft kontrollierten. Das Leben der Bauern und Leibeigenen war hart, besserte sich aber, als das Feudalwesen Gesellschaftssystemen wich, die den Arbeitern erlaubten, mehr von ihrem Ertrag zu behalten. Viele Bauern stiegen in den Mittelstand der wachsenden Städte auf. Wer auf den Höfen blieb, sah seine Erträge und seinen Wohlstand dank Spezialisierung und vieler technischer Verbesserungen in der Landwirtschaft wachsen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Dorfbewohner haben +3 Angriff gegen Steinverteidigung.",
+    "Mongolen: Jäger arbeiten 50 % schneller.",
+    "Türken: Goldminenarbeiter arbeiten 15 % schneller.",
+    "Goten: Dorfbewohner haben +6 Angriff gegen Belagerungswaffen. Dorfbewohner haben +5 gegen Wildschweine, Elefanten und Nashörner.",
+    "Dorfbewohner fügen Gebäuden, in denen sie sich verschanzen, 2,5 Schadenspunkte hinzu. Dieser Wert kann nicht erhöht werden."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Dorfbewohner haben +6 Angriff gegen Steinverteidigung.",
+    "Ketzerei wurde eingeführt.",
+    "Azteken: Dorfbewohner tragen +5 Ressourcen.",
+    "Goten: Dorfbewohner verlieren den Angriffsbonus gegen Belagerungswaffen.",
+    "Koreaner: Anfangs haben Dorfbewohner +2 Sichtweite. Mit dem Patch 1.0b haben Dorfbewohner +3 Sichtweite.",
+    "Maya: Natürliche Ressourcen halten 20 % länger."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Dorfbewohner können in Rammböcken verschanzt werden.",
+    "Franken: Sammler arbeiten 25 % schneller.",
+    "Inka: Dorfbewohner werden von Technologien der Schmiede beeinflusst.",
+    "Inder: Dorfbewohner sind in der Dunklen Zeit/Feudalzeit/Ritterzeit/Imperialzeit 5 %/10 %/15 %/20 % billiger. Fischer arbeiten 15 % schneller und tragen +15 Nahrung.",
+    "Koreaner: Dorfbewohner bauen Befestigungen 33 % schneller.",
+    "Maya: Natürliche Ressourcen halten 15 % länger.",
+    "Slawen: Bauern arbeiten 15 % schneller."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Inder: Dorfbewohner sind in der Dunklen Zeit/Feudalzeit/Ritterzeit/Imperialzeit 10 %/15 %/20 %/25 % billiger.",
+    "Türken: Goldminenarbeiter arbeiten 20 % schneller."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Koreaner: Mit dem Patch 5.8 werden Türme 5 % schneller gebaut."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Koreaner: Dorfbewohner bauen Befestigungen nicht mehr schneller.",
+    "Perser: Bei der Veröffentlichung werden Dorfbewohner in der Dunklen Zeit 5 % schneller erschaffen, und Webstuhl wird in der Dunklen Zeit 5 % schneller erforscht. Mit dem Update 36906 werden beide Änderungen rückgängig gemacht.",
+    "Slawen: Bauern arbeiten 10 % schneller.",
+    "Khmer: Mit dem Update 34699 müssen Bauern ihre Nahrung nicht mehr abliefern; sie wird automatisch dem Vorrat des Spielers hinzugefügt. Dieser Bonus gilt auch in Spielen mit vollständigem Technologiebaum. Mit dem Update 35584 gilt der Bonus in Spielen mit vollständigem Technologiebaum nicht mehr. Mit dem Update 36906 arbeiten Bauern 3 % langsamer. Mit dem Update 42848 arbeiten Bauern 5 % langsamer.",
+    "Vietnamesen: Mit dem Update 35584 kosten Technologien, die die Arbeitsgeschwindigkeit und Tragekapazität der Dorfbewohner verbessern, kein Holz.",
+    "Mongolen: Mit dem Update 35584 arbeiten Jäger 40 % schneller.",
+    "Mit dem Update 36906 können Fischer ihre Nahrung an Häfen abliefern.",
+    "Inder: Mit dem Update 36906 arbeiten Fischer 10 % statt 15 % schneller und tragen nicht mehr +15 Nahrung.",
+    "Mit dem Update 37650 haben männliche und weibliche Dorfbewohner dieselbe Angriffsanimationsdauer von 1,275 Sekunden (angepasst von 1,05 bzw. 1,5 Sekunden).",
+    "Azteken: Mit dem Update 42848 tragen Dorfbewohner +3 Ressourcen.",
+    "Portugiesen: Mit dem Update 42848 werden Technologien, die Dorfbewohnern zugutekommen, als Zivilisationsbonus 30 % schneller erforscht."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Franken: Sammler arbeiten 15 % schneller.",
+    "Burgunder: Anfangs kosteten Wirtschaftstechnologien die regulären Ressourcen. Mit dem Update 47820 kosten sie -50 % Nahrung.",
+    "Inka: Mit dem Update 47820 werden Dorfbewohner erst ab der Ritterzeit von Technologien der Schmiede beeinflusst."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polen: Steinminenarbeiter erzeugen einen stetigen Zufluss von 0,5 Gold pro Stein."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Burgunder: Mit dem Update 66692 kosten Wirtschaftstechnologien -40 % Nahrung. Mit dem Update 78174 kosten Wirtschaftstechnologien -33 % Nahrung.",
+    "Polen: Mit dem Update 73855 erzeugen Steinminenarbeiter einen stetigen Zufluss von 0,33 Gold pro Stein.",
+    "Portugiesen: Mit dem Update 73855 erzeugen Sammler einen stetigen Zufluss von 0,33 Holz pro Nahrung. Als Teamsbonus werden Technologien, die Dorfbewohnern zugutekommen, 25 % schneller erforscht, was den entsprechenden Zivilisationsbonus ersetzt.",
+    "Hindustani: Ursprünglich kosteten Dorfbewohner in der Dunklen Zeit/Feudalzeit/Ritterzeit/Imperialzeit -10/15/20/25 %. Mit dem Update 78174 kosten Dorfbewohner in der Dunklen Zeit/Feudalzeit/Ritterzeit/Imperialzeit -5/10/15/20 %.",
+    "Berber: Mit dem Update 81058 wird der Bonus auf die Bewegungsgeschwindigkeit der Dorfbewohner auf 5 % in der Dunklen Zeit und 10 % ab der Feudalzeit angepasst.",
+    "Mit dem Update 81058 gibt die Erforschung von Sappeure nun auch +3 Bonusschaden gegen Rammböcke.",
+    "Malier: Mit dem Update 81058 wird der Bonus der 30 % länger haltenden Goldminen dahingehend geändert, dass Dorfbewohner 15 % mehr Gold abliefern."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Malier: Mit dem Update 87863 wird der Bonus, dass Goldminenarbeiter mehr Gold abliefern, von 15 % auf 10 % gesenkt.",
+    "Mit dem Update 93001 erhalten Dorfbewohner +6 Angriff gegen die Rüstungsklasse Schwere Belagerung."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Slawen: Mit dem Update 95810 arbeiten Bauern 15 % schneller.",
+    "Perser: Mit dem Update 95810 werden Dorfbewohner in der Dunklen Zeit 5 % schneller erschaffen, und Webstuhl wird in der Dunklen Zeit 5 % schneller erforscht.",
+    "Hindustani: Mit dem Update 99311 kosten Dorfbewohner in der Dunklen Zeit/Feudalzeit/Ritterzeit/Imperialzeit -8 %/-13 %/-18 %/-23 %.",
+    "Mit dem Update 99311 wird Hingabe eingeführt."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Die Befehle Abliefern und Schutz suchen wurden eingeführt und dem Befehlsfeld des Dorfbewohners hinzugefügt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Ein Dorfbewohner, der Austern sammelt, heißt Austernsammler.",
+    "Mit dem Update 128442 steht das Kontrollkästchen für den Antike-Modus zur Verfügung. Ist es aktiviert, können auf Zufallskarten Austern erscheinen. Austern können von Dorfbewohnern geerntet und entweder an Häfen oder an Bergarbeiterlagern abgeliefert werden.",
+    "Mit dem Update 141935 fügen Dorfbewohner Gebäuden, in denen sie sich verschanzen, 2,5 Schadenspunkte hinzu. Dieser Wert wird durch die Erforschung der Technologielinie Befiederung, durch Chemie und durch Swanetische Türme erhöht.",
+    "Koreaner: Mit dem Update 141935 wurde der zusätzliche Sichtweitenbonus der Zivilisation in den Teamsbonus umgewandelt."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Goten: Mit dem Update 153015 haben Dorfbewohner nicht mehr +5 Angriff gegen Wildschweine, Elefanten und Nashörner."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Türken: Mit dem Update 162286 wurde der Zivilisationsbonus, dass Goldminenarbeiter schneller arbeiten, von 20 % auf 25 % erhöht.",
+    "Shu: Mit dem Update 162286 wurde der Zivilisationsbonus, dass Holzfäller zusätzlich zu Holz auch Nahrung erzeugen, von 9 % auf 7 % gesenkt."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Ein Dorfbewohner, der Austern sammelt, heißt Perlentaucher."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Standardzustand des Dorfbewohners ist, wenn sein Name nur Dorfbewohner lautet; das ist nur zu sehen, wenn ein Dorfbewohner gerade erst erzeugt wurde (ohne Sammelpunkt mit Aufgabe) und während er einen Feind oder ein nicht jagdbares Tier angreift. Da Dorfbewohner beim Angreifen keine Ressourcen sammeln und in einen anderen Zustand wechseln, sobald ihnen etwas anderes aufgetragen wird, ist dieser Zustand meist unerheblich. Dieser Zustand zeigt eine Arbeitsrate von 60, die im obigen Abschnitt erklärt wird.",
+  "Dorfbewohner, denen Füchse als Aufgabe zugewiesen werden, heißen ebenfalls nur Dorfbewohner. Sie greifen die Füchse mit ihrem Nahkampfangriff an und nicht mit Pfeil und Bogen wie bei gejagten Tieren, wechseln dann aber beim Sammeln von Gold vom Fuchs zum Modell mit Pfeil und Bogen, das beim Sammeln von gejagten Tieren verwendet wird, und heißen dabei weiterhin Dorfbewohner.",
+  "Die Arbeitsrate des Bauarbeiters gibt an, wie viele Bausekunden vergehen, während der Dorfbewohner arbeitet. Standardmäßig beträgt die Rate 1 (60 pro Minute). Technologien wie Baukran ändern sie auf 1,2 (72 pro Minute). Bei den Spaniern beträgt die Rate 1,3 (78 pro Minute).",
+  "Dorfbewohner waren die einzige Einheit im Spiel, die männlich oder weiblich sein kann. Mit der Veröffentlichung von Lords of the West wurde diese exklusive Eigenschaft jedoch auch vom Flämischen Milizsoldat übernommen.",
+  "Der Dorfbewohner ist eine von nur vier ausbildbaren Landeinheiten mit zwei oder mehr verschiedenen Designs; die anderen sind der Mönch, der Marktkarren und der Flämische Milizsoldat.",
+  "Männliche und weibliche Dorfbewohner benutzen beim Kämpfen oder Sammeln unterschiedliche Waffen. Männliche Dorfbewohner benutzen einen Dolch, weibliche ein Messer. In der Definitive Edition benutzen männliche Dorfbewohner ein Makhaira-Schwert.",
+  "Der weibliche Dorfbewohner ist eine von nur vier regulären weiblichen Einheiten im Spiel; die anderen sind der Gbeto, der weibliche Flämische Milizsoldat und der südamerikanische Mönch.",
+  "Mit nur 25 Grundtrefferpunkten ist der Dorfbewohner die schwächste aller Einheiten.",
+  "Seit dem Update 81058 gibt es in den Einstellungen unter dem Reiter Spiel eine neue Option, mit der der Spieler \"Zeiger für Untätige\" aktivieren kann; sie ändert die Sprites untätiger Dorfbewohner, indem ein auffälliges Ausrufezeichen darüber hinzugefügt wird. Das lässt sich in laufenden Spielen ein- und ausschalten. Ähnliche grafische Änderungen gab es zuvor nur als von Nutzern erstellte Mods.",
+  "Seit dem Update 107882 verwandelt der Cheatcode \"grab your pitchforks\" alle Dorfbewohner des Spielers in Flämische Milizsoldaten, während der Cheatcode \"flemish reformation\" alle Dorfbewohner des Spielers in Mönche verwandelt."
+ ]
+}

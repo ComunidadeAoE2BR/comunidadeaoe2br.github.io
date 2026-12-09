@@ -1,0 +1,98 @@
+{
+ "tipo": "unidade",
+ "titulo": "Two-Handed Swordsman",
+ "url": "https://ageofempires.fandom.com/wiki/Two-Handed_Swordsman",
+ "visao": [
+  "El Espadachín de mandoble es una unidad de infantería de Age of Empires II que se puede mejorar desde el Soldado con espada larga en los Cuarteles al llegar a la Edad Imperial. Es la mejora de cuarto nivel de la línea de la Milicia.",
+  "Como mejora, el Espadachín de mandoble es decente, con +3 de ataque, sobre todo por su coste. Sin embargo, los Espadachines de mandoble no se ven con mucha frecuencia porque la mejora a Campeón está disponible en cuanto se investiga la mejora a Espadachín de mandoble. Aun así, se ve al principio de la Edad Imperial para contrarrestar empujes de Alabarderos con arietes o ataques totales de Guerreros águila (aunque a veces se prefiere el Caballero con Pureza de sangre para esto último), cuando la mejora a Campeón es innecesaria. Los Malayos y los Búlgaros pueden usarlo en masa.",
+  "El caso de los Malayos es particularmente interesante, ya que su tecnología única de la Edad Imperial, Leva en masa, cambia el coste de oro de la línea de la Milicia a coste de comida, incluido el Espadachín de mandoble, lo que hace de un enjambre de estas unidades una táctica viable en las \"guerras de unidades basura\" de la fase final de la partida, donde derrotan fácilmente a otras unidades basura (Alabarderos, Húsares y Hostigadores de élite). En concreto, modifica el coste de la línea de la Milicia en +20 de comida y -20 de oro.",
+  "Los Búlgaros también tienen Espadachines de mandoble bastante eficaces, ya que obtienen gratis todas las mejoras de la línea de la Milicia y reciben +5 de armadura cuerpo a cuerpo adicional si se investiga Bagains, lo que les da ventaja tanto al principio como al final de la Edad Imperial."
+ ],
+ "historia": [
+  "A medida que mejoraban las armaduras, también lo hacían las armas. La espada de dos manos fue una innovación que permitía a un hombre blandir el arma con la fuerza de ambos brazos, no solo de uno. Era una espada larga y pesada, y requería un hombre fuerte y bien entrenado. El espadachín de mandoble era un adversario formidable en el combate cuerpo a cuerpo. Los espadachines de mandoble no usaban escudo y confiaban en la potencia de su ataque para superar el escudo y la armadura del oponente. Aunque golpeaba menos veces, cada mandoble podía ser un golpe mortal, sin importar la armadura y las armas del defensor."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Espadachines de mandoble tienen 11 de ataque, 0/0 de armadura y 0,9 de velocidad, y cuestan 60 de comida y 20 de oro.",
+    "Los Espadachines de mandoble tienen +3 de ataque contra Edificios estándar.",
+    "El tiempo de investigación de la mejora a Espadachín de mandoble es de 75 segundos."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Espadachines de mandoble tienen +6 de ataque contra infantería de choque.",
+    "Los Espadachines de mandoble tienen 0/1 de armadura."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Espadachines de mandoble tienen 12 de ataque.",
+    "Los Espadachines de mandoble tienen +4 de ataque contra edificios estándar.",
+    "Los Espadachines de mandoble tienen +8 de ataque contra infantería de choque.",
+    "Incas: El Espadachín de mandoble está disponible."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Malayos: Leva en masa elimina el coste de oro de los Espadachines de mandoble."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Se introduce Suministros.",
+    "Búlgaros: Inicialmente, Bagains da +3 de armadura a los Espadachines de mandoble. Con la actualización 34055, da +5 de armadura.",
+    "Malayos: Leva en masa cambia el coste de oro de los Espadachines de mandoble por un coste adicional de comida."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 54480, los Espadachines de mandoble tienen 1/1 de armadura."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058:",
+    "El tiempo de investigación de los Espadachines de mandoble se reduce a 60 segundos.",
+    "Se introduce Gambesones. Requiere investigar Suministros primero."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935:",
+    "Se elimina Suministros.",
+    "Gambesones no tiene ningún requisito previo.",
+    "Los Espadachines de mandoble tienen 65 puntos de vida y 0,96 de velocidad, y cuestan 50 de comida y 20 de oro.",
+    "La mejora a Campeón tarda 70 segundos y cuesta 650 de comida y 350 de oro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Incas: Con la actualización 169123, pierden el acceso al Espadachín de mandoble."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, los Espadachines de mandoble tienen +9 de ataque contra infantería de choque."
+   ]
+  }
+ ],
+ "trivia": [
+  "La línea de la Milicia es la única línea de unidades del juego con más de tres etapas.",
+  "Los Malayos son la única civilización que tiene la línea de la Milicia (salvo el Campeón) como unidades basura una vez investigada Leva en masa.",
+  "Un Espadachín de mandoble malayo completamente mejorado con Leva en masa obtiene 16 de ataque, el más alto de todas las unidades basura.",
+  "Todas las unidades de la línea de la Milicia llevan guantes protectores salvo el Espadachín de mandoble.",
+  "La mejora a Espadachín de mandoble es la única mejora que no aumenta las estadísticas defensivas de la unidad. La única mejora que aporta es el mayor ataque, tanto el ataque cuerpo a cuerpo base como las bonificaciones de ataque.",
+  "Un Espadachín de mandoble búlgaro completamente mejorado obtiene 9 de armadura cuerpo a cuerpo, la segunda más alta de todas las unidades de infantería y la cuarta de todas las unidades terrestres, solo superado por la Caballería de Hei Guang (pesada) de los Wei con Armadura de Ming Guang (10 de armadura cuerpo a cuerpo), el Boyardo de élite (11 de armadura cuerpo a cuerpo) y el Caballero teutónico de élite (13 de armadura cuerpo a cuerpo)."
+ ]
+}

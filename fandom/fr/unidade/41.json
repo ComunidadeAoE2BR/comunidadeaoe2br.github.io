@@ -1,0 +1,61 @@
+{
+ "tipo": "unidade",
+ "titulo": "Huskarl (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Huskarl_(Age_of_Empires_II)",
+ "visao": [
+  "Le Huskarl est l'unité unique des Goths dans Age of Empires II: The Age of Kings. C'est une unité d'infanterie très résistante aux attaques perforantes.",
+  "Les Huskarls peuvent être améliorés en Huskarls d'élite à l'Âge impérial.",
+  "Les Huskarls sont des unités d'infanterie à l'attaque et à la vitesse correctes, mais leur plus grand atout est leur forte armure perforante de base. Cela en fait l'une des meilleures unités de raid du jeu et un cauchemar absolu pour les archers (ils infligent même une grande quantité de dégâts anti-archers). Leur armure perforante, leur attaque bonus de base contre les bâtiments et le bonus de civilisation des Goths pour l'infanterie anti-bâtiments permettent aux Huskarls de détruire un Château sans effort.",
+  "Comme toute unité unique, ils exigent un Château pour être créés. Si Anarchie atténue cela en permettant aux Casernes d'entraîner des Huskarls, les Goths ont tout de même besoin d'un Château pour la technologie. Cela signifie qu'un adversaire peut amasser un groupe d'archers bien avant que le joueur goth ait la possibilité de répondre avec des Huskarls ; c'est pourquoi les Tirailleurs d'élite resteront nécessaires contre les archers tant que le joueur ne peut pas créer de Château. Même une fois les Huskarls sur le terrain, ils peuvent avoir du mal à approcher un grand groupe d'archers sans effectifs suffisants, et il faut donc éviter de les envoyer au compte-gouttes vers l'ennemi à l'Âge des châteaux. Une fois Mobilisation rapide et Anarchie recherchées, les Goths peuvent toutefois les produire en spam suffisamment pour submerger facilement à peu près n'importe quelle armée d'archers.",
+  "Avec 0 d'armure de mêlée de base et des points de vie relativement faibles, ils ne sont pas recommandés pour le combat de mêlée, sauf peut-être contre d'autres unités de mêlée faibles (dont les Chameliers, la Cavalerie légère, les Hallebardiers et les Guerriers aigles). Les Goths peuvent aligner des Huskarls très bon marché et très rapidement, et peuvent donc encore submerger des unités de mêlée standard (comme les Paladins ou les Champions) par le simple nombre. En général, il est toutefois plus rentable, en coût comme en population, de créer des Champions et des Hallebardiers pour contrer les unités de mêlée.",
+  "Il faut généralement éviter les unités de mêlée à l'armure plus élevée (Boyard, Chevalier teutonique), avec un bonus d'attaque contre les Huskarls (Guerrier jaguar, Cataphractaire, Samouraï) ou simplement à fort potentiel de dégâts (Guerrier à shotel, Leitis, Obuch (qui peut en outre réduire leur forte armure perforante par ses attaques), Épéiste urumi). Les Éléphants de guerre et les Éléphants de combat peuvent aussi les décimer grâce à leurs nombreux points de vie, à leurs attaques puissantes et à leurs dégâts de zone, mais ils doivent se méfier des Hallebardiers qui font généralement partie de la composition d'armée d'un joueur goth. Les unités de mêlée à distance, à savoir les Lanceurs de hache, les Gbetos, les Mamelouks et les Lanceurs de chakrams, sont aussi efficaces contre les Huskarls, car ils ne subissent pas de dégâts bonus et leur attaque n'est pas réduite par l'armure perforante du Huskarl.",
+  "Les Onagres peuvent aussi être une menace, car ils infligent de lourds dégâts de type mêlée et de vastes dégâts de zone. Les Scorpions, en revanche, ne sont pas efficaces, car ils infligent des dégâts perforants médiocres et peuvent être facilement neutralisés s'ils ne sont pas bien protégés. Les Ribaudequins et les Chariots hussites sont eux aussi inefficaces à cause de leurs faibles dégâts de projectile. Les Canonniers à main et les Frondeurs peuvent être efficaces contre les Huskarls grâce à leur bonus d'attaque et à leur longue portée, mais comme ces deux unités subissent elles-mêmes d'énormes dégâts bonus (un Huskarl d'élite les tue en deux coups), elles doivent être produites en masse ou protégées par des unités de mêlée pour être efficaces. Les Archers composites ignorent aussi l'armure perforante du Huskarl, mais leur portée plus courte et les dégâts bonus qu'ils subiront de la part des Huskarls font malgré tout du Huskarl un contre efficace. Les Chu Ko Nu peuvent être difficiles à affronter en grand groupe, car leurs projectiles bonus s'additionnent même contre l'armure perforante du Huskarl, mais ils mourront vite si les Huskarls parviennent à combler la distance."
+ ],
+ "historia": [
+  "Au sein des tribus germaniques qui submergèrent l'Empire romain d'Occident et inaugurèrent l'Âge sombre, dont les Goths, les chefs de tribu entretenaient une escorte personnelle de guerriers appelés huskarls. Ces hommes servaient leurs chefs avec fanatisme en échange d'une grande part de tout butin que la tribu pouvait s'approprier. Les huskarls s'entraînaient sans cesse au combat et avaient peu d'autres devoirs. Un chef devait toutefois réussir à obtenir du butin, sous peine d'être destitué ou abandonné. Au fil de l'Âge sombre, les huskarls furent absorbés par le système féodal en tant que vassaux des seigneurs. Ils demeuraient la force de combat personnelle d'un seigneur ou d'un roi, mais devinrent souvent responsables de leur propre entretien sur des terres que leur chef leur donnait. Ce système remplaça en grande partie le partage du butin."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Le Huskarl et le Huskarl d'élite s'entraînent respectivement en 26 et 16 secondes.",
+    "Le Huskarl et le Huskarl d'élite ont respectivement 4 et 6 d'armure perforante.",
+    "Le Huskarl et le Huskarl d'élite ont respectivement +3 et +4 de bonus d'attaque contre les archers.",
+    "Les Huskarls se déplacent à une vitesse de 0,9.",
+    "Les Huskarls ont un coût de base de 80 de nourriture et 40 d'or."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Le Huskarl et le Huskarl d'élite s'entraînent désormais tous deux en 16 secondes.",
+    "Le Huskarl et le Huskarl d'élite ont respectivement 6 et 8 d'armure perforante.",
+    "Le Huskarl et le Huskarl d'élite ont respectivement +6 et +10 de bonus d'attaque contre les archers.",
+    "Les Huskarls se déplacent désormais à une vitesse de 1,05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935 :",
+    "Le coût de base du Huskarl est réduit à 75 de nourriture et 35 d'or.",
+    "Les Huskarls s'entraînent au Château en 13 secondes. Leur temps d'entraînement de base aux Casernes reste inchangé, si bien que l'unité a le même temps d'entraînement dans les deux bâtiments."
+   ]
+  }
+ ],
+ "trivia": [
+  "Dans le cinquième document de conception d'Ensemble Studios (daté du 17 juillet 1998), l'unité unique prévue pour les Goths était le Berserker, tandis que les Vikings ne devaient avoir que le Drakkar. Aucune caractéristique n'est précisée, mais il est probable que le concept initial du Berserker ait été scindé en Berserker et en Huskarl.",
+  "La vitesse du Huskarl représente à la fois la mobilité des Goths et les charges rapides mais désorganisées des « barbares » germaniques face à l'infanterie romaine en formation.",
+  "L'armure perforante élevée est probablement un substitut du Mur de boucliers, qui devait être une posture alternative de la lignée du Milicien pendant le développement. Cela aurait en fait réduit la vitesse de l'infanterie tout en la rendant plus résistante aux flèches.",
+  "Une technologie unique ayant la même inspiration historique a été introduite plus tard dans The Viking Sagas pour les Saxons, dont l'unité unique, la Troupe du Foyer, partage la même inspiration que le Huskarl.",
+  "Avant la Definitive Edition, les Huskarls entraînés au Château et aux Casernes ne pouvaient pas être regroupés ; autrement dit, double-cliquer sur l'un ou l'autre ne sélectionnait pas les unités entraînées dans l'autre bâtiment.",
+  "Le mot huskarl n'est pas un mot gothique, mais du vieux norrois, et se traduit par « homme de la maison ». Le vieux norrois karl et le vieil anglais ceorl (> churl) descendent tous deux du proto-germanique *karilaz, qui n'a cependant eu aucun reflet en gothique.",
+  "Cela dit, les Goths sont bien originaires de la Scandinavie de l'âge du fer. Toutefois, les Goths parlaient des dialectes germaniques orientaux comme leurs cousins les Vandales, tandis que les cousins norrois des Goths parlaient des dialectes germaniques septentrionaux.",
+  "Le mot vieux norrois huskarl a aussi été emprunté au vieil anglais, donnant plus tard la forme moderne « housecarl ». On trouvait couramment des housecarls dans l'escorte des chefs de guerre saxons et norrois jusqu'au XIe siècle. Les housecarls de Harold Godwinson, dernier roi saxon d'Angleterre, combattirent à Hastings en 1066.",
+  "Dans le royaume wisigoth de Tolède, l'équivalent du Huskarl était le Gardingo < Gardingus (forme latinisée attestée dans la Lex Visigothorum) < gothique hypothétique *𐌲𐌰𐍂𐌳𐌹𐌲𐌲𐍃 *gardiggs (-𐌲𐌲- -gg- se prononçait [ŋ]). Le gothique *𐌲𐌰𐍂𐌳𐌹𐌲𐌲𐍃 *gardiggs dérivait très probablement de la même racine proto-germanique *gard(a)-, qui a aussi donné *gardaz > gothique 𐌲𐌰𐍂𐌳𐍃 gards « cour, maisonnée > lignage », vieil anglais ġeard > yard, etc. ;",
+  "Le gardingo était le seul rang d'origine germanique à avoir survécu dans l'armée wisigothique tardive, fortement romanisée. À l'origine, les gardingos étaient des gardes du corps des rois qui vivaient dans leur palais et ne possédaient aucun bien propre, mais avec le temps, ils obtinrent le droit de posséder et d'hériter des terres, de lever leurs propres troupes (appelées buccellaires, un rang du bas-empire romain) et intégrèrent la haute noblesse (les Maiores). Ils restaient réputés pour leur loyauté, et la légende raconte qu'ils parvinrent à emporter le corps du dernier roi Rodéric après la bataille du Guadalete.",
+  "L'unité Huskarl du jeu est armée d'une épée spatha et d'un bouclier, qui étaient bien les principales armes des Goths. Les huskarls historiques de langue norroise s'armaient plus probablement de haches, comme la Garde Varègue. Elle porte aussi une tunique germanique et un pantalon periskelis, un casque Spangenhelm, de façon inexacte une cuirasse musclée (au lieu d'une cotte de mailles plus appropriée), et des sandales, comme on le voit sur l'avatar anniversaire. La version d'élite porte un casque et une armure lamellaires de style lombard et des brassards à lamelles.",
+  "Le Huskarl peut être vaincu par une unité de masse de cavalerie entièrement améliorée, le Hussard.",
+  "Le Huskarl est affecté par tous les bonus militaires, technologies uniques et bonus d'équipe de la civilisation : il coûte 30 %/35 % moins cher et gagne +2/+3 d'attaque contre les bâtiments à l'Âge des châteaux/Âge impérial, peut être créé aux Casernes grâce à la technologie Anarchie, et sa vitesse d'entraînement est plus que doublée grâce à la technologie Mobilisation rapide et aux Casernes 20 % plus rapides du bonus d'équipe des Goths."
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Teutonic Knight (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Teutonic_Knight_(Age_of_Empires_II)",
+ "visao": [
+  "Der Deutschritter ist die einzigartige Einheit der Teutonen in Age of Empires II: The Age of Kings. Es ist eine langsame, schwer gepanzerte Infanterieeinheit mit starkem Angriff und hoher Nahkampfrüstung.",
+  "Deutschritter können in der Imperialzeit zu Elite-Deutschritter aufgewertet werden.",
+  "Der Deutschritter ist die stärkste Infanterieeinheit im Spiel. Voll aufgewertet haben sie 110 Trefferpunkte, 21 Angriff, 13 Nahkampfrüstung und 6 Durchschlagsrüstung. Sie können voll aufgewertete Paladine wirksamer besiegen als voll aufgewertete Hellebardier, doch Letztere sind gegen Kavallerie weiterhin deutlich kosteneffizienter.",
+  "Deutschritter sind zäh genug, um fast jede Einheit ohne Fernkampf im Eins-gegen-eins zu schlagen, doch trotz ihrer hohen Nahkampfrüstung, ihrer hohen Trefferpunkte und ihres starken Angriffs erweisen sie sich als anfällig für Einheiten wie den Kriegselefanten und den Kataphrakt sowie für das Zusammenspiel von Infanterie mit Boni gegen sie, wie Samurai oder Jaguarkrieger, die beide den Deutschritter in Massenschlachten besiegen können. Der Leitis verdient hier eine gesonderte Erwähnung, da sein Angriff Nahkampfrüstung ignoriert, was den Deutschritter ihm gegenüber im Grunde hilflos und wehrlos macht. Auch der Obuch ist eine große Bedrohung für sie, da jeder Angriff eines Obuch Rüstung entfernt, sodass Obuch den großen Vorteil der Deutschritter leicht verringern und sie den Angriffen anderer Einheiten ausliefern können, wobei Deutschritter allein Obuch jedoch schlagen. Der Urumi-Schwertkämpfer mit dem Ansturmangriff und dem Angriff, der mit Wootz-Stahl (das alle drawidischen Nahkampfeinheiten betrifft) Rüstung ignorieren kann, ist ein weiteres Problem für Deutschritter. Und schließlich ist der Liao Dao eine weitere große Bedrohung, mit Blutungsschaden, der Rüstung ignoriert, und Schadensreflexion mit der Lamellen-Rüstung, was ihre hohe Nahkampfrüstung im Grunde wertlos macht.",
+  "Ihr größter Nachteil ist jedoch ihre geringe Geschwindigkeit. Sie sind langsamer als fast jede andere Einheit im Spiel, die kein Mönch und keine Belagerungswaffe ist. Das bringt sie gegen Fernkampfeinheiten ins Hintertreffen, da alle von ihnen sie mit Hit-and-Run bekämpfen können, wobei Elite-Plänkler wegen ihres geringen Schadens gegen sie wirkungslos sind. Ihre geringe Geschwindigkeit macht sie außerdem unfähig, Gefechte zu erzwingen, außer gegen Einheiten, die sie töten können, bevor sie in Reichweite kommen (ausgenommen Rammböcke/Gepanzerte Elefanten, die von den meisten Nahkampfeinheiten leicht gekontert werden). Dadurch sind sie eine schlechte Offensiveinheit, um Armeezusammenstellungen darauf aufzubauen, besonders in Verbindung mit ihrem fehlenden Überfallpotenzial. Sie gehören außerdem zu den teuersten Infanterieeinheiten im Spiel.",
+  "Gegen Mönche haben Deutschritter durch den Teambonus der Teutonen vielleicht etwas Bekehrungswiderstand, doch ihre geringe Geschwindigkeit macht es dennoch wahrscheinlich, dass sie bekehrt werden. Das wird noch dadurch verschärft, dass den Teutonen die Leichte Kavallerie fehlt und sie schwache Bogenschützen haben, wobei bei Bedarf die Ketzerei verfügbar ist. Um dem zu begegnen, wurde der angeborene Bekehrungswiderstand der Deutschritter mit Update 141935 von 0 auf 3 erhöht, zusätzlich zu ihrem bereits vorhandenen Teambonus, was Mönche zu einem weniger wirksamen Konter macht. Dadurch kann vor dem 11. Bekehrungsintervall keine Bekehrung stattfinden, und spätestens im 13. Intervall ist die Bekehrung garantiert.",
+  "Der beste Partner für den Deutschritter sind Belagerungswaffen. Mit ihrer durch Panzerung erhöhten Nahkampfrüstung können sie Deutschritter gegen fast jede Art von Bedrohung unterstützen. Skorpion und Mange gehen gegen Bogenschützen vor, und Belagerungskanonen wirken gut gegen Belagerungswaffen. Leider konkurrieren sie für diese Rolle mit dem billigeren Hellebardier. Die größte Bedrohung für diese Kombination sind Belagerungswaffen auf der Gegenseite, besonders andere Belagerungskanonen und weitreichende Onager, weil sie die gesamte Armee sehr hart treffen und wegen der geringen Geschwindigkeit der Deutschritter auch anrückende Deutschritter treffen können, bevor diese sie erreichen."
+ ],
+ "historia": [
+  "Auf dem Höhepunkt der christlichen Kreuzzüge ins Heilige Land gründeten deutsche Kreuzfahrer einen Orden von Kriegermönchen, der Deutschritter genannt wurde. Dieser Orden gab die Kreuzzüge im östlichen Mittelmeerraum auf und wandte sich Osteuropa zu. Durch Eroberung brachten sie das Christentum in den Ostseeraum und in die Wälder des späteren Preußen. Sie bauten Burgen, von denen aus sie das umliegende Land kontrollieren konnten. Die Deutschritter waren entschlossene Krieger, die ein Reich schufen, das bis ins zwanzigste Jahrhundert Bestand hatte."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "(Elite-)Deutschritter kosten 85 Nahrung und 40 Gold, haben 70 (100) Trefferpunkte, haben 0,65 Bewegungsgeschwindigkeit und werden in 19 Sekunden ausgebildet.",
+    "Deutschritter (ohne Elite) haben 12 Nahkampfangriff und 5 Nahkampfrüstung.",
+    "Elite-Deutschritter haben 10 Nahkampfrüstung.",
+    "Das Upgrade zum Elite-Deutschritter kostet 1.200 Nahrung und 600 Gold.",
+    "(Elite-)Deutschritter haben eine Grund-Bekehrungswiderstandsstufe von 0, die mit ihrem Teambonus auf 2 erhöht wird.",
+    "Sie wechseln nach jedem Angriffszyklus zwischen ihrer Ruhe- und ihrer Angriffsanimation (wie alle anderen Einheiten) und stecken ihre Schwerter nach jedem Angriff weg und ziehen sie wieder."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "(Elite-)Deutschritter werden in 12 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Die Trefferpunkte der Deutschritter (ohne Elite) wurden auf 80 erhöht."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Mit Patch 4.8 wurde die Bewegungsgeschwindigkeit der (Elite-)Deutschritter auf 0,7 erhöht."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Mit Update 36906 wurde die Bewegungsgeschwindigkeit der (Elite-)Deutschritter auf 0,8 erhöht."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 56005:",
+    "Angriff und Nahkampfrüstung der Deutschritter (ohne Elite) wurden auf 14 bzw. 7 erhöht.",
+    "Das Upgrade zum Elite-Deutschritter kostet 950 Nahrung und 500 Gold."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 kosten (Elite-)Deutschritter 85 Nahrung und 30 Gold."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311 erhöht ihr Teambonus stattdessen die minimale Bekehrungszeit um 3 und die maximale um 1, anstatt die Bekehrungswiderstandsstufe zu erhöhen."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935:",
+    "(Elite-)Deutschritter haben 90 (110) Trefferpunkte.",
+    "Der Bekehrungswiderstand wurde von 0 auf 3 erhöht.",
+    "Zwischen den Angriffen wird eine neue Übergangsanimation verwendet."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872:",
+    "Deutschritter profitieren vom Zivilisationsbonus der Teutonen, der +1/0 Rüstung in der Ritterzeit und +2/0 Rüstung in der Imperialzeit gewährt.",
+    "Die Nahkampfrüstung des Elite-Deutschritters wird auf 8 verringert und ist somit mit dem Zivilisationsbonus unverändert."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Deutschritter basieren auf den realen Rittern des Deutschen Ordens. Das Spiel stellt die Einheit jedoch zu Fuß kämpfend dar, während Deutschordensritter historisch fast immer zu Pferd kämpften. Das geschah wahrscheinlich aus Spielbalance-Gründen und weil sie sonst dem Paladin stark ähneln würde.",
+  "Im Szenario-Editor gibt es eine berittene Version namens Kreuzritter, die weniger Geschwindigkeit und Trefferpunkte als ein Paladin hat, aber hohen Angriff und hohe Rüstung (wenn auch weniger Nahkampfrüstung als ein Deutschritter) sowie die einzigartige Eigenschaft, gegen Bekehrung immun zu sein.",
+  "Der Deutschritter scheint ein Kettenhemd zu tragen (unter einem Waffenrock und einem Umhang). Kettenpanzer lenkten Hiebe von Klingenwaffen wie den gebogenen Schwertern nahöstlicher Soldaten sehr gut ab, konnten aber von Pfeilen, Stichwaffen und schließlich auch von Feuerwaffen durchdrungen werden, als diese verfügbar wurden.",
+  "Mit 110 Trefferpunkten liegt der Elite-Deutschritter gleichauf mit dem Armenischen Condottiere mit Fereter als zweitzäheste Infanterieeinheit im Spiel, wobei der Kriegerpriester die zäheste ist. Vor Update 141935 lag er gleichauf mit dem Mayanischen Elite-Adlerkrieger mit Holcans und dem Armenischen Elitekämpfer mit Fereter, die alle drei 100 Trefferpunkte hatten.",
+  "Mit 13 Nahkampfrüstung hat der Elite-Deutschritter die höchste Nahkampfrüstung aller Einheiten im Spiel.",
+  "Mit 21 Angriff hat der Elite-Deutschritter den dritthöchsten Angriff aller Infanterieeinheiten, nur hinter dem Elite-Shotelkrieger und dem Elite-Jaguarkrieger.",
+  "Seit die Kosten des Gotischen Huskarl mit Update 141935 gesenkt wurden und bis zum Release von The Viking Sagas war der Deutschritter die Infanterieeinheit (ohne Helden) mit den höchsten Grundkosten im Spiel, nämlich 85 Nahrung und 30 Gold. Seit The Viking Sagas teilt er sich diese Auszeichnung mit der Sächsischen Hausmacht (80 Holz, 35 Gold). Deren Kosten sind jedoch immer um mindestens 5 % verringert, wodurch der Deutschritter in der Praxis die teuerste Infanterieeinheit ohne Helden ist.",
+  "Der Deutschritter lässt sich mit der Hopliten-Linie aus Age of Empires vergleichen; beide bewegen sich langsam, haben viele Trefferpunkte, sehr hohen Angriff und sehr hohe Nahkampfrüstung und sogar eine ordentliche Durchschlagsrüstung, doch nur die makedonische hat aufgrund ihrer Zivilisationsboni Widerstand gegen Bekehrung und höhere Durchschlagsrüstung.",
+  "Der Elite-Deutschritter trägt einen gehörnten Helm, der vom Pranckh-Topfhelm, von mittelalterlicher deutscher Heraldik und von Darstellungen der Ritter sowie anderen populären Medien inspiriert ist. Er trägt außerdem eine Pelzmantelkrause mit einer Kettenverbindung, Panzerhandschuhe und Oberarmschienen (Armschützer), und sein Umhang zeigt ein silbernes Kreuz statt des schwarzen der normalen Einheit.",
+  "Trotz ansprechender Werte war der Deutschritter eine der am seltensten genutzten einzigartigen Einheiten, wegen der relativ geringen Geschwindigkeit, die ihn anfällig für Fernkampfeinheiten macht (besonders, da die Teutonen keine besonders guten Elite-Plänkler haben). Seine Geschwindigkeit wurde in späteren Patches zusammen mit anderen Werten verbessert.",
+  "Seit Update 56005 verwandelt der Cheat-Code \"put on your capes\" alle Infanterieeinheiten des Spielers in Elite-Deutschritter."
+ ]
+}

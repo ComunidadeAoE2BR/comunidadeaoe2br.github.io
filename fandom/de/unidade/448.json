@@ -1,0 +1,120 @@
+{
+ "tipo": "unidade",
+ "titulo": "Scout Cavalry (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Scout_Cavalry_(Age_of_Empires_II)",
+ "visao": [
+  "Der Berittene Späher ist eine Leichte Kavallerieeinheit in Age of Empires II, die im Stall ausgebildet werden kann. In einer Standardpartie mit einer nicht-amerikanischen Zivilisation, aber nicht den Gurjara, beginnt der Spieler mit einem Berittenen Späher.",
+  "Er hat einen schwachen Angriff, ist aber ab der Feudalzeit schnell und effektiv gegen gegnerische Dorfbewohner und Bogenschützen. Er besitzt eine angeborene Resistenz gegen Bekehrung und einen Angriffsbonus von +6 gegen Mönche. Der Berittene Späher zu Spielbeginn startet in der Einheitenhaltung „Stellung halten“. Alle Berittenen Späher haben eine besondere, umschaltbare Fähigkeit zum automatischen Aufklären. Der Berittene Späher kann außerdem keine scheuen Jagdtiere wie Rotwild angreifen; vor einem Update[Wann?] galt diese Einschränkung nur für den Berittenen Späher zu Spielbeginn.",
+  "In der Dunklen Zeit werden Berittene Späher hauptsächlich als Aufklärungseinheiten eingesetzt, da sie keinen Angriff haben, der stark genug wäre, um eine effektive Kampfeinheit zu sein. Dazu gehört auch das Einsammeln von Schafen und anderem Hütevieh sowie das Aufspüren von Ressourcen wie nahen Beerensträuchern, Wäldern, Jagdtieren, Goldminen und Steinminen. Auf Wasserkarten sollten sie außerdem genutzt werden, um einen guten Platz für einen Hafen zu finden. Später sollten sie andere Teile der Karte erkunden, um den Standort des Gegners, gegnerische Ressourcen und Reliquien zu finden.",
+  "Sobald jedoch die Feudalzeit erforscht ist, werden Berittene Späher automatisch aufgewertet und erhalten +2 Angriff, +2 Sichtweite und +0,35 Bewegungsgeschwindigkeit. Dann werden sie oft eingesetzt, um gegnerische Dorfbewohner zu belästigen. Zivilisationen wie die Litauer (zusätzliche Nahrung), die Ungarn (geringere Kosten und kostenlose Angriffsaufwertungen) und die Mongolen (schneller sammelnde Jäger, zusätzliche Sicht und zusätzliche Trefferpunkte für ihre Linie des Berittenen Spähers) zeichnen sich bei einem Späher-Rush aus. Wegen ihrer Beweglichkeit kann er auch noch etwas über den Beginn der Ritterzeit hinaus nützlich sein, doch das Aufkommen von Pikenieren und der immer größeren Zahl an Bogenschützen (die ihn in ausreichend großer Zahl ebenfalls leicht ausschalten können), die bald zu Armbrustschützen aufgewertet werden, machen Späher zunehmend enttäuschender.",
+  "In der Ritterzeit werden in Ställen oft stattdessen Ritter ausgebildet, die mit derselben Ausbildungszeit viel stärkere Einheiten sind. In hochrangigen Partien werden Berittene Späher jedoch oft in der frühen Ritterzeit eingesetzt, da sie Mönche kontern können. Auf Arena und ähnlichen geschlossenen Karten, auf denen der Gegner gefahrlos schnell aufsteigen kann, sind Mönch-Belagerungs-Vorstöße üblich, die nur von der Linie des Berittenen Spähers und der Linie des Adlerspähers wirksam gekontert werden. Die Aufwertung zur Leichten Kavallerie steht allen nicht-amerikanischen Zivilisationen (außer den Teutonen) zur Verfügung und lohnt sich sehr, um die obigen Rollen zu erfüllen, zumal die Leichte Kavallerie im späten Spiel als Billigeinheit nützlicher ist als der Berittene Späher."
+ ],
+ "historia": [
+  "Die Bedeutung schneller Pferdeeinheiten für die Aufklärung wurde schon in der Antike erkannt und bis ins Mittelalter weitergetragen. Selbst mittelalterliche Armeen, die auf schweren Rittern aufbauten, unterhielten eine Truppe leicht gepanzerter berittener Späher, die als Augen der marschierenden Armee dienten. Berittene Späher nutzten auf Ausdauer und Schnelligkeit gezüchtete Pferde. Sie streiften weit vor und an den Flanken einer Armee umher, um Informationen über gegnerische Bewegungen zu sammeln. In der Schlacht waren berittene Späher weniger nützlich, weil die Männer wenig Rüstung und leichte Waffen trugen. Sehr nützlich waren sie jedoch, sobald ein Gegner besiegt war und auf der Flucht. Dann waren berittene Späher wirksam darin, fliehende Überlebende einzuholen und Ausrüstung, Wagen und Gefangene zu erbeuten."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Berittene Späher haben eine Bekehrungsresistenz der Stufe 3 (die die Bekehrungschance vom Standardwert von 25 % auf 8 % senkt).",
+    "Berittene Späher haben immer 3 Angriff."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Berittene Späher haben eine Bekehrungsresistenz der Stufe 8 (die die Bekehrungschance vom Standardwert von 25 % auf 3 % senkt).",
+    "Berittene Späher erhalten einen Angriffsbonus von +6 gegen Mönche.",
+    "Mit Patch 1.0b erhalten Berittene Späher beim Erreichen der Feudalzeit automatisch +2 Angriff.",
+    "Ketzerei wird eingeführt.",
+    "Zuchtauswahl wird eingeführt.",
+    "Franken: Berittene Späher sind normal."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Franken: Rittertum wird eingeführt.",
+    "Ungarn: Berittene Späher sind 10 % günstiger.",
+    "Inder: Berittene Späher sind normal."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Berber: Anfangs waren Berittene Späher ab der Ritterzeit 20 % günstiger. Mit Patch 4.8 wurde der Bonus gestaffelt auf 15 %/20 % in der Ritter-/Imperialzeit.",
+    "Franken: Berittene Späher profitieren vom Zivilisationsbonus und haben +20 % TP."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmanen: Anfangs gibt Manipur-Kavallerie Berittenen Spähern +6 Angriff gegen Alle Gebäude. Mit Patch 5.3 wird der Bonus gleichmäßig auf die beiden Gebäudeklassen (Gebäude und Standardgebäude) aufgeteilt.",
+    "Ungarn: Mit Patch 5.5 sind Berittene Späher 15 % günstiger."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgaren: Mit Update 42848 kosten Schmiede-Technologien, die Berittenen Spähern zugutekommen, -50 % Nahrung.",
+    "Anfangs lautet der Teambonus, dass Schmieden 50 % schneller arbeiten. Mit Update 42848 arbeiten Schmieden 80 % schneller.",
+    "Birmanen: Mit Update 37650 gibt Manipur-Kavallerie Berittenen Spähern +6 Angriff gegen Standardgebäude und keinen Schaden gegen Alle Gebäude.",
+    "Kumanen: Anfangs bewegten sich Berittene Späher 10 % schneller. Mit Update 34055 wurde der Bonus auf 5 %/10 %/15 % in der Feudal-/Ritter-/Imperialzeit gestaffelt, und die Kumanen verloren den Zugang zu Pferdehaltung.",
+    "Franken: Der Kavallerie-Bonus von +20 % TP steht erst ab der Feudalzeit zur Verfügung, sodass die Berittenen Späher in der Dunklen Zeit normale TP erhalten.",
+    "Mit Update 35584 wurde die Fähigkeit zum automatischen Aufklären eingeführt und nur der Spähereinheit zu Spielbeginn zur Verfügung gestellt.",
+    "Inder: Mit Update 42848 haben Berittene Späher +1/+2 Durchschlagsrüstung in der Ritter-/Imperialzeit. Inder verlieren den Zugang zum Plattenpanzer für Pferde.",
+    "Litauer: Anfangs erhielten Berittene Späher +1 Angriff für jede stationierte Reliquie, bis zu +5. Mit Update 34055 wirkt sich dieser Bonus nicht mehr auf Berittene Späher aus.",
+    "Portugiesen: Mit Update 42848 werden Technologien, die Berittenen Spähern zugutekommen, als Zivilisationsbonus 30 % schneller erforscht.",
+    "Teutonen: Mit Update 36906 erhalten Stalleinheiten +1/+2 Nahkampfrüstung in der Ritter-/Imperialzeit.",
+    "Türken: Mit Update 42848 haben Berittene Späher +1 Durchschlagsrüstung."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sizilianer: Berittene Späher widerstehen 50 % Bonusschaden."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 56005 haben Berittene Späher die normale Bekehrungsresistenz (Stufe 0), brauchen aber mindestens +4 Sekunden zur Bekehrung.",
+    "Birmanen: Mit Update 56005 gibt Manipur-Kavallerie Berittenen Spähern +5 Angriff gegen Bogenschützen, während sie ihren Angriffsbonus gegen Standardgebäude verlieren."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjara: Anfangs hatten berittene Einheiten +50 % Bonusschaden, sodass ihre Berittenen Späher zusätzlich +3 Angriff gegen Mönche hatten. Mit Update 66692 wurde der Bonus auf +40 % gesenkt, sodass ihre Berittenen Späher zusätzlich +2 Angriff gegen Mönche haben. Mit Update 73855 wurde der Bonus auf +20 %/+30 % in der Feudal-/Ritterzeit gesenkt, sodass der zusätzliche Bonus in der Feudalzeit auf +1 Angriff gegen Mönche sinkt.",
+    "Sizilianer: Mit Update 66692 widerstehen Berittene Späher 33 % Bonusschaden.",
+    "Portugiesen: Mit Update 73855 werden Technologien, die Berittenen Spähern zugutekommen, als Teambonus 25 % schneller erforscht.",
+    "Bengalen: Mit Update 81058 erhalten Berittene Späher +2 Angriff gegen Plänkler."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Perser: Mit Update 95810 erhalten Berittene Späher 5 Gold für jede getötete Militäreinheit. Mit Update 99311 wird dieser Bonus entfernt.",
+    "Mit Update 99311:",
+    "Der Bekehrungszeit-Modifikator des Berittenen Spähers wird auf +3 min/+1 max geändert, im Einklang mit anderen Änderungen zur Bekehrungszeit, damit er den Bekehrungszeitbereich von 8 bis 10 Sekunden behält.",
+    "Berittene Späher erhalten eine Bekehrungsresistenz der Stufe 2 (die die Bekehrungschance vom Standardwert von 38 % auf 19 % senkt)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Polen: Mit Update 125283 kosten Aufwertungen der Linie des Berittenen Spähers -50 % Nahrung."
+   ]
+  }
+ ],
+ "trivia": [
+  "Sobald die Feudalzeit erreicht ist, erhält der Berittene Späher +0,35 Geschwindigkeit, was ihn zur zweitschnellsten Landeinheit des Spiels macht, noch schneller als seine Nachfolger, die Leichte Kavallerie und der Husar. Die einzige schnellere Landeinheit ist der Shrivamsha-Reiter.",
+  "Der kumanische Berittene Späher in der Imperialzeit ist mit 1,7825 Geschwindigkeit die schnellste Landeinheit des Spiels.",
+  "Sein Symbol zeigt ihn mit dem Schwert in der linken Hand, während er es im Spiel in der rechten hält.",
+  "Der vollständig aufgewertete teutonische Berittene Späher in der Imperialzeit liegt mit 5 Nahkampfrüstung gleichauf mit dem teutonischen Hellebardier bei der höchsten Nahkampfrüstung aller Billigeinheiten.",
+  "Im Handbuch von The Age of Kings steht in der Liste der Aufwertungen, dass der Berittene Späher von Metallurgie betroffen ist. In Age of Empires II gibt es jedoch keine solche Technologie. Entweder war sie eine gestrichene Technologie aus der Alpha oder Beta, oder die Entwickler waren beim Schreiben des Handbuchs nachlässig und verwechselten sie mit der gleichnamigen Technologie in Age of Empires.",
+  "Vor Update 34055 erhielt der litauische Berittene Späher +1 Angriff für jede stationierte Reliquie, bis zu +5.",
+  "Seine Angriffsgeräusche sind dieselben wie die des Dorfbewohners.",
+  "Die sizilianische Linie des Berittenen Spähers mit den erforschten Technologien Glauben und Erster Kreuzzug und mit einem teutonischen Verbündeten ist die am schwersten zu bekehrende Einheit."
+ ]
+}

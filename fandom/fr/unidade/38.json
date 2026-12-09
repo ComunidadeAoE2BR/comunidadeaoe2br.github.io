@@ -1,0 +1,50 @@
+{
+ "tipo": "unidade",
+ "titulo": "Knight (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Knight_(Age_of_Empires_II)",
+ "visao": [
+  "Le Chevalier est une unité de cavalerie lourde d'Age of Empires II qui peut être entraînée à l'Écurie dès que l'Âge des châteaux est atteint. Seules les civilisations amérindiennes, indiennes et celles de The Three Kingdoms n'ont pas le Chevalier (même si les Shu, les Wei et les Wu disposent d'un remplaçant avec la Cavalerie Hei Guang).",
+  "L'efficacité des Chevaliers pour massacrer la plupart des fantassins, des archers à pied, de la cavalerie plus légère et des armes de siège est inégalée à l'Âge des châteaux, où ils forment souvent la principale force de combat. Ils restent cependant sujets à certaines faiblesses, comme une puissance de feu écrasante, les Moines, les Chameliers ou les Piquiers.",
+  "Le Chevalier, unité de choc principale de la plupart des armées, est l'une des unités les plus efficaces pour perturber les villages ennemis, détruire des colonies ou réduire une garnison ennemie. Avec sa forte attaque, ses points de vie élevés et son armure naturelle, il peut facilement tenir tête à la plupart des oppositions. Sa férocité ne peut être contrée, à la fois en puissance d'attaque et en vitesse, que par le Chamelier, même si une ligne de Piquiers peut aussi constituer une bonne défense, à condition de pouvoir les rattraper. Les Moines sont aussi une menace, surtout parce que les Chevaliers sont très chers et assez puissants pour devenir des cibles prioritaires des Moines ennemis, tout en n'ayant aucune résistance à la conversion, contrairement aux unités d'éclaireur. Il est conseillé d'associer des archers aux Chevaliers pour contrer ces trois types d'unités.",
+  "Les Chevaliers s'utilisent au mieux au début de l'Âge des châteaux, quand ils ont peu de contres efficaces. Leur présence faiblit à mesure que l'économie se développe, quand les unités uniques, les Piquiers, les Chameliers et les armes de siège entrent en jeu. C'est aussi le moment où les Arbalétriers peuvent atteindre une masse critique et tenir tête aux Chevaliers. De plus, leur énorme coût en or signifie qu'à long terme, l'infanterie devient progressivement plus facile à produire en masse et peut surpasser les Chevaliers en nombre. Ils jouent néanmoins, tout comme leurs versions améliorées, un rôle important en fin de partie."
+ ],
+ "historia": [
+  "Le chevalier était un guerrier monté et lourdement armuré, qui avait atteint certains minimums de formation et de position dans la société du Moyen Âge. Lorsqu'un guerrier était fait chevalier, on lui donnait souvent des terres pour couvrir ses dépenses militaires, en échange de la promesse de servir son seigneur en campagne un certain nombre de semaines chaque année. En répartissant ainsi les terres, un grand seigneur contrôlait une hiérarchie de soldats qu'il pouvait appeler en cas de besoin. Les chevaliers passaient la plupart de leur temps à se battre ou à s'entraîner au combat. Ils s'exerçaient à la guerre lors de tournois, où ils rivalisaient pour des prix et des honneurs. Comme peu d'autres pouvaient se payer l'équipement et l'entraînement nécessaires à la guerre, les chevaliers dominèrent les champs de bataille du Moyen Âge pendant des siècles. L'apparition de nouvelles tactiques mettant en scène des piquiers, des archers à arc long, des arbalétriers et de primitives armes à feu portatives mit fin à la domination de la cavalerie lourde."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "L'amélioration Cavalier prend 100 secondes à rechercher."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgares : à l'origine, Étriers n'affectait que les lignées du Konnik et de la Cavalerie d'éclairage. Avec la mise à jour 36906, toute la cavalerie profite d'Étriers.",
+    "Lituaniens : au départ, les lignées du Chevalier et du Leitis gagnent +1 d'attaque pour chaque relique en garnison dans un Monastère, avec une limite de +5. Avec la mise à jour 34055, la limite a été réduite à +4."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Siciliens : avec la mise à jour 51737, Haubert remplace Écuage."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 99311, le temps de recherche de l'amélioration Cavalier est réduit à 80 secondes."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bien que tous les chevaliers entraînables brandissent des épées en jeu, historiquement les chevaliers maniaient des armes variées (épées, haches, armes d'hast, etc.). À l'origine, les cavaliers de la lignée du Chevalier avaient été conçus avec des lances, avant que les lances ne soient remplacées par des épées.",
+  "Les chevaliers utilisaient bien des lances avec garde-mains pour les charges ; cependant, ces lances étaient souvent à usage unique, car elles survivaient rarement au choc de la charge.",
+  "Bien qu'il soit disponible d'abord à l'Âge des châteaux, le bouclier du Chevalier ressemble au logo de l'Âge féodal, et le design de son armure est plus proche de celui de l'Homme d'armes de l'Âge féodal que du Fantassin à épée longue de l'Âge des châteaux.",
+  "Les statistiques du Chevalier et du Guerrier Xolotl sont identiques.",
+  "Aucune des nouvelles civilisations introduites dans Dynasties of India n'a accès à la lignée du Chevalier. En conséquence, les civilisations d'Asie du Sud n'ont pas du tout accès à la lignée du Chevalier.",
+  "Avant la Definitive Edition, la lignée du Chevalier était l'une des quatre seules unités sans bonus d'attaque inné (les trois autres étant le Milicien, le Navire tortue et le Boyard).",
+  "Les statistiques de base du Chevalier n'ont jamais été modifiées depuis la première sortie du jeu."
+ ]
+}

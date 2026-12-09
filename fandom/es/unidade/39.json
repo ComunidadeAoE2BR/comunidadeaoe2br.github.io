@@ -1,0 +1,134 @@
+{
+ "tipo": "unidade",
+ "titulo": "Cavalry Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Cavalry_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "El Arquero a caballo es una unidad de arquero montado de Age of Empires II que se puede entrenar en la Galería de tiro con arco una vez alcanzada la Edad de los Castillos. Su gran velocidad y su ataque a distancia lo convierten en un excelente hostigador, en una unidad ideal para golpear y huir y en un buen contraataque a las unidades de infantería. Con suficiente microgestión, una pequeña fuerza de Arqueros a caballo puede acabar con contingentes enteros de soldados de infantería. Sin embargo, se ven algo limitados por su largo retardo de ataque. Su armadura se mejora a través de la línea del arquero, pero en cuanto a las bonificaciones de ataque contra ellos cuentan como Arqueros a caballo, Arqueros y caballería.",
+  "Los Arqueros a caballo son uno de los mejores hostigadores del juego. Al atacar con Arqueros a caballo, el jugador siempre debe microgestionarlos bien para mantener la distancia respecto a los objetivos enemigos. Las tácticas que emplean estas unidades requieren muchos recursos, ya que funcionan mucho mejor en grandes cantidades. Los Arqueros a caballo son una excelente forma de lidiar con unidades cuerpo a cuerpo de movimiento lento, como la mayoría de la infantería. También poseen estadísticas muy sólidas en general, por lo que rinden bien incluso cuando los atrapan en una batalla.",
+  "Sin embargo, los Arqueros a caballo requieren investigar muchas tecnologías para que sean eficaces, lo que significa que es difícil sacar un grupo de ellos en un plazo razonable sin que sean débiles. Además, son contrarrestados de forma muy rentable por los Hostigadores de élite, a los que los Arqueros a caballo generalmente no pueden superar en alcance, ya que estos pueden absorber el daño de los Arqueros a caballo e infligirles un daño adicional drástico. Las Manganas y los Escorpiones también pueden ser devastadores para un grupo de Arqueros a caballo si no esquivan sus proyectiles, mientras que los arietes o los Elefantes acorazados pueden usarse como una esponja de daño muy eficaz contra ellos.",
+  "Varias unidades únicas son fuertes contra los Arqueros a caballo, ya sea infligiéndoles daño adicional (por ejemplo, los Arqueros en camello) o teniendo demasiada armadura perforante para que los Arqueros a caballo puedan con ellas (por ejemplo, las Carretas de guerra). Los Huscarles, los Ghulams y los Guerreros águila son muy letales para los Arqueros a caballo por su alta armadura perforante, su daño adicional y su velocidad suficiente para alcanzarlos (o al menos para que los Arqueros a caballo no puedan hostigarlos eficazmente). Los Jinetes shrivamsha también son un contraataque muy eficaz para los Gurjara; a pesar de no infligir daño adicional ni tener alta armadura perforante, la velocidad de movimiento sin rival de los Jinetes shrivamsha y su mecánica de esquivar proyectiles los convierten en un enemigo amenazante para los Arqueros a caballo."
+ ],
+ "historia": [
+  "Los arqueros montados a caballo surgieron en la antigüedad en las grandes llanuras de Asia y siguieron constituyendo el grueso de los ejércitos de esta región durante toda la Edad Media. Los ejércitos mongoles que conquistaron la mayor parte de Asia, Oriente Medio y gran parte de Europa estaban formados predominantemente por arqueros a caballo. Para su época eran una combinación única de potencia de fuego y velocidad. Podían cruzar casi cualquier tipo de terreno con rapidez, atacar por sorpresa y retirarse si era necesario antes de que la caballería pesada o la infantería pudieran reaccionar. Los mongoles dominaron especialmente las tácticas de golpear, huir y tender emboscadas, evitando el combate cuerpo a cuerpo hasta que el enemigo estuviera completamente desmoralizado. Los arqueros a caballo eran más eficaces en terreno abierto con mucho espacio de maniobra. Eran menos eficaces contra posiciones fortificadas que no podían rendirse por hambre y requerían un asalto cuerpo a cuerpo."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Arqueros a caballo cuestan 40 de madera y 70 de oro.",
+    "Los Arqueros a caballo se mueven a una velocidad de 1,43.",
+    "Los Arqueros a caballo tienen un alcance de 3.",
+    "Los Arqueros a caballo reciben la bonificación de ataque estándar contra arqueros de los Hostigadores de élite.",
+    "Sarracenos: Los Arqueros a caballo tienen +4 de bonificación de ataque contra edificios estándar.",
+    "Está disponible para los Britanos, los Celtas, los Francos, los Teutones y los Vikingos."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Arqueros a caballo se mueven a una velocidad de 1,4.",
+    "Los Arqueros a caballo infligen una bonificación de ataque de +1 contra Lanceros. Con el parche 1.0b, aumenta a +2.",
+    "Los Arqueros a caballo reciben un ataque adicional contra Arqueros a caballo (+2) de los Hostigadores de élite.",
+    "Se introduce Pureza de sangre.",
+    "Se introduce Dactilera.",
+    "Se introduce Herejía.",
+    "Se introduce Tácticas de los partias. Con el parche 1.0b, también da a los Arqueros a caballo +4 de bonificación de ataque contra Lanceros.",
+    "Hunos: Los Arqueros a caballo son un 25% y un 30% más baratos en la Edad de los Castillos y la Edad Imperial, respectivamente.",
+    "Españoles: Pueden entrenar Arqueros a caballo.",
+    "Con el parche 1.0b, los Arqueros a caballo tienen un alcance de 4."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Arqueros a caballo cuestan 40 de madera y 65 de oro.",
+    "Hunos: Los Arqueros a caballo son un 15% y un 25% más baratos en la Edad de los Castillos y la Edad Imperial, respectivamente.",
+    "Italianos: Pueden entrenar Arqueros a caballo.",
+    "Magiares: Se introduce Arco recurvo. Da +1 de alcance a los Arqueros a caballo.",
+    "Turcos: Se introduce Sipahi."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Los Arqueros a caballo cuestan 40 de madera y 60 de oro.",
+    "Francos: Los Arqueros a caballo tienen +20% de puntos de vida.",
+    "Hunos: Los Arqueros a caballo son un 10% y un 20% más baratos en la Edad de los Castillos y la Edad Imperial, respectivamente.",
+    "Portugueses: Pueden entrenar Arqueros a caballo. Los Arqueros a caballo cuestan un 15% menos de oro."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Magiares: Con el parche 5.5, Arco recurvo da +1 de alcance y de ataque a los Arqueros a caballo.",
+    "Vietnamitas: Inicialmente, los Arqueros a caballo tienen +15% y +20% de puntos de vida en la Edad de los Castillos y la Edad Imperial, respectivamente. Con el parche 5.8, tienen +20% de puntos de vida."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Búlgaros: Inicialmente, la bonificación de equipo daba a la Herrería un aumento del 50% en la velocidad de trabajo. Con la actualización 42848, pasó a ser un aumento del 80%.",
+    "Además, con la actualización 42848, las tecnologías de la Herrería que benefician a los Arqueros a caballo cuestan un 50% menos de comida.",
+    "Cumanos: Inicialmente, los Arqueros a caballo se mueven un 10% más rápido. Con la actualización 34055, la bonificación se escalonó a 10% y 15% en la Edad de los Castillos y la Edad Imperial, respectivamente, y los Cumanos perdieron el acceso a Ganadería.",
+    "Coreanos: Los Arqueros a caballo cuestan un 15% menos de madera. Con la actualización 39284, cuestan un 20% menos de madera.",
+    "Además, con la actualización 42848, las tecnologías de armadura de los arqueros son gratuitas.",
+    "Portugueses: Con la actualización 39284, los Arqueros a caballo cuestan un 20% menos de oro. Con la actualización 42848, las tecnologías que benefician a los Arqueros a caballo se investigan un 30% más rápido como bonificación de civilización.",
+    "Sarracenos: Inicialmente, los Arqueros a caballo tienen +3 de bonificación de ataque contra edificios estándar. Con la actualización 34055, los Arqueros a caballo tienen +2 y +3 de bonificación de ataque contra edificios estándar en la Edad de los Castillos y la Edad Imperial, respectivamente."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Borgoñeses: Pueden entrenar Arqueros a caballo.",
+    "Sicilianos: Pueden entrenar Arqueros a caballo.",
+    "Con la actualización 44725, la duración de la animación de ataque de los Arqueros a caballo se ha reducido de 1,3 a 1,15, lo que reduce el retardo de ataque total un 11,5%.",
+    "Con la actualización 50292, la duración de la animación de ataque de los Arqueros a caballo ha aumentado de 1,15 a 1,17.",
+    "Sarracenos: Con la actualización 44725, los Arqueros a caballo ya no ganan ataque adicional contra edificios estándar."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polacos: Pueden entrenar Arqueros a caballo."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 73855:",
+    "El daño adicional contra Lanceros de Tácticas de los partias para los Arqueros a caballo se redujo a +2.",
+    "Portugueses: Las tecnologías que benefician a los Arqueros a caballo se investigan un 25% más rápido como bonificación de equipo."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Con la actualización 87863:",
+    "La bonificación de equipo de los Magiares pasó de +2 de línea de visión para los arqueros a pie a que los Arqueros a caballo se entrenen un 25% más rápido.",
+    "Chinos: Las tecnologías que benefician a los Arqueros a caballo son un 5%, 10% y 15% más baratas en la Edad Feudal, la Edad de los Castillos y la Edad Imperial, respectivamente.",
+    "Coreanos: Los Arqueros a caballo cuestan un 50% menos de madera."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Japoneses: Con la actualización 95810, recibieron una nueva bonificación: los Arqueros a caballo tienen +2 de ataque contra arqueros. Desde la actualización 99311, esta bonificación excluye a los Hostigadores.",
+    "Persas: Con la actualización 95810, matar unidades militares con un Arquero a caballo proporciona 5 de oro por unidad. Con la actualización 99311, esta bonificación se elimina."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, el tiempo de entrenamiento del Arquero a caballo aumenta de 34 a 37 segundos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Se elimina del árbol tecnológico de los Britanos, los Borgoñeses, los Celtas, los Francos, los Italianos, los Polacos, los Portugueses, los Sicilianos, los Españoles, los Teutones y los Vikingos, y se reemplaza por el Ballestero montado.",
+    "Vietnamitas: Sus Arqueros a caballo ya no tienen más puntos de vida."
+   ]
+  }
+ ],
+ "trivia": []
+}

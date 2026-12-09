@@ -1,0 +1,129 @@
+{
+ "tipo": "unidade",
+ "titulo": "Man-at-Arms (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Man-at-Arms_(Age_of_Empires_II)",
+ "visao": [
+  "El Hombre de armas es una unidad de infantería de Age of Empires II que se puede entrenar en los Cuarteles una vez alcanzada la Edad Feudal. Tiene una fuerte ventaja contra la mayoría de las unidades de la Edad Feudal, lo que lo convierte en una unidad eficaz para interrumpir la economía del oponente. Está disponible para todas las civilizaciones que tienen la Milicia. Por lo tanto, no está disponible para las civilizaciones sudamericanas, a saber, los Inca, los Mapuches, los Muiscas y los Tupís, que en su lugar tienen el Corredor champi.",
+  "Como unidad militar, el Hombre de armas cubre un nicho similar al de la Milicia, con ataque suficiente para ser un asaltante ocasional. En cuanto a estadísticas, es mejor que la Milicia para hostigar Aldeanos y arrasar bases gracias a +2 de ataque (un aumento del 50%), aunque que sea o no eficiente en la práctica depende en gran medida del estado de desarrollo del enemigo. Aun así, la mejora es lo bastante barata como para valer casi siempre la pena, especialmente contra Exploradores águila o edificios. Como son lentos, son particularmente débiles contra los Arqueros. Además, aunque son algo eficaces contra la Caballería de exploración, son susceptibles de ser rodeados y morirán muy fácilmente si están en inferioridad numérica.",
+  "Los Hombres de armas funcionan mejor cuando se emparejan con tropas de apoyo adicionales. Una buena composición de grupo de asalto debería ser de alrededor de una docena de Hombres de armas, algunos Hostigadores para contrarrestar a los Arqueros enemigos y, opcionalmente, algunos Lanceros si el enemigo emplea una gran cantidad de Caballería de exploración (por ejemplo, al jugar contra los Francos). Como Matacanes no está disponible en la Edad Feudal, su debilidad ante las Torres puede sortearse avanzando en zigzag hacia las bases de las estructuras, donde las torres no pueden apuntar a las unidades. Si es posible, mezclar varios Arqueros propios puede dar resultados de asalto mucho mejores.",
+  "Los Hombres de armas deben mejorarse lo más rápido posible al transitar hacia la Edad de los Castillos, porque el árbol tecnológico muy ampliado del enemigo le proporciona muchos contadores eficaces."
+ ],
+ "historia": [
+  "A los hombres que habían recibido entrenamiento con armas y que llevaban algún tipo de armadura en la batalla se les llamaba hombres de armas. Por definición, todos los caballeros eran hombres de armas, pero no todos los hombres de armas eran caballeros. La clase de los hombres de armas también incluía a combatientes profesionales sin nobleza llamados sargentos y a caballeros en formación llamados escuderos. Los ejércitos de los señores feudales se dividían en dos grupos bien diferenciados: los hombres de armas de todas las clases y la milicia campesina. Los combatientes entrenados proporcionaban la principal fuerza de combate del ejército. Los hombres de armas a pie luchaban con espadas. Era un arma eficaz y ayudaba a distinguir a los hombres de armas de los soldados de menor condición social como los Lanceros, los Hostigadores y las tropas de proyectiles. Los hombres de armas llevaban armadura, generalmente de la cabeza a los pies, y estaban muy entrenados. Eran especialmente eficaces contra los Lanceros si lograban cerrar la distancia bajo las puntas de las lanzas. Combatían junto a caballeros desmontados en ciertas condiciones, como los asaltos a castillos. Durante la Guerra de los Cien Años, los ingleses a menudo combatían desmontados porque los caballeros franceses solían superarlos en número por un amplio margen. En campo abierto, un hombre de armas estaba en gran desventaja frente a un caballero montado. Los caballeros mantenían un grupo de hombres de armas a su servicio para ayudar a mantener el orden local dentro del feudo y para acompañar al caballero cuando era llamado al servicio militar."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Hombres de armas tienen +1 de ataque contra edificios estándar, 0 de armadura perforante y 0,9 de velocidad, y cuestan 60 de comida y 20 de oro.",
+    "El costo de mejora a Soldado con espada larga es de 200 de comida y 65 de oro y tarda 45 segundos en investigarse.",
+    "Celtas: Los Hombres de armas se mueven un 15% más rápido.",
+    "Godos: Los Hombres de armas son un 10%/15%/25% más baratos en la Edad Feudal/de los Castillos/Imperial y tienen +1 de ataque adicional contra edificios estándar.",
+    "Vikingos: Los Hombres de armas tienen +10%/+15%/+20% de PV en la Edad Feudal/de los Castillos/Imperial."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Hombres de armas tienen 1 de armadura perforante.",
+    "Se introduce Herejía.",
+    "Aztecas: Se introduce Guerras Floridas.",
+    "Godos: Con el parche 1.0b, los Hombres de armas son un 35% más baratos. Se introduce Movilización."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Hombres de armas tienen +2 de ataque contra edificios estándar.",
+    "Inca: El Hombre de armas está disponible."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Se introduce Incendiarismo.",
+    "Vikingos: Con el parche 4.8, Hérsires afecta a los Hombres de armas. Les da +2 de ataque contra unidades de camello."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vikingos: Con el parche 5.7, Hérsires da a los Hombres de armas +4 de ataque contra unidades de camello.",
+    "Malayos: Leva en masa elimina el costo de oro de los Hombres de armas."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Rastreo es gratuito.",
+    "Se introduce Suministros.",
+    "Búlgaros: Con la actualización 42848, las mejoras de la Herrería que benefician a los Hombres de armas cuestan -50% de comida.",
+    "Inicialmente, el bonus de equipo daba a la Herrería un aumento del 50% en la tasa de trabajo. Con la actualización 42848, esto se cambió a un aumento del 80% en la tasa de trabajo.",
+    "Godos: Con la actualización 36202, el bonus de costo es del 25%/30%/35% en la Edad Feudal/de los Castillos/Imperial, y el daño adicional contra edificios estándar es de +1/+2/+3 en la Edad Feudal/de los Castillos/Imperial. Los Godos pierden el acceso a Incendiarismo.",
+    "Malayos: Leva en masa cambia el costo de oro de los Hombres de armas por un costo adicional de comida.",
+    "Portugueses: Con la actualización 42848, las tecnologías que benefician a los Hombres de armas se investigan un 30% más rápido como bonus de civilización.",
+    "Teutones: Con la actualización 35584, los Hombres de armas tienen +1 de armadura cuerpo a cuerpo en la Edad de los Castillos/Imperial. Con la actualización 36906, reciben otro +1 de armadura cuerpo a cuerpo en la Edad Imperial (para un total de +2 de armadura cuerpo a cuerpo en la Edad Imperial)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilianos: Los Hombres de armas resisten un 50% del daño adicional. Con la actualización 47820, Primera cruzada aumenta la resistencia a la conversión de los Hombres de armas."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 54480, el costo de la investigación de Soldado con espada larga se redujo a 150 de comida y 65 de oro.",
+    "Vikingos: Con la actualización 56005, los Hombres de armas tienen +20% de PV."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilianos: Con la actualización 66692, los Hombres de armas resisten solo un 33% del daño adicional.",
+    "Portugueses: Con la actualización 73855, las tecnologías que benefician a los Hombres de armas se investigan un 25% más rápido como bonus de equipo.",
+    "Con la actualización 81058:",
+    "La mejora a Soldado con espada larga tarda 40 segundos en investigarse.",
+    "Se introduce Gambesones."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935:",
+    "Se elimina Suministros.",
+    "Los Hombres de armas tienen 0,96 de velocidad y cuestan 50 de comida y 20 de oro.",
+    "Celtas: Los Hombres de armas se mueven un 10%/15%/20% más rápido en la Edad Feudal/de los Castillos/Imperial.",
+    "Godos: Los Hombres de armas son un 20%/25%/30% más baratos en la Edad Feudal/de los Castillos/Imperial."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilianos: Con la actualización 153015, los Hombres de armas resisten un 40% del daño adicional."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inca: Con la actualización 169123, pierden el acceso al Hombre de armas."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 169123, el daño adicional del Hombre de armas contra infantería de choque aumentó de +2 a +3."
+   ]
+  }
+ ],
+ "trivia": [
+  "Antes de The Last Chieftains, el Hombre de armas era una de las dos únicas formas mejoradas de unidades militares (la otra es la Galera de guerra) disponibles para todas las civilizaciones.",
+  "El equivalente de la unidad en Chronicles es el Maceman.",
+  "La línea de la Milicia es la única línea de unidades del juego con más de tres mejoras.",
+  "El nombre «Hombre de armas» es incorrecto: en la historia, un hombre de armas era un soldado (noble o no noble) de la Alta Edad Media al Renacimiento que normalmente dominaba bien el uso de las armas y servía como jinete pesado completamente acorazado. Un término más correcto sería Espadachín.",
+  "El Elmetto montado, no noble y muy acorazado de Age of Empires III retrata con más precisión a los hombres de armas históricos.",
+  "Los Malayos son la única civilización que tiene la línea de la Milicia (excepto el Campeón) como unidades basura (una vez investigado Leva en masa).",
+  "En la versión alfa, son unidades basura, y cuestan solo comida."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jian Swordsman",
+ "url": "https://ageofempires.fandom.com/wiki/Jian_Swordsman",
+ "visao": [
+  "Der Jian-Schwertkämpfer ist die zweite einzigartige Einheit der Wu in Age of Empires II: Definitive Edition - The Three Kingdoms. Es ist eine Stoßinfanterieeinheit, die ab der Ritterzeit in der Kaserne ausgebildet werden kann. Sie hat kein Elite-Upgrade.",
+  "Wegen ihrer hohen Durchschlagsrüstung und ihrer Bonusrüstung gegen Bogenschützen können Jian-Schwertkämpfer als verbesserte Adlerkrieger betrachtet werden. Sie konkurrieren mit Huskarl als Anti-Bogenschützen-Option der Wu und können dank ihrer Regeneration wohl sogar besser abschneiden als Huskarl.",
+  "Anders als Huskarl haben sie jedoch die Rüstungsklasse der Stoßinfanterie, was sie extrem schwach gegen Langschwertkämpfer und Elitekämpfer sowie gegen viele einzigartige Infanterieeinheiten macht. Besonders Samurai und Jaguarkrieger sind die schlechtesten Gegner für Jian-Schwertkämpfer, da beide Bonusschaden gegen Stoßinfanterie verursachen, die ersten außerdem Bonusschaden gegen einzigartige Einheiten und die Letzteren Bonusschaden gegen Infanterie im Allgemeinen.",
+  "Dieselbe Logik gilt für die Fernkampfinfanterie, da sie den ersten Angriff gegen sie landen kann, während alle einen Angriffsbonus gegen Stoßinfanterie haben und sie wegen deren relativ hoher Geschwindigkeit auf Abstand halten können. Außerdem sind Jian-Schwertkämpfer trotz ihrer hohen Durchschlagsrüstung schlecht gegen Handkanonier, die ihre Rüstung überwinden und sie in vier Schüssen töten können, während Schleuderer und Grenadier aus denselben Gründen extrem wirksame Konter sind.",
+  "Dennoch hat ihre Grund-Durchschlagsrüstung den zweithöchsten Wert unter den Infanterieeinheiten (hinter Ghulam und Huskarl) und braucht nur den Schuppenpanzer, um 6 Durchschlagsrüstung zu erreichen. Das bedeutet, dass Armbrustschütze nur 1 Schaden pro Schuss verursachen, und mit dem Kettenpanzer gilt dasselbe für Berittene Bogenschützen. Das macht einen frühen Überfall mit Jian-Schwertkämpfern auf gegnerische Städte in der Ritterzeit extrem verheerend, auch wenn ihre lange Ausbildungszeit es in dieser Phase schwierig macht, sie schnell massenhaft zu produzieren. Eine so hohe Durchschlagsrüstung ist jedoch nutzlos gegen Kompositbogenschützen (die Durchschlagsrüstung ignorieren) und hat weniger Wirkung gegen Fußbogenschützen der Tupi mit Kurare (die anhaltenden Schaden verursachen).",
+  "Jian-Schwertkämpfer sind gegen Nahkampfkavallerie nicht besonders wirksam und verlieren bei gleichen Ressourcen tendenziell die Kämpfe. Glücklicherweise können die Wu sie mit ihren eigenen Pikenier (die ebenfalls regenerieren) kombinieren, um eine Armee zu bilden, die schwer zu stoppen und zugleich leicht zu erreichen ist.[What?] Ist Sun Jian in der Nähe, wird ihre Geschwindigkeit um 15 % erhöht, was ihre ohnehin starke Leistung gegen Bogenschützen weiter verbessert."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Ursprünglich hatte der Jian-Schwertkämpfer nicht die Rüstungsklasse Einzigartige Einheiten. Mit Update 144358 wurde das behoben.",
+    "Jian-Schwertkämpfer werden in 27 Sekunden ausgebildet.",
+    "Mit Update 153015:",
+    "Nahkampfrüstung (mit Schild) von 3 auf 2 verringert.",
+    "Rüstung der Stoßinfanterie von 1 auf 0 verringert."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit Update 162286 werden Jian-Schwertkämpfer in 35 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 wurde die Nahkampfrüstung des Jian-Schwertkämpfers (mit Schild) von 2 auf 0 verringert."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die zwei Formen der Einheit heißen in den Grafikdateien \"shielded\" und \"unshielded\". Diese Begriffe sind im Spiel nicht zu sehen.",
+  "Obwohl es kein formelles Elite-Upgrade für die Einheit gibt, erhält sie beim Erreichen der Imperialzeit +2 Angriff und +15 TP/min Regeneration, was beides auf die Boni ihrer Zivilisation zurückgeht.",
+  "Die Datei \"key-value-strings-utf8\" deutet darauf hin, dass der Jian-Schwertkämpfer als einzigartiges Upgrade der Wu für den Man-at-Arms geplant war."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Genoese Crossbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Genoese_Crossbowman_(Age_of_Empires_II)",
+ "visao": [
+  "L'Arbalétrier génois est la première unité unique des Italiens dans Age of Empires II HD: The Forgotten. C'est une unité d'archer à pied avec un bonus d'attaque contre la cavalerie.",
+  "Les Arbalétriers génois peuvent être améliorés en Arbalétriers génois d'élite à l'Âge impérial.",
+  "L'Arbalétrier génois est une unité armée d'arbalètes, dotée d'un bonus d'attaque contre la cavalerie, et peut donc constituer une excellente défense contre les Chevaliers ennemis, y compris les résistants Chevaliers siciliens. Même les puissantes unités d'éléphants (comme les Éléphants de guerre et les Éléphants de combat) peuvent être massacrées très facilement face à de grandes foules d'Arbalétriers génois. Même les résistants Éléphants archers bengalis peuvent être battus de façon rentable par des Arbalétriers génois.",
+  "L'Arbalétrier génois est une unité polyvalente puisqu'il contre la cavalerie. Si la plupart des unités d'archers savent se défendre contre la cavalerie, l'Arbalétrier génois en est un véritable contre. En masse, ils sont efficaces aussi bien contre la cavalerie que contre l'infanterie. Malgré leur bonus d'attaque anti-cavalerie, les unités de cavalerie peuvent encore les battre en un contre un si elles parviennent au corps à corps. C'est particulièrement vrai du Pillard Shrivamsha, qui peut tout simplement esquiver les tirs d'un Arbalétrier génois et qui est très rapide, ainsi que du Savaran qui, bien qu'il résiste moins bien aux dégâts bonus à cause de ses points de vie plus faibles, a une attaque supplémentaire contre les archers, ce qui le rend plus efficace que les autres unités de cavalerie face aux Arbalétriers génois. Cela s'applique tout particulièrement à la Cavalerie du tigre, grâce à sa forte attaque contre les archers et à la résistance et l'attaque supplémentaires gagnées pour chaque unité militaire tuée, ce qui en fait une menace sérieuse si les Arbalétriers génois ne sont pas massés en grand nombre. Malgré toute sa force, on peut considérer l'unité comme un Arbalétrier lourd avec -1 de portée contre les unités non montées, même s'ils sont moins efficaces contre la lignée des Lanciers que la lignée standard des Archers, faute de dégâts bonus. Ils restent vulnérables aux Mangonneaux, quoique dans une moindre mesure que les autres archers car ils ont assez de points de vie pour survivre à un seul tir de Mangonneau, et aux Scorpions. D'autres unités anti-archers comme les Tirailleurs d'élite et les Huskarls, qui ont une bonne armure perforante et un bonus d'attaque contre eux, sont particulièrement efficaces ; les Jinete risquent de perdre contre eux à effectifs égaux, mais restent une réponse très rentable, car ils ne coûtent pas d'or. La vitesse et l'armure d'infanteries plus rapides comme les Guerriers aigle et les Ghulams peuvent aussi poser problème. On peut les associer aux Canonniers à main italiens bon marché, dont le bonus d'attaque contre l'infanterie peut s'avérer très utile contre les civilisations dont l'infanterie menace les archers. Les Hussards et les Canons à bombarde se combinent aussi bien pour gérer le siège : les premiers ont un coût faible et une grande vitesse, tandis que les seconds aident contre les bâtiments.",
+  "L'Arbalétrier génois a aussi un bonus d'attaque contre toutes sortes de navires. Il suffit en fait de deux Arbalétriers génois d'élite pour détruire un Galion entièrement amélioré, alors qu'il faut environ dix Arbalétriers lourds pour y parvenir.",
+  "Bien que la description officielle indique que l'unité est faible face aux archers, son seul désavantage contre les archers à pied est son 1 de portée en moins. Pour compenser, elle a +1 d'attaque à l'Âge des châteaux ainsi que +10 points de vie. La description est aussi erronée puisque les archers incluent les archers montés, contre lesquels l'unité a un énorme bonus d'attaque et aucun désavantage de portée. Ils seront toutefois en grande difficulté face à plusieurs autres unités uniques d'archers, notamment les Fantassins à arc long (largement surpassés en portée), les Fantassins à arc en rotin (qui ne subissent que 1 de dégât à cause de leur forte armure perforante) et même les Archers composites (leur armure perforante modérée est ignorée par leurs attaques, et ils sont aussi moins chers et plus rapides à produire en masse)."
+ ],
+ "historia": [
+  "Les arbalétriers génois étaient des mercenaires de Gênes qui aidaient à défendre cette ville ainsi que d'autres villes italiennes et européennes. Ils portaient des dagues, des arbalètes, une cotte de mailles et de grands boucliers appelés pavois. Après avoir tiré, les arbalétriers se cachaient derrière leurs pavois pendant le rechargement, ce qui les protégeait des autres attaques à distance. Ce qui rend les arbalétriers génois si particuliers, c'est qu'ils opéraient en équipes de trois. L'un installait et maintenait le pavois, un autre tirait, et un troisième rechargeait une seconde arbalète qu'il tendait au tireur une fois rechargée. Cela doublait en pratique la cadence de tir de ces arbalétriers expérimentés. Les arbalétriers génois ont participé aux croisades."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Arbalétriers génois coûtent 50 bois, 50 or.",
+    "Les Arbalétriers génois standard ont un temps de rechargement de 3.",
+    "Les Arbalétriers génois (d'élite) ont un temps de formation de 22 (19) secondes.",
+    "Les Arbalétriers génois (d'élite) ont +4 (+5) d'attaque contre les navires."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Les Arbalétriers génois d'élite ont +5 d'attaque contre les unités de chameliers."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Les Arbalétriers génois coûtent 45 bois, 45 or.",
+    "Avec le patch 5.7, les Arbalétriers génois d'élite ont +6 d'attaque contre les unités de chameliers.",
+    "Avec le patch 5.8, la classe d'armure du Navire de pêche est séparée de la classe d'armure des navires. Les Arbalétriers génois ont les mêmes bonus contre la nouvelle classe d'armure que pour la classe d'armure des navires."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Les Arbalétriers génois ont un temps de rechargement de 2.",
+    "Avec la mise à jour 42848, les Arbalétriers génois (d'élite) ont un temps de formation de 18 (14) secondes."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 44725, les Arbalétriers génois coûtent 45 bois, 40 or."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 107882, le temps de formation des Arbalétriers génois passe à 14 secondes."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, la classe d'armure du Navire de pêche devient redondante et les Arbalétriers génois n'ont plus aucun bonus contre elle."
+   ]
+  }
+ ],
+ "trivia": [
+  "Dans la version mod de Forgotten Empires, les Arbalétriers génois utilisent un modèle et une texture modifiés de l'unité Canonnier à main. Dans la version commerciale, en revanche, ils reçoivent un nouveau modèle d'arbalétrier portant un bouclier.",
+  "Les Arbalétriers génois sont apparus pour la première fois dans la série via le spin-off Nintendo DS Age of Empires: The Age of Kings, sorti en 2006.",
+  "Les Arbalétriers génois portent un bouclier dont l'aspect ressemble beaucoup au Pavois, un type de grand bouclier convexe utilisé par les archers de l'Europe médiévale comme une sorte d'abri mobile derrière lequel s'accroupir quand ils ne tiraient pas, bien que l'unité ne semble jamais s'accroupir derrière lui pendant un engagement, ce qui contredit un peu l'utilité du bouclier face à des adversaires à distance. Dans la réalité aussi, le pavois est bien plus grand que les archers, alors que dans le jeu il est bien plus petit. Ils portent cependant le pavois sur le dos lorsqu'ils se déplacent, ce qui est historiquement exact.",
+  "Les dégâts bonus de l'Arbalétrier génois contre la cavalerie font probablement référence à l'interdiction de l'arme par le pape en 1096. L'interdiction a été appliquée parce qu'un chevalier monté qui avait passé des années à s'entraîner militairement pouvait être facilement tué par un paysan sans quasiment aucun entraînement armé d'une arbalète. Par conséquent, l'arbalète était considérée comme une menace pour les élites dirigeantes, qui ont fait pression sur l'Église catholique romaine pour qu'elle interdise l'arme.",
+  "Historiquement, tous les archers et arbalétriers contraient efficacement la cavalerie parce que les chevaux étaient plus faciles à toucher avec des flèches, vu leur grande taille ; par exemple, les archers à arc long anglais ont tué et blessé un très grand nombre de chevaux non protégés de leurs ennemis français à Crécy.",
+  "L'Arbalétrier génois est la seule unité d'archer à pied du jeu qui n'a aucun dégât bonus contre la classe d'armure des Lanciers.",
+  "L'Arbalétrier génois d'élite, dans la dernière version, ressemble à un Arbalétrier lourd."
+ ]
+}

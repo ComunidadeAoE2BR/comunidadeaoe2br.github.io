@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Rider (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Rider_(Age_of_Empires_II)",
+ "visao": [
+  "Deve Binicisi (Definitive Edition'dan önce Deve olarak adlandırılıyordu), Age of Empires II'de Kale Çağı'na ulaşıldığında Ahır'da eğitilebilen bir süvari birimidir. Süvarilere karşı iyidir. Deve Binicilerine erişimi olan her medeniyet (Kumanlar hariç) onları Ağır Deve Binicilerine geliştirebilir.",
+  "Gurjaralar için Develi Gözcü, Kale Çağı'na ulaşıldığında ücretsiz olarak Deve Binicisi'ne geliştirilir, ancak hâlâ gözcü birimi sayılırlar; dolayısıyla açılıp kapatılabilen özel bir Otomatik Keşif yeteneğine sahiptirler ve Geyik gibi ürkek avlanabilir hayvanlara saldıramazlar; bir güncellemeden önce[Ne zaman?] bu kısıtlama yalnızca başlangıçtaki Develi Gözcü için geçerliydi. Bunlar diğer medeniyetlerin Deve Binicileri için geçerli değildir.",
+  "Deve Binicisi'nin süvarilere karşı 15 saldırısı vardır (zırh öncesi); bu, bir Kale Çağı birimi için kayda değer ölçüde yüksektir. Deve birimleri, Age of Empires II'deki üçüncü en hızlı kara birimi türüdür; yalnızca Hafif Süvari ve Shrivamsha Atlıları onları geçer. Süvariler hızları sayesinde Mızraklı Askerlerden Deve Binicilerinden kaçabildiklerinden daha kolay kaçabilir; yani Mızraklı Askerler süvarileri çoğu zaman yalnızca korkutup uzaklaştırabilirken, Deve Binicileri onları kovalayıp işlerini bitirebilir. Deve Binicilerini Berberiler, Franklar, Moğollar, Persler ve Sarazenler gibi atlı birimler etrafında şekillenen medeniyetlere karşı kullanmak çoğu zaman harika sonuçlar verir. İmparatorluk Çağı'nda Ağır Deve Binicisi'ne geliştirmek, onların ayak uydurmasına yardımcı olur.",
+  "Deve Binicileri en iyi yalnızca yakın dövüş süvarilerine karşı veya atlı okçu gruplarına pusu kurmak için kullanılır. Mızraklı Askerler ve Elit Akıncılar atlı okçulara ağır hasar verebilse de onları savaşa zorlayabilen yalnızca Deve Binicileridir. Deve Binicilerinin zayıf zırhı ve temel saldırısı nedeniyle piyadelere ve yaya okçulara karşı dezavantajlıdırlar. Ayrıca süvari karşıtı saldırı bonuslarına karşı özel savunması olan dayanıklı Zırhlı Atlıya karşı bonuslarını da kaybederler.",
+  "Mızraklı Askerler yakın dövüş süvarilerini maliyet etkin biçimde yense de Deve Binicilerinin çoğu yakın dövüş süvarisiyle başarıyla düello yapabileceği ve eşit sayıdaki bir savaşı kazanabileceği not edilmelidir. Deve Binicileri, üstün saldırı hızı ve can puanı sayesinde daha fazla saldırı yaparak süvarilere karşı Mızraklı Askerlerden genellikle daha iyi performans gösterir. Ancak altın azsa bunun yerine Mızraklı Askerler kullanılmalıdır."
+ ],
+ "historia": [
+  "Deve, dünyanın çöl bölgelerindeki savaşçılar için faydalı bir binek hayvanıydı; çünkü kumda hızlı hareket edebiliyor ve uzun süre susuz kalabiliyordu. Ayrıca atlar develerin varlığından ürkerdi. Sarazenler Haçlı Seferleri sırasında develeri iyi kullandı; deve binicileri çölden çıkıp Haçlı karakollarına ve kervanlarına baskın yapıyor, ardından atların geçemeyeceği araziye geri kaçıyordu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Birimin adı Deve'dir.",
+    "Develerin temel saldırısı 5'tir.",
+    "Develerin süvarilere karşı saldırı bonusu +10'dur.",
+    "Develerin eğitilmesi 29 saniye sürer.",
+    "Develerin hareket hızı 1,4'tür.",
+    "Develerin Görüş Alanı 4'tür.",
+    "Develer süvari sınıfındadır, dolayısıyla süvari karşıtı saldırılardan bonus hasar alır.",
+    "Ağır Deve Binicisi'ne geliştirme 125 saniye sürer.",
+    "Çinliler: Çinliler Deve Binicisi hattına erişebilir."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Develer 22 saniyede eğitilir.",
+    "Develerin hareket hızı 1,45'tir.",
+    "Develer süvari zırh sınıfından çıkarılıp gemi zırh sınıfına konuldu (bundan sonra gemi ve deve zırh sınıfı olarak anılır). Dolayısıyla yeni gemi karşıtı (gemilerden ve savunma yapılarından gelen bonus hasar) ve deve karşıtı saldırılardan hasar alırlar; bunlardan sonuncusu süvari karşıtı saldırıların neredeyse yarısı kadardır. Develer ayrıca bu sınıfa karşı +5 saldırı bonusu kazanır."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Develerin temel saldırısı 6'dır.",
+    "Develerin süvarilere karşı saldırı bonusu +9'dur.",
+    "Ağır Deve'ye geliştirme 105 saniye sürer."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Gemilerin ve savunma yapılarının yalnızca gemilere karşı seçici olarak iyi, ancak develere karşı iyi olmaması için gemi zırhı, gemi zırh sınıfı ve deve birimleri zırhı olarak ikiye bölündü. Sonuç olarak develere karşı bu saldırı bonusları sırasıyla 0 ve +1'e düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.8 yamasıyla Balıkçı Gemisi zırh sınıfı gemi zırh sınıfından ayrıldı. Develerin yeni zırh sınıfına karşı bonusu, gemi zırh sınıfına karşı olanla aynıdır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Birimin adı Deve Binicisi olarak değiştirildi."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Görüş Alanı 5'e çıkarıldı.",
+    "Gurjaralar: Otomatik Keşif yeteneğine yalnızca başlangıçtaki Develi Gözcüden geliştirilen Deve Binicisi sahiptir."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjaralar: 111772 güncellemesiyle tüm Deve Binicileri Otomatik Keşif yeteneğine sahiptir."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Çinliler: 141935 güncellemesiyle Çinliler Deve Binicisi hattına erişimi kaybeder."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Balıkçı Gemisi zırh sınıfı gereksiz hale getirildi ve Deve Binicilerinin buna karşı artık hiçbir bonusu yoktur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Deve Binicisi, bulunabilirliği kesinlikle coğrafyaya dayalı olan birkaç birimden biridir. Develer, antik çağlardan günümüze Akdeniz ile Hindistan arasındaki farklı ordular tarafından kullanıldı. Moğolların ve Çinlilerin develeri savaşta kullanıp kullanmadığı bilinmese de bunları kesinlikle taşıma, ticaret ve yiyecek için kullandıkları biliniyor.",
+  "Çinliler Deve Binicisi hattını kaybederken, başka bir Uzak Doğu medeniyeti olan Hıtaylar ona erişebilir. Liao İmparatorluğu'nun toprakları deve yetiştiriciliğine uygun olmasa da Orta Asya'ya göç eden Kara Hıtaylar develeri, ağırlıklı olarak savaş için olmasa da kullanmış olabilir. Hıtaylarla birleşen bir başka Çin etki alanı medeniyeti olan Tanguntlar ise tarihsel olarak develeri, develerin üzerine monte edilmiş mancınıklar da dahil olmak üzere savaşta kullanmıştır.",
+  "Rise of the Rajas'tan Dynasties of India'nın çıkışına kadar Deve Binicisi, Orta Doğu, Afrika ve Orta Asya yapı stiline sahip tüm medeniyetler için mevcuttu. Doğu Asya yapı stili, hem Deve Binicisi olan (Moğollar, Çinliler) hem de Deve Binicisi olmayan (Koreliler, Japonlar, Vietnamlılar) medeniyetleri barındıran tek stildi.",
+  "Age of Empires II: Definitive Edition'da Bizanslılar Akdeniz yapı stiline çevrildi; bu da onları bu stile (ya da herhangi bir Avrupa yapı stiline) sahip tek Deve Binicisi medeniyeti yaptı.",
+  "Dynasties of India'da Deve Binicisi Güney Asya yapı stili için de kısmen mevcuttur: Hindistanlılar ve Gurjaralar erişebilirken Bengalliler ve Dravidler erişemez.",
+  "The Conquerors ve The Forgotten ile eklenen medeniyetlerin hiçbiri (ikincisinin medeniyetleri Dynasties of India'dan beri) (Ağır) Deve Binicilerine erişemez. Sonraki genişleme paketlerinde Deve Binicilerinin olmaması, bölgeye dayalı oldukları için dikkate değer değildir.",
+  "Moğollar ve Çinliler, Orta Asya bozkırlarına özgü evcilleştirilmiş Baktriya develerini ithal ediyordu; çünkü daha yaygın olan tek hörgüçlü dromedar aslen Arabistan'dandır. Her ikisini de İpek Yolu tüccarları kullanmış olacaktır.",
+  "Baktriya devesi kuzey Kafkasya bölgesine özgü olmasına ve hem Gürcistanlılar hem Ermeniler tarafından ev ve askeri amaçlarla kullanılmasına rağmen, her iki medeniyet de Deve Binicisi'ne erişemez.",
+  "Oyunda Sarazen Memlukları Baktriya develeri üzerinde gösterilir; oysa bu tarihsel olarak yanlıştır, çünkü Memlukların çoğu at bindi ve deve binen azınlık dromedarları kullandı. Bu yanlış tasvir muhtemelen geliştiricilerin Arap Memluklarını sıradan Deve Binicilerinden ayırt etme ihtiyacından kaynaklanmıştır.",
+  "Deve Binicileri, oluşturulduklarında olağan askeri sesi çıkarmayan üç askeri kara biriminden biridir; diğerleri Katapultlar ve Yanan Develerdir.",
+  "Deve Binicisi, Age of Empires'taki Deve Binicisi ile aynı ses efektlerini çıkarır.",
+  "Deve Binicisi hattı birimleri, hiçbir temel delici zırhı olmayan tek sıradan süvari birimleridir.",
+  "Kumanlar, Deve Binicisi'ne erişimi olan ancak Ağır Deve Binicisi'ne sahip olmayan tek medeniyettir.",
+  "Kumanlar, Deve Binicileri olan ancak teknik olarak Hayvancılık'tan yoksun olan tek medeniyettir. Ancak Kuman medeniyet bonusu, Kale Çağı'nda Hayvancılık eksikliğini tam olarak dengeler ve İmparatorluk Çağı'nda fazlasıyla dengeler. Dolayısıyla tüm Deve Binicisi medeniyetleri pratikte Hayvancılık'a erişebilir.",
+  "Develer öldürüldüğünde çıkan ses efekti, Doom'da Imp'ler öldürüldüğünde kullanılanla aynıdır."
+ ]
+}

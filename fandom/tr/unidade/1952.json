@@ -1,0 +1,42 @@
+{
+ "tipo": "unidade",
+ "titulo": "Xianbei Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Xianbei_Raider",
+ "visao": [
+  "Siyenpi Akıncısı, Age of Empires II: Definitive Edition - The Three Kingdoms'taki Wei'nin ikinci özel birimidir. Kale Çağı'na ulaşıldığında Okçuluk Binası'nda eğitilebilen, piyade karşıtı atlı bir okçu birimidir.",
+  "Wei için Okçu Süvari hattının yerini alır, ancak Elit yükseltmesi yoktur.",
+  "Siyenpi Akıncısı, hem can puanı hem saldırı bakımından zayıf bir atlı okçudur; bu yüzden doğrudan Okçu Süvari ile karşılaştırılamaz. Nesil olmadan can puanları Okçu hattınınkine çok benzer. Saldırısı oldukça düşüktür, Kundaklı Yaycı ile aynıdır. Ancak Siyenpi Akıncısı piyadelere karşı +1 saldırı alır ve hücum saldırısında beş ek mermi vardır. Hücumla atılan mermiler mızraklı birimlere karşı daha da güçlüdür; Parthialı Taktikleri öncesinde yaklaşık 30 hasar verir. Son olarak, Siyenpi Akıncısı Okçu'dan %11,1 daha hızlı saldırır (ve Cao Cao yakınlarındaysa daha da artırılabilir). Birimin en büyük dezavantajı, Okçu Süvari'ninkinden biraz daha kötü olan uzun saldırı gecikmesidir.",
+  "65 odun, 35 altına mal olur; bu, Okçu Süvari'nin maliyetinin odun ve altın arasında yeniden dağıtılmış halidir. Birim altın bakımından çok ucuzdur, bu da onu geç oyunda son derece uygun fiyatlı yapar ve atlı bir okçu olarak hayatta tutması çok kolaydır. Son olarak Okçuluk Binası'nda 29 saniyede eğitilir; bu, Kundaklı Yaycı'ya çok benzer ve üretimin kolayca mümkün olmasını sağlar. Çoğu atlı okçunun aksine Siyenpi Akıncıları, Ming Guang Zırhı ile toplamda 8 olmak üzere yüksek yakın dövüş zırhı elde edebilir; bu, onları Hüssar veya Karambit Savaşçısı gibi düşük saldırılı birimlere karşı çok dayanıklı kılar, ancak düşük canları onları bonus hasarlı birimlere karşı çok savunmasız bırakır.",
+  "Çoğu atlı okçuda olduğu gibi Siyenpi Akıncıları, vur-kaç taktikleri kullandıklarında süvarilere karşı kabul edilebilir bir performans gösterebilir, ancak Paladin ve özellikle Savar ve Kaplan Süvari genellikle başa çıkamayacakları kadar fazla gelir. Elit Akıncı ve Genitour tarafından kesin biçimde karşılanırlar; Deve Binicileri de Siyenpi Akıncılarına karşı ölümcüldür. Filli Okçu da onlara karşı koymada çok etkilidir. Özel birim karşıtları arasında Cenevizli Kundaklı Yaycı, Bolas Binicisi (özellikle Malon ile), Develi Okçu ve Memluk bulunur; bunların hepsi Siyenpi Akıncılarına bonus hasar verir; yüksek delici zırhları nedeniyle Rattan Okçu da öyledir. Huskarl, Ghulam ve Elit Kartal Savaşçı gibi yüksek delici zırhlı hızlı piyadeler de onlara sorun çıkarabilir, ancak Siyenpi Akıncısının yüksek hızı ve piyadelere karşı bonus hasarı nedeniyle diğer karşıtlar kadar değil (tamamen yükseltilmiş Elit Huskarllara karşı hasar etkisiz kalsa da). Salvo saldırıları kuşatma silahlarını hedeflerken kullanılmaz; bu da onları Mancınık, Akrep ve şahmerdanlara karşı etkisiz kılar.",
+  "Keşişler, görece ucuz maliyetleri ve Siyenpi Akıncılarının mütevazı bir grubu bile olsa salvo saldırısıyla Keşişleri çabucak avlayabilmesi nedeniyle Siyenpi Akıncılarına karşı etkisizdir. Bir Siyenpi Akıncısını dönüştürmek de, her biri tek başına zayıf olduğu için genellikle değmez."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Başlangıçta Siyenpi Akıncısının Özel Birimler zırh sınıfı yoktu ve piyade karşıtı saldırısı Condottiero'ya uygulanmıyordu. 144358 güncellemesiyle her iki sorun da düzeltildi.",
+    "147949 güncellemesiyle Siyenpi Akıncısının saldırısı 4'ten 5'e çıkarıldı. Hücum saldırısı artık mevcut her biri 1 saldırılı 5 mermiye ek olarak 5 hasarlı ana mermiyi de atar ve hücum saldırısı artık Parthialı Taktikleri'nden doğru biçimde etkilenir.",
+    "Başlangıçta Siyenpi Akıncısı Kale/İmparatorluk Çağı'nda +%15/+%30 can puanına sahipti ve can puanını 30'dan sırasıyla 35 ve 40'a çıkarıyordu (ikincisi yuvarlama hatası nedeniyle). 153015 güncellemesiyle bonus, Kale Çağı'nda +%20 (Kale Çağı can puanı 35'ten 36'ya çıktı) ve İmparatorluk Çağı'nda İmparatorluk Çağı can puanlarının 39'a düşmemesi için Siyenpi Akıncısına özel olarak +%31,75 olarak değiştirildi.",
+    "Siyenpi Akıncıları 60 odun, 25 altına mal olur ve 26 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Siyenpi Akıncıları 65 odun, 25 altına mal olur ve 29 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Siyenpi Akıncıları 65 odun, 35 altına mal olur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Birim, yaklaşık MÖ 300'den MS 300'e kadar doğu Avrasya bozkırını yöneten, Moğol öncüsü bir halk olan Siyenpiler'in adını taşır; torunları sonraki dönemlerde kendi krallıklarını kurmuştur (örneğin Kuzey Wei, Tuyuhun ve Rouran Hakanlığı). Siyenpiler, Hıtaylar'ın ve Moğollar'ın ataları olarak kabul edilirdi.",
+  "Tamamen yükseltilmiş Siyenpi Akıncısı, oyundaki tüm okçu birimleri arasında 8 ile en yüksek yakın dövüş zırhına sahiptir.",
+  "Siyenpi Akıncısı, Age of Mythology: Retold'daki Centaur'a çok benzer. Her iki birim de sıradan okçu süvari gibi işler ve benzersiz yetenekleri yüksek kavisle birden fazla mermi atmalarını sağlar."
+ ]
+}

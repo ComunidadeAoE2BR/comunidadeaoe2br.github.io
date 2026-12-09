@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "Alev Okçusu, Age of Empires II: Definitive Edition - The Three Kingdoms'taki Wu'nun ilk özel birimidir. Kale Çağı'na ulaşıldığında Kale'de eğitilebilen, bina karşıtı ve gemi karşıtı bir piyade okçu birimidir. Gemilere ve binalara saldırırken çok uzun menzile sahiptir. Birimlere karşı menzili daha kısadır, ancak birden fazla ok atar ve bu oklar Alan Etkili hasar da verir, ancak dost ateşi vermez.",
+  "Alev Okçuları, İmparatorluk Çağı'nda Elit Alev Okçusu'na yükseltilebilir.",
+  "Alev Okçuları, yükseltilmiş Kale'leri ve kuleleri bile menzilde geride bırakabilen tek Kale Çağı birimidir. Binalara karşı saldırı bonusları ve özel teknolojileri Kızıl Kayalar Taktikleri ile birleştiğinde, bu durum Wu'ya Kale Çağı'nda surları görece güvenle kuşatma imkânı sunar. İmparatorluk Çağı'nda da bunu yapabilmeye devam ederler, ancak Katapult ve benzerlerinin varlığı nedeniyle bu genellikle daha az etkilidir.",
+  "Bunu dengelemek için normal çatışmada verimlilikleri düşüktür ve çoğu çatışmada eşit sayıda Kundaklı Yaycı veya Arbaletçi'den belirgin biçimde daha kötü performans gösterirler."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "(Elit) Alev Okçularının delici saldırısı 4 (5)'tir.",
+    "Balıkçı Gemilerine karşı +3 (+4) hasar verirler."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle:",
+    "(Elit) Alev Okçularının delici saldırısı 5 (6)'dır.",
+    "Balıkçı Gemilerine karşı saldırı bonusunu kaybeder."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bina karşıtı saldırısını tüm hayvanlara karşı kullanır.",
+  "Hem Alev Okçuları hem Lou Chuanlar birden fazla saldırı türüne sahip olsa da, Alev Okçuları gemilere karşı bina karşıtı saldırısını, tüm kuşatma birimlerine karşı birim karşıtı saldırısını kullanır; Lou Chuanlar ise gemilere karşı birim karşıtı saldırısını, mekanik kuşatma silahlarına karşı bina karşıtı saldırısını kullanır."
+ ]
+}

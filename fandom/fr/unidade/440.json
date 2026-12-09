@@ -1,0 +1,84 @@
+{
+ "tipo": "unidade",
+ "titulo": "Petard (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Petard_(Age_of_Empires_II)",
+ "visao": [
+  "Le Bombardier est une unité de siège d'Age of Empires II: The Conquerors qui peut être entraînée au Château et au Krepost. Les Bombardiers sont plus rapides que la plupart des unités de siège et explosent à l'impact avec leur cible, capables d'infliger une quantité dévastatrice de dégâts aux murs, aux structures et aux armes de siège.",
+  "Les Bombardiers sont plus efficaces pour abattre rapidement des bâtiments, et parfois des machines de siège ennemies. Bien que les Bombardiers infligent des dégâts de zone, comme le suggère leur principal mode d'attaque (c'est-à-dire qu'ils explosent), ils le font dans une très petite zone, la même que celle d'un Cataphractaire avec Logistique ou d'un Éléphant de guerre. Les unités à distance sont un danger pour eux, car elles peuvent facilement tuer des Bombardiers sans subir de dégâts.",
+  "Une bonne utilisation des Bombardiers consiste à neutraliser des bâtiments ennemis clés ou des unités de siège près des Châteaux du joueur à l'Âge des châteaux. Ils sont aussi un excellent choix pour percer rapidement des murs : il n'en faut que deux pour détruire une section de Mur de pierre. Ils ne sont toutefois pas rentables contre les bâtiments, surtout comparés aux autres unités de siège. On les emploie parfois dans le mode de jeu Mort subite pour éliminer rapidement le Forum de départ, ou en Régicide pour détruire le lieu de garnison du roi afin de l'exposer aux unités capables de le tuer.",
+  "Lorsqu'on les utilise (surtout contre des Châteaux), il est important de les aligner en formation décalée. Ainsi, ils subissent moins de dégâts des volées de flèches, puisque chaque volée n'endommage qu'un seul Bombardier."
+ ],
+ "historia": [
+  "L'usage principal de la poudre à canon au Moyen Âge était de servir de propulseur dans les armes à feu et les canons, mais elle finit par servir aussi d'explosif. Des charges explosives, appelées pétards, pouvaient servir à endommager ou à faire sauter les portes de château et d'autres obstacles. Le mot « petard » vient d'un mot français qui désigne le fait de lâcher un vent. Dans les situations très dangereuses, un homme en armure portait le pétard jusqu'au point d'attaque et allumait la mèche. Si la mèche fonctionnait mal ou si la charge explosait prématurément pour une raison quelconque, le bombardier était « hissé par son propre pétard », ce qui explique une expression encore employée aujourd'hui quand un plan ou une opération se retourne contre son auteur."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Bombardiers coûtent 80 de nourriture et 20 d'or.",
+    "Aztèques : les Bombardiers sont créés 18 % plus vite."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Bombardiers coûtent 65 de nourriture et 20 d'or."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Portugais : les Bombardiers coûtent 15 % d'or en moins."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Aztèques : avec la mise à jour 37650, les Bombardiers sont créés 11 % plus vite.",
+    "Portugais : avec la mise à jour 39284, les Bombardiers coûtent 20 % d'or en moins. Avec la mise à jour 42848, les technologies qui profitent aux Bombardiers sont recherchées 30 % plus vite."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Siciliens : Première croisade est introduite. Avec la mise à jour 47820, Première croisade rend les Bombardiers plus résistants à la conversion."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Portugais : avec la mise à jour 73855, les technologies qui profitent aux Bombardiers sont recherchées 25 % plus vite en tant que bonus d'équipe.",
+    "Incas : avec la mise à jour 81058, les Bombardiers coûtent 25 %/30 % de nourriture en moins à l'Âge des châteaux/Âge impérial."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 99311, Experts de siège augmente les dégâts bonus des Bombardiers contre les classes d'armure des Châteaux et des Murs et Portes.",
+    "Incas : avec la mise à jour 99311, les Bombardiers coûtent 20 %/25 % de nourriture en moins à l'Âge des châteaux/Âge impérial."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Aztèques : avec la mise à jour 125283, les Bombardiers sont créés 15 % plus vite."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Bulgares : avec la mise à jour 162286, les Bombardiers peuvent aussi être entraînés au Krepost."
+   ]
+  }
+ ],
+ "trivia": [
+  "Les Bombardiers et les Saboteurs n'utilisent pas de répliques vocales d'attaque.",
+  "Le modèle du Bombardier existait avant sa sortie sous la forme du modèle du Saboteur.",
+  "Le Bombardier est la seule unité militaire sans aucune classe d'armure. Il ne subit donc pas de dégâts bonus.",
+  "Lorsqu'un Bombardier est utilisé pour faire exploser une structure ou une unité, il n'est pas compté comme une unité perdue dans les statistiques du joueur.",
+  "Le Bombardier est l'unité entraînable qui inflige le plus de dégâts bonus.",
+  "Le Bombardier est généralement anachronique : même si les attaques suicides ne sont pas totalement inconnues dans l'histoire médiévale, l'usage de la poudre à canon dans des attaques suicides est postérieur à la majeure partie de la période couverte par le jeu.",
+  "L'anachronisme est encore plus flagrant dans les scénarios situés avant l'avènement de la poudre à canon, où les Bombardiers restent couramment disponibles. Une autre unité à poudre souvent présente dans ces scénarios est le Galion à canon, car c'était le seul navire de siège à longue portée avant Return of Rome. Dans la Definitive Edition, cette unité a depuis été souvent remplacée par le Dromon ou le Galion à catapulte lorsque c'est approprié.",
+  "La plupart des religions (surtout le christianisme, et surtout au Moyen Âge) interdisent strictement le suicide et refusent l'entrée au paradis à ceux qui le commettent, et à l'époque, cela était pris au sérieux de façon universelle. L'Église aurait peut-être pu faire des exceptions pour des actes de sacrifice de soi en temps de guerre, mais le recours aux « kamikazes » dans les pays européens aurait été rare. Un tel pas était toutefois possible pour des pécheurs qui, n'ayant de toute façon aucune perspective de paradis, rêvaient d'obtenir une repentance terrestre par le sacrifice."
+ ]
+}

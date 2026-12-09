@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Genoese Crossbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Genoese_Crossbowman_(Age_of_Empires_II)",
+ "visao": [
+  "El Genovés ballestero es la primera unidad única de los Italianos en Age of Empires II HD: The Forgotten. Es una unidad de arquero a pie con un bonus de ataque contra Caballería.",
+  "Los Genoveses ballesteros se pueden mejorar a Genoveses ballesteros de élite en la Edad Imperial.",
+  "El Genovés ballestero es una unidad armada con ballesta que tiene un bonus de ataque contra Caballería y, por tanto, puede ser una gran defensa contra los Caballeros enemigos, incluidos los resistentes Caballeros sicilianos. Incluso las poderosas unidades de elefantes (como los Elefantes de guerra y los Elefantes de combate) pueden ser masacradas con mucha facilidad frente a grandes grupos de Genoveses ballesteros. Incluso los resistentes Arqueros en elefante bengalíes pueden ser derrotados de forma rentable por Genoveses ballesteros.",
+  "El Genovés ballestero es una unidad polivalente, ya que contrarresta a la caballería. Aunque la mayoría de las unidades de arqueros pueden defenderse contra la caballería, el Genovés ballestero es un verdadero contraataque. En masa, son buenos tanto contra caballería como contra infantería. A pesar de su bonus de ataque anticaballería, las unidades de caballería aún pueden derrotarlos en combate uno contra uno si logran llegar al cuerpo a cuerpo. Esto es especialmente cierto con el Jinete shrivamsha, que puede esquivar directamente los disparos de un Genovés ballestero y es muy rápido, así como con el Savar, que, aunque es menos resistente al daño adicional por sus menores puntos de vida, tiene ataque extra contra arqueros, lo que lo hace más eficaz que otras caballerías frente a Genoveses ballesteros. Esto se aplica sobre todo a la Caballería tigresa, gracias a su alto ataque contra arqueros y a la resistencia y el ataque extra que gana con cada unidad militar eliminada, lo que la convierte en una amenaza seria si los Genoveses ballesteros no se producen en gran número. Con toda su fuerza, la unidad se puede considerar un Arbalestero con -1 de alcance contra unidades no montadas, aunque no son tan eficaces contra la línea del Lancero como la línea normal del Arquero por falta de daño adicional. Siguen siendo vulnerables a las Manganas, aunque en menor medida que otros arqueros porque tienen puntos de vida suficientes para sobrevivir a un solo disparo de Mangana, y a los Escorpiones. Otras unidades antiarqueros, como los Hostigadores de élite y los Huscarles, que tienen buena armadura perforante y un bonus de ataque contra ellos, son especialmente eficaces; los Escaramuzadores zenete podrían perder contra ellos en igualdad numérica, pero siguen siendo una respuesta muy rentable, ya que no cuestan oro. La velocidad y la armadura de infantería más rápida, como los Guerreros águila y los Ghulam, también pueden suponer un problema. Se pueden combinar con los baratos Artilleros manuales italianos, cuyo bonus de ataque contra infantería puede resultar muy útil contra civilizaciones con infantería que amenaza a los arqueros. Los Húsares y los Cañones de asedio también combinan bien para enfrentarse al asedio: los primeros tienen un coste bajo y una velocidad alta, y los segundos ayudan contra edificios.",
+  "El Genovés ballestero también tiene un bonus de ataque contra todo tipo de barcos. De hecho, bastan dos Genoveses ballesteros de élite para destruir un Galeón completamente mejorado, mientras que se necesitan unos diez Arbalesteros para lo mismo.",
+  "A pesar de que la descripción oficial dice que la unidad es débil contra arqueros, la única desventaja que tiene frente a los arqueros a pie es 1 punto menos de alcance. Para compensarlo, tiene +1 de ataque en la Edad de los Castillos y +10 puntos de vida. La descripción también es errónea teniendo en cuenta que los arqueros incluyen a los arqueros montados, contra los que la unidad tiene un enorme bonus de ataque y ninguna desventaja de alcance. Sin embargo, seguirán estando en gran desventaja frente a varias otras unidades únicas de arqueros, sobre todo contra los Arqueros con arco largo (a los que superan ampliamente en alcance), los Arqueros de ratán (que reciben solo 1 de daño por su alta armadura perforante) e incluso los Arqueros arco compuesto (sus ataques ignoran su armadura perforante moderada, además de ser más baratos y rápidos de producir en masa)."
+ ],
+ "historia": [
+  "Los ballesteros genoveses eran mercenarios de Génova que ayudaban a defenderla, así como a otras ciudades italianas y europeas. Llevaban dagas, ballestas, una camisa de cota de malla y grandes escudos llamados paveses. Tras disparar, los ballesteros se ocultaban tras sus paveses mientras recargaban. Esto los protegía de otros ataques a distancia. Lo que hace tan especiales a los ballesteros genoveses es que operaban en equipos de tres. Uno colocaba y mantenía el pavés, mientras otro disparaba y un tercero recargaba una segunda ballesta y se la entregaba al tirador cuando estaba lista. Esto duplicaba de hecho la cadencia de disparo de los hábiles ballesteros. Los ballesteros genoveses participaron en las Cruzadas."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Genoveses ballesteros cuestan 50 de madera y 50 de oro.",
+    "Los Genoveses ballesteros estándar tienen un tiempo de recarga de 3.",
+    "Los Genoveses ballesteros (de élite) tienen un tiempo de entrenamiento de 22 (19) segundos.",
+    "Los Genoveses ballesteros (de élite) tienen +4 (+5) de ataque contra barcos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Los Genoveses ballesteros de élite tienen +5 de ataque contra unidades de camello."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Los Genoveses ballesteros cuestan 45 de madera y 45 de oro.",
+    "Con el parche 5.7, los Genoveses ballesteros de élite tienen +6 de ataque contra unidades de camello.",
+    "Con el parche 5.8, la clase de armadura Pesquero se separa de la clase de armadura de barcos. Los Genoveses ballesteros tienen los mismos bonus contra la nueva clase de armadura que contra la clase de armadura de barcos."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Los Genoveses ballesteros tienen un tiempo de recarga de 2.",
+    "Con la actualización 42848, los Genoveses ballesteros (de élite) tienen un tiempo de entrenamiento de 18 (14) segundos."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Con la actualización 44725, los Genoveses ballesteros cuestan 45 de madera y 40 de oro."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 107882, el tiempo de entrenamiento de los Genoveses ballesteros se reduce a 14 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, la clase de armadura Pesquero se vuelve redundante y los Genoveses ballesteros ya no tienen ningún bonus contra ella."
+   ]
+  }
+ ],
+ "trivia": [
+  "En la versión mod de Forgotten Empires, los Genoveses ballesteros usan un modelo y una textura modificados de la unidad Artillero manual. En la versión comercial, en cambio, reciben un modelo nuevo de ballestero con escudo.",
+  "Los Genoveses ballesteros aparecieron por primera vez en la serie a través del spin-off para Nintendo DS Age of Empires: The Age of Kings, lanzado en 2006.",
+  "Los Genoveses ballesteros llevan un escudo cuyo aspecto se parece mucho al Escudo pavés, un tipo de escudo alto y convexo que usaban los arqueros de la Europa medieval como una especie de cobertura móvil tras la que agacharse mientras no disparaban, aunque la unidad nunca parece agacharse tras él al combatir con un enemigo, lo que en cierto modo anula el propósito del escudo frente a adversarios a distancia. Además, en la realidad el pavés es mucho más alto que los arqueros, mientras que en el juego es mucho más bajo. Sin embargo, llevan el pavés a la espalda cuando se mueven, lo cual es históricamente fiel.",
+  "El daño adicional del Genovés ballestero contra caballería probablemente hace referencia a la prohibición del arma por el Papa en 1096. La prohibición se aplicó porque un caballero montado que había pasado años en entrenamiento militar podía ser abatido con facilidad por un campesino con poco o ningún entrenamiento que usara una ballesta. Como resultado, la ballesta se consideró una amenaza para las élites gobernantes, que presionaron a la Iglesia católica romana para que prohibiera el arma.",
+  "Históricamente, todos los arqueros y ballesteros contrarrestaban eficazmente a la caballería porque los caballos eran más fáciles de acertar con flechas por su gran tamaño; por ejemplo, los arqueros con arco largo ingleses mataron e hirieron a muchísimos caballos sin armadura de sus enemigos franceses en Crécy.",
+  "El Genovés ballestero es la única unidad de arquero a pie del juego que no tiene ningún daño adicional contra la clase de armadura Lanceros.",
+  "El Genovés ballestero de élite de la versión más reciente se parece a un Arbalestero."
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Warrior (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Warrior_(Age_of_Empires_II)",
+ "visao": [
+  "Le Guerrier aigle est une unité d'infanterie d'éclaireur d'Age of Empires II: The Conquerors, qui peut être améliorée à partir de l'Éclaireur aigle aux Casernes une fois l'Âge des châteaux atteint. C'est une unité régionale, réservée aux Aztèques et aux Mayas.",
+  "Les Guerriers aigle remplacent la cavalerie pour les civilisations amérindiennes. Par conséquent, dans The Conquerors, les Aztèques et les Mayas commencent la partie avec un Guerrier aigle comme éclaireur. Depuis The Forgotten, il faut l'améliorer à partir de son nouveau prédécesseur, l'Éclaireur aigle. Du coup, l'Éclaireur aigle remplace le Guerrier aigle comme unité d'exploration de départ des Amérindiens. Tous les Guerriers aigle disposent d'une capacité d'exploration automatique que l'on peut activer ou désactiver. Les Guerriers aigle ne peuvent pas non plus attaquer les animaux craintifs comme les cerfs, une restriction qui, avant une mise à jour[Quand ?], ne concernait que l'Éclaireur aigle de départ.",
+  "Les Guerriers aigle sont rapides et ont un long champ de vision, une résistance accrue à la conversion et un bonus d'attaque contre les Moines. Ils ont aussi un bonus d'attaque contre les armes de siège et un petit bonus contre la cavalerie. En revanche, presque toutes les autres unités d'infanterie infligent des dégâts bonus aux Guerriers aigle. En somme, ils compensent le manque de cavalerie des Aztèques et des Mayas.",
+  "Par rapport à l'Éclaireur aigle, le Guerrier aigle a +1 armure perforante et un peu plus de points de vie, pour un prix raisonnable : c'est une amélioration utile mais pas indispensable.",
+  "À l'Âge des châteaux, parmi les deux civilisations qui y ont accès, les Aztèques bénéficient d'une création 15 % plus rapide, tandis que le Guerrier aigle maya est standard. Les deux civilisations les utilisent toutefois de façon correcte, même si les Archers à plumes mayas leur font concurrence comme unité de raid."
+ ],
+ "historia": [
+  "Les Aztèques valorisaient les talents de combattant, et les soldats gagnaient en statut dans la société grâce à leurs exploits au combat et à leur avancement de grade. L'un des grades les plus élevés était celui de Guerrier aigle. Ces combattants portaient de grandes coiffes colorées en plumes d'aigle et des costumes qui rehaussaient leur allure militaire. Légèrement armurés et peu encombrés, ils se déplaçaient rapidement. Ils formaient les troupes légères et rapides des armées aztèques, fondant promptement sur l'ennemi. Ils se sont cependant retrouvés en grande infériorité face aux Européens équipés d'armures et d'armes en acier. Les meilleurs Guerriers aigle étaient promus au rang d'élite. C'étaient les champions des formations de Guerriers aigle, et ils menaient les tentatives pour mettre l'ennemi hors de combat et le capturer."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Le Guerrier aigle est l'unité d'exploration de départ des civilisations amérindiennes et coûte 20 nourriture, 50 or.",
+    "Les Guerriers aigle ont 4 d'attaque de mêlée avant l'Âge des châteaux et 7 d'attaque de mêlée à partir de l'Âge des châteaux, 50 points de vie, 2 d'armure perforante, mettent 35 secondes à être formés, se déplacent à une vitesse de 1,1 et ont un bonus d'attaque de +2 contre la cavalerie à partir de l'Âge des châteaux.",
+    "Les Guerriers aigle ont un niveau de résistance à la conversion de 8 (ce qui fait passer les chances de conversion de 25 % en standard à 3 %)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Le Guerrier aigle reçoit un prédécesseur, l'Éclaireur aigle, et perd donc son statut d'unité d'exploration de départ.",
+    "Comme les Guerriers aigle sont disponibles à l'Âge des châteaux, ils ont toujours 7 d'attaque de mêlée.",
+    "Les Guerriers aigle ont 55 points de vie, 3 d'armure perforante, sont formés en 32 secondes et ont un bonus d'attaque de +3 contre la cavalerie en permanence, ainsi que +1 contre les unités de chameliers et les navires.",
+    "L'amélioration vers le Guerrier aigle coûte 300 nourriture, 200 or.",
+    "Nouvelle apparence des Guerriers aigle.",
+    "Incas :",
+    "Le Guerrier aigle est disponible.",
+    "Les Messagers donnent aux Guerriers aigle +10 % de vitesse de déplacement."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "L'amélioration vers le Guerrier aigle coûte 200 nourriture, 200 or.",
+    "La vitesse du Guerrier aigle passe de 1,1 à 1,2.",
+    "Incas : les Messagers donnent +1 armure de mêlée / +2 armure perforante au lieu de +10 % de vitesse de déplacement."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le patch 5.7 :",
+    "Les Guerriers aigle se déplacent à une vitesse de 1,15.",
+    "Le temps de formation des Guerriers aigle revient à 35 secondes.",
+    "Les Guerriers aigle ont +2 d'attaque contre les unités de chameliers.",
+    "Avec le patch 5.8, la classe d'armure du Navire de pêche est séparée de la classe d'armure des navires. Les Guerriers aigle ont le même bonus contre la nouvelle classe d'armure que pour la classe d'armure des navires."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Incas : les Messagers sont renommés Boucliers en tissu."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005, les Guerriers aigle ont la résistance à la conversion standard (niveau 0), mais il faut +4 secondes minimum pour les convertir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, les Guerriers aigle coûtent 25 nourriture, 50 or."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 99311 :",
+    "Le modificateur du temps de conversion du Guerrier aigle passe à +3 min / +1 max, en cohérence avec les autres changements liés au temps de conversion, afin qu'ils conservent une plage de temps de conversion de 8 à 10 secondes.",
+    "Les Guerriers aigle gagnent un niveau de résistance à la conversion de 2 (ce qui fait passer les chances de conversion de 38 % en standard à 19 %)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286, le Guerrier aigle coûte 20 nourriture, 50 or."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123 :",
+    "Incas : ils perdent l'accès au Guerrier aigle.",
+    "La classe d'armure du Navire de pêche devient redondante et les Guerriers aigle n'ont plus aucun bonus contre elle."
+   ]
+  }
+ ],
+ "trivia": [
+  "À cause d'un bug actuel, le Guerrier aigle n'est pas disponible dans le jeu de données d'origine d'Age of Empires II: HD Edition. Il est remplacé par l'Éclaireur aigle des extensions, alors que cette unité n'existe pas dans le jeu d'origine. On peut l'améliorer directement en Guerrier aigle d'élite à l'Âge impérial.",
+  "Cela s'explique par le fait que, pendant le développement d'Age of Empires II: Forgotten Empires, la lignée des aigles était Guerrier aigle → Guerrier aigle lourd (nouveau) → Guerrier aigle d'élite. La nomenclature a été changée en Éclaireur aigle → Guerrier aigle → Guerrier aigle d'élite, ce qui a semé la confusion autour du nom Guerrier aigle, jusque dans le jeu de données d'origine de la HD Edition.",
+  "Le bouclier de l'unité, ainsi que celui de son amélioration d'élite, est modelé sur un motif de bouclier aztèque représenté à plusieurs reprises dans le Codex Mendoza (1541).",
+  "Les Guerriers aigle historiques étaient propres à la civilisation aztèque et avaient un rang égal à celui des Guerriers jaguar ; tous deux sont connus collectivement sous le nom de cuāuhocēlōtl, de cuāuh- « aigle » et ocēlō- « jaguar ». Les Guerriers aigle et les Guerriers jaguar ne différaient que par leur tenue et leurs fonctions religieuses ; leurs fonctions militaires étaient exactement les mêmes. Leurs équivalents dans le jeu ont été « rétrogradés » au rang d'éclaireurs et de fantassins de base que l'on peut former dans toutes les Casernes amérindiennes (Casernes mésoaméricaines depuis The Last Chieftains), probablement pour donner à ces civilisations des substituts génériques à la cavalerie.",
+  "Cependant, sur la Porte du Soleil de la civilisation de Tiwanaku (dont les Incas sont les héritiers), le dieu Wiracocha est représenté avec deux « hommes-oiseaux » : l'un est le Chasqui, les « messagers », tandis que l'autre représentait le « Guerrier condor » conquérant. Depuis The Last Chieftains, les Incas n'ont plus accès au Guerrier aigle."
+ ]
+}

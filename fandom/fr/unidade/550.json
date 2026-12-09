@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Onager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Onager_(Age_of_Empires_II)",
+ "visao": [
+  "L'Onagre est une unité de siège à distance d'Age of Empires II, qui s'obtient en améliorant le Mangonneau à l'Atelier de siège dès l'Âge impérial. Il sert principalement contre de grands groupes d'ennemis. Sa forte attaque et ses dégâts de zone en font une unité puissante, surtout contre les archers et les unités lentes. Étant une unité à distance avec attaque de zone, il cause aussi des tirs alliés. Ses principaux défauts sont la vitesse de ses projectiles, sa portée minimale et sa tendance à blesser les unités alliées prises dans l'explosion.",
+  "Les Onagres sont dévastateurs contre les archers et les unités lentes, mais ne peuvent pas se défendre contre la plupart des unités de mêlée. Il faut donc les protéger dans la plupart des situations. On utilise souvent des archers, car les unités de mêlée du joueur peuvent être blessées par ses propres Onagres si l'on n'y prend pas garde. Mais les archers ne couvrent pas correctement la principale faiblesse de l'Onagre, qui est la cavalerie. C'est pourquoi les Onagres sont aussi souvent associés à des Hallebardiers ou à des Moines.",
+  "Bien que l'amélioration Onagre soit assez chère, à 800 de nourriture et 500 d'or, elle apporte +15 d'attaque, +10 d'attaque contre les bâtiments, +1 de portée, +2 d'armure perforante, +0,25 de rayon d'explosion et +10 points de vie. Depuis The Forgotten, les Onagres peuvent abattre des arbres, ce qui les rend précieux sur les cartes avec de vastes zones de forêt comme Black Forest, en permettant au joueur d'attaquer depuis l'arrière d'une forêt. On le reconnaît visuellement à son aspect plus épais et plus renforcé. Dans l'ensemble, c'est une amélioration rentable lorsque plusieurs Mangonneaux sont déployés."
+ ],
+ "historia": [
+  "L'onagre était une amélioration du mangonneau : plus grand, plus puissant, il lançait une charge plus lourde sur une plus grande distance.",
+  "En réalité, l'onagre fut inventé bien avant le mangonneau, par les Romains de l'Antiquité. On lui attribue d'être la première catapulte à ressort de torsion, ou de type Petraria Arcatinus, car toutes les catapultes antérieures s'appellent ballistes et/ou scorpions.",
+  "Le mot onagre vient du grec onagros, qui signifie « âne sauvage ». Il fut nommé d'après l'onagre ou âne sauvage d'Asie (Equus hemionus), réputé indomptable, car on disait que l'engin lançait les pierres aussi fort que l'animal donne des ruades."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Onagres ont 50 d'attaque de mêlée, 7 d'armure perforante et se déplacent à une vitesse de 0,5.",
+    "Les projectiles se déplacent à 2,9 cases/s. Les projectiles secondaires sans Chimie se déplacent à 3,0.",
+    "Les projectiles primaires et secondaires ont respectivement un arc de 0,6 et 0,4.",
+    "Les Onagres n'infligent pas de bonus d'attaque contre les armes de siège.",
+    "Les Onagres ne peuvent pas abattre d'arbres.",
+    "Les projectiles secondaires infligent les dégâts minimum lors d'une attaque directe, si bien qu'ils n'infligent aucun dégât avec une attaque au sol."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Onagres se déplacent à une vitesse de 0,6.",
+    "Les Onagres infligent +12 de dégâts bonus contre les armes de siège.",
+    "Les projectiles sans et avec Chimie se déplacent respectivement à 3,5 et 2,9 cases/s.",
+    "Tous les projectiles ont un arc de 0,4.",
+    "Les Onagres n'attaquent pas automatiquement si cela risque de blesser des unités alliées.",
+    "Coréens : Shinkichon donne d'abord +2 de portée aux Onagres. Avec le patch 1.0b, l'effet a été réduit à +1.",
+    "Coréens (bonus d'équipe) : les Onagres ont +1 de portée."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Onagres peuvent abattre des arbres.",
+    "Tous les projectiles se déplacent à 3,5 cases/s.",
+    "Coréens (bonus d'équipe) : la portée minimale des Onagres est réduite de 1 (ramenée à 2)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Coréens (bonus d'équipe) : la portée minimale des Onagres est réduite de 2 (ramenée à 1)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sarrasins : introduction des Contrepoids."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chinois et Coréens : avec la mise à jour 141935, ils perdent l'accès à la lignée du Mangonneau."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, les projectiles secondaires infligent chacun les dégâts minimum même avec une attaque au sol, comme dans le mode d'attaque normal."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, les Onagres ont 55 d'attaque de mêlée et 8 d'armure perforante."
+   ]
+  }
+ ],
+ "trivia": []
+}

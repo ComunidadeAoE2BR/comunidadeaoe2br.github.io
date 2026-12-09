@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "War Chariot (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/War_Chariot_(Age_of_Empires_II)",
+ "visao": [
+  "Savaş Arabası, Age of Empires II: Definitive Edition - The Three Kingdoms'taki Shu'nun ikinci özel birimidir. Akrep hattının yerini alan bir süvari kuşatma birimidir ve Kale Çağı'na ulaşıldığında Kuşatma Atölyesi'nde eğitilebilir. Elit yükseltmesi yoktur.",
+  "Savaş Arabası işlev olarak atlı bir Organ Gun-Akrep melezidir; bir seferde bir birim gibi veya diğeri gibi çalışacak şekilde geçiş yapabilir.",
+  "Piyadelerin çoğu, hızları sayesinde yakın mesafe çatışmalarından kaçınabildikleri için Savaş Arabalarına karşı etkisiz olacaktır. Ancak Kartal Savaşçılar yüksek delici zırhları ve hızları ile hem süvarilere hem kuşatmaya bonus hasar vermeleri nedeniyle büyük bir tehdittir. Champi Savaşçısı da aynı nedenlerle güçlü bir karşıttır; yalnızca süvarilere karşı bonus hasarı yoktur. Huskarl ve Ghulam, Savaş Arabalarından az hasar alır ancak onlara bonus hasar da vermez.",
+  "Süvari zırhı teknolojilerinden yararlandıkları için Savaş Arabaları okçulara karşı çok dayanıklıdır ve onlarla oldukça kolay başa çıkar. Odaklı ateş modu, içinden geçen hasar ve okçuların kümelenme eğilimi nedeniyle okçulara karşı yağmur ateşi modundan daha iyidir. Kuşatma birimi olarak sınıflandırıldıkları için Karma Okçu ve Leitis saldırıları zırhlarını görmezden gelmez. Rattan Okçulara karşı, ilgili delici zırhları nedeniyle ikisi de birbirine karşı eşit derecede etkisizdir, ancak içinden geçen hasar nedeniyle Savaş Arabalarının hafif bir avantajı vardır. Cenevizli Kundaklı Yaycı ise yüksek bonus hasarı ve daha ucuz maliyeti nedeniyle son derece ölümcüldür. Savaş Arabalarında okçu süvari zırhı olmadığından Develi Okçu pek etkili değildir.",
+  "Süvarilere karşı Savaş Arabaları, asgari menzilleri, temel yakın dövüş zırhı eksikliği ve süvarilerin yüksek delici zırhı olduğunda yetersiz hasar çıktısı nedeniyle kötü bir seçimdir. Deve Binicisi, delici zırhı olmamasına rağmen bonus hasarı ve yüksek hızı nedeniyle özellikle tehlikelidir. Macar Huszar ve Shrivamsha Atlısı da Savaş Arabalarına karşı mükemmel karşıtlardır: birincisinin kuşatma silahı karşıtı bonus hasarı ve ucuz maliyeti vardır, ikincisinin kaçınma mekaniği ise çok sayıda Savaş Arabası mermisini engelleyebilir. Bunlar mevcut değilse, çok sayıda Hafif Süvari işi görebilir; çünkü Savaş Arabalarının asgari menzilini kolayca istismar edebilirler.",
+  "Düşman kuşatma silahları, özellikle Mancınık ve Bombardıman Topu, Savaş Arabaları için en büyük tehdittir; çünkü onları menzilde geride bırakırlar ve Savaş Arabaları ağır kuşatma olarak sınıflandırılır.",
+  "Keşişler korunduklarında ölümcül bir karşıt olsa da, Savaş Arabaları yakın dövüş birimleri tarafından düzgün savunulmayan küçük bir Keşiş grubunu çabucak alt edebilir. Bu nedenle oyuncular, ister önlerine yakın dövüş birimleri koyarak ister surların arkasında tutarak, Keşişleri saldırıdan korumalıdır.",
+  "Savaş Arabaları, kolay üretimleri (fazla yiyecek gerektirmez), Kuşatma Atölyesi'nde eğitilmeleri ve genellikle Feodal Çağ birimlerine karşı iyi takas yapmaları nedeniyle sıklıkla erken Kale Çağı'nda kullanılır. Birkaç Savaş Arabası, şüphelenmeyen bir oyuncuyu kolayca hazırlıksız yakalayabilir; bu da düşmanın ekonomisi için ölümcül olabilir."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Başlangıçta Savaş Arabasının hareket hızı 0,8 kare/sn ve yeniden doldurma süresi 8 saniyeydi. 147949 güncellemesiyle hareket hızı 0,9 kare/sn ve yeniden doldurma süresi 6,5 saniyedir.",
+    "Başlangıçta Savaş Arabaları 50 yiyecek, 90 altına mal oluyor ve 28 saniyede eğitiliyordu. 153015 güncellemesiyle 65 yiyecek, 90 altına mal olurlar."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Savaş Arabasının maliyeti 75 yiyecek, 90 altına, eğitim süresi 32 saniyeye çıkarıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Savaş arabasının varlığı anakronik olarak görülür. Üç Krallık döneminde arabalar kullanılsa da kullanımları esas olarak ulaşım ve komuta noktalarıyla sınırlıydı; çünkü araba savaşı Savaşan Devletler döneminden beri şok ve menzilli süvarilerin lehine terk edilmişti. Ayrıca araba savaşı, Shu Han krallığının bulunduğu Yunnan ve Sichuan'daki, nehir vadileriyle daha sık ve dağlık coğrafyaya uygun olmazdı.",
+  "Birimin olası bir kökeni, Zhuge Liang'ın icat ettiği ve Otomatik Tatar Yayı ile donatılmış sözde hareketli bir savaş makinesi olan Wuhou Arabası'dır.",
+  "Savaş Arabası, Ratha veya Jian Kılıç Ustası'nın aksine iki modda da aynı görünür.",
+  "Savaş Arabaları (tıpkı dönüştürülmüş bir Köylü'nün görev değiştirmesi gibi) mod değiştirebildiği için, bu onları sahibi olan oyuncuya sıfırlar. Dolayısıyla dönüştürüldüklerinde başka bir medeniyetin teknoloji ağacından yararlanmaları sağlanabilir. Ancak bunu yaparken Shu birimi olarak sahip oldukları avantajları, yani daha hızlı hareket hızını ve Ok Haznesi'ni kaybederler. Mekanik olmayan bir birim olarak Savaş Arabası, düşman Keşişlerin Kurtarılma'yı araştırmasını gerektirmez; yani her medeniyet onu dönüştürebilir. Birçok medeniyet ayrıca Shu'da bulunmayan Nesil'e sahiptir. Medeniyetin atlı birimlerine veya kuşatma birimlerine bonusları varsa bu avantajlı bir strateji olabilir.",
+  "Gürcü Savaş Arabaları, Kale/İmparatorluk Çağı'nda dakikada 8/14 can puanı yeniler, daha yüksek rakımlarda daha az hasar alır (ancak bunun etkinleşmesi için mod değiştirmek gerekmez) ve Aznauri Süvarisi ile daha az nüfus kaplar.",
+  "Wei Savaş Arabaları, Plaka Donatmalı Zırh'ı Ming Guang Zırhı ile değiştirir ve böylece zırhını 0/5'ten (temel) Wei için 6/7'ye (sıradan medeniyetler için 3/9) etkin biçimde yükseltir. Ayrıca birim başına dakikada 1,8 yiyecek üretirler.",
+  "Curçen Savaş Arabaları %25 daha hızlı saldırır.",
+  "Mapuçe Savaş Arabaları, öldürülen her askerî birim için 3 altın üretir.",
+  "Sicilya Savaş Arabaları -%40 bonus hasar alır ve İlk Haçlı Seferi araştırılmışsa dönüştürülmeye de direnir. Savaş Arabaları, özellikle Mancınık hattından birçok türde bonus hasar aldığı için, bunları azaltmak hayatta kalmalarını artırır. İki tarafta da tüm teknolojiler araştırılmışken (Ağır Mancınık yükseltmesi hariç), bir Mancınık 40 + 1 − 3 yakın dövüş + 12 × 0,6 kuşatma karşıtı + 40 × 0,6 ağır kuşatma karşıtı + 5 (ikincil mermilerden) hasar verir; toplam 74,2'dir. Bu nedenle, Savaş Arabaları doğrudan bir Mancınık salvosundan sağ çıkabilen tek medeniyettir ve 10 can puanıyla hayatta kalır (arayüz can puanlarını aşağı yuvarlanmış gösterir).",
+  "Varangyalı Savaş Arabalarının, Nesil'in artırılmış etkisi sayesinde 95 can puanı vardır."
+ ]
+}

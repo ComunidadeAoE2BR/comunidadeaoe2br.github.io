@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Camel Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Camel_Rider",
+ "visao": [
+  "Der Schwere Kamelreiter (vor der Definitive Edition Schweres Kamel genannt) ist eine Kavallerieeinheit in Age of Empires II, die sich im Stall aus dem Kamelreiter verbessern lässt, sobald die Imperialzeit erreicht ist. Er ist hervorragend im Kampf gegen andere Kavallerie, sonst aber eher wirkungslos. Jede Zivilisation mit Zugang zu Kamelreitern außer den Kumanen kann sie zu Schweren Kamelreitern verbessern, die Verbesserung zum Imperialen Kamelreiter ist jedoch einzigartig für die Hindustani.",
+  "Schwere Kamelreiter der Gurjara gelten als Spähereinheiten. Sie haben daher die besondere, ein- und ausschaltbare Fähigkeit Automatisch Spähen und können zudem keine scheuen jagdbaren Tiere wie Hirsche angreifen; vor einem Update war das nur eine Einschränkung des Kamelspähers zu Spielbeginn. Beides gilt nicht für Schwere Kamelreiter anderer Zivilisationen.",
+  "Schwere Kamelreiter sind ein großartiger Konter gegen gegnerische Kavallerie. Im Kampf schneiden sie besser ab als der Hellebardier, da sie ähnlich viel Schaden verursachen, aber viel widerstandsfähiger sind. Außerdem können sie anders als Hellebardiere Gefechte gegen gegnerische Kavallerie erzwingen. Dank ihres Bonusschadens schlagen sie sich auch gut gegen gegnerische berittene Bogenschützen, was die Hellebardier-Linie nicht kann. Kameleinheiten sind der zweitschnellste Landeinheitentyp im Spiel und werden nur von der Leichten Kavallerie übertroffen. Allerdings hat die Speerkämpfer-Linie einen zusätzlichen Angriffsbonus gegen Elefanten (etwa +100 %) und eine geringere Strafe gegen Kamele (-20 % bei der Speerkämpfer-Linie, während die Kamelreiter-Linie -50 % hat). Daher ist die Speerkämpfer-Linie besser gegen Kavallerieeinheiten, die keine Pferde sind. Gegen berittene Bogenschützen ist die Speerkämpfer-Linie anfällig für Hit-and-Run-Taktiken (außer durch Elite-Elefantenbogenschützen), weshalb gegen diese Kamelreiter eingesetzt werden sollten. Meistens wird die Entscheidung, welche Einheit man einsetzt, jedoch durch den Technologiebaum der Zivilisation getroffen, da die meisten Kamelreiter-Zivilisationen entweder keine Hellebardiere haben (die Gurjara und Türken haben nicht einmal den Pikenier) oder ihren Hellebardieren wichtige Technologien fehlen.",
+  "Da sie sehr niedrige Rüstung und einen niedrigen Grundangriff haben, sind sie gegen alles außer berittene Einheiten wirkungslos, daher ist es klug, sie nicht gegen Fußbogenschützen oder Infanterie zu schicken. Kamelreiter sind auch gegen Gebäude wirkungslos und erleiden zusätzlichen Schaden durch Verteidigungsanlagen (besonders vor The African Kingdoms). Außerdem haben sie mit 55 Nahrung und 60 Gold recht hohe Kosten, besonders im Vergleich zum billigen Hellebardier.",
+  "Im Vergleich zu seinem Vorgänger hat der Schwere Kamelreiter +20 Trefferpunkte, +1 Angriff und +9 Anti-Kavallerie-Bonusschaden. Besonders Letzteres macht diese Verbesserung gegen gegnerische Kavallerie unverzichtbar, und die günstigen Kosten lohnen es, sie vor anderen Technologien mitzunehmen.",
+  "Ein direkter Vergleich ist nicht sinnvoll, da die Einheiten zu verschieden sind. Dieser Abschnitt hilft daher dabei, zu entscheiden, welche Einheit gegen die verschiedenen Einheitentypen besser ist."
+ ],
+ "historia": [
+  "Der Schwere Kamelreiter war ein besonders erfahrener Krieger und Kamelreiter, der etwas Rüstung trug. Sie wurden von den Wüstenzivilisationen des Nahen Ostens eingesetzt, die gegen Bogenschützen des Byzantinischen Reiches und gegen berittene Bogenschützen kämpften, die aus den Steppen Asiens zu Überfällen herabstießen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Die Einheit heißt Schweres Kamel.",
+    "Schwere Kamele benötigen 29 Sekunden Ausbildungszeit.",
+    "Schwere Kamele haben eine Bewegungsgeschwindigkeit von 1,4.",
+    "Schwere Kamele gehören zur Rüstungsklasse Kavallerie und erleiden daher Bonusschaden durch Anti-Kavallerie-Angriffe.",
+    "Schwere Kamele haben 4 Sichtweite.",
+    "Die Verbesserung vom Kamel benötigt 125 Sekunden.",
+    "Chinesen: Die Chinesen haben Zugang zur Kamelreiter-Linie."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Schwere Kamele werden in 22 Sekunden ausgebildet.",
+    "Schwere Kamele haben eine Bewegungsgeschwindigkeit von 1,45.",
+    "Schwere Kamele werden aus der Rüstungsklasse Kavallerie entfernt und der Rüstungsklasse Schiffe zugeordnet (fortan Rüstungsklasse Schiffe und Kamele genannt). Dadurch erleiden sie neue Anti-Schiffs-Angriffe (Bonusschaden von Schiffen und Verteidigungsanlagen) und Anti-Kamel-Angriffe, wobei Letztere fast die Hälfte der Anti-Kavallerie-Angriffe betragen. Schwere Kamele erhalten außerdem einen Angriffsbonus von +9 gegen diese Klasse.",
+    "Sarazenen: Zelotentum wird in der Imperialzeit eingeführt. Es gibt Schweren Kamelen +30 Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Die Verbesserung vom Kamel benötigt 105 Sekunden.",
+    "Die Kosten der Verbesserung zum Imperialen Kamel betragen 1.200 Nahrung und 600 Gold."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Die Rüstungsklasse Schiffe wird in die Rüstungsklasse Schiffe und die Rüstungsklasse Kameleinheiten aufgeteilt, damit Schiffe und Verteidigungsanlagen nur noch gegen Schiffe, aber nicht mehr gegen Kamele besonders gut sind. Folglich wurden diese Angriffsboni gegen Kamele auf 0 bzw. +1 gesenkt."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Mit dem Patch 5.8 wird die Rüstungsklasse Fischkutter von der Rüstungsklasse Schiffe getrennt. Schwere Kamele haben gegen die neue Rüstungsklasse denselben Bonus wie gegen die Rüstungsklasse Schiffe."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Die Einheit wird in Schwerer Kamelreiter umbenannt."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit dem Update 61321 wird die Sichtweite auf 5 erhöht.",
+    "Mit dem Update 61321 wurden die Kosten der Erforschung des Imperialen Kamelreiters auf 1.000 Nahrung und 500 Gold gesenkt.",
+    "Gurjara: Nur der aus dem Kamelspäher zu Spielbeginn verbesserte Schwere Kamelreiter hat die Fähigkeit Automatisch Spähen."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjara: Mit dem Update 111772 haben alle Schweren Kamelreiter die Fähigkeit Automatisch Spähen."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chinesen: Mit dem Update 141935 verlieren die Chinesen den Zugang zur Kamelreiter-Linie."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit dem Update 169123 wird die Rüstungsklasse Fischkutter überflüssig, und Schwere Kamelreiter haben keinen Bonus mehr gegen sie."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Kamelreiter ist eine der wenigen Einheiten, deren Verfügbarkeit bei den Zivilisationen sehr gut mit der realen Geschichte übereinstimmt. Kamele wurden von der Antike bis in die Gegenwart von verschiedenen Armeen zwischen dem Mittelmeer und Indien eingesetzt. Ob die Mongolen und Chinesen Kamele im Kampf einsetzten, ist nicht bekannt, sie nutzten Kamele aber sicherlich für den Munitionstransport bzw. als Nahrung. Die Kumanen haben im Spiel keinen Zugang zu Schweren Kamelreitern, möglicherweise aus Balancegründen.",
+  "Bei den fernöstlichen Zivilisationen der Mongolen, Chinesen, Kumanen und Tataren (die beiden Letzteren stammten aus Ostasien) wäre es ebenso wahrscheinlich gewesen, dass sie die weniger bekannte der beiden Kamelarten domestizierten, das zweihöckrige Baktrische Kamel, das in den Steppen Zentralasiens heimisch ist, wie das vertraute arabische einhöckrige Dromedar; beide wurden von Händlern der Seidenstraße eingeführt.",
+  "Während die Chinesen die Kamelreiter-Linie verloren haben, hat eine andere fernöstliche Zivilisation, die Kitan, Zugang zu ihr. Obwohl das Liao-Reich für die Kamelzucht nicht geeignet war, könnten die Kara-Kitai, die nach Zentralasien wanderten, Kamele genutzt haben, wenn auch nicht hauptsächlich militärisch. Die Tanguten (eine weitere Zivilisation des sinisierten Raums, die in die Kitan eingegliedert wurde) setzten Kamele historisch jedoch im Krieg ein, darunter auch Katapulte, die auf Kamelen montiert waren.",
+  "Die Kamelreiter-Linie ist eine von drei militärischen Einheiten, die beim Erzeugen nicht das übliche Militärgeräusch machen; die anderen sind Triboks und Brandkamele.",
+  "Der Schwere Kamelreiter macht dieselben Soundeffekte wie der Kamelreiter aus Age of Empires.",
+  "Obwohl „schwer“ in ihrem Namen steht, haben Schwere Kamelreiter keine Rüstung.",
+  "Das Beta-Modell des Schweren Kamelreiters wurde im Forgotten-Empires-Mod bis zum Patch 3.5 verändert und für den Imperialen Kamelreiter wiederverwendet.",
+  "Bei diesem Beta-Sprite trägt das Kamel eine Schabracke. Obwohl das bei den endgültigen Sprites nicht der Fall ist, zeigt das Symbol der Verbesserung zum Schweren Kamelreiter noch immer ein Kamel mit Schabracke, und das Symbol der Verbesserung zum Imperialen Kamelreiter zeigt das Kamel mit Schabracke und Rüstung.",
+  "Die Einheiten der Kamelreiter-Linie sind die einzigen gewöhnlichen Kavallerieeinheiten ohne Grunddurchschlagsrüstung.",
+  "Trotz fehlenden Schmelzofens sind Schwere Kamelreiter der Gurjara möglicherweise die stärksten Schweren Kamelreiter im Spiel: Sie verursachen 40 % mehr Bonusschaden (was bedeutet, dass sie so gut abschneiden wie Malische Schwere Kamelreiter mit Farimba und Paladine mit 7 Treffern töten), kosten nach der Erforschung der einzigartigen Technologie Kshatriyas der Ritterzeit gleich viel Nahrung wie Byzantinische Schwere Kamelreiter, haben Zugang zu Zuchtauswahl, zusätzliche Nahkampfrüstung durch die einzigartige Technologie Grenzwachen der Imperialzeit und werden dank des Teambonus außerdem 25 % schneller ausgebildet. Man muss allerdings eine große Menge an Ressourcen investieren, um die Kamelreiter zu verbessern.",
+  "Keine der in The Conquerors und The Forgotten (Letztere seit Dynasties of India) eingeführten Zivilisationen hat Zugang zu (Schweren) Kamelreitern. Das Fehlen von Kamelreitern in späteren Erweiterungen ist nicht auffällig, da sie regional bedingt und nicht allgemein sind.",
+  "Alle Zivilisationen mit Zugang zu Schweren Kamelreitern haben auch Zugang zu Pferdehaltung."
+ ]
+}

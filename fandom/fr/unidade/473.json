@@ -1,0 +1,98 @@
+{
+ "tipo": "unidade",
+ "titulo": "Two-Handed Swordsman",
+ "url": "https://ageofempires.fandom.com/wiki/Two-Handed_Swordsman",
+ "visao": [
+  "Le Fant. à épée à deux mains est une unité d'infanterie d'Age of Empires II qui peut être obtenue en améliorant le Fantassin à épée longue aux Casernes une fois l'Âge impérial atteint. C'est la quatrième amélioration de la lignée du Milicien.",
+  "Comme amélioration, le Fant. à épée à deux mains est correct avec +3 d'attaque, surtout compte tenu de son coût. Cependant, on ne voit pas très souvent de Fant. à épée à deux mains, car l'amélioration en Champion devient disponible dès que celle du Fant. à épée à deux mains est recherchée. On le voit toutefois au début de l'Âge impérial pour contrer les poussées de Hallebardiers et de béliers ou les ruées de Guerriers aigle (même si le Cavalier avec Lignes de sang est parfois préféré dans ce dernier cas), quand l'amélioration en Champion est inutile. Les Malais et les Bulgares peuvent l'utiliser en masse.",
+  "Le cas des Malais est particulièrement intéressant, car leur technologie unique de l'Âge impérial, Enrôlement de force, convertit le coût en or de la lignée du Milicien en coût en nourriture, y compris pour le Fant. à épée à deux mains, ce qui fait d'un essaim de ces unités une tactique viable dans les « guerres d'unités bon marché » de fin de partie, où elles battent facilement les autres unités bon marché (Hallebardiers, Hussards et Tirailleurs d'élite). Plus précisément, elle modifie le coût de la lignée du Milicien de +20 de nourriture et -20 d'or.",
+  "Les Bulgares ont eux aussi des Fant. à épée à deux mains assez efficaces, car ils obtiennent gratuitement toutes les améliorations de la lignée du Milicien et reçoivent +5 d'armure de mêlée supplémentaire si Bagains est recherchée, ce qui leur donne un avantage au début comme à la fin de l'Âge impérial."
+ ],
+ "historia": [
+  "À mesure que les armures s'amélioraient, les armes aussi. L'épée à deux mains était une innovation qui permettait de frapper avec la puissance des deux bras, et non d'un seul. C'était une épée longue et lourde, qui exigeait un homme fort et bien entraîné. Le fantassin à épée à deux mains était un adversaire redoutable au corps à corps. Les fantassins à épée à deux mains n'utilisaient pas de bouclier et comptaient sur la puissance de leur attaque pour venir à bout du bouclier et de l'armure de l'adversaire. Même s'il frappait moins souvent, chaque coup pouvait être mortel, quels que soient l'armure et les armes du défenseur."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Fant. à épée à deux mains ont 11 d'attaque, 0/0 d'armure et 0,9 de vitesse, et coûtent 60 de nourriture, 20 d'or.",
+    "Les Fant. à épée à deux mains ont +3 d'attaque contre les bâtiments standard.",
+    "Le temps de recherche de l'amélioration en Fant. à épée à deux mains est de 75 secondes."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Fant. à épée à deux mains ont +6 d'attaque contre l'infanterie de choc.",
+    "Les Fant. à épée à deux mains ont 0/1 d'armure."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Fant. à épée à deux mains ont 12 d'attaque.",
+    "Les Fant. à épée à deux mains ont +4 d'attaque contre les bâtiments standard.",
+    "Les Fant. à épée à deux mains ont +8 d'attaque contre l'infanterie de choc.",
+    "Incas : le Fant. à épée à deux mains est disponible."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Malais : Enrôlement de force supprime le coût en or des Fant. à épée à deux mains."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Ravitaillement est introduite.",
+    "Bulgares : au départ, Bagains donne +3 d'armure aux Fant. à épée à deux mains. Avec la mise à jour 34055, elle donne +5 d'armure.",
+    "Malais : Enrôlement de force convertit le coût en or des Fant. à épée à deux mains en coût supplémentaire en nourriture."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 54480, les Fant. à épée à deux mains ont 1/1 d'armure."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058 :",
+    "Le temps de recherche du Fant. à épée à deux mains est réduit à 60 secondes.",
+    "Jaques est introduite. Elle exige d'abord la recherche de Ravitaillement."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935 :",
+    "Ravitaillement est retirée.",
+    "Jaques n'a plus aucun prérequis.",
+    "Les Fant. à épée à deux mains ont 65 points de vie, 0,96 de vitesse et coûtent 50 de nourriture, 20 d'or.",
+    "L'amélioration en Champion prend 70 secondes et coûte 650 de nourriture, 350 d'or."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Incas : avec la mise à jour 169123, ils perdent l'accès au Fant. à épée à deux mains."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, les Fant. à épée à deux mains ont +9 d'attaque contre l'infanterie de choc."
+   ]
+  }
+ ],
+ "trivia": [
+  "La lignée du Milicien est la seule lignée d'unités du jeu à compter plus de trois niveaux.",
+  "Les Malais sont la seule civilisation dont la lignée du Milicien (hors Champion) compte parmi les unités bon marché une fois Enrôlement de force recherchée.",
+  "Un Fant. à épée à deux mains malais entièrement amélioré avec Enrôlement de force obtient 16 d'attaque, la plus haute de toutes les unités bon marché.",
+  "Toutes les unités de la lignée du Milicien portent des gants de protection, sauf le Fant. à épée à deux mains.",
+  "L'amélioration en Fant. à épée à deux mains est la seule amélioration qui n'améliore pas les statistiques défensives de l'unité. Son seul apport est l'attaque accrue, aussi bien de mêlée de base que des bonus d'attaque.",
+  "Un Fant. à épée à deux mains bulgare entièrement amélioré obtient 9 d'armure de mêlée, ce qui lui donne la deuxième plus haute armure de mêlée de toutes les unités d'infanterie et la quatrième de toutes les unités terrestres, derrière seulement la Cavalerie Hei Guang (lourde) des Wei avec l'Armure Ming Guang (10 d'armure de mêlée), le Boyard d'élite (11 d'armure de mêlée) et le Chevalier teutonique d'élite (13 d'armure de mêlée)."
+ ]
+}

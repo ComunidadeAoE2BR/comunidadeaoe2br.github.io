@@ -1,0 +1,125 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hussar (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Hussar_(Age_of_Empires_II)",
+ "visao": [
+  "El Húsar es una unidad de caballería ligera de Age of Empires II: The Conquerors que se puede mejorar desde la Caballería ligera en el Establo al llegar a la Edad Imperial.",
+  "Son rápidos y tienen una buena armadura perforante, un gran campo de visión, una resistencia innata a la conversión y una bonificación de ataque contra Monjes. Todos los Húsares tienen una habilidad especial de exploración automática que se puede activar y desactivar. Además, los Húsares no pueden atacar presas asustadizas como los ciervos, algo que antes de una actualización[¿Cuándo?] era una restricción exclusiva de la Caballería de exploración inicial.",
+  "La principal ventaja de la mejora a Húsar son los 15 puntos de vida adicionales, pero hay otras diferencias de combate importantes que el juego no muestra. En primer lugar, los Húsares tienen una bonificación de ataque de 12 contra Monjes, 2 más que la bonificación de 10 de la Caballería ligera. En segundo lugar, los Húsares atacan algo más rápido: una vez cada 1,9 segundos en lugar de cada 2 segundos como la Caballería ligera. Gracias a su ataque más veloz, un Húsar sin Pureza de sangre puede derrotar a una Caballería ligera con Pureza de sangre, a pesar de tener 5 puntos de vida menos. Sin embargo, el elevado coste de la mejora implica que solo debería investigarse después de todas las mejoras de la Herrería, e incluso entonces solo si se va a usar al Húsar con frecuencia.",
+  "Es fácil pasar por alto la utilidad de la línea de la Caballería de exploración por su escaso rendimiento en combate. Sin embargo, el Húsar tiene una gran velocidad de movimiento y un coste bajo, y ambas cosas lo hacen muy útil. Los Húsares sirven para asaltar la economía enemiga y para defenderse de ataques de armas de asedio o de Monjes. Los Húsares son el pilar de algunas civilizaciones de caballería cuando el oro escasea o se ha agotado. Como solo cuestan comida, se consideran \"unidades basura\", y por ello cobran especial importancia en la fase final de la partida, cuando los jugadores deben depender de sus economías de madera y comida. Forman el clásico piedra-papel-tijera táctico con otras unidades basura: contrarrestan a los Hostigadores de élite y son contrarrestados por los Alabarderos. De los tres, el Húsar es el más versátil, ya que además puede contrarrestar el asedio y realizar asaltos.",
+  "Una composición de ejército muy recomendable con Húsares es combinarlos con arqueros montados. Como los Húsares solo cuestan comida, el valioso oro se puede invertir en arqueros y armas de asedio para crear una fuerza móvil y devastadora. La función del Húsar en esta composición consiste sobre todo en neutralizar a los Hostigadores de élite, las armas de asedio y los Monjes. También pueden servir como carne de cañón barata para trabar y bloquear a la infantería, la caballería pesada y los Jinetes de camello pesados, mientras los arqueros los eliminan sin riesgo, aprovechando la cobertura.",
+  "Bereberes: Con un 20% de descuento en las unidades del Establo, los Bereberes tienen los segundos Húsares más baratos del juego, por solo 64 de comida. Suelen combinarlos con el Arquero en camello para cubrirse mutuamente las debilidades, lo que da lugar a un ejército peligroso.",
+  "Búlgaros: Con un 50% de descuento en comida para las tecnologías de la Herrería, que además se investigan un 80% más rápido, y con la tecnología Estribos para aumentar la velocidad de ataque un 33%, los Búlgaros obtienen, con diferencia, los Húsares más fuertes en combate cuerpo a cuerpo (aunque no la mejor unidad de Caballería ligera en general), lo que resulta en una unidad de caballería poderosa capaz de hacer frente a otras unidades mucho mejor que los demás Húsares.",
+  "Birmanos: Sus Húsares son de los más eficaces contra arqueros gracias a la tecnología Caballería manipur, que otorga a todas las unidades de caballería +4 de ataque contra Arqueros. Como resultado, pueden matar a la mayoría de los arqueros con un golpe menos.",
+  "Cumanos: A pesar de carecer de Ganadería, los Cumanos tienen los Húsares más rápidos del juego, gracias a su bonificación de civilización que hace que toda la caballería se mueva un 15% más rápido. También tienen el Húsar que más rápido se entrena una vez investigada la Ganadería de la estepa, ya que hace que se entrenen un 100% más rápido. Son unidades clave para los Cumanos, sobre todo combinadas con los ya veloces y de entrenamiento rápido Arqueros a caballo cumanos, pero en especial con el Kipchak, lo que da como resultado un ejército móvil muy letal.",
+  "Georgianos: Tienen algunos de los Húsares más tácticos del juego, ya que reciben un 15% menos de daño desde terreno elevado que los Húsares normales y regeneran 14 puntos de vida por minuto, lo que les da una durabilidad clave. Tras investigar la Caballería aznauri, ocupan un 20% menos de espacio de población, lo que ayuda a producirlos en masa incluso al alcanzar el límite de población.",
+  "Indostanos: Los Húsares indostanos infligen más daño a los edificios gracias a su bonificación de equipo. Al ser una bonificación de equipo, será por lo general más útil en partidas por equipos que en 1 contra 1. Aun así, es indispensable en las guerras de unidades basura, donde se pueden usar Húsares en masa para derribar edificios enemigos.",
+  "Hunos: Los Hunos tienen los terceros Húsares que más rápido se entrenan en el juego gracias a su bonificación de equipo, con la que los Establos trabajan un 20% más rápido. Esto también afecta al tiempo de investigación de la mejora a Húsar, que llega antes que en otras civilizaciones.",
+  "Yurchen: Después de los Húsares búlgaros con Estribos, los Yurchen tienen los segundos mejores Húsares en combate cuerpo a cuerpo, gracias a su bonificación de civilización que hace que sus unidades montadas ataquen un 25% más rápido. A diferencia de los Búlgaros, los Yurchen disfrutan de este aumento de velocidad de ataque gratis. Además, si sus ejércitos incluyen Granaderos y Carros de cohetes, los Húsares yurchen sufren menos el posible fuego amigo gracias a la otra bonificación de civilización, por la que todas sus unidades reciben un 50% menos de fuego amigo.",
+  "Kitán: Los Kitán tienen los segundos Húsares que más rápido se entrenan (y su mejora llega incluso antes que la de los Hunos) gracias a su bonificación de civilización, que hace que se creen y mejoren un 15% más rápido. Los Húsares kitán también son resistentes en combate gracias a la Caballería ordo, que permite a su caballería regenerar puntos de vida mientras lucha contra otras unidades que no sean de asedio, lo que permite a sus Húsares vencer a otros Húsares completamente mejorados. Sin embargo, carecen notablemente de Pureza de sangre, lo que hace a sus Húsares menos ideales contra unidades a distancia. Su bonificación de civilización, por la que las mejoras de ataque cuerpo a cuerpo dan el doble de efecto, compensa por completo la falta de Alto horno en la Edad Imperial, ahorrando el coste y el tiempo de investigación de dicha tecnología.",
+  "Magiares: Tienen los terceros Húsares más baratos del juego, por solo 68 de comida, gracias al descuento del 15% para la línea de la Caballería de exploración. También tienen las mejoras de ataque gratis, lo que ahorra una cantidad considerable de recursos. Es habitual usarlos junto a sus excepcionales Arqueros a caballo, sobre todo en la Edad Imperial avanzada. A pesar de tener grandes Húsares, los Magiares pueden preferir su unidad única, que cumple casi la misma función, pero mejor. Sin embargo, como esa unidad requiere un Castillo para crearse, puede que haya que usar igualmente el Húsar estándar.",
+  "Mongoles: Tienen los Húsares más resistentes en combate cuerpo a cuerpo, junto con los Tártaros, ya que obtienen un 30% más de puntos de vida gracias a su bonificación de civilización. Sin embargo, la falta de Arm. placas de cab. implica que también aguantan peor el fuego de flechas. A pesar de ello, es habitual usarlos con sus poderosos Mangudais, sobre todo en la Edad Imperial avanzada.",
+  "Tártaros: Tienen los Húsares con más armadura, gracias a la tecnología Armadura de seda, que aumenta en 1 la armadura cuerpo a cuerpo y en 1 la perforante. Además, infligen un 20% más de daño desde terreno elevado que los Húsares normales. Combinados con los Arqueros a caballo tártaros, también acorazados, los Húsares tártaros son una fuerza difícil de repeler, y destacan en los asaltos y en abatir arqueros. Junto con el Húsar alado lituano, el Húsar tártaro y el Lancero estepario tártaro tienen la mayor armadura cuerpo a cuerpo de todas las unidades de caballería ligera. Los Mongoles y los Tártaros tienen algunas de las mejores unidades de caballería ligera para combatir cuerpo a cuerpo; sin embargo, siguen siendo superados tanto por los Húsares alados polacos y lituanos como por los Húsares búlgaros con Estribos.",
+  "Turcos: Tienen los Húsares más prácticos y utilizables del juego, gracias a las mejoras gratuitas a Caballería ligera y a Húsar. También obtienen +1 de armadura perforante, lo que los hace aún mejores para los asaltos. Los Turcos dependen mucho de los Húsares, ya que no pueden mejorar a sus Hostigadores, lo que los hace muy vulnerables a las civilizaciones de arqueros, aunque sus Húsares pueden compensarlo. Al igual que los Tártaros, los Turcos también tienen Arqueros a caballo muy resistentes, lo que da una combinación atractiva. Los Turcos y los Tártaros tienen la mejor unidad de caballería ligera contra arqueros, superando incluso a sus homólogos birmanos.",
+  "Wei: A pesar de carecer de Arm. placas de cab., los Húsares de los Wei tienen la mayor armadura cuerpo a cuerpo, gracias a la Armadura de Ming Guang, que otorga +4 de armadura cuerpo a cuerpo a todas las unidades montadas. Los Húsares de los Wei son parecidos a los de los Mongoles: más duraderos en combates cuerpo a cuerpo a costa de aguantar menos el fuego de flechas, con un rendimiento muy similar en combate cuerpo a cuerpo. Los Húsares de los Wei también pueden generar un pequeño flujo de comida gracias a Tuntian, y obtienen +2 de ataque contra el asedio gracias a su bonificación de equipo, lo que los hace más eficaces para derribar armas de asedio."
+ ],
+ "historia": [
+  "En el siglo XV los húngaros desplegaron un cuerpo de soldados de caballería ligera que llegó a conocerse como húsares. Eran excelentes jinetes, entrenados desde jóvenes para cabalgar por las praderas de la llanura húngara. Vestían uniformes de colores vivos que les daban un aire más arrojado y distinguido. En la marcha exploraban y realizaban incursiones según hiciera falta. En caso de emergencia podían cargar en batalla, pero solían estar demasiado ligeramente armados y protegidos para enfrentarse a la caballería pesada o a la infantería. Eran especialmente útiles después de que un enemigo fuera derrotado y se desorganizara, porque el rápido húsar podía arrollar y abatir con facilidad a las tropas indisciplinadas. Los uniformes vistosos y el porte arrojado resultaron muy atractivos para otras naciones, y los húsares tuvieron un papel destacado en ejércitos posteriores, sobre todo durante la era napoleónica. Una unidad de húsares británica fue desplegada en la guerra de Corea, aunque para entonces ya combatía en tanques."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Húsares tienen un nivel de resistencia a la conversión de 8 (lo que reduce la probabilidad de conversión del 25% estándar al 3%)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italianos: No pueden entrenar Húsares.",
+    "Magiares: Los Húsares son un 10% más baratos.",
+    "Indios: Los Húsares son genéricos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italianos: Se añaden los Húsares al árbol tecnológico."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmanos: Inicialmente, la Caballería manipur da a los Húsares +6 de ataque contra Todos los edificios. Con el parche 5.3, la bonificación se reparte por igual entre las dos clases de edificio (edificio y Edificios estándar).",
+    "Jemeres: No pueden entrenar Húsares.",
+    "Magiares: Con el parche 5.5, los Húsares son un 15% más baratos."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Con la actualización 37650, la animación de ataque del Húsar es más corta (1,89 → 1,35 s). Aunque esto afecta al daño según la situación (el primer ataque se inflige algo antes), le permite perseguir mejor a las unidades.",
+    "Búlgaros: Con la actualización 42848, las mejoras de la Herrería que benefician a los Húsares cuestan un 50% menos de comida.",
+    "Inicialmente, la bonificación de equipo es que las Herrerías trabajan un 50% más rápido. Con la actualización 42848, trabajan un 80% más rápido.",
+    "Birmanos: Con la actualización 37650, la Caballería manipur da a los Húsares +6 de ataque contra Edificios estándar y ningún daño contra Todos los edificios.",
+    "Cumanos: Inicialmente, los Húsares se movían un 10% más rápido y tenían acceso a la Ganadería, y la Ganadería de la estepa aumentaba su velocidad de creación un 400%. Con la actualización 34055, se mueven un 15% más rápido pero perdieron el acceso a la Ganadería, y con la actualización 36202, la Ganadería de la estepa aumenta su velocidad de creación un 100%.",
+    "Indios: Con la actualización 42848, los Húsares tienen +2 de armadura perforante. Los Indios pierden el acceso a Arm. placas de cab.",
+    "Jemeres: Se añade el Húsar a su árbol tecnológico.",
+    "Lituanos: Pueden entrenar Húsares. Inicialmente, los Húsares ganaban +1 de ataque por cada Reliquia guarnecida, hasta +5. Con la actualización 34055, esta bonificación ya no afecta a los Húsares.",
+    "Tártaros: Inicialmente, investigar Armadura de seda da a los Húsares +0 de armadura cuerpo a cuerpo / +1 perforante. Con la actualización 42848, investigar Armadura de seda da a los Húsares +1 de armadura cuerpo a cuerpo / +1 perforante.",
+    "Turcos: Con la actualización 42848, los Húsares tienen +1 de armadura perforante."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005, los Húsares tienen la resistencia a la conversión estándar (nivel 0), pero tardan +4 segundos mínimos en convertirse.",
+    "Birmanos: Con la actualización 56005, la Caballería manipur da a los Húsares +5 de ataque contra Arqueros.",
+    "Lituanos: Con la actualización 51737, perdieron el acceso a los Húsares, que fueron sustituidos por los Húsares alados."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjara: Inicialmente, las unidades montadas tenían +50% de daño adicional, por lo que sus Húsares tenían +6 de ataque adicional contra Monjes. Con la actualización 66692, la bonificación se redujo al +40%, así que sus Húsares tienen +5 de ataque adicional contra Monjes."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persas: Con la actualización 95810, los Húsares obtienen 5 de oro por cada unidad militar eliminada. Con la actualización 99311, esta bonificación se elimina.",
+    "Con la actualización 99311:",
+    "El modificador del tiempo de conversión del Húsar cambió a +3 mín./+1 máx., en línea con otros cambios relacionados con el tiempo de conversión, de modo que conservan el intervalo de tiempo de conversión de 8 a 10 segundos.",
+    "Los Húsares obtienen un nivel de resistencia a la conversión de 2 (lo que reduce la probabilidad de conversión del 38% estándar al 19%)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Kitán: Los Húsares regeneran 112,5 PV/min mientras están en combate."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Kitán: Los Húsares regeneran 118,42 PV/min mientras están en combate."
+   ]
+  }
+ ],
+ "trivia": [
+  "El aspecto de los Húsares, aunque no del todo anacrónico, es incorrecto, ya que se parecen a los Húsares alados polacos, un soldado exclusivo del ejército polaco renacentista. El término \"húsar\" también es exclusivo de las etnias de Europa centro-oriental (serbios, magiares, polacos, etc.) y no es adecuado para civilizaciones de Europa occidental (entre las que surgieron los hobelars irlandeses celtas), bizantinas, de Oriente Medio o asiáticas. Un término más correcto y abarcador sería simplemente Caballería ligera de élite.",
+  "El Húsar alado polaco se consideraba una unidad de caballería pesada y no de caballería ligera; sin embargo, los húsares de Europa del Este (también llamados huszars) estaban pensados para las incursiones.",
+  "En su icono sostiene la espada con la mano izquierda, mientras que en el juego la sostiene con la derecha.",
+  "En The Conquerors, los Húsares solían estar disponibles para las civilizaciones con bonificaciones de oro, como los Españoles o los Turcos. Por lo general no estaban disponibles para las civilizaciones con bonificaciones de comida o de granjas.",
+  "Con 118 PV, el Húsar mongol tiene los puntos de vida más altos de todas las unidades basura.",
+  "Con Estribos, el Húsar búlgaro es la segunda unidad de caballería que más rápido ataca del juego, con un tiempo de recarga de 1,43, solo por detrás del Caballero búlgaro con 1,35.",
+  "Al lanzarse la Definitive Edition, todas las civilizaciones recién introducidas podían mejorar por completo sus Húsares y recibieron una bonificación o una tecnología única que beneficiaba su fuerza de combate. Sin embargo, los Cumanos perdieron la Ganadería (aunque siguen teniendo los Húsares más rápidos del juego gracias a su bonificación de civilización de +15% de velocidad), y los Húsares lituanos dejaron de beneficiarse de la bonificación de ataque de las Reliquias. En Dawn of the Dukes, los Lituanos perdieron el acceso al Húsar, que fue sustituido por el Húsar alado.",
+  "Con las 5 Reliquias reunidas, los Húsares lituanos tenían el mayor ataque de todas las unidades basura, con 16 de ataque.",
+  "Desde Dynasties of India, con una velocidad de 1,74, el Húsar cumano es la segunda unidad terrestre completamente mejorada más rápida del juego, solo por detrás del Jinete shrivamsha.",
+  "Antes de la actualización 37650, investigar Húsar suponía una ligera desventaja, ya que la propia unidad recibía un retraso de ataque de casi 1 segundo (0,95 s), frente a los 0,7 segundos de una unidad de Caballería de exploración / Caballería ligera y los 0,5 segundos de una unidad de la línea del Lancero. Esto significaba que una unidad cuerpo a cuerpo con la que se trababa un Húsar siempre asestaba el golpe inicial, siempre que hubiera tomado como objetivo al Húsar que la atacaba. También limitaba ligeramente las capacidades de asalto y de microgestión del Húsar.",
+  "La mayoría de las civilizaciones con Húsar perderán contra la Caballería ligera de los Malíes cuando todas las tecnologías están investigadas.",
+  "Ninguna de las dos civilizaciones introducidas en Dawn of the Dukes tiene acceso al Húsar, aunque los Polacos tienen su Húsar alado único.",
+  "De las civilizaciones que tienen acceso al Húsar pero carecen de Pureza de sangre, la mayoría también carece de al menos una mejora de la Herrería de la Edad Imperial para ellos. Los Bizantinos carecen de Alto horno, mientras que los Celtas y los Etíopes carecen de Arm. placas de cab. Los Coreanos tienen los peores Húsares, ya que carecen de las tres mejoras comunes. Los Borgoñeses introducidos en Lords of the West y los Kitán introducidos en The Three Kingdoms son las únicas dos civilizaciones que tienen acceso a todas las mejoras de sus Húsares salvo Pureza de sangre.",
+  "Los Mongoles y los Gurjara son las únicas civilizaciones con bonificaciones para los Húsares pero sin Húsares completamente mejorados. Los Cumanos quedan excluidos porque su bonificación de civilización cubre la tecnología que les falta, la Ganadería."
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "tipo": "unidade",
+ "titulo": "Temple Guard",
+ "url": "https://ageofempires.fandom.com/wiki/Temple_Guard",
+ "visao": [
+  "Der Tempelwächter ist die zweite einzigartige Einheit der Muisca in Age of Empires II: Definitive Edition - The Last Chieftains. Er ist eine mächtige Infanterieeinheit, die sowohl in der Kaserne als auch im Kloster ausgebildet werden kann, sobald die Ritterzeit erreicht ist.",
+  "Er kann in der Imperialzeit zum Elite-Tempel-Wächter aufgewertet werden, und zwar nur in der Kaserne.",
+  "Der Tempelwächter ist eine besondere Infanterieeinheit. Er hat hohe Trefferpunkte und einen hohen Angriff, dessen Nachladezeit mit jedem Treffer auf sein Ziel sinkt. Tempelwächter haben außerdem allgemein Angriffsboni gegen Kavallerieeinheiten, was diese Einheit in ihrem Nutzen irgendwo zwischen die Milizsoldaten-Linie und die Speerkämpfer-Linie einordnet.",
+  "Tempelwächter sind effektiv gegen Einheiten, die entweder hohe Trefferpunkte oder hohe Nahkampfrüstung haben, da ihre Fähigkeit die Angriffsgeschwindigkeit im Kampf gegen diese Einheiten beschleunigt, was sie zu wirksamen Kontern gegen Elefanteneinheiten, Bojaren, Paladine usw. macht. Kataphrakten bleiben jedoch eine große Ausnahme, da der niedrigere Bonusangriff der Tempelwächter gegen Kavallerie vollständig aufgehoben wird und sie in offenen Schlachten klar von ihnen besiegt werden, besonders mit Logistik. Konniks sind eine weitere Ausnahme, da sie sich in ihre abgesessene Form verwandeln.",
+  "Sie sollten schwere Infanterie meiden, da Tempelwächter Stoßinfanterie sind, wobei dänische und khitanische Infanterie eine bemerkenswerte Bedrohung darstellen, weil Hamask und Lamellen-Rüstung ihren steigenden Schadensausstoß nach hinten losgehen lassen, sowie Bogenschützen, da sie eine durchschnittliche Bewegungsgeschwindigkeit haben. Anders als die meiste andere Infanterie können sie dank ihrer hohen Trefferpunkte und ordentlichen Durchschlagsrüstung Arbalestenschützen besser widerstehen, obwohl berittene Bogenschützen eine große Bedrohung bleiben. Sie sind weiterhin effektiv gegen Trash-Einheiten und andere Stoßinfanterie. Je nach Positionierung und Mikromanagement können Tempelwächter gegen viele Belagerungswaffen effektiv sein, etwa Rammen, Belagerungselefanten, Triboke, Belagerungskanonen und Onager, sollten aber Massen von Skorpionen meiden. Um Belagerungswaffen zu bekämpfen, sollten die Muisca im Allgemeinen stattdessen Champi-Krieger, Schleuderer mit Huaracas (die mit Belagerungsingenieuren dieselbe Reichweite wie Onager erhalten) und ihre ausgezeichneten Mönche einsetzen.",
+  "Tempelwächter sollten von Schleuderern unterstützt werden, um Infanterie zu kontern, und von Guecha-Kriegern, Champi-Kriegern oder Plänklern, um Bogenschützen zu kontern. Da den Muisca der Hellebardier und der Schmelzofen fehlen, sollte der Tempelwächter ihre bevorzugte Einheit gegen Kavallerie sein, außer wenn ihnen das Gold ausgeht, was bis ins sehr späte Spiel unwahrscheinlich ist, da ihr Teambonus dafür sorgt, dass natürliche Goldquellen (Goldminen, Austern usw.) länger halten.",
+  "Tempelwächter können auch in Klöstern ausgebildet werden. Muss der Spieler also Reliquien beschützen, kann er diese Einheit in dem Kloster ausbilden, das die Reliquie enthält, was sie besonders nützlich für Capture the Relic oder jedes Spiel macht, in dem der Spieler einen Reliquiensieg anstrebt.",
+  "Die Muisca können einen Tempelwächter-Rush auf zwei Arten durchführen. Die erste ist ein früher Champi-Rush in der Feudalzeit, wobei nach Erreichen der Ritterzeit Tempelwächter hinzukommen. Alternativ können sie einen schnellen Aufstieg in die Ritterzeit durchführen, anschließend viele Klöster bauen und Tempelwächter mit Mönchen kombinieren, die helfen, sie zu heilen und wenn möglich Gegner zu bekehren.",
+  "Tempelwächter sind auch hervorragend gegen Gebäude, da ihre Fähigkeit, ihre hohen Trefferpunkte, ihre ordentliche Durchschlagsrüstung und ihr Bonusschaden ihnen helfen, Gebäude mühelos zu zerstören. Eine nützliche Taktik hierfür ist, entweder Rammen oder Belagerungstürme zu benutzen, um nahe an Gebäude wie Burgen und Dorfzentren heranzukommen."
+ ],
+ "historia": [
+  "Diese bescheidenen Wächter der vielen heiligen Stätten der Muisca teilten nicht den hohen Status der Guecha-Krieger. Sie hielten ihre Tempel mit Stangenwaffen sicher, die einer langen Kriegshacke oder einem schmalen Hammer aus Tumbaga, einer Legierung aus Gold und Kupfer, ähnelten. Tempelwächter trugen wie die Guecha-Krieger Baumwollkleidung, fügten für Zeremonien aber Schmuck wie Tierfelle, Gold und Smaragde hinzu. Religiöse Kunstwerke wie Gesichtsmasken oder feine Tierstatuen aus Ton, Kupfer oder Gold waren zentral für die Verehrung der Muisca."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Anfangs kosten (Elite-)Tempelwächter 80 Nahrung, 45 Gold.",
+    "(Elite-)Tempelwächter haben einen Angriffsbonus von +3 (+6) gegen Kavallerie, +2 (+4) gegen Kameleinheiten, +3 (+5) gegen Elefanteneinheiten und +2 (+4) gegen Schiffe.",
+    "Mit Update 177723:",
+    "(Elite-)Tempelwächter kosten 70 Nahrung, 45 Gold.",
+    "(Elite-)Tempelwächter haben einen Angriffsbonus von +5 (+8) gegen Kavallerie, +4 (+6) gegen Kameleinheiten, +5 (+8) gegen Elefanteneinheiten und +4 (+6) gegen Schiffe."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 wird der Angriff des Tempelwächters von 12 auf 11 gesenkt (Elite unverändert)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Tempelwächter trägt eine Maske, die auf echten Muisca-Artefakten basiert, wobei die Elite-Version eine goldene Maske trägt, die die berühmte Goldschmiedekunst der Muisca widerspiegelt.",
+  "Der Tempelwächter und der Kriegerpriester sind die einzigen Militäreinheiten, die im Kloster oder seinem regionalen Äquivalent ausgebildet werden können.",
+  "Der Missionar, der Kriegerpriester und der Tempelwächter sind die einzigen einzigartigen Einheiten, die im Kloster oder seinem regionalen Äquivalent ausgebildet werden.",
+  "Der Tempelwächter ist die einzige Einheit auf Klosterbasis, die nicht die Rüstungsklasse Mönch hat, nicht von Klostertechnologien profitiert und keine Sühne benötigt, um bekehrt zu werden.",
+  "Die Linien von Konnik, Serjeant und Tempelwächter sind die einzigen Militäreinheiten, die von Haus aus in zwei nicht verwandten Gebäuden ausgebildet werden können, im Gegensatz zu solchen, die dafür eine einzigartige Technologie oder einen Zivilisationsbonus benötigen.",
+  "Die Verringerung der Nachladezeit beträgt pauschal -0,2 und keinen Prozentsatz. Wird ihre Nachladezeit also gesenkt, zum Beispiel wenn er von einem Wei-Spieler bekehrt und in die Aura ihres Helden Cao Cao gebracht wird, sinkt seine Grundnachladezeit auf 1,826 Sekunden. Gerät dieser Tempelwächter in einen anhaltenden Kampf, kann seine Nachladezeit nach 9,886 Sekunden auf 0,026 Sekunden fallen, woraufhin die Angriffsanimation der Einheit zusammenbricht. Diese Nachladezeit bleibt auch dann erhalten, wenn sich die Einheit aus der Aura des Helden entfernt, solange sie im anhaltenden Kampf bleibt."
+ ]
+}

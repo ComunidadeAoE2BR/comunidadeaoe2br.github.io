@@ -1,0 +1,73 @@
+{
+ "tipo": "unidade",
+ "titulo": "Arbalester",
+ "url": "https://ageofempires.fandom.com/wiki/Arbalester",
+ "visao": [
+  "El Arbalestero (llamado Arbalest antes de la Definitive Edition) es una unidad de arquero a pie de Age of Empires II que se puede mejorar desde el Ballestero en la Galería de tiro con arco al llegar a la Edad Imperial. Es el nivel final de la línea del Arquero.",
+  "Los Arbalesteros funcionan mejor en grupos grandes, ya que pueden disparar andanadas contra las unidades rivales. Los Arbalesteros son muy buenos contra objetivos que no pueden cerrar la distancia. Los Arbalesteros rinden extremadamente bien contra Alabarderos y Jinetes de camello pesados por la falta de armadura perforante de estas unidades.",
+  "La mejora a Arbalestero desde Ballestero da +1 de ataque y +5 puntos de vida. Esto la convierte en una mejora sólida respecto a los ballesteros, aunque no tan importante como las tecnologías de la Herrería.",
+  "Como con la mayoría de las unidades a distancia, la microgestión de los Arbalesteros es importante para aprovecharlos al máximo. Golpear y retirarse funciona con ellos, y es especialmente importante contra la caballería, contra la que de otro modo son débiles.",
+  "Si se juega a la defensiva, los Arbalesteros pueden ser una herramienta valiosa para proteger una zona amurallada, ya que pueden atacar a las unidades enemigas desde detrás del muro a una distancia segura, protegiéndose incluso de la caballería cuerpo a cuerpo. Sin embargo, casi no causan daño a los arietes.",
+  "El contrarresto más básico de los Arbalesteros es el Hostigador de élite. Los vence en su propio terreno por su alta armadura perforante y su bonificación de ataque. Con Arm. anillos para arqueros, es rentable tanto en coste como en población, y civilizaciones como los Bizantinos, los Dravídicos, los Lituanos, los Mayas y los Vietnamitas lo llevan aún más lejos gracias a sus bonificaciones de civilización o tecnologías únicas.",
+  "Los Arbalesteros son vulnerables a los Guerreros águila de élite y a los Guerreros champi de élite, ya que pueden cerrar la distancia con el frágil Arbalestero antes de recibir demasiado daño (especialmente los Guerreros champi de élite incas, pues los Arbalesteros solo les infligen un punto de daño). Los Costilleres son peligrosos, ya que su ataque de carga puede matar a Arbalesteros no vietnamitas con dos golpes. El Tarcano, el Caballero siciliano, el Savar persa (que puede abatir a Arbalesteros sin Arm. anillos para arqueros en dos golpes) y los Elefantes de combate de élite (en especial los birmanos) tienen la mayor armadura perforante de toda la caballería, lo que también los hace muy resistentes. Los Jinetes shrivamsha, desplegados en gran número, pueden abrumarlos por el escudo que esquiva los ataques a distancia. Los Húsares pueden servir como respuesta rentable, ya que no cuestan oro, y los Húsares birmanos, tártaros y turcos son los mejores en esta tarea, gracias a sus bonificaciones de civilización y a las tecnologías únicas que los mejoran. Entre la infantería única, el Huscarle y el Ghulam los resisten, son lo bastante rápidos y además les infligen un gran daño. Igual que con los Hostigadores de élite, tener la última mejora de armadura, es decir, Arm. placas de cab./Arm. placas de malla, es necesario para convertirlos en un contrarresto claro de los Arbalesteros.",
+  "La mayoría de las armas de asedio funcionan muy bien contra los Arbalesteros. Los arietes y las Torres de asedio absorben sus proyectiles y protegen a las unidades que van detrás, lo que supone un escudo muy rentable, aunque estas unidades no ataquen por sí mismas; los Elefantes de asedio son la excepción, ya que infligen más daño que los arietes y son más rápidos. El Carro de guerra husita da un paso más, al reducir un 50% el daño recibido por las unidades protegidas si el Arbalestero dispara por detrás.",
+  "Los Onagros, los Escorpiones pesados, los Elefantes con balista y los Cañones de salvas de élite se especializan en matar unidades agrupadas, algo que los Arbalesteros tienden a hacer porque son a distancia y tienen una caja de colisión pequeña. Sin embargo, el segundo y el último solo funcionan con Ingenieros de asedio, ya que de lo contrario los Arbalesteros los superan en alcance, mientras que el tercero, a pesar de tener menos alcance incluso con Ingenieros de asedio, tiene suficientes puntos de vida y armadura perforante para durar bastante, a la vez que inflige buen daño. Aunque los Cañones de asedio suelen ser mediocres para contrarrestar a los Arbalesteros por su menor daño, radio de explosión y armadura perforante (lo que significa que, a corta distancia, los Arbalesteros les infligen mucho daño), el Obús es la excepción, gracias a su mejor durabilidad y velocidad, y a su mayor ataque, con un radio de explosión mayor.",
+  "En una estrategia de Edad Imperial rápida, los Arbalesteros se combinan con Cañones de asedio, ya que el Arbalestero mata todo lo que no sean edificios. También ayuda que el requisito previo del Cañón de asedio sea una mejora del Arbalestero.",
+  "Combinar Arbalesteros con Alabarderos funciona especialmente bien, ya que el Alabardero cubre una de las debilidades del Arbalestero: la caballería. Esta combinación es débil frente al asedio, los Hostigadores de élite y los edificios. Lo ideal es crear Cañones de asedio para completar esta composición, pero varias civilizaciones carecen de ellos. La siguiente mejor opción son los Húsares/la Caballería ligera para contrarrestar el asedio y los Hostigadores de élite, los Lanzapiedras para derribar Castillos y los Arietes de asedio para los edificios normales. Por desgracia, varias civilizaciones tienen una Caballería ligera tan pobre que no puede ayudar, en cuyo caso habrá que conformarse con los Campeones.",
+  "Combinar el Arbalestero con unidades de caballería funciona extremadamente bien, pero suele lograrse en la fase final de la partida, por el conjunto disjunto de mejoras y el coste elevado en comida de las unidades de caballería. Una composición de doble oro también es muy exigente en 1 contra 1. Combinar con distintos tipos de caballería funciona de forma diferente:",
+  "Caballería ligera: Aquí la caballería ligera cumple más un papel de escudo humano barato que de anticaballería. La caballería ligera elimina a los Hostigadores de élite y al asedio y puede absorber ella misma el fuego de los arqueros enemigos, mientras que los Arbalesteros se encargan de los Alabarderos, la infantería pesada y las unidades de camello. Las fortalezas de esta composición son la rentabilidad y la combinación de alcance y movilidad. Sus debilidades son la caballería pesada y los edificios, que se pueden abordar con Alabarderos y asedio.",
+  "Caballería pesada: En esta combinación, el Arbalestero se convierte en la unidad de apoyo. La caballería pesada cumple todos los papeles de la caballería ligera, pero mejor. Su debilidad frente a Monjes, Alabarderos y unidades de camello queda cubierta por el Arbalestero. La combinación no tiene muchas debilidades, ya que cada unidad contrarresta lo que contrarresta a la otra. Como las civilizaciones están pensadas para centrarse en la caballería pesada o en los arqueros, y esta combinación depende mucho del oro, rara vez se logra en 1 contra 1, pero es la norma en las partidas por equipos.",
+  "Jinete de camello pesado: Los Jinetes de camello pesados son en la práctica Alabarderos móviles, y como tales pueden contrarrestar tanto a la caballería como a las unidades de asedio. También rinden bien contra los Hostigadores de élite. Las debilidades de esta combinación son su fuerte dependencia del oro, una masa de arqueros más fuerte y los edificios.",
+  "Elefante de combate de élite: Esta composición es muy difícil de destruir por la falta de contrarrestos y la fuerza bruta de los elefantes. Como con la combinación de caballería pesada, el Arbalestero se convierte aquí en la unidad de apoyo. La combinación carece de movilidad en general y puede tener dificultades contra armas de asedio pesadas. Otra forma de verlo es que ambas unidades de la combinación están en el mismo nivel de velocidad.",
+  "Las civilizaciones nativoamericanas pueden combinar sus Arbalesteros con el Guerrero águila de élite, que funciona de forma similar a la caballería ligera como unidad de apoyo y también puede eliminar a la caballería ligera enemiga. El inconveniente es que cuestan oro (menos que la caballería pesada), pero esas civilizaciones tienen fuertes bonificaciones económicas. El azteca funciona más como unidad de primera línea por su ataque adicional, pero como sus Arbalesteros carecen de dos mejoras, no los usarán mucho."
+ ],
+ "historia": [
+  "La ballesta de arbalesta era una ballesta avanzada hecha de acero. La mayor resistencia a la tracción del acero daba al arma más potencia.",
+  "Las arbalestas eran un tipo de ballesta especialmente pesado y potente desarrollado a mediados y finales de la Edad Media, cuya característica más distintiva era su mayor fuerza de tensado gracias a unas puntas de acero en lugar de madera. Antes de la Definitive Edition, el nombre de esta unidad era \"Arbalest\", lo cual era incorrecto, ya que la palabra designa el arma y no a quien la maneja. Desde entonces se ha corregido a \"Arbalester\"."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "La unidad se llama Arbalest.",
+    "Las Arbalests no tienen bonificación de ataque especial contra Lanceros."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Las Arbalests reciben una bonificación de ataque de +2 contra Lanceros. Con el parche 1.0b, aumentó a +3."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Indios: Pueden entrenar Arbalests."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Indios: Con el parche 5.5, la Arbalest se eliminó de su árbol tecnológico.",
+    "Jemeres: Inicialmente no pueden entrenar Arbalests. Con el parche 5.8, se añadieron a su árbol tecnológico."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Arbalest pasa a llamarse Arbalester, lo cual es técnicamente correcto."
+   ]
+  }
+ ],
+ "trivia": [
+  "En cuanto a madera, las unidades de la línea del Arquero son los arqueros más baratos del juego.",
+  "Las unidades de la línea del Arquero son las únicas unidades de arquero comunes que no tienen armadura cuerpo a cuerpo base ni armadura perforante base.",
+  "En versiones previas al lanzamiento de Age of Empires II, los Arqueros y los Ballesteros eran dos líneas distintas. Los Arqueros eran unidades basura baratas, de disparo rápido, imprecisas y débiles, y constaban del propio Arquero y del Arquero compuesto. Los Ballesteros eran caros, costaban madera y oro, disparaban más despacio, eran más precisos y tenían un gran daño. Las Arbalests eran la mejora del Ballestero y se llamaban originalmente \"Ballesteros pesados avanzados\".",
+  "Históricamente los Francos utilizaban la arbalesta, y la propia palabra procede de la grafía del francés medieval de arcuballista, en latín. Que los Francos carezcan de esta mejora se debe tanto al equilibrio de juego como a que en francés la palabra se usaba sin distinción clara tanto para ballestas como para arbalestas. Muchos \"ballesteros\" franceses en realidad empuñaban arbalestas, como ilustra la representación de la batalla de Crécy en la Crónica de Jean Froissart.",
+  "Ninguna de las cuatro civilizaciones introducidas en The Last Khans tiene acceso al Arbalestero, mientras que las dos civilizaciones de Dawn of the Dukes sí lo tienen.",
+  "Ninguna de las civilizaciones con arquitectura de Asia Central tiene acceso a la mejora a Arbalestero. A la inversa, todas las civilizaciones con los conjuntos de arquitectura de Asia Oriental, mesoamericana y africana tienen acceso al Arbalestero.",
+  "El Arbalestero malí es el único que carece de Brazal.",
+  "Con el parche 5.5, los Indios son la única civilización que ha perdido el acceso al Arbalestero, y en el parche 5.8 los Jemeres son la única civilización que ha ganado acceso al Arbalestero.",
+  "La fuerza de tensado no es la única medida que afecta al rendimiento de una ballesta; la longitud de tensado también influye."
+ ]
+}

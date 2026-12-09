@@ -1,0 +1,86 @@
+{
+ "tipo": "unidade",
+ "titulo": "War Wagon (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/War_Wagon_(Age_of_Empires_II)",
+ "visao": [
+  "Le Chariot de guerre est la première unité unique des Coréens dans Age of Empires II: The Conquerors. C'est un archer monté avec une armure perforante et des points de vie très élevés. Il tire des carreaux comme une Galère de guerre, mais, contrairement au Scorpion, ses dégâts ne traversent pas les cibles.",
+  "Les Chariots de guerre peuvent être améliorés en Chariots de guerre d'élite à l'Âge impérial.",
+  "Les Chariots de guerre fonctionnent comme des Arbalétriers lourds plus massifs et plus rapides. Cela permet de les utiliser soit comme soutien à distance, soit comme bouclier humain, voire les deux rôles à la fois. En soutien à distance, on peut placer les Chariots de guerre derrière des unités de mêlée comme les Hallebardiers. Ils sont forts contre les archers ennemis, à l'exception des Archers de chamellerie et des Arbalétriers génois. Toutefois, le coût plus élevé du Chariot de guerre implique de tirer parti de sa résistance. Leur rôle se distingue de celui des archers montés typiques dans la mesure où ils ne sont pas faits pour les attaques éclair, en raison de leur vitesse de déplacement et de leur cadence de tir plus lentes. Ils se comportent plutôt comme des Éléphants archers, des unités à distance massives destinées à tenir une zone ou à pousser. Grâce à leur masse, ils encaissent aussi la plupart des tirs de flèches des défenses ennemies et peuvent attaquer des Villageois à portée d'un Forum ennemi.",
+  "Comme boucliers humains, on peut placer les Chariots de guerre en première ligne, soutenus par des Chariotfusées et des Canons à bombarde derrière. Comparé aux unités de mêlée, le plus grand avantage du Chariot de guerre en première ligne est son attaque à distance, qui lui permet d'attaquer les troupes ennemies sans les poursuivre ni briser la formation. Toutefois, il ne faut pas utiliser les Chariots de guerre en première ligne contre les Hallebardiers et les Chameliers. Les Tirailleurs d'élite infligent aussi un bonus d'attaque aux Chariots de guerre, mais à moins d'être très largement surpassés en nombre, les Chariots de guerre l'emporteront. Les Paladins, les Éléphants de guerre et les Éléphants de combat peuvent aussi dominer les Chariots de guerre, mais doivent se méfier des Hallebardiers. Les deux derniers sont freinés par leur lenteur et sont moins viables que les Chameliers ou la lignée des Chevaliers pour forcer un engagement. Les Ghulams, les Guerriers aigle et les Huskarls peuvent décimer les Chariots de guerre grâce à leur forte armure perforante et à leur forte attaque, compte tenu aussi de leurs bonus d'attaque. Enfin, faute d'Hérésie, les Chariots de guerre sont susceptibles d'être convertis par les Moines ennemis, vu leur grande valeur. Même si un Chariot de guerre bat un Archer de chamellerie en 1 contre 1 grâce à ses points de vie bien supérieurs, il reste déconseillé d'affronter des Archers de chamellerie avec des Chariots de guerre, car ils infligent de gros dégâts bonus et coûtent nettement moins cher.",
+  "Grâce à leurs statistiques solides et à leur vitesse correcte, les Chariots de guerre jouent assez bien le rôle d'unités de raid. Ils ont en outre un bonus d'attaque utile contre les bâtiments, si bien qu'en concentrant les tirs on peut détruire des bâtiments assez vite, tout en encaissant les tirs de flèches ennemis. Sur les cartes aux chemins étroits (par exemple Forêt noire), les Chariots de guerre peuvent utiliser leur grande taille et leur boîte de collision pour obstruer le passage, empêcher les troupes ennemies d'avancer et gagner du temps.",
+  "Les Onagres, les Canons à bombarde et même les Trébuchets peuvent infliger des dégâts considérables aux Chariots de guerre, qui auront du mal à esquiver à cause de leur lourdeur et de leur grande boîte de collision, même si cela aide aussi à éviter que beaucoup de Chariots de guerre subissent des dégâts. Les Coréens peuvent utiliser des Canons à bombarde pour contrer le siège ennemi. De plus, sa grande boîte de collision gêne sa micro-gestion même en petits groupes, et dans les grands groupes, elle réduit fortement leur portée, contrairement aux autres unités d'archers qui peuvent se serrer dans des espaces étroits. Et bien qu'ils soient des archers de cavalerie, les tactiques d'attaque éclair ne fonctionnent pas très bien avec les Chariots de guerre à cause de leur grande taille, de leur vitesse relativement faible et de leur long délai d'attaque. Il faut aussi noter que, malgré leurs points de vie, les Chariots de guerre restent vulnérables face aux unités de mêlée.",
+  "Tous ces facteurs doivent être pris en compte lorsqu'on utilise des Chariots de guerre ; le joueur doit donc se consacrer à employer ces unités avec intelligence et prudence."
+ ],
+ "historia": [
+  "Le royaume coréen de Koryo était souvent attaqué de toutes parts : par la Chine, par les civilisations barbares du nord comme les Mongols, et par des pillards venus de la mer. Pour survivre, il lui fallait une armée solide. D'après de maigres archives, les Koryo étaient des guerriers novateurs, peut-être les premiers à utiliser des fusées au combat et des chariots d'un certain type. Des convois de ces chariots pouvaient être disposés en fortifications temporaires en terrain découvert, offrant une position défensive mobile, mais solide, contre des ennemis montés. C'est ainsi que naquit le chariot de guerre, un char classique muni de lames de faux et de forts mobiles d'où les archers pouvaient tirer avec une certaine protection."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Chariots de guerre sont formés en 25 secondes.",
+    "Les Chariots de guerre coûtent 80 bois, 60 or.",
+    "Les Chariots de guerre ont 3 d'armure perforante.",
+    "Les Chariots de guerre (d'élite) ont 5 (6) de portée.",
+    "Le Chariot de guerre (d'élite) inflige +4 de dégâts bonus contre la classe d'armure des Béliers et +5 contre les bâtiments standard.",
+    "Avec le patch 1.0b :",
+    "Les Chariots de guerre coûtent 120 bois, 60 or.",
+    "Les Chariots de guerre (d'élite) ont 4 (5) de portée.",
+    "Le bonus de dégâts des Chariots de guerre contre les béliers est supprimé."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Chariots de guerre coûtent 110 bois, 60 or.",
+    "Les Chariots de guerre sont formés en 21 secondes."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "La classe d'armure des Archers de cavalerie est ajoutée aux Chariots de guerre."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Au départ, les Chariots de guerre coûtaient -15 % de bois (94 bois). Avec la mise à jour 39284, le coût de base du Chariot de guerre est de 115 bois, 60 or, et ils coûtent -20 % de bois (92 bois).",
+    "Coréens : avec la mise à jour 42848, les technologies d'armure des archers sont gratuites."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, le coût de base des Chariots de guerre est de 125 bois (100 bois après le bonus de civilisation) et 60 or.",
+    "Avec la mise à jour 66692, les Chariots de guerre reçoivent -1 contre les Archers de cavalerie."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863, le coût de base du Chariot de guerre est de 200 bois, 60 or, et le bonus de civilisation réduit le coût en bois de 50 %, ce qui signifie que le coût après bonus est inchangé."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, le Chariot de guerre (d'élite) inflige +2 contre les bâtiments standard."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, l'armure perforante du Chariot de guerre passe de 3 à 2."
+   ]
+  }
+ ],
+ "trivia": [
+  "À sa sortie dans The Conquerors, le Chariot de guerre était l'unité d'archer ayant le plus de PV. Depuis la sortie de The Forgotten, ce titre revient toutefois à l'Éléphant archer.",
+  "Le Chariot de guerre n'a que deux roues, ce qui en fait une charrette. Il a été inspiré du hwacha, une charrette en bois de l'époque Joseon capable de tirer une salve de flèches-fusées. Toutefois, alors que le Chariot de guerre est rapide et mobile, un hwacha réel devait être utilisé à l'arrêt et servait principalement à des fins défensives. De plus, la conception du Chariot de guerre comme une charrette à deux roues tirée par des chevaux ne s'inspire probablement pas d'unités historiques coréennes réelles, mais plutôt de chars civils de la Chine antique comme celui-ci. Une représentation distincte et plus fidèle du hwacha a été ajoutée plus tard sous la forme du Chariotfusée dans The Three Kingdoms.",
+  "Le Chariot de guerre d'élite emprunte des éléments de conception au Navire tortue d'élite, avec son toit blindé hérissé de pointes et la bannière à l'arrière.",
+  "Avec 13 d'attaque, un Chariot de guerre d'élite entièrement amélioré a la troisième attaque la plus élevée de toutes les unités à distance hors armes de siège et unités à poudre, derrière seulement l'Arambai d'élite et le Chu Ko Nu d'élite entièrement amélioré, avec respectivement 15 et 14.",
+  "Le Chariot de guerre est la seule unité unique d'archer de cavalerie sans Lignes de sang, et l'une des deux unités uniques d'archers de cavalerie sans Tactiques parthes (l'autre étant l'Archer de chamellerie des Berbères).",
+  "Avant la Definitive Edition, contrairement à la plupart des unités, dont l'icône montre généralement l'avant ou le haut du corps, l'icône du Chariot de guerre montrait leur partie inférieure (la roue)."
+ ]
+}

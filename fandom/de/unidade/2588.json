@@ -1,0 +1,38 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champi Runner",
+ "url": "https://ageofempires.fandom.com/wiki/Champi_Runner",
+ "visao": [
+  "Der Champi-Läufer ist eine Aufklärer-Infanterieeinheit in Age of Empires II: Definitive Edition - The Last Chieftains, die in der Kaserne vom Champi-Späher aufgerüstet werden kann, sobald die Feudalzeit erreicht ist. Er ist ein schneller, gegen Bogenschützen widerstandsfähiger Allrounder und kann außerdem Außenposten errichten. Er ist eine regionale Einheit und steht nur den Inka, Mapuche, Muisca und Tupi zur Verfügung.",
+  "Der Champi-Läufer füllt eine ähnliche Nische wie der Schwertkämpfer, besitzt aber Eigenheiten und Werte, die denen eines Adlerspähers ähneln und die Einheit für Überfälle befähigen. Im Vergleich zur Milizsoldaten-Linie hat der Champi-Läufer weniger Trefferpunkte und einen Punkt weniger Nahkampfangriff, was bedeutet, dass er gegen Nahkampfeinheiten schlechter abschneidet als die Milizsoldaten-Linie. Dafür erhält er einen Punkt mehr Durchschlagsrüstung, eine bessere Bewegungsgeschwindigkeit und eine beachtliche Sichtweite, sodass die Einheit gegen Fernkampfangriffe besser ist als die Milizsoldaten-Linie und folglich auch besser gegen Bogenschützen. Dennoch ist es weiterhin ratsam, Bogenschützeneinheiten zu meiden. Im Vergleich zu einem Adlerspäher haben sie weniger Trefferpunkte, aber mehr Angriff, und der Champi-Läufer hat außerdem +1 Angriff gegen Stoßinfanterie. Im Kampf gegen die Milizsoldaten-Linie verlieren sie, daher ist es auch ratsam, diese zu meiden.",
+  "Werte-mäßig sind sie dank +1 Angriff besser als der Champi-Späher, wenn es darum geht, Dorfbewohner zu schikanieren und Basen niederzureißen, auch wenn es in der Praxis stark vom Entwicklungsstand des Gegners abhängt, ob sie effizient sind. Dennoch ist die Aufwertung billig genug, um sich fast immer zu lohnen, besonders gegen Adlerspäher. Außerdem sind sie gegen Berittene Späher zwar einigermaßen effektiv, aber anfällig dafür, umzingelt zu werden, und sterben sehr leicht, wenn sie in der Unterzahl sind.",
+  "Champi-Läufer funktionieren am besten, wenn sie mit zusätzlichen Unterstützungstruppen gepaart werden. Eine gute Zusammensetzung für einen Überfalltrupp besteht aus etwa einem Dutzend Champi-Läufern, einigen Plänklern zum Kontern gegnerischer Bogenschützen und optional einigen Speerkämpfern, wenn der Gegner eine große Zahl Berittener Späher einsetzt (z. B. gegen die Franken). Da Mordlöcher in der Feudalzeit nicht verfügbar sind, lässt sich ihre Schwäche gegenüber Türmen umgehen, indem man im Zickzack zu den Fundamenten der Bauwerke läuft, wo die Türme die Einheiten nicht anvisieren können. Wenn möglich, kann das Beimischen mehrerer eigener Bogenschützen zu deutlich besseren Überfallergebnissen führen.",
+  "Wie Schwertkämpfer sollten Champi-Läufer beim Übergang zur Ritterzeit so schnell wie möglich aufgewertet werden, da der stark erweiterte Technologiebaum des Gegners ihm viele wirksame Konter liefert. Die Aufwertung der Champi-Späher-Linie ist teurer als die der Milizsoldaten-Linie, aber sie hat nur vier Aufwertungen, während die Milizsoldaten-Linie fünf hat.",
+  "Jede Zivilisation mit Zugang zum Champi-Läufer hat Besonderheiten, durch die sich der Einsatz leicht unterscheidet:",
+  "Inka-Champi-Läufer kosten in der Feudalzeit 20 % weniger Nahrung und sind dadurch etwas leichter auszubilden. Die Inka erhalten einen Steinrabatt auf den Außenposten.",
+  "Mapuche-Champi-Läufer haben +5 Trefferpunkte und sind damit gleichauf mit Schwertkämpfern, was sie widerstandsfähiger macht als ihre Gegenstücke der anderen südamerikanischen Zivilisationen.",
+  "Muisca-Champi-Späher haben in der Feudalzeit +1 Nahkampfrüstung, besitzen aber keine Brandstiftung. Das macht sie gegen andere Nahkampfeinheiten der Feudalzeit im Allgemeinen besser, aber gegen Gebäude weniger effektiv. Die Muisca haben Siedlungen, die in der Feudalzeit 10 Trefferpunkte pro Minute heilen, und das hilft dem Spieler bei seinem Rush in der Feudalzeit, denn seine Champi-Läufer können etwas Schaden einstecken, sich zur nächsten Siedlung zurückziehen und heilen.",
+  "Tupi-Champi-Läufer geben 15 % der in sie investierten Ressourcen zurück. Schlägt ein Überfall fehl und der Spieler verliert seine Champi-Läufer, bekommt er also einen Teil seiner Investition zurück."
+ ],
+ "historia": [
+  "Die Champi-Keule, meist mit einem runden oder sternförmigen Kopf aus Stein, Kupfer, Tumbaga oder sogar purem Gold, war eine beliebte Nahkampfwaffe. Sie richtete schweren Schaden an, blieb aber klein genug, um den Träger nicht zu verlangsamen. Diese Krieger waren schnell, richteten bei Überfällen großen Schaden an und erwiesen sich an der Front als zuverlässig. Durch Rüstungen und Schilde aus Baumwolle oder Lamawolle geschützt, waren sie widerstandsfähig gegen Fernangriffe mit gewöhnlichen Bögen oder Steinschleudern und damit vielseitige und gefürchtete Krieger."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Bei Veröffentlichung kosten Champi-Läufer 45 Nahrung, 25 Gold, werden in 30 Sekunden ausgebildet, haben einen Angriffsbonus von +1 gegen normale Gebäude und können einen Außenposten in 15 Sekunden errichten.",
+    "Die Aufwertung zum Champi-Krieger kostet 125 Nahrung, 100 Gold.",
+    "Mit Update 170934:",
+    "Champi-Läufer kosten 50 Nahrung, 25 Gold und werden in 40 Sekunden ausgebildet.",
+    "Der Angriffsbonus des Champi-Läufers gegen normale Gebäude wird auf 0 gesenkt.",
+    "Champi-Läufer können einen Außenposten in 25 Sekunden errichten.",
+    "Die Aufwertung zum Champi-Krieger kostet 200 Nahrung, 175 Gold.",
+    "Mit Update 177723 werden Champi-Läufer in 34 Sekunden ausgebildet, und die Aufwertung zum Champi-Krieger kostet 150 Nahrung, 175 Gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Champi-Läufer und der Adlerspäher sind die einzigen regionalen Einheiten, die in der Feudalzeit verfügbar sind."
+ ]
+}

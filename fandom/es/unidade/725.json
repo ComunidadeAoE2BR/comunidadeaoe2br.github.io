@@ -1,0 +1,84 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jaguar Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Jaguar_Warrior",
+ "visao": [
+  "El Guerrero jaguar es la unidad única de los Aztecas en Age of Empires II: The Conquerors. Es una unidad de infantería con un ataque antiinfantería que gana más ataque a medida que derrota unidades enemigas.",
+  "Los Guerreros jaguar se pueden mejorar a Guerreros jaguar de élite en la Edad Imperial.",
+  "Los Guerreros jaguar tienen un alto bonus de ataque antiinfantería. Eso les permite derrotar a cualquier otra unidad de infantería en combate uno contra uno, salvo a los Caballeros teutónicos y los Samurai, contra quienes quedan igualados con Guerras Floridas. Su velocidad de 1,0 (base) es mayor que la del Campeón (0,96), lo que los hace aún más eficaces para contrarrestarlos. Sin embargo, no son tan rentables contra otras unidades. Como la mayoría de la infantería, también sufren contra la caballería pesada.",
+  "Por desgracia para el Guerrero jaguar, enfrenta una fuerte competencia del Campeón azteca y del Onagro de asedio, que también son fuertes contra la infantería y además más versátiles. Por eso, normalmente solo vale la pena usarlos contra civilizaciones que dependen mucho de la infantería, ya que las opciones mencionadas son mejores contra otras unidades sin ser lo bastante peores como para marcar una diferencia significativa.",
+  "El Guerrero águila puede cubrir las debilidades del Guerrero jaguar contra Monjes, armas de asedio y arqueros a pie, ya que tiene un bonus de ataque contra Monjes y armas de asedio, y es muy eficaz contra arqueros a pie. El Guerrero jaguar cubre la principal debilidad del Guerrero águila, que es la infantería, así que forman un equipo excelente y son muy comunes en los ejércitos aztecas. No se debe descuidar el apoyo de Monjes para ambas unidades. La mayor amenaza para el combo de infantería azteca son los Artilleros manuales y los arqueros montados, así que los jugadores aztecas deberían considerar usar Onagros para contrarrestarlos si aparecen. Las Catafractas también pueden diezmar a la infantería azteca, pero los Monjes pueden convertirlas si es necesario.",
+  "Al enfrentarse a Samurai de élite, el Guerrero jaguar de élite con Guerras Floridas investigado puede derrotarlos en combate uno contra uno, pero el Samurai es en realidad más barato que el Guerrero jaguar (75 recursos contra 90 recursos), por lo que el Samurai es de hecho una respuesta rentable contra el Guerrero jaguar. Contra los Martillos de guerra se necesitan números mayores debido a la reducción de armadura que causan sus ataques. Contra los Espadachines urumi, los combates favorecen a los Guerreros jaguar, pero cuando se investiga Acero wootz, los Espadachines urumi ignoran la armadura cuerpo a cuerpo y empiezan a ganar la mayoría de las veces, incluso con recursos iguales. El Liao Dao es la única unidad única de infantería que puede, razonablemente, derrotar a los Guerreros jaguar en la mayoría de las circunstancias, por el daño de sangrado y la reflexión de daño con la Armadura laminada. Por suerte, en estos casos específicos, los Arbalesteros aztecas pueden aprovechar la baja armadura perforante de las unidades mencionadas antes.",
+  "Al ser lanzados, los Guerreros jaguar tenían 0 de armadura perforante. Se creía que la infantería pesada (Espadachines y equivalentes) era un contador lo bastante bueno contra la caballería. Así, el Guerrero jaguar podía ser un excelente contador tanto de la caballería como de la infantería. Sin embargo, esa suposición no era cierta. Su debilidad adicional ante los arqueros los hacía inutilizables. Incluso con la mejora de armadura perforante de The Forgotten, los Guerreros jaguar se consideraban una unidad de nicho. Con su aumento de PV, empezaron a verse en juego aquí y allá. Con la actualización 81058, recibieron otra mejora de su armadura perforante. Esto hace que los arqueros sean más bien un contador suave a larga distancia y, considerando que se mueven más rápido que los arqueros a pie, quizá no sean contrarrestados por ellos. Este cambio los hace muy versátiles, ya que tienen algo a su favor contra los tres tipos principales de unidades militares. Actualmente, los contadores duros de los Guerreros jaguar son las Catafractas, los Escorpiones, los Artilleros manuales y los Honderos.",
+  "Con la actualización 141935 se introdujo una revisión importante de los Guerreros jaguar, en la que su ataque base aumentó drásticamente de 10 (12 de élite) a 15 (19 de élite), pero el bonus de ataque contra infantería se redujo de +10 (+11 de élite) a +5 (+7 de élite); sin embargo, obtuvieron una nueva habilidad: ganar ataque adicional por cada unidad militar derrotada, hasta +4 de ataque. Esto los deja efectivamente igual contra las unidades de infantería, pero con una gran fuerza contra cualquier otra unidad, lo que les permite enfrentarse incluso a caballería fuerte como los Paladines, y hacer también un daño muy alto a los edificios. Por ejemplo, este ataque basta para matar Arbalesteros con todas las mejoras en solo 2 golpes. Una vez obtenido el aumento de ataque tras derrotar a 4 unidades militares, los Guerreros jaguar de élite con todas las mejoras pueden alcanzar 31 de ataque, pudiendo hacer más daño incluso que el Leitis de élite con 4 reliquias, mientras que el daño hecho contra la infantería es de 37."
+ ],
+ "historia": [
+  "Otro rango de combatiente azteca era el Guerrero jaguar, que estaba más pesadamente armado y acorazado que el Guerrero águila. Su papel probablemente era ser la infantería pesada del ejército y enfrentarse al cuerpo principal enemigo. Probablemente tenían ventaja en combate contra tropas más ligeras que fueran sorprendidas o lo bastante necias como para enfrentarse al Guerrero jaguar, más pesado. Estos guerreros llevaban tocados de jaguar y ropa que representaba la piel del jaguar. Se eligió el jaguar como tótem de los guerreros porque era el depredador más feroz de las selvas de Centroamérica. En combate usaban una espada con filo de obsidiana conocida como macana. Aunque carecía del poder de penetración de las armas de acero, la macana lograba mantener un filo afilado como una navaja. Los mejores Guerreros jaguar eran ascendidos a la categoría de élite. Eran veteranos de habilidad demostrada que portaban las mejores armas y eran los mejores soldados de combate disponibles."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Guerreros jaguar tienen 0 de armadura perforante.",
+    "Los Guerreros jaguar se entrenan en 20 segundos.",
+    "Los Guerreros jaguar tienen 50 puntos de vida.",
+    "Las unidades militares aztecas se crean un 18% más rápido.",
+    "Los Guerreros jaguar de élite tienen un bonus de ataque de +10 contra la infantería."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Guerreros jaguar tienen 1 de armadura perforante.",
+    "Los Guerreros jaguar de élite tienen un bonus de ataque de +11 contra la infantería."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Se elimina Rastreo; en su lugar, toda la infantería recibe +2 de línea de visión desde la Edad Feudal.",
+    "Con la actualización 42848, los Guerreros jaguar se entrenan en 12 segundos.",
+    "Con la actualización 37650, las unidades militares aztecas se crean un 11% más rápido."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005, los Guerreros jaguar tienen 65 puntos de vida."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, los Guerreros jaguar tienen 2 de armadura perforante."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 125283, las unidades militares aztecas se crean un 15% más rápido."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935:",
+    "El ataque del Guerrero jaguar (de élite) aumentó de 10 (12) a 15 (19).",
+    "El bonus de ataque del Guerrero jaguar (de élite) contra infantería disminuyó de +10 (+11) a +5 (+6).",
+    "El bonus de ataque del Guerrero jaguar (de élite) contra Condotieros disminuyó de +10 a +5 (+6).",
+    "Obtiene una habilidad por la cual su ataque aumenta en 1 por cada unidad eliminada, hasta 4 unidades."
+   ]
+  }
+ ],
+ "trivia": [
+  "En la HD Edition, a pesar de haber sido introducidos en The Conquerors, los Guerreros jaguar aparecen con un ícono de The Age of Kings en el Editor de escenarios.",
+  "En el ejército azteca, un Guerrero jaguar ōcēlōtl y un Guerrero águila cuāutli tenían el mismo rango y también se conocían como cuāuhocēlōtl (de la raíz cuāuh- «águila» y ocēlō «jaguar»). Para convertirse en cuāuhocēlōtl, un guerrero debía capturar al menos a cuatro cautivos. La distinción entre las dos órdenes meritocráticas es que los Guerreros jaguar nacían como plebeyos (macehualtin) o nobles, mientras que los Guerreros águila eran solo de cuna noble (pipiltin). En la Europa medieval, la analogía más cercana a un Guerrero jaguar azteca es un caballero que había nacido plebeyo, y la analogía europea medieval más cercana a un Guerrero águila es un caballero que pertenecía a una familia caballeresca o noble. Sin embargo, aunque la caballería medieval europea podía no ser hereditaria, un joven de cuna noble o caballeresca podía optar a ser caballero tras completar al menos 14 años de entrenamiento militar en otras casas nobles; mientras tanto, un joven de cuna plebeya debía procurarse por cualquier medio necesario su propio entrenamiento y, como mucho, podía llegar a ser hombre de armas, a menos que sus hazañas fueran tan sobresalientes que un noble decidiera armarlo caballero.",
+  "El sistema de cuatro rangos concedidos a los guerreros aztecas que capturaban enemigos se refleja en la nueva habilidad del Guerrero jaguar, que llega a su tope al derrotar a cuatro unidades enemigas.",
+  "La nueva habilidad introducida para los Guerreros jaguar con la actualización 141935 es la misma que se introdujo con la actualización 14.43676 en Age of Empires III para el Caballero Jaguar Prowl (Jaguar Prowl Knight), el Hadjuk, el Mosquetero del Norte (Northern Musketeer) y el Alabardero y el Mosquetero franceses (French Halberdier y Musketeer) tras enviar el French Royal Army, adoptando el concepto de ascensos en combate. Esta habilidad del Guerrero jaguar representa el sistema real de ascenso de rango de los guerreros aztecas al capturar prisioneros vivos para el sacrificio.",
+  "Los Guerreros jaguar de élite con Guerras Floridas y con 4 unidades militares derrotadas tienen el ataque más alto de cualquier unidad cuerpo a cuerpo del juego, con 31 de ataque.",
+  "Antes de la actualización 42848, el Guerrero jaguar era una de las unidades únicas menos usadas. Los Aztecas tienen respuestas concretas cuando se enfrentan a rushes de infantería, como Campeones con todas las mejoras y armas de asedio. Además, a pesar de su bonus de civilización, su producción seguía siendo demasiado lenta. El no élite es mucho más débil que el de élite, lo que motivó el ajuste del tiempo de entrenamiento y la mejora del no élite.",
+  "Tras la actualización 141935, el Guerrero jaguar gana una nueva habilidad para obtener ataque adicional por cada unidad militar derrotada, hasta +4, a la vez que obtiene un mayor ataque base, pero con el bonus de ataque contra infantería reducido, lo que lo hace más generalista en el combate cuerpo a cuerpo.",
+  "Antes de la Definitive Edition, el escudo del Guerrero jaguar tenía un diseño distinto que se parece mucho al actual ícono de la civilización azteca añadido en la Definitive Edition, que también cambió el patrón del escudo por otro diseño que también está presente en los escudos del Guerrero águila (de élite), y ambos se pueden encontrar en el Códice Mendoza. El ícono azteca puede verse en los escudos del Guerrero xólotl e Itzcóatl.",
+  "Desde la actualización 141935, los Guerreros jaguar de élite reciben un modelo único, con un traje de cuerpo completo (tlahuiztli) con el patrón de un jaguar (ocelotōtec) y un estandarte pamitl, y el patrón de su escudo cambió para ser el mismo que el emblema de la civilización azteca."
+ ]
+}

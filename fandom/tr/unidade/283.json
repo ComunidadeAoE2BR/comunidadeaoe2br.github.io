@@ -1,0 +1,71 @@
+{
+ "tipo": "unidade",
+ "titulo": "Cavalier (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Cavalier_(Age_of_Empires_II)",
+ "visao": [
+  "Süvari, Age of Empires II'de Şövalye'nin geliştirilmesiyle elde edilen ve İmparatorluk Çağı'na (Burgonyalılar için Kale Çağı'na) ulaşıldığında Ahır'da eğitilebilen ağır bir süvari birimidir. Süvari, selefinin güçlü yanları üzerine kurulur ve hem saldırı hem de can puanında %20 artış sağlar.",
+  "Yalnızca Sarazenler ve Danimarkalılar Şövalyelerini Süvarilere geliştiremez. Shu, Wei ve Wu için alternatif olarak Ağır Hei Guang Süvarisi vardır.",
+  "Süvariler hemen her ordu kompozisyonuna güçlü ve çok yönlü bir katkı sağlar. Yüksek saldırıları ve hızları baskın ve kuşatma hareketleri için onları çok uygun kılar; yüksek can puanı ve hasar direnci de cephe hattında menzilli birimler ile kuşatma makineleri için kusursuz bir canlı kalkan oluşturur.",
+  "Bir geliştirme olarak Süvari, +20 can puanı ve +2 saldırı kazandırır. Ucuz maliyeti sayesinde bu, erkenden alınabilecek çok iyi bir geliştirmedir.",
+  "Şövalye ile aynı zayıflıklardan muzdarip olan Süvariler, Teberli Piyadelere ve Ağır Deve Binicilerine karşı kesin şekilde yenilir ve Keşişler tarafından dönüştürülmeye karşı savunmasızdır.",
+  "Bazı medeniyetler Paladin'e geliştirebilse de Süvari çoğu zaman daha maliyet etkin bir seçimdir; özellikle altın arzının sınırlı olduğu 1v1 maçlarda. Oyuncunun ordu kompozisyonu ağır süvariye ağırlık vermiyorsa, Nesil ve Plaka Donatmalı Zırh ile Süvariler yeterli olmalıdır. Ancak menzilli saldırılara karşı dayanıklılıkları, Nesil'i olmayan ama Plaka Donatmalı Zırh'ı olan Bizanslı Paladinlerden bile belirgin biçimde düşüktür. Örneğin bir Süvariyi öldürmek için 35 Arbaletçi atışı veya 28 Ağır Okçu Süvari atışı yeterlidir; bu da Süvarileri genel olarak okçulara karşı zayıf bir karşı birim yapar, ancak yeterli sayıda olduklarında kendilerini tehdit eden daha kalabalık okçu grubunu azaltacak kadar dayanabilirler.",
+  "Paladin geliştirmesi olmayan bazı medeniyetlerin, muharebe gücünü veya maliyet etkinliğini artıran bir medeniyet bonusu ya da eşsiz teknolojisi vardır: Portekizlilerin Süvarisi %20 daha az altına mal olur; geliştirme ve onları etkileyen Demirci teknolojileri %25 daha hızlı araştırılır, böylece makul bir sürede sahaya sürülüp geliştirilebilirler. Berberilerin Süvarisi %20 daha ucuzdur ve bu, daha fazla Süvari üretmeye yardım eder. Plaka Donatmalı Zırh'tan yoksun olmalarına rağmen Polonyalılar, Szlachta Ayrıcalıkları teknolojisiyle yalnızca 60 yiyecek ve 30 altına mal olan Süvariler elde edebilir; bu da altın tükenmeye başladığında bile uygulanabilir bir seçenek sunar ve yakın dövüşte düşmanları ezmelerine imkân tanır. Birmanların Süvarisi, Manipur Süvarisi'ni araştırarak okçulara karşı ekstra saldırı kazanır; bu onu okçu birimlere karşı güçlü bir karşı birim yapar (ve Birmanların oyundaki en zayıf Akıncılardan bazılarına sahip olmasını telafi eder). Malililerin Süvarisi, Maden Eritme Ocağı'ndan yoksun olsa da Farimba'yı araştırarak +5 saldırı kazanır; bu da onu yakın dövüşte en güçlü ikinci Süvari yapar (tam geliştirilmiş sıradan bir Paladin'den bir saldırı puanı fazlası vardır).",
+  "Bulgarların Süvarisi, Üzengiler sayesinde %33 daha hızlı saldırır; bu da onu yakın dövüşte en güçlü Süvari yapar ve oyundaki süvari birimleri arasında (filler hariç) saniye başına en yüksek potansiyel hasara sahip olmasını sağlar; 4 Emanet toplanmış Litvanyalı Paladinleri bile geride bırakır (11,85 karşı 10,53). Romalıların Süvarisi, eğitim süresini üçte bir oranında kısaltan ve ayrıca 5 hücum saldırısı veren Komitatensler sayesinde oyundaki en hızlı eğitilen Süvaridir. Franklarınkinden bile hızlı eğitilir ve iyi bir hasar potansiyeline de sahiptir. Gürcistanlıların Süvarisi, Aznauri Süvarisi sayesinde yüksek zeminde savaşırken (Gürcü olmayan birimlere kıyasla) %20 daha az hasar alır, dakikada 14 can puanı yeniler ve 0,85 nüfus yeri kaplar; bu da onları belirli arazilerde çok işe yarar kılar, dayanıklılıklarını artırır ve geç oyunda nüfus yerinden tasarruf etmelerini sağlar. Vareg Süvarisi, medeniyet bonusu o teknolojinin etkisini %50 artırdığı için Nesil'li sıradan bir Süvariden 10 can puanı fazlasına sahiptir, Vendel Mirası ile çiğneme hasarı verir ve takım bonusu sayesinde piyadelere karşı bir bonus saldırıya da sahiptir.",
+  "Sicilyalıların Süvarisi, sırasıyla İlk Haçlı Seferi ve Hauberk teknolojileri sayesinde %40 daha az bonus hasar alır, daha yüksek dönüştürülme direncine ve bir Paladin'den +1 yakın dövüş / +1 delici zırh fazlasına (Savar ile aynı) sahip olabilir; bu da onu süvarinin olağan karşı birimlerine (Keşişler, Teberli Piyadeler ve Ağır Deve Binicileri) karşı en iyisi ve okçulara karşı ve baskınlarda çok daha iyisi yapar. Ancak yakın dövüşte yalnızca +1 yakın dövüş zırhı avantajı vardır ki bu pek bir şey ifade etmez. Dolayısıyla hem Malililerin hem de Bulgarların Süvarileri yakın dövüşte sıradan Paladinlere benzer performans gösterirken geliştirilmesi daha ucuzdur ve etkiyi diğer süvari birimleriyle de paylaşır; Sicilyalıların Süvarileri ise okçulara karşı ve baskınlarda sıradan Paladinlere benzer performans gösterir.",
+  "Paladin medeniyetleri arasında Burgonyalılar özel bir durumdur; çünkü Süvari geliştirmesini Kale Çağı'nda ve %50 daha ucuza araştırabilirler. Ancak Nesil'leri yoktur; bu teknoloji erken Kale Çağı için faydalı bir güç sıçraması olabilir ve erken İmparatorluk Çağı'nda Paladin'e kolay geçişi de sağlar. Kale Çağı'nda, iki Emanet'li Litvanyalı Şövalyelerle eşit güçtedirler; Süvari geliştirmesini araştırarak garanti +2 saldırı avantajına sahiptirler, oysa Litvanyalıların bu faydayı almak için harita kontrolüne ve Keşişlere yatırım yapması gerekir. Ancak Emanet bonusu daha uzun oyunlarda daha iyi ölçeklenir; üç Emanet'le Litvanyalı Şövalyeler daha güçlüdür. Bunun karşılığında, Nesil Feodal Çağ'da ya da Kale Çağı'na geçerken araştırılabildiği için Şövalyeler açısından fiilen 0 saniyede araştırılır, oysa Süvari geliştirmesini Kale Çağı'nda araştırmak için 80 saniye harcamak gerekir. Bu da Burgonyalıların en az 80 saniye boyunca vasat Şövalyelere sahip olduğu ve Ahırlarından birinin hiçbir birim üretmediği anlamına gelir."
+ ],
+ "historia": [
+  "Şövalyeler arasında feodal rütbeye ve savaş yeteneğine dayalı bir hiyerarşi vardı. Mütevazı bir şövalye, savaş alanındaki takdirler, turnuva zaferleri veya evlilik yoluyla büyük bir toplumsal konuma ulaşabilirdi. Seçkin şövalyeler, Jartiyer Nişanı ya da Altın Post Nişanı gibi önemli tarikatların üyesi yapılırdı. Bu tür seçkin kişiler chevalier veya cavalier olarak bilinirdi. İlk cavalier'ler siyasi güçleri ve savaş yetenekleri nedeniyle seçilirdi. Yüzyıllar geçtikçe bu tarikatlar daha çok toplumsal bir seçkinler topluluğuna dönüştü."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Süvari geliştirmesinin araştırılması 100 saniye sürer.",
+    "Persler: Süvarilerini Paladinlere geliştirebilir."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgarlar: Başlangıçta Üzengiler yalnızca Konnik ve Gözcü Süvari hatlarına fayda sağlıyordu ve Bulgarlar Paladin geliştirmesine erişebiliyordu. 36906 güncellemesiyle tüm süvariler Üzengilerden fayda sağlar, ancak Bulgarlar Paladin geliştirmesine erişimi kaybeder.",
+    "Litvanyalılar: Başlangıçta Şövalye ve Leitis hatları, bir Manastır'a yerleştirilen her Emanet için +1 saldırı kazanıyordu ve sınır +5 idi. 34055 güncellemesiyle sınır +4'e düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Sicilyalılar: 51737 güncellemesiyle Hauberk, Scutage'in yerini alır."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persler: Paladin geliştirmesinin yerini alan Savar geliştirmesi eklendi. 1.000 yiyecek, 600 altına mal olur ve araştırılması 150 saniye sürer.",
+    "99311 güncellemesiyle:",
+    "Süvari geliştirmesinin araştırma süresi 80 saniyeye düşürüldü.",
+    "Persler: Savar geliştirmesinin araştırılması 160 saniye sürer."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Persler: 153015 güncellemesiyle Savar geliştirmesi 1.200 yiyecek, 600 altına mal olur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Definitive Edition'dan önce Şövalye hattı, oyunda hiçbir saldırı bonusu olmayan yalnızca dört birimden biriydi (diğerleri Milis, Boyar ve Kaplumbağa Gemi idi).",
+  "Simgesinde kılıcını sol elinde tutarken görünür, oyunda ise sağ elinde tutar.",
+  "Saldırı bakımından (19) Malililerin Süvarisi sıradan Paladinleri geride bırakır ve tüm süvari birimleri arasında en yüksek beşinci saldırıya sahiptir; yalnızca 4 Emanet toplanmış Litvanyalı Paladin (20), Kmer Elit Savaş Fili (21), 2 veya daha fazla Emanet toplanmış Elit Leitis (20 ila 22) ve Elit Savaş Fili (24) onu geçer.",
+  "Bulgarların Süvarisi, 1,35'lik yeniden doldurma süresiyle tüm süvariler arasında ve oyundaki tüm yakın dövüş birimleri arasında en hızlı saldırıya sahiptir.",
+  "Tarihsel olarak cavalier (veya chevalier), tüm şövalyeler için kullanılan genel bir Gallo-Romen terimiydi.",
+  "Avrupa şövalyeliği açısından tarihsel doğruluk adına, oyundaki Şövalye \"Knight Bachelor\" (daha yüksek rütbeli bir soylunun sancağı altında savaşan) olarak adlandırılabilir; oyundaki Süvari ise daha uygun biçimde \"Knight Banneret\" (kendi sancağı altında savaşan) olarak adlandırılabilir.",
+  "İronik biçimde, İngilizcedeki \"Cavalier\" (Süvari) terimi zırhlı şövalyeyi tanımlamak için nadiren kullanılır ve genellikle İngiliz İç Savaşı'ndaki Kralcıları anlatan terim olarak hatırlanır.",
+  "İlk olarak İmparatorluk Çağı'nda (Burgonyalılar hariç) kullanılabilir olmasına rağmen, Süvari'nin kalkanı daha çok Kale Çağı simgesine ve Kale Çağı'ndaki Uzun Kılıçlı'nın kalkanına benzer.",
+  "Definitive Edition'dan önce Süvariler koşarken (baktıkları yöne bağlı olarak) kılıçlarını tek elle tutuyordu, ancak bekleme veya saldırı animasyonunda diğer elle tutuyorlardı.",
+  "Definitive Edition'da Süvari ve Paladin'in bindiği atların bacakları gür tüylüdür; bu muhtemelen modern iri yapılı atlardan etkilenmiştir; oysa Orta Çağ'ın en güçlü savaş atları olan \"destrier\"ler bile alt bacaklarında kısa tüylerle çizilirdi.",
+  "Bulgarlar ve Malililer Paladin'e geliştiremez, ancak eşsiz teknolojileri araştırıldığında Süvarileri hâlâ Bizanslı ve Keltli Paladinleri yenebilir. Dawn of the Dukes'tan önce, dört Emanet'li bir Litvanyalı Süvari, bire bir savaşta bir Burgonyalı Paladin'i yenmek için Paladin geliştirmesine ihtiyaç duymuyordu.",
+  "Süvari'nin temel istatistikleri oyunun çıkışından beri hiç değişmemiştir."
+ ]
+}

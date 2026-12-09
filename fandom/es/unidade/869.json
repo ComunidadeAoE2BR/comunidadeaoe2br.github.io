@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Magyar Huszar",
+ "url": "https://ageofempires.fandom.com/wiki/Magyar_Huszar",
+ "visao": [
+  "El Huszár magiar es la unidad única de los Magiares en Age of Empires II HD: The Forgotten. Es una unidad de caballería ligera con un bonus de ataque contra armas de asedio.",
+  "Como su coste de 45 de oro se puede convertir en comida investigando la tecnología Ejército corviniano, los Huszáres magiares se consideran unidades basura.",
+  "Los Huszáres magiares se pueden mejorar a Huszáres magiares de élite en la Edad Imperial.",
+  "Los Huszáres magiares son comparativamente baratos. Pese a ello, tienen un ataque considerable, son rápidos y tienen un bonus de ataque contra armas de asedio, lo que los convierte en un contraataque ideal contra unidades de asedio. Además, atacan deprisa, golpeando una vez cada 1,8 segundos. En la rama de caballería, ese valor solo lo igualan los Caballeros y las Catafractas. También se entrenan rápido, aunque sigue siendo más fácil producir Húsares en varios Establos que producir Huszáres magiares en Castillos.",
+  "Los Huszáres magiares son un excelente complemento para los Arqueros a caballo. Pueden ocuparse fácilmente de las armas de asedio enemigas y de los Hostigadores de élite, que son grandes debilidades de los Arqueros a caballo, y dejan a estos el camino libre para encargarse de todo lo demás. Sin embargo, los Jinetes de camello pueden ser una amenaza. Los Piqueros infligen de forma natural un enorme daño adicional tanto al Arquero a caballo como al Huszár magiar, pero normalmente no pueden hacer más que ahuyentarlos por su poca velocidad y su alcance nulo.",
+  "En combate contra unidades cuerpo a cuerpo, sin embargo, el ataque y la armadura mediocres del Huszár magiar hacen que sea casi imposible derrotar a nada en combate uno contra uno. Pero, teniendo en cuenta su bajo coste, siguen siendo relativamente rentables contra la mayoría de ellas.",
+  "Su bajo coste, su alta velocidad y su ataque decente los hacen ideales para hostigar. Aquí el Húsar les hace competencia por su enorme línea de visión, su facilidad de creación en los Establos y su menor coste. Los Huszáres magiares tampoco son ni de lejos tan eficaces contra los Monjes como los Húsares normales, ya que carecen de su resistencia a la conversión y de su daño adicional contra Monjes. Por la diferencia en la tasa de recolección entre el oro y la comida, los Huszáres magiares son una unidad de hostigamiento más eficaz en la Edad de los Castillos que la Caballería ligera. También matan a un Aldeano con Telar en 4 ataques, mientras que la Caballería ligera necesita 5 golpes. En la Edad Imperial, los Huszáres magiares de élite son mejores que los Húsares normales para hostigar: matan a un Aldeano con Telar en 3 golpes en lugar de los 4 del Húsar, y es probable que para entonces cuenten con el beneficio del Ejército corviniano."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Huszáres magiares (de élite) tienen 70 (85) puntos de vida y 9 (10) de ataque.",
+    "Los Huszáres magiares se entrenan en 16 segundos y cuestan 80 de comida y 10 de oro.",
+    "Mercenarios elimina el coste de oro de los Huszáres magiares."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Mercenarios pasa a llamarse Ejército corviniano."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 95810:",
+    "Los Huszáres magiares se entrenan en 14 segundos y cuestan 35 de comida y 45 de oro.",
+    "Los Huszáres magiares no de élite tienen 75 puntos de vida.",
+    "El efecto del Ejército corviniano pasa de que los Huszáres magiares no cuesten oro a que el coste de oro del Huszár magiar se sustituya por un coste adicional de comida (el resultado neto de 80 de comida no cambia)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015:",
+    "Los Huszáres magiares (de élite) tienen 80 (90) puntos de vida y 10 (11) de ataque.",
+    "Los Huszáres magiares se entrenan en 12 segundos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, el tiempo de entrenamiento del Huszár magiar aumenta a 18 segundos (el de élite no cambia)."
+   ]
+  }
+ ],
+ "trivia": [
+  "El escudo del Huszár magiar se parece mucho al icono de la civilización magiar.",
+  "En la beta tenían 1 punto más de ataque que en el lanzamiento. Esto se revirtió en la actualización 153015.",
+  "Con una velocidad de 1,65 al investigar Ganadería, el Huszár magiar es la segunda unidad terrestre única más rápida, solo por detrás del Jinete shrivamsha.",
+  "Con 15 de ataque y el Ejército corviniano investigado, el Huszár magiar de élite tiene el segundo ataque más alto entre todas las unidades basura, solo por detrás del Espadachín de mandoble malayo con Leva en masa (con 16 de ataque).",
+  "El Huszár magiar lleva a un lado un arco (posiblemente un Arco recurvo) que es solo de adorno (no usa la mecánica de la Ratha de cambiar su arma de ataque).",
+  "El primer modelo del Huszár magiar probablemente inspiró el de Pirro en Return of Rome."
+ ]
+}

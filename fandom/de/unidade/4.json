@@ -1,0 +1,88 @@
+{
+ "tipo": "unidade",
+ "titulo": "Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Archer_(Age_of_Empires_II)",
+ "visao": [
+  "Der Bogenschütze ist eine Fußbogenschützeneinheit in Age of Empires II, die im Schießstand ausgebildet werden kann. Obwohl er wenig Angriff, wenige Trefferpunkte und wenig Rüstung hat, gleicht er das durch seinen Fernangriff aus, der bei gleichwertigen Upgrades die meiste feindliche Infanterie mühelos dezimieren kann.",
+  "Bogenschützen sind dank ihres Fernangriffs in der Feudalzeit äußerst fähige Überfalleinheiten. Damit können sie feindliche Infanterie wie Schwertkämpfer oder Speerkämpfer mühelos abschießen und die feindliche Wirtschaft stören, indem sie die Dorfbewohner bedrängen. Gegen alle Gebäude, Berittene Späher und Plänkler sind sie jedoch äußerst unwirksam. Bogenschützen sind oft die bevorzugte Rush-Einheit der Feudalzeit, weil sie die wirksamste Einheit der Feudalzeit gegen Dorfbewohner sind (dank ihrer Reichweite, die schnelle Tötungen ermöglicht und kleine, schnell gebaute Mauern wirkungslos macht) und keine Nahrung kosten, sodass der Spieler Nahrung für den Aufstieg in die Ritterzeit ansparen kann. Weil sie jedoch mehr Investition und höhere Stückzahlen erfordern als Schwertkämpfer oder Berittene Späher, eröffnen die meisten Zivilisationen in den frühen Phasen der Feudalzeit mit diesen beiden Einheiten.",
+  "Die Konter der Feudalzeit gegen Bogenschützen (Späher und Plänkler) sind recht nahrungsintensiv und verzögern den Aufstieg des verteidigenden Spielers in die Ritterzeit erheblich, wenn er nicht darauf vorbereitet ist. Mittelgroße bis große Gruppen von Bogenschützen sind äußerst gute frühe Störsoldaten, da auf beiden Seiten keine Ritter vorhanden sind. Auch im mittleren Spielverlauf können sie noch wirksam sein, aber ihre Stärke schwindet rasch mit dem Auftauchen nicht nur von Rittern, sondern auch von Skorpionen und Mangen. Viele frühe Rush-Strategien wie der Turm-Rush können erfolgreicher werden, wenn sie von Bogenschützen unterstützt werden, da diese in den angreifenden Türmen stationiert werden können und die Zahl der abgefeuerten Pfeile erhöhen.",
+  "Ihr Fernangriff kann auch bei der Verteidigung gegen einen frühen Überfall hilfreich sein. Wenn sie in Beobachtungstürmen stationiert oder hinter einer Mauer aufgestellt werden, können sie sehr wirksam sein."
+ ],
+ "historia": [
+  "Der Bogen blieb auch nach dem Fall Roms eine wichtige Militärwaffe, wenn auch weniger in den von dichten Wäldern bedeckten Gebieten Europas. Bogenschützen konnten aus der Ferne kämpfen, hinter Mauern oder anderer Deckung und aus dem Hinterhalt. Im Angriff waren sie in der Schlacht meist nicht entscheidend, weil sie dem Feind nicht wie die Infanterie physisch Boden abnehmen konnten. Sie dienten hauptsächlich als Verteidigungstruppen und als leichte Truppen, die die feindlichen Formationen vor dem entscheidenden Moment des Nahkampfs der Armeen aufbrachen. Wenn Pfeilsalven vor dem Zusammenstoß Verluste verursachen und die Kampfmoral des Feindes aufzehren konnten, hatten die eigenen Truppen bessere Chancen, den Willen des Feindes zu brechen und zu siegen. Bogenschützen waren auch bei der Verteidigung wie beim Angriff auf eine Burg sehr nützlich."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Bogenschützen werden in 27 Sekunden ausgebildet.",
+    "Das Upgrade Armbrustschütze kostet 125 Nahrung, 75 Gold.",
+    "Bogenschützen haben keinen besonderen Angriffsbonus gegen Speerkämpfer."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Bogenschützen werden in 35 Sekunden ausgebildet.",
+    "Bogenschützen erhalten einen Angriffsbonus von +2 gegen Speerkämpfer. Mit Patch 1.0b wurde er auf +3 erhöht."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italiener: Pavese betrifft Bogenschützen nicht.",
+    "Maya: Obsidianpfeile eingeführt. Sie geben Bogenschützen +4 Angriff gegen normale Gebäude."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italiener: Pavese betrifft Bogenschützen.",
+    "Maya: Obsidianpfeile geben Bogenschützen +6 Angriff gegen normale Gebäude. Mit Patch 4.8 erhalten Bogenschützen außerdem +6 Angriff gegen Steinverteidigung."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Perser: Kamandaran eingeführt, wodurch Bogenschützen 50 Holz kosten. Mit Update 34699 kosten Bogenschützen mit Kamandaran 60 Holz."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: Obsidianpfeile entfernt."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 66692 kostet das Upgrade Armbrustschütze 175 Nahrung, 125 Gold."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 125283 kostet das Upgrade Armbrustschütze 175 Nahrung, 100 Gold."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Italiener: Mit Update 141935 wird Pavese entfernt, und sein Effekt ist nun ein Zivilisationsbonus."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit Update 162286 kosten Bogenschützen mit Kamandaran 50 Holz."
+   ]
+  }
+ ],
+ "trivia": [
+  "Was das Holz betrifft, sind die Einheiten der Linie des Bogenschützen die billigsten Bogenschützen im Spiel.",
+  "Mit 30 hat der Bogenschütze die wenigsten Trefferpunkte aller Militäreinheiten, gleichauf mit dem Plänkler und dem Karambitkämpfer; der Dorfbewohner ist die einzige ausbildbare Einheit mit weniger Trefferpunkten (25 ohne Webstuhl).",
+  "Die Einheiten der Linie des Bogenschützen sind die einzigen gewöhnlichen Bogenschützeneinheiten ohne Grundrüstung gegen Nahkampf und Stiche.",
+  "In Vorabversionen von Age of Empires II waren Bogenschützen und Armbrustschützen zwei getrennte Linien. Bogenschützen waren billige, schnell feuernde, ungenaue und schwache Wegwerfeinheiten und bestanden aus dem Bogenschützen selbst und dem Kompositbogenschützen. Armbrustschützen waren teuer, kosteten Holz und Gold, feuerten langsamer, waren genauer und verursachten hohen Schaden.",
+  "Im echten Leben verbraucht die Ausbildung eines Bogenschützen mehr Zeit und Ressourcen als die eines Armbrustschützen."
+ ]
+}

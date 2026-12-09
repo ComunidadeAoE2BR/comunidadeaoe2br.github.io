@@ -1,0 +1,86 @@
+{
+ "tipo": "unidade",
+ "titulo": "War Wagon (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/War_Wagon_(Age_of_Empires_II)",
+ "visao": [
+  "Der Kriegswagen ist die erste einzigartige Einheit der Koreaner in Age of Empires II: The Conquerors. Er ist ein berittener Bogenschütze mit sehr hoher Fernkampfrüstung und sehr vielen Trefferpunkten. Er verschießt Bolzen wie eine Kriegsgaleere, verursacht aber im Gegensatz zum Skorpion keinen durchschlagenden Schaden.",
+  "Kriegswagen können in der Imperialzeit zu Elite-Kriegswagen aufgerüstet werden.",
+  "Kriegswagen funktionieren wie wuchtigere Arbalestenschützen mit schnellerer Bewegung. Das macht sie entweder als Fernkampfunterstützung, als Fleischschild oder sogar in beiden Rollen gleichzeitig nutzbar. Als Fernkampfunterstützung können Kriegswagen hinter Nahkampfeinheiten wie Hellebardieren platziert werden. Sie sind stark gegen gegnerische Bogenschützen, wobei Kamelbogenschützen und Genueser Armbrustschützen Ausnahmen sind. Die höheren Kosten des Kriegswagens bedeuten jedoch, dass man ihre Widerstandsfähigkeit ausnutzen sollte. Ihre Rolle unterscheidet sich von der typischer berittener Bogenschützen insofern, als sie wegen ihrer langsameren Bewegungsgeschwindigkeit und Feuerrate nicht für Hit-and-Run-Taktiken gedacht sind. Stattdessen verhalten sie sich ähnlich wie Elefantenbogenschützen, als wuchtige Fernkampfeinheiten, die ein Gebiet halten oder vorstoßen sollen. Dank ihrer Masse können sie auch den meisten Pfeilbeschuss gegnerischer Verteidigungsanlagen wegstecken und Dorfbewohner innerhalb der Reichweite eines gegnerischen Dorfzentrums angreifen.",
+  "Als Fleischschilde können Kriegswagen an der Frontlinie platziert werden, unterstützt von Raketenkarren und Belagerungskanonen dahinter. Im Vergleich zu Nahkampfeinheiten ist der größte Vorteil des Kriegswagens als Frontlinientruppe sein Fernkampfangriff, der es ihm erlaubt, gegnerische Truppen anzugreifen, ohne sie zu verfolgen und die Formation zu brechen. Gegen Hellebardiere und Kamelreiter sollten Kriegswagen jedoch nicht als Frontlinientruppen eingesetzt werden. Elite-Plänkler verursachen ebenfalls Bonusschaden gegen Kriegswagen, doch wenn sie nicht stark in der Überzahl sind, setzen sich die Kriegswagen durch. Auch Paladine, Kriegselefanten und Elefantenreiter können Kriegswagen überwältigen, sollten sich aber vor Hellebardieren in Acht nehmen. Die beiden Letztgenannten werden durch ihre geringe Geschwindigkeit gehemmt und sind weniger geeignet als Kamelreiter oder die Ritter-Linie, um ein Gefecht zu erzwingen. Ghulams, Adlerkrieger und Huskarle können Kriegswagen wegen ihrer hohen Fernkampfrüstung und ihres hohen Angriffs dezimieren, besonders wenn man ihre Angriffsboni einrechnet. Schließlich sind Kriegswagen wegen des fehlenden Ketzerei anfällig dafür, von gegnerischen Mönchen bekehrt zu werden, was bei ihrem hohen Wert schwer wiegt. Obwohl ein Kriegswagen im 1-gegen-1 einen Kamelbogenschützen dank deutlich höherer Trefferpunkte besiegt, ist es dennoch nicht ratsam, Kamelbogenschützen mit Kriegswagen entgegenzutreten, da diese hohen Bonusschaden verursachen und deutlich billiger sind.",
+  "Wegen ihrer kräftigen Werte und ihrer ordentlichen Geschwindigkeit eignen sich Kriegswagen durchaus als Einheiten für Raubzüge. Außerdem haben sie einen nützlichen Angriffsbonus gegen Gebäude, sodass konzentriertes Feuer Gebäude recht schnell zerstören kann, und das alles, während sie gegnerischen Pfeilbeschuss einstecken. Auf Karten mit schmalen Wegen (z. B. Schwarzwald) können Kriegswagen ihre große Größe und Kollisionsbox nutzen, um den Weg zu verstopfen, gegnerische Truppen am Vorrücken zu hindern und etwas Zeit zu gewinnen.",
+  "Onager, Belagerungskanonen und sogar Triboks können Kriegswagen erheblichen Schaden zufügen, denn diese haben wegen ihrer Schwerfälligkeit und ihrer großen Kollisionsgröße Schwierigkeiten auszuweichen, wobei dieselbe Größe aber auch verhindert, dass viele Kriegswagen gleichzeitig Schaden nehmen. Koreaner können Belagerungskanonen einsetzen, um die gegnerische Belagerung zu kontern. Außerdem erschwert die große Kollisionsbox das Mikromanagement schon bei kleinen Gruppen, und bei großen Gruppen schränkt sie die Reichweite stark ein, anders als andere Bogenschützeneinheiten, die sich auf engem Raum zusammendrängen können. Und obwohl sie berittene Bogenschützen sind, funktionieren Hit-and-Run-Taktiken mit Kriegswagen wegen ihrer großen Größe, ihrer vergleichsweise geringen Geschwindigkeit und ihrer hohen Angriffsverzögerung nicht sehr gut. Außerdem ist zu beachten, dass Kriegswagen trotz ihrer Trefferpunkte gegen Nahkampfeinheiten weiterhin verwundbar sind.",
+  "All diese Faktoren sollten beim Einsatz von Kriegswagen berücksichtigt werden, weshalb der Spieler bereit sein sollte, diese Einheiten klug und sorgfältig einzusetzen."
+ ],
+ "historia": [
+  "Das koreanische Königreich Koryo wurde oft von allen Seiten angegriffen: von China, von Barbarenzivilisationen im Norden wie den Mongolen und von Seeräubern. Um zu überleben, brauchte es ein starkes Militär. Aus spärlichen Aufzeichnungen gibt es Hinweise darauf, dass die Koryo innovative Krieger waren und vielleicht als Erste Raketen im Kampf und Wagen irgendeiner Art einsetzten. Kolonnen dieser Wagen konnten in offenem Gelände zu vorübergehenden Befestigungen angeordnet werden und boten so eine bewegliche, aber beträchtliche Verteidigungsstellung gegen berittene Feinde. So entstand der Kriegswagen, ein klassischer Streitwagen mit Sensenklingen und eine bewegliche Festung, von der aus Bogenschützen mit etwas Schutz schießen konnten."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Kriegswagen werden in 25 Sekunden ausgebildet.",
+    "Kriegswagen kosten 80 Holz, 60 Gold.",
+    "Kriegswagen haben 3 Fernkampfrüstung.",
+    "(Elite-)Kriegswagen haben 5 (6) Reichweite.",
+    "(Elite-)Kriegswagen verursachen +4 Bonusschaden gegen die Rüstungsklasse Rammböcke und +5 gegen normale Gebäude.",
+    "Mit dem Patch 1.0b:",
+    "Kriegswagen kosten 120 Holz, 60 Gold.",
+    "(Elite-)Kriegswagen haben 4 (5) Reichweite.",
+    "Der Bonusschaden der Kriegswagen gegen Rammböcke wurde entfernt."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Kriegswagen kosten 110 Holz, 60 Gold.",
+    "Kriegswagen werden in 21 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Die Rüstungsklasse Berittene Bogenschützen wurde den Kriegswagen hinzugefügt."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Anfangs kosteten Kriegswagen -15 % Holz (94 Holz). Mit dem Update 39284 betragen die Grundkosten des Kriegswagens 115 Holz, 60 Gold, und er kostet -20 % Holz (92 Holz).",
+    "Koreaner: Mit dem Update 42848 sind die Technologien für Bogenschützenrüstung kostenlos."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit dem Update 61321 betragen die Grundkosten der Kriegswagen 125 Holz (100 Holz nach dem Zivilisationsbonus) und 60 Gold.",
+    "Mit dem Update 66692 erhalten Kriegswagen -1 gegen Berittene Bogenschützen."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit dem Update 87863 betragen die Grundkosten des Kriegswagens 200 Holz, 60 Gold, und der Zivilisationsbonus senkt die Holzkosten um 50 %, sodass die Kosten nach dem Bonus unverändert bleiben."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit dem Update 141935 verursacht der (Elite-)Kriegswagen +2 gegen normale Gebäude."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit dem Update 169123 wurde die Fernkampfrüstung des Kriegswagens von 3 auf 2 gesenkt."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bei seiner Veröffentlichung in The Conquerors war der Kriegswagen die Bogenschützeneinheit mit den meisten Trefferpunkten. Seit der Veröffentlichung von The Forgotten gehört dieser Titel jedoch dem Elefantenbogenschützen.",
+  "Der Kriegswagen hat nur zwei Räder und ist damit ein Karren. Er wurde vom Hwacha inspiriert, einem hölzernen Karren aus der Joseon-Zeit, der Salven von Raketenpfeilen abfeuern konnte. Während der Kriegswagen jedoch schnell und beweglich ist, musste ein echter Hwacha stationär bedient werden und wurde hauptsächlich zur Verteidigung eingesetzt. Außerdem beruht das Design des Kriegswagens als zweirädriger, von Pferden gezogener Karren wahrscheinlich nicht auf tatsächlichen koreanischen historischen Einheiten, sondern auf antiken chinesischen Zivilwagen wie diesem. Eine eigene, passendere Darstellung des Hwacha wurde später in Form des Raketenkarrens in The Three Kingdoms hinzugefügt.",
+  "Der Elite-Kriegswagen übernimmt Designelemente vom Elite-Schildkrötenschiff in Form des gepanzerten Stacheldachs und des Banners am Heck.",
+  "Mit 13 Angriff hat ein voll aufgerüsteter Elite-Kriegswagen den dritthöchsten Angriff aller Fernkampfeinheiten außerhalb von Belagerungswaffen und Schwarzpulvereinheiten, nur hinter dem Elite-Arambai und dem voll aufgerüsteten Elite-Chu Ko Nu mit 15 bzw. 14.",
+  "Der Kriegswagen ist die einzige einzigartige Einheit unter den berittenen Bogenschützen ohne Zuchtauswahl und eine von zwei einzigartigen berittenen Bogenschützeneinheiten ohne Parthisches Manöver (die andere ist der Kamelbogenschütze der Berber).",
+  "Vor der Definitive Edition zeigte das Symbol des Kriegswagens im Gegensatz zu den meisten Einheiten, deren Symbole meist die Vorderseite oder den oberen Teil des Körpers zeigen, den unteren Teil (das Rad)."
+ ]
+}

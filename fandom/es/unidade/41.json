@@ -1,0 +1,61 @@
+{
+ "tipo": "unidade",
+ "titulo": "Huskarl (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Huskarl_(Age_of_Empires_II)",
+ "visao": [
+  "El Huscarle es la unidad única de los Godos en Age of Empires II: The Age of Kings. Es una unidad de infantería muy resistente a los ataques perforantes.",
+  "Los Huscarles pueden mejorarse a Huscarles de élite en la Edad Imperial.",
+  "Los Huscarles son unidades de infantería con un ataque y una velocidad decentes, pero su mayor activo es su alta armadura perforante base. Esto los convierte en una de las mejores unidades de incursión del juego y en una auténtica pesadilla para los arqueros (incluso infligen una gran cantidad de ataque contra arqueros). Su armadura perforante, su bonificación de ataque base contra edificios y la bonificación de civilización goda de infantería anti-edificios hacen que los Huscarles puedan destruir un Castillo con un esfuerzo mínimo.",
+  "Como toda unidad única, requieren un Castillo para crearse. Aunque Anarquía lo alivia al permitir que los Cuarteles entrenen Huscarles, los Godos siguen necesitando un Castillo para la tecnología. Esto significa que un oponente puede acumular un grupo de arqueros mucho antes de que el jugador godo tenga la oportunidad de responder con Huscarles, y por ello los Hostigadores de élite seguirán siendo necesarios contra los arqueros antes de que el jugador pueda crear un Castillo. Incluso una vez que los Huscarles están en el campo, pueden tener dificultades para acercarse a un gran grupo de arqueros sin suficiente cantidad, por lo que debe evitarse enviarlos con cuentagotas contra el enemigo en la Edad de los Castillos. Sin embargo, una vez investigadas Movilización y Anarquía, los Godos pueden producirlos en cantidad suficiente para arrollar con facilidad a casi cualquier ejército de arqueros.",
+  "Con 0 de armadura cuerpo a cuerpo base y relativamente pocos puntos de vida, no se recomiendan para ningún combate cuerpo a cuerpo, salvo quizá contra otras unidades cuerpo a cuerpo débiles (incluidos los Jinetes de camello, la Caballería ligera, los Alabarderos y los Guerreros águila). Los Godos pueden poner Huscarles muy baratos y con rapidez, así que aún pueden abrumar a unidades cuerpo a cuerpo estándar (como los Paladines o los Campeones) por pura cantidad. En general, sin embargo, es más rentable en costo y en población crear Campeones y Alabarderos para contrarrestar a las unidades cuerpo a cuerpo.",
+  "En general deben evitarse las unidades cuerpo a cuerpo con más armadura (Boyardo, Caballero teutónico), con bonificación de ataque contra Huscarles (Guerrero jaguar, Catafracta, Samurai) o simplemente con un alto daño (Shotelai, Leitis, Martillo de guerra (que además puede reducir su alta armadura perforante con sus ataques), Espadachín urumi). Los Elefantes de guerra y los Elefantes de combate también pueden diezmarlos gracias a sus muchos puntos de vida, sus ataques potentes y su daño de área, pero deben tener cuidado con los Alabarderos, que suelen formar parte de la composición del ejército de un jugador godo. Las unidades cuerpo a cuerpo a distancia, es decir, los Lanzadores de hachas, las Guardianas gbeto, los Mamelucos y los Lanzadores de chakrams, también son eficaces contra los Huscarles, ya que ni reciben daño adicional ni su ataque se ve reducido por la armadura perforante del Huscarle.",
+  "Los Onagros también pueden ser una amenaza, ya que infligen un alto daño de tipo cuerpo a cuerpo y un gran daño de área. Los Escorpiones, en cambio, no son eficaces, ya que infligen un daño perforante mediocre y pueden manejarse fácilmente si no están bien protegidos. Los Cañones de salvas y los Carros de guerra husitas tampoco son eficaces por su bajo daño de proyectil. Los Artilleros manuales y los Honderos pueden ser eficaces contra los Huscarles por su bonificación de ataque y su largo alcance, pero como ambas unidades reciben un enorme daño adicional (un Huscarle de élite las mata en dos golpes), deben usarse en masa o protegidas por unidades cuerpo a cuerpo para ser eficaces. Los Arqueros arco compuesto también ignoran la armadura perforante del Huscarle, pero su menor alcance y el daño adicional que recibirán de los Huscarles hacen que el Huscarle siga siendo un contraataque eficaz. Los Chu ko nu pueden ser difíciles de enfrentar si están en un grupo grande, ya que sus proyectiles adicionales se sumarán incluso contra la armadura perforante del Huscarle, pero morirán rápido si los Huscarles logran cerrar la distancia."
+ ],
+ "historia": [
+  "Entre las tribus germánicas que invadieron el Imperio romano de Occidente y dieron paso a la Alta Edad Media, incluidos los godos, los jefes tribales mantenían un séquito personal de guerreros conocidos como huscarles. Estos hombres servían fanáticamente a sus jefes a cambio de una gran parte de cualquier botín que la tribu lograra conseguir. Los huscarles se entrenaban continuamente para la batalla y tenían pocas otras obligaciones. Sin embargo, un jefe tenía que tener éxito en conseguir botín, o corría el riesgo de ser destituido o abandonado. A medida que avanzó la Alta Edad Media, los huscarles fueron absorbidos por el sistema feudal como vasallos de los señores. Seguían siendo la fuerza de combate personal de un señor o de un rey, pero a menudo se hacían responsables de su propio sustento en las tierras que les entregaba su jefe. Este sistema sustituyó gran parte del reparto del botín."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Huscarles se entrenan en 26 segundos y los Huscarles de élite en 16.",
+    "Los Huscarles tienen 4 de armadura perforante y los Huscarles de élite, 6.",
+    "Los Huscarles tienen una bonificación de ataque de +3 contra arqueros y los Huscarles de élite, de +4.",
+    "Los Huscarles se mueven a una velocidad de 0,9.",
+    "Los Huscarles tienen un costo base de 80 de comida y 40 de oro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Tanto los Huscarles de élite como los Huscarles se entrenan ahora en 16 segundos.",
+    "Los Huscarles tienen 6 de armadura perforante y los Huscarles de élite, 8.",
+    "Los Huscarles tienen una bonificación de ataque de +6 contra arqueros y los Huscarles de élite, de +10.",
+    "Los Huscarles se mueven ahora a una velocidad de 1,05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935:",
+    "El costo base del Huscarle se reduce a 75 de comida y 35 de oro.",
+    "Los Huscarles se entrenan en el Castillo en 13 segundos. Su tiempo de entrenamiento base en los Cuarteles no cambia, por lo que la unidad tiene el mismo tiempo de entrenamiento en ambos edificios."
+   ]
+  }
+ ],
+ "trivia": [
+  "En el quinto Documento de Diseño de Ensemble Studios (fechado el 17 de julio de 1998), la unidad única planeada para los Godos era el Berserker, mientras que los Vikingos solo iban a tener el Drakkar. No se especifican características, pero es probable que el concepto temprano del Berserker se dividiera en el Berserker y el Huscarle.",
+  "La velocidad del Huscarle representa tanto la movilidad de los Godos como las cargas rápidas pero desorganizadas de los \"bárbaros\" germánicos en comparación con la infantería romana en formación.",
+  "La alta armadura perforante probablemente sustituye a la Muralla escudo, que durante el desarrollo estaba planeada como una postura alternativa de la línea de la Milicia. Esto en realidad reduciría la velocidad de la infantería pero la haría más resistente a las flechas.",
+  "Más tarde, en The Viking Sagas, se introdujo una tecnología única con la misma inspiración histórica para los Sajones, cuya unidad única, las Tropas del hogar, tiene la misma inspiración que el Huscarle.",
+  "Antes de la Definitive Edition, los Huscarles entrenados en el Castillo y en los Cuarteles no podían agruparse; es decir, hacer doble clic en uno no seleccionaba las unidades entrenadas en el otro edificio.",
+  "La palabra huscarle no es gótica, sino nórdica antigua, y se traduce como \"hombre de la casa\". El nórdico antiguo karl y el inglés antiguo ceorl (> churl) descienden ambos del protogermánico *karilaz, que, sin embargo, no tuvo reflejo en gótico.",
+  "Aun así, los godos efectivamente se originaron en la Escandinavia de la Edad del Hierro. Sin embargo, los godos hablaban dialectos germánicos orientales, como sus primos los vándalos, mientras que los primos nórdicos de los godos hablaban dialectos germánicos septentrionales.",
+  "La palabra nórdica antigua huskarl también fue tomada prestada al inglés antiguo, dando más tarde la forma moderna \"housecarl\". Los housecarls se encontraban comúnmente entre los séquitos de los caudillos sajones y nórdicos hasta bien entrado el siglo XI. Los housecarls de Harold Godwinson, último rey sajón de Inglaterra, lucharon en Hastings en 1066.",
+  "En el reino visigodo de Toledo, el equivalente del Huscarle era el Gardingo < Gardingus (versión latinizada atestiguada en la Lex Visigothorum) < hipotético gótico *𐌲𐌰𐍂𐌳𐌹𐌲𐌲𐍃 *gardiggs (-𐌲𐌲- -gg- se pronunciaba [ŋ]). El gótico *𐌲𐌰𐍂𐌳𐌹𐌲𐌲𐍃 *gardiggs se derivaba muy probablemente de la misma raíz protogermánica *gard(a)-, que también dio *gardaz > gótico 𐌲𐌰𐍂𐌳𐍃 gards \"corte, casa > linaje\", inglés antiguo ġeard > yard, etc.;",
+  "El gardingo fue el único rango de origen germánico que sobrevivió en el ejército visigodo tardío, muy romanizado. Originalmente, los gardingos eran guardaespaldas de los reyes que vivían en su palacio y no tenían propiedades propias, pero con el tiempo ganaron el derecho a poseer y heredar tierras, a reclutar sus propias tropas (llamadas Buccellarii, un rango del tardorromano) y pasaron a formar parte de la alta nobleza (Maiores). Seguían siendo célebres por su lealtad, y cuenta la leyenda que lograron llevarse el cuerpo del último rey, Rodrigo, tras la batalla de Guadalete.",
+  "La unidad del Huscarle en el juego está armada con una espada spatha y un escudo, que efectivamente eran las armas principales de los godos. Los huscarles históricos de habla nórdica probablemente se armaban con hachas, como la Guardia varega. También viste una túnica germánica y pantalones periskelis, un Spangenhelm, de forma inexacta una coraza musculada (en lugar de una cota de malla más apropiada) y sandalias, como se ve en el avatar del aniversario. La versión de élite lleva un yelmo y una armadura laminada de estilo longobardo y brazales de láminas.",
+  "El Huscarle puede ser derrotado por una unidad basura de caballería completamente mejorada, el Húsar.",
+  "El Huscarle se ve afectado por todas las bonificaciones militares de la civilización, las tecnologías únicas y la bonificación de equipo, ya que es un 30% y un 35% más barato y obtiene +2 y +3 de ataque contra edificios en la Edad de los Castillos y la Edad Imperial, respectivamente, puede crearse en los Cuarteles con la tecnología Anarquía, y la velocidad de entrenamiento más que se duplica con la tecnología Movilización y con los Cuarteles que trabajan un 20% más rápido por la bonificación de equipo de los Godos."
+ ]
+}

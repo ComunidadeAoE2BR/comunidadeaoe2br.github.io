@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "Der Feuer-Bogenschütze ist die erste einzigartige Einheit der Wu in Age of Empires II: Definitive Edition - The Three Kingdoms. Es ist ein Fußbogenschütze gegen Gebäude und Schiffe, der ab der Ritterzeit in der Burg ausgebildet werden kann. Beim Angriff auf Schiffe und Gebäude hat er eine sehr große Reichweite. Gegen Einheiten ist seine Reichweite kürzer, dafür schießt er mehrere Pfeile, die zudem Flächenschaden verursachen, aber keinen Schaden an eigenen Einheiten.",
+  "Feuer-Bogenschützen können in der Imperialzeit zu Elite-Feuer-Bogenschützen aufgewertet werden.",
+  "Feuer-Bogenschützen sind die einzige Einheit der Ritterzeit, die selbst aufgewertete Burgen und Türme in der Reichweite übertreffen kann. Zusammen mit ihrem Angriffsbonus gegen Gebäude und ihrer einzigartigen Technologie Rote-Klippen-Taktik gibt das den Wu die einmalige Möglichkeit, Befestigungen bereits in der Ritterzeit aus relativer Sicherheit zu belagern. In der Imperialzeit bleiben sie dazu weiterhin in der Lage, doch wegen der Anwesenheit von Tribok und Ähnlichem ist das dort im Allgemeinen weniger wirkungsvoll.",
+  "Als Ausgleich leiden sie unter geringerer Effizienz im normalen Kampf und schneiden in den meisten Gefechten deutlich schlechter ab als eine gleiche Zahl von Armbrustschütze oder Arbalestenschütze."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "(Elite-)Feuer-Bogenschützen haben 4 (5) Durchschlagsangriff.",
+    "Sie verursachen +3 (+4) Schaden gegen Fischkutter."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123:",
+    "(Elite-)Feuer-Bogenschützen haben 5 (6) Durchschlagsangriff.",
+    "Verlieren den Angriffsbonus gegen Fischkutter."
+   ]
+  }
+ ],
+ "trivia": [
+  "Er setzt seinen Anti-Gebäude-Angriff gegen alle Tiere ein.",
+  "Obwohl sowohl Feuer-Bogenschützen als auch Lou Chuan mehrere Angriffsarten haben, setzen Feuer-Bogenschützen ihren Anti-Gebäude-Angriff gegen Schiffe und ihren Anti-Einheiten-Angriff gegen alle Belagerungswaffen ein, während Lou Chuan ihren Anti-Einheiten-Angriff gegen Schiffe und ihren Anti-Gebäude-Angriff gegen mechanische Belagerungswaffen einsetzen."
+ ]
+}

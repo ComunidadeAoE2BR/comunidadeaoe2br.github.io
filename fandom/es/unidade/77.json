@@ -1,0 +1,114 @@
+{
+ "tipo": "unidade",
+ "titulo": "Long Swordsman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Long_Swordsman_(Age_of_Empires_II)",
+ "visao": [
+  "El Soldado con espada larga es una unidad de infantería de Age of Empires II que se puede mejorar desde el Hombre de armas en los Cuarteles una vez alcanzada la Edad de los Castillos. Es la mejora de tercer nivel de la línea de la Milicia y está disponible para todas las civilizaciones que tienen el Hombre de armas, excepto los Yurchen. Por lo tanto, tampoco está disponible para las civilizaciones sudamericanas, a saber, los Inca, los Mapuches, los Muiscas y los Tupís, que en su lugar tienen el Guerrero champi."
+ ],
+ "historia": [
+  "El arma preferida de los guerreros nobles era la espada larga. Ser hábil con la espada era una distinción social porque las buenas espadas eran caras y difíciles de fabricar. Los hombres de armas de clases inferiores se entrenaban con armas más cortas y menos costosas. Las espadas largas estaban reservadas a la nobleza. La ceremonia de convertirse en caballero incluía ser armado con una espada larga por el señor del nuevo caballero."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Soldados con espada larga tienen 55 puntos de vida, 0 de armadura cuerpo a cuerpo y 0 de armadura perforante, y 0,9 de velocidad, y cuestan 60 de comida y 20 de oro.",
+    "Los Soldados con espada larga tienen +2 de ataque contra edificios estándar.",
+    "La mejora a Espadachín de mandoble tarda 75 segundos en investigarse y cuesta 300 de comida y 100 de oro.",
+    "Celtas: Los Soldados con espada larga se mueven un 15% más rápido.",
+    "Godos: Los Soldados con espada larga son un 15%/25% más baratos en la Edad de los Castillos/Imperial y tienen +1 de ataque adicional contra edificios estándar.",
+    "Vikingos: Los Soldados con espada larga tienen +15%/+20% de puntos de vida en la Edad de los Castillos/Imperial."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Soldados con espada larga tienen +4 de ataque contra infantería de choque.",
+    "Los Soldados con espada larga tienen 0 de armadura cuerpo a cuerpo y 1 de armadura perforante.",
+    "Se introduce la tecnología Herejía.",
+    "Aztecas: Se introduce Guerras Floridas.",
+    "Godos: Con el parche 1.0b, los Soldados con espada larga son un 35% más baratos. Se introduce la tecnología Movilización."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Soldados con espada larga tienen 60 puntos de vida.",
+    "Los Soldados con espada larga tienen +3 de ataque contra edificios estándar.",
+    "Los Soldados con espada larga tienen +6 de ataque contra infantería de choque.",
+    "Inca: El Soldado con espada larga está disponible."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Rastreo es gratuito.",
+    "Se introduce Suministros.",
+    "Godos: Con la actualización 36202, el bonus de costo es del 30%/35% en la Edad de los Castillos/Imperial, y el daño adicional contra edificios estándar es de +2/+3 en la Edad de los Castillos/Imperial. Los Godos pierden el acceso a Incendiarismo.",
+    "Teutones: Con la actualización 35584, los Soldados con espada larga tienen +1 de armadura cuerpo a cuerpo en la Edad de los Castillos. Con la actualización 36906, los Soldados con espada larga reciben otro +1 de armadura cuerpo a cuerpo en la Edad Imperial."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilianos: Los Soldados con espada larga resisten un 50% del daño adicional."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 54480, los Soldados con espada larga tienen 1 de armadura cuerpo a cuerpo y 1 de armadura perforante.",
+    "Vikingos: Con la actualización 56005, los Soldados con espada larga tienen +20% de PV."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilianos: Con la actualización 66692, los Soldados con espada larga resisten solo un 33% del daño adicional.",
+    "Con la actualización 81058, la mejora a Espadachín de mandoble tarda 60 segundos en investigarse y se introduce Gambesones.",
+    "Inca: Con la actualización 81058, los Soldados con espada larga cuestan -25%/-30% de comida en la Edad de los Castillos/Imperial."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Inca: Con la actualización 99311, los Soldados con espada larga cuestan -20%/-25% de comida en la Edad de los Castillos/Imperial."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935:",
+    "Se elimina Suministros.",
+    "Los Soldados con espada larga tienen 0,96 de velocidad y cuestan 50 de comida y 20 de oro.",
+    "Mejorar a Espadachín de mandoble tarda 45 segundos y cuesta 200 de comida y 100 de oro.",
+    "Celtas: Los Soldados con espada larga se mueven un 15%/20% más rápido en la Edad de los Castillos/Imperial.",
+    "Godos: Los Soldados con espada larga son un 25%/30% más baratos en la Edad de los Castillos/Imperial."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilianos: Con la actualización 153015, los Soldados con espada larga resisten un 40% del daño adicional."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inca: Con la actualización 169123, pierden el acceso al Soldado con espada larga."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, los Soldados con espada larga tienen +8 de ataque contra infantería de choque."
+   ]
+  }
+ ],
+ "trivia": [
+  "Hasta el lanzamiento de The Three Kingdoms, el Soldado con espada larga era una de las cuatro únicas formas mejoradas de unidades militares (las otras tres eran el Hombre de armas, el Ariete cubierto y la Galera de guerra) disponibles para todas las civilizaciones que tienen la unidad precursora. La expansión introdujo a los Yurchen, que son la única civilización que no puede investigar esta mejora.",
+  "La línea de la Milicia es la única línea de unidades del juego con más de dos mejoras (no únicas).",
+  "Los Malayos son la única civilización que tiene la línea de la Milicia (excepto el Campeón) como unidades basura una vez investigado Leva en masa.",
+  "A pesar de llamarse «Soldado con espada larga», no usa una Espada larga, ya que una espada larga en realidad es una espada de dos manos, no de una mano (el tipo de espada que usan en el juego el Espadachín de mandoble y el Campeón). El tipo de espada que el «Soldado con espada larga» parece usar en realidad es una Espada de armar, que era la típica espada medieval de una mano y doble filo."
+ ]
+}

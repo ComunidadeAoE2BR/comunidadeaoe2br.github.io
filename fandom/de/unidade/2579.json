@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "Blackwood Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Blackwood_Archer",
+ "visao": [
+  "Der Schwarzholz-Bogenschütze ist die erste einzigartige Einheit der Tupi in Age of Empires II: Definitive Edition - The Last Chieftains. Er ist ein Fußbogenschütze mit geringem Schaden und hoher Angriffsgeschwindigkeit, der paarweise in der Burg ausgebildet wird und nur einen halben Bevölkerungsplatz pro Einheit belegt.",
+  "Er kann in der Imperialzeit zum Elite-Schwarzholz-Bogenschützen aufgewertet werden.",
+  "Schwarzholz-Bogenschützen sind einzeln unglaublich schwach, mit den niedrigsten Trefferpunkten aller Einheiten im Spiel (abgesehen von bestimmten Cheat-Einheiten) und einem schwachen Durchschlagsangriff, gleichen das aber durch Masse und relativ günstige Kosten aus. Ihre hohe Angriffsgeschwindigkeit kann den geringen Schaden ausgleichen, besonders gegen Einheiten mit hoher Durchschlagsrüstung, die den Schaden eines anderen Bogenschützen sonst aufheben würden (wie Huskarle). Wie bei Karambitkämpfern ist es nicht ratsam, sie tröpfchenweise in einen Kampf zu schicken, da sie in kleinen Zahlen leicht ausgeschaltet werden können. Man sollte zuerst ihre Zahl aufbauen, bevor man sie in die Schlacht schickt.",
+  "Dank ihres Bonusschadens sind sie sehr gut gegen Pikeniere und Hellebardiere, und ihre recht gute Bewegungsgeschwindigkeit lässt sie langsamere Infanterie auskiten, aber sie werden von Elite-Plänklern und Ginete leicht abgeschlachtet. Gegen andere Bogenschützen schneiden sie im Allgemeinen gut ab, durch zahlenmäßige Überlegenheit, die Wahrscheinlichkeit, dass die gegnerischen Bogenschützen sie überdimensioniert beschießen und Schüsse verschwenden, und weil die Tupi für im Kampf verlorene Einheiten teilweise entschädigt werden. Gegen Rattanschützen, Kriegswagen und Elefantenbogenschützen sind sie jedoch sehr ineffektiv.",
+  "Gegen schwere Kavallerie verlieren sie wegen ihrer niedrigen Trefferpunkte und ihres schwachen Schadens, und selbst mit Mikromanagement schneiden sie gegen Ritter nicht gut ab. Sogar Leichte Kavallerie ist gegen sie einigermaßen kosteneffizient. Außerdem sind sie schrecklich gegen alles, was Flächenschaden an ihnen verursachen kann, besonders Fernkampf-Belagerungswaffen wie Mangen und Skorpione.",
+  "Die Elite-Aufwertung für den Schwarzholz-Bogenschützen ist wertvoll, wenn man große Zahlen ausbildet, da sie 5 Trefferpunkte hinzufügt und die Treffsicherheit leicht erhöht, außerdem die Ausbildungszeit um 4 Sekunden senkt und sie damit noch leichter in Masse produzierbar macht. Gegen bestimmte Gegner machen die zusätzlichen Trefferpunkte keinen Unterschied (etwa gegen Mangen oder Onager), gegen andere lassen sie die Schwarzholz-Bogenschützen einen weiteren Treffer überleben, zum Beispiel gegen einen Elite-Huskarl, der einen nicht aufgewerteten Schwarzholz-Bogenschützen mit einem Treffer töten kann, aber zwei Treffer für einen Elite-Schwarzholz-Bogenschützen benötigt.",
+  "Die Technologie Kurare macht den Schwarzholz-Bogenschützen gegen Einheiten mit hoher Durchschlagsrüstung viel tödlicher, da der Giftschaden die Rüstung ignoriert und sich addieren kann, wenn er von mehreren Bogenschützen verursacht wird. Sogar einige der stärksten Einheiten mit hoher Durchschlagsrüstung (wie Paladine, Rattanschützen, Huskarle, Ghulams und Tiger-Kavallerie) erleiden von Schwarzholz-Bogenschützen mit Kurare mehr Schaden als von anderen Bogenschützeneinheiten, sodass sie sich besser gegen ihre traditionellen Konter behaupten können. Allerdings kann es auch zu Überschuss führen, wenn ein Ziel ohnehin verloren ist, oder gegen manche Gegner nicht schnell genug wirken. Das Gift wirkt außerdem nicht auf Belagerungswaffen, Schiffe oder Gebäude.",
+  "Ein sarazenischer Teamkollege kann Schwarzholz-Bogenschützen überraschend tödlich gegen Gebäude machen, da jeder Bogenschütze Bonusschaden gegen Bauwerke verursacht. Mit ihrer hohen Zahl und schnellen Feuerrate können sie diesen Bonus nutzen, um schwächere Gebäude niederzureißen. Verteidigungsanlagen wie Burgen und Haupttürme sollten sie dennoch meiden."
+ ],
+ "historia": [
+  "Die in den dichten brasilianischen Regenwäldern lebenden Tupi-Krieger waren für ihre zahlenmäßige Stärke und ihre außergewöhnliche Bogenschießkunst berühmt und verließen sich auf ihre einzigartigen Fähigkeiten und ihre tiefe Kenntnis der Umgebung. In bunte Federkleider gehüllt, waren sie dafür bekannt, große Bögen aus schwarzem Holz zu verwenden, mit denen sie tödliche Giftpfeile in hoher Schussfolge abfeuern konnten. Europäische Quellen heben die Kriegführung der Tupi als außergewöhnlich tapfer und von Bogenschießen auf kurze Distanz geprägt hervor und etablierten die Tupi-Bogenschützen als gefürchtete Kräfte in der Neuen Welt."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Anfangs gab jeder Schwarzholz-Bogenschütze beim Tod 15 % seiner Kosten an Ressourcen zurück, was bei zwei getöteten Schwarzholz-Bogenschützen eine Erstattung von 30 % ergab. Mit Update 170934 gibt jeder Schwarzholz-Bogenschütze 7,5 % seiner Kosten zurück, was bei zwei getöteten eine Erstattung von 15 % ergibt.",
+    "Anfangs werden (Elite-)Schwarzholz-Bogenschützen in 14 Sekunden ausgebildet. Mit Update 177723 erhöht sich die Ausbildungszeit der Schwarzholz-Bogenschützen auf 18 Sekunden (Elite unverändert).",
+    "Ein Paar (Elite-)Schwarzholz-Bogenschützen kostet 35 Holz, 45 Gold."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 kostet ein Paar (Elite-)Schwarzholz-Bogenschützen 40 Holz, 45 Gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Tupi-Schwarzholz-Bogenschütze ist ein ähnlicher einheimischer Krieger, der von der kleinen Zivilisation der Tupi in Age of Empires III bereitgestellt wird. Er steht auch Brasilien zur Verfügung, nachdem die Heimatstadtkarte „Tupi Blackwood Archers“ gesendet wurde.",
+  "Der Schwarzholz-Bogenschütze und der Karambitkämpfer sind die einzigen Einheiten, die einen halben Bevölkerungsplatz belegen.",
+  "Die Möglichkeit, mehr als eine Einheit gleichzeitig auszubilden, erinnert daran, wie Militäreinheiten in Age of Empires III in Gruppen ausgebildet werden, und an die Ovoo-Mechanik der Mongolen in Age of Empires IV.",
+  "Schwarzholz-Bogenschützen teilen zusammen mit dem Guecha-Krieger und dem Bolasreiter, die in derselben Erweiterung eingeführt wurden, die ungenutzte Rüstungsklasse 40 mit Häusern und Palisadenwällen, aber keine Einheit hat einen Angriffsbonus gegen diese Klasse.",
+  "Obwohl der Schwarzholz-Bogenschütze paarweise für 40 Holz, 45 Gold ausgebildet wird, zählt jeder für die Punktwertung die gesamten Kosten, nicht aber für den Tupi-Erstattungsbonus.",
+  "Für den Erstattungsbonus kostet die Ausbildung von vier Schwarzholz-Bogenschützen 40 Holz, 45 Gold × 2 = 80 Holz, 90 Gold. Vor Update 170934 bekam der Spieler, wenn alle vier Einheiten starben, 21 Holz, 27 Gold zurück, was 30 % seiner ursprünglichen Investition entsprach (vor Update 170934 waren es 70 Holz, 90 Gold).",
+  "Für die Punktwertung erhalten sowohl der Spieler (Wert der verbleibenden Einheiten, solange sie leben) als auch die Gegner (Wert getöteter Einheiten) den doppelten Wert der anfänglichen Kosten. Während der Spieler also 90 Ressourcen für zwei Einheiten bezahlte, gewann er für jede Einheit Punkte im Wert von 90 Ressourcen."
+ ]
+}

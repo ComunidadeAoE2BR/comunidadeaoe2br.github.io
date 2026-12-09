@@ -1,0 +1,70 @@
+{
+ "tipo": "unidade",
+ "titulo": "Chu Ko Nu (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Chu_Ko_Nu_(Age_of_Empires_II)",
+ "visao": [
+  "Der Chu Ko Nu ist eine einzigartige Einheit der Chinesen in Age of Empires II. Er ist ein Fußbogenschütze, der mehrere Pfeile in schneller Folge abfeuert.",
+  "Allerdings verursacht nur der erste Pfeil vollen Schaden. Alle anderen abgefeuerten Pfeile verursachen 3 Durchschlagsschaden und 0 Nahkampfschaden; das ist nicht dasselbe wie keinen Nahkampfschaden zu verursachen. Dadurch richten sie zusätzlichen Schaden an Rammen an, die negative Nahkampfrüstung haben. Ein normaler Chu Ko Nu feuert drei Pfeile pro Salve ab, ein Elite-Chu Ko Nu fünf.",
+  "Chu Ko Nu können in der Imperialzeit zu Elite-Chu Ko Nu aufgerüstet werden.",
+  "Chu Ko Nu kosten mehr Holz als Arbalestenschützen, aber weniger Gold. Sie werden meist in Kombination mit Hellebardiers und Leichter Kavallerie als Unterstützung an der Front und mit Belagerungsrammen gegen Gebäude eingesetzt. Sie sind passabel gegen nicht verteidigende Gebäude und hervorragend gegen die meisten Einheiten. Einheiten ohne jede Durchschlagsrüstung (wie Mönche) oder mit negativer Nahkampfrüstung (wie Rammen) sind besonders anfällig für die zusätzlichen Geschosse.",
+  "Der Chu Ko Nu zeichnet sich, ähnlich wie die Kiptschak, dadurch aus, dass er sich auch gegen Einheiten, die gegen Bogenschützen widerstandsfähig sind, noch recht gut schlägt. Denn obwohl solche Einheiten (wie Elite-Plänkler) dank ihrer Durchschlagsrüstung das Feuer von Bogenschützen überstehen können, richtet die hohe Zahl an Pfeilen, die der Chu Ko Nu (besonders in der Elite-Version) abfeuert, dennoch beträchtlichen Schaden an. Dennoch sollten sie Einheiten gegen Bogenschützen nach Möglichkeit meiden, und besonders schlecht sind sie gegen Huskarls und Ghulams. Die meisten anderen Bogenschützen haben eine Reichweite mehr als der Chu Ko Nu und können ihn mit Hit-and-Run bekämpfen. Der Chu Ko Nu dagegen ist wegen der Art, wie seine Mehrfachschüsse beim Nachladen funktionieren, und wegen seiner langen Angriffsverzögerung nicht gut im Hit-and-Run.",
+  "Chu Ko Nu werden am besten von Bogenschützen mit größerer Reichweite, Huskarls, Ghulams oder Belagerungswaffen mit Flächenschaden gekontert."
+ ],
+ "historia": [
+  "Die Armbrust wurde in der Antike in China erfunden, und der Chu Ko Nu war eine verbesserte Armbrust, die dort während des europäischen Mittelalters erfunden wurde. Der Chu Ko Nu war eine Art halbautomatische Armbrust. Er war mit einem Magazin voller Bolzen ausgestattet. Wenn der Schütze die Bogensehne zurückzog, wurde automatisch ein neuer Bolzen geladen. Erreichte die Bogensehne ihre Grenze, feuerte die Waffe automatisch. Der Schütze zog so schnell wie möglich zurück, um ein schnelles Feuer aufrechtzuerhalten. Die Schwächen der Waffe waren die geringe Reichweite und die geringere Durchschlagskraft im Vergleich zu größeren Einzelschuss-Armbrüsten."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Nicht-Elite-Chu Ko Nu werden in 19 Sekunden ausgebildet.",
+    "Elite-Chu Ko Nu haben einen Basis-Durchschlagsangriff von 8.",
+    "Die Aufrüstung zum Elite-Chu Ko Nu hat Basiskosten von 950 Nahrung, 950 Gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Chu Ko Nu erhalten einen Angriffsbonus von +2 gegen Speerkämpfer.",
+    "Haupt- und Sekundärgeschosse verursachen zusätzlich 0 Nahkampfschaden (das heißt, +3 Schaden gegen Rammen mit –3 Nahkampfrüstung).",
+    "Daumenring eingeführt.",
+    "Raketentechnik eingeführt."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Nicht-Elite-Chu Ko Nu werden in 16 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 50292 fügen Chu Ko Nu Befestigungen die richtige Anzahl zusätzlicher Geschosse hinzu, wenn sie darin stationiert sind."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935:",
+    "Elite-Chu Ko Nu haben einen Basis-Durchschlagsangriff von 10.",
+    "Die Aufrüstung zum Elite-Chu Ko Nu hat Basiskosten von 1.300 Nahrung, 1.300 Gold.",
+    "Profitieren nicht mehr von Raketentechnik."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Name Chu Ko Nu (諸葛弩), auch als Zhūgě Nǔ romanisiert, bedeutet wörtlich \"Armbrust des Zhuge\". Zhuge Liang war ein berühmter Stratege und Taktiker, der in der Zeit der Drei Reiche in China lebte und starb. Die Chinesen nennen sie jedoch häufiger Lian Nu (連弩), was wörtlich \"Repetierarmbrust\" bedeutet.",
+  "\"Das Zhuge Nu ist eine praktische kleine Waffe, die sogar der konfuzianische Gelehrte oder die Frauen des Palastes zur Selbstverteidigung benutzen können ... Sie schießt schwach, daher muss man die Pfeile mit Gift bestreichen. Sind die Pfeile erst mit 'Tigertöter-Gift' bestrichen, kann man damit auf ein Pferd oder einen Mann schießen, und solange man Blut fließen lässt, stirbt der Gegner sofort. Der Nachteil der Waffe ist ihre sehr begrenzte Reichweite.\" - aus dem Gujin Tushu Jicheng, der kaiserlichen Enzyklopädie (Qing-Dynastie).",
+  "Die frühesten Armbrustschlösser aus Metall und Armbrustbolzen finden sich tatsächlich in Shandong, China, und stammen aus der Zeit um 650 v. Chr.; sprachliche Belege deuten jedoch möglicherweise darauf hin, dass Armbrüste von alten austroasiatischen Sprechern erfunden worden sein könnten.",
+  "Trotz ihres Namens wurde der Chu Ko Nu nicht von Zhuge erfunden, denn er war schon etwa zweihundert Jahre vor seiner Geburt in Gebrauch. Es ist jedoch wahrscheinlich, dass er seine Konstruktion verbesserte, um sie zu einer wirksameren Kriegswaffe zu machen.",
+  "Der echte Chu Ko Nu hatte eine Feuerrate von etwa zwei Pfeilen pro drei Sekunden und war damit die Waffe mit der schnellsten Schussfolge, bis 1800 Jahre später das Gatling-Geschütz erfunden wurde.",
+  "Aufgrund einer Eigenheit der Engine bei doppelten Geschossen und dem Design des Pfeilgeschosses richten die Pfeile des Chu Ko Nu 0 Nahkampfschaden an, während die zusätzlichen 3 Durchschlagsschaden verursachen. Normalerweise macht das keinen Unterschied, doch weil Rammen -3 Nahkampfrüstung haben, verursacht jeder Pfeil bei Rammen tatsächlich 3 statt 1 Schaden. Das macht den Chu Ko Nu zu einer der besten Einheiten gegen Rammen im Spiel, da ein Elite-Chu Ko Nu aus der Entfernung 15 Schaden pro Salve an Rammen anrichten kann.",
+  "Historisch gesehen hielten chinesische Militärschriftsteller Repetierarmbrüste für zu schwach für die Schlacht und sahen in ihnen eher eine Waffe zur Hausverteidigung gegen wilde Tiere. Dennoch gibt es Berichte, dass Repetierarmbrüste noch im Ersten Chinesisch-Japanischen Krieg 1894 eingesetzt wurden.",
+  "Vor Return of Rome hatte die Elite-Aufrüstung mit 950 die zweithöchsten Goldkosten unter den einzigartigen Einheiten (Basiswert). Nur die Aufrüstung zum Elite-Kriegselefanten kostet mit 1.200 mehr Gold. Der Zivilisationsbonus der Chinesen senkt die Kosten jedoch auf 760.",
+  "Seit The Mountain Royals ist die Elite-Aufrüstung des Chu Ko Nu beim Basiswert die goldteuerste. Ihr Zivilisationsbonus senkt die Goldkosten nun auf 807, was die drittteuerste aller Aufrüstungen einzigartiger Einheiten beim Gold ist.",
+  "Selbst wenn das Ziel direkt vor einem Chu Ko Nu steht, kann dieser dennoch mit jedem Pfeil der Salve danebentreffen.",
+  "Mit 14 Angriff hat ein voll aufgerüsteter Elite-Chu Ko Nu den höchsten Angriff aller Fußbogenschützen sowie den zweithöchsten Angriff aller Fernkampfeinheiten außerhalb der Belagerungs- und Schwarzpulverkategorie (nur hinter dem Elite-Arambai mit 15 Angriff).",
+  "Der Chu Ko Nu ist die Einheit, die mit 25% am meisten von der Feuerratenverbesserung durch den Daumenring profitiert."
+ ]
+}

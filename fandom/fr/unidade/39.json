@@ -1,0 +1,134 @@
+{
+ "tipo": "unidade",
+ "titulo": "Cavalry Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Cavalry_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "L'Archer de cavalerie est une unité d'archer monté d'Age of Empires II qui peut être entraînée au Camp de tir à l'arc dès que l'Âge des châteaux est atteint. Sa grande vitesse et son attaque à distance en font un excellent harceleur, un spécialiste du harcèlement éclair et un bon contre aux unités d'infanterie. Avec assez de micro-gestion, une petite force d'Archers de cavalerie peut éliminer des contingents entiers de fantassins. Ils sont toutefois quelque peu handicapés par leur long délai d'attaque. Leur armure s'améliore via la lignée de l'archer, mais en termes de bonus d'attaque contre eux, ils comptent comme Archers de cavalerie, Archers et cavalerie.",
+  "Les Archers de cavalerie sont l'un des meilleurs harceleurs du jeu. En attaquant avec des Archers de cavalerie, le joueur doit toujours les micro-gérer correctement pour maintenir la distance avec les cibles ennemies. Les tactiques qui emploient ces unités demandent beaucoup de ressources, car elles fonctionnent bien mieux en grand nombre. Les Archers de cavalerie sont un excellent moyen de venir à bout des unités de mêlée lentes comme la plupart de l'infanterie. Ils possèdent aussi des statistiques très solides sur tous les plans, et s'en sortent donc bien même lorsqu'ils sont pris dans la bataille.",
+  "Cependant, les Archers de cavalerie exigent de nombreuses technologies recherchées pour être efficaces, ce qui signifie qu'il est difficile d'en sortir un groupe dans un délai raisonnable sans qu'il soit faible. De plus, ils sont contrés de façon très rentable par les Tirailleurs d'élite, qu'ils ne peuvent généralement pas surpasser en portée, car ceux-ci peuvent encaisser les dégâts des Archers de cavalerie et leur infliger de lourds dégâts bonus. Les Mangonneaux et les Scorpions peuvent aussi être dévastateurs pour un groupe d'Archers de cavalerie s'il n'évite pas leurs projectiles, tandis que les béliers ou les Éléphants blindés peuvent servir d'éponge à dégâts très efficace contre eux.",
+  "Diverses unités uniques sont fortes contre les Archers de cavalerie, soit en leur infligeant des dégâts bonus (par exemple les Archers de chamellerie), soit en ayant trop d'armure perforante pour que les Archers de cavalerie en viennent à bout (par exemple les Chariots de guerre). Les Huskarls, les Ghulams et les Guerriers aigles sont très mortels pour les Archers de cavalerie grâce à leur forte armure perforante, à leurs dégâts bonus et à une vitesse suffisante pour les rattraper (ou au moins pour que les Archers de cavalerie ne puissent pas les harceler efficacement). Les Pillards Shrivamsha sont aussi un contre très efficace pour les Gurjaras ; bien qu'ils n'infligent pas de dégâts bonus et n'aient pas une forte armure perforante, la vitesse de déplacement inégalée des Pillards Shrivamsha et leur mécanisme d'esquive des projectiles en font un adversaire redoutable pour les Archers de cavalerie."
+ ],
+ "historia": [
+  "Les archers montés à cheval sont apparus dans l'Antiquité sur les grandes plaines d'Asie et ont continué de constituer le gros des armées de cette région tout au long du Moyen Âge. Les armées mongoles qui conquirent la majeure partie de l'Asie, du Moyen-Orient et une grande partie de l'Europe étaient principalement composées d'archers à cheval. Pour l'époque, ils représentaient une combinaison unique de puissance de feu et de vitesse. Ils pouvaient traverser presque tous les types de terrain rapidement, frapper à l'improviste et se retirer si nécessaire avant que la cavalerie lourde ou l'infanterie ne puissent réagir. Les Mongols maîtrisèrent tout particulièrement les tactiques de frappe, de fuite et d'embuscade, évitant le combat au corps à corps jusqu'à ce que l'ennemi soit complètement démoralisé. Les archers à cheval étaient plus efficaces en terrain découvert, avec beaucoup d'espace de manœuvre. Ils l'étaient le moins contre les positions fortifiées qu'on ne pouvait pas réduire par la famine et qui exigeaient un assaut au corps à corps."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Archers de cavalerie coûtent 40 de bois et 70 d'or.",
+    "Les Archers de cavalerie se déplacent à une vitesse de 1,43.",
+    "Les Archers de cavalerie ont une portée de 3.",
+    "Les Archers de cavalerie reçoivent le bonus d'attaque standard anti-archers des Tirailleurs d'élite.",
+    "Sarrasins : les Archers de cavalerie ont un bonus d'attaque de +4 contre les bâtiments standard.",
+    "Ils sont disponibles pour les Britanniques, les Celtes, les Francs, les Teutons et les Vikings."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Archers de cavalerie se déplacent à une vitesse de 1,4.",
+    "Les Archers de cavalerie infligent un bonus d'attaque de +1 contre les Lanciers. Avec le correctif 1.0b, il passe à +2.",
+    "Les Archers de cavalerie reçoivent une attaque anti-Archers de cavalerie supplémentaire (+2) de la part des Tirailleurs d'élite.",
+    "Lignes de sang est introduite.",
+    "Bague de pouce est introduite.",
+    "Hérésie est introduite.",
+    "Tactiques parthes est introduite. Avec le correctif 1.0b, elle donne aussi aux Archers de cavalerie un bonus d'attaque de +4 contre les Lanciers.",
+    "Huns : les Archers de cavalerie coûtent 25 %/30 % moins cher à l'Âge des châteaux/Âge impérial.",
+    "Espagnols : ils peuvent entraîner des Archers de cavalerie.",
+    "Avec le correctif 1.0b, les Archers de cavalerie ont une portée de 4."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Archers de cavalerie coûtent 40 de bois et 65 d'or.",
+    "Huns : les Archers de cavalerie coûtent 15 %/25 % moins cher à l'Âge des châteaux/Âge impérial.",
+    "Italiens : ils peuvent entraîner des Archers de cavalerie.",
+    "Magyars : Arc recourbé est introduit. Il donne +1 de portée aux Archers de cavalerie.",
+    "Turcs : Sipahi est introduite."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Les Archers de cavalerie coûtent 40 de bois et 60 d'or.",
+    "Francs : les Archers de cavalerie ont +20 % de points de vie.",
+    "Huns : les Archers de cavalerie coûtent 10 %/20 % moins cher à l'Âge des châteaux/Âge impérial.",
+    "Portugais : ils peuvent entraîner des Archers de cavalerie. Les Archers de cavalerie coûtent 15 % d'or en moins."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Magyars : avec le correctif 5.5, Arc recourbé donne +1 de portée et d'attaque aux Archers de cavalerie.",
+    "Vietnamiens : au départ, les Archers de cavalerie ont +15 %/+20 % de points de vie à l'Âge des châteaux/Âge impérial. Avec le correctif 5.8, ils ont +20 % de points de vie."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgares : à l'origine, le bonus d'équipe donnait à la Forge un bonus de 50 % de cadence de travail. Avec la mise à jour 42848, il est passé à 80 %.",
+    "De plus, avec la mise à jour 42848, les technologies de la Forge qui profitent aux Archers de cavalerie coûtent 50 % de nourriture en moins.",
+    "Coumans : au départ, les Archers de cavalerie se déplacent 10 % plus vite. Avec la mise à jour 34055, le bonus a été échelonné à 10 %/15 % à l'Âge des châteaux/Âge impérial et les Coumans ont perdu l'accès à Élevage.",
+    "Coréens : les Archers de cavalerie coûtent 15 % de bois en moins. Avec la mise à jour 39284, ils coûtent 20 % de bois en moins.",
+    "De plus, avec la mise à jour 42848, les technologies d'armure des Archers sont gratuites.",
+    "Portugais : avec la mise à jour 39284, les Archers de cavalerie coûtent 20 % d'or en moins. Avec la mise à jour 42848, les technologies qui profitent aux Archers de cavalerie sont recherchées 30 % plus vite en tant que bonus de civilisation.",
+    "Sarrasins : au départ, les Archers de cavalerie ont un bonus d'attaque de +3 contre les bâtiments standard. Avec la mise à jour 34055, les Archers de cavalerie ont un bonus d'attaque de +2/+3 contre les bâtiments standard à l'Âge des châteaux/Âge impérial."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Bourguignons : ils peuvent entraîner des Archers de cavalerie.",
+    "Siciliens : ils peuvent entraîner des Archers de cavalerie.",
+    "Avec la mise à jour 44725, la durée de l'animation d'attaque des Archers de cavalerie est réduite de 1,3 à 1,15, ce qui réduit de 11,5 % le délai d'attaque global.",
+    "Avec la mise à jour 50292, la durée de l'animation d'attaque des Archers de cavalerie passe de 1,15 à 1,17.",
+    "Sarrasins : avec la mise à jour 44725, les Archers de cavalerie ne gagnent plus d'attaque bonus contre les bâtiments standard."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polonais : ils peuvent entraîner des Archers de cavalerie."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 73855 :",
+    "Les dégâts bonus contre les Lanciers de Tactiques parthes pour les Archers de cavalerie sont réduits à +2.",
+    "Portugais : les technologies qui profitent aux Archers de cavalerie sont recherchées 25 % plus vite en tant que bonus d'équipe."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863 :",
+    "Le bonus d'équipe des Magyars passe de +2 de champ de vision pour les archers à pied à des Archers de cavalerie entraînés 25 % plus vite.",
+    "Chinois : les technologies qui profitent aux Archers de cavalerie coûtent 5 %/10 %/15 % moins cher à l'Âge féodal/Âge des châteaux/Âge impérial.",
+    "Coréens : les Archers de cavalerie coûtent 50 % de bois en moins."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Japonais : avec la mise à jour 95810, ils reçoivent un nouveau bonus : les Archers de cavalerie ont +2 d'attaque contre les archers. Depuis la mise à jour 99311, ce bonus exclut les Tirailleurs.",
+    "Perses : avec la mise à jour 95810, tuer des unités militaires avec un Archer de cavalerie rapporte 5 d'or par unité. Avec la mise à jour 99311, ce bonus est supprimé."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, le temps d'entraînement de l'Archer de cavalerie passe de 34 secondes à 37 secondes."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Il est retiré de l'arbre technologique des Britanniques, des Bourguignons, des Celtes, des Francs, des Italiens, des Polonais, des Portugais, des Siciliens, des Espagnols, des Teutons et des Vikings, et remplacé par l'Arbalétrier monté.",
+    "Vietnamiens : leurs Archers de cavalerie n'ont plus de points de vie supplémentaires."
+   ]
+  }
+ ],
+ "trivia": []
+}

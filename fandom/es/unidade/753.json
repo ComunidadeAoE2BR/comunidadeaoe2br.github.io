@@ -1,0 +1,103 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Warrior (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Warrior_(Age_of_Empires_II)",
+ "visao": [
+  "El Guerrero águila es una unidad de infantería exploradora de Age of Empires II: The Conquerors que se puede mejorar desde el Explorador águila en los Cuarteles una vez alcanzada la Edad de los Castillos. Es una unidad regional, disponible solo para los Aztecas y los Mayas.",
+  "Los Guerreros águila reemplazan a la caballería para las civilizaciones nativoamericanas. En consecuencia, los Aztecas y los Mayas empiezan la partida en The Conquerors con un Guerrero águila como explorador. Desde The Forgotten, tienen que mejorarse desde su predecesor recién introducido, el Explorador águila. Como consecuencia, el Explorador águila reemplaza al Guerrero águila como unidad exploradora inicial de los nativoamericanos. Todos los Guerreros águila tienen una habilidad especial de Exploración automática que se puede activar y desactivar. Los Guerreros águila tampoco pueden atacar animales de caza tímidos como los Ciervos, algo que antes de una actualización[¿Cuándo?] era una restricción solo del Explorador águila inicial.",
+  "Los Guerreros águila se mueven rápido y tienen una larga línea de visión, mayor resistencia a la conversión y un bonus de ataque contra Monjes. También tienen un bonus de ataque contra armas de asedio y un pequeño bonus anticaballería. Sin embargo, casi todas las demás unidades de infantería hacen daño adicional contra los Guerreros águila. Básicamente, ayudan a compensar la falta de caballería de los Aztecas y los Mayas.",
+  "En comparación con el Explorador águila, el Guerrero águila tiene +1 de armadura perforante y puntos de vida algo mayores, por un precio razonable, lo que lo convierte en una mejora útil pero no crucial.",
+  "En la Edad de los Castillos, de las dos civilizaciones con acceso a ellos, los Aztecas tienen una creación un 15% más rápida, mientras que el Guerrero águila maya es genérico. Sin embargo, ambas civilizaciones los usarán en buena medida, aunque los Arqueros emplumados mayas les hacen competencia como unidad de asalto."
+ ],
+ "historia": [
+  "Los aztecas valoraban las habilidades de combate, y los soldados ganaban mayor estatus en la sociedad mediante la distinción en el combate y el ascenso de rango. Uno de los rangos más altos era el de Guerrero águila. Estos combatientes llevaban grandes tocados de colores hechos de plumas de águila y atuendos que realzaban su porte militar. Como iban ligeramente armados y sin estorbos, podían moverse rápido. Eran las tropas rápidas y ligeras de los ejércitos aztecas, que se lanzaban velozmente sobre los enemigos. Sin embargo, resultaron estar en gran desventaja en el combate contra europeos que vestían armadura de acero y usaban armas de acero. Los mejores Guerreros águila eran ascendidos a la categoría de élite. Eran los campeones de las formaciones de Guerreros águila y encabezaban los intentos de inutilizar y capturar enemigos."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "El Guerrero águila es la unidad exploradora inicial de las civilizaciones nativoamericanas y cuesta 20 de comida y 50 de oro.",
+    "Los Guerreros águila tienen 4 de ataque cuerpo a cuerpo antes de la Edad de los Castillos y 7 de ataque cuerpo a cuerpo desde la Edad de los Castillos, 50 puntos de vida, 2 de armadura perforante, tardan 35 segundos en entrenarse, se mueven a una velocidad de 1,1 y tienen un bonus de ataque de +2 contra caballería al alcanzar la Edad de los Castillos.",
+    "Los Guerreros águila tienen un nivel de resistencia a la conversión de 8 (lo que reduce las probabilidades de conversión del 25% estándar al 3%)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "El Guerrero águila recibe un predecesor, el Explorador águila, y por lo tanto pierde su condición de unidad exploradora inicial.",
+    "Como los Guerreros águila pasan a estar disponibles en la Edad de los Castillos, siempre tienen 7 de ataque cuerpo a cuerpo.",
+    "Los Guerreros águila tienen 55 puntos de vida, 3 de armadura perforante, se entrenan en 32 segundos y tienen siempre un bonus de ataque de +3 contra caballería, y también +1 contra unidades de camello y barcos.",
+    "La mejora a Guerrero águila cuesta 300 de comida y 200 de oro.",
+    "Los Guerreros águila reciben un nuevo aspecto.",
+    "Inca:",
+    "El Guerrero águila está disponible.",
+    "Correos da a los Guerreros águila +10% de velocidad de movimiento."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "La mejora a Guerrero águila cuesta 200 de comida y 200 de oro.",
+    "La velocidad del Guerrero águila cambió de 1,1 a 1,2.",
+    "Inca: Correos da +1 de armadura cuerpo a cuerpo y +2 de armadura perforante en lugar de +10% de velocidad de movimiento."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Con el parche 5.7:",
+    "Los Guerreros águila se mueven a una velocidad de 1,15.",
+    "El tiempo de entrenamiento de los Guerreros águila vuelve a ser de 35 segundos.",
+    "Los Guerreros águila tienen +2 de ataque contra unidades de camello.",
+    "Con el parche 5.8, la clase de armadura Pesquero se separa de la clase de armadura de barco. Los Guerreros águila tienen el mismo bonus contra la nueva clase de armadura que contra la clase de armadura de barco."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Inca: Correos pasa a llamarse Escudos de tela."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005, los Guerreros águila tienen la resistencia a la conversión estándar (nivel 0), pero tardan +4 segundos mínimos en ser convertidos."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, los Guerreros águila cuestan 25 de comida y 50 de oro."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 99311:",
+    "El modificador de tiempo de conversión del Guerrero águila cambió a +3 mín./+1 máx., en línea con otros cambios relacionados con el tiempo de conversión, asegurando que conserven el rango de tiempo de conversión de 8 a 10 segundos.",
+    "Los Guerreros águila ganan un nivel de resistencia a la conversión de 2 (lo que reduce las probabilidades de conversión del 38% estándar al 19%)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, el Guerrero águila cuesta 20 de comida y 50 de oro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123:",
+    "Inca: Pierden el acceso al Guerrero águila.",
+    "La clase de armadura Pesquero pasa a ser redundante y los Guerreros águila ya no tienen ningún bonus contra ella."
+   ]
+  }
+ ],
+ "trivia": [
+  "En un error actual, el Guerrero águila no está disponible en el conjunto de datos del juego original de Age of Empires II: HD Edition. Se reemplaza por el Explorador águila de las expansiones, a pesar de que la unidad no existe en el juego original. Se puede mejorar directamente a Guerrero águila de élite en la Edad Imperial.",
+  "Esto se debe a que durante el desarrollo de Age of Empires II: Forgotten Empires, la línea del águila era Guerrero águila → Guerrero águila pesado (nuevo) → Guerrero águila de élite. La nomenclatura se cambió a Explorador águila → Guerrero águila → Guerrero águila de élite, lo que causó confusión con el nombre Guerrero águila, que ocurrió incluso en el conjunto de datos del juego original de la HD Edition.",
+  "El escudo de la unidad, al igual que el de su mejora de élite, está modelado sobre un diseño de escudo azteca representado varias veces en el Códice Mendoza (1541).",
+  "Los Guerreros águila históricos eran exclusivos de la civilización azteca y tenían el mismo rango que los Guerreros jaguar, y ambos se conocían colectivamente como cuāuhocēlōtl, de cuāuh- «águila» y ocēlō- «jaguar». Los Guerreros águila y los Guerreros jaguar se diferenciaban solo en su atuendo y funciones religiosas; sus funciones militares eran exactamente las mismas. Las contrapartes en el juego de los Guerreros águila fueron «degradadas» a exploradores y soldados rasos entrenables en todos los Cuarteles nativoamericanos (Cuarteles mesoamericanos desde The Last Chieftains), probablemente para dar a esas civilizaciones acceso a sustitutos genéricos de la caballería.",
+  "Sin embargo, en la Puerta del Sol de la civilización tiwanaku (de la cual los Incas son herederos), el dios Wiracocha aparece con dos «hombres-pájaro»: uno es el chasqui, los «mensajeros», mientras que el otro representaba al conquistador «Guerrero cóndor». Desde The Last Chieftains, los Incas ya no tienen acceso al Guerrero águila."
+ ]
+}

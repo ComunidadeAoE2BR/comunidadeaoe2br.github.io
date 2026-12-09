@@ -1,0 +1,72 @@
+{
+ "tipo": "unidade",
+ "titulo": "Berserk (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Berserk_(Age_of_Empires_II)",
+ "visao": [
+  "Der Berserker ist die einzigartige Burg-Einheit der Wikinger in Age of Empires II: The Age of Kings. Er ist eine schwere Infanterieeinheit mit einer Regenerationsfähigkeit.",
+  "Berserker können in der Imperialzeit zu Elite-Berserkern aufgerüstet werden.",
+  "Der Berserker ist eine schwere Infanterieeinheit, die mit Axt und Schild bewaffnet ist und die Fähigkeit hat, 40 Trefferpunkte pro Minute zu regenerieren. Dadurch halten sie zwischen den Kämpfen lange durch und sind in offenen Feldschlachten wirkungsvoll. Wie die meiste Infanterie haben Berserker einen kleinen Angriffsbonus gegen normale Gebäude und Schockinfanterie. Der Zivilisationsbonus der Wikinger gibt ihnen +20% Trefferpunkte, sodass ein Berserker in der Ritterzeit 65 Trefferpunkte, 14 Angriff und 3/3 Rüstung hat. Ein Elite-Berserker hat voll aufgerüstet 74 Trefferpunkte, 18 Angriff und 5/5 Rüstung. Sie haben außerdem eine gute Geschwindigkeit für eine Infanterieeinheit, sodass sie sich ordentlich gegen kleine Gruppen von Fußbogenschützen schlagen.",
+  "Auf Landkarten muss ein Wikinger-Spieler entscheiden, ob er Elite-Berserker oder Elitekämpfer ausbildet. Wegen der Kosten für die Aufrüstung beider Einheiten und der Rolle, die sie ausfüllen, ist es unpraktisch, beide auszubilden. Die Vorteile des Berserkers gegenüber der Milizsoldat-Linie liegen in seiner Regeneration und Geschwindigkeit. Auf der Gegenseite hat er weniger Trefferpunkte, weniger Durchschlagsrüstung (wegen der Gambesons), kostet 15 Nahrung mehr (die Goldkosten sind gleich) und lässt sich in Burgen schwerer massenhaft ausbilden als in Kasernen. Die Milizsoldat-Linie der Wikinger hat mehr Trefferpunkte als Berserker, da beide Einheiten gleichermaßen vom Trefferpunktebonus der Wikinger profitieren, doch die Berserker haben immer noch mehr Trefferpunkte als die Milizsoldat-Linie der anderen Zivilisationen, mit Ausnahme der Armenier. Beide Einheitenlinien werden, ebenso wie die Speerkämpfer-Linie, gleichermaßen von Stammesführer betroffen.",
+  "Berserker teilen alle Schwächen der meisten Infanterieeinheiten, allerdings in geringerem Maß. Berserker können Fußbogenschützen einholen, sollten aber trotzdem nicht gegen sie eingesetzt werden, besonders nicht in Massenschlachten. Handkanoniere und Schleuderer richten unter Berserkern verheerende Verluste an. Auch massierte Skorpione können Berserkern massive Verluste zufügen. Samurai (anders als Elitekämpfer) und Jaguarkrieger sind die Nahkampfeinheiten, die Berserkern gefährlich werden. Auch Kataphrakte sind ein Konter gegen Berserker. Wie gegen fast alle Nahkampfeinheiten sind auch Deutschritter und Bojaren gegen Berserker wirksam, wobei die geringe Geschwindigkeit der Deutschritter im Vergleich zum Berserker noch deutlicher ins Gewicht fällt. Berserker sollten Schlachten gegen Leitis meiden, da deren Angriff die Nahkampfrüstung ignoriert, ihre Regeneration kann ihnen aber einen leichten Vorteil verschaffen. Der Angriff der Leitis kann jedoch sehr verheerend sein, wenn alle 4 Reliquien eingesammelt sind, und richtet dann 22 Schaden pro Treffer an. Obwohl die Regeneration einen Vorteil bringt, kann ein längerer Kampf gegen Obuchs die Berserker anfällig für die Angriffe anderer Einheiten machen, besonders für Bogenschützen, weil die Angriffe der Obuchs Rüstung entfernen. Hinzu kommt, dass Berserker und Obuchs bei gleicher Anzahl nahezu ebenbürtig sind, während Letztere billiger sind. Monaspas können Berserker in großer Masse wegen ihres hohen Angriffs schnell überwältigen, und ihre eigene Regeneration hilft ihnen, länger durchzuhalten. Die Regeneration reicht nicht aus, um den Blutungsschaden der Liao Dao auszugleichen. Daher sind Liao Dao extrem wirksam gegen Berserker."
+ ],
+ "historia": [
+  "Ende des achten Jahrhunderts tauchten wikingische Seeräuber aus Skandinavien plötzlich in Nordeuropa auf. In den nächsten 150 Jahren überfielen und plünderten sie Küstengemeinden. Der größte Teil der Fortschritte, die Karl der Große bei der Einigung Nordeuropas und dem Beginn einer Wiedergeburt der Zivilisation erzielt hatte, wurde durch das von ihnen verursachte Chaos zunichtegemacht. Die Wikinger waren bekannt für ihre große Seemannskunst und ihre Wildheit im Kampf. Zeugen behaupteten, dass wikingische Krieger gelegentlich \"berserk\" gingen und mit nahezu unmenschlichem Eifer angriffen, ohne sich um irgendeine Gefahr zu kümmern. Ein solches Verhalten war furchterregend anzusehen und sehr schwer auszuhalten. Die Fähigkeit, vor Kampflust wahnsinnig zu werden, war in einer Zeit weit verbreiteten Aberglaubens eine mächtige Eigenschaft."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Berserker haben 48 TP (60 für Elite) und regenerieren 20 TP/Minute.",
+    "(Elite-)Berserker werden in 16 Sekunden ausgebildet.",
+    "(Elite-)Berserker bewegen sich mit einer Geschwindigkeit von 0,9.",
+    "Berserker haben 0/0 Rüstung.",
+    "Berserker haben 9 Angriff.",
+    "Berserker kosten 65 Nahrung, 25 Gold.",
+    "Die Aufrüstung zum Elite-Berserker kostet 1.300 Nahrung, 550 Gold.",
+    "Der Zivilisationsbonus der Wikinger gibt (Elite-)Berserkern in der Ritterzeit/Imperialzeit +15%/+20% TP."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Berserker haben 1 Durchschlagsrüstung.",
+    "Berserkergang eingeführt.",
+    "Mit Patch 1.0b bewegen sich Berserker mit einer Geschwindigkeit von 1,05."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Berserker haben 54 (62 für Elite) TP.",
+    "(Elite-)Berserker werden in 14 Sekunden ausgebildet.",
+    "Stammesführer eingeführt."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 56005 haben Berserker 12 Angriff und 1 Nahkampfrüstung, Elite-Berserker werden in 12 Sekunden ausgebildet, und die Aufrüstung zum Elite-Berserker kostet 1.075 Nahrung, 475 Gold.",
+    "Der Zivilisationsbonus der Wikinger gibt Berserkern +20% Trefferpunkte. Als Nebeneffekt wurden die Trefferpunkte der Elite-Version von 75 auf 74 verringert."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 wurde Berserkergang entfernt und die Regenerationsrate der (Elite-)Berserker auf 40 TP/Minute erhöht. Mit anderen Worten: Berserkergang wurde von Spielbeginn an kostenlos gemacht."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 kosten Berserker 65 Nahrung, 20 Gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "Obwohl wikingische Krieger nie gehörnte Helme trugen, werden Berserker mit gehörnten Helmen dargestellt, höchstwahrscheinlich, weil sie so am besten wiedererkennbar sind. Gehörnte Helme wurden von Wikingern nur bei bestimmten religiösen Ritualen verwendet.",
+  "Den Legenden zufolge trugen wikingische Berserker kaum oder gar keine Rüstung oder Kleidung und zogen nur in Bären- oder Wolfsfelle gehüllt in den Kampf.",
+  "Berserker waren die ersten Einheiten, die eine Regenerationsfähigkeit erhielten (in The Age of Kings). Später kamen andere Einheiten hinzu, etwa Helden (seit The Conquerors), berberische Kamel-Einheiten mit erforschten Maghreb-Kamelen, polnische Dorfbewohner, bengalische Schiffe, dravidische Elefanteneinheiten mit erforschten Medizintruppen, georgische Kavallerie und Wu-Infanterie. Auch die Verteidigungsbauwerke der Jurchen regenerieren, wenn Befestigte Bastionen erforscht sind.",
+  "Die ursprüngliche Berechnung des Trefferpunktebonus der Wikinger-Infanterie war nach Zeitalter gestaffelt und begann in der Feudalzeit. Berserker hatten vor Update 56005 wegen der Rundung nach jedem Zeitalter 75 Trefferpunkte. Seit Update 56005 haben Berserker 62 × 1,2 = 74,4 (abgerundet auf 74) Trefferpunkte, also 1 Trefferpunkt weniger.",
+  "Der Berserker in The Forgotten war einzigartig darin, dass beide einzigartigen Technologien ausschließlich ihn betrafen. In The African Kingdoms wurde Stammesführer so geändert, dass es alle Infanterie betrifft."
+ ]
+}

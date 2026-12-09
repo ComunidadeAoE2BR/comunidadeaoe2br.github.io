@@ -1,0 +1,78 @@
+{
+ "tipo": "unidade",
+ "titulo": "Janissary (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Janissary_(Age_of_Empires_II)",
+ "visao": [
+  "El Jenízaro es la unidad única de los Turcos en Age of Empires II: The Age of Kings. Es una unidad de pólvora con gran alcance y buena armadura cuerpo a cuerpo.",
+  "Los Jenízaros se pueden mejorar a Jenízaros de élite en la Edad Imperial.",
+  "Una unidad relacionada, el Jenízaro real, solo está disponible en el Editor de escenarios. Tiene exactamente las mismas estadísticas que el Jenízaro de élite, salvo los puntos de vida.",
+  "Los Jenízaros de élite se juegan de forma similar a los Artilleros manuales, pero con estadísticas superiores, y los Jenízaros de la Edad de los Castillos son un buen precursor de ese concepto. Son frágiles pero tienen un ataque devastador. En grupo pueden lanzar una andanada que matará o herirá gravemente a las unidades enemigas que estén demasiado cerca. Son especialmente fuertes contra la infantería, pero los Artilleros manuales son superiores contra la infantería, ya que tienen una bonificación de +10 de ataque contra infantería además de lo que poseen los Jenízaros. Tienen algunas debilidades frente a arqueros y caballería, por el ataque a distancia de los primeros y la velocidad de la segunda. En gran número, sin embargo, los Jenízaros pueden matarlos antes de que causen demasiado daño.",
+  "Los Jenízaros de la Edad de los Castillos pueden ser potentes por su alto ataque. Pueden destruir un Centro de torre en número suficiente si se les da tiempo suficiente. Dicho esto, no pueden superar en alcance a los Castillos ni a las torres, y usarlos de forma agresiva puede dejarlos vulnerables por sobreextenderse y ser sorprendidos fuera de posición por Hostigadores de élite o Caballeros. Además, un disparo de Mangana de uno de ellos infligirá un daño devastador a los Jenízaros si impacta. Como unidades de pólvora, son buenos contra edificios, porque su ataque perforante basta para compensar la armadura perforante de los edificios.",
+  "En Arena, soltar un Castillo y pasar a Jenízaros es una estrategia muy popular. Incluso sin el apoyo de un Castillo, los Jenízaros pueden ser muy difíciles de detener, porque contrarrestan con mucha facilidad las armas de asedio de la Edad de los Castillos, mientras que los arqueros a pie rivales pueden contrarrestarse con el apoyo de dos o tres Manganas, una de las composiciones más fuertes de la Edad de los Castillos.",
+  "De cerca, los Jenízaros pueden morir con facilidad por sus pocos puntos de vida, pero cualquier unidad que ataque de cerca una formación densa de Jenízaros también es vulnerable. Las armas de asedio de la Edad Imperial como los Onagros y los Escorpiones pesados (estos últimos solo con Ingenieros de asedio) son una amenaza para ellos por su daño en área. Sin embargo, hay que tener cuidado, ya que los Turcos pueden contrarrestar las armas de asedio con sus Cañones de asedio, que se desbloquean nada más llegar a la Edad Imperial. Los arqueros y los arqueros montados también son un problema, porque pueden aprovechar la baja precisión, la baja armadura perforante y el alto tiempo de recarga del Jenízaro, pero esas debilidades pueden cubrirse con la Caballería ligera turca, que no solo obtiene mejoras gratis, sino también armadura perforante adicional. Como los Jenízaros tienen pocos puntos de vida y reciben daño adicional como los Arqueros, los Hostigadores de élite los contrarrestan de forma rentable. Los Huscarles pueden abrumar fácilmente a los Jenízaros en número y aprovechar su bonificación de ataque, pero los Jenízaros pueden rendir mejor gracias a su mayor ataque. Los Ghulams, los Condotieros, los Konas y los Húsares alados también son amenazas por su bonificación de ataque y su rápida velocidad de movimiento, y en algunos casos también por su daño en área. Los Jinetes shrivamsha son una amenaza notoria por sus escudos que pueden absorber proyectiles, y la velocidad de ataque de los Jenízaros es lo bastante baja como para permitir que sus escudos se recarguen."
+ ],
+ "historia": [
+  "Algunas de las mejores unidades de los ejércitos turcos eran los jenízaros. Estos hombres eran esclavos capturados de niños y criados bajo el islam para ser guerreros fanáticos. Llevaban un tocado blanco distintivo y marchaban a la batalla acompañados de música. Combatían a pie con diversas armas, incluidas las primeras armas de fuego cuando estas llegaron a Oriente Medio. La vida militar lo era todo para ellos y se enorgullecían mucho de su habilidad. Encabezaron el asalto triunfante a Constantinopla y los fallidos ataques turcos contra Malta y Viena."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Jenízaros (de élite) tienen 15 (18) de ataque.",
+    "Los Jenízaros (de élite) tienen un alcance de 8.",
+    "Los Jenízaros no de élite tienen una bonificación de ataque de +4 contra Infantería, y los Jenízaros de élite tienen +8 de ataque contra infantería además de +3 de ataque contra Todos los edificios.",
+    "Los Jenízaros (de élite) tienen una precisión del 55%.",
+    "Bonificación de civilización: Las unidades de pólvora tienen +50% de puntos de vida.",
+    "Por un error, los Jenízaros de élite no se ven afectados por la bonificación de equipo de los Turcos.",
+    "Los Jenízaros (de élite) tienen una velocidad de proyectil de 5,5."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Jenízaros (de élite) tienen 17 (22) de ataque.",
+    "Los Jenízaros (de élite) pierden sus bonificaciones de ataque contra infantería y edificios.",
+    "Los Jenízaros (de élite) tienen una precisión del 50%.",
+    "Bonificación de civilización: Las unidades de pólvora tienen +25% de puntos de vida."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Jenízaros de élite se ven afectados por la bonificación de equipo."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Con la actualización 42848, los Jenízaros de élite tienen una precisión del 65%."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 51737, los Jenízaros (de élite) tienen una velocidad de proyectil de 7,5."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Con la actualización 87863, los Jenízaros no de élite tienen un alcance de 7."
+   ]
+  }
+ ],
+ "trivia": [
+  "Originalmente, los Jenízaros debían ser arqueros a pie pesados y no Artilleros manuales únicos. Esto habría estado más en línea con los turcos históricos del período medieval de Age of Empires II. Además, los Jenízaros podían mejorarse a Artilleros manuales únicos; esto se cambió más tarde porque ya existía una unidad de arquero único.",
+  "Históricamente, los jenízaros eran exclusivos de los turcos otomanos, mientras que los Turcos del juego representan también a los turcos selyúcidas.",
+  "Originalmente se planeó que el Jenízaro tuviera el diseño usado por la variante real, con sombrero. Sin embargo, esto se cambió; el motivo del cambio fue que \"los probadores y los empleados de Ensemble Studios comentaban que el Jenízaro parecía un miembro del 'Ku Klux Klan'\".",
+  "Los restos de esto se aprecian en su descripción, que menciona un \"tocado blanco distintivo\", así como en su icono en el manual de The Age of Kings y en la cinemática del tutorial que se reproducía al comienzo de la campaña de William Wallace antes de la Definitive Edition, que muestra a la unidad con sombrero.",
+  "La vestimenta históricamente más fiel de un jenízaro de mayor rango y de una época posterior se implementó por fin en la actualización 141935 para el Jenízaro de élite, con un sombrero nuevo.",
+  "Antes del parche 4.8, el Jenízaro de élite era una de las tres unidades únicas con retraso de fotograma cero, siendo las otras el Mangudai de élite y el Mameluco de élite. Con el parche 4.8, solo el Jenízaro de élite conserva este retraso de fotograma cero.",
+  "Si diez Jenízaros de élite entran en la Torre de bombardeo teutona, esta disparará tres balas de cañón en lugar de una.",
+  "Se cree que el Cuerpo de Jenízaros fue el primer ejército permanente moderno de Europa.",
+  "Los jenízaros formaron el núcleo de las bandas de música militar otomanas (los Mehter), que son las más antiguas del mundo. Su práctica inspiró a las bandas militares de marcha occidentales, así como a compositores del período clásico de la música, como Mozart y Beethoven.",
+  "El Jenízaro del juego tiene barba, lo cual es anacrónico. No fue hasta finales del siglo XVI, más allá de la cronología de Age of Empires II y ya dentro de la de Age of Empires III, cuando se permitió a los jenízaros dejarse barba; a los primeros jenízaros de la baja Edad Media se les prohibía dejársela.",
+  "Aunque la descripción afirma correctamente que los Jenízaros son Artilleros manuales sin alcance mínimo, ninguna unidad de Artillero manual (a pie o montada) tiene alcance mínimo. Los Artilleros manuales de las versiones alfa de Age of Kings sí tenían alcance mínimo. La descripción resulta extraña porque todas las descripciones se reescribieron para la Definitive Edition, y esta parte no estaba en la descripción original.",
+  "La descripción se modificó en una actualización de la Definitive Edition, eliminando la referencia a cualquier alcance mínimo."
+ ]
+}

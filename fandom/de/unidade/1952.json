@@ -1,0 +1,42 @@
+{
+ "tipo": "unidade",
+ "titulo": "Xianbei Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Xianbei_Raider",
+ "visao": [
+  "Der Xianbei-Plünderer ist die zweite einzigartige Einheit der Wei in Age of Empires II: Definitive Edition - The Three Kingdoms. Es ist ein berittener Bogenschütze gegen Infanterie, der ab der Ritterzeit am Schießstand ausgebildet werden kann.",
+  "Er ersetzt für die Wei die Linie der Berittenen Bogenschützen, hat aber kein Elite-Upgrade.",
+  "Der Xianbei-Plünderer ist ein schwacher berittener Bogenschütze, sowohl bei den Trefferpunkten als auch beim Angriff, weshalb er sich nicht direkt mit dem Berittenen Bogenschützen vergleichen lässt. Seine Trefferpunkte ohne Zuchtauswahl ähneln stark denen der Bogenschützen-Linie. Sein Angriff ist recht niedrig, genauso hoch wie der des Armbrustschütze. Allerdings erhält der Xianbei-Plünderer +1 Angriff gegen Infanterie, und sein Ansturmangriff hat fünf zusätzliche Projektile. Die Ansturmprojektile sind gegen Speerkämpfer-Einheiten noch stärker und verursachen vor dem Parthischen Manöver etwa 30 Schaden. Schließlich greift der Xianbei-Plünderer 11,1 % schneller an als der Bogenschütze (und kann zusätzlich verstärkt werden, wenn Cao Cao in der Nähe ist). Der größte Nachteil der Einheit ist ihre lange Angriffsverzögerung, die etwas schlechter ist als die des Berittenen Bogenschützen.",
+  "Er kostet 65 Holz und 35 Gold, also die Kosten des Berittenen Bogenschützen, anders zwischen Holz und Gold verteilt. Die Einheit ist sehr günstig an Gold und damit im späten Spiel äußerst erschwinglich, und als berittener Bogenschütze lässt sie sich sehr leicht am Leben halten. Außerdem wird sie am Schießstand in 29 Sekunden ausgebildet, ähnlich wie der Armbrustschütze, sodass die Produktion leicht verfügbar ist. Anders als die meisten berittenen Bogenschützen können Xianbei-Plünderer mit der Ming-Guang-Rüstung eine hohe Nahkampfrüstung erreichen, insgesamt 8, was sie sehr widerstandsfähig gegen Einheiten mit niedrigem Angriff wie Husar oder Karambitkämpfer macht, auch wenn ihre geringen Trefferpunkte sie sehr anfällig für Einheiten mit Bonusschaden machen.",
+  "Wie die meisten berittenen Bogenschützen können Xianbei-Plünderer mit Hit-and-Run-Taktiken ordentlich gegen Kavallerie bestehen, doch Paladine und besonders Savar und Tiger-Kavallerie sind in der Regel zu viel für sie. Elite-Plänkler und Ginete sind harte Konter, und auch Kamelreiter sind gegen Xianbei-Plünderer tödlich. Auch Elefantenbogenschütze kontern sie sehr wirksam. Zu den einzigartigen Einheiten, die sie kontern, gehören Genueser Armbrustschütze, Bolasreiter (vor allem mit Malón), Kamelbogenschutze und Mameluck, die alle Bonusschaden gegen Xianbei-Plünderer verursachen, sowie Rattanschütze wegen ihrer hohen Durchschlagsrüstung. Schnelle Infanterie mit hoher Durchschlagsrüstung wie Huskarl, Ghulam und Elite-Adlerkrieger kann ihnen ebenfalls Probleme bereiten, wenn auch nicht so sehr wie die anderen Konter, da der Xianbei-Plünderer sehr schnell ist und Bonusschaden gegen Infanterie verursacht (wobei dieser Schaden gegen voll aufgewertete Elite-Huskarl aufgehoben wird). Ihr Salvenangriff wird außerdem nicht eingesetzt, wenn sie Belagerungswaffen angreifen, weshalb sie gegen Mange, Skorpion und Rammböcke wirkungslos sind.",
+  "Mönche sind gegen Xianbei-Plünderer wirkungslos, weil diese vergleichsweise billig sind und ihr Salvenangriff es ihnen erlaubt, Mönche schnell abzuschießen, sobald die Xianbei-Plünderer auch nur eine mäßig große Gruppe bilden. Einen Xianbei-Plünderer zu bekehren lohnt sich im Allgemeinen ebenfalls nicht, da jeder einzelne schwach ist."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Ursprünglich hatte der Xianbei-Plünderer nicht die Rüstungsklasse Einzigartige Einheiten, und sein Anti-Infanterie-Angriff galt nicht für den Condottiere. Mit Update 144358 wurden beide Probleme behoben.",
+    "Mit Update 147949 wurde der Angriff des Xianbei-Plünderers von 4 auf 5 erhöht. Der Ansturmangriff feuert nun zusätzlich zu den bisherigen 5 Projektilen mit je 1 Angriff auch das Hauptprojektil mit 5 Schaden ab, und der Ansturmangriff wird nun korrekt vom Parthischen Manöver beeinflusst.",
+    "Ursprünglich hatte der Xianbei-Plünderer in der Ritterzeit/Imperialzeit +15 %/+30 % Trefferpunkte, wodurch seine Trefferpunkte von 30 auf 35 bzw. 40 stiegen (Letzteres wegen eines Rundungsfehlers). Mit Update 153015 wurde der Bonus in der Ritterzeit auf +20 % geändert (Trefferpunkte in der Ritterzeit von 35 auf 36 erhöht) und in der Imperialzeit speziell auf +31,75 % für den Xianbei-Plünderer, damit seine Trefferpunkte in der Imperialzeit nicht auf 39 zurückfallen.",
+    "Xianbei-Plünderer kosten 60 Holz und 25 Gold und werden in 26 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 kosten Xianbei-Plünderer 65 Holz und 25 Gold und werden in 29 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 kosten Xianbei-Plünderer 65 Holz und 35 Gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Einheit ist nach den Xianbei benannt, einem proto-mongolischen Volk, das etwa von 300 v. Chr. bis 300 n. Chr. die östliche eurasische Steppe beherrschte; später gründeten ihre Nachkommen in späteren Epochen eigene Königreiche (z. B. Nördliches Wei, Tuyuhun und das Khaganat der Rouran). Die Xianbei galten als Vorfahren der Kitan und der Mongolen.",
+  "Voll aufgewertet hat der Xianbei-Plünderer mit 8 die höchste Nahkampfrüstung aller Bogenschützen-Einheiten im Spiel.",
+  "Der Xianbei-Plünderer ähnelt stark dem Zentauren in Age of Mythology: Retold. Beide Einheiten funktionieren wie normale Berittene Bogenschützen, und ihre besonderen Fähigkeiten erlauben es ihnen, mehrere Projektile in einem hohen Bogen abzufeuern."
+ ]
+}

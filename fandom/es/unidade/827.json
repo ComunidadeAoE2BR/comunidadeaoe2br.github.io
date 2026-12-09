@@ -1,0 +1,86 @@
+{
+ "tipo": "unidade",
+ "titulo": "War Wagon (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/War_Wagon_(Age_of_Empires_II)",
+ "visao": [
+  "La Carreta de guerra es la primera unidad única de los Coreanos en Age of Empires II: The Conquerors. Es un arquero montado con armadura perforante y puntos de vida muy altos. Dispara virotes como la Galera de guerra, pero, a diferencia del Escorpión, no causa daño de atravesar.",
+  "Las Carretas de guerra se pueden mejorar a Carretas de guerra de élite en la Edad Imperial.",
+  "Las Carretas de guerra funcionan como Arbalesteros más corpulentos y de movimiento más rápido. Esto permite usarlas como apoyo a distancia, como escudo de carne o incluso desempeñando ambos papeles a la vez. Como apoyo a distancia, las Carretas de guerra se pueden colocar detrás de unidades cuerpo a cuerpo como los Alabarderos. Son fuertes contra los arqueros enemigos, aunque los Arqueros en camello y los Genoveses ballesteros son excepciones. Sin embargo, el mayor coste de la Carreta de guerra obliga a aprovechar su resistencia. Su papel se distingue del de los arqueros montados típicos en que no están pensadas para tácticas de golpear y huir, debido a su menor velocidad de movimiento y cadencia de disparo. En cambio, funcionan de forma parecida a los Arqueros en elefante: unidades a distancia voluminosas pensadas para mantener una zona o empujar. Gracias a su corpulencia, también pueden ignorar la mayor parte del fuego de flechas de las defensas enemigas y atacar a los Aldeanos desde dentro del alcance de un Centro urbano enemigo.",
+  "Como escudos de carne, las Carretas de guerra se pueden colocar en primera línea, apoyadas por Carros de cohetes y Cañones de asedio detrás. En comparación con las unidades cuerpo a cuerpo, la mayor ventaja de la Carreta de guerra como tropa de primera línea es su ataque a distancia, que le permite atacar a las tropas enemigas sin perseguirlas y romper la formación. Sin embargo, no se debe usar a las Carretas de guerra como tropas de primera línea contra Alabarderos y Jinetes de camello. Los Hostigadores de élite también infligen daño adicional contra las Carretas de guerra, pero, a menos que estén en gran inferioridad numérica, las Carretas de guerra saldrán victoriosas. Los Paladines, los Elefantes de guerra y los Elefantes de combate también pueden imponerse a las Carretas de guerra, pero deben tener cuidado con los Alabarderos. Los dos últimos se ven limitados por su poca velocidad y son menos viables que los Jinetes de camello o la línea del Caballero para forzar un enfrentamiento. Los Ghulam, los Guerreros águila y los Huscarles pueden diezmar a las Carretas de guerra debido a su alta armadura perforante y su alto ataque, teniendo en cuenta también sus bonus de ataque. Por último, al carecer de Herejía, las Carretas de guerra son susceptibles de ser convertidas por los Monjes enemigos, dado su alto valor. Aunque una Carreta de guerra derrota a un Arquero en camello en un 1 contra 1 por tener muchos más puntos de vida, sigue sin ser aconsejable enfrentar Carretas de guerra a Arqueros en camello, ya que estos infligen mucho daño adicional y son bastante más baratos.",
+  "Por sus estadísticas robustas y su velocidad decente, las Carretas de guerra sirven bastante bien como unidades de hostigamiento. Además, tienen un útil bonus de ataque contra edificios, de modo que concentrar el fuego puede destruir edificios con bastante rapidez, todo mientras aguantan el fuego de flechas enemigo. En mapas con caminos estrechos (por ejemplo, Black Forest), las Carretas de guerra pueden aprovechar su gran tamaño y su caja de colisión para atascar el camino, impedir que avancen las tropas enemigas y ganar algo de tiempo.",
+  "Los Onagros, los Cañones de asedio e incluso los Lanzapiedras pueden causar un daño considerable a las Carretas de guerra, que tendrán problemas para esquivar por su torpeza y su gran tamaño de colisión, aunque esto también ayuda a evitar que muchas Carretas de guerra reciban daño. Los Coreanos pueden usar Cañones de asedio para contrarrestar el asedio enemigo. Además, su gran caja de colisión dificulta su microgestión incluso en grupos pequeños, y en grupos grandes merma gravemente su alcance, a diferencia de otras unidades de arqueros, que pueden agruparse en espacios reducidos. Y pese a ser arqueros a caballo, las tácticas de golpear y huir no funcionan muy bien con las Carretas de guerra por su gran tamaño, su velocidad comparativamente baja y su alto retardo de ataque. Asimismo, cabe señalar que, a pesar de sus puntos de vida, las Carretas de guerra siguen siendo vulnerables a las unidades cuerpo a cuerpo.",
+  "Todos estos factores deben tenerse en cuenta al usar Carretas de guerra, por lo que el jugador debe dedicarse a emplear estas unidades con inteligencia y cuidado."
+ ],
+ "historia": [
+  "El reino coreano de Koryo sufría a menudo ataques desde todos los frentes: de China, de civilizaciones bárbaras del norte como los Mongoles y de incursores marinos. Para sobrevivir necesitaban un ejército fuerte. Por los escasos registros hay indicios de que los Koryo fueron guerreros innovadores, quizá los primeros en usar cohetes en combate y carruajes de algún tipo. Los trenes de estas carretas podían disponerse como fortificaciones temporales en campo abierto, proporcionando una posición defensiva móvil, pero sólida, contra enemigos montados. Así nació la carreta de guerra, un carro clásico con cuchillas de guadaña y fuertes móviles desde los que los arqueros podían disparar con cierta protección."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Las Carretas de guerra se entrenan en 25 segundos.",
+    "Las Carretas de guerra cuestan 80 de madera y 60 de oro.",
+    "Las Carretas de guerra tienen 3 de armadura perforante.",
+    "Las Carretas de guerra (de élite) tienen 5 (6) de alcance.",
+    "La Carreta de guerra (de élite) causa +4 de daño adicional contra la clase de armadura Arietes y +5 contra Edificios estándar.",
+    "Con el parche 1.0b:",
+    "Las Carretas de guerra cuestan 120 de madera y 60 de oro.",
+    "Las Carretas de guerra (de élite) tienen 4 (5) de alcance.",
+    "Se eliminó el daño adicional de las Carretas de guerra contra arietes."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Las Carretas de guerra cuestan 110 de madera y 60 de oro.",
+    "Las Carretas de guerra se entrenan en 21 segundos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Se añade la clase de armadura Arqueros a caballo a las Carretas de guerra."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Al principio, las Carretas de guerra costaban un 15% menos de madera (94 de madera). Con la actualización 39284, el coste base de la Carreta de guerra es de 115 de madera y 60 de oro, y cuesta un 20% menos de madera (92 de madera).",
+    "Coreanos: con la actualización 42848, las tecnologías de armadura para arqueros son gratuitas."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 61321, el coste base de las Carretas de guerra es de 125 de madera (100 de madera tras el bonus de la civilización) y 60 de oro.",
+    "Con la actualización 66692, las Carretas de guerra reciben -1 contra Arqueros a caballo."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Con la actualización 87863, el coste base de la Carreta de guerra es de 200 de madera y 60 de oro, y el bonus de la civilización reduce el coste de madera un 50%, por lo que el coste tras el bonus no cambia."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, la Carreta de guerra (de élite) causa +2 contra Edificios estándar."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, la armadura perforante de la Carreta de guerra se reduce de 3 a 2."
+   ]
+  }
+ ],
+ "trivia": [
+  "Cuando salió en The Conquerors, la Carreta de guerra era la unidad de arqueros con más PV. Sin embargo, desde el lanzamiento de The Forgotten, ese título pertenece al Arquero en elefante.",
+  "La Carreta de guerra solo tiene dos ruedas, por lo que es una carreta. Se inspiró en el hwacha, un carro de madera de la era Joseon capaz de disparar descargas de flechas cohete. Sin embargo, mientras que la Carreta de guerra es rápida y móvil, un hwacha real debía operarse de forma estacionaria y se usaba principalmente con fines defensivos. Además, el diseño de la Carreta de guerra como carro de dos ruedas tirado por caballos probablemente no se basa en unidades históricas coreanas reales, sino en carros civiles de la antigua China como este. Más tarde se añadió una representación independiente y más acertada del hwacha en forma del Carro de cohetes en The Three Kingdoms.",
+  "La Carreta de guerra de élite toma elementos de diseño del Barco tortuga de élite en forma del techo blindado con púas y el estandarte de la parte trasera.",
+  "Con 13 de ataque, una Carreta de guerra de élite totalmente mejorada tiene el tercer ataque más alto de todas las unidades a distancia, sin contar armas de asedio ni unidades de pólvora, solo por detrás del Arambai de élite y del Chu ko nu de élite totalmente mejorado, con 15 y 14 respectivamente.",
+  "La Carreta de guerra es la única unidad única de arquero a caballo sin Pureza de sangre, y una de las dos unidades únicas de arquero a caballo sin Tácticas de los partias (la otra es el Arquero en camello de los Bereberes).",
+  "Antes de la Definitive Edition, a diferencia de la mayoría de las unidades, cuyos iconos suelen mostrar la parte delantera o superior del cuerpo, el icono de la Carreta de guerra mostraba su parte inferior (la rueda)."
+ ]
+}

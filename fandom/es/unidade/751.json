@@ -1,0 +1,108 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Scout (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Scout_(Age_of_Empires_II)",
+ "visao": [
+  "El Explorador águila es una unidad de infantería exploradora de Age of Empires II HD: The Forgotten que se puede entrenar en los Cuarteles una vez alcanzada la Edad Feudal. Es una unidad regional, disponible solo para los Aztecas y los Mayas.",
+  "Cuando se introdujo, tomó el antiguo diseño del Guerrero águila, mientras que el propio Guerrero águila y su contraparte de élite recibieron un nuevo diseño.",
+  "La línea del águila reemplaza a la caballería para las civilizaciones nativoamericanas. Por lo tanto, el Explorador águila (Guerrero águila en The Conquerors) es la unidad exploradora para ellas. El Explorador águila inicial comienza en la postura de unidad Mantener posición. Todos los Exploradores águila tienen una habilidad especial de Exploración automática que se puede activar y desactivar. Los Exploradores águila tampoco pueden atacar animales de caza tímidos como los Ciervos, algo que antes de una actualización[¿Cuándo?] era una restricción solo del Explorador águila inicial.",
+  "Los Exploradores águila se mueven rápido, tienen una larga línea de visión, resistencia a la conversión y un bonus de ataque contra Monjes. También tienen un bonus de ataque contra armas de asedio y un pequeño bonus anticaballería (en la Edad de los Castillos); sin embargo, casi todas las demás unidades de infantería hacen daño adicional contra los Exploradores águila. Básicamente, ayudan a compensar la falta de caballería de los Aztecas y los Mayas.",
+  "Al ser introducido en The Forgotten, el Explorador águila solo estaba disponible en la Edad de los Castillos. Esto se cambió en The African Kingdoms para darles a las civilizaciones nativoamericanas un sustituto de la Caballería de exploración en la Edad Feudal.",
+  "En la Alta Edad Media, los Exploradores águila se mueven un poco más lento pero tienen más visión que la Caballería de exploración (no aliada de los Mongoles) y los Exploradores a camello. Combinando ambos aspectos, los Exploradores águila son los mejores exploradores de la Alta Edad Media. También tienen muy buenas estadísticas de combate, y vencen a los otros dos exploradores y a los Aldeanos si hace falta. Esta es una de las razones por las que las civilizaciones nativoamericanas se consideran geniales en la Alta Edad Media y la Edad Feudal temprana.",
+  "En la Edad Feudal, el Explorador águila no gana ventaja en combate, a diferencia de la Caballería de exploración, pero recibe +3 de línea de visión en total. Son significativamente más lentos que la Caballería de exploración, pero es mucho más difícil contrarrestarlos, ya que no tienen una unidad contadora barata o fácil de producir. Para frenar esto, los Exploradores águila se entrenan muy lentamente. En consecuencia, para hacer un rush de águilas, el jugador necesitará al menos dos Cuarteles. Esto suena a mucho, pero cuesta lo mismo que unos Cuarteles y un Establo, que un jugador que haga un rush de exploradores construirá de todos modos (excepto los Jemeres y los Cumanos).",
+  "Como las civilizaciones nativoamericanas tienen Exploradores águila en lugar de Caballería de exploración, explorar el mapa se vuelve diferente para esas civilizaciones, ya que los Exploradores águila son más lentos pero tienen una extensa línea de visión. Como con todas las demás unidades de infantería, investigar Escuderos es importante, y Rastreo se investiga gratis en la Edad Feudal, lo que mejora aún más la exploración.",
+  "La mejora a Guerrero águila, aunque barata, ofrece poca mejora (+5 PV, +1 de armadura perforante, +0,05 de velocidad y +1 de ataque contra todas las unidades montadas). Por lo tanto, conviene posponerla en favor de entrenar tropas e investigar tecnologías de uso más amplio, como Escuderos o Cota de malla.",
+  "En The Forgotten, los Exploradores águila solo se podían entrenar a partir de la Edad de los Castillos, por lo que era importante tener cuidado al explorar o al entablar combate para evitar perderlo.",
+  "Debido a la falta de contadores en la Edad Feudal, el Explorador águila tarda 50 segundos en entrenarse. Una vez alcanzada la Edad de los Castillos, el tiempo de entrenamiento se reduce a 35 segundos. El Explorador águila también recibe una mejora de +3 de ataque base, además de +2 de bonus de ataque contra Caballería y +1 de bonus de ataque contra Unidades de camello y Barcos."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Exploradores águila pasan a estar disponibles en la Edad de los Castillos, donde tardan 32 segundos en entrenarse.",
+    "La mejora a Guerrero águila cuesta 300 de comida y 200 de oro.",
+    "Los Exploradores águila cuestan 20 de comida y 50 de oro.",
+    "Los Exploradores águila tienen un nivel de resistencia a la conversión de 8 (lo que reduce las probabilidades de conversión del 25% estándar al 3%).",
+    "Los Exploradores águila ganan +1 de ataque contra barcos al alcanzar la Edad de los Castillos.",
+    "Inca:",
+    "El Explorador águila está disponible.",
+    "Correos da a los Exploradores águila +10% de velocidad de movimiento."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Los Exploradores águila pasan a estar disponibles en la Edad Feudal, donde se entrenan en 60 segundos (en la Edad de los Castillos aún se entrenan en 32 segundos).",
+    "La mejora a Guerrero águila cuesta 200 de comida y 200 de oro.",
+    "Inca: Correos da +1 de armadura cuerpo a cuerpo y +2 de armadura perforante en lugar de +10% de velocidad de movimiento."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Con el parche 5.8:",
+    "Los Exploradores águila tardan 35 segundos en entrenarse a partir de la Edad de los Castillos.",
+    "La clase de armadura Pesquero se separa de la clase de armadura de barco. Los Exploradores águila tienen el mismo bonus contra la nueva clase de armadura que contra la clase de armadura de barco."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Los Exploradores águila tienen -1 de línea de visión y de radio de búsqueda solo en la Alta Edad Media."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005, los Exploradores águila tienen la resistencia a la conversión estándar (nivel 0), pero tardan +4 segundos mínimos en ser convertidos."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, los Exploradores águila cuestan 25 de comida y 50 de oro."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 99311:",
+    "El modificador de tiempo de conversión del Explorador águila cambió a +3 mín./+1 máx., en línea con otros cambios relacionados con el tiempo de conversión, asegurando que conserven el rango de tiempo de conversión de 8 a 10 segundos.",
+    "Los Exploradores águila ganan un nivel de resistencia a la conversión de 2 (lo que reduce las probabilidades de conversión del 38% estándar al 19%)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, los Exploradores águila se entrenan en 50 segundos en la Edad Feudal."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, los Exploradores águila cuestan 20 de comida y 50 de oro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123:",
+    "Inca: Pierden el acceso al Explorador águila.",
+    "La clase de armadura Pesquero pasa a ser redundante y los Exploradores águila ya no tienen ningún bonus contra ella."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, el tiempo de entrenamiento del Explorador águila en la Edad Feudal se redujo de 50 segundos a 46 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "A pesar de haber sido introducido en The Forgotten, el Explorador águila aparece con un ícono de The Conquerors en el Editor de escenarios.",
+  "Esto se debe a que es el Guerrero águila original de The Conquerors. Fue renombrado, y el Guerrero águila y el Guerrero águila de élite de The Forgotten se crearon usando nuevas entradas de unidades.",
+  "Los Exploradores águila no obtienen el aumento de ataque en la Edad de los Castillos cuando se juega con la opción de árbol tecnológico completo o si el jugador usa una civilización no nativoamericana (mediante el Editor de escenarios).",
+  "En la sociedad azteca, los Guerreros águila eran soldados de alto rango, no exploradores. Los que se usaban realmente para misiones de reconocimiento se llamaban quimichtin («ratones»)."
+ ]
+}

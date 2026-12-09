@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Genoese Crossbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Genoese_Crossbowman_(Age_of_Empires_II)",
+ "visao": [
+  "Der Genueser Armbrustschütze ist die erste einzigartige Einheit der Italiener in Age of Empires II HD: The Forgotten. Er ist ein Bogenschütze zu Fuß mit einem Angriffsbonus gegen Kavallerie.",
+  "Genueser Armbrustschützen können in der Imperialzeit zu Genueser Elite-Armbrustschützen aufgerüstet werden.",
+  "Der Genueser Armbrustschütze ist eine mit einer Armbrust bewaffnete Einheit mit einem Angriffsbonus gegen Kavallerie und kann sich daher als hervorragende Verteidigung gegen gegnerische Ritter erweisen, auch gegen die widerstandsfähigen sizilianischen. Selbst mächtige Elefanteneinheiten (wie Kriegselefanten und Elefantenreiter) lassen sich sehr leicht abschlachten, wenn sie großen Haufen von Genueser Armbrustschützen gegenüberstehen. Sogar die widerstandsfähigen bengalischen Elefantenbogenschützen können von Genueser Armbrustschützen kosteneffizient besiegt werden.",
+  "Der Genueser Armbrustschütze ist eine vielseitige Einheit, da er Kavallerie kontert. Während die meisten Bogenschützeneinheiten sich gegen Kavallerie behaupten können, ist der Genueser Armbrustschütze ein echter Konter. In der Masse sind sie gleichermaßen gut gegen Kavallerie und Infanterie. Trotz ihres Angriffsbonus gegen Kavallerie können Kavallerieeinheiten sie im Eins-gegen-eins immer noch besiegen, wenn sie in den Nahkampf kommen. Das gilt besonders für den Shrivamsha-Reiter, der den Schüssen eines Genueser Armbrustschützen regelrecht ausweichen kann und sehr schnell ist, sowie für den Savar, der zwar wegen seiner geringeren Trefferpunkte weniger widerstandsfähig gegen Bonusschaden ist, aber zusätzlichen Angriff gegen Bogenschützen hat, was ihn gegen Genueser Armbrustschützen wirksamer macht als andere Kavallerie. Das gilt vor allem für die Tiger-Kavallerie dank ihres hohen Angriffs gegen Bogenschützen und der zusätzlichen Widerstandsfähigkeit und des zusätzlichen Angriffs, die sie für jede getötete Militäreinheit erhält, was sie zu einer ernsten Bedrohung macht, wenn Genueser Armbrustschützen nicht in großer Zahl massiert werden. Bei aller Stärke kann die Einheit als ein Arbalestenschütze mit -1 Reichweite gegen nicht berittene Einheiten betrachtet werden, wobei sie wegen des fehlenden Bonusschadens gegen Einheiten der Speerkämpfer-Linie nicht so wirksam sind wie die normale Bogenschützen-Linie. Sie sind weiterhin anfällig für Mangen, wenn auch weniger als andere Bogenschützen, da sie genug Trefferpunkte haben, um einen einzelnen Mangenschuss zu überleben, sowie für Skorpione. Andere Anti-Bogenschützen-Einheiten wie Elite-Plänkler und Huskarle, die gute Fernkampfrüstung und einen Angriffsbonus gegen sie haben, sind besonders wirksam; Ginetes könnten bei gleicher Anzahl gegen sie verlieren, bleiben aber eine sehr kosteneffiziente Antwort, da sie kein Gold kosten. Auch die Geschwindigkeit und Rüstung schnellerer Infanterie wie Adlerkrieger und Ghulams kann ein Problem darstellen. Sie lassen sich mit den billigen italienischen Handkanonieren kombinieren, deren Angriffsbonus gegen Infanterie gegen Zivilisationen mit Infanterie, die Bogenschützen bedroht, sehr nützlich sein kann. Auch Husaren und Belagerungskanonen ergänzen sich gut im Umgang mit Belagerung: Erstere sind billig und schnell, Letztere helfen gegen Gebäude.",
+  "Der Genueser Armbrustschütze hat außerdem einen Angriffsbonus gegen alle Arten von Schiffen. Tatsächlich genügen zwei Genueser Elite-Armbrustschützen, um eine voll aufgerüstete Galeone auszuschalten, während dafür etwa zehn Arbalestenschützen nötig sind.",
+  "Obwohl die offizielle Beschreibung besagt, die Einheit sei schwach gegen Bogenschützen, ist der einzige Nachteil gegenüber Bogenschützen zu Fuß ihre um 1 geringere Reichweite. Zum Ausgleich hat sie in der Ritterzeit +1 Angriff sowie +10 Trefferpunkte. Die Beschreibung ist auch deshalb falsch, weil Bogenschützen auch berittene Bogenschützen einschließen, gegen die die Einheit einen enormen Angriffsbonus und keinen Reichweitennachteil hat. Dennoch sind sie gegenüber mehreren anderen einzigartigen Bogenschützeneinheiten stark im Nachteil, vor allem gegenüber Langbogenschützen (die sie bei Weitem an Reichweite übertreffen), Rattanschützen (da diese wegen ihrer hohen Fernkampfrüstung nur 1 Schaden nehmen) und sogar Kompositbogenschützen (deren mäßige Fernkampfrüstung von ihren Angriffen ignoriert wird, während sie zugleich billiger und schneller zu massieren sind)."
+ ],
+ "historia": [
+  "Die Genueser Armbrustschützen waren Söldner aus Genua, die bei der Verteidigung der Stadt und anderer italienischer und europäischer Städte halfen. Sie trugen Dolche, Armbrüste, ein Kettenhemd und große Schilde, sogenannte Pavesen. Nach dem Schuss gingen die Armbrustschützen beim Nachladen hinter ihren Pavesen in Deckung. Das schützte sie vor anderen Fernangriffen. Das Besondere an den Genueser Armbrustschützen war, dass sie in Dreierteams arbeiteten. Einer stellte die Pavese auf und hielt sie, einer schoss, und ein weiterer lud eine zweite Armbrust nach und reichte sie dem Schützen, sobald sie geladen war. Das verdoppelte praktisch die Feuerrate der geübten Armbrustschützen. Die Genueser Armbrustschützen nahmen an den Kreuzzügen teil."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Genueser Armbrustschützen kosten 50 Holz, 50 Gold.",
+    "Normale Genueser Armbrustschützen haben eine Nachladezeit von 3.",
+    "(Elite-)Genueser Armbrustschützen haben eine Ausbildungszeit von 22 (19) Sekunden.",
+    "(Elite-)Genueser Armbrustschützen haben +4 (+5) Angriff gegen Schiffe."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Genueser Elite-Armbrustschützen haben +5 Angriff gegen Kameleinheiten."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Genueser Armbrustschützen kosten 45 Holz, 45 Gold.",
+    "Mit dem Patch 5.7 haben Genueser Elite-Armbrustschützen +6 Angriff gegen Kameleinheiten.",
+    "Mit dem Patch 5.8 wird die Rüstungsklasse Fischkutter von der Rüstungsklasse Schiff getrennt. Genueser Armbrustschützen haben gegen die neue Rüstungsklasse dieselben Boni wie gegen die Rüstungsklasse Schiff."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Genueser Armbrustschützen haben eine Nachladezeit von 2.",
+    "Mit dem Update 42848 haben (Elite-)Genueser Armbrustschützen eine Ausbildungszeit von 18 (14) Sekunden."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit dem Update 44725 kosten Genueser Armbrustschützen 45 Holz, 40 Gold."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit dem Update 107882 wurde die Ausbildungszeit der Genueser Armbrustschützen auf 14 Sekunden gesenkt."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit dem Update 169123 wird die Rüstungsklasse Fischkutter überflüssig, und Genueser Armbrustschützen haben dagegen keinen Bonus mehr."
+   ]
+  }
+ ],
+ "trivia": [
+  "In der Mod-Version von Forgotten Empires benutzen die Genueser Armbrustschützen ein verändertes Einheitenmodell und eine veränderte Textur des Handkanoniers. In der Verkaufsversion erhalten sie dagegen ein neues Modell als Armbrustschütze mit Schild.",
+  "Genueser Armbrustschützen tauchten in der Serie erstmals im Nintendo-DS-Ableger Age of Empires: The Age of Kings auf, der 2006 erschien.",
+  "Genueser Armbrustschützen tragen einen Schild, der stark der Pavese ähnelt, einem Typ hohen, konvexen Schildes, den mittelalterliche europäische Schützen als eine Art bewegliche Deckung benutzten, hinter der sie sich duckten, wenn sie nicht schossen. Die Einheit scheint sich im Kampf gegen einen Feind jedoch nie dahinter zu ducken, was den Zweck des Schildes gegenüber Fernkampfgegnern etwas zunichtemacht. Außerdem ist die Pavese in Wirklichkeit viel höher als die Schützen, während sie im Spiel viel kürzer ist. Beim Bewegen tragen sie die Pavese jedoch auf dem Rücken, was historisch korrekt ist.",
+  "Der Bonusschaden des Genueser Armbrustschützen gegen Kavallerie bezieht sich wahrscheinlich auf das Verbot der Waffe durch den Papst im Jahr 1096. Das Verbot wurde verhängt, weil ein berittener Ritter, der jahrelang militärisch ausgebildet worden war, von einem Bauern mit kaum oder gar keiner Ausbildung, der eine Armbrust benutzte, leicht getötet werden konnte. Deshalb galt die Armbrust als Bedrohung für die herrschenden Eliten, die bei der römisch-katholischen Kirche darauf hinwirkten, die Waffe zu verbieten.",
+  "Historisch gesehen konterten alle Bogenschützen und Armbrustschützen Kavallerie wirksam, weil Pferde wegen ihrer Größe leichter mit Pfeilen zu treffen waren; zum Beispiel töteten und verwundeten englische Langbogenschützen bei Crécy sehr viele ungepanzerte Pferde ihrer französischen Feinde.",
+  "Der Genueser Armbrustschütze ist die einzige Bogenschützeneinheit zu Fuß im Spiel, die keinen Bonusschaden gegen die Rüstungsklasse Speerkämpfer hat.",
+  "Der Genueser Elite-Armbrustschütze in der neuesten Version ähnelt einem Arbalestenschützen."
+ ]
+}

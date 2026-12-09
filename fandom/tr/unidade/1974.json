@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jian Swordsman",
+ "url": "https://ageofempires.fandom.com/wiki/Jian_Swordsman",
+ "visao": [
+  "Jian Kılıç Ustası, Age of Empires II: Definitive Edition - The Three Kingdoms'taki Wu'nun ikinci özel birimidir. Kale Çağı'na ulaşıldığında Kışla'da eğitilebilen bir şok piyade birimidir. Elit yükseltmesi yoktur.",
+  "Yüksek delici zırhları ve okçulara karşı bonus zırhları nedeniyle Jian Kılıç Ustaları, güçlendirilmiş Kartal Savaşçılar olarak görülebilir; Wu için okçu karşıtı seçenekler olarak Huskarllarla rekabet eder ve yenilenmeleri sayesinde tartışmasız Huskarllardan daha iyi performans gösterebilir.",
+  "Ancak Huskarllardan farklı olarak şok piyade zırh sınıfına sahiptirler; bu da onları Uzun Kılıçlı ve Şampiyona, ayrıca birçok özel piyade birimine karşı son derece zayıf kılar. Özellikle Samuray ve Jaguar Savaşçı, Jian Kılıç Ustaları için en kötü eşleşmelerdir; çünkü ikisi de şok piyadeye bonus hasar verir, birincisi ayrıca özel birimlere, ikincisi ise genel olarak piyadelere bonus hasar verir.",
+  "Aynı mantık menzilli piyadeler için de geçerlidir; çünkü onlara karşı ilk saldırıyı yapabilirler, hepsinin ise görece hızlı olan şok piyadelere karşı saldırı bonusu vardır ve onları oyalayabilirler. Ayrıca yüksek delici zırhlarına rağmen Jian Kılıç Ustaları, zırhlarını aşan ve onları dört atışta öldürebilen Tüfekçilere karşı kötüdür; Sapancı ve El Bombacısı da aynı nedenlerle onlara karşı son derece etkilidir.",
+  "Yine de temel delici zırhlarının piyade birimleri arasında ikinci en yüksek olması (Ghulam ve Huskarl'ın ardından), 6 delici zırha ulaşmak için yalnızca Pullu Örme Zırh gerektirmesi, yani Kundaklı Yaycıların atış başına yalnızca 1 hasar vermesi ve Zincirli Örme Zırh ile aynısının Okçu Süvari için de geçerli olması anlamına gelir. Bu, Jian Kılıç Ustalarıyla erken Kale Çağı'nda düşman kasabalarına yapılan bir akını son derece yıkıcı kılar; ancak bu aşamada uzun eğitim süreleri onları hızlıca kitlesel üretmeyi zorlaştırır. Ancak bu kadar yüksek delici zırh, Karma Okçulara karşı (delici zırhı yok sayarlar) işe yaramaz ve Kürar'lı Tupi piyade okçularına karşı (kalıcı hasar verirler) daha az etkilidir.",
+  "Jian Kılıç Ustaları yakın dövüş süvarilerine karşı özellikle etkili değildir ve eşit kaynaklarda savaşları kaybetme eğilimindedir. Neyse ki Wu, onları kendi Mızraklı Askerleriyle (bunlar da yenilenir) eşleştirerek durdurması zor, aynı zamanda ulaşması kolay bir ordu oluşturabilir.[Ne?] Sun Jian yakındaysa hızları %15 artar; bu da okçulara karşı zaten güçlü olan performanslarını daha da artırır."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Başlangıçta Jian Kılıç Ustasının özel birim zırh sınıfı yoktu. 144358 güncellemesiyle düzeltildi.",
+    "Jian Kılıç Ustaları 27 saniyede eğitilir.",
+    "153015 güncellemesiyle:",
+    "Yakın dövüş zırhı (kalkanlı) 3 → 2'ye düşürüldü.",
+    "Şok Piyade zırhı 1 → 0'a düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "162286 güncellemesiyle Jian Kılıç Ustaları 35 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Jian Kılıç Ustasının (kalkanlı) yakın dövüş zırhı 2'den 0'a düşürüldü."
+   ]
+  }
+ ],
+ "trivia": [
+  "Birimin iki biçimi, grafik dosyalarında \"kalkanlı\" ve \"kalkansız\" olarak adlandırılır. Bu terimler oyun içinde görülmez.",
+  "Birim için resmî bir Elit yükseltmesi olmasa da, İmparatorluk Çağı'na ulaştığında +2 saldırı ve dakikada +15 can puanı yenilenme kazanır; ikisi de medeniyetinin bonuslarından kaynaklanır.",
+  "\"key-value-strings-utf8\" dosyası, Jian Kılıç Ustasının Man-at-Arms'tan bir Wu özel yükseltmesi olmasının planlandığını gösterir."
+ ]
+}

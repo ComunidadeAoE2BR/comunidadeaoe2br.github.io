@@ -1,0 +1,134 @@
+{
+ "tipo": "unidade",
+ "titulo": "Cavalry Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Cavalry_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "Der Berittene Bogenschütze ist eine berittene Bogenschützeneinheit in Age of Empires II, die im Schießstand ausgebildet werden kann, sobald die Ritterzeit erreicht ist. Seine hohe Geschwindigkeit und sein Fernangriff machen ihn zu einem hervorragenden Störer und Hit-and-Run-Kämpfer sowie zu einem guten Konter gegen Infanterieeinheiten. Mit genug Mikromanagement kann eine kleine Truppe Berittener Bogenschützen ganze Kontingente von Fußsoldaten ausschalten. Allerdings werden sie durch ihre hohe Angriffsverzögerung etwas gebremst. Ihre Rüstung wird über die Bogenschützenlinie verbessert, aber bei Angriffsboni gegen sie zählen sie als Berittene Bogenschützen, Bogenschützen und Kavallerie.",
+  "Berittene Bogenschützen gehören zu den besten Störeinheiten im Spiel. Wenn man mit Berittenen Bogenschützen angreift, muss man sie immer richtig mikromanagen, um Abstand zu den feindlichen Zielen zu halten. Taktiken mit diesen Einheiten erfordern viele Ressourcen, da sie in großer Zahl viel besser funktionieren. Berittene Bogenschützen sind ein ausgezeichnetes Mittel gegen langsame Nahkampfeinheiten wie die meiste Infanterie. Sie haben außerdem durchweg sehr solide Werte, sodass sie sich auch dann gut schlagen, wenn sie in einen Kampf geraten.",
+  "Berittene Bogenschützen erfordern jedoch die Erforschung vieler Technologien, um wirksam zu sein, sodass es schwierig ist, in angemessener Zeit eine Gruppe von ihnen aufzustellen, ohne dass sie schwach sind. Außerdem werden sie sehr kosteneffizient von Elite-Plänklern gekontert, die Berittene Bogenschützen in der Regel nicht an Reichweite übertreffen können, da diese den Schaden der Berittenen Bogenschützen aufsaugen und ihnen drastischen Bonusschaden zufügen. Mangen und Skorpione können für eine Gruppe Berittener Bogenschützen ebenfalls verheerend sein, wenn diese ihren Geschossen nicht ausweichen, während Rammböcke oder Gepanzerte Elefanten als sehr wirksame Schadensschwämme gegen sie dienen können.",
+  "Verschiedene einzigartige Einheiten sind stark gegen Berittene Bogenschützen, entweder weil sie ihnen Bonusschaden zufügen (z. B. Kamelbogenschutze) und/oder weil sie zu viel Stichrüstung für die Berittenen Bogenschützen haben (z. B. Kriegswagen). Huskarls, Ghulams und Adlerkrieger sind wegen ihrer hohen Stichrüstung, ihres Bonusschadens und ihrer ausreichenden Geschwindigkeit, um sie einzuholen (oder zumindest genug, damit die Berittenen Bogenschützen sie nicht wirksam hinhalten können), für Berittene Bogenschützen sehr tödlich. Shrivamsha-Reiter sind auch ein sehr wirksamer Konter für die Gurjara; obwohl sie weder Bonusschaden verursachen noch hohe Stichrüstung haben, machen die unerreichte Bewegungsgeschwindigkeit und die Mechanik des Ausweichens vor Geschossen die Shrivamsha-Reiter zu einem bedrohlichen Gegner für Berittene Bogenschützen."
+ ],
+ "historia": [
+  "Auf Pferden berittene Bogenschützen entstanden in der Antike in den großen Ebenen Asiens und bildeten im gesamten Mittelalter den Großteil der Armeen dieser Region. Die mongolischen Armeen, die den größten Teil Asiens, den Nahen Osten und große Teile Europas eroberten, bestanden überwiegend aus berittenen Bogenschützen. Für ihre Zeit waren sie eine einzigartige Kombination aus Feuerkraft und Geschwindigkeit. Sie konnten fast jedes Gelände schnell durchqueren, unerwartet zuschlagen und sich bei Bedarf zurückziehen, bevor schwere Kavallerie oder Infanterie reagieren konnten. Die Mongolen beherrschten besonders die Taktiken des Zuschlagens, Fliehens und Hinterhalts und mieden den Nahkampf, bis der Feind völlig demoralisiert war. Berittene Bogenschützen waren auf offenem Gelände mit viel Bewegungsspielraum am wirksamsten. Am wenigsten wirksam waren sie gegen befestigte Stellungen, die nicht ausgehungert werden konnten und einen Nahkampfangriff erforderten."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Berittene Bogenschützen kosten 40 Holz, 70 Gold.",
+    "Berittene Bogenschützen bewegen sich mit einer Geschwindigkeit von 1,43.",
+    "Berittene Bogenschützen haben eine Reichweite von 3.",
+    "Berittene Bogenschützen erhalten den üblichen Angriffsbonus gegen Bogenschützen von Elite-Plänklern.",
+    "Sarazenen: Berittene Bogenschützen haben +4 Angriffsbonus gegen normale Gebäude.",
+    "Sie steht den Briten, Kelten, Franken, Teutonen und Wikingern zur Verfügung."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Berittene Bogenschützen bewegen sich mit einer Geschwindigkeit von 1,4.",
+    "Berittene Bogenschützen verursachen +1 Angriffsbonus gegen Speerkämpfer. Mit Patch 1.0b wird er auf +2 erhöht.",
+    "Berittene Bogenschützen erhalten von Elite-Plänklern einen zusätzlichen Angriff (+2) gegen Berittene Bogenschützen.",
+    "Zuchtauswahl eingeführt.",
+    "Daumenring eingeführt.",
+    "Ketzerei eingeführt.",
+    "Parthisches Manöver eingeführt. Mit Patch 1.0b gibt es Berittenen Bogenschützen außerdem +4 Angriffsbonus gegen Speerkämpfer.",
+    "Hunnen: Berittene Bogenschützen sind in der Ritterzeit bzw. Imperialzeit 25 %/30 % billiger.",
+    "Spanier: Sie können Berittene Bogenschützen ausbilden.",
+    "Mit Patch 1.0b haben Berittene Bogenschützen eine Reichweite von 4."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Berittene Bogenschützen kosten 40 Holz, 65 Gold.",
+    "Hunnen: Berittene Bogenschützen sind in der Ritterzeit bzw. Imperialzeit 15 %/25 % billiger.",
+    "Italiener: Sie können Berittene Bogenschützen ausbilden.",
+    "Ungarn: Reflexbogen eingeführt. Er gibt Berittenen Bogenschützen +1 Reichweite.",
+    "Türken: Sipahi eingeführt."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Berittene Bogenschützen kosten 40 Holz, 60 Gold.",
+    "Franken: Berittene Bogenschützen haben +20 % Trefferpunkte.",
+    "Hunnen: Berittene Bogenschützen sind in der Ritterzeit bzw. Imperialzeit 10 %/20 % billiger.",
+    "Portugiesen: Sie können Berittene Bogenschützen ausbilden. Berittene Bogenschützen kosten -15 % Gold."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Ungarn: Mit Patch 5.5 gibt Reflexbogen Berittenen Bogenschützen +1 Reichweite und +1 Angriff.",
+    "Vietnamesen: Anfangs haben Berittene Bogenschützen in der Ritterzeit bzw. Imperialzeit +15 %/+20 % Trefferpunkte. Mit Patch 5.8 haben sie +20 % TP."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgaren: Anfangs gab der Team-Bonus der Schmiede 50 % mehr Arbeitsgeschwindigkeit. Mit Update 42848 wurde dies auf 80 % mehr Arbeitsgeschwindigkeit geändert.",
+    "Außerdem kosten mit Update 42848 Technologien der Schmiede, die Berittenen Bogenschützen zugutekommen, -50 % Nahrung.",
+    "Kumanen: Anfangs bewegen sich Berittene Bogenschützen 10 % schneller. Mit Update 34055 wurde der Bonus auf 10 %/15 % in der Ritterzeit bzw. Imperialzeit gestaffelt, und die Kumanen verloren den Zugang zu Pferdehaltung.",
+    "Koreaner: Berittene Bogenschützen kosten -15 % Holz. Mit Update 39284 kosten sie -20 % Holz.",
+    "Außerdem sind mit Update 42848 Rüstungstechnologien für Bogenschützen kostenlos.",
+    "Portugiesen: Mit Update 39284 kosten Berittene Bogenschützen -20 % Gold. Mit Update 42848 werden Technologien, die Berittenen Bogenschützen zugutekommen, als Zivilisationsbonus 30 % schneller erforscht.",
+    "Sarazenen: Anfangs haben Berittene Bogenschützen +3 Angriffsbonus gegen normale Gebäude. Mit Update 34055 haben Berittene Bogenschützen in der Ritterzeit bzw. Imperialzeit +2/+3 Angriffsbonus gegen normale Gebäude."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Burgunder: Sie können Berittene Bogenschützen ausbilden.",
+    "Sizilianer: Sie können Berittene Bogenschützen ausbilden.",
+    "Mit Update 44725 wurde die Dauer der Angriffsanimation Berittener Bogenschützen von 1,3 auf 1,15 verringert, wodurch die gesamte Angriffsverzögerung um 11,5 % sinkt.",
+    "Mit Update 50292 wurde die Dauer der Angriffsanimation Berittener Bogenschützen von 1,15 auf 1,17 erhöht.",
+    "Sarazenen: Mit Update 44725 erhalten Berittene Bogenschützen keinen Bonusangriff mehr gegen normale Gebäude."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polen: Sie können Berittene Bogenschützen ausbilden."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 73855:",
+    "Der Bonusschaden von Parthisches Manöver gegen Speerkämpfer wurde für Berittene Bogenschützen auf +2 verringert.",
+    "Portugiesen: Technologien, die Berittenen Bogenschützen zugutekommen, werden als Team-Bonus 25 % schneller erforscht."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863:",
+    "Der Team-Bonus der Ungarn wurde von +2 Sichtweite für Fußbogenschützen auf 25 % schnellere Ausbildung Berittener Bogenschützen geändert.",
+    "Chinesen: Technologien, die Berittenen Bogenschützen zugutekommen, sind in der Feudalzeit, Ritterzeit bzw. Imperialzeit 5 %/10 %/15 % billiger.",
+    "Koreaner: Berittene Bogenschützen kosten -50 % Holz."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Japaner: Mit Update 95810 erhielten sie einen neuen Bonus: Berittene Bogenschützen haben +2 Angriff gegen Bogenschützen. Seit Update 99311 sind Plänkler von diesem Bonus ausgenommen.",
+    "Perser: Mit Update 95810 bringt das Töten militärischer Einheiten mit einem Berittenen Bogenschützen 5 Gold pro Einheit. Mit Update 99311 wird dieser Bonus entfernt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 wird die Ausbildungszeit des Berittenen Bogenschützen von 34 Sekunden auf 37 Sekunden erhöht."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Er wird aus dem Technologiebaum der Briten, Burgunder, Kelten, Franken, Italiener, Polen, Portugiesen, Sizilianer, Spanier, Teutonen und Wikinger entfernt und durch den Berittenen Armbrustsch. ersetzt.",
+    "Vietnamesen: Ihre Berittenen Bogenschützen haben keine erhöhten Trefferpunkte mehr."
+   ]
+  }
+ ],
+ "trivia": []
+}

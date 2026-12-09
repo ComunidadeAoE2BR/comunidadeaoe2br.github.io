@@ -1,0 +1,78 @@
+{
+ "tipo": "unidade",
+ "titulo": "Janissary (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Janissary_(Age_of_Empires_II)",
+ "visao": [
+  "Der Janitschar ist die Einzigartige Einheit der Türken in Age of Empires II: The Age of Kings. Er ist eine Schießpulvereinheit mit großer Reichweite und guter Nahkampfrüstung.",
+  "Janitscharen können in der Imperialzeit zu Elite-Janitscharen aufgewertet werden.",
+  "Eine verwandte Einheit, der Königliche Janitschar, ist nur im Szenario-Editor verfügbar. Er hat bis auf die Trefferpunkte exakt dieselben Werte wie der Elite-Janitschar.",
+  "Elite-Janitscharen spielen sich ähnlich wie Handkanoniere, aber mit überlegenen Werten, und die Janitscharen der Ritterzeit sind ein guter Vorläufer dieses Konzepts. Sie sind zerbrechlich, haben aber einen verheerenden Angriff. In Gruppen können sie eine Salve abfeuern, die gegnerische Einheiten, die zu nah sind, tötet oder schwer verletzt. Sie sind besonders stark gegen Infanterie, doch Handkanoniere sind gegen Infanterie überlegen, da sie zusätzlich zu dem, was die Janitscharen besitzen, einen Angriffsbonus von +10 gegen Infanterie haben. Gegen Bogenschützen und Kavallerie haben sie einige Schwächen, wegen des Fernkampfangriffs der Ersteren und der Geschwindigkeit der Letzteren. In großer Zahl können Janitscharen sie jedoch töten, bevor sie zu viel Schaden anrichten.",
+  "Janitscharen in der Ritterzeit können mit ihrem hohen Angriff durchschlagskräftig sein. In ausreichender Zahl können sie bei genug Zeit ein Dorfzentrum zerstören. Allerdings übertreffen sie die Reichweite von Burgen oder Türmen nicht, und ein aggressiver Einsatz kann sie anfällig dafür machen, sich zu weit vorzuwagen und von Elite-Plänklern oder Rittern in schlechter Position erwischt zu werden. Außerdem richtet ein Mangenschuss verheerenden Schaden an Janitscharen an, wenn er trifft. Als Schießpulvereinheiten sind sie gut gegen Gebäude, da ihr Durchschlagsangriff ausreicht, um die Durchschlagsrüstung von Gebäuden auszugleichen.",
+  "Auf Arena ist ein Burg-Drop mit anschließenden Janitscharen eine sehr beliebte Strategie. Selbst ohne die Unterstützung einer Burg sind Janitscharen sehr schwer aufzuhalten, da sie Belagerungswaffen der Ritterzeit sehr leicht kontern, während gegnerische Fußbogenschützen durch die Unterstützung von zwei oder drei Mangen gekontert werden können, was eine der stärksten Zusammenstellungen der Ritterzeit ist.",
+  "Aus der Nähe können Janitscharen wegen ihrer geringen Trefferpunkte leicht getötet werden, doch jede Einheit, die eine dichte Formation von Janitscharen aus der Nähe angreift, ist ebenfalls verwundbar. Belagerungswaffen der Imperialzeit wie Onager und Schwere Skorpione (Letztere nur mit Belagerungsingenieuren) sind mit ihrem Flächenschaden eine Gefahr für sie. Man muss jedoch vorsichtig sein, da die Türken Belagerungswaffen mit ihren Belagerungskanonen kontern können, die sofort mit dem Erreichen der Imperialzeit freigeschaltet werden. Auch Bogenschützen und berittene Bogenschützen sind ein Problem, weil sie die geringe Treffsicherheit, die niedrige Durchschlagsrüstung und die hohe Nachladezeit der Janitscharen ausnutzen können; diese Schwächen lassen sich aber durch die türkische Leichte Kavallerie ausgleichen, die nicht nur kostenlose Aufwertungen erhält, sondern auch zusätzliche Durchschlagsrüstung bekommt. Da Janitscharen geringe Trefferpunkte haben und wie Bogenschützen Bonusschaden nehmen, kontern Elite-Plänkler sie kosteneffizient. Huskarle können Janitscharen in Überzahl leicht überwältigen und ihren Angriffsbonus nutzen, doch Janitscharen können dank ihres höheren Angriffs besser abschneiden. Ghulams, Condottieri, Konas und Flügelhusaren sind aufgrund ihres Angriffsbonus und ihrer hohen Bewegungsgeschwindigkeit, in manchen Fällen auch durch ihren Flächenschaden, ebenfalls Bedrohungen. Shrivamsha-Reiter sind eine berüchtigte Bedrohung wegen ihrer Schilde, die Geschosse absorbieren können, und die Angriffsgeschwindigkeit der Janitscharen ist niedrig genug, damit sich deren Schilde wieder aufladen können."
+ ],
+ "historia": [
+  "Einige der besten Einheiten der türkischen Armeen waren die Janitscharen. Diese Männer waren als Kinder gefangene Sklaven, die im Islam zu fanatischen Kriegern erzogen wurden. Sie trugen eine auffällige weiße Kopfbedeckung und zogen unter Musikbegleitung in die Schlacht. Sie kämpften zu Fuß mit verschiedenen Waffen, darunter frühen Feuerwaffen, als diese den Nahen Osten erreichten. Das Militär war ihr ganzes Leben, und sie waren sehr stolz auf ihr Können. Sie führten den erfolgreichen Sturm auf Konstantinopel an und die erfolglosen türkischen Angriffe auf Malta und Wien."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "(Elite-)Janitscharen haben 15 (18) Angriff.",
+    "(Elite-)Janitscharen haben eine Reichweite von 8.",
+    "Nicht-Elite-Janitscharen haben einen Angriffsbonus von +4 gegen Infanterie, und Elite-Janitscharen haben +8 Angriff gegen Infanterie sowie +3 Angriff gegen Alle Gebäude.",
+    "(Elite-)Janitscharen haben eine Treffsicherheit von 55 %.",
+    "Zivilisationsbonus: Schießpulvereinheiten haben +50 % Trefferpunkte.",
+    "Wegen eines Fehlers sind Elite-Janitscharen nicht vom Teambonus der Türken betroffen.",
+    "(Elite-)Janitscharen haben eine Geschossgeschwindigkeit von 5,5."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "(Elite-)Janitscharen haben 17 Angriff (22).",
+    "(Elite-)Janitscharen verlieren ihre Angriffsboni gegen Infanterie und Gebäude.",
+    "(Elite-)Janitscharen haben eine Treffsicherheit von 50 %.",
+    "Zivilisationsbonus: Schießpulvereinheiten haben +25 % Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Elite-Janitscharen sind vom Teambonus betroffen."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Mit Update 42848 haben Elite-Janitscharen eine Treffsicherheit von 65 %."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 51737 haben (Elite-)Janitscharen eine Geschossgeschwindigkeit von 7,5."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863 haben Nicht-Elite-Janitscharen eine Reichweite von 7."
+   ]
+  }
+ ],
+ "trivia": [
+  "Janitscharen sollten ursprünglich schwere Fußbogenschützen statt Einzigartiger Handkanoniere sein. Das hätte besser zu den historischen Türken im mittelalterlichen Zeitraum von Age of Empires II gepasst. Janitscharen konnten außerdem zu Einzigartigen Handkanonieren aufgewertet werden; das wurde später geändert, da bereits eine Einzigartige Bogenschützeneinheit existierte.",
+  "Janitscharen waren historisch den osmanischen Türken vorbehalten, während die Türken im Spiel auch die Seldschuken-Türken darstellen.",
+  "Der Janitschar sollte ursprünglich das Design der königlichen Variante mit Hut erhalten. Das wurde jedoch geändert; der Grund war, dass „Tester und Mitarbeiter von Ensemble Studios bemerkten, der Janitschar sehe aus wie ein Mitglied des ‚Ku-Klux-Klan‘“.",
+  "Überreste davon sind in seiner Beschreibung zu sehen, die eine „auffällige weiße Kopfbedeckung“ erwähnt, sowie in seinem Symbol im Handbuch von The Age of Kings und im Tutorial-Film, der vor der Definitive Edition zu Beginn der William-Wallace-Kampagne abgespielt wurde und die Einheit mit Hut zeigt.",
+  "Die historisch genauere Kleidung eines Janitscharen höheren Ranges und späterer Zeit wurde schließlich mit Update 141935 für den Elite-Janitschar umgesetzt, samt neuem Hut.",
+  "Vor Patch 4.8 war der Elite-Janitschar eine von drei Einzigartigen Einheiten mit null Frame-Verzögerung, die anderen waren der Elite-Mangudai und der Elite-Mameluck. Mit Patch 4.8 behält nur der Elite-Janitschar diese Null-Frame-Verzögerung.",
+  "Wenn zehn Elite-Janitscharen den teutonischen Kanonenturm betreten, feuert dieser drei Kanonenkugeln statt einer ab.",
+  "Das Janitscharenkorps gilt als das erste moderne stehende Heer in Europa.",
+  "Janitscharen bildeten den Kern der osmanischen Militärkapellen (der Mehter), den ältesten der Welt. Ihre Praxis inspirierte westliche Militärkapellen sowie Komponisten der Klassik wie Mozart und Beethoven.",
+  "Der Janitschar im Spiel trägt einen Bart, was anachronistisch ist. Erst im späten 16. Jahrhundert, jenseits des Zeitraums von Age of Empires II und im Zeitraum von Age of Empires III, durften Janitscharen sich Bärte wachsen lassen; frühe Janitscharen im Spätmittelalter durften keine Bärte tragen.",
+  "Während die Beschreibung korrekt angibt, dass Janitscharen Handkanoniere ohne Mindestreichweite sind, hat keine Handkanonier-Einheit (zu Fuß oder beritten) eine Mindestreichweite. Handkanoniere in den Alpha-Versionen von Age of Kings hatten eine Mindestreichweite. Die Beschreibung ist seltsam, weil alle Beschreibungen für die Definitive Edition neu geschrieben wurden und dieser Teil nicht in der ursprünglichen Beschreibung stand.",
+  "Die Beschreibung wurde in einem Update der Definitive Edition geändert, wobei der Verweis auf eine Mindestreichweite entfernt wurde."
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Bombard Cannon",
+ "url": "https://ageofempires.fandom.com/wiki/Bombard_Cannon",
+ "visao": [
+  "Die Belagerungskanone ist eine Belagerungswaffe mit großer Reichweite und Schießpulverantrieb in Age of Empires II. Sie kann in der Imperialzeit in der Waffenschmiede ausgebildet werden, sobald Chemie erforscht ist.",
+  "Die Böhmen haben für diese Einheit ein einzigartiges Upgrade, die Haufnitze.",
+  "Die Belagerungskanone ist sehr stark und sehr vielseitig. Sie übertrifft die Reichweite aller allgemeinen Gebäude mit Fernangriff, und auch wenn sie beim reinen Schaden nicht die beste Belagerungswaffe gegen Gebäude ist, hat sie genug Feuerkraft, um in dieser Rolle wirksam zu sein. Belagerungskanonen sind ein starker Konter gegen Belagerungseinheiten wie Skorpione und Onager und lassen sich wirksam gegen die meisten Einheiten einsetzen, solange diese weit genug entfernt sind, um keinen Schaden zu nehmen. Auch gegen Tribok sind sie ein großartiger Konter, sollten sich dabei aber bewegen, um nicht getroffen zu werden. Wie Mangen verursachen Belagerungskanonen Flächenschaden an eigenen Einheiten und müssen mit Vorsicht eingesetzt werden.",
+  "Ihr größter Nachteil ist, dass sie unglaublich teuer sind: 225 Holz, 225 Gold. Außerdem sind sie sehr langsam und halten wenig aus, sodass sie bei einem Angriff schnell einknicken. Sie lassen sich auch schwer in großer Zahl aufstellen, nicht nur wegen der hohen Kosten, sondern auch wegen einer Ausbildungszeit von 56 Sekunden. Zum Glück können sie selbst in geringer Zahl eine wirksame Unterstützung für eine Armee gegen Gebäude und Belagerungswaffen sein.",
+  "Die Belagerungskanone und der Tribok haben die größte Reichweite und gehören zu den teuersten Belagerungswaffen des Spiels. Die Belagerungskanone ist wendiger als der Tribok, da sie nicht wie dieser ab- und aufgebaut werden muss. Dafür sind Tribok etwas billiger – um 25 Holz und 25 Gold weniger als Belagerungskanonen – und stehen jeder Zivilisation zur Verfügung (außer Shu, Wei und Wu, die stattdessen Zug-Trébuchets haben), während Belagerungskanonen nur für manche Zivilisationen verfügbar sind und Chemie erfordern. Tribok sind außerdem widerstandsfähiger, besonders gegen Fernkämpfer, und können Bäume zerstören.",
+  "Vergleicht man ihre Angriffe, sind Belagerungskanonen genauer und verursachen Flächenschaden an Einheiten, haben aber eine geringere Reichweite und können eigene Einheiten verletzen. Sie verursachen deutlich weniger Schaden an ihren Zielen als Tribok, feuern dafür aber schneller und mit viel schnelleren Geschossen.",
+  "Insgesamt sind Belagerungskanonen den Tribok in puncto Vielseitigkeit überlegen, da sie sowohl gegen Gebäude als auch gegen Einheiten wirksam sind. Wenn es aber darum geht, feindliche Gebäude niederzureißen, sind die größere Reichweite und der höhere Angriff des Tribok unerreicht, besonders in der frühen Imperialzeit, da die Erforschung von Chemie 100 Sekunden dauert.",
+  "Zu beachten ist, dass mehrere Zivilisationen Boni für Belagerungskanonen haben, was sie für diesen Vergleich besser macht. Die Italiener und Portugiesen erhalten einen Rabatt darauf, die Türken bekommen mehr Haltbarkeit, Reichweite und kostenlose Chemie, die Burgunder zusätzlichen Angriff und die Böhmen das Upgrade Haufnitze."
+ ],
+ "historia": [
+  "Das Schießpulver gelangte bis zum dreizehnten Jahrhundert aus China nach Europa, und die ersten primitiven Kanonen tauchten im vierzehnten Jahrhundert auf. Belagerungskanonen waren groß, schwerfällig und gefährlich abzufeuern, weil die Geschütze leicht zerbarsten und die Qualität des Schießpulvers uneinheitlich war. Sie wurden hauptsächlich bei Belagerungen eingesetzt, bei denen genug Zeit blieb, sie aufzustellen und auf ein festes Ziel abzufeuern. Im fünfzehnten Jahrhundert machten Belagerungskanonen, die Stein- oder Eisenkugeln verschossen, die Burgen unbrauchbar. Mit Kanonen ließen sich senkrechte Steinmauern schnell zum Einsturz bringen, indem man Geschosse mit hoher Geschwindigkeit direkt in die unteren Mauerabschnitte feuerte. Riesige Belagerungskanonen, die von europäischen Söldnern bedient wurden, spielten eine entscheidende Rolle beim türkischen Angriff, der 1453 schließlich Konstantinopel eroberte."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Die Technologie Belagerungskanone muss erforscht werden, bevor Belagerungskanonen ausgebildet werden können.",
+    "Belagerungskanonen haben 50 Trefferpunkte.",
+    "Belagerungskanonen verursachen +120 bzw. 0 Angriffsbonus gegen alle Gebäude bzw. Belagerungswaffen.",
+    "Belagerungskanonen haben eine Genauigkeit von 92 %."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Die Technologie Belagerungskanone wird aus dem Spiel entfernt, und Belagerungskanonen sind verfügbar, sobald Chemie erforscht ist.",
+    "Belagerungskanonen haben 80 Trefferpunkte.",
+    "Belagerungskanonen haben +20 Angriffsbonus gegen Belagerungswaffen.",
+    "Mit Patch 1.0b verursachen Belagerungskanonen +200 Angriffsbonus gegen alle Gebäude.",
+    "Die Geschosse der Belagerungskanonen sind schneller."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Portugiesen: Arkebuse erhöht die Geschossgeschwindigkeit von Belagerungskanonen um +0,5."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Portugiesen: Arkebuse hat eine geringere Wirkung auf Schießpulvereinheiten, der Geschwindigkeitsmodifikator wird um 75 % verringert. Mit Patch 5.3 wird der Geschwindigkeitsmodifikator für Belagerungskanonen entfernt. Mit Patch 5.7 beträgt der Geschwindigkeitsmodifikator für Belagerungskanonen +0,2 Felder pro Sekunde.",
+    "Mit Patch 5.8 wird die Rüstungsklasse der Fischkutter von der Rüstungsklasse der Schiffe getrennt. Belagerungskanonen haben gegen die neue Rüstungsklasse denselben Bonus wie gegen die Rüstungsklasse der Schiffe."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Belagerungskanonen haben 100 % Genauigkeit (das heißt, der Explosionsschaden wird immer verursacht).",
+    "Khmer: Mit Update 36906 ist die Belagerungskanone nicht mehr verfügbar."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Böhmen: Die Haufnitze wird als einzigartiges Upgrade für die Belagerungskanone eingeführt. Das Upgrade kostet 950 Nahrung, 750 Gold."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Draviden: Zum Release hatten sie keinen Zugang zur Belagerungskanone. Mit Update 66692 erhalten sie Zugang zu der Einheit.",
+    "Mit Update 81058 kosten Belagerungskanonen -33 % Holz.",
+    "Böhmen: Mit Update 78174 kostet das Upgrade Haufnitze 1.100 Nahrung, 800 Gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 wird die Rüstungsklasse der Fischkutter überflüssig, und die Belagerungskanone hat dagegen keinen Bonus mehr."
+   ]
+  }
+ ],
+ "trivia": [
+  "Obwohl die Chinesen die Kanone im echten Leben erfunden haben, hat ihre Zivilisation im Spiel aus Balancegründen keinen Zugang zu ihr.",
+  "Im Szenario Into China können die Mongolen Belagerungskanonen von den chinesischen Ingenieuren erbeuten, und das KI-Skript der Jin weist sie an, Kanonen zu bauen, obwohl sie Chinesen sind, was darauf hindeutet, dass die Zivilisation während der Entwicklung Zugang zu ihnen hatte.",
+  "Die im Spielhandbuch beschriebene Geschichte ist falsch. Das bisher älteste entdeckte Artefakt einer Metallkanone wurde in China gefunden und stammt aus dem Jahr 1298.",
+  "Was Gold und Holz betrifft, ist die Belagerungskanone nach der Lou Chuan (250 Holz, 225 Gold) die zweitteuerste Einheit im Spiel.",
+  "Sie war auch in The African Kingdoms die zweitteuerste Einheit, als der Belagerungsturm die teuerste war. Der Belagerungsturm wurde in Rise of the Rajas billiger gemacht.",
+  "Vor der Veröffentlichung von The African Kingdoms war die Belagerungskanone die einzige in der Waffenschmiede hergestellte Belagerungswaffe ohne Upgrade. In The African Kingdoms wurde der Belagerungsturm hinzugefügt.",
+  "Zum Release hatten alle neuen Zivilisationen, die in The African Kingdoms und Rise of the Rajas eingeführt wurden, Zugang zur Belagerungskanone. Die Khmer verloren den Zugang jedoch mit Update 36906 und sind damit die einzige Zivilisation, die den Zugang zur Belagerungskanone verloren hat.",
+  "Beide in Dawn of the Dukes eingeführten Zivilisationen haben Zugang zur Belagerungskanone.",
+  "Keine der beiden zentralasiatischen Zivilisationen hat Zugang zur Belagerungskanone.",
+  "Keine der beiden in The Mountain Royals eingeführten Zivilisationen hat Zugang zur Belagerungskanone.",
+  "Die Belagerungskanone ist neben dem Zug-Trébuchet eine von nur zwei Land-Belagerungseinheiten, die mobil sind und aus der Ferne Gebäude angreifen. Durch ihre Mobilität und Reichweite ist sie auch gegen Belagerungswaffen wirksam, eine Rolle, die sie dank der größeren Reichweite besser erfüllt als Onager. Diese drei Eigenschaften können auch von massenhaft eingesetzten Belagerungsonagern bei Zivilisationen wie den Kelten, Mongolen und Sarazenen sowie von massenhaft eingesetzten Schweren Raketenkarren bei den Koreanern erreicht werden.",
+  "Mit Ausnahme von Panzerung und Keltischer Zorn (letztere seit Update 153015) beeinflussen einzigartige Technologien und die meisten Zivilisationsboni entweder Rammböcke, Mangen und Skorpione, Tribok oder Belagerungskanonen (und andere Schießpulver-Belagerungswaffen). Panzerung und Keltischer Zorn sind die einzigen einzigartigen Technologien, die alle Belagerungswaffen betreffen.",
+  "Theoretisch werden Belagerungskanonen von Drill, dem slawischen Rabatt auf Belagerungswaffen usw. beeinflusst (von denen keiner die Tribok betrifft).",
+  "Torsionsgeschütze betrifft Rammböcke, Mangen und Skorpione sowie Belagerungskanonen, aber nicht die Tribok.",
+  "Der Bonus der Kelten auf schnelleres Feuern betrifft ebenfalls alle Arten von Belagerungswaffen, aber die Kelten haben keine Belagerungskanonen. Damit ist er der einzige belagerungsspezifische Zivilisationsbonus, der sowohl Rammböcke, Mangen und Skorpione als auch Tribok betrifft.",
+  "Die dänische Technologie Nordmannenzorn betrifft ebenfalls alle Belagerungswaffen, obwohl die Dänen keinen Zugang zur Belagerungskanone haben."
+ ]
+}

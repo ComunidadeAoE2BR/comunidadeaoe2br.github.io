@@ -1,0 +1,67 @@
+{
+ "tipo": "unidade",
+ "titulo": "Conquistador (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Conquistador_(Age_of_Empires_II)",
+ "visao": [
+  "El Conquistador (literalmente \"conquistador\") es la unidad única del Castillo de los Españoles en Age of Empires II: The Conquerors. Es una unidad montada de pólvora con mucha armadura.",
+  "Los Conquistadores se pueden mejorar a Conquistadores de élite en la Edad Imperial.",
+  "Los Conquistadores son caballería a distancia con un ataque muy alto y, en esencia, son Artilleros manuales montados. Los Conquistadores tienen ventaja sobre los Artilleros manuales en movilidad y resistencia, pero pierden el ataque contra infantería. Al igual que los Artilleros manuales, el Conquistador es una unidad lista para usar, ya que hay pocas tecnologías que la afecten. Un rush temprano con Conquistadores es difícil de detener si el enemigo no está preparado. Aunque son la unidad de pólvora con menor alcance y, a diferencia de los Arqueros a caballo, no se benefician de los aumentos de alcance, su mayor movilidad los hace mucho más temibles y de gran pegada. Aunque lo ideal es investigar todas las tecnologías, la Ganadería por sí sola basta para convertirlos en una gran fuerza para hostigar y contra unidades que no sean a distancia.",
+  "Los Conquistadores brillan cuando usan tácticas de golpear y huir; su corto alcance y su movilidad relativa suelen obligarlos a adoptar esa posición cuando la infantería o la caballería los persigue. En grupo, pueden soltar una descarga devastadora que daña gravemente a las formaciones enemigas. Aunque los Hostigadores de élite son eficaces contra ellos, ni de lejos lo son tanto como contra los Arqueros a caballo, porque el ataque del Conquistador supera la armadura perforante del Hostigador. Además, las armas de asedio se pueden manejar con facilidad si el jugador sabe microgestionar sus unidades. Los Monjes son uno de los mayores enemigos de los Conquistadores; se podría pensar que, al ser a distancia, los Conquistadores pueden con los Monjes, pero estos logran convertir suficientes unidades antes de morir como para que el intercambio sea malo, sobre todo porque los Conquistadores son caros. Por eso conviene combinarlos con Caballería ligera, que sabe ocuparse de esas unidades. A su vez, los Conquistadores aportan un gran daño para enfrentarse a otros tipos de unidades. Sin embargo, los Jinetes de camello y los Mamelucos son una gran amenaza para ambas unidades. Otras unidades que pueden derrotar a los Conquistadores por un amplio margen son los Jinetes con boleadoras, los Condotieros, los Kona, los Jinetes shrivamsha y los Húsares alados.",
+  "Aparte de las unidades mencionadas, los Alabarderos también pueden hacer mucho daño a los Conquistadores, siempre que logren alcanzarlos. Aunque solo se menciona al Hostigador, todos los arqueros con las tecnologías disponibles investigadas pueden enfrentarse a los Conquistadores de forma rentable. Con las tecnologías de la Edad Imperial investigadas, los arqueros pueden ganar incluso en eficiencia de población con una buena microgestión."
+ ],
+ "historia": [
+  "Los aventureros españoles que partieron a conquistar el Nuevo Mundo pasaron a ser conocidos como Conquistadores. Eran un surtido de hijos desheredados de la nobleza y soldados de fortuna que buscaban aventuras y botín. La mayoría eran soldados sin empleo. Llegaron al Nuevo Mundo con una gran ventaja técnica en armamento sobre los nativos, que no podían hacer frente a las espadas de acero, las armas de fuego y los lanceros montados. El caballo resultaba especialmente aterrador para los primeros nativos que lo vieron. Se creía que los hombres a caballo eran una especie de criatura nueva, mitad hombre y mitad bestia de cuatro patas. Gracias a la propagación previa de las enfermedades europeas y al aprovechamiento ocasional de aliados nativos, ejércitos ridículamente pequeños de Conquistadores conquistaron con relativa facilidad las dos grandes civilizaciones americanas, los Aztecas y los Incas. En las filas de los aventureros europeos que invadieron el Nuevo Mundo había soldados de habilidad y determinación superiores que se convirtieron en los Conquistadores de élite. Eran los hombres que encabezaban las cargas contra probabilidades aparentemente insuperables y triunfaban gracias a sus armas superiores y su sombría resolución."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Conquistadores (de élite) se entrenan en 24 segundos.",
+    "Los Conquistadores (de élite) no reciben daño de los ataques contra Arqueros a caballo.",
+    "Los Conquistadores (de élite) tienen una velocidad de proyectil de 5,5.",
+    "Los Conquistadores no de élite tienen 2 de armadura perforante.",
+    "Los Conquistadores de élite tienen 18 de ataque.",
+    "La mejora a élite cuesta 1.200 de comida y 900 de oro."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Los Conquistadores (de élite) reciben daño de los ataques contra Arqueros a caballo."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 51737, los Conquistadores (de élite) tienen una velocidad de proyectil de 7,5."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, los Conquistadores no de élite tienen 1 de armadura perforante."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015, el coste del Conquistador cambia de 60 de comida y 70 de oro a 70 de comida y 60 de oro."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, los Conquistadores de élite tienen 19 de ataque y la mejora a élite cuesta 900 de comida y 600 de oro."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872:",
+    "El coste del Conquistador (de élite) aumenta de 70 de comida y 60 de oro a 75 de comida y 60 de oro.",
+    "El tiempo de entrenamiento del Conquistador aumenta de 24 a 26 segundos (el de élite no cambia)."
+   ]
+  }
+ ],
+ "trivia": []
+}

@@ -1,0 +1,93 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Scorpion (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Scorpion_(Age_of_Empires_II)",
+ "visao": [
+  "Le Scorpion lourd est une arme de siège légère d'Age of Empires II, qui s'obtient en améliorant le Scorpion à l'Atelier de siège dès l'Âge impérial. Le Scorpion lourd tire de gros carreaux semblables à des flèches. Il est efficace contre les groupes d'unités ennemies, car les carreaux blessent plusieurs unités alignées. Contrairement à la lignée du Mangonneau, il ne blesse pas les unités alliées, ce qui peut faire toute la différence dans un combat rapproché acharné.",
+  "Les Scorpions lourds se déplacent lentement, ont une cadence de tir lente et une portée minimale de 2. Pour cette raison, ils sont efficaces contre les unités plus lentes comme l'infanterie, les archers et les Moines, où leurs carreaux lents sont à leur maximum d'efficacité. Ils se comportent mal contre les Guerriers de guède, les Guerriers aigle d'élite, les Huskarls et la cavalerie, qui peuvent esquiver leurs projectiles et combler rapidement la distance. Comme la plupart des unités de siège, les Scorpions lourds doivent être bien protégés, car leur lenteur les rend très vulnérables aux attaques. On les associe souvent à des Hallebardiers pour contrer la cavalerie ennemie. Cette combinaison est particulièrement répandue chez les Bulgares, les Celtes, les Chinois, les Éthiopiens, les Khmers, les Slaves et les Teutons, car tous ont un bonus de civilisation ou une technologie unique qui renforce les deux unités.",
+  "L'amélioration Scorpion lourd accorde +20 points de vie, +4 d'attaque et +1 d'armure de mêlée et perforante. Son coût économique et son effet important en font un passage obligé lorsque les Scorpions sont utilisés en nombre significatif.",
+  "En grand nombre, les Scorpions lourds peuvent être dévastateurs. Un groupe de taille moyenne peut anéantir des armées entières d'infanterie et d'archers en un clin d'œil, et tenir tête à la cavalerie s'il est assez nombreux. Cependant, les Scorpions lourds sont toujours vulnérables aux attaques à plus longue portée, comme celles des Canons à bombarde. Bien manœuvrés, les Archers de cavalerie, surtout les Mangudaï, peuvent venir à bout efficacement des Scorpions lourds. Les Onagres sont aussi très efficaces contre eux.",
+  "Comme les Scorpions lourds entièrement améliorés ont la même portée que les Arbalétriers lourds entièrement améliorés, il est généralement judicieux de privilégier l'unité du Camp de tir à l'arc, moins chère et plus facile à produire en masse. Cependant, les civilisations qui n'ont pas le Brassard ou les Arbalétriers lourds (comme les Celtes, les Francs, les Slaves et les Teutons) peuvent tirer un plus grand profit du Scorpion lourd."
+ ],
+ "historia": [
+  "Le scorpion lourd était une version améliorée du Scorpion. Il se composait d'un arc et d'un châssis plus robustes, et pouvait tirer des projectiles plus gros."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Scorpions lourds ont 50 points de vie, 5 de portée, 7 de champ de vision, une portée minimale de 1, 0 d'armure de mêlée, 7 d'armure perforante et un délai d'attaque de 0.",
+    "Les Scorpions lourds ont une attaque perforante de base de 16, +8 de dégâts bonus contre les éléphants, +4 contre les bâtiments, et aucun bonus contre l'infanterie.",
+    "Les Scorpions lourds profitent de l'Empennage, de la Flèche à poinçon et du Brassard, gagnant au total +3 d'attaque, de portée et de champ de vision grâce aux trois technologies.",
+    "La Chimie donne +2 d'attaque aux Scorpions lourds.",
+    "Les Scorpions lourds ne profitent pas de la Balistique.",
+    "Britanniques : ne peuvent pas construire de Scorpions lourds."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Scorpions lourds ont 7 de portée, 9 de champ de vision, une portée minimale de 2 et un délai d'attaque de 0,21 seconde.",
+    "Les Scorpions lourds ne profitent pas de l'Empennage, de la Flèche à poinçon ni du Brassard.",
+    "Les Scorpions lourds infligent 0 d'attaque de mêlée en plus de leur attaque perforante.",
+    "La Chimie donne +1 d'attaque aux Scorpions lourds."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Britanniques : le Scorpion lourd est ajouté à l'arbre technologique."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "La taille du projectile du Scorpion lourd est augmentée : 0,025 → 0,1 case (corrige l'absence de dégâts de transpercement)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Éthiopiens : avec la mise à jour 36906, la taille de collision du projectile du Scorpion lourd avec Mécanismes à torsion est passée de 0,3 à 0,5 case. Avec la mise à jour 42848, elle a été réduite à 0,4 case."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, les Scorpions lourds ont 8 d'armure perforante.",
+    "Avec la mise à jour 61321, les Scorpions lourds résistent aux attaques qui ignorent l'armure, de façon similaire aux bâtiments."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Romains : les Scorpions lourds profitent de la Balistique.",
+    "Avec la mise à jour 87863, les Scorpions lourds ont 55 points de vie."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 111772, les Scorpions lourds ont 60 points de vie et 1 d'armure de mêlée.",
+    "Avec la mise à jour 125283, tous les Scorpions lourds profitent de la Balistique."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Scorpions lourds ont une attaque perforante de base de 14, +10 de dégâts bonus contre les éléphants, +2 contre l'infanterie et +6 contre les bâtiments."
+   ]
+  }
+ ],
+ "trivia": [
+  "Dans The Age of Kings, le Scorpion lourd émet un son de « whoosh » lorsqu'il tire son projectile, son qu'il partage avec le Galion. Dans The Conquerors et après, ce son n'existe plus, et il émet le même son que le Scorpion normal, le fichier étant absent des fichiers de The Conquerors.",
+  "Dans The Age of Kings, les Japonais, les Mongols et les Vikings avaient les Scorpions lourds de plus longue portée, car ils avaient à la fois le Brassard et les Experts de siège.",
+  "Ils étaient à égalité avec les Britanniques et les Sarrasins pour les Scorpions de plus longue portée.",
+  "Le manuel d'Age of Empires II présentait le Scorpion lourd comme efficace contre la cavalerie en masse et les fortifications, mais en jeu il se comporte exactement à l'inverse : les Scorpions sont trop lents pour infliger des dégâts notables aux troupes montées, et les bâtiments n'en subissent presque aucun, même face à des groupes importants.",
+  "Fait intéressant, les Scorpions lourds ont une valeur d'attaque de mêlée de 0, ce qui fait que les Béliers et les Tours de siège subissent des dégâts supplémentaires de leur part, avec respectivement -3 et -2 d'armure de mêlée. En outre, les Scorpions lourds ont un bonus d'attaque contre les Béliers.",
+  "Le Scorpion lourd s'inspire de la manuballiste réelle (aussi appelée chiroballiste), qui était une amélioration du scorpion existant, plus portable et moins gourmande en ressources, souvent montée sur chariot pour plus de mobilité sous la forme de carroballiste.",
+  "Si le projectile atterrit après la destruction du Scorpion lourd, il peut abattre des arbres à cause d'un bug.",
+  "Pendant la majeure partie du Moyen Âge, le scorpion n'était en fait utilisé que par les Byzantins. Les Européens, eux, utilisaient l'espringale, similaire, seul engin d'artillerie à torsion encore largement employé au Moyen Âge. Les espringales apparaissent comme unité dans Age of Empires IV, avec un rôle semblable à celui des Scorpions d'Age of Empires II.",
+  "Les Byzantins, bien qu'ils aient été la seule civilisation à utiliser réellement le scorpion durant la majeure partie du Moyen Âge (jusqu'aux croisades, où il fit son retour), n'ont pas accès au Scorpion lourd."
+ ]
+}

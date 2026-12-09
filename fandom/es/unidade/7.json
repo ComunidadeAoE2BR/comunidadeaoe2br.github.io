@@ -1,0 +1,87 @@
+{
+ "tipo": "unidade",
+ "titulo": "Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "El Hostigador es una unidad de arquero a pie antiarqueros de Age of Empires II que se puede entrenar en la Galería de tiro con arco. Los Hostigadores son similares al Hondero de Age of Empires.",
+  "Los Hostigadores son muy débiles contra todo salvo arqueros y lanceros. Con un ataque débil y lento, además de un alcance mínimo, hacen casi nada de daño a la infantería y la caballería. Sin embargo, su bonus de ataque contra arqueros puede hacerlos valiosos contra cualquier rival que use arqueros, sobre todo si los bonus de la civilización del jugador benefician a la infantería o a la caballería pesada. Su papel antiarqueros se ve muy favorecido por su impresionante armadura perforante base, que puede reducir mucho el daño de los ataques perforantes enemigos.",
+  "A menos que se creen para responder a arqueros enemigos, los Hostigadores son un mal apoyo a distancia. Por eso se debe evitar entrenar Hostigadores a menos que los oponentes vayan fuerte con unidades de arqueros.",
+  "Como los Hostigadores no cuestan oro, se consideran unidades basura y, como tales, se vuelven especialmente importantes en la fase final de la partida, cuando el oro escasea y los jugadores tienen que depender de una economía de madera y comida. Sin embargo, por su bajo costo y su rápido tiempo de producción, es posible (en algunas circunstancias) abrumar a la oposición con pura cantidad.",
+  "Aunque los Hostigadores hacen daño adicional contra los Lanceros, estos pueden aprovechar su alcance mínimo. En pequeñas cantidades, los Lanceros pueden derrotar a los Hostigadores, pero en grandes grupos ganarán los Hostigadores."
+ ],
+ "historia": [
+  "Muchos ejércitos de la Edad Media usaban hostigadores con armadura ligera como apoyo de la fuerza principal de combatientes acorazados. Podían ser difíciles de controlar y de poco valor en el campo de batalla, pero algunos ejércitos los usaban con eficacia. Los hostigadores se desplegaban delante de la línea de batalla principal y se enfrentaban al enemigo con arcos, hondas y jabalinas. La intención era desorganizar a la fuerza enemiga y causarle bajas antes de que chocaran las líneas principales. Los hostigadores se retiraban entonces a un lado de la batalla principal y hostigaban al enemigo mientras fuera práctico. También podían ser útiles en la persecución de un enemigo derrotado, porque podían moverse más rápido que los hombres con armadura. Sin embargo, si los atrapaban en combate contra hombres de armas, no podían resistir y se desbandaban rápidamente.",
+  "Los hostigadores eran soldados de infantería o incluso de caballería que se usaban por delante o junto a un cuerpo mucho mayor de tropas amigas y se colocaban en una línea de escaramuza para hostigar al enemigo o para proteger a sus propias tropas de ataques similares del enemigo. Solían llevar armadura ligera para poder moverse con rapidez por el campo de batalla y normalmente tenían armas de largo alcance. En las batallas más antiguas, los hostigadores eran a menudo la chusma que se lanzaba al campo de batalla al inicio del combate antes de ser arrollada por la caballería de ambos bandos. Sin embargo, a medida que evolucionó la guerra, los hostigadores se convirtieron en un recurso valioso, que hostigaba a los ejércitos en fuga y capturaba botín."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Hostigadores no tienen un bonus de ataque especial contra Lanceros, Arqueros a caballo ni Mamelucos.",
+    "La mejora a Hostigador de élite cuesta 250 de madera y 160 de oro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Hostigadores reciben un bonus de ataque de +2 contra Lanceros. Con el parche 1.0b, aumentó a +3."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italianos: Escudo pavés otorga +1 de armadura cuerpo a cuerpo y +1 de armadura perforante a los Hostigadores."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Con el parche 4.8, la mejora a Hostigador de élite cuesta 200 de madera y 100 de oro.",
+    "Etíopes: Inicialmente, todos los arqueros a pie disparaban un 15% más rápido. Con el parche 4.8, los Hostigadores ya no tienen una cadencia de fuego aumentada.",
+    "Italianos: Con el parche 4.8, Escudo pavés ya no afecta a los Hostigadores."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "El costo de la mejora a Hostigador de élite aumentó a 230 de madera y 130 de oro.",
+    "Lituanos: Inicialmente, Escudos rectangulares otorga +1 de armadura perforante. Con la actualización 36906, otorga +2 de armadura perforante."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: Se introduce Lanzadores de hul'che para reemplazar Flechas de obsidiana; Lanzadores de hul'che mejora a los Hostigadores haciendo que lancen un segundo proyectil."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Los Hostigadores ahora hacen 0 de ataque adicional contra Arqueros a caballo, lo que resulta en daño adicional al atacar unidades con valores negativos de armadura de Arquero a caballo, como los Arqueros en elefante.",
+    "Inca:",
+    "Con la actualización 61321, el nuevo bonus de equipo da a los Hostigadores +2 de línea de visión.",
+    "Con la actualización 81058, se reemplaza el bonus de equipo.",
+    "Con la actualización 81058, los Hostigadores reciben una nueva clase de armadura homónima, la de Hostigadores."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015, el tiempo de entrenamiento del Hostigador aumentó de 22 a 26 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, los Hostigadores ganan +2 de ataque adicional contra Mamelucos."
+   ]
+  }
+ ],
+ "trivia": [
+  "Los Hostigadores son la tercera unidad militar más barata de todas, igualados con la línea del Lancero, pues cuestan solo 60 recursos y nada de oro; solo los superan la Milicia flamenca y el Recluta con karambit (que cuestan 55 y 40 recursos, respectivamente, pero no son unidades basura).",
+  "Con 2, el Hostigador tiene el ataque base más débil de todas las unidades terrestres, junto con el Ariete.",
+  "Con 30, el Hostigador también tiene los segundos puntos de vida más bajos de todas las unidades militares, después de los 20 del Arquero de los bosques y empatado con el Arquero y el Recluta con karambit.",
+  "Los hostigadores medievales solían estar armados con ballestas y arcos largos. Un nombre más preciso para la unidad sería «Lanzador de jabalinas».",
+  "A partir de The Last Chieftains, todas las civilizaciones nativoamericanas excepto los Muiscas y los Tupís tienen una tecnología única de la Edad de los Castillos que beneficia la fuerza de combate de los Hostigadores."
+ ]
+}

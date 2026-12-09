@@ -1,0 +1,59 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "El Hostigador de élite es un arquero a pie antiarqueros de Age of Empires II que se puede mejorar desde el Hostigador en la Galería de tiro con arco una vez alcanzada la Edad de los Castillos. Tiene un bonus de ataque contra arqueros y, a diferencia de su predecesor, un bonus de ataque adicional contra los Arqueros a caballo. También tiene más puntos de vida, más ataque y más armadura perforante. Esto hace que los Hostigadores de élite sean más útiles contra otras unidades a distancia incluso después de la Edad de los Castillos.",
+  "El Hostigador de élite está disponible para todas las civilizaciones excepto los Turcos.",
+  "El Hostigador imperial es la mejora única de los Vietnamitas y sus aliados.",
+  "La mejora a Hostigador de élite otorga notablemente +1 de ataque, +1 de daño adicional contra arqueros, +2 de daño adicional contra arqueros a caballo, +1 de armadura perforante y +1 de alcance. Dado el precio moderadamente bajo de la mejora, casi siempre vale la pena conseguirla pronto.",
+  "La mayor parte del tiempo, los Hostigadores son muy débiles contra todo, salvo contra los Arqueros, los Artilleros manuales y, hasta cierto punto, los Piqueros. Con un ataque débil y lento, además de un alcance mínimo, hacen casi nada de daño a la infantería y la caballería. Aun así, su bonus de ataque contra arqueros y su alta resistencia a los proyectiles pueden hacerlos valiosos contra cualquier rival que use arqueros, sobre todo si los bonus de la civilización del jugador benefician a la infantería o a la caballería pesada. A menos que se creen para responder a arqueros enemigos, cada unidad hace poco daño. Los Hostigadores de élite también tienen un bonus de ataque de +4 contra los Piqueros, lo que permite que grupos de ellos eliminen rápidamente a los Piqueros que se acercan, pero su alcance mínimo los sigue dejando vulnerables. Sin embargo, funcionan muy bien como apoyo de la caballería por esto mismo y por su bajo costo.",
+  "Aunque los Hostigadores de élite son un mal apoyo a distancia en pocas cantidades, son extremadamente baratos. Como no cuestan oro, se consideran unidades basura y se pueden producir en masa con facilidad en cantidades suficientes para matar unidades con una sola andanada. Además, el tamaño de la multitud de unidades debería impedir que las unidades enemigas se acerquen lo bastante a todas ellas, permitiéndoles seguir disparando. Por eso el Hostigador de élite se vuelve especialmente importante en la fase final de la partida, cuando el oro escasea y los jugadores tienen que depender de una economía de madera y comida. En una guerra de unidades basura, su bonus contra la línea del Lancero también resulta más útil."
+ ],
+ "historia": [
+  "En muchos ejércitos de la Edad Media, los hostigadores eran la chusma que se lanzaba al inicio de una batalla y que a menudo era arrollada por la caballería pesada de ambos bandos. Unos pocos ejércitos adiestraban hostigadores de élite capaces de desbaratar las formaciones enemigas, replegarse y apoyar desde los flancos a la fuerza principal aliada. Un ejército que podía poner en el campo hostigadores de élite en apoyo de su ejército principal tenía ventaja sobre uno que no. Los suizos, por ejemplo, empleaban a menudo hasta una cuarta parte de sus fuerzas como hostigadores. Los hostigadores de élite suizos apoyaban a las densas falanges de piqueros suizos desorganizando a las tropas enemigas antes de que las picas lanzaran su ataque. En caso de emergencia, los hostigadores podían resguardarse bajo las filas de picas puntiagudas y luego volver a ponerse en pie para enfrentarse a un enemigo en retirada."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Hostigadores de élite no tienen bonus de ataque especiales contra Lanceros, Mamelucos ni Arqueros a caballo."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Hostigadores de élite reciben un bonus de ataque de +2 contra Lanceros. Con el parche 1.0b, aumentó a +3.",
+    "Los Hostigadores de élite reciben un bonus de ataque de +2 contra Arqueros a caballo."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, los Hostigadores de élite reciben una nueva clase de armadura de Hostigadores."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Con la actualización 87863, el costo de la mejora a Hostigador imperial se redujo de 300 de madera y 450 de oro a 300 de madera y 300 de oro."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 95810, el bonus de ataque del Hostigador de élite contra Lanceros aumentó de 3 a 4."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, los Hostigadores de élite ganan +2 de ataque adicional contra Mamelucos."
+   ]
+  }
+ ],
+ "trivia": [
+  "Los Hostigadores son la tercera unidad militar más barata de todas, igualados con la línea del Lancero, pues cuestan solo 60 recursos y nada de oro; solo los superan la Milicia flamenca y el Recluta con karambit (que cuestan 55 y 40 recursos, respectivamente, pero no son unidades basura).",
+  "Con la actualización 44725, todas las civilizaciones nativoamericanas tienen una tecnología única de la Edad de los Castillos que beneficia la fuerza de combate de los Hostigadores."
+ ]
+}

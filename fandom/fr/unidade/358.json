@@ -1,0 +1,140 @@
+{
+ "tipo": "unidade",
+ "titulo": "Pikeman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Pikeman_(Age_of_Empires_II)",
+ "visao": [
+  "Le Piquier est une unité d'infanterie d'Age of Empires II qui peut être obtenue en améliorant le Lancier aux Casernes dès que l'Âge des châteaux est atteint. Il peut être entraîné aux Casernes, et aussi aux Donjons normands par les Siciliens. C'est un excellent contre à la cavalerie, mais il est faible face à tout ce qui n'est pas de la cavalerie, en particulier les archers, même s'il compense en étant l'une des unités militaires les moins chères du jeu. De plus, il ne demande aucun or pour être entraîné, ce qui en fait une unité de masse.",
+  "Les Piquiers sont disponibles pour toutes les civilisations, sauf les Gurjaras et les Turcs.",
+  "Le Piquier se comporte remarquablement bien contre la cavalerie, infligeant +22 de dégâts bonus aux Chevaliers, +18 aux Chameliers et +47 aux Éléphants de guerre. C'est plus de 45 % d'attaque en plus (le Lancier inflige respectivement +15, +12 et +30), ce qui, combiné à un solide +10 points de vie, rend leur amélioration depuis les Lanciers extrêmement importante à obtenir. Cependant, ils gardent l'incapacité du Lancier à forcer l'engagement contre la cavalerie ennemie (hormis les éléphants). Pour cette raison, les Chameliers sont préférables contre les Chevaliers pour les civilisations qui y ont accès.",
+  "Les Piquiers sont utiles pour attaquer des joueurs qui basent leur armée sur des unités de cavalerie ou pour se défendre contre des raids de cavalerie. En raison de leur fragilité, ils doivent toutefois opérer en groupe. Ils constituent un excellent complément pour les armes de siège, car ils peuvent les protéger de la cavalerie de mêlée ennemie. Même s'ils manquent de puissance offensive pour vaincre les unités ennemies qui ne sont pas de la cavalerie, ils peuvent servir de chair à canon, puisqu'ils sont aussi bon marché qu'une unité militaire peut l'être."
+ ],
+ "historia": [
+  "Le succès des lanciers contre la cavalerie conduisit à des innovations dans l'équipement et les tactiques qu'ils employaient. Les piquiers furent une innovation des villes et des communautés qui n'avaient pas les ressources pour aligner de grandes armées de cavalerie lourde. Les piques coûtaient peu et pouvaient devenir très efficaces avec de l'entraînement. Un changement important fut l'allongement de la hampe de l'arme. Là où la lance mesurait de 6 à 8 pieds, la pique avait une hampe pouvant atteindre 18 pieds. Cette arme plus longue permettait à davantage de pointes de dépasser des corps des hommes du premier rang. Les piquiers s'associèrent aux arbalétriers ou aux canonniers à main pour former une unité d'armes combinées efficace. Les piquiers empêchaient la cavalerie de submerger le groupe, tandis que les tireurs infligeaient des pertes à l'ennemi à distance. En travaillant ensemble, cette combinaison domina les champs de bataille à la fin de l'époque. Avec les progrès des armes à feu après le Moyen Âge, l'élément piquier devint moins nécessaire. La baïonnette rendit la pique obsolète et permit au mousquetaire de se défendre lui-même contre la cavalerie."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Piquiers n'infligent aucun bonus d'attaque contre les navires.",
+    "Les Piquiers reçoivent les dégâts bonus antiinfanterie standard.",
+    "Goths : les Piquiers coûtent 15 %/25 % moins cher à l'Âge des châteaux/Âge impérial et ont +1 d'attaque supplémentaire contre les bâtiments standard.",
+    "Vikings : les Piquiers ont +15 %/+20 % de points de vie à l'Âge des châteaux/Âge impérial."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Comme les unités de chamellerie ont été déplacées dans la classe d'armure des navires (depuis la classe d'armure de cavalerie), les Piquiers reçoivent +11 de bonus d'attaque contre cette classe. Leur bonus d'attaque contre les unités de chamellerie passe donc de +22 à +11, et leur bonus d'attaque contre les navires passe de 0 à +11.",
+    "Les Piquiers reçoivent des dégâts anti-lanciers des structures défensives et des archers.",
+    "Tous les archers à pied infligent +2 de bonus d'attaque contre eux.",
+    "Les Archers de cavalerie (lourde) et les Mangudaï (d'élite) infligent +1 de bonus d'attaque contre eux.",
+    "Les Tours et les Châteaux (flèches principales uniquement) infligent +2 de bonus d'attaque contre eux.",
+    "Avec le correctif 1.0b, toutes les unités du Camp de tir à l'arc infligent +1 de bonus d'attaque supplémentaire contre eux.",
+    "Avec le correctif 1.0b, les Archers de cavalerie (lourde) et les Mangudaï (d'élite) avec Tactiques parthes infligent +4 et +2 de bonus d'attaque supplémentaires contre eux.",
+    "Hérésie est introduite.",
+    "Aztèques : Guerres glorieuses est introduite.",
+    "Goths : avec le correctif 1.0b, les Piquiers coûtent 35 % moins cher. Mobilisation rapide est introduite."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Piquiers ont +16 d'attaque contre les navires."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Brasier est introduit.",
+    "Éthiopiens : l'amélioration Hallebardier est gratuite.",
+    "Vikings : avec le correctif 4.8, Chefs de tribu affecte les Piquiers. Il donne aux Piquiers +2 d'attaque contre les unités de chamellerie."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le correctif 5.7 :",
+    "Les Piquiers infligent +18 de dégâts contre les unités de chamellerie.",
+    "Éthiopiens : l'amélioration Hallebardier n'est plus gratuite.",
+    "Vikings : Chefs de tribu donne aux Piquiers +4 d'attaque supplémentaire contre les unités de chamellerie.",
+    "Avec le correctif 5.8, la classe d'armure des Navires de pêche est séparée de la classe d'armure des navires. Les Piquiers ont le même bonus contre la nouvelle classe d'armure que contre la classe d'armure des navires."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Pistage est supprimé ; toute l'infanterie reçoit désormais +2 de champ de vision dès l'Âge féodal.",
+    "Bulgares : à l'origine, le bonus d'équipe donnait à la Forge un bonus de 50 % de cadence de travail. Avec la mise à jour 42848, il est passé à 80 %.",
+    "De plus, avec la mise à jour 42848, les technologies de la Forge qui profitent aux Piquiers coûtent 50 % de nourriture en moins.",
+    "Coréens : les Piquiers coûtent 15 % de bois en moins. Avec la mise à jour 39284, ils coûtent 20 % de bois en moins.",
+    "Goths : avec la mise à jour 36202, le bonus de coût est de 30 %/35 % à l'Âge des châteaux/Âge impérial et les dégâts bonus contre les bâtiments standard sont de +2/+3 à l'Âge des châteaux/Âge impérial. Les Goths perdent l'accès à Brasier.",
+    "Teutons : avec la mise à jour 35584, à partir de l'Âge des châteaux, les unités des Casernes gagnent +1 d'armure. Avec la mise à jour 36906, elles reçoivent +1 d'armure supplémentaire à l'Âge impérial.",
+    "Lituaniens : à l'origine, Boucliers rectangulaires donnait +1 d'armure perforante. Avec la mise à jour 36906, il donne +2 d'armure perforante.",
+    "Portugais : avec la mise à jour 42848, les technologies qui profitent aux Piquiers sont recherchées 30 % plus vite en tant que bonus de civilisation."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Vikings : avec la mise à jour 56005, les Piquiers ont +20 % de points de vie."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Siciliens : avec la mise à jour 66692, les Piquiers ne résistent qu'à 33 % des dégâts bonus.",
+    "Portugais : avec la mise à jour 73855, les technologies qui profitent aux Piquiers sont recherchées 25 % plus vite en tant que bonus d'équipe.",
+    "Avec la mise à jour 81058 :",
+    "L'amélioration Piquier prend 35 secondes et coûte 160 de nourriture et 90 d'or.",
+    "Incas : les Piquiers coûtent 25 %/30 % de nourriture en moins à l'Âge des châteaux/Âge impérial.",
+    "Malais : les améliorations d'armure de l'infanterie sont gratuites.",
+    "Siciliens : les Donjons normands peuvent désormais entraîner des Piquiers."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Chinois : avec la mise à jour 87863, les technologies qui profitent aux Piquiers coûtent 5 %/10 %/15 % moins cher à l'Âge féodal/Âge des châteaux/Âge impérial.",
+    "Coréens : avec la mise à jour 87863, les Piquiers coûtent 50 % de bois en moins."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Incas : avec la mise à jour 99311, les Piquiers coûtent 20 %/25 % de nourriture en moins à l'Âge des châteaux/Âge impérial."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935 :",
+    "Goths : les Piquiers coûtent 25 %/30 % moins cher à l'Âge des châteaux/Âge impérial.",
+    "Slaves : Brasier est gratuit."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015 :",
+    "Les Donjons normands peuvent améliorer les Piquiers en Hallebardiers.",
+    "Le bonus de dégâts du Piquier contre la classe d'armure des Mamelouks passe de 11 à 7.",
+    "Siciliens : les Piquiers résistent à 40 % des dégâts bonus."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, la classe d'armure des Navires de pêche devient redondante et les Piquiers n'ont plus aucun bonus contre elle."
+   ]
+  }
+ ],
+ "trivia": [
+  "Les unités de la lignée du Lancier sont les deuxièmes unités militaires les moins chères, à égalité avec la lignée du Tirailleur : elles ne coûtent que 60 ressources et aucun or, derrière seulement le Guerrier à karambit (qui coûte 40 ressources mais n'est pas une unité de masse).",
+  "Les unités de la lignée du Lancier sont les seules unités de masse et aussi les seules unités d'infanterie communes sans aucune armure perforante de base.",
+  "Bien que le Piquier soit une unité de l'Âge des châteaux, il perd carrément face à un Villageois avec Métier à tisser s'il n'a lui-même aucune amélioration.",
+  "Même s'il s'appelle Piquier, son arme est en réalité une vouge-guisarme et non une pique, comme le montrent la large lame et le crochet de l'arme. Les vraies piques ressemblent à des lances, mais sont nettement plus longues.",
+  "Les Piquiers infligent des dégâts bonus à l'unité de triche Saboteur (depuis The Conquerors), car elle appartient à la même classe d'armure que les navires.",
+  "Les Lanciers et les Piquiers utilisent la même animation d'attaque que les Villageois de l'âge du fer dans Age of Empires.",
+  "Le Piquier malien entièrement amélioré peut être vaincu par le Lancier turc entièrement amélioré."
+ ]
+}

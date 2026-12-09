@@ -1,0 +1,67 @@
+{
+ "tipo": "unidade",
+ "titulo": "Conquistador (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Conquistador_(Age_of_Empires_II)",
+ "visao": [
+  "Konkistador (kelime anlamıyla \"Fatih\"), Age of Empires II: The Conquerors oyununda İspanyollar'ın Kale Çağı'ndaki özel birimidir. Yüksek zırha sahip, atlı bir barutlu birimdir.",
+  "Konkistadorlar, İmparatorluk Çağı'nda Elit Konkistador'a yükseltilebilir.",
+  "Konkistadorlar yüksek saldırı gücüne sahip menzilli süvarilerdir ve esasen atlı Tüfekçiler gibidir. Konkistadorlar, Tüfekçilere göre hareket kabiliyeti ve dayanıklılık bakımından üstündür, ancak piyadelere karşı saldırı bonusunu kaybederler. Tüfekçilere benzer şekilde Konkistador da kendisini etkileyen az sayıda teknoloji bulunduğu için hemen kullanıma hazır bir birimdir. Düşman hazırlıksızsa Konkistadorlarla yapılan erken bir baskını durdurmak zordur. Menzili en kısa olan barutlu birim olmalarına ve Okçu Süvarilerin aksine menzil artışlarından yararlanamamalarına rağmen, yüksek hareket kabiliyetleri onları çok daha tehlikeli ve çok sert vuran bir birim yapar. İdeal olarak tüm teknolojilerin araştırılması gerekse de yalnızca Hayvancılık bile onları akınlarda ve menzilli olmayan birimlere karşı harika bir güç haline getirmeye yeter.",
+  "Konkistadorlar vur-kaç taktikleriyle parlar; kısa menzilleri ve görece hareket kabiliyetleri, piyade veya süvari tarafından kovalandıklarında onları sıklıkla bu duruma zorlar. Gruplar halinde düşman düzenlerine ciddi hasar veren yıkıcı bir yaylım ateşi bırakabilirler. Elit Akıncılar onlara karşı etkili olsa da Okçu Süvarilere karşı olduğu kadar etkili değildir, çünkü Konkistador'un saldırısı Akıncı'nın delici zırhını ezip geçer. Ayrıca Konkistador oyuncusu birimlerini iyi yönetebiliyorsa kuşatma silahlarıyla da kolayca başa çıkılabilir. Keşişler Konkistadorların en büyük düşmanlarından biridir; Konkistadorlar menzilli olduğu için Keşişlerle başa çıkabilirler diye düşünülebilir, ancak Keşişler ölmeden önce yeterince dönüştürme yapabilir ve bu, özellikle Konkistadorlar pahalı olduğundan, kötü bir takas haline gelir. Bu nedenle onlarla birlikte bu birimlerle baş edebilen Hafif Süvariler de kullanılmalıdır. Konkistadorlar da karşılığında diğer birim türleriyle başa çıkmak için büyük hasar üretir. Ancak Deve Binicileri ve Memluklar her iki birim için de büyük bir tehdittir. Konkistadorları ciddi farkla yenebilen diğer birimler arasında Bolas Binicileri, Condottierolar, Konalar, Shrivamsha Atlıları ve Kanatlı Hüssarlar da bulunur.",
+  "Yukarıda belirtilen birimlerin dışında, Teberli Piyadeler de yakalayabildikleri takdirde Konkistadorlara ağır zarar verebilir. Yalnızca Akıncı'dan söz edilmiş olsa da, mevcut teknolojileri araştırılmış tüm okçular Konkistadorlarla maliyet açısından verimli biçimde başa çıkabilir. İmparatorluk Çağı teknolojileri araştırıldığında, okçular iyi bir birim yönetimiyle nüfus açısından bile verimli şekilde kazanabilir."
+ ],
+ "historia": [
+  "Yeni Dünya'yı fethetmeye çıkan İspanyol maceraperestler Konkistador olarak anılmaya başladı. Bu adamlar, soylu ailelerin mirastan yoksun kalmış oğulları ile macera ve ganimet arayan paralı askerlerden oluşan karışık bir topluluktu. Çoğu işsiz askerdi. Yeni Dünya'ya, çelik kılıçlara, ateşli silahlara ve atlı mızraklılara karşı koyamayan yerlilere göre silahlarda büyük bir teknik üstünlükle geldiler. At, onunla ilk karşılaşan yerliler için özellikle korkutucuydu. Atlı adamların yarı insan, yarı dört ayaklı hayvan olan yeni bir tür yaratık olduğu sanılıyordu. Avrupa hastalıklarının onlardan önce yayılması ve zaman zaman yerli müttefiklerden yararlanmaları sayesinde, gülünç derecede küçük Konkistador orduları iki büyük Amerikan uygarlığını, Aztekleri ve İnkaları nispeten kolayca fethetti. Yeni Dünya'yı istila eden Avrupalı maceraperestlerin saflarında, Elit Konkistadorlar haline gelen üstün yetenekli ve kararlı askerler de vardı. Bunlar, aşılmaz görünen engellere karşı hücumlara öncülük eden ve üstün silahları ile acımasız kararlılıkları sayesinde zafer kazanan adamlardı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "(Elit) Konkistadorlar 24 saniyede eğitilir.",
+    "(Elit) Konkistadorlar, Okçu Süvarilere karşı saldırılardan hasar almaz.",
+    "(Elit) Konkistadorların mermi hızı 5,5'tir.",
+    "Elit olmayan Konkistadorların 2 delici zırhı vardır.",
+    "Elit Konkistadorların 18 saldırısı vardır.",
+    "Elit yükseltmesi 1.200 yiyecek, 900 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "(Elit) Konkistadorlar, Okçu Süvarilere karşı saldırılardan hasar alır."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "51737 güncellemesiyle (Elit) Konkistadorların mermi hızı 7,5'tir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle elit olmayan Konkistadorların 1 delici zırhı vardır."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle Konkistador maliyeti 60 yiyecek, 70 altından 70 yiyecek, 60 altına değiştirildi."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "162286 güncellemesiyle Elit Konkistadorların 19 saldırısı vardır ve Elit yükseltmesi 900 yiyecek, 600 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle:",
+    "(Elit) Konkistador maliyeti 70 yiyecek, 60 altından 75 yiyecek, 60 altına çıkarıldı.",
+    "Konkistador eğitim süresi 24 saniyeden 26 saniyeye çıkarıldı (Elit değişmedi)."
+   ]
+  }
+ ],
+ "trivia": []
+}

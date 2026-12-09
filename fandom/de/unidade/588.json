@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Siege Onager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Siege_Onager_(Age_of_Empires_II)",
+ "visao": [
+  "Der Belagerungsonager ist eine Fernkampf-Belagerungswaffe in Age of Empires II, die in der Imperialzeit in der Waffenschmiede vom Onager aufgerüstet werden kann. Er wird vor allem gegen große Gruppen von Gegnern eingesetzt. Sein hoher Angriff und sein Flächenschaden machen ihn zu einer mächtigen Einheit, besonders gegen dicht gedrängte Bogenschützen und langsame Einheiten. Als Fernkampfeinheit mit Flächenangriff verursacht er außerdem Eigenbeschuss. Seine wichtigsten Gegengewichte sind die geringe Bewegungs- und Geschossgeschwindigkeit, die Mindestreichweite, die hohen Kosten und die Neigung, eigene Einheiten zu verletzen, die in seine Explosion geraten.",
+  "Belagerungsonager sind wohl die stärkste Belagerungswaffe, wenn es darum geht, andere Einheiten zu töten. Sie sind verheerend gegen Bogenschützen und langsame Einheiten und zerstören hervorragend andere Belagerungswaffen, können sich aber gegen die meisten Nahkampfeinheiten nicht selbst verteidigen. Deshalb müssen sie in den meisten Situationen beschützt werden. Belagerungsonager werden oft mit Hellebardiers kombiniert, da diese als Puffer für die Nahkampfeinheiten dienen und der Kavallerie erheblichen Schaden zufügen können. Diese Kombination ist besonders bei den Bulgaren, Kelten, Äthiopiern, Slawen und Teutonen ausgeprägt, da alle entweder einen Zivilisationsbonus oder eine einzigartige Technologie haben, die die Stärke von beiden verbessert. Auch Bogenschützen können eingesetzt werden, weil die eigenen Nahkampfeinheiten des Spielers durch die Belagerungsonager meist gefährdet sind, doch Bogenschützen decken die Kavallerie, die Hauptschwäche des Belagerungsonagers, nicht ausreichend ab.",
+  "Die Aufrüstung zum Belagerungsonager bringt +10 Trefferpunkte, +20 Angriff, +15 Angriff gegen Gebäude und +0,25 Explosionsradius. Da der Belagerungsonager eine der teuersten Aufrüstungen des Spiels ist (aber auch eine der stärksten), muss der Spieler in einem 1-gegen-1 sorgfältig abwägen, ob sie sich lohnt. Mit ein paar guten Schüssen in der richtigen Situation kann sie jedoch durchaus das Blatt wenden. Im Vergleich zum Onager hat der Belagerungsonager mehr Lebenspunkte, mehr Schaden und mehr Durchschlagsrüstung, vor allem aber einen größeren Explosionsradius, wodurch seine Schüsse schwerer auszuweichen sind und mehr Ziele treffen können.",
+  "Die Aufrüstung zum Belagerungsonager gleicht das Kräfteverhältnis gegenüber einer der Hauptschwächen der Mange-Linie, der Belagerungskanone, bis zu einem gewissen Grad aus. Der Grund dafür ist, dass der Belagerungsonager zwei Angriffe einer Belagerungskanone braucht, um zerstört zu werden, selbst aber eine Belagerungskanone mit einem vollen Schuss töten kann, während es beim normalen Onager umgekehrt ist. Der große Nachteil der viel kürzeren Reichweite im Vergleich zur Belagerungskanone bleibt allerdings bestehen. Bei gleichem Mikromanagement und gleicher Anzahl sollten die Belagerungskanonen also weiterhin die Oberhand behalten. Ein weiterer Punkt sind die eingesetzten Ressourcen: Die erste Aufrüstung zum Belagerungsonager ist sehr teuer, während Belagerungskanonen nur Chemie benötigen (die auch für andere Fernkampfeinheiten nützlich ist). Die Belagerungsonager selbst sind jedoch billiger als Belagerungskanonen. In kleiner Zahl ist die Belagerungskanone also günstiger, doch je höher die Produktionszahlen steigen, desto mehr gleicht es sich aus, bis die Kosten der Belagerungskanonen schließlich die der Belagerungsonager übersteigen.",
+  "Belagerungsonager können Bäume fällen. Das macht sie auf Karten mit großen Waldflächen wie dem Schwarzwald wertvoll, weil der Spieler so von hinter einem Wald aus angreifen kann.",
+  "Die meisten Zivilisationen mit Belagerungsonagern haben auch Belagerungsingenieure sowie irgendeinen Bonus für ihre Belagerungsonager. Die einzigen Ausnahmen bei den Belagerungsingenieuren sind die Malier, Kumanen und Draviden. Auch die Bulgaren haben keine Boni für ihre Belagerungsonager, erforschen aber die Aufrüstungen zum Onager und zum Belagerungsonager für -50% Nahrung, wodurch sie die am schnellsten verfügbaren Belagerungsonager im Spiel haben.",
+  "Zu den übrigen Zivilisationen und ihren Boni:"
+ ],
+ "historia": [
+  "Der Belagerungsonager war die größte Aufrüstung der Onager-Waffenlinie. Er hatte die größte Reichweite und richtete den meisten Schaden an."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Belagerungsonager bewegen sich mit einer Geschwindigkeit von 0,5.",
+    "Geschosse bewegen sich mit 2,9 Feldern/s. Sekundärgeschosse ohne Chemie bewegen sich mit 3,0.",
+    "Primär- und Sekundärgeschosse haben einen Bogen von 0,6 beziehungsweise 0,4.",
+    "Belagerungsonager verursachen keinen Angriffsbonus gegen Belagerungswaffen.",
+    "Sekundärgeschosse verursachen bei direktem Angriff den Mindestschaden, sodass sie bei einem Angriff auf den Boden keinen Schaden anrichten."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Belagerungsonager bewegen sich mit einer Geschwindigkeit von 0,6.",
+    "Belagerungsonager verursachen +12 Bonusschaden gegen Belagerungswaffen.",
+    "Geschosse ohne und mit Chemie bewegen sich mit 3,5 beziehungsweise 2,9 Feldern/s.",
+    "Alle Geschosse haben jeweils einen Bogen von 0,4.",
+    "Belagerungsonager greifen nicht automatisch an, wenn dabei eigene Einheiten verletzt werden könnten.",
+    "Koreaner:",
+    "Shinkichon gibt Belagerungsonagern anfangs +2 Reichweite. Mit Patch 1.0b wurde der Effekt auf +1 verringert.",
+    "Teambonus: Belagerungsonager haben +1 Reichweite."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Alle Geschosse bewegen sich mit 3,5 Feldern/s.",
+    "Koreaner (Teambonus): Die Mindestreichweite der Belagerungsonager wird um 1 verringert (auf 2)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Koreaner (Teambonus): Die Mindestreichweite der Belagerungsonager wird um 2 verringert (auf 1)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sizilianer: Anfangs können sie keinen Belagerungsonager ausbilden. Mit Update 47820 erhalten sie Zugang zum Belagerungsonager."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Belagerungsonager haben +75 Angriff gegen die Rüstungsklasse Schwere Belagerungswaffen."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sarazenen: Gegengewichte eingeführt."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Der Angriff des Belagerungsonagers gegen schwere Belagerungswaffen wurde auf +50 verringert."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Koreaner: Mit Update 141935 verlieren sie den Zugang zur Mange-Linie."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015 verursachen die Sekundärgeschosse auch bei einem Angriff auf den Boden einzeln den Mindestschaden, genau wie im normalen Angriffsmodus."
+   ]
+  }
+ ],
+ "trivia": [
+  "Im antiken Römischen Reich waren Onager dafür gedacht, gegen schwach befestigte Städte und riesige Armeen eingesetzt zu werden. Die darauf aufbauende Aufrüstung stattete den Onager mit Metallplatten aus, ließ ihn doppelt so groß bauen und mittelgroße und sogar große Felsbrocken abfeuern, um Mauern zu schwächen, an die Rammen nicht herankamen.",
+  "Weder die Byzantiner (Oströmisches Reich) noch die Römer (Weströmisches Reich) haben jedoch Zugang zum Belagerungsonager, obwohl sie die Fortsetzung des Römischen Reiches sind.",
+  "Im Mittelalter wurden bei Belagerungen Mangen und Triboke eingesetzt, da sie sich gegen große befestigte Mauern als nützlicher erwiesen.",
+  "Die Gesamtkosten für die Aufrüstung von Mangen zu Belagerungsonagern betragen 2.250 Nahrung und 1.500 Gold, was die Mange zur teuersten Einheit in der Aufrüstung macht.",
+  "Trotz der Beschreibung im Handbuch zum Belagerungsonager hat er keine zusätzliche Reichweite gegenüber dem Onager.",
+  "Entgegen der Beschreibung im Spiel vor der Definitive Edition, nämlich \"zum Angriff auf eine kleine Masse von Einheiten\", wird die Einheit besser, je größer die gegnerische Armee wird.",
+  "Vor der Veröffentlichung von The African Kingdoms war der Belagerungsonager die exklusivste Einheit im Spiel, das heißt, keine andere Einheit stand weniger verschiedenen Zivilisationen zur Verfügung. Mit The African Kingdoms ging dieser Titel jedoch an den Paladin. Mit der Veröffentlichung der Definitive Edition teilt sich der Belagerungsonager diesen Titel als exklusivste Einheit des Spiels wieder mit dem Paladin. Mit Update 36906 gewann der Paladin den Titel erneut. Mit der Einführung der Burgunder steht es nun wieder unentschieden. Nachdem die Sizilianer mit Update 47820 Zugang zum Belagerungsonager erhielten, hat der Paladin den Titel wieder gewonnen.",
+  "Zufälligerweise sind die vier Zivilisationen, die in The Age of Kings Zugang zum Belagerungsonager haben, in den Kampagnen spielbar.",
+  "Keine der Zivilisationen in Rise of the Rajas hat Zugang zum Belagerungsonager, was bedeutet, dass keine der südostasiatischen Zivilisationen ihn besitzt. Außerdem hat keine der Zivilisationen, die in Dawn of the Dukes oder The Three Kingdoms eingeführt wurden, Zugang.",
+  "Bei der Veröffentlichung von Lords of the West hatte auch keine der beiden Zivilisationen aus Lords of the West Zugang zum Belagerungsonager. Die Sizilianer haben ihn jedoch seit Update 47820.",
+  "Beide afrikanischen Zivilisationen haben Zugang zum Belagerungsonager.",
+  "Während der Entwicklung konnte die Mange-Linie den Boden angreifen, um alle Ressourcen zu zerstören, wie Sandy Petersen anmerkte. Die Funktion wurde für die meisten Ressourcen entfernt, nicht aber für Bäume, um Partien im Schwarzwald \"weniger langweilig\" zu machen.",
+  "Es ist unklar, wann die Mange-Linie so geändert wurde, dass sie Bäume direkt anvisieren kann, statt nur den Boden unter ihnen anzugreifen.",
+  "Die Draviden sind die einzige Zivilisation mit Belagerungsonager, die einen Bonus dafür hat, aber keine Belagerungsingenieure besitzt."
+ ]
+}

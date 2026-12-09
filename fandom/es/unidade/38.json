@@ -1,0 +1,50 @@
+{
+ "tipo": "unidade",
+ "titulo": "Knight (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Knight_(Age_of_Empires_II)",
+ "visao": [
+  "El Caballero es una unidad de caballería pesada de Age of Empires II que se puede entrenar en el Establo una vez alcanzada la Edad de los Castillos. Solo las civilizaciones nativoamericanas, indias y las de The Three Kingdoms carecen del Caballero (aunque los Shu, los Wei y los Wu tienen un reemplazo en la Caballería de Hei Guang).",
+  "La eficacia de los Caballeros para masacrar a la mayoría de la infantería, los arqueros a pie, la caballería más ligera y las armas de asedio no tiene parangón en la Edad de los Castillos, donde a menudo forman la principal fuerza de combate. Sin embargo, siguen siendo susceptibles a ciertas debilidades, como una potencia de fuego abrumadora, los Monjes, los Jinetes de camello o los Piqueros.",
+  "El Caballero, al ser la principal unidad de choque de la mayoría de los ejércitos, es una de las unidades más eficaces para sembrar el caos en las aldeas enemigas, destruir colonias o reducir una guarnición enemiga. Con su alto ataque, sus puntos de vida y su armadura natural, puede resistir fácilmente a la mayor parte de la oposición. Su ferocidad solo puede ser contrarrestada tanto en poder de ataque como en velocidad por el Jinete de camello, aunque una línea de Piqueros también podría servir como buena defensa, siempre que logren alcanzarlos. Los Monjes también son una amenaza, sobre todo porque los Caballeros son muy caros y lo bastante fuertes para ser objetivos prioritarios de los Monjes enemigos, y además no tienen resistencia a la conversión, a diferencia de las unidades exploradoras. Se aconseja combinar arqueros con Caballeros para contrarrestar estos tres tipos de unidades.",
+  "Los Caballeros se usan mejor a comienzos de la Edad de los Castillos, cuando tienen pocos contraataques eficaces. Su presencia se debilita a medida que se desarrolla la economía, cuando entran en juego las unidades únicas, los Piqueros, los Jinetes de camello y las armas de asedio. Es también cuando los Ballesteros pueden alcanzar una masa crítica y plantar cara a los Caballeros. Además, su enorme costo en oro significa que, a la larga, la infantería se vuelve gradualmente más fácil de producir en masa y puede superar en número a los Caballeros. Aun así, ellos y sus contrapartes mejoradas desempeñan un papel importante en la fase final de la partida."
+ ],
+ "historia": [
+  "El caballero era un guerrero fuertemente armado y montado que había alcanzado ciertos mínimos de entrenamiento y posición en la sociedad medieval. Al ser nombrado caballero, un guerrero solía recibir tierras para costear sus gastos militares a cambio de la promesa de servir a su señor en campaña cierto número de semanas cada año. Al repartir la tierra de esta manera, un gran señor controlaba una jerarquía de soldados a los que podía convocar cuando hiciera falta. Los caballeros pasaban la mayor parte del tiempo combatiendo o entrenando para el combate. Practicaban la guerra en torneos, compitiendo por premios y honores. Como pocos más podían costear el equipo y el entrenamiento para la guerra, los caballeros dominaron los campos de batalla medievales durante siglos. La evolución de nuevas tácticas con piqueros, arqueros de arco largo, ballesteros y primitivas armas de mano puso fin al dominio de la caballería pesada."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "La mejora de Caballero tarda 100 segundos en investigarse."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Búlgaros: Originalmente, Estribos afectaba solo a las líneas del Konnik y de la Caballería de exploración. Con la actualización 36906, toda la caballería se beneficia de Estribos.",
+    "Lituanos: Inicialmente, las líneas del Caballero y del Leitis ganaban +1 de ataque por cada Reliquia guarnecida en un Monasterio, con un límite de +5. Con la actualización 34055, el límite se redujo a +4."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Sicilianos: Con la actualización 51737, Cota de malla sustituye a Scutage."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 99311, el tiempo de investigación de la mejora de Caballero se reduce a 80 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "Aunque todos los caballeros entrenables empuñan espadas en el juego, históricamente los caballeros usaban una variedad de armas (espadas, hachas, armas de asta, etc.). Inicialmente, los jinetes de la línea del Caballero se habían concebido con lanzas, antes de que estas fueran reemplazadas por espadas.",
+  "En efecto, los caballeros usaban lanzas con guardamanos para las cargas; sin embargo, esas lanzas solían ser de un solo uso, ya que a menudo no sobrevivían al impacto de la carga.",
+  "A pesar de estar disponible por primera vez en la Edad de los Castillos, el escudo del Caballero se parece al logotipo de la Edad Feudal, y el diseño de su armadura es más cercano al del Hombre de armas feudal que al del Soldado con espada larga de la Edad de los Castillos.",
+  "Las estadísticas del Caballero y del Guerrero Xolotl son idénticas.",
+  "Ninguna de las civilizaciones nuevas introducidas en Dynasties of India tiene acceso a la línea del Caballero. Como resultado, las civilizaciones de Asia Meridional no tienen acceso a la línea del Caballero en absoluto.",
+  "Antes de la Definitive Edition, la línea del Caballero era una de las cuatro únicas unidades sin una bonificación de ataque innata (las otras tres eran la Milicia, el Barco tortuga y el Boyardo).",
+  "Las estadísticas base del Caballero nunca han recibido cambios desde el primer lanzamiento del juego."
+ ]
+}

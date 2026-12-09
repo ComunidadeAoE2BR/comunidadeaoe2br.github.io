@@ -1,0 +1,120 @@
+{
+ "tipo": "unidade",
+ "titulo": "Scout Cavalry (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Scout_Cavalry_(Age_of_Empires_II)",
+ "visao": [
+  "La Caballería de exploración es una unidad de caballería ligera de Age of Empires II que se puede entrenar en el Establo. En una partida estándar con una civilización no americana, y que no sea la de los Gurjara, el jugador empieza con una Caballería de exploración.",
+  "Tiene un ataque débil, pero es rápida y eficaz contra Aldeanos y Arqueros enemigos a partir de la Edad Feudal. Posee una resistencia innata a la conversión y una bonificación de +6 de ataque contra Monjes. La Caballería de exploración inicial comienza en la postura de unidad Mantener posición. Toda la Caballería de exploración tiene una habilidad especial de exploración automática que se puede activar y desactivar. Además, la Caballería de exploración no puede atacar presas asustadizas como los ciervos, algo que antes de una actualización[¿Cuándo?] era una restricción exclusiva de la Caballería de exploración inicial.",
+  "En la Alta Edad Media, la Caballería de exploración se usa sobre todo como unidad de reconocimiento, ya que no tiene un ataque lo bastante potente para ser una unidad de batalla eficaz. Esto incluye también recoger ovejas y otros animales de rebaño, y localizar recursos como arbustos de bayas cercanos, bosques, presas de caza, minas de oro y minas de piedra. También se la debe usar para identificar un buen lugar donde construir un Muelle en mapas de agua. Más adelante debe explorar otras partes del mapa para encontrar la ubicación del enemigo, sus recursos y las Reliquias.",
+  "Sin embargo, al investigar la Edad Feudal, la Caballería de exploración se mejora automáticamente y obtiene +2 de ataque, +2 de campo de visión y +0,35 de velocidad de movimiento. A partir de ahí, se usa a menudo para hostigar a los Aldeanos enemigos. Civilizaciones como los Lituanos (comida adicional), los Magiares (coste más barato y mejoras de ataque gratis) y los Mongoles (cazadores que recolectan más rápido, visión adicional y puntos de vida adicionales para su línea de Caballería de exploración) destacan al realizar un ataque temprano con exploradores. Puede seguir siendo útil incluso un poco después de que llegue la Edad de los Castillos gracias a su movilidad, pero la llegada de los Piqueros y de la cantidad cada vez mayor de Arqueros (que también pueden abatirla con facilidad en número suficiente), que pronto se mejoran a Ballesteros, hace que los Exploradores resulten cada vez más decepcionantes.",
+  "En la Edad de los Castillos, los Establos se suelen usar para entrenar Caballeros, que son unidades mucho más fuertes con el mismo tiempo de entrenamiento. Sin embargo, en partidas de alto nivel la Caballería de exploración se usa a menudo al comienzo de la Edad de los Castillos, por su capacidad de contrarrestar a los Monjes. En Arena y mapas cerrados similares, donde el enemigo puede avanzar de edad con rapidez y seguridad, son habituales los empujes de Monjes y asedio, que solo se contrarrestan eficazmente con la línea de la Caballería de exploración y la línea del Explorador águila. La mejora a Caballería ligera está disponible para todas las civilizaciones no americanas (salvo los Teutones) y vale mucho la pena para cumplir las funciones mencionadas, además de que la Caballería ligera es más útil como unidad basura que la Caballería de exploración en la fase final de la partida."
+ ],
+ "historia": [
+  "La importancia de las unidades de caballos rápidos para el reconocimiento se había aprendido en la Antigüedad y se mantuvo en la Edad Media. Incluso los ejércitos medievales construidos en torno a caballeros pesados mantenían una fuerza de caballería de exploración ligeramente armada para que actuara como los ojos del ejército en marcha. La caballería de exploración empleaba caballos criados por su resistencia y velocidad. Se adelantaba mucho al ejército y recorría sus flancos para recabar información sobre los movimientos del enemigo. La caballería de exploración era menos útil en batalla porque sus hombres llevaban poca armadura y armas ligeras. Sin embargo, resultaba muy útil una vez que el enemigo era derrotado y huía en desbandada. Entonces la caballería de exploración era eficaz para dar caza a los supervivientes que huían y capturar equipo, carros y prisioneros."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "La Caballería de exploración tiene un nivel de resistencia a la conversión de 3 (lo que reduce la probabilidad de conversión del 25% estándar al 8%).",
+    "La Caballería de exploración siempre tiene 3 de ataque."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "La Caballería de exploración tiene un nivel de resistencia a la conversión de 8 (lo que reduce la probabilidad de conversión del 25% estándar al 3%).",
+    "La Caballería de exploración recibe una bonificación de ataque de +6 contra Monjes.",
+    "Con el parche 1.0b, la Caballería de exploración obtiene +2 de ataque automáticamente al llegar a la Edad Feudal.",
+    "Se introduce Herejía.",
+    "Se introduce Pureza de sangre.",
+    "Francos: La Caballería de exploración es genérica."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Francos: Se introduce Código caballeresco.",
+    "Magiares: La Caballería de exploración es un 10% más barata.",
+    "Indios: La Caballería de exploración es genérica."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Bereberes: Inicialmente, la Caballería de exploración era un 20% más barata a partir de la Edad de los Castillos. Con el parche 4.8, la bonificación se escalonó al 15%/20% en la Edad de los Castillos/Edad Imperial.",
+    "Francos: La Caballería de exploración se beneficia de la bonificación de civilización y tiene +20% de PV."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmanos: Inicialmente, la Caballería manipur da a la Caballería de exploración +6 de ataque contra Todos los edificios. Con el parche 5.3, la bonificación se reparte por igual entre las dos clases de edificio (edificio y Edificios estándar).",
+    "Magiares: Con el parche 5.5, la Caballería de exploración es un 15% más barata."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Búlgaros: Con la actualización 42848, las tecnologías de la Herrería que benefician a la Caballería de exploración cuestan un 50% menos de comida.",
+    "Inicialmente, la bonificación de equipo es que las Herrerías trabajan un 50% más rápido. Con la actualización 42848, las Herrerías trabajan un 80% más rápido.",
+    "Birmanos: Con la actualización 37650, la Caballería manipur da a la Caballería de exploración +6 de ataque contra Edificios estándar y ningún daño contra Todos los edificios.",
+    "Cumanos: Inicialmente, la Caballería de exploración se movía un 10% más rápido. Con la actualización 34055, la bonificación se escalonó al 5%/10%/15% en la Edad Feudal/Edad de los Castillos/Edad Imperial y los Cumanos perdieron el acceso a la Ganadería.",
+    "Francos: La bonificación de caballería de +20% de PV solo está disponible a partir de la Edad Feudal, así que la Caballería de exploración tiene PV normales en la Alta Edad Media.",
+    "Con la actualización 35584, se introdujo la habilidad de exploración automática y se puso a disposición únicamente de la unidad exploradora inicial.",
+    "Indios: Con la actualización 42848, la Caballería de exploración tiene +1/+2 de armadura perforante en la Edad de los Castillos/Edad Imperial. Los Indios pierden el acceso a Arm. placas de cab.",
+    "Lituanos: Inicialmente, la Caballería de exploración ganaba +1 de ataque por cada Reliquia guarnecida, hasta +5. Con la actualización 34055, esta bonificación ya no afecta a la Caballería de exploración.",
+    "Portugueses: Con la actualización 42848, las tecnologías que benefician a la Caballería de exploración se investigan un 30% más rápido como bonificación de civilización.",
+    "Teutones: Con la actualización 36906, las unidades del Establo obtienen +1/+2 de armadura cuerpo a cuerpo en la Edad de los Castillos/Edad Imperial.",
+    "Turcos: Con la actualización 42848, la Caballería de exploración tiene +1 de armadura perforante."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilianos: La Caballería de exploración resiste el 50% del daño adicional."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005, la Caballería de exploración tiene la resistencia a la conversión estándar (nivel 0), pero tarda +4 segundos mínimos en convertirse.",
+    "Birmanos: Con la actualización 56005, la Caballería manipur da a la Caballería de exploración +5 de ataque contra Arqueros, a la vez que pierde su bonificación de ataque contra Edificios estándar."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjara: Inicialmente, las unidades montadas tenían +50% de daño adicional, por lo que su Caballería de exploración tenía +3 de ataque adicional contra Monjes. Con la actualización 66692, la bonificación se redujo al +40%, así que su Caballería de exploración tiene +2 de ataque adicional contra Monjes. Con la actualización 73855, la bonificación se redujo al +20%/+30% en la Edad Feudal/Edad de los Castillos, por lo que la bonificación adicional en la Edad Feudal se reduce a +1 de ataque contra Monjes.",
+    "Sicilianos: Con la actualización 66692, la Caballería de exploración resiste el 33% del daño adicional.",
+    "Portugueses: Con la actualización 73855, las tecnologías que benefician a la Caballería de exploración se investigan un 25% más rápido como bonificación de equipo.",
+    "Bengalíes: Con la actualización 81058, la Caballería de exploración obtiene +2 de ataque contra Hostigadores."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persas: Con la actualización 95810, la Caballería de exploración obtiene 5 de oro por cada unidad militar eliminada. Con la actualización 99311, esta bonificación se elimina.",
+    "Con la actualización 99311:",
+    "El modificador del tiempo de conversión de la Caballería de exploración cambió a +3 mín./+1 máx., en línea con otros cambios relacionados con el tiempo de conversión, de modo que conserva el intervalo de tiempo de conversión de 8 a 10 segundos.",
+    "La Caballería de exploración obtiene un nivel de resistencia a la conversión de 2 (lo que reduce la probabilidad de conversión del 38% estándar al 19%)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Polacos: Con la actualización 125283, las mejoras de la línea de la Caballería de exploración cuestan un 50% menos de comida."
+   ]
+  }
+ ],
+ "trivia": [
+  "Una vez alcanzada la Edad Feudal, la Caballería de exploración gana +0,35 de velocidad, lo que la convierte en la segunda unidad terrestre más rápida del juego, incluso más rápida que sus sucesoras, la Caballería ligera y el Húsar. La única unidad terrestre más rápida es el Jinete shrivamsha.",
+  "La Caballería de exploración cumana en la Edad Imperial es la unidad terrestre más rápida del juego, con una velocidad de 1,7825.",
+  "En su icono sostiene la espada con la mano izquierda, mientras que en el juego la sostiene con la derecha.",
+  "La Caballería de exploración teutónica completamente mejorada en la Edad Imperial empata con el Alabardero teutón con la mayor armadura cuerpo a cuerpo de todas las unidades basura, con 5 de armadura cuerpo a cuerpo.",
+  "En el manual de The Age of Kings, la lista de mejoras dice que la Caballería de exploración se ve afectada por Metalurgia. Sin embargo, no existe tal tecnología en Age of Empires II. O bien era una tecnología descartada de las versiones alfa o beta, o los desarrolladores fueron descuidados al escribir el manual y la confundieron con la tecnología del mismo nombre de Age of Empires.",
+  "Antes de la actualización 34055, la Caballería de exploración lituana ganaba +1 de ataque por cada Reliquia guarnecida, hasta +5.",
+  "Sus sonidos de ataque son los mismos que los del Aldeano.",
+  "La línea de la Caballería de exploración siciliana con las tecnologías Fe y Primera cruzada investigadas y con un aliado Teutón es la unidad más difícil de convertir."
+ ]
+}

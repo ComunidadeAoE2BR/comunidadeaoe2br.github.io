@@ -1,0 +1,72 @@
+{
+ "tipo": "unidade",
+ "titulo": "Militia (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Militia_(Age_of_Empires_II)",
+ "visao": [
+  "La Milicia es una unidad de infantería de Age of Empires II que se puede entrenar en los Cuarteles. Es la primera unidad militar entrenable y la única disponible para crear en la Alta Edad Media. Está disponible para todas las civilizaciones excepto las civilizaciones sudamericanas (Inca, Mapuches, Muiscas y Tupís), que en su lugar tienen el Explorador champi.",
+  "El uso principal, y básicamente único, de la Milicia es en un rush de la Alta Edad Media (Drush), que consiste en entrenar y enviar rápidamente un pequeño grupo de Milicia a la base enemiga para hostigar, interrumpir sus actividades económicas y, a menudo, impedir que construya muros temprano. Matar Aldeanos no es una prioridad. El explorador del jugador se usa para bloquear a los Aldeanos con pocos PV que huyen, para que la Milicia intente matarlos. Dadas las capacidades defensivas extremadamente pobres de la ciudad en la Alta Edad Media, esta táctica es muy viable si el jugador logra sorprender a sus oponentes. Los Aldeanos enemigos aún pueden atacar, aunque sin Telar caerán muy rápido ante la Milicia del jugador. Sin embargo, sigue siendo aconsejable ser prudente, pues los Aldeanos enemigos con Telar pueden derrotar a sus agresores si logran asestar el primer golpe o si se guarnecen en el Centro urbano.",
+  "Normalmente, el objetivo de un drush es interrumpir la construcción de muros enemiga o darle al jugador tiempo adicional para construir los suyos. En el primer caso, los jugadores continúan su drush con una Edad Feudal rápida y consiguen la mejora a Hombre de armas, que ayuda a matar más rápido Aldeanos, exploradores y muros. Para las civilizaciones centradas en la infantería, como los Celtas, los Dravídicos, los Japoneses o los Malíes, un rush de Hombres de armas es una estrategia potente, ya que entran en juego sus bonus de infantería. Los Búlgaros también hacen un rush de Hombres de armas, pero sin intención, ya que su Milicia se mejora gratis. Normalmente, un rush de Hombres de armas se continúa con Arqueros, ya que los Hombres de armas contrarrestan un rush de exploradores y también impiden la construcción de muros. El segundo caso es un enfoque algo pasivo en el que el drush se continúa con la construcción de muros y una Edad de los Castillos rápida para conseguir poder o unidades únicas. Esta estrategia es común con los Aztecas, los Búlgaros, los Godos o los Portugueses.",
+  "Dicho esto, la Milicia, a pesar de ser infantería, es extremadamente ineficaz contra edificios y unidades mejoradas. Producir Milicia en masa sin una planificación adecuada suele ser un desperdicio de recursos valiosos que es mejor dedicar a desarrollar la economía y avanzar a la Edad Feudal. En resumen, la Milicia es débil y muere con mucha facilidad, pero aporta ofensiva temprana."
+ ],
+ "historia": [
+  "La milicia estaba formada por campesinos y trabajadores locales llamados al servicio militar en tiempos de emergencia. Estos soldados temporales solían estar equipados con armas y armaduras de segunda categoría. Volvían a sus ocupaciones normales cuando pasaba la emergencia. Las levas de milicia se usaban a menudo como tropas de segunda línea cuando los grandes señores reunían a sus vasallos para una campaña. La milicia estaba disponible para combates menos exigentes y otras tareas de apoyo al ejército principal. Harold Godwinson de Inglaterra mantuvo su posición en 1066 en Hastings solo con sus vasallos. Si se hubiera replegado y convocado a la milicia anglosajona, conocida como el fyrd, algunos historiadores creen que no habría perdido su reino ante Guillermo el Conquistador. Durante gran parte de la Alta Edad Media solo había pequeños ejércitos profesionales en Occidente. Las milicias dirigidas por líderes fuertes y sus pocos vasallos llevaron a cabo gran parte de los combates de la Alta Edad Media."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "La Milicia tiene 0 de armadura perforante y cuesta 60 de comida y 20 de oro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "La Milicia tiene 1 de armadura perforante."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Inca: La Milicia está disponible."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Malayos: Leva en masa elimina el costo de oro de la Milicia."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Se introduce Suministros.",
+    "Malayos: Leva en masa cambia el costo de oro de la Milicia por un costo adicional de comida."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, se introduce Gambesones."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, se elimina Suministros y la Milicia cuesta 50 de comida y 20 de oro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inca: Con la actualización 169123, pierden el acceso a la Milicia."
+   ]
+  }
+ ],
+ "trivia": [
+  "Aunque la Milicia pertenece a la línea del espadachín, claramente lleva algún tipo de garrote, lo que hace que su aspecto sea muy similar al del Clubman de Age of Empires. Sin embargo, el Clubman usa un garrote de madera con huesos incrustados y visualmente no lleva armadura. La Milicia usa un garrote de hierro y visualmente lleva armadura de cuero.",
+  "Antes de la Definitive Edition, la Milicia era una de las cuatro unidades militares sin ningún bonus de ataque innato contra nada (las otras eran el Boyardo, el Barco tortuga y la línea del Caballero).",
+  "El equivalente de la unidad en Chronicles es el Levy.",
+  "La línea de la Milicia es la única línea de unidades del juego con más de tres etapas.",
+  "La Milicia es la única unidad militar, y una de las dos únicas unidades terrestres (junto con el Aldeano), disponibles en la Alta Edad Media."
+ ]
+}

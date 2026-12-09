@@ -1,0 +1,72 @@
+{
+ "tipo": "unidade",
+ "titulo": "Berserk (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Berserk_(Age_of_Empires_II)",
+ "visao": [
+  "Berserk, Age of Empires II: The Age of Kings'te Vikinglerin Kale'den üretilen özel birimidir. Yenilenme yeteneğine sahip ağır bir piyade birimidir.",
+  "Berserkler, İmparatorluk Çağı'nda Elit Berserk'e geliştirilebilir.",
+  "Berserk; balta ve kalkanla donanmış, dakikada 40 can puanı yenileyebilen ağır bir piyade birimidir. Bu özellik çatışmalar arasında uzun süre dayanmasını sağlar ve onu açık meydan savaşlarında etkili kılar. Çoğu piyade gibi Berserklerin de standart yapılara ve hücum piyadesine karşı küçük bir saldırı bonusu vardır. Viking medeniyet bonusu onlara +%20 can puanı verdiğinden, Kale Çağı'nda bir Berserk'in 65 can puanı, 14 saldırısı ve 3/3 zırhı olur. Tamamen geliştirilmiş bir Elit Berserk'in ise 74 can puanı, 18 saldırısı ve 5/5 zırhı vardır. Ayrıca bir piyade birimi için hızları iyidir; bu da küçük yaya okçu gruplarıyla savaşmada onları yeterli kılar.",
+  "Kara haritalarında bir Viking oyuncusu, Elit Berserk veya Şampiyon üretmek arasında seçim yapmak zorundadır. Her iki birimi geliştirmenin maliyeti ve üstlendikleri rol yüzünden ikisini birden üretmek pratik değildir. Berserkin Milis hattına göre avantajı yenilenmesi ve hızıdır. Dezavantajları ise daha az can puanı, daha az delici zırh (Gambesonlar yüzünden), 15 yiyecek daha fazla maliyet (altın maliyeti aynı) ve Kale'lerde Kışla'lara kıyasla kitle halinde üretilmelerinin daha zor olmasıdır. İki birim de Viking can puanı bonusundan aynı şekilde etkilendiği için Viking Milis hattının can puanı Berserklerden üstündür; yine de Berserkler, Ermeniler hariç diğer medeniyetlerin Milis hattından daha fazla can puanına sahiptir. Her iki birim hattı da Mızraklı Adam hattıyla birlikte Klan Şefleri'nden eşit şekilde etkilenir.",
+  "Berserkler çoğu piyadenin tüm zayıflıklarını paylaşır, ancak daha az ölçüde. Berserkler yaya okçulara yetişebilir, ama yine de özellikle kitlesel savaşlarda onlara karşı kullanılmamalıdır. Tüfekçi ve Sapancılar Berserkleri tamamen mahveder. Kitlesel Akrepler de Berserklere büyük kayıplar verdirebilir. Samuray (Şampiyonların aksine) ve Jaguar Savaşçı, Berserkleri tehdit eden yakın dövüş birimleridir. Zırhlı Atlılar da Berserklere karşı etkilidir. Hemen hemen tüm yakın dövüş birimlerine karşı olduğu gibi Töton Şövalyesi ve Boyar da Berserklere karşı etkilidir, ancak Töton Şövalyesi'nin yavaşlığı Berserk'in hızı yanında daha da çarpıcıdır. Berserkler, saldırıları yakın dövüş zırhını yok saydığı için Leitis'e karşı çatışmalardan kaçınmalıdır, ama yenilenmeleri onlara hafif bir avantaj sağlayabilir. Ancak 4 Kutsal Emanet'in hepsi toplandığında Leitis'in saldırısı vuruş başına 22 hasarla çok yıkıcı olabilir. Yenilenme avantaj sağlasa da Obuch'lara karşı uzun süren çatışma, Obuch'un saldırıları zırhı aşındırdığı için Berserkleri diğer birimlerin, özellikle okçuların saldırılarına açık bırakabilir. Dahası Berserkler eşit sayıda Obuch ile neredeyse başa baştır, üstelik Obuch daha ucuzdur. Monaspa, kitle halinde yüksek saldırısıyla Berserkleri hızla bunaltabilir ve kendi yenilenmesi de daha uzun dayanmasına yardımcı olur. Yenilenme, Liao Dao'nun kanama hasarını aşmaya yetmez. Bu nedenle Liao Dao'lar Berserklere karşı son derece etkilidir."
+ ],
+ "historia": [
+  "Sekizinci yüzyılın sonlarında İskandinavya'dan gelen Viking deniz akıncıları Kuzey Avrupa'da birdenbire ortaya çıktı. Sonraki 150 yıl boyunca kıyı topluluklarına akın edip onları yağmaladılar. Charlemagne'ın Kuzey Avrupa'yı birleştirme ve medeniyeti yeniden canlandırma yolunda kaydettiği ilerlemenin çoğu, onların yol açtığı karışıklıkla silinip gitti. Vikingler denizcilikteki ustalıkları ve savaştaki vahşetleriyle tanınırdı. Tanıklara göre Viking savaşçıları arada bir \"berserk\" olur, tüm tehlikeden habersiz, neredeyse insanüstü bir hevesle saldırırdı. Böyle bir davranış izlemesi dehşet verici, karşı koyması çok zordu. Yaygın batıl inançların hüküm sürdüğü bir dönemde, savaş hırsıyla çıldırabilme yeteneği güçlü bir özellikti."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Berserklerin 48 CP'si (Elit için 60) vardır ve dakikada 20 CP yeniler.",
+    "(Elit) Berserkler 16 saniyede üretilir.",
+    "(Elit) Berserkler 0,9 hızla hareket eder.",
+    "Berserklerin 0/0 zırhı vardır.",
+    "Berserklerin 9 saldırısı vardır.",
+    "Berserkler 65 yiyecek, 25 altına mal olur.",
+    "Elit Berserk geliştirmesi 1.300 yiyecek, 550 altına mal olur.",
+    "Viking medeniyet bonusu, Kale/İmparatorluk Çağı'nda (Elit) Berserklere +%15/+%20 CP verir."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Berserklerin 1 delici zırhı vardır.",
+    "Berserkergang eklendi.",
+    "1.0b yamasıyla Berserkler 1,05 hızla hareket eder."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Berserklerin 54 (Elit için 62) CP'si vardır.",
+    "(Elit) Berserkler 14 saniyede üretilir.",
+    "Klan Şefleri eklendi."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle Berserklerin 12 saldırısı ve 1 yakın dövüş zırhı vardır, Elit Berserkler 12 saniyede üretilir ve Elit Berserk geliştirmesi 1.075 yiyecek, 475 altına mal olur.",
+    "Viking medeniyet bonusu Berserklere +%20 can puanı verir. Yan etki olarak Elit sürümün can puanı 75'ten 74'e düştü."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle Berserkergang kaldırıldı ve (Elit) Berserkin yenilenme hızı dakikada 40 CP'ye çıkarıldı. Başka bir deyişle Berserkergang, oyunun başından itibaren ücretsiz hale getirildi."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Berserkler 65 yiyecek, 20 altına mal olur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Viking savaşçıları hiçbir zaman boynuzlu miğfer takmamış olsa da Berserkler boynuzlu miğferle tasvir edilir; muhtemelen bu şekilde en kolay tanınacakları için. Boynuzlu miğferleri Vikingler yalnızca bazı dini törenlerde kullanırdı.",
+  "Efsanelere göre Viking berserkerleri savaşa az zırhla ya da hiç zırh veya giysi olmadan, yalnızca ayı ya da kurt postuna sarınarak girerdi.",
+  "Berserkler, yenilenme yeteneği verilen ilk birimlerdi (The Age of Kings'te). Daha sonra kahramanlar (The Conquerors'tan beri), Mağrip Develeri araştırılmış Berberi deve birimleri, Polonyalı Köylüler, Bengal gemileri, Sıhhiye Birimleri araştırılmış Dravid fil birimleri, Gürcü süvarisi ve Wu piyadesi gibi başka birimler de onlara katıldı. Curçen savunma yapıları da Güçlendirilmiş Burç araştırıldığında yenilenir.",
+  "Viking piyade can puanı bonusunun özgün hesabı Çağlara göre kademeliydi ve Feodal Çağ'dan başlıyordu. Her Çağ sonrasında yapılan yuvarlama yüzünden 56005 güncellemesinden önce Berserklerin 75 can puanı vardı. 56005 güncellemesinden beri Berserklerin can puanı 62 × 1,2 = 74,4 (aşağı yuvarlanıp 74) olup 1 can puanı eksik çıkar.",
+  "The Forgotten'daki Berserk, iki özel teknolojinin de yalnızca kendisini etkilemesi bakımından benzersizdi. The African Kingdoms'ta Klan Şefleri tüm piyadeleri etkileyecek şekilde değiştirildi."
+ ]
+}

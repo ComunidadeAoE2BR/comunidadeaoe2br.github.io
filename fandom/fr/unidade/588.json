@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Siege Onager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Siege_Onager_(Age_of_Empires_II)",
+ "visao": [
+  "L'Onagre de siège est une arme de siège à distance d'Age of Empires II, qui s'obtient en améliorant l'Onagre à l'Atelier de siège à l'Âge impérial. Il sert principalement contre de grands groupes d'ennemis. Sa forte attaque et ses dégâts de zone en font une unité puissante, surtout contre les groupes denses d'archers et les unités lentes. Étant une unité à distance avec attaque de zone, il cause aussi des tirs alliés. Ses principaux défauts sont sa faible vitesse de déplacement et de projectile, sa portée minimale, son coût élevé et sa tendance à blesser les unités alliées prises dans l'explosion.",
+  "Les Onagres de siège sont sans doute l'arme de siège la plus puissante pour tuer d'autres unités. Ils sont dévastateurs contre les archers et les unités lentes, et excellent à écraser les autres armes de siège, mais ne peuvent pas se défendre contre la plupart des unités de mêlée. Il faut donc les protéger dans la plupart des situations. Les Onagres de siège sont souvent associés à des Hallebardiers, qui peuvent servir de tampon aux unités de mêlée et infligent de lourds dégâts à la cavalerie. Cette combinaison est particulièrement répandue chez les Bulgares, les Celtes, les Éthiopiens, les Slaves et les Teutons, car tous ont un bonus de civilisation ou une technologie unique qui renforce les deux unités. On peut aussi utiliser des archers, car les propres unités de mêlée du joueur sont généralement menacées par les Onagres de siège, mais les archers ne couvrent pas correctement la cavalerie, la principale faiblesse de l'Onagre de siège.",
+  "L'amélioration Onagre de siège apporte +10 points de vie, +20 d'attaque, +15 d'attaque contre les bâtiments et +0,25 de rayon d'explosion. Comme l'Onagre de siège est l'une des améliorations les plus chères du jeu (mais aussi l'une des plus puissantes), le joueur doit bien peser si elle en vaut la peine dans une partie en 1c1, mais elle peut assurément renverser le cours d'une partie avec quelques bons tirs dans la bonne situation. Comparé à l'Onagre, l'Onagre de siège a plus de vie, de dégâts et d'armure perforante, mais surtout un plus grand rayon d'explosion, ce qui rend les tirs plus difficiles à esquiver et leur permet de toucher plus de cibles.",
+  "Passer à l'Onagre de siège aide à rééquilibrer, dans une certaine mesure, le rapport de force contre l'une des principales faiblesses de la lignée du Mangonneau, le Canon à bombarde. En effet, l'Onagre de siège a besoin de deux attaques d'un Canon à bombarde pour être détruit, mais peut tuer un Canon à bombarde d'un seul tir complet, alors que pour l'Onagre standard c'est l'inverse. Le gros inconvénient d'une portée bien plus courte que celle du Canon à bombarde demeure toutefois : à habileté de micro-gestion et à nombre égaux, les Canons à bombarde devraient donc l'emporter. Autre point à considérer, les ressources investies : si l'amélioration initiale vers l'Onagre de siège est très chère, les Canons à bombarde ne demandent que la Chimie (également utile pour d'autres unités à distance), mais les Onagres de siège sont eux-mêmes moins chers que les Canons à bombarde ; en petit nombre le Canon à bombarde est donc moins cher, mais plus la production augmente, plus l'écart se réduit, jusqu'à ce que le coût des Canons à bombarde dépasse celui des Onagres de siège.",
+  "Les Onagres de siège peuvent abattre des arbres, ce qui les rend précieux sur les cartes avec de vastes zones de forêt comme Black Forest, en permettant au joueur d'attaquer depuis l'arrière d'une forêt.",
+  "La plupart des civilisations ayant des Onagres de siège ont les Experts de siège, ainsi qu'un bonus pour leurs Onagres de siège. Les seules exceptions pour les Experts de siège sont les Maliens, les Coumans et les Dravidiens. Les Bulgares n'ont pas non plus de bonus pour leurs Onagres de siège, mais ils recherchent les améliorations Onagre et Onagre de siège pour -50 % de nourriture, ce qui leur donne les Onagres de siège les plus rapides à apparaître du jeu.",
+  "Pour les autres civilisations et leurs bonus :"
+ ],
+ "historia": [
+  "L'onagre de siège était la plus grande amélioration de la lignée des onagres. Il avait la plus longue portée et faisait le plus de dégâts."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Onagres de siège se déplacent à une vitesse de 0,5.",
+    "Les projectiles se déplacent à 2,9 cases/s. Les projectiles secondaires sans Chimie se déplacent à 3,0.",
+    "Les projectiles primaires et secondaires ont respectivement un arc de 0,6 et 0,4.",
+    "Les Onagres de siège n'infligent pas de bonus d'attaque contre les armes de siège.",
+    "Les projectiles secondaires infligent les dégâts minimum lors d'une attaque directe, si bien qu'ils n'infligent aucun dégât avec une attaque au sol."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Onagres de siège se déplacent à une vitesse de 0,6.",
+    "Les Onagres de siège infligent +12 de dégâts bonus contre les armes de siège.",
+    "Les projectiles sans et avec Chimie se déplacent respectivement à 3,5 et 2,9 cases/s.",
+    "Tous les projectiles ont un arc de 0,4.",
+    "Les Onagres de siège n'attaquent pas automatiquement si cela risque de blesser des unités alliées.",
+    "Coréens :",
+    "Shinkichon donne d'abord +2 de portée aux Onagres de siège. Avec le patch 1.0b, l'effet a été réduit à +1.",
+    "Bonus d'équipe : les Onagres de siège ont +1 de portée."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Tous les projectiles se déplacent à 3,5 cases/s.",
+    "Coréens (bonus d'équipe) : la portée minimale des Onagres de siège est réduite de 1 (ramenée à 2)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Coréens (bonus d'équipe) : la portée minimale des Onagres de siège est réduite de 2 (ramenée à 1)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Siciliens : au départ, ils ne peuvent pas entraîner d'Onagre de siège. Avec la mise à jour 47820, ils obtiennent l'accès à l'Onagre de siège."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Les Onagres de siège ont +75 d'attaque contre la classe d'armure Siège lourd."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sarrasins : introduction des Contrepoids."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "L'attaque de l'Onagre de siège contre le siège lourd est réduite à +50."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Coréens : avec la mise à jour 141935, ils perdent l'accès à la lignée du Mangonneau."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, les projectiles secondaires infligent chacun les dégâts minimum même avec une attaque au sol, comme dans le mode d'attaque normal."
+   ]
+  }
+ ],
+ "trivia": [
+  "Dans l'Empire romain antique, les onagres étaient conçus pour être utilisés contre des villes peu fortifiées et d'immenses armées ; leur amélioration, qui dotait l'onagre de plaques métalliques, était construite deux fois plus grande et pouvait lancer des blocs de taille moyenne, voire grande, pour affaiblir des murs auxquels les béliers ne pouvaient accéder.",
+  "Pourtant, ni les Byzantins (Empire romain d'Orient) ni les Romains (Empire romain d'Occident) n'ont accès à l'Onagre de siège, bien qu'ils soient la continuation de l'Empire romain.",
+  "Au Moyen Âge, les Mangonneaux et les Trébuchets étaient utilisés dans les sièges, car ils s'avéraient plus utiles contre les grandes murailles fortifiées.",
+  "Le coût total pour améliorer les Mangonneaux en Onagres de siège est de 2 250 de nourriture et 1 500 d'or, ce qui fait des Mangonneaux les unités les plus chères à améliorer.",
+  "Malgré la description donnée dans le manuel pour l'Onagre de siège, il n'a aucune portée supplémentaire par rapport à l'Onagre.",
+  "Malgré la description en jeu avant la Definitive Edition, à savoir « utilisé pour attaquer un petit groupe d'unités », l'unité devient meilleure à mesure que l'armée ennemie grossit.",
+  "Avant la sortie de The African Kingdoms, l'Onagre de siège était l'unité la plus exclusive du jeu, c'est-à-dire qu'aucune autre unité n'était disponible pour moins de civilisations différentes. Avec l'introduction de The African Kingdoms, ce titre est toutefois passé au Paladin. Avec la sortie de la Definitive Edition, l'Onagre de siège est à égalité avec le Paladin comme unité la plus exclusive du jeu. Avec la mise à jour 36906, ce titre a de nouveau été gagné par le Paladin. Avec l'introduction des Bourguignons, il y a de nouveau égalité. Avec l'accès des Siciliens à l'Onagre de siège dans la mise à jour 47820, le Paladin a de nouveau gagné le titre.",
+  "Par coïncidence, les quatre civilisations qui ont accès à l'Onagre de siège dans The Age of Kings sont jouables dans les campagnes.",
+  "Aucune des civilisations de Rise of the Rajas n'a accès à l'Onagre de siège, ce qui signifie qu'aucune civilisation d'Asie du Sud-Est n'y a accès. De plus, aucune des civilisations introduites dans Dawn of the Dukes ou The Three Kingdoms n'y a accès.",
+  "À la sortie de Lords of the West, aucune des deux civilisations de Lords of the West n'avait non plus accès à l'Onagre de siège. Toutefois, les Siciliens y ont accès depuis la mise à jour 47820.",
+  "Les deux civilisations africaines ont accès à l'Onagre de siège.",
+  "Pendant le développement, la lignée du Mangonneau pouvait attaquer le sol pour détruire toutes les ressources, comme l'a remarqué Sandy Petersen. La fonction a été supprimée pour la plupart des ressources, mais pas pour les arbres, afin de rendre les parties sur Black Forest « moins ennuyeuses ».",
+  "On ne sait pas quand la lignée du Mangonneau a été modifiée pour pouvoir cibler directement les arbres au lieu d'attaquer seulement le sol en dessous.",
+  "Les Dravidiens sont la seule civilisation à Onagre de siège qui possède un bonus pour eux, mais qui n'a pas les Experts de siège."
+ ]
+}

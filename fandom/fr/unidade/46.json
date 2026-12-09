@@ -1,0 +1,78 @@
+{
+ "tipo": "unidade",
+ "titulo": "Janissary (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Janissary_(Age_of_Empires_II)",
+ "visao": [
+  "Le Janissaire est l'unité unique des Turcs dans Age of Empires II: The Age of Kings. C'est une unité à poudre dotée d'une grande portée et d'une bonne armure de mêlée.",
+  "Les Janissaires peuvent être améliorés en Janissaires d'élite à l'Âge impérial.",
+  "Une unité apparentée, le Janissaire royal, n'est disponible que dans l'éditeur de scénarios. Il a exactement les mêmes statistiques que le Janissaire d'élite, hormis les points de vie.",
+  "Les Janissaires d'élite se jouent comme des Canonniers à main, mais avec de meilleures statistiques, et les Janissaires de l'Âge des châteaux sont un bon prélude à ce concept. Ils sont fragiles mais ont une attaque dévastatrice. En groupe, ils peuvent lâcher une volée qui tuera ou blessera gravement les unités ennemies trop proches. Ils sont particulièrement forts contre l'infanterie, mais les Canonniers à main leur sont supérieurs contre l'infanterie, car ils ont un bonus d'attaque de +10 contre l'infanterie en plus de ce que possèdent les Janissaires. Ils ont certaines faiblesses face aux archers et à la cavalerie, à cause de l'attaque à distance des premiers et de la vitesse de la seconde. En grand nombre, cependant, les Janissaires peuvent les tuer avant qu'ils n'infligent trop de dégâts.",
+  "À l'Âge des châteaux, les Janissaires peuvent être redoutables grâce à leur forte attaque. En nombre suffisant et avec assez de temps, ils peuvent détruire un Forum. Cela dit, ils ne peuvent pas surpasser en portée les Châteaux ou les tours, et les utiliser de façon agressive peut les laisser vulnérables : ils risquent de s'aventurer trop loin et d'être pris à contre-pied par des Tirailleurs d'élite ou des Chevaliers. De plus, un tir de Mangonneau infligera des dégâts dévastateurs aux Janissaires s'il les touche. Comme unités à poudre, ils sont bons contre les bâtiments, car leur attaque perforante suffit à compenser l'armure perforante des bâtiments.",
+  "Sur Arena, le Château posé directement chez l'adversaire suivi de Janissaires est une stratégie très répandue. Même sans le soutien d'un Château, les Janissaires sont très pénibles à arrêter, car ils contrent très facilement les armes de siège de l'Âge des châteaux, tandis que les archers à pied adverses peuvent être contrés par le soutien de deux ou trois Mangonneaux, l'une des compositions les plus fortes de l'Âge des châteaux.",
+  "De près, les Janissaires peuvent être tués facilement à cause de leurs faibles points de vie, mais toute unité qui attaque de près une formation dense de Janissaires est elle aussi vulnérable. Les armes de siège de l'Âge impérial comme les Onagres et les Scorpions lourds (ces derniers seulement avec Experts de siège) sont une menace pour eux avec leurs dégâts de zone. Il faut toutefois faire attention, car les Turcs peuvent contrer les armes de siège avec leurs Canons à bombarde, débloqués dès l'arrivée à l'Âge impérial. Les archers et les archers montés posent aussi problème, car ils peuvent exploiter la faible précision, la faible armure perforante et le long temps de rechargement du Janissaire, mais ces faiblesses peuvent être couvertes par la Cavalerie légère turque, qui non seulement obtient des améliorations gratuites, mais gagne aussi de l'armure perforante supplémentaire. Comme les Janissaires ont peu de points de vie et subissent des dégâts bonus comme les Archers, les Tirailleurs d'élite les contrent de façon rentable. Les Huskarls peuvent facilement submerger des Janissaires en nombre en profitant de leur bonus d'attaque, mais les Janissaires peuvent faire mieux grâce à leur attaque supérieure. Les Ghulams, les Condottieri, les Konas et les Hussards ailés sont aussi des menaces à cause de leur bonus d'attaque et de leur grande vitesse de déplacement, et dans certains cas de leurs dégâts de zone. Les Pillards Shrivamsha sont une menace notoire à cause de leurs boucliers qui peuvent absorber les projectiles, et la cadence d'attaque des Janissaires est assez basse pour laisser le temps à ces boucliers de se recharger."
+ ],
+ "historia": [
+  "Parmi les meilleures unités des armées turques figuraient les janissaires. Ces hommes étaient des esclaves capturés dans leur enfance et élevés dans l'islam pour devenir des guerriers fanatiques. Ils portaient une coiffe blanche distinctive et marchaient au combat accompagnés de musique. Ils combattaient à pied avec diverses armes, dont les premières armes à feu lorsque celles-ci atteignirent le Moyen-Orient. L'armée était toute leur vie et ils étaient très fiers de leur savoir-faire. Ils menèrent l'assaut victorieux sur Constantinople ainsi que les attaques turques infructueuses contre Malte et Vienne."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Janissaires (d'élite) ont 15 (18) d'attaque.",
+    "Les Janissaires (d'élite) ont une portée de 8.",
+    "Les Janissaires non élite ont un bonus d'attaque de +4 contre l'infanterie, et les Janissaires d'élite ont +8 d'attaque contre l'infanterie ainsi que +3 d'attaque contre tous les bâtiments.",
+    "Les Janissaires (d'élite) ont une précision de 55 %.",
+    "Bonus de civilisation : les unités à poudre ont +50 % de points de vie.",
+    "À cause d'un bug, les Janissaires d'élite ne sont pas affectés par le bonus d'équipe des Turcs.",
+    "Les Janissaires (d'élite) ont une vitesse de projectile de 5,5."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Janissaires (d'élite) ont 17 (22) d'attaque.",
+    "Les Janissaires (d'élite) perdent leurs bonus d'attaque contre l'infanterie et les bâtiments.",
+    "Les Janissaires (d'élite) ont une précision de 50 %.",
+    "Bonus de civilisation : les unités à poudre ont +25 % de points de vie."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Janissaires d'élite sont affectés par le bonus d'équipe."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Avec la mise à jour 42848, les Janissaires d'élite ont une précision de 65 %."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 51737, les Janissaires (d'élite) ont une vitesse de projectile de 7,5."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863, les Janissaires non élite ont une portée de 7."
+   ]
+  }
+ ],
+ "trivia": [
+  "À l'origine, les Janissaires devaient être des archers à pied lourds plutôt que des Canonniers à main uniques. Cela aurait été plus conforme aux Turcs historiques de la période médiévale d'Age of Empires II. Les Janissaires pouvaient aussi être améliorés en Canonniers à main uniques ; cela a été modifié plus tard, car une unité unique d'archer existait déjà.",
+  "Historiquement, les janissaires étaient propres aux Turcs ottomans, alors que les Turcs du jeu représentent aussi les Turcs seldjoukides.",
+  "Le Janissaire devait à l'origine avoir le design de la variante royale, avec un chapeau. Cela a cependant été changé ; la raison du changement était que « des testeurs et des employés d'Ensemble Studios faisaient remarquer que le Janissaire ressemblait à un membre du Ku Klux Klan ».",
+  "On en voit des vestiges dans sa description, qui mentionne une « coiffe blanche distinctive », ainsi que dans son icône du manuel de The Age of Kings et dans la cinématique de tutoriel diffusée au début de la campagne William Wallace avant la Definitive Edition, qui montre l'unité avec un chapeau.",
+  "La tenue plus fidèle à l'histoire d'un janissaire de rang supérieur et d'une époque plus tardive a finalement été mise en œuvre dans la mise à jour 141935 pour le Janissaire d'élite, avec un nouveau chapeau.",
+  "Avant le patch 4.8, le Janissaire d'élite était l'une des trois unités uniques à délai d'images nul, les autres étant le Mangudaï d'élite et le Mamelouk d'élite. Avec le patch 4.8, seul le Janissaire d'élite conserve ce délai d'images nul.",
+  "Si dix Janissaires d'élite entrent dans la Tour de Bombarde teutonne, elle tirera trois boulets de canon au lieu d'un.",
+  "Le corps des janissaires est considéré comme la première armée permanente moderne d'Europe.",
+  "Les janissaires formaient le noyau des fanfares militaires ottomanes (les mehters), les plus anciennes du monde. Leur pratique a inspiré les fanfares militaires occidentales, ainsi que des compositeurs de la période classique de la musique, comme Mozart et Beethoven.",
+  "Le Janissaire du jeu est barbu, ce qui est anachronique. Ce n'est qu'à la fin du XVIe siècle, au-delà de la chronologie d'Age of Empires II et dans celle d'Age of Empires III, que les janissaires furent autorisés à porter la barbe ; les premiers janissaires, à la fin du Moyen Âge, n'avaient pas le droit de se laisser pousser la barbe.",
+  "Si la description indique à juste titre que les Janissaires sont des Canonniers à main sans portée minimale, aucune unité de Canonnier à main (à pied ou montée) n'a de portée minimale. Les Canonniers à main des versions alpha de The Age of Kings avaient une portée minimale. La description est étrange parce que toutes les descriptions ont été réécrites pour la Definitive Edition, et que cette partie ne figurait pas dans la description d'origine.",
+  "La description a été modifiée dans une mise à jour de la Definitive Edition, supprimant toute référence à une portée minimale."
+ ]
+}

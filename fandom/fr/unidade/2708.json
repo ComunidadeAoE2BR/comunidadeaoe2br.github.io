@@ -1,0 +1,31 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jarl (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Jarl_(Age_of_Empires_II)",
+ "visao": [
+  "Le Jarl est l'unité unique des Varègues dans Age of Empires II: Definitive Edition - The Viking Sagas. C'est une unité de cavalerie dotée d'une attaque de mêlée à distance : elle lance des haches sur les unités ennemies et se montre efficace contre l'infanterie.",
+  "Les Jarls peuvent être améliorés en Jarls d'élite à l'Âge impérial.",
+  "Les Jarls s'utilisent de façon semblable aux Mamelouks : ce sont des cavaliers à distance qui infligent des dégâts de mêlée, mais avec des dégâts bonus contre l'infanterie plutôt que contre la cavalerie. Ainsi, avec des tactiques d'attaque et de repli, l'infanterie ne représente généralement pas une menace pour eux, même si les Piquiers restent dangereux si les Jarls tiennent leur position. Leur attaque de mêlée leur permet aussi d'infliger des dégâts considérables aux armes de siège, même si attaquer un Onagre ou un groupe de Scorpions reste risqué. En substance, les Jarls font mieux que les Arbalétriers montés varègues dans presque toutes les situations, mais ces derniers restent un meilleur choix pour être produits en masse et utilisés plus tôt, en raison de leur coût en bois et de leur entraînement au Camp de tir à l'arc.",
+  "Contre les autres unités, les Jarls sont moins impressionnants, à cause de leur attaque moyenne et de leur armure perforante inférieure à la moyenne pour une unité de cavalerie. Les archers à pied et les archers montés sont efficaces contre eux grâce à leur portée supérieure, et la cavalerie lourde peut généralement encaisser les coups et les rattraper. En grands groupes, cependant, les Jarls deviennent une menace notable pour les deux, car la plupart des unités à distance et de cavalerie ont une faible armure de mêlée, tandis que les Jarls ont l'avantage de la mobilité pour forcer les combats et se retirer des affrontements défavorables, et que leur portée correcte leur permet d'infliger des dégâts à distance de sécurité. Par exemple, 16 Jarls d'élite peuvent tuer un Cavalier ordinaire en un seul tir, et 20 peuvent faire de même avec un Paladin standard, ce qui est bien moins que ce dont ont besoin les Archers de cavalerie (ou les Cavaliers bolas). Contre les Arbalétriers lourds, les Jarls d'élite n'ont besoin que de quatre coups.",
+  "Les Chameliers sont une menace sérieuse, grâce à leurs dégâts bonus et à leur grande vitesse, tout comme diverses unités uniques, telles que les Mamelouks et les Arbalétriers génois (en raison de leurs dégâts bonus) ; le Boyard est un autre contre notable, grâce à sa forte armure de mêlée. Cependant, les Jarls peuvent quand même harceler les Boyards à distance dans la plupart des cas, grâce à leur plus grande vitesse. Les Monaspas comptent parmi leurs principaux contres, non seulement à cause de leur armure de mêlée, mais aussi des dégâts élevés qu'ils peuvent atteindre en masse, ainsi que de leur régénération et de leur vitesse de déplacement. Les Moines sont aussi une grande menace pour les Jarls, qui ont besoin d'au moins 4 tirs pour tuer un Moine doté de Sainteté, ce qui signifie qu'ils risquent d'être convertis avant d'avoir pu les éliminer.",
+  "Les Jarls peuvent s'utiliser comme les Archers de cavalerie en tant qu'unité de raid redoutable grâce à leurs dégâts de mêlée à distance : les Villageois sont tués en 4 coups (3 pour l'élite), et les Varègues profitent davantage de Lignes de sang. Mais leur plus faible armure perforante devient un problème sous le feu des structures défensives ennemies. Produire des Jarls en masse peut être difficile en raison de leur coût élevé en nourriture (surtout à l'Âge des châteaux), de la nécessité d'avoir un Château et de leur long temps d'entraînement pour une unité unique. Cependant, comparé au Mamelouk, leur coût en or plus faible rend les Jarls bien plus faciles à produire et à entretenir à l'Âge impérial.",
+  "Les Jarls peuvent être soutenus par les puissantes unités d'Écurie des Varègues, qui profitent elles aussi davantage de Lignes de sang ; les Cavaliers sont une option solide avec les dégâts de piétinement obtenus grâce à Héritage de Vendel."
+ ],
+ "historia": [
+  "Les Jarls étaient des chefs charismatiques dont le pouvoir rivalisait souvent avec celui des rois locaux. Modèles de la culture guerrière scandinave, ils guidaient leurs hommes par l'exemple sur le champ de bataille, leurs exploits inspirant leurs bandes de guerriers et démoralisant leurs adversaires. La skeggox (« hache barbue ») était une arme polyvalente qui pouvait être brandie ou lancée, et qui était spécialement conçue pour gêner les adversaires en s'accrochant à leurs boucliers, leurs armes ou leurs membres."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "À la sortie, les Jarls (d'élite) avaient la classe d'armure héros. Avec la mise à jour 188329, elle a été retirée."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bien qu'il ne soit pas un héros, le Jarl avait initialement la classe d'armure héros. C'est parce qu'il était basé sur l'unité héroïque Jarl déjà existante, rebaptisée Chef nordique à la sortie de The Viking Sagas.",
+  "Cela n'avait aucun impact sur le jeu dans les parties standard, car aucune unité entraînable n'a de bonus contre cette classe.",
+  "Lorsqu'elle reste inactive, la version d'élite fait parfois un saut périlleux et rattrape sa hache.",
+  "Le Jarl d'élite porte un casque de Vendel, une armure lamellaire de style nomade des steppes et un bouclier skjöld qui ressemble beaucoup à l'icône de la civilisation varègue."
+ ]
+}

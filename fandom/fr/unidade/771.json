@@ -1,0 +1,67 @@
+{
+ "tipo": "unidade",
+ "titulo": "Conquistador (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Conquistador_(Age_of_Empires_II)",
+ "visao": [
+  "Le Conquistador (littéralement « Conquérant ») est l'unité unique du Château des Espagnols dans Age of Empires II: The Conquerors. C'est une unité montée à poudre dotée d'une forte armure.",
+  "Les Conquistadors peuvent être améliorés en Conquistadors d'élite à l'Âge impérial.",
+  "Les Conquistadors sont de la cavalerie à distance avec une grande force d'attaque, en gros des Canonniers à main montés. Les Conquistadors ont l'avantage sur les Canonniers à main en matière de mobilité et de résistance, mais perdent l'attaque anti-infanterie. Comme le Canonnier à main, le Conquistador est une unité prête à l'emploi, car peu de technologies l'affectent. Un rush précoce de Conquistadors est difficile à arrêter si l'ennemi n'est pas préparé. Bien qu'ils soient l'unité à poudre à la plus courte portée et que, contrairement aux Archers de cavalerie, ils ne profitent pas des augmentations de portée, leur mobilité accrue les rend bien plus redoutables et leur donne une très grande puissance de frappe. Même s'il faut idéalement rechercher toutes les technologies, Élevage suffit à elle seule à en faire une excellente force de raid et contre les unités sans attaque à distance.",
+  "Les Conquistadors brillent avec des tactiques d'attaque éclair ; leur courte portée et leur mobilité relative les forcent souvent à adopter cette position lorsqu'ils sont pourchassés par de l'infanterie ou de la cavalerie. En groupe, ils peuvent lâcher une volée dévastatrice qui endommage gravement les formations ennemies. Les Tirailleurs d'élite sont efficaces contre eux, mais bien moins que contre les Archers de cavalerie, car l'attaque du Conquistador écrase l'armure perforante du Tirailleur. De plus, les armes de siège se gèrent facilement si le joueur sait micro-gérer ses unités. Les Moines comptent parmi les pires ennemis des Conquistadors ; on pourrait croire que les Conquistadors, étant à distance, peuvent s'occuper des Moines, mais ces derniers parviennent à convertir assez d'unités avant de mourir pour que l'échange soit mauvais, d'autant que les Conquistadors sont chers. Il faut donc les associer à de la Cavalerie légère, qui sait gérer ces unités. Les Conquistadors, de leur côté, apportent une grande puissance de feu contre les autres types d'unités. Toutefois, les Chameliers et les Mamelouks représentent une grande menace pour ces deux unités. Parmi les autres unités qui battent nettement les Conquistadors figurent les Cavaliers bolas, les Condottieri, les Konas, les Pillards Shrivamsha et les Hussards ailés.",
+  "Outre les unités citées plus haut, les Hallebardiers peuvent aussi infliger de lourds dégâts aux Conquistadors, à condition de les rattraper. Si seul le Tirailleur est mentionné, tous les archers dont les technologies disponibles ont été recherchées peuvent affronter les Conquistadors de façon rentable. Avec les technologies de l'Âge impérial recherchées, les archers peuvent l'emporter même en termes de population avec une bonne micro-gestion."
+ ],
+ "historia": [
+  "Les aventuriers espagnols partis conquérir le Nouveau Monde sont devenus connus sous le nom de Conquistadors. Ces hommes étaient un assortiment de fils déshérités de la noblesse et de soldats de fortune en quête d'aventure et de butin. La plupart étaient des soldats sans emploi. Ils sont arrivés dans le Nouveau Monde avec un grand avantage technique en matière d'armement sur les indigènes, qui ne pouvaient résister aux épées d'acier, aux armes à feu et aux lanciers montés. Le cheval était particulièrement terrifiant pour les premiers indigènes qui le rencontrèrent. On pensait que les cavaliers étaient une sorte de créature nouvelle, mi-homme, mi-bête à quatre pattes. Grâce à la propagation préalable des maladies européennes et à l'utilisation avantageuse d'alliés indigènes à l'occasion, des armées ridiculement petites de Conquistadors ont conquis avec une relative facilité les deux grandes civilisations américaines, les Aztèques et les Incas. Parmi les rangs des aventuriers européens qui ont envahi le Nouveau Monde se trouvaient des soldats d'une capacité et d'une détermination supérieures, qui sont devenus les Conquistadors d'élite. Ce sont eux qui menaient les charges contre des obstacles apparemment insurmontables et triomphaient grâce à leurs armes supérieures et à leur résolution implacable."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Conquistadors (d'élite) sont formés en 24 secondes.",
+    "Les Conquistadors (d'élite) ne subissent pas de dégâts des attaques anti-Archers de cavalerie.",
+    "Les Conquistadors (d'élite) ont une vitesse de projectile de 5,5.",
+    "Les Conquistadors non élites ont 2 d'armure perforante.",
+    "Les Conquistadors d'élite ont 18 d'attaque.",
+    "L'amélioration d'élite coûte 1 200 nourriture, 900 or."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Les Conquistadors (d'élite) subissent les dégâts des attaques anti-Archers de cavalerie."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 51737, les Conquistadors (d'élite) ont une vitesse de projectile de 7,5."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, les Conquistadors non élites ont 1 d'armure perforante."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, le coût du Conquistador passe de 60 nourriture, 70 or à 70 nourriture, 60 or."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286, les Conquistadors d'élite ont 19 d'attaque et l'amélioration d'élite coûte 900 nourriture, 600 or."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872 :",
+    "Le coût du Conquistador (d'élite) passe de 70 nourriture, 60 or à 75 nourriture, 60 or.",
+    "Le temps de formation du Conquistador passe de 24 à 26 secondes (inchangé pour l'élite)."
+   ]
+  }
+ ],
+ "trivia": []
+}

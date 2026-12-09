@@ -1,0 +1,96 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Eagle Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Eagle_Warrior",
+ "visao": [
+  "El Guerrero águila de élite es una unidad de infantería de Age of Empires II: The Conquerors que se puede mejorar desde el Guerrero águila en los Cuarteles una vez alcanzada la Edad Imperial. El Guerrero águila de élite es el último nivel de la línea del águila. Es una unidad regional, disponible solo para los Aztecas y los Mayas.",
+  "La línea del águila reemplaza a la caballería para sus civilizaciones. Todos los Guerreros águila de élite tienen una habilidad especial de Exploración automática que se puede activar y desactivar. Los Guerreros águila de élite tampoco pueden atacar animales de caza tímidos como los Ciervos, algo que antes de una actualización[¿Cuándo?] era una restricción solo del Explorador águila inicial.",
+  "Los Guerreros águila de élite se mueven rápido y tienen una larga línea de visión, resistencia a la conversión y bonus de ataque contra Monjes, armas de asedio y unidades montadas. Sin embargo, casi todas las demás unidades de infantería hacen daño adicional contra los Guerreros águila de élite. Básicamente, ayudan a compensar la falta de caballería de los Aztecas y los Mayas. Si se compara al Guerrero águila de élite con el Campeón, terminan con el mismo ataque contra caballería gracias al bonus de ataque del primero. Por eso son mejores contra la caballería de lo que parecen a primera vista por sus estadísticas base, pero no son un contador de la caballería pesada. Por otro lado, usarlos contra la caballería ligera es viable.",
+  "En comparación con el Guerrero águila, la mejora de élite da +2 de ataque, +2 de daño adicional contra Monjes y asedio, +5 puntos de vida, -15 segundos de tiempo de creación, +1 de armadura perforante y +0,15 de velocidad de movimiento. La mejora es moderadamente cara, pero el ataque adicional es muy importante dado lo bajo que es el del Guerrero águila, y ambas civilizaciones usarán las unidades hasta el punto de que todas querrán investigarla.",
+  "Ambas civilizaciones mesoamericanas tienen una mejora distintiva para los Guerreros águila que proviene de una de sus tecnologías únicas. Por esto, ambas civilizaciones pueden usar los Guerreros águila de élite de forma distinta.",
+  "La tecnología azteca Guerras Floridas proporciona +4 de ataque, lo que los hace mejores asaltantes, capaces de abatir a un Aldeano enemigo con solo tres golpes. Debido a su debilidad ante otra infantería, a veces se emparejan con el destructor de infantería de los Aztecas, el Guerrero jaguar, o con Arbalesteros si se usaron Ballesteros en la Edad de los Castillos. Los Guerreros águila aztecas (y la demás infantería) están especializados contra otras unidades cuerpo a cuerpo.",
+  "La tecnología única maya Holcanes proporciona +40 puntos de vida exclusivamente a la línea del Explorador águila, haciéndolos más duraderos y, por tanto, valiosos en batallas campales. Emparejarlos con Arqueros emplumados funciona bien, ya que el Arquero emplumado es un contador de las unidades de infantería que pueden poner en peligro al Guerrero águila. Además, el Arquero emplumado está en un nivel de velocidad similar, por lo que las dos unidades funcionan muy bien juntas. Los Mayas tienen los Guerreros águila de élite más completos y en general se consideran los mejores."
+ ],
+ "historia": [
+  "Los aztecas valoraban las habilidades de combate, y los soldados ganaban mayor estatus en la sociedad mediante la distinción en el combate y el ascenso de rango. Uno de los rangos más altos era el de Guerrero águila. Estos combatientes llevaban grandes tocados de colores hechos de plumas de águila y atuendos que realzaban su porte militar. Como iban ligeramente armados y sin estorbos, podían moverse rápido. Eran las tropas rápidas y ligeras de los ejércitos aztecas, que se lanzaban velozmente sobre los enemigos. Sin embargo, resultaron estar en gran desventaja en el combate contra europeos que vestían armadura de acero y usaban armas de acero. Los mejores Guerreros águila eran ascendidos a la categoría de élite. Eran los campeones de las formaciones de Guerreros águila y encabezaban los intentos de inutilizar y capturar enemigos."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Guerreros águila de élite cuestan 20 de comida y 50 de oro.",
+    "Los Guerreros águila de élite tienen un nivel de resistencia a la conversión de 8 (lo que reduce las probabilidades de conversión del 25% estándar al 3%).",
+    "Los Guerreros águila de élite tienen +2 de ataque contra barcos."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Guerreros águila de élite reciben un nuevo aspecto.",
+    "Los Guerreros águila de élite tienen +2 de ataque contra unidades de camello.",
+    "Inca:",
+    "El Guerrero águila de élite está disponible.",
+    "Correos da a los Guerreros águila de élite +10% de velocidad de movimiento."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Inca: Correos da +1/+2 de armadura en lugar de +10% de velocidad de movimiento."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Con el parche 5.7, los Guerreros águila de élite tienen +3 de ataque contra unidades de camello.",
+    "Con el parche 5.8, la clase de armadura Pesquero se separa de la clase de armadura de barco. Los Guerreros águila de élite tienen el mismo bonus contra la nueva clase de armadura que contra la clase de armadura de barco."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Inca: Correos pasa a llamarse Escudos de tela."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005, los Guerreros águila de élite tienen la resistencia a la conversión estándar (nivel 0), pero tardan +4 segundos mínimos en ser convertidos."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, los Guerreros águila de élite cuestan 25 de comida y 50 de oro."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 99311:",
+    "El modificador de tiempo de conversión del Guerrero águila de élite cambió a +3 mín./+1 máx., en línea con otros cambios relacionados con el tiempo de conversión, asegurando que conserven el rango de tiempo de conversión de 8 a 10 segundos.",
+    "Los Guerreros águila de élite ganan un nivel de resistencia a la conversión de 2 (lo que reduce las probabilidades de conversión del 38% estándar al 19%)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, los Guerreros águila de élite cuestan 20 de comida y 50 de oro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123:",
+    "Inca: Pierden el acceso al Guerrero águila de élite.",
+    "La clase de armadura Pesquero pasa a ser redundante y los Guerreros águila de élite ya no tienen ningún bonus contra ella."
+   ]
+  }
+ ],
+ "trivia": [
+  "La línea del Explorador águila compartía exclusivamente su clase de armadura homónima, Guerrero águila, antes de la actualización 141935 (cuando se les unieron la línea del Lancero incendiario y más tarde el Espadachín de Jian, y la clase de armadura pasó a llamarse Infantería de choque).",
+  "Con 1,3 de velocidad (1,43 con Escuderos), los Guerreros águila de élite son la infantería que se mueve más rápido del juego.",
+  "En The Forgotten, Correos daba a las unidades águila +10% de velocidad, por lo que los Guerreros águila de élite incas con todas las mejoras tenían una velocidad de 1,573, más rápida que la mayoría de las unidades de caballería.",
+  "El escudo de la unidad, al igual que el de su mejora de élite, está modelado sobre un diseño de escudo azteca representado varias veces en el Códice Mendoza (1541)."
+ ]
+}

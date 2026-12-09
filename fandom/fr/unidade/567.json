@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champion",
+ "url": "https://ageofempires.fandom.com/wiki/Champion",
+ "visao": [
+  "Le Champion est une unité d'infanterie d'Age of Empires II, qui s'obtient en améliorant le Fantassin à épée à deux mains aux Casernes à l'Âge impérial. C'est le dernier niveau de la lignée du Milicien."
+ ],
+ "historia": [
+  "Parmi les meilleurs épéistes, quelques-uns acquirent par leur renommée sur le champ de bataille et dans les tournois le statut de champion. Ces hommes devinrent des chefs de guerre et s'élevèrent socialement grâce à des talents alors très estimés. Les seigneurs gardaient des champions à leur service par prestige, et aussi parce que des combats arrangés entre guerriers d'élite servaient parfois à régler des différends. Avoir un grand champion à sa solde ou comme vassal équivalait, au Moyen Âge, à avoir un bon avocat. Les champions étaient des guerriers professionnels qui pouvaient aussi appartenir à la noblesse. Un champion à succès pouvait obtenir un titre de noblesse grâce à une victoire en tournoi, à des honneurs de bataille ou à un mariage. Un modeste chevalier anglais nommé John Marshal connut tant de succès dans les tournois qu'il devint un noble de haut rang très fortuné, grâce aux prix gagnés et à des mariages successifs avec des femmes aisées qui l'admiraient."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Champions ont +3 d'attaque contre les bâtiments standard.",
+    "Les Champions ont 0 d'armure perforante, 13 d'attaque et 0,9 de vitesse, et coûtent 60 de nourriture, 20 d'or.",
+    "Le temps de recherche de l'amélioration Champion est de 100 secondes."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Champions ont +6 d'attaque contre l'infanterie de choc.",
+    "Les Champions ont 1 d'armure perforante."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Champions ont +4 d'attaque contre les bâtiments standard.",
+    "Les Champions ont +8 d'attaque contre l'infanterie de choc.",
+    "Incas : le Champion est disponible."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Introduction du Ravitaillement."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058 :",
+    "Le temps de recherche du Champion est de 85 secondes.",
+    "Introduction des Jaques. Il faut d'abord rechercher le Ravitaillement."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935 :",
+    "Le Ravitaillement est supprimé.",
+    "Les Jaques n'ont plus aucun prérequis.",
+    "Les Champions ont 14 d'attaque, 0,96 de vitesse, et coûtent 50 de nourriture, 20 d'or."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Incas : avec la mise à jour 169123, ils perdent l'accès au Champion."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, les Champions ont +9 d'attaque contre l'infanterie de choc."
+   ]
+  }
+ ],
+ "trivia": [
+  "La lignée du Milicien est la seule lignée d'unités du jeu comptant plus de trois étapes successives.",
+  "À cause d'un petit bug graphique, avant la Definitive Edition, le Champion pouvait sembler brandir deux épées à la fois selon l'angle de rotation de l'unité.",
+  "Dans l'alpha, le Champion appartenait à une lignée distincte de celle de l'Homme d'armes.",
+  "Les Champions japonais ont la deuxième attaque la plus rapide de toutes les unités d'infanterie, avec un temps de rechargement de 1,5, derrière les Samouraïs et les Condottières japonais, dont le temps de rechargement est de 1,425.",
+  "Pendant la bêta, les Malais avaient accès aux Champions mais n'avaient pas la Cotte mailles plaquée, et les Vietnamiens n'en disposaient pas.",
+  "Toutes les civilisations dotées du style architectural d'Europe occidentale et de Méditerranée ont accès aux Champions (ou à un équivalent proche dans le cas des Romains, qui peuvent améliorer leurs Fantassins à épée longue en Légionnaires).",
+  "Les Champions maliens sont souvent appelés « Champskarls » parce que leur bonus de civilisation donne à leur lignée d'infanterie Milicien une armure perforante relativement élevée.",
+  "Selon Sandy Petersen, pendant le développement, ils attendaient que le département artistique produise l'art du Champion et avaient l'impression que les artistes repoussaient la tâche ; ils ont donc demandé à un programmeur de placer un « H » flottant au-dessus de l'unité. Quand les artistes l'ont vu, ils sont restés tard au studio pour régler ça."
+ ]
+}

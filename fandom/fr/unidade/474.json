@@ -1,0 +1,122 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Cavalry Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Cavalry_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "L'Archer de cav. lourde est une unité d'archer monté d'Age of Empires II qui peut être obtenue en améliorant l'Archer de cavalerie au Camp de tir à l'arc une fois l'Âge impérial atteint.",
+  "Pour les Khitan, l'amélioration est disponible à l'Âge des châteaux.",
+  "De nombreuses civilisations européennes ont l'Arbalétrier monté lourd comme alternative et comme remplacement.",
+  "Utiliser des Archers de cav. lourde coûte cher, car ils sont forts en grand nombre, pas seuls. Ils peuvent pratiquer l'attaque et le repli contre les unités grâce à leur vitesse de déplacement, et ils sont aussi très résistants lorsqu'ils sont engagés au combat. Cependant, les Tirailleurs d'élite et les Onagres sont dévastateurs contre les archers montés. Les Chameliers lourds sont aussi excellents contre les archers montés, car ils sont plus rapides et infligent des dégâts bonus contre toutes les unités montées, à condition de ne pas être éliminés par la micro-gestion. Les Hallebardiers peuvent en théorie venir à bout des Archers de cav. lourde, mais en pratique ils seront généralement tués avant de pouvoir attaquer, même sans micro-gestion.",
+  "Comparé à son prédécesseur, l'Archer de cav. lourde a +10 points de vie, +1 d'attaque, +2 d'attaque anti-Lanciers, +1 d'armure de mêlée, +30 % de précision et -7 secondes de temps d'entraînement (entraînement 26 % plus rapide). Cela en fait une amélioration importante face aux unités de la lignée du Lancier ennemies. L'augmentation de la précision de base compte particulièrement pour les civilisations sans Bague de pouce (qui porte leur précision à 100 %) ou si les Archers de cav. lourde sont utilisés avant la recherche de Bague de pouce. Les Géorgiens et les Khmers en sont les principaux bénéficiaires, puisque les premiers ont d'autres bonus importants et que les seconds ont par ailleurs des Archers de cavalerie entièrement améliorables.",
+  "Leur armure est améliorée par la lignée de l'Archer, mais, en matière de dégâts bonus subis, ils comptent à la fois comme archers et comme cavalerie. De plus, ils sont aussi comptés dans une classe spéciale « archer de cavalerie » contre laquelle les Tirailleurs d'élite et les Archers de chamellerie infligent des dégâts bonus supplémentaires.",
+  "L'association la plus répandue avec les Archers de cav. lourde est celle avec les Hussards, la combinaison préférée de plusieurs civilisations. Comme les Archers de cav. lourde coûtent du bois et de l'or, la nourriture peut être investie dans des Hussards, qui peuvent assurer le soutien de mêlée de l'armée d'Archers de cav. lourde pour créer une force mobile mais dévastatrice. À la place du Hussard, on peut utiliser des unités de cavalerie lourde si l'on dispose d'assez d'or. C'est toutefois peu courant, car les deux unités ont un coût en or conséquent."
+ ],
+ "historia": [
+  "Les archers de cavalerie pouvaient être une force dévastatrice lorsqu'ils étaient habiles et bien employés, mais ils étaient aussi sensibles aux tirs d'archers que leurs ennemis. Une innovation destinée à les rendre moins vulnérables consistait à les équiper de casques et de protections de poitrine. Cela donna naissance à l'archer de cavalerie lourd, moins agile que ses homologues sans armure, mais capable de combattre en subissant moins de pertes. Les Byzantins firent un large usage d'archers de cavalerie lourds lors des affrontements avec les cavaliers de Perse et des grandes plaines au nord de leur territoire."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Archers de cav. lourde coûtent 40 de bois, 70 d'or.",
+    "Les Archers de cav. lourde se déplacent à une vitesse de 1,43.",
+    "Les Archers de cav. lourde sont entraînés en 34 secondes.",
+    "Les Archers de cav. lourde ont 50 % de précision de base.",
+    "Les Archers de cav. lourde reçoivent le bonus d'attaque anti-archers standard des Tirailleurs d'élite.",
+    "Elle est disponible pour les Britanniques, les Celtes, les Chinois et les Francs.",
+    "Sarrasins : les Archers de cav. lourde ont +4 de bonus d'attaque contre les bâtiments standard."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Archers de cav. lourde se déplacent à une vitesse de 1,4.",
+    "Les Archers de cav. lourde sont entraînés en 27 secondes.",
+    "Les Archers de cav. lourde infligent un bonus d'attaque anti-Lanciers de +1 contre les Lanciers. Avec le patch 1.0b, il passe à +2.",
+    "Les Archers de cavalerie reçoivent le bonus d'attaque anti-archers de cavalerie (+2) des Tirailleurs d'élite.",
+    "Tactiques parthes est introduite. Avec le patch 1.0b, elle donne aussi aux Archers de cav. lourde +4 de bonus d'attaque contre les Lanciers.",
+    "Huns : les Archers de cav. lourde sont 30 % moins chers.",
+    "Espagnols : ils peuvent entraîner des Archers de cav. lourde."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Archers de cav. lourde coûtent 40 de bois, 65 d'or.",
+    "Huns : les Archers de cav. lourde sont 25 % moins chers."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Les Archers de cav. lourde coûtent 40 de bois, 60 d'or.",
+    "Huns : les Archers de cav. lourde sont 20 % moins chers."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamiens : au départ, les Archers de cav. lourde ont +15 %/+20 % de points de vie à l'Âge des châteaux/à l'Âge impérial. Avec le patch 5.8, ils ont +20 % de points de vie."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Sarrasins : les Archers de cav. lourde ont +3 de bonus d'attaque contre les bâtiments standard."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 44725, la durée de l'animation d'attaque des Archers de cav. lourde a été réduite de 1,3 à 1,15, ce qui réduit le délai d'attaque de 13 %. Avec la mise à jour 50292, la durée de l'animation d'attaque des Archers de cav. lourde a été augmentée de 1,15 à 1,17, ce qui augmente le délai d'attaque de 1,7 %.",
+    "Sarrasins : avec la mise à jour 44725, les Archers de cav. lourde ne gagnent plus de bonus d'attaque contre les bâtiments standard."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polonais : ils peuvent entraîner des Archers de cav. lourde."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 73855, le bonus d'attaque des Archers de cav. lourde contre les Lanciers est passé à +4 et l'effet de Tactiques parthes contre eux a été réduit à +2."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Magyars (nouveau bonus d'équipe) : avec la mise à jour 87863, les Archers de cav. lourde sont créés 25 % plus vite.",
+    "Avec la mise à jour 93001, les Archers de cav. lourde ont 80 % de précision de base."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Japonais : avec la mise à jour 95810, ils ont reçu un nouveau bonus : les Archers de cav. lourde ont +2 d'attaque contre les archers. Depuis la mise à jour 99311, ce bonus exclut les Tirailleurs.",
+    "Perses : avec la mise à jour 95810, tuer des unités militaires avec un Archer de cav. lourde rapporte 5 d'or par unité. Avec la mise à jour 99311, ce bonus est retiré."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Archers de cav. lourde sont entraînés en 30 secondes."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Elle est retirée des arbres technologiques des Britanniques, des Celtes, des Francs, des Polonais et des Espagnols, remplacée par l'Arbalétrier monté lourd.",
+    "Chinois : elle est retirée de l'arbre technologique.",
+    "Vietnamiens : les Archers de cav. lourde n'ont plus de points de vie supplémentaires."
+   ]
+  }
+ ],
+ "trivia": [
+  "Toutes les nouvelles civilisations introduites dans The Last Khans ont accès aux Archers de cav. lourde.",
+  "Aucune des deux civilisations introduites dans Lords of the West n'a accès à l'Archer de cav. lourde.",
+  "L'Archer de cav. lourde tatar est à égalité avec le Ratha d'élite et l'Éléphant archer d'élite gurjara pour la deuxième plus haute armure de mêlée de toutes les unités d'archers du jeu, avec un total de 6.",
+  "Toutes les civilisations dotées des ensembles architecturaux africain, moyen-oriental et d'Asie centrale ont accès à l'Archer de cav. lourde."
+ ]
+}

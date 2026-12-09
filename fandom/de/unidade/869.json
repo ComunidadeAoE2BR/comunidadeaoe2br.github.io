@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Magyar Huszar",
+ "url": "https://ageofempires.fandom.com/wiki/Magyar_Huszar",
+ "visao": [
+  "Der Ungarische Husar ist die einzigartige Einheit der Ungarn in Age of Empires II HD: The Forgotten. Er ist eine Leichte Kavallerieeinheit mit einem Angriffsbonus gegen Belagerungswaffen.",
+  "Da sich seine Kosten von 45 Gold durch die Erforschung der Technologie Heeresreform in Nahrung umwandeln lassen, gelten Ungarische Husaren als Trash-Einheiten.",
+  "Ungarische Husaren können in der Imperialzeit zu Ungarischen Elite-Husaren aufgerüstet werden.",
+  "Ungarische Husaren sind vergleichsweise billig. Trotzdem haben sie einen beachtlichen Angriff, sind schnell und haben einen Angriffsbonus gegen Belagerungswaffen, was sie zu einem idealen Konter gegen Belagerungseinheiten macht. Außerdem greifen sie schnell an und schlagen alle 1,8 Sekunden zu. Im Kavalleriezweig erreichen diesen Wert nur Ritter und Kataphrakten. Sie werden auch schnell ausgebildet, wobei es dennoch einfacher ist, Husaren aus mehreren Ställen zu produzieren, als Ungarische Husaren aus Burgen.",
+  "Ungarische Husaren sind eine hervorragende Ergänzung für Berittene Bogenschützen. Sie werden mit gegnerischen Belagerungswaffen und Elite-Plänklern, den großen Schwächen der Berittenen Bogenschützen, leicht fertig und machen so den Weg frei, damit die Berittenen Bogenschützen sich um alles andere kümmern können. Kamelreiter können dagegen eine Bedrohung sein. Pikeniere verursachen naturgemäß riesigen Bonusschaden sowohl gegen den Berittenen Bogenschützen als auch gegen den Ungarischen Husaren, können sie wegen ihrer geringen Geschwindigkeit und ihrer Reichweite von null aber meist nur verscheuchen.",
+  "Im Kampf gegen Nahkampfeinheiten macht der schwache Angriff und die schwache Rüstung des Ungarischen Husaren es ihm jedoch fast unmöglich, im Eins-gegen-eins irgendetwas zu besiegen. Angesichts ihrer niedrigen Kosten bleiben sie gegen die meisten dennoch verhältnismäßig kosteneffizient.",
+  "Ihre niedrigen Kosten, ihre hohe Geschwindigkeit und ihr ordentlicher Angriff machen sie ideal für Raubzüge. Der Husar macht ihnen hier Konkurrenz wegen seiner riesigen Sichtweite, seiner einfachen Herstellung in Ställen und seiner geringeren Kosten. Ungarische Husaren sind außerdem bei Weitem nicht so wirksam gegen Mönche wie normale Husaren, da ihnen deren Bekehrungsresistenz und Bonusschaden gegen Mönche fehlen. Wegen des Unterschieds in der Sammelrate zwischen Gold und Nahrung sind Ungarische Husaren in der Ritterzeit eine wirksamere Einheit für Raubzüge als Leichte Kavallerie. Sie töten außerdem einen Dorfbewohner mit Webstuhl mit 4 Angriffen, während die Leichte Kavallerie 5 Treffer braucht. In der Imperialzeit sind Ungarische Elite-Husaren bei Raubzügen besser als normale Husaren, denn sie töten einen Dorfbewohner mit Webstuhl mit 3 Schlägen statt der 4 des Husaren und haben bis dahin wahrscheinlich den Vorteil der Heeresreform."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "(Elite-)Ungarische Husaren haben 70 (85) Trefferpunkte und 9 (10) Angriff.",
+    "Ungarische Husaren werden in 16 Sekunden ausgebildet und kosten 80 Nahrung, 10 Gold.",
+    "Söldner beseitigt die Goldkosten der Ungarischen Husaren."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Söldner wurde in Heeresreform umbenannt."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit dem Update 95810:",
+    "Ungarische Husaren werden in 14 Sekunden ausgebildet und kosten 35 Nahrung, 45 Gold.",
+    "Ungarische Husaren ohne Elite-Stufe haben 75 Trefferpunkte.",
+    "Der Effekt der Heeresreform wurde von \"Ungarische Husaren kosten kein Gold\" dahingehend geändert, dass die Goldkosten des Ungarischen Husaren durch zusätzliche Nahrungskosten ersetzt werden (das Nettoergebnis von 80 Nahrung bleibt unverändert)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit dem Update 153015:",
+    "(Elite-)Ungarische Husaren haben 80 (90) Trefferpunkte und 10 (11) Angriff.",
+    "Ungarische Husaren werden in 12 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit dem Update 185872 stieg die Ausbildungszeit des Ungarischen Husaren auf 18 Sekunden (Elite unverändert)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Schild des Ungarischen Husaren ähnelt stark dem Symbol der Zivilisation der Ungarn.",
+  "In der Beta hatten sie 1 Angriff mehr als bei der Veröffentlichung. Das wurde mit dem Update 153015 rückgängig gemacht.",
+  "Mit einer Geschwindigkeit von 1,65, wenn Pferdehaltung erforscht ist, ist der Ungarische Husar die zweitschnellste einzigartige Landeinheit, nur hinter dem Shrivamsha-Reiter.",
+  "Mit 15 Angriff und erforschter Heeresreform hat der Ungarische Elite-Husar den zweithöchsten Angriff aller Trash-Einheiten, nur hinter dem malaiischen Zweihandschwertkämpfer mit Zwangsrekrutierung (mit 16 Angriff).",
+  "Der Ungarische Husar hat an der Seite einen Bogen (möglicherweise einen Reflexbogen), der nur zur Zierde dient (er nutzt nicht die Ratha-Mechanik, bei der die Angriffswaffe gewechselt wird).",
+  "Das allererste Modell des Ungarischen Husaren hat wahrscheinlich das von Pyrrhus in Return of Rome inspiriert."
+ ]
+}

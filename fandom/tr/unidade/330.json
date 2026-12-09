@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Camel Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Camel_Rider",
+ "visao": [
+  "Ağır Deve Binicisi (Definitive Edition'dan önce Ağır Deve olarak adlandırılıyordu), Age of Empires II'de İmparatorluk Çağı'na ulaşıldığında Ahır'da Deve Binicisi'nden geliştirilebilen bir süvari birimidir. Diğer süvarilerle savaşmakta üstündür, ancak bunun dışında oldukça etkisizdir. Deve Binicilerine erişimi olan her medeniyet (Kumanlar hariç) onları Ağır Deve Binicilerine geliştirebilir, ancak İmparatorluk Deve Binicisi'ne geliştirme yalnızca Hindistanlılara özgüdür.",
+  "Gurjara Ağır Deve Binicileri gözcü birimi sayılır; dolayısıyla açılıp kapatılabilen özel bir Otomatik Keşif yeteneğine sahiptirler ve Geyik gibi ürkek avlanabilir hayvanlara saldıramazlar; bir güncellemeden önce[Ne zaman?] bu kısıtlama yalnızca başlangıçtaki Develi Gözcü için geçerliydi. Bunlar diğer medeniyetlerin Ağır Deve Binicileri için geçerli değildir.",
+  "Ağır Deve Binicileri düşman süvarilerine karşı harika bir karşı birimdir. Benzer miktarda hasar verirken çok daha dayanıklı oldukları için savaşta Teberli Piyadeden daha iyi performans gösterirler. Ayrıca Teberli Piyadelerin aksine düşman süvarilerini savaşa zorlayabilirler. Bonus hasarları sayesinde düşman atlı okçularına karşı da iyi sonuç verirler; Teberli Piyade hattı bunu yapamaz. Deve birimleri oyundaki ikinci en hızlı kara birimi türüdür; yalnızca Hafif Süvari onları geçer. Ancak Mızraklı Adam hattının filler karşısında ek bir saldırı bonusu (yaklaşık +%100) vardır ve develere karşı cezası da daha düşüktür (Mızraklı Adam hattı için -%20, Deve Binicisi hattı için -%50). Bu nedenle Mızraklı Adam hattı, at olmayan süvari birimlerine karşı daha iyidir. Atlı okçulara karşı ise Mızraklı Adam hattı vur-kaç taktiklerine açıktır (Elit Filli Okçular hariç); bu yüzden onlara karşı Deve Binicileri kullanılmalıdır. Ancak çoğu zaman hangi birimin kullanılacağına medeniyetin teknoloji ağacı karar verir; çünkü Deve Binicisi medeniyetlerinin çoğunun ya Teberli Piyadesi yoktur (Gurjaraların ve Türklerin Mızraklı Asker'i bile yoktur) ya da Teberli Piyadelerinde kilit teknolojiler eksiktir.",
+  "Zırhları ve temel saldırıları çok düşük olduğundan atlı birimler dışında hiçbir şeye karşı etkili değildirler; bu yüzden onları yaya okçulara veya piyadelere karşı göndermemek akıllıca olur. Deve Binicileri ayrıca binalara karşı etkisizdir ve savunma yapılarından ekstra hasar alır (özellikle The African Kingdoms'tan önce). Ucuz Teberli Piyadeyle karşılaştırıldığında 55 yiyecek, 60 altın gibi epeyce pahalı bir maliyetleri de vardır.",
+  "Selefine kıyasla Ağır Deve Binicisi'nin +20 can puanı, +1 saldırısı ve +9 süvari karşıtı bonus hasarı vardır. Özellikle sonuncusu, bu geliştirmeyi düşman süvarilerine karşı çok önemli kılar ve ucuz maliyeti, onu diğer teknolojilerden önce almaya değer kılar.",
+  "Birimler çok farklı olduğu için doğrudan bir karşılaştırma işe yaramaz. Bu nedenle bu bölüm, hangi birimin farklı birim türlerine karşı daha iyi olduğunu belirlemeye yardımcı olur."
+ ],
+ "historia": [
+  "Ağır deve, zırh giyen özellikle deneyimli bir savaşçı ve deve binicisiydi. Orta Doğu'nun çöl medeniyetleri tarafından, Bizans İmparatorluğu'nun okçularına ve Asya bozkırlarından baskın yapan atlı okçulara karşı savaşmak için kullanıldılar."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Birimin adı Ağır Deve'dir.",
+    "Ağır Develerin eğitilmesi 29 saniye sürer.",
+    "Ağır Develerin hareket hızı 1,4'tür.",
+    "Ağır Develer süvari zırh sınıfındadır, dolayısıyla süvari karşıtı saldırılardan bonus hasar alır.",
+    "Ağır Develerin Görüş Alanı 4'tür.",
+    "Deve'den geliştirme 125 saniye sürer.",
+    "Çinliler: Çinliler Deve Binicisi hattına erişebilir."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Ağır Develer 22 saniyede eğitilir.",
+    "Ağır Develerin hareket hızı 1,45'tir.",
+    "Ağır Develer süvari zırh sınıfından çıkarılıp gemi zırh sınıfına konuldu (bundan sonra gemi ve deve zırh sınıfı olarak anılır). Dolayısıyla yeni gemi karşıtı (gemilerden ve savunma yapılarından gelen bonus hasar) ve deve karşıtı saldırılardan hasar alırlar; bunlardan sonuncusu süvari karşıtı saldırıların neredeyse yarısı kadardır. Ağır Develer ayrıca bu sınıfa karşı +9 saldırı bonusu kazanır.",
+    "Sarazenler: İmparatorluk Çağı'nda Bağnazlık eklendi. Ağır Develere +30 can puanı verir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Deve'den geliştirme 105 saniye sürer.",
+    "İmparatorluk Deve'ye geliştirme maliyeti 1.200 yiyecek, 600 altındır."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Gemilerin ve savunma yapılarının yalnızca gemilere karşı seçici olarak iyi, ancak develere karşı iyi olmaması için gemi zırh sınıfı, gemi zırh sınıfı ve deve birimleri zırh sınıfı olarak ikiye bölündü. Sonuç olarak develere karşı bu saldırı bonusları sırasıyla 0 ve +1'e düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.8 yamasıyla Balıkçı Gemisi zırh sınıfı gemi zırh sınıfından ayrıldı. Ağır Develerin yeni zırh sınıfına karşı bonusu, gemi zırh sınıfına karşı olanla aynıdır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Birimin adı Ağır Deve Binicisi olarak değiştirildi."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Görüş Alanı 5'e çıkarıldı.",
+    "61321 güncellemesiyle İmparatorluk Deve Binicisi araştırmasının maliyeti 1.000 yiyecek, 500 altına düşürüldü.",
+    "Gurjaralar: Otomatik Keşif yeteneğine yalnızca başlangıçtaki Develi Gözcüden geliştirilen Ağır Deve Binicisi sahiptir."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjaralar: 111772 güncellemesiyle tüm Ağır Deve Binicileri Otomatik Keşif yeteneğine sahiptir."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Çinliler: 141935 güncellemesiyle Çinliler Deve Binicisi hattına erişimi kaybeder."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Balıkçı Gemisi zırh sınıfı gereksiz hale getirildi ve Ağır Deve Binicilerinin buna karşı artık hiçbir bonusu yoktur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Deve Binicisi, medeniyetler arasındaki bulunabilirliği gerçek dünya tarihiyle çok iyi örtüşen birkaç birimden biridir. Develer, antik çağlardan günümüze Akdeniz ile Hindistan arasındaki farklı ordular tarafından kullanıldı. Moğolların ve Çinlilerin develeri savaşta kullanıp kullanmadığı bilinmese de bunları sırasıyla mühimmat taşımak ve yiyecek için kullandıkları kesin. Kumanlar oyunda Ağır Deve Binicilerine erişemez; bu muhtemelen denge nedenlerinden kaynaklanıyor.",
+  "Moğollar, Çinliler, Kumanlar ve Tatarlar (son ikisi Doğu Asya kökenlidir) gibi Uzak Doğu medeniyetlerinin, iki deve türünden daha az bilineni olan, Orta Asya bozkırlarına özgü iki hörgüçlü Baktriya devesini evcilleştirmesi, tanıdık Arabistan tek hörgüçlü dromedarını evcilleştirmesi kadar olasıdır; her ikisi de İpek Yolu tüccarları tarafından getirilmiş olacaktır.",
+  "Çinliler Deve Binicisi hattını kaybederken, başka bir Uzak Doğu medeniyeti olan Hıtaylar ona erişebilir. Liao İmparatorluğu deve yetiştiriciliğine uygun olmasa da Orta Asya'ya göç eden Kara Hıtaylar develeri, ağırlıklı olarak askeri amaçla olmasa da kullanmış olabilir. Hıtaylarla birleşen bir başka Çin etki alanı medeniyeti olan Tanguntlar ise tarihsel olarak develeri, develerin üzerine monte edilmiş mancınıklar da dahil olmak üzere savaşta kullanmıştır.",
+  "Deve Binicisi hattı, oluşturulduklarında olağan askeri sesi çıkarmayan üç askeri birimden biridir; diğerleri Katapultlar ve Yanan Develerdir.",
+  "Ağır Deve Binicisi, Age of Empires'taki Deve Binicisi ile aynı ses efektlerini çıkarır.",
+  "Adlarında \"ağır\" geçmesine rağmen Ağır Deve Binicilerinin zırhı yoktur.",
+  "Ağır Deve Binicisi'nin beta modeli, 3.5 yamasına kadar Forgotten Empires modunda İmparatorluk Deve Binicisi için değiştirilip yeniden kullanıldı.",
+  "Bu beta sprite'ında deve bir zırh örtüsü (caparison) giyer. Nihai sprite'larda böyle olmasa da Ağır Deve Binicisi geliştirmesinin simgesi hâlâ zırh örtülü bir deve gösterir ve İmparatorluk Deve Binicisi geliştirmesinin simgesi, zırh örtüsü ve zırhlı bir deve gösterir.",
+  "Deve Binicisi hattı birimleri, hiçbir temel delici zırhı olmayan tek sıradan süvari birimleridir.",
+  "Maden Eritme Ocağı'ndan yoksun olsalar da Gurjara Ağır Deve Binicileri oyundaki en güçlü Ağır Deve Binicileri olabilir; çünkü %40 daha fazla bonus hasar verirler (bu, Farimba'lı Malili Ağır Deve Binicileri kadar iyi performans gösterdikleri ve Paladinleri 7 vuruşta öldürdükleri anlamına gelir), Kale Çağı eşsiz teknolojisi Kshatriyalar araştırıldıktan sonra Bizanslı Ağır Deve Binicileriyle aynı miktarda yiyeceğe mal olurlar, Nesil'e erişimleri vardır, İmparatorluk Çağı eşsiz teknolojisi Sınır Muhafızları ile ekstra yakın dövüş zırhı alırlar ve ayrıca takım bonusu sayesinde %25 daha hızlı eğitilirler. Ancak Deve Binicilerini geliştirmek için büyük miktarda kaynak yatırmak gerekir.",
+  "The Conquerors ve The Forgotten ile eklenen medeniyetlerin hiçbiri (ikincisinin medeniyetleri Dynasties of India'dan beri) (Ağır) Deve Binicilerine erişemez. Sonraki genişleme paketlerinde Deve Binicilerinin olmaması, genel değil bölgeye dayalı oldukları için dikkate değer değildir.",
+  "Ağır Deve Binicilerine erişimi olan tüm medeniyetler Hayvancılık'a da erişebilir."
+ ]
+}

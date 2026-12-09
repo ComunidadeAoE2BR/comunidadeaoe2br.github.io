@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Halberdier (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Halberdier_(Age_of_Empires_II)",
+ "visao": [
+  "Le Hallebardier est une unité d'infanterie d'Age of Empires II: The Conquerors qui peut être obtenue en améliorant le Piquier aux Casernes, au Donjon normand (disponible uniquement pour les Siciliens) et à l'Établissement (uniquement pour les Mapuche) dès que l'Âge impérial est atteint.",
+  "Les Hallebardiers sont faibles contre toutes les unités sauf la cavalerie, mais compensent en étant l'une des unités militaires les moins chères du jeu par point de population. De plus, ils ne demandent aucun or pour être entraînés, ce qui en fait des unités de masse.",
+  "Comme leurs prédécesseurs, les Piquiers, les Hallebardiers ont pour rôle principal de contrer les unités de cavalerie. L'amélioration leur donne +10 contre la cavalerie, +8 contre les unités de chamellerie et un total de +13 de dégâts bonus supplémentaires contre les unités d'éléphants. Cela rend l'amélioration presque toujours rentable, même si son coût élevé peut être difficile à justifier selon la quantité de cavalerie que l'ennemi utilise. Leur bonus d'attaque de 32 contre la cavalerie est si énorme que deux Hallebardiers peuvent abattre même un Paladin. Cependant, ils gardent l'incapacité de leurs prédécesseurs à forcer le combat ; ils ne conviennent donc qu'à la défense d'autres unités qui flancheraient autrement face à la cavalerie. On peut les associer à des unités de siège pour les protéger des attaques de la cavalerie de mêlée. Ils prennent beaucoup plus de valeur en fin d'Âge impérial, car l'or devient alors généralement très rare, ce qui donne souvent lieu à des guerres d'unités de masse. Là, les Hallebardiers ont l'avantage sur les Hussards.",
+  "Les Hallebardiers doivent être produits en masse pour être efficaces, mais ils sont rentables contre toutes les unités de cavalerie, même les Cataphractaires. La cavalerie à distance, comme les Archers de cavalerie, peut toutefois en venir à bout si elle est bien micro-gérée. Les Hallebardiers se comportent mal contre toute autre infanterie, à cause de leurs dégâts de base très faibles et de l'absence de dégâts bonus contre l'infanterie. Les archers, surtout en masse, en font rapidement leur affaire, non seulement à cause de leur faible armure perforante et de leurs points de vie, mais aussi parce qu'ils reçoivent des dégâts anti-lanciers de la part des archers."
+ ],
+ "historia": [
+  "La hallebarde était une arme d'hast inventée au Moyen Âge pour combattre les hommes en armure, surtout à cheval. Elle se composait d'une hampe de six pieds, avec une tête de hache à l'avant, une pointe de lance au sommet et une pointe fine à l'arrière. La lance servait à repousser la cavalerie. La pointe fine arrière pouvait être abattue sur un homme en armure pour percer les protections les plus solides. La tête de hache, abattue à deux mains, pouvait trancher armure, bras et casques. Manier la hallebarde laissait brièvement le soldat exposé ; il valait donc mieux l'utiliser en formation, avec d'autres hommes à proximité pour le protéger."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Le Hallebardier est introduit comme amélioration du Piquier.",
+    "Les Hallebardiers ont un bonus d'attaque de +16 contre les navires.",
+    "Avec le correctif 1.0b, toutes les unités du Camp de tir à l'arc infligent +1 de bonus d'attaque supplémentaire contre les Lanciers.",
+    "À l'origine, Tactiques parthes n'augmentait que l'armure des archers montés. Avec le correctif 1.0b, les Archers de cavalerie (lourde) et les Mangudaï (d'élite) avec Tactiques parthes infligent respectivement +4 et +2 de bonus d'attaque supplémentaires contre les Hallebardiers.",
+    "Francs : au départ, ils ne peuvent pas entraîner de Hallebardiers. Avec le correctif 1.0b, ils sont ajoutés à leur arbre technologique.",
+    "Sarrasins : les Hallebardiers ont +21 d'attaque contre les Mamelouks, du fait de leur +32 d'attaque contre la cavalerie et des +11 d'armure de cavalerie des Mamelouks. Cela s'ajoute aux dégâts bonus contre les navires et les unités de chamellerie."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Hallebardiers ont un bonus d'attaque de +17 contre les navires."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Maliens : au départ, ils peuvent entraîner des Hallebardiers. Avec le correctif 4.8, ils sont retirés de leur arbre technologique."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le correctif 5.7, les Hallebardiers ont un bonus d'attaque de +26 contre les unités de chamellerie.",
+    "Avec le correctif 5.8 :",
+    "La classe d'armure des Navires de pêche est séparée de la classe d'armure des navires. Les Hallebardiers ont le même bonus contre la nouvelle classe d'armure que contre la classe d'armure des navires.",
+    "Sarrasins : le bonus d'attaque contre la cavalerie est réduit à +16 en remplaçant la classe d'armure de cavalerie des Mamelouks par une classe d'armure des Mamelouks. Cela s'ajoute aux dégâts bonus contre les unités de chamellerie."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Pistage est supprimé ; toute l'infanterie reçoit +2 de champ de vision en atteignant l'Âge féodal.",
+    "Sarrasins : les Hallebardiers ont un bonus d'attaque de +11 contre les Mamelouks.",
+    "Tatars : au départ, ils ne peuvent pas entraîner de Hallebardiers. Avec la mise à jour 35584, ils sont ajoutés à leur arbre technologique."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Hindoustanis : au départ, ils peuvent entraîner des Hallebardiers. Avec la mise à jour 66692, ils sont retirés de leur arbre technologique.",
+    "Siciliens : avec la mise à jour 81058, les Donjons normands peuvent désormais entraîner des Hallebardiers."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sarrasins : avec la mise à jour 153015, les Hallebardiers ont un bonus d'attaque de +7 contre les Mamelouks."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, la classe d'armure des Navires de pêche devient redondante et les Hallebardiers n'ont plus aucun bonus contre elle."
+   ]
+  }
+ ],
+ "trivia": [
+  "Les unités de la lignée du Lancier sont les deuxièmes unités militaires les moins chères, à égalité avec la lignée du Tirailleur : elles ne coûtent que 60 ressources et aucun or, derrière seulement le Guerrier à karambit (qui coûte 40 ressources mais n'est pas une unité de masse).",
+  "Les unités de la lignée du Lancier sont les seules unités de masse et aussi les seules unités d'infanterie communes sans aucune armure perforante de base.",
+  "Dans une version alpha de The Age of Kings, le Hallebardier coûte de l'or et s'appelle « Halberdman ».",
+  "Les Hallebardiers infligent un total de 129 dégâts bonus (131 avec Brasier) contre les unités à 0 d'armure de base (comme Ornlu le loup).",
+  "Le Hallebardier birman est à égalité avec le Hussard ailé polonais pour la quatrième meilleure attaque de toutes les unités de masse (avec 13 d'attaque), derrière la Cavalerie légère malienne avec Farimba (14 d'attaque), le Hussard hongrois d'élite avec Armée corvinienne (15 d'attaque) et le Fantassin à épée à deux mains malais avec Enrôlement de force (16 d'attaque).",
+  "Les Hallebardiers teutons, avec la Cavalerie d'éclairage teutonne, ont la plus haute armure de mêlée parmi les unités de masse, avec 5 d'armure de mêlée.",
+  "Les Francs et les Tatars sont les seules civilisations à avoir obtenu l'accès au Hallebardier dans des mises à jour postérieures au lancement.",
+  "Les Francs dans le correctif 1.0 étaient la seule civilisation à Paladin sans Hallebardiers. Aucune civilisation n'est dans ce cas depuis.",
+  "Depuis la mise à jour 35584, les Tatars ont accès aux Hallebardiers, ce qui les rend disponibles pour toutes les civilisations introduites dans The Last Khans.",
+  "Les Maliens et les Hindoustanis sont les seules civilisations à avoir perdu l'accès au Hallebardier dans des mises à jour ultérieures.",
+  "La plupart des civilisations qui ont des bonus directs ou des technologies uniques pour leurs Chameliers lourds (c'est-à-dire les Khitan, les Maliens, les Sarrasins, les Gurjaras, les Berbères et les Hindoustanis) n'ont pas accès aux Hallebardiers. Les Byzantins et les Éthiopiens sont les seules exceptions, principalement parce qu'il leur manque Lignes de sang et une autre technologie importante de la Forge pour leurs Chameliers lourds (Haut fourneau pour les premiers et Barde plaquée pour les seconds).",
+  "À l'origine, les Maliens avaient aussi accès à la fois aux Hallebardiers et aux Chameliers lourds, avec un bonus et une technologie unique qui améliorait la puissance de combat. Cela a été retiré parce que des Hallebardiers avec de l'armure perforante supplémentaire rendaient les Tirailleurs bien moins efficaces, tout en étant trop forts en raid et en éclipsant le Chamelier lourd malien à l'attaque supplémentaire, sans compter d'autres problèmes d'équilibrage comme les poussées en début d'Âge impérial avec des Hallebardiers et des Béliers renforcés, et des armées sans contres efficaces face aux Champions et aux Hallebardiers. Les Maliens ont perdu l'amélioration Hallebardier avec le correctif 4.8.",
+  "Les Indiens, puis, à l'origine, les Hindoustanis, étaient les seules civilisations à avoir accès aux Hallebardiers et à de puissants Chameliers, ce qui a suscité des critiques quant à l'équilibre de la civilisation, car ils avaient deux unités anticavalerie extrêmement efficaces. Finalement, avec la mise à jour 66692, les Hindoustanis ont perdu l'amélioration Hallebardier.",
+  "Les Aztèques, les Italiens, les Muisca, les Polonais et les Vikings sont les cinq seules civilisations sans Hallebardiers ni Chameliers lourds. Parmi elles, les Polonais sont la seule civilisation qui n'a ni unité unique anticavalerie ni Piquier plus fort que le générique, mais l'Obuch est assez puissant pour contrer la plupart des cavaleries grâce à son effet de réduction d'armure et à son faible coût.",
+  "La technologie unique de l'Âge impérial des Aztèques donne +4 d'attaque à leur infanterie. De plus, le Guerrier jaguar a une attaque élevée, suffisante pour affronter de façon rentable des unités de cavalerie plus fortes.",
+  "L'une des unités uniques des Italiens, l'Arbalétrier génois (d'élite), a +5 (+7) d'attaque contre la cavalerie.",
+  "L'une des unités uniques des Muisca, le Garde de temple (d'élite), a +5 (+8) d'attaque contre la cavalerie.",
+  "La technologie unique de l'Âge des châteaux des Vikings donne à leur infanterie +5 d'attaque supplémentaire contre la cavalerie.",
+  "Les Tatars ont les pires Hallebardiers, faute de Cotte mailles chaînée et de Cotte mailles plaquée. Cependant, leurs Chameliers incendiaires compensent quelque peu cela, surtout contre les éléphants.",
+  "Depuis The Three Kingdoms, les Perses sont la seule civilisation avec des Hallebardiers et des Chameliers lourds entièrement améliorés. Auparavant, les Chinois partageaient aussi cette particularité."
+ ]
+}

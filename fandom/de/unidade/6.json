@@ -1,0 +1,59 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "Der Elite-Plänkler ist ein Fußbogenschütze gegen Bogenschützen in Age of Empires II, der im Schießstand vom Plänkler aufgerüstet werden kann, sobald die Ritterzeit erreicht ist. Er hat einen Angriffsbonus gegen Bogenschützen und, anders als sein Vorgänger, einen zusätzlichen Angriffsbonus gegen Berittene Bogenschützen. Außerdem hat er mehr Trefferpunkte, mehr Angriff und mehr Durchschlagsrüstung. Dadurch sind Elite-Plänkler auch über die Ritterzeit hinaus gegen andere Fernkampfeinheiten nützlicher.",
+  "Der Elite-Plänkler steht allen Zivilisationen außer den Türken zur Verfügung.",
+  "Der Imperiale Plänkler ist die einzigartige Aufrüstung der Vietnamesen und ihrer Verbündeten.",
+  "Die Aufrüstung zum Elite-Plänkler gewährt vor allem +1 Angriff, +1 Bonusschaden gegen Bogenschützen, +2 Bonusschaden gegen Berittene Bogenschützen, +1 Durchschlagsrüstung und +1 Reichweite. Angesichts des mäßig niedrigen Preises der Aufrüstung lohnt es sich fast immer, sie früh zu erwerben.",
+  "Meistens sind Plänkler gegen alles außer Bogenschützen, Handkanoniere und (bis zu einem gewissen Grad) Pikeniere sehr schwach. Mit ihrem schwachen und langsamen Angriff sowie der Mindestreichweite richten sie gegen Infanterie und Kavallerie fast keinen Schaden an. Dennoch können sie durch ihren Angriffsbonus gegen Bogenschützen und ihre hohe Durchschlagsresistenz gegen jeden Gegner mit Bogenschützen wertvoll sein, besonders wenn die Zivilisationsboni des Spielers Infanterie oder schwere Kavallerie begünstigen. Sofern sie nicht als Antwort auf gegnerische Bogenschützen ausgebildet werden, richtet jede Einheit nur geringen Schaden an. Elite-Plänkler haben außerdem einen Angriffsbonus von +4 gegen Pikeniere, sodass Gruppen von ihnen anrückende Pikeniere schnell ausschalten können, ihre Mindestreichweite macht sie aber dennoch verwundbar. Wegen dieses Bonus und ihrer günstigen Kosten funktionieren sie jedoch hervorragend als Unterstützung für die Kavallerie.",
+  "Zwar sind Elite-Plänkler in kleiner Zahl eine schlechte Fernkampfunterstützung, doch sie sind extrem billig. Da sie kein Gold kosten, gelten sie als Wegwerfeinheiten und lassen sich leicht in großen Mengen aufstellen, sodass sie Einheiten mit einer einzigen Salve töten können. Die Größe des Pulks sollte außerdem verhindern, dass gegnerische Einheiten nah genug an alle Einheiten herankommen, sodass diese weiterfeuern können. Deshalb wird der Elite-Plänkler im späten Spiel besonders wichtig, wenn Gold knapp wird und die Spieler auf eine Holz- und Nahrungswirtschaft angewiesen sind. In einem Wegwerfkrieg wird auch ihr Bonus gegen die Speerkämpfer-Linie nützlicher."
+ ],
+ "historia": [
+  "In vielen Armeen des Mittelalters waren Plänkler der Pöbel, der zu Beginn einer Schlacht vorgeworfen und dann oft von der schweren Kavallerie beider Seiten überrannt wurde. Einige Armeen bildeten Elite-Plänkler aus, die gegnerische Formationen stören, sich zurückziehen und die eigene Hauptkampftruppe von den Seiten unterstützen konnten. Eine Armee, die Elite-Plänkler zur Unterstützung ihres Hauptheeres ins Feld führen konnte, hatte einen Vorteil gegenüber einer Armee, die dies nicht konnte. Die Schweizer setzten zum Beispiel oft bis zu einem Viertel ihrer Streitmacht als Plänkler ein. Elite-Plänkler der Schweizer unterstützten die dichten Phalangen der Schweizer Pikeniere, indem sie die gegnerischen Truppen störten, bevor die Piken zum Angriff übergingen. Im Notfall konnten sich die Plänkler unter den Reihen der spitzen Piken in Deckung begeben und sich dann wieder aufrichten, um einen sich zurückziehenden Feind anzugreifen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Elite-Plänkler haben keine besonderen Angriffsboni gegen Speerkämpfer, Mamelucken oder Berittene Bogenschützen."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Elite-Plänkler erhalten einen Angriffsbonus von +2 gegen Speerkämpfer. Mit Patch 1.0b wurde er auf +3 erhöht.",
+    "Elite-Plänkler erhalten einen Angriffsbonus von +2 gegen Berittene Bogenschützen."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 erhalten Elite-Plänkler eine neue Rüstungsklasse Plänkler."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863 wurden die Kosten der Aufrüstung zum Imperialen Plänkler von 300 Holz, 450 Gold auf 300 Holz, 300 Gold gesenkt."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 95810 wurde der Bonusangriff des Elite-Plänklers gegen Speerkämpfer von 3 auf 4 erhöht."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 erhalten Elite-Plänkler +2 Bonusangriff gegen Mamelucken."
+   ]
+  }
+ ],
+ "trivia": [
+  "Plänkler sind die drittgünstigsten aller Militäreinheiten, gleichauf mit der Speerkämpfer-Linie. Sie kosten nur 60 Ressourcen und kein Gold und liegen nur hinter dem Flämischen Milizsoldaten und dem Karambitkämpfer (die 55 beziehungsweise 40 Ressourcen kosten, aber keine Wegwerfeinheiten sind).",
+  "Mit Update 44725 haben alle indianischen Zivilisationen eine einzigartige Technologie der Ritterzeit, die die Kampfstärke von Plänklern verbessert."
+ ]
+}

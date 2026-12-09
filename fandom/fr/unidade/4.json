@@ -1,0 +1,88 @@
+{
+ "tipo": "unidade",
+ "titulo": "Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Archer_(Age_of_Empires_II)",
+ "visao": [
+  "L'Archer est une unité d'archer à pied d'Age of Empires II qui peut être entraînée au Camp de tir à l'arc. Malgré sa faible attaque, ses points de vie et son armure réduits, il compense par une attaque à distance, qui peut facilement décimer la plupart de l'infanterie ennemie à améliorations équivalentes.",
+  "Les Archers sont des unités de raid extrêmement efficaces à l'Âge féodal grâce à leur attaque à distance. Ils peuvent ainsi cueillir facilement l'infanterie ennemie comme les Hommes d'armes ou les Lanciers et perturber l'économie adverse en harcelant ses Villageois. En revanche, ils sont extrêmement inefficaces contre tous les bâtiments, la Cavalerie d'éclairage et les Tirailleurs. Les Archers sont souvent l'unité de rush de l'Âge féodal par excellence, car ce sont les unités les plus efficaces de l'Âge féodal contre les Villageois (grâce à leur portée, qui permet des morts rapides et neutralise les petits murs rapides) et ne coûtent pas de nourriture, ce qui permet au joueur d'amasser de la nourriture pour passer à l'Âge des châteaux. Cependant, comme ils demandent plus d'investissement et un plus grand nombre que les Hommes d'armes ou la Cavalerie d'éclairage, la plupart des civilisations ouvriront avec ces dernières unités au début de l'Âge féodal.",
+  "Les contres des Archers à l'Âge féodal (Éclaireurs et Tirailleurs) demandent beaucoup de nourriture, ce qui retarde sensiblement le passage à l'Âge des châteaux du joueur qui se défend, s'il n'y est pas préparé. Des groupes d'Archers de taille moyenne à grande font d'excellents soldats de harcèlement en début de partie, du fait de l'absence de Chevaliers des deux côtés. Ils peuvent rester efficaces en milieu de partie, mais leur puissance diminue rapidement avec l'arrivée non seulement des Chevaliers, mais aussi des Scorpions et des Mangonneaux. De nombreuses stratégies de rush précoce, comme le rush de tours, peuvent mieux réussir si elles sont soutenues par des Archers, car ceux-ci peuvent se mettre en garnison dans les Tours attaquantes et augmenter le nombre de flèches tirées.",
+  "Leur attaque à distance peut aussi s'avérer utile pour se défendre d'un raid précoce. En garnison dans des Tours de guet ou placés derrière un mur, ils peuvent être très efficaces."
+ ],
+ "historia": [
+  "L'arc resta une arme militaire importante après la chute de Rome, bien que moins dans les régions d'Europe couvertes de forêts denses. Les archers pouvaient combattre à distance, depuis l'abri de murs ou d'un autre couvert, et en embuscade. Ils n'étaient généralement pas décisifs à l'attaque, car ils ne pouvaient pas physiquement prendre du terrain à l'ennemi comme le pouvait l'infanterie. Ils servaient surtout de troupes défensives et de troupes légères qui désorganisaient les formations ennemies avant le moment décisif où les armées s'affrontaient au corps à corps. Si des volées de flèches pouvaient causer des pertes et miner le moral de l'ennemi avant l'affrontement, les troupes amies avaient de meilleures chances de briser sa volonté et de remporter la victoire. Les archers étaient aussi très utiles tant pour défendre que pour attaquer un château."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Archers s'entraînent en 27 secondes.",
+    "L'amélioration Arbalétrier coûte 125 de nourriture et 75 d'or.",
+    "Les Archers n'ont pas de bonus d'attaque spécial contre les Lanciers."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Archers s'entraînent en 35 secondes.",
+    "Les Archers reçoivent un bonus d'attaque de +2 contre les Lanciers. Avec le correctif 1.0b, il est passé à +3."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italiens : Pavois n'affecte pas les Archers.",
+    "Mayas : Flèches d'obsidienne est introduite. Elle donne aux Archers +4 d'attaque contre les bâtiments standard."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italiens : Pavois affecte les Archers.",
+    "Mayas : Flèches d'obsidienne donne aux Archers +6 d'attaque contre les bâtiments standard. Avec le correctif 4.8, les Archers gagnent aussi +6 d'attaque contre les défenses en pierre."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Perses : Kamandaran est introduite, et les Archers coûtent 50 de bois. Avec la mise à jour 34699, Kamandaran fait coûter 60 de bois aux Archers."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mayas : Flèches d'obsidienne est supprimée."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 66692, l'amélioration Arbalétrier coûte 175 de nourriture et 125 d'or."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283, l'amélioration Arbalétrier coûte 175 de nourriture et 100 d'or."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Italiens : avec la mise à jour 141935, Pavois est supprimé et son effet devient un bonus de civilisation."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286, Kamandaran fait coûter 50 de bois aux Archers."
+   ]
+  }
+ ],
+ "trivia": [
+  "En termes de bois, les unités de la lignée de l'Archer sont les archers les moins chers du jeu.",
+  "Avec 30, l'Archer a le moins de points de vie de toutes les unités militaires, à égalité avec le Tirailleur et le Guerrier à karambit ; le Villageois est la seule unité entraînable qui en a moins (25 sans Métier à tisser).",
+  "Les unités de la lignée de l'Archer sont les seuls archers communs sans aucune armure de mêlée ni armure perforante de base.",
+  "Dans les versions préliminaires d'Age of Empires II, les Archers et les Arbalétriers formaient deux lignées distinctes. Les Archers étaient des unités de masse bon marché, à tir rapide, imprécises et faibles, composées de l'Archer lui-même et de l'Archer composite. Les Arbalétriers étaient chers, coûtaient du bois et de l'or, tiraient plus lentement, étaient plus précis et infligeaient de lourds dégâts.",
+  "Dans la réalité, l'entraînement d'un archer demande plus de temps et de ressources que celui d'un arbalétrier."
+ ]
+}

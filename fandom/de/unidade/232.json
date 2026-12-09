@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Woad Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Woad_Raider",
+ "visao": [
+  "Der Freischärler ist die einzigartige Einheit der Kelten in Age of Empires II. Es ist eine schnelle Infanterieeinheit mit einem Angriffsbonus gegen Standardgebäude, die sehr schnell produziert wird.",
+  "Freischärler können in der Imperialzeit zu Elite-Freischärlern aufgewertet werden.",
+  "Der Freischärler ist die zweitschnellste Infanterieeinheit im gesamten Spiel und wird nur von Elite-Adlerkrieger mit Knappen übertroffen. Deshalb sind sie als Überfalleinheit sehr wirksam. Da die Hauptschwäche der Infanterie darin besteht, Kämpfe nicht erzwingen zu können, ist das eine sehr nützliche Eigenschaft, zumal die Kelten sonst nur wenige gute schnelle Optionen haben. Die Standardvariante hat ziemlich ähnliche Werte wie der Langschwertkämpfer; die Elite-Variante ist am ehesten mit dem Elitekämpfer vergleichbar. Abgesehen von der Geschwindigkeit kosten Freischärler mehr Nahrung und etwas mehr Gold, haben aber in beiden Fällen mehr Trefferpunkte und mehr Angriff.",
+  "Dank ihres hohen Angriffs und ihrer Trefferpunkte können sie sich gegen die meiste Infanterie behaupten, wirken aber im Vergleich zu Kavallerie und stärkeren Infanterievarianten blass. Sie sind außerdem wirksam gegen Belagerungswaffen und nützlich, um störende Tribok zu zerstören.",
+  "Gegenüber anderer einzigartiger Infanterie sind sie etwas zerbrechlich, vor allem gegenüber Deutschritter, Samurai, Jaguarkrieger, Obuch, Urumi-Schwertkämpfer und Legionär. Als Infanterieeinheiten haben sie außerdem Schwierigkeiten gegen schwere Kavallerie und massierte Bogenschützen."
+ ],
+ "historia": [
+  "Waid ist eine auf den Britischen Inseln vorkommende Pflanze, aus der sich ein blauer Farbstoff gewinnen lässt. Keltische Krieger bemalten sich vor der Schlacht mit diesem Farbstoff, um furchterregender zu wirken und ihre Feinde zu verunsichern. Keltische Krieger überfielen seit der Antike weiter entwickelte Gebiete Britanniens und Europas. Die Schotten zum Beispiel waren ursprünglich irische Plünderer, die den Pikten im Norden Britanniens Land abnahmen, das zu Schottland wurde. Als die Engländer im Mittelalter versuchten, die in Irland, Wales und Schottland lebenden Kelten zu erobern, waren die Kelten gegenüber den berittenen englischen Rittern stark im Nachteil. Die Kelten griffen oft auf Guerillataktiken zurück, überfielen englische Siedlungen und zogen sich zurück, bevor englische Heere eintrafen. Mit Waid bemalte Plünderer verwüsteten die Grenzgebiete. Ein berühmter Waid-Plünderer war William Wallace von Schottland, der ein Jahrzehnt lang durch Nordengland zog."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Freischärler werden in 16 Sekunden ausgebildet, bewegen sich mit einer Grundgeschwindigkeit von 1,03 und haben 0 Durchschlagsrüstung.",
+    "(Elite-)Freischärler haben 65 (80) Trefferpunkte und 8 (13) Grundangriff.",
+    "Freischärler kosten 65 Nahrung und 25 Gold.",
+    "Freischärler bewegen sich 15 % schneller."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Freischärler werden in 10 Sekunden ausgebildet und haben 1 Durchschlagsrüstung.",
+    "Mit Patch 1.0b bewegen sich Freischärler mit einer Grundgeschwindigkeit von 1,2.",
+    "Ketzerei eingeführt."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Brandstiftung eingeführt."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Fährtenlesen entfernt; stattdessen erhält jetzt jede Infanterie ab der Feudalzeit +2 Sichtweite."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 56005 haben Freischärler (ohne Elite) 10 Angriff."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 haben (Elite-)Freischärler 70 (85) Trefferpunkte und 11 (14) Grundangriff."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935:",
+    "Die Kosten des Freischärlers stiegen auf 70 Nahrung und 25 Gold.",
+    "Die Grundbewegungsgeschwindigkeit des Freischärlers wurde verringert (1,2 → 1,17).",
+    "Der Grundangriff des Elite-Freischärlers wurde auf 15 erhöht.",
+    "Freischärler bewegen sich in der Ritterzeit/Imperialzeit 15 %/20 % schneller."
+   ]
+  }
+ ],
+ "trivia": [
+  "Diese Einheit ist ein Anachronismus, da die Verwendung von Waid als Gesichtsfarbe von den Pikten etwa 1000 Jahre vor dem Mittelalter praktiziert wurde. Dass der Geschichtsteil des Handbuchs William Wallace als berühmten Waid-Plünderer bezeichnet, ist ebenfalls historisch falsch und beruht stattdessen auf der Darstellung der Figur im Film Braveheart, der erschien und beliebt wurde, bevor Age of Empires II: The Age of Kings herauskam.",
+  "Historisch passende Einheiten wären entweder die Kerns, leichte mittelalterliche irische Infanterie, die Gallowglasses, schwere nordisch-gälische Söldnerinfanterie aus dem Hochmittelalter in Schottland und Irland, oder die leichte Hobelar-Kavallerie aus dem Spätmittelalter in Irland (die von beiden Seiten der Schottischen Unabhängigkeitskriege als Söldner eingesetzt wurde).",
+  "Age of Empires III: Definitive Edition enthält ähnliche schottische Einheiten wie den Clansman und den Gallowglass sowie den Irish Horseman.",
+  "In Age of Empires IV: Raiders of the North können die Schotten als ihre einzigartigen Einheiten den Cateran ausbilden, der den Freischärlern ähnelt, aber historisch passender ist, sowie den Gallowglass.",
+  "Der (Elite-)Freischärler liegt gleichauf mit dem Keltischen Condottiere als zweitschnellste Infanterieeinheit im Spiel, nur hinter einem Elite-Adlerkrieger mit Knappen."
+ ]
+}

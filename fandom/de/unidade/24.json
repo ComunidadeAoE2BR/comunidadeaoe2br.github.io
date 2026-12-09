@@ -1,0 +1,109 @@
+{
+ "tipo": "unidade",
+ "titulo": "Crossbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Crossbowman_(Age_of_Empires_II)",
+ "visao": [
+  "Der Armbrustschütze ist eine Fußbogenschützen-Einheit in Age of Empires II, die ab der Ritterzeit am Schießstand vom Bogenschütze aufgewertet werden kann. Er ist gut gegen Infanterie und Dorfbewohner, hat aber Schwierigkeiten gegen Kavallerie, Plänkler und Belagerungswaffen.",
+  "Armbrustschützen stehen allen Zivilisationen zur Verfügung, außer den Bulgaren und den Spanier.",
+  "Das Upgrade zum Armbrustschützen erhöht Reichweite und Angriff des Bogenschütze um je 1 und verkürzt ihre Ausbildungszeit von 35 auf 27 Sekunden. Damit ist es ein entscheidendes Upgrade, wenn die gewählte Strategie darin besteht oder darauf hinausläuft, Bogenschützen massenhaft einzusetzen. Bogenschützen werden in größerer Zahl stärker, da sie in der Lage sind, gegnerische Nahkampfeinheiten zu töten, bevor diese die Lücke schließen und angreifen können. Aus diesem Grund sind Armbrustschützen neben dem Ritter eine der beiden traditionellen Kampfeinheiten der Ritterzeit. Sie funktionieren in dieser Hinsicht besonders gut zusammen mit Infanterie. In der Offensive ist es besser, Armbrustschützen in eine Gruppe von Nahkampfinfanterie zu stellen, da Fernangriffe gegen Gebäude schwach sind. Pikenier sind ein ausgezeichnetes Abschreckungsmittel gegen Kavallerie, während eigene Kavallerie Belagerungseinheiten und Elite-Plänkler kontern kann.",
+  "Hat der Spieler bereits in einen Bogenschützen-Rush der Feudalzeit investiert, sollte das Upgrade zum Armbrustschützen höchste Priorität haben. In der Ritterzeit werden die Mange sowie die Ritter-Linie verfügbar. Ritter haben hohe Durchschlagsrüstung, hohe Trefferpunkte und hohe Geschwindigkeit, wodurch sie Armbrustschützen dezimieren können, wenn beide nur in geringer Zahl vorhanden sind. Erreichen die Armbrustschützen jedoch eine kritische Masse (und stehen vorzugsweise verschanzt auf engem Raum), können sie Ritter mit einer Salve töten, was die Chancen ausgleicht oder sie sogar überwältigen lässt. Ein paar beigemischte Pikenier können ebenfalls helfen, Ritter abzuwehren. Mange sind ein wirksamer Konter gegen Armbrustschützen. Sie haben einen starken Flächenangriff, mit dem sie große Gruppen von Armbrustschützen schnell und kosteneffizient niedermähen können. Ein Kampf zwischen Armbrustschützen und Mange hängt davon ab, welcher Spieler das bessere Micromanagement hat. Eine gute Ergänzung zu Armbrustschützen gegen Mange ist Leichte Kavallerie, die zufällig auch Mönche abschreckt und andere Arten von Ressourcen kostet als die Bogenschützen-Einheiten. Ritter können ebenfalls eingesetzt werden, belasten aber die Goldwirtschaft, haben schlechtere Geschwindigkeit und Sichtweite und sind bevorzugte Ziele für Mönche.",
+  "Elite-Plänkler sind ein weiterer Konter gegen Armbrustschützen, dank ihrer hohen Durchschlagsrüstung und ihres ordentlichen Schadens, aber ihr Nachteil ist, dass sie nur gegen Armbrustschützen und Pikenier nützlich sind, da sie im Kampf gegen andere Einheiten kläglich wirkungslos sind und auch schlechte Überfalleinheiten sind.",
+  "Persische Armbrustschützen sind ein Sonderfall, da sie nicht zu Arbalestenschütze aufgewertet werden können, aber ihre einzigartige Technologie Kamandaran ihre Goldkosten durch höhere Holzkosten ersetzt und den Armbrustschützen zu einer Trash-Einheit macht. Dadurch wird der Armbrustschütze zu einer sehr erschwinglichen Einheit, die sich leicht massenhaft produzieren lässt, wenn der Spieler einen Holzüberschuss hat. In Anbetracht der Kosten lässt sie sich effizienter mit dem Savar oder dem Kriegselefanten kombinieren, die beide Nahrung und Gold kosten und den Armbrustschützen als Schutzschild dienen."
+ ],
+ "historia": [
+  "Die Armbrust war eine Fernwaffe, die aus einem seitlich am Ende eines Holzschafts befestigten Bogen bestand. Der Schaft wurde wie ein modernes Gewehr gegen die Schulter gehalten, und ein Abzug feuerte die Waffe ab. Die Armbrust war im alten China erfunden worden, wurde aber in Europa erst im Mittelalter weit verbreitet verwendet. Sie verschoss kurze Bolzen, Steine oder Metallkugeln statt Pfeile. Sie war eine mächtige Waffe, aber auf eine kürzere Reichweite beschränkt als die besten Bögen. Sie war einfach zu bedienen, relativ billig herzustellen und tödlich. Ein Bauer mit nur wenigen Stunden Armbrustübung konnte leicht einen Eliteritter töten, der in eine ein Vermögen werten Rüstung gehüllt war und sein ganzes Leben lang für den Krieg trainiert hatte. Die Ritter in Europa versuchten zeitweise, die Kirche dazu zu bringen, die Waffe zu verbieten. Richard Löwenherz, König von England, starb an einer Armbrustbolzenwunde, die er bei einer Belagerung erlitten hatte."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Armbrustschützen haben keinen besonderen Angriffsbonus gegen Speerkämpfer.",
+    "Das Arbalestenschütze-Upgrade kostet 350 Nahrung und 300 Gold.",
+    "Sarazenen (Teambonus): Armbrustschützen haben +2 Angriff gegen Standardgebäude."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Armbrustschützen erhalten einen Angriffsbonus von +2 gegen Speerkämpfer. Mit Patch 1.0b wurde er auf +3 erhöht.",
+    "Ketzerei eingeführt.",
+    "Daumenring eingeführt.",
+    "Briten: Freisassen eingeführt. Es ist nur in der Imperialzeit verfügbar."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Briten: Freisassen in die Ritterzeit verschoben.",
+    "Maya: Obsidian Arrows eingeführt. Es gewährt Armbrustschützen +4 Angriff gegen Standardgebäude."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italiener: Pavese wirkt sich auf Armbrustschützen aus.",
+    "Maya: Obsidian Arrows gewährt Armbrustschützen +6 Angriff gegen Standardgebäude. Mit Patch 4.8 erhalten Armbrustschützen außerdem +6 Angriff gegen Steinverteidigung."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamesen: Anfangs hatten Armbrustschützen in der Ritterzeit/Imperialzeit +15 %/+20 % TP. Mit Patch 5.8 haben sie +20 % TP."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgaren: Anfangs gewährte der Teambonus der Schmiede 50 % mehr Arbeitsgeschwindigkeit. Mit Update 42848 wurde das auf 80 % mehr Arbeitsgeschwindigkeit geändert.",
+    "Perser: Technologie Kamandaran als Ersatz für Boiling Oil eingeführt.",
+    "Koreaner: Anfangs kosteten Armbrustschützen -15 % Holz. Mit Update 39284 kosten sie -20 % Holz.",
+    "Außerdem sind mit Update 42848 die Rüstungs-Upgrades für Bogenschützen kostenlos.",
+    "Portugiesen: Mit Update 42848 werden Technologien, die Armbrustschützen zugutekommen, 30 % schneller erforscht.",
+    "Sarazenen: Anfangs hatten Armbrustschützen +3 Angriffsbonus gegen Standardgebäude. Mit Update 34055 haben Armbrustschützen in der Ritterzeit/Imperialzeit +2/+3 Angriffsbonus gegen Standardgebäude."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: Obsidian Arrows entfernt.",
+    "Sarazenen: Mit Update 44725 verursachen Armbrustschützen als Zivilisationsbonus keinen Bonusschaden mehr gegen Standardgebäude. Ihr Teambonus steigt von +2 auf +3."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 66692 kostet das Upgrade zum Arbalestenschütze +100 Nahrung und +100 Gold.",
+    "Portugiesen: Mit Update 73855 werden Technologien, die Armbrustschützen zugutekommen, als Teambonus 25 % schneller erforscht."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863:",
+    "Chinesen: Technologien, die Armbrustschützen zugutekommen, sind in der Feudalzeit/Ritterzeit/Imperialzeit 5 %/10 %/15 % billiger.",
+    "Koreaner: Armbrustschützen kosten -50 % Holz.",
+    "Ungarn: Verlieren den Teambonus +2 Sichtweite für Fußbogenschützen."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 125283 kostet das Upgrade zum Arbalestenschütze -50 Gold."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit Update 162286 lässt Kamandaran Armbrustschützen 50 Holz kosten."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Armbrustschütze heißt im Französischen Fantassin à arc, obwohl er eine Armbrust (arbalète) führt und keinen Bogen (arc) wie der Bogenschütze. Der Begriff Arbalétrier (Armbrustschütze) wird allerdings bereits für Arbalestenschütze verwendet und ist auch der Name einer französischen einzigartigen Einheit in Age of Empires IV.",
+  "Beim Holz sind die Einheiten der Bogenschützen-Linie die billigsten Bogenschützen im Spiel (außer bei den Persern mit Kamandaran).",
+  "Die Einheiten der Bogenschützen-Linie sind die einzigen gewöhnlichen Bogenschützen-Einheiten, die weder Grund-Nahkampfrüstung noch Durchschlagsrüstung haben.",
+  "Die Bulgaren und die Spanier sind die einzigen Zivilisationen, die keinen Zugang zum Upgrade zum Armbrustschützen haben. Das Fehlen des Armbrustschützen beruht auf Spielbalance-Überlegungen; historisch setzten die kastilischen und aragonesischen Heere durchaus Armbrustschützen ein. Etwas inkonsequent steht das Age-of-Empires-III-Gegenstück dieser Einheit den Spanier zur Verfügung.",
+  "In Vorabversionen von Age of Empires II waren Bogenschützen und Armbrustschützen zwei getrennte Linien. Bogenschützen waren billige Trash-Einheiten mit hoher Feuerrate, die ungenau und schwach waren, und bestanden aus dem Bogenschützen selbst und dem Kompositbogenschützen. Armbrustschützen waren teuer, kosteten Holz und Gold, schossen langsamer, waren genauer und hatten einen hohen Schadensausstoß. Dieses Konzept kehrte in Age of Empires IV zurück.",
+  "In der Realität verbraucht die Ausbildung eines Bogenschützen mehr Zeit und Ressourcen als die eines Armbrustschützen."
+ ]
+}

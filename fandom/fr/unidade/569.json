@@ -1,0 +1,85 @@
+{
+ "tipo": "unidade",
+ "titulo": "Paladin",
+ "url": "https://ageofempires.fandom.com/wiki/Paladin",
+ "visao": [
+  "Le Paladin est une unité de cavalerie lourde d'Age of Empires II, qui s'obtient en améliorant le Cavalier et peut être entraînée à l'Écurie à l'Âge impérial. Comme la plupart des autres unités de cavalerie, les Paladins sont forts et agiles. Ils comptent parmi les unités les plus puissantes et les plus résistantes du jeu, mais leur amélioration et leur coût par unité sont élevés.",
+  "Les Paladins comptent parmi les unités les plus fortes et, bien que chères, les plus efficaces : un grand groupe peut facilement détruire une ville ou une armée mal préparée. En duel, les Paladins peuvent tuer des Hallebardiers, mais perdent largement en rentabilité ; ils perdent aussi face aux Chameliers lourds, tant en rentabilité de population qu'en rentabilité de coût. Les Paladins sont sensibles aux Moines ennemis à cause de leur coût élevé en or.",
+  "Les armes de siège sont inefficaces contre les Paladins dans la plupart des situations, mais utilisés avec prudence, les Onagres peuvent infliger beaucoup de dégâts. En revanche, contre l'infanterie ordinaire, les archers, les unités de siège et les villes sans méfiance, les Paladins dominent le champ de bataille. Il faut pourtant toujours les employer avec prudence, car des défauts dans leur mise en œuvre peuvent coûter très cher.",
+  "Les Paladins sont nettement supérieurs aux Cavaliers génériques : +40 points de vie, +2 d'attaque de mêlée (pour une attaque un peu plus lente) et +1 d'armure perforante. Contre les archers en particulier, le gain de résistance est très appréciable. Cependant, l'énorme coût de l'amélioration (1 300 de nourriture, 750 d'or) en fait un investissement massif, à ne rechercher que si le Paladin doit former l'ossature de l'armée.",
+  "Bien qu'ils n'aient pas les Lignes de sang, les Francs ont certains des Paladins les plus forts du jeu grâce à leur bonus de civilisation qui leur accorde +20 % de PV (notez qu'ils n'ont pas les Lignes de sang, ils finissent donc avec +12 points de vie), ce qui leur donne un gain de résistance utile. Ils ont aussi le Paladin le plus facile à produire en masse et à améliorer une fois la Chevalerie recherchée, qui augmente de 40 % la vitesse de travail des Écuries.",
+  "Les Huns ont le deuxième temps d'entraînement et d'amélioration le plus rapide grâce à leur bonus d'équipe qui fait travailler leurs Écuries 20 % plus vite, ce qui joue dès le début de la partie, alors que la Chevalerie nécessite un Château et des ressources supplémentaires pour être efficace.",
+  "Bien qu'ils n'aient pas l'Élevage, les Coumans ont le Paladin le plus rapide du jeu, grâce à leur bonus de civilisation qui leur accorde +15 % de vitesse de déplacement, ce qui leur permet de rattraper les ennemis et de rompre facilement le combat, et se révèle extrêmement utile pour mener des raids et perturber l'économie adverse.",
+  "Les Teutons n'ont pas non plus l'Élevage, mais possèdent le Paladin le mieux adapté aux mêlées prolongées, grâce à leur bonus de civilisation qui apporte +2 d'armure, ce qui leur permet de survivre à un coup de Hallebardier de plus et face à des unités à faible attaque comme les Hussards. Leur bonus d'équipe les rend aussi plus résistants à la conversion.",
+  "Les Lituaniens ont le potentiel de dégâts le plus élevé pour leurs Paladins en collectant quatre reliques, car chaque relique collectée augmente leur attaque de un. Cependant, comme ils n'ont pas le Haut fourneau, ce ne serait que +2 par rapport aux civilisations ordinaires, les deux premières reliques compensant l'absence de cette technologie. Avec quatre reliques collectées, ils égalent en duel les Paladins teutons, qui ont +2/0 d'armure, tout en se déplaçant plus vite. Toutefois, ne pas collecter de reliques ne doit pas être vu comme un problème, car les Lituaniens ont une autre unité de cavalerie lourde qui excelle en mêlée, tandis que les Paladins peuvent s'occuper des archers.",
+  "Les Bourguignons n'ont pas non plus les Lignes de sang, mais leur amélioration étant 50 % moins chère, ils obtiennent le Paladin le plus tôt. De plus, l'amélioration Cavalier est disponible à l'Âge des châteaux, ce qui laisse moins de temps à améliorer, puisque la plupart des joueurs l'améliorent à l'Âge des châteaux. L'amélioration Cavalier est aussi moins chère. Et contrairement aux autres civilisations à Paladins puissants, les Bourguignons peuvent plus facilement les utiliser en 1c1. En parties par équipes, leurs Paladins sont très puissants au début de l'Âge impérial, mais s'affaiblissent quand les adversaires terminent l'amélioration.",
+  "Le tableau suivant ne liste que les civilisations qui ont des Paladins meilleurs que les Paladins génériques. Les Magyars et les Espagnols ont des Paladins génériques. Les Bourguignons, les Byzantins et les Celtes ont des Paladins inférieurs à la moyenne, sans aucun attribut meilleur que ceux des Paladins génériques."
+ ],
+ "historia": [
+  "Les chevaliers de combat par excellence étaient les paladins, la crème de la classe des cavaliers. Les paladins étaient les champions de leurs seigneurs et de leurs ordres de chevalerie. Ces hommes appartenaient à la classe sociale la plus élevée et étaient des guerriers d'élite. Ils formaient souvent la garde personnelle d'un grand roi et avaient juré de protéger sa vie au prix de la leur."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Introduction de l'Hérésie.",
+    "Introduction des Lignes de sang."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Francs : introduction de la Chevalerie."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Lituaniens : au départ, le bonus des reliques était plafonné à +5 d'attaque et ils avaient accès au Haut fourneau. Avec la mise à jour 34055, le bonus des reliques a été réduit à un maximum de +4.",
+    "Coumans : au départ, leurs Paladins se déplaçaient 10 % plus vite et avaient accès à l'Élevage. Avec la mise à jour 34055, le bonus est passé à 15,76 % plus vite, mais ils ont perdu l'accès à l'Élevage.",
+    "Teutons : avec la mise à jour 36906, les Paladins gagnent +2 d'armure de mêlée.",
+    "Bulgares : ils avaient à l'origine accès au Paladin. Avec la mise à jour 36906, ils n'y ont plus accès."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Lituaniens : avec la mise à jour 51737, l'accès au Haut fourneau est perdu."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Perses : avec la mise à jour 95810, ils perdent l'accès aux Paladins, remplacés par les Savaran."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le coût de l'amélioration du Paladin, 1 300 de nourriture et 750 d'or, est le troisième plus gourmand en nourriture du jeu (seuls les Éléphants de guerre et les Onagres en demandent plus).",
+  "Le Paladin du jeu s'inspire des Douze Pairs de Charlemagne, tels que la fiction les a romancés.",
+  "Le titre latin d'origine palatinus (officier du palais) a évolué en titre médiéval de comte palatin. Un nom plus juste et plus large pour ces cavaliers lourds de mêlée du jeu serait chevalier allodial (un chevalier qui détient ses propres terres, au lieu de tenir un fief concédé par un noble de rang supérieur, et qui ne doit donc ni redevance ni service à personne).",
+  "Des chevaliers allodiaux existaient dans le royaume médiéval d'Angleterre (y compris au pays de Galles, conquis et annexé depuis 1283) ; il est donc historiquement inexact (bien que compréhensible du point de vue de l'équilibrage) que les Britanniques n'aient pas de Paladins.",
+  "Toutes les civilisations qui ont accès au Paladin ont aussi accès au Hallebardier.",
+  "Les Francs dans le patch 1.0 sont la seule exception à cette règle. Il n'y a plus eu de civilisation de ce genre depuis.",
+  "Le Paladin a une vitesse d'attaque plus lente (1,9) que ses prédécesseurs (1,8), à cause d'un changement fait dans une alpha de The Age of Kings, où les Chevaliers et les Cavaliers avaient une vitesse d'attaque de 2. Cela a été modifié, mais la vitesse d'attaque des Paladins n'a pas été changée.",
+  "Avant la Definitive Edition, la lignée du Chevalier était l'une des quatre unités du jeu sans aucun bonus d'attaque inné (les autres étant le Milicien, le Boyard et le Navire tortue).",
+  "À divers moments, le Paladin a été l'unité non régionale la plus exclusive du jeu.",
+  "Avant The African Kingdoms, ce titre revenait à l'Onagre de siège. Avec sa sortie, le Paladin est devenu l'unité la plus exclusive du jeu, remplaçant l'Onagre de siège, disponible pour huit civilisations seulement.",
+  "Avec la mise à jour 36906, le Paladin a repris le titre d'unité la plus exclusive du jeu, jusqu'à la sortie de Lords of the West qui a rétabli l'égalité.",
+  "Après que les Siciliens ont obtenu l'Onagre de siège, le Paladin a retrouvé le titre. Avec Lords of the West, le Paladin était à égalité avec le Chamelier lourd comme unité la plus exclusive du jeu, disponible pour onze civilisations seulement.",
+  "Cela a encore changé avec la sortie de Dynasties of India, lorsque la nouvelle civilisation des Gurjaras a eu accès au Chamelier lourd et non au Paladin.",
+  "Depuis The Mountain Royals, le Paladin n'est disponible que pour dix civilisations.",
+  "Toutes les civilisations qui ont accès au Paladin ont des liens avec l'Europe. Les Paladins sont donc une sorte d'unité régionale pour les civilisations européennes (puisque les autres civilisations ont généralement d'autres unités régionales).",
+  "Bien qu'étant une civilisation d'Asie centrale, les Coumans se sont installés en Europe au XIIIe siècle, plus précisément en Hongrie et en Bulgarie.",
+  "Bien qu'originaires d'Asie, les Huns, qui ont l'architecture d'Europe centrale, sont venus en Europe en envahisseurs, où ils ont formé leur empire.",
+  "Avant The Mountain Royals, les Perses étaient la seule exception à cette règle. Avec l'extension, l'amélioration Paladin des Perses a été remplacée par le Savaran, une amélioration unique du Cavalier, car les développeurs trouvaient le Paladin trop européen.",
+  "Avant la mise à jour 34055, le Paladin lituanien atteignait 23 d'attaque avec les cinq reliques et pouvait tuer tous les Hallebardiers en trois coups. Seuls les Piquiers vikings survivaient au quatrième coup.",
+  "Un Paladin teuton entièrement amélioré est à égalité avec le Chamelier lourd gurjara pour la troisième meilleure armure de mêlée des unités d'Écurie, après la Cavalerie Hei Guang des Wei et son amélioration (10), ainsi que pour la cinquième meilleure armure de mêlée de toute la cavalerie (7), derrière le Monaspa d'élite (8), la Cavalerie Hei Guang et son amélioration (10), et le Boyard d'élite (11).",
+  "Dans la Definitive Edition, les montures du Cavalier et du Paladin ont des pattes touffues, ce qui est une caractéristique courante des chevaux de trait. Pourtant, les plus puissants destriers de guerre médiévaux étaient dessinés avec peu de poils sur le bas des jambes.",
+  "The Last Khans devait être une extension centrée sur le Paladin (ou plus généralement sur la cavalerie lourde)[Citation nécessaire].",
+  "Avec la mise à jour 36906, les Bulgares sont devenus la première civilisation du jeu à perdre l'accès au Paladin. Ils ont néanmoins conservé leur identité de cavalerie lourde en recevant en échange les Étriers pour profiter à leur lignée du Chevalier. Ils ont de toute façon toujours le Konnik, qui est aussi une unité de cavalerie lourde.",
+  "Les Tatars étaient la seule civilisation introduite dans The Last Khans à ne pas avoir accès au Paladin à l'origine. Ils compensaient toutefois avec leur unité unique, le Keshik, dont les statistiques rivalisaient à l'origine avec celles du Paladin, à 30 points de vie et 1 d'armure de mêlée près jusqu'à la mise à jour 34055. Avec cette mise à jour, ils sont devenus la seule civilisation de l'extension à ne pas se concentrer sur la cavalerie lourde, mais sur les Archers de cavalerie.",
+  "Parmi les trois seules civilisations disposant de toutes les technologies économiques, deux (les Bourguignons et les Byzantins) ont accès au Paladin, tandis que la troisième (les Perses) a accès au Savaran.",
+  "Les seules extensions où ont été introduites des civilisations ayant accès au Paladin sont The Conquerors, The Forgotten, The Last Khans et Lords of the West."
+ ]
+}

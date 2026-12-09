@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Rider (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Rider_(Age_of_Empires_II)",
+ "visao": [
+  "Der Kamelreiter (vor der Definitive Edition Kamel genannt) ist eine Kavallerieeinheit in Age of Empires II, die im Stall ausgebildet werden kann, sobald die Ritterzeit erreicht ist. Er ist gut gegen Kavallerie. Jede Zivilisation, die Zugang zu Kamelreitern hat (außer den Kumanen), kann sie zu Schweren Kamelreitern verbessern.",
+  "Bei den Gurjara wird der Kamelspäher beim Erreichen der Ritterzeit kostenlos zum Kamelreiter verbessert, gilt aber weiterhin als Spähereinheit. Er hat daher die besondere, ein- und ausschaltbare Fähigkeit Automatisch Spähen und kann zudem keine scheuen jagdbaren Tiere wie Hirsche angreifen; vor einem Update war das nur eine Einschränkung des Kamelspähers zu Spielbeginn. Beides gilt nicht für Kamelreiter anderer Zivilisationen.",
+  "Der Kamelreiter hat einen Angriff von 15 gegen Kavallerie (vor Rüstung), was für eine Einheit der Ritterzeit bemerkenswert hoch ist. Kameleinheiten sind der drittschnellste Landeinheitentyp in Age of Empires II und werden nur von der Leichten Kavallerie und den Shrivamsha-Reitern übertroffen. Kavallerie kann Pikenieren wegen ihrer Geschwindigkeit leichter entkommen als Kamelreitern; während Pikeniere Kavallerie oft nur verscheuchen können, können Kamelreiter sie verfolgen und erledigen. Kamelreiter gegen Zivilisationen einzusetzen, die auf berittene Einheiten setzen, wie Berber, Franken, Mongolen, Perser und Sarazenen, bringt oft großartige Ergebnisse. Die Verbesserung zum Schweren Kamelreiter in der Imperialzeit hilft ihnen, Schritt zu halten.",
+  "Kamelreiter setzt man am besten nur gegen Nahkampf-Kavallerie oder für Hinterhalte gegen Gruppen berittener Bogenschützen ein. Pikeniere und Elite-Plänkler können berittenen Bogenschützen zwar schweren Schaden zufügen, aber nur Kamelreiter können ihnen einen Kampf aufzwingen. Wegen der schwachen Rüstung und des niedrigen Grundangriffs der Kamelreiter sind sie gegenüber Infanterie und Fußbogenschützen im Nachteil. Außerdem verlieren sie ihren Bonus gegen den widerstandsfähigen Kataphrakten, der eine besondere Verteidigung gegen Anti-Kavallerie-Angriffsboni hat.",
+  "Man sollte beachten: Obwohl Pikeniere Nahkampf-Kavallerie kosteneffizient besiegen, können Kamelreiter die meiste Nahkampf-Kavallerie erfolgreich im Duell bezwingen und eine Schlacht mit gleicher Anzahl gewinnen. Kamelreiter schneiden gegen Kavallerie tendenziell besser ab als Pikeniere, weil sie dank überlegener Angriffsgeschwindigkeit und Trefferpunkten mehr Angriffe landen. Ist Gold knapp, sollte man jedoch stattdessen Pikeniere einsetzen."
+ ],
+ "historia": [
+  "Das Kamel war in den Wüstenregionen der Welt ein nützliches Reittier für Krieger, weil es sich schnell über Sand bewegen konnte und lange ohne Wasser auskam. Außerdem scheuten Pferde vor der Anwesenheit von Kamelen zurück. Die Sarazenen nutzten Kamele während der Kreuzzüge gut; Kamelreiter tauchten aus der Wüste auf, um Außenposten und Karawanen der Kreuzfahrer zu überfallen, und zogen sich dann in Gelände zurück, das Pferde nicht überqueren konnten."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Die Einheit heißt Kamel.",
+    "Kamele haben einen Grundangriff von 5.",
+    "Kamele haben einen Angriffsbonus gegen Kavallerie von +10.",
+    "Kamele benötigen 29 Sekunden Ausbildungszeit.",
+    "Kamele haben eine Bewegungsgeschwindigkeit von 1,4.",
+    "Kamele haben 4 Sichtweite.",
+    "Kamele gehören zur Kavallerie und erleiden daher Bonusschaden durch Anti-Kavallerie-Angriffe.",
+    "Die Verbesserung zum Schweren Kamelreiter benötigt 125 Sekunden.",
+    "Chinesen: Die Chinesen haben Zugang zur Kamelreiter-Linie."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Kamele werden in 22 Sekunden ausgebildet.",
+    "Kamele haben eine Bewegungsgeschwindigkeit von 1,45.",
+    "Kamele werden aus der Rüstungsklasse Kavallerie entfernt und der Rüstungsklasse Schiffe zugeordnet (fortan Rüstungsklasse Schiffe und Kamele genannt). Dadurch erleiden sie neue Anti-Schiffs-Angriffe (Bonusschaden von Schiffen und Verteidigungsanlagen) und Anti-Kamel-Angriffe, wobei Letztere fast die Hälfte der Anti-Kavallerie-Angriffe betragen. Kamele erhalten außerdem einen Angriffsbonus von +5 gegen diese Klasse."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Kamele haben einen Grundangriff von 6.",
+    "Kamele haben einen Angriffsbonus gegen Kavallerie von +9.",
+    "Die Verbesserung zum Schweren Kamel benötigt 105 Sekunden."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Die Schiffsrüstung wird in die Rüstungsklasse Schiffe und die Rüstungsklasse Kameleinheiten aufgeteilt, damit Schiffe und Verteidigungsanlagen nur noch gegen Schiffe, aber nicht mehr gegen Kamele besonders gut sind. Folglich wurden diese Angriffsboni gegen Kamele auf 0 bzw. +1 gesenkt."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Mit dem Patch 5.8 wird die Rüstungsklasse Fischkutter von der Rüstungsklasse Schiffe getrennt. Kamele haben gegen die neue Rüstungsklasse denselben Bonus wie gegen die Rüstungsklasse Schiffe."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Die Einheit wird in Kamelreiter umbenannt."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit dem Update 61321 wird die Sichtweite auf 5 erhöht.",
+    "Gurjara: Nur der aus dem Kamelspäher zu Spielbeginn verbesserte Kamelreiter hat die Fähigkeit Automatisch Spähen."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjara: Mit dem Update 111772 haben alle Kamelreiter die Fähigkeit Automatisch Spähen."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chinesen: Mit dem Update 141935 verlieren die Chinesen den Zugang zur Kamelreiter-Linie."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit dem Update 169123 wird die Rüstungsklasse Fischkutter überflüssig, und Kamelreiter haben keinen Bonus mehr gegen sie."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Kamelreiter ist eine der wenigen Einheiten, deren Verfügbarkeit streng geografisch bestimmt ist. Kamele wurden von der Antike bis in die Gegenwart von verschiedenen Armeen zwischen dem Mittelmeer und Indien eingesetzt. Ob die Mongolen und Chinesen Kamele im Kampf einsetzten, ist nicht bekannt, für Transport, Handel und Nahrung nutzten sie sie aber sicherlich.",
+  "Während die Chinesen die Kamelreiter-Linie verloren haben, hat eine andere fernöstliche Zivilisation, die Kitan, Zugang zu ihr. Obwohl die Länder des Liao-Reiches für die Kamelzucht nicht geeignet waren, könnten die Kara-Kitai, die nach Zentralasien wanderten, Kamele genutzt haben, wenn auch nicht hauptsächlich für Kriegszwecke. Die Tanguten (eine weitere Zivilisation des sinisierten Raums, die in die Kitan eingegliedert wurde) setzten Kamele historisch jedoch im Krieg ein, darunter auch Katapulte, die auf Kamelen montiert waren.",
+  "Von Rise of the Rajas bis zur Veröffentlichung von Dynasties of India stand der Kamelreiter allen Zivilisationen mit den Gebäudestilen Naher Osten, Afrika und Zentralasien zur Verfügung. Der ostasiatische Gebäudestil war der einzige, der sowohl Zivilisationen mit Kamelreiter (Mongolen, Chinesen) als auch ohne Kamelreiter (Koreaner, Japaner, Vietnamesen) umfasste.",
+  "In Age of Empires II: Definitive Edition wurden die Byzantiner auf den mediterranen Gebäudestil umgestellt, womit sie die einzige Kamelreiter-Zivilisation mit diesem Stil (oder überhaupt einem europäischen Gebäudestil) sind.",
+  "In Dynasties of India steht der Kamelreiter auch dem südasiatischen Gebäudestil teilweise zur Verfügung: Die Hindustani und Gurjara haben Zugang, die Bengalen und Draviden nicht.",
+  "Keine der in The Conquerors und The Forgotten (Letztere seit Dynasties of India) eingeführten Zivilisationen hat Zugang zu (Schweren) Kamelreitern. Das Fehlen von Kamelreitern in späteren Erweiterungen ist nicht auffällig, da sie regional bedingt sind.",
+  "Die Mongolen und Chinesen importierten domestizierte Trampeltiere (Baktrische Kamele), die in den Steppen Zentralasiens heimisch sind, da das gebräuchlichere einhöckrige Dromedar ursprünglich aus Arabien stammt. Beide dürften von Händlern der Seidenstraße geritten worden sein.",
+  "Obwohl das Baktrische Kamel im nördlichen Kaukasus heimisch war und von Georgiern und Armeniern für zivile und militärische Zwecke genutzt wurde, hat keine der beiden Zivilisationen Zugang zum Kamelreiter.",
+  "Im Spiel werden Sarazenische Mamelucken auf Baktrischen Kamelen reitend dargestellt, obwohl das historisch ungenau ist, da die meisten Mamelucken Pferde ritten und die Minderheit, die Kamele ritt, Dromedare nutzte. Diese ungenaue Darstellung ergab sich möglicherweise aus dem Bedürfnis der Entwickler, arabische Mamelucken von gewöhnlichen Kamelreitern zu unterscheiden.",
+  "Kamelreiter sind eine von drei militärischen Landeinheiten, die beim Erzeugen nicht das übliche Militärgeräusch machen; die anderen sind Triboks und Brandkamele.",
+  "Der Kamelreiter macht dieselben Soundeffekte wie der Kamelreiter aus Age of Empires.",
+  "Die Einheiten der Kamelreiter-Linie sind die einzigen gewöhnlichen Kavallerieeinheiten ohne Grunddurchschlagsrüstung.",
+  "Die Kumanen sind die einzige Zivilisation, die Zugang zum Kamelreiter hat, aber den Schweren Kamelreiter nicht besitzt.",
+  "Die Kumanen sind die einzige Zivilisation mit Kamelreitern, der technisch Pferdehaltung fehlt. Der Zivilisationsbonus der Kumanen gleicht das Fehlen von Pferdehaltung in der Ritterzeit jedoch genau aus und in der Imperialzeit mehr als aus. Daher haben praktisch alle Kamelreiter-Zivilisationen Zugang zu Pferdehaltung.",
+  "Der Soundeffekt, wenn Kamele getötet werden, ist derselbe, der in Doom verwendet wird, wenn Imps getötet werden."
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jarl (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Jarl_(Age_of_Empires_II)",
+ "visao": [
+  "Der Jarl ist die Einzigartige Einheit der Waräger in Age of Empires II: Definitive Edition - The Viking Sagas. Er ist eine Kavallerieeinheit mit einem Nahkampfangriff aus der Distanz, bei dem er Äxte auf gegnerische Einheiten schleudert, und ist stark gegen Infanterie.",
+  "Jarle können in der Imperialzeit zu Elite-Jarlen aufgewertet werden.",
+  "Jarle werden ähnlich wie Mamelucken verwendet: Sie sind Fernkampfkavallerie, die Nahkampfschaden verursacht, haben aber Bonusschaden gegen Infanterie statt gegen Kavallerie. Mit Hit-and-Run-Taktiken stellt Infanterie daher im Allgemeinen keine Gefahr für sie dar, wobei Pikeniere eine Bedrohung bleiben, wenn die Jarle ihre Stellung halten. Ihr Nahkampfangriff erlaubt es ihnen außerdem, Belagerungswaffen beträchtlichen Schaden zuzufügen, doch einen Onager oder eine Gruppe von Skorpionen anzugreifen bleibt riskant. Im Kern sind Jarle in nahezu jeder Situation besser als Berittene Armbrustschützen der Waräger, doch die Berittenen Armbrustschützen der Waräger bleiben aufgrund ihrer Holzkosten und der Ausbildung am Schießstand die bessere Wahl, um sie früher in Massen einzusetzen.",
+  "Gegen andere Einheiten sind Jarle aufgrund ihres durchschnittlichen Angriffs und ihrer für eine Kavallerieeinheit unterdurchschnittlichen Durchschlagsrüstung weniger beeindruckend. Fußbogenschützen und berittene Bogenschützen sind wegen ihrer überlegenen Reichweite effektiv gegen sie, und schwere Kavallerie kann den Schaden im Allgemeinen einstecken und sie einholen. In großen Gruppen werden Jarle jedoch für beide zu einer spürbaren Bedrohung, da die meisten Fernkampf- und Kavallerieeinheiten eine geringe Nahkampfrüstung haben, während Jarle den Vorteil der Beweglichkeit besitzen, um Kämpfe zu erzwingen und sich aus ungünstigen Gefechten zurückzuziehen; ihre ordentliche Reichweite hilft ihnen, aus sicherer Entfernung Schaden anzurichten. Zum Beispiel können 16 Elite-Jarle einen gewöhnlichen Chevalier mit einem Schuss töten, während 20 dasselbe bei einem gewöhnlichen Paladin schaffen, was deutlich weniger ist als das, was Berittene Bogenschützen (oder Bolasreiter) brauchen. Gegen Arbalestenschützen brauchen Elite-Jarle nur vier Treffer.",
+  "Kamelreiter sind dank Bonusschaden und hoher Geschwindigkeit eine ernste Bedrohung, ebenso verschiedene Einzigartige Einheiten wie Mamelucken und Genueser Armbrustschützen (wegen ihres Bonusschadens); ein weiterer bemerkenswerter Konter ist der Bojar dank seiner hohen Nahkampfrüstung. Jarle können Bojaren wegen ihrer höheren Geschwindigkeit in den meisten Fällen dennoch umkreisen. Monaspas gehören zu ihren wichtigsten Kontern, nicht nur wegen ihrer Nahkampfrüstung, sondern auch wegen des hohen Schadens, den sie in Massen erreichen können, sowie ihrer Regeneration und Bewegungsgeschwindigkeit. Mönche sind ebenfalls eine große Gefahr für Jarle: Sie brauchen mindestens 4 Schüsse, um einen Mönch mit Heiligkeit zu töten, und riskieren daher, bekehrt zu werden, bevor sie diese ausschalten können.",
+  "Jarle lassen sich dank ihres Nahkampfschadens aus der Distanz ähnlich wie Berittene Bogenschützen als schlagkräftige Plündereinheit einsetzen: Dorfbewohner sterben nach 4 Treffern (3 bei den Elite-Jarlen), und die Waräger profitieren stärker von Zuchtauswahl. Ihre geringere Durchschlagsrüstung wird jedoch zum Problem, wenn sie unter Beschuss gegnerischer Verteidigungsgebäude geraten. Jarle in Massen auszubilden kann schwierig sein, da sie viel Nahrung kosten (besonders in der Ritterzeit), eine Burg voraussetzen und für eine Einzigartige Einheit eine lange Ausbildungszeit haben. Im Vergleich zum Mameluck sind Jarle durch ihre geringeren Goldkosten in der Imperialzeit jedoch weitaus leichter zu produzieren und zu unterhalten.",
+  "Jarle können von den starken Stalleinheiten der Waräger unterstützt werden, die ebenfalls stärker von Zuchtauswahl profitieren; Chevaliers sind mit dem Trampelschaden aus dem Vendelvermächtnis eine starke Option."
+ ],
+ "historia": [
+  "Jarle waren charismatische Häuptlinge, deren Macht oft mit der örtlicher Könige konkurrierte. Als Vorbilder der skandinavischen Kriegerkultur führten sie auf dem Schlachtfeld mit gutem Beispiel voran; ihre Taten beflügelten ihre Kriegerscharen und entmutigten ihre Gegner. Die Skeggox („Bartaxt“) war eine vielseitige Waffe, die geschwungen oder geworfen werden konnte und eigens dafür entworfen war, Gegner zu behindern, indem sie sich in deren Schilden, Waffen oder Gliedmaßen verhakte."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Bei Veröffentlichung hatten (Elite-)Jarle die Heldenrüstungsklasse. Mit Update 188329 wurde sie entfernt."
+   ]
+  }
+ ],
+ "trivia": [
+  "Obwohl er kein Held ist, hatte der Jarl anfangs die Heldenrüstungsklasse. Der Grund war, dass er auf der bereits bestehenden Helden-Einheit Jarl basierte, die mit der Veröffentlichung von The Viking Sagas in Nordischer Häuptling umbenannt wurde.",
+  "Das hatte in normalen Partien keine spielerischen Auswirkungen, da keine ausbildbare Einheit einen Bonus gegen diese Klasse hat.",
+  "Wenn die Elite-Version untätig herumsteht, wirft sie ihre Axt manchmal in die Luft und fängt sie wieder auf.",
+  "Der Elite-Jarl trägt einen Vendel-Helm, eine Lamellenrüstung im Stil der Steppennomaden und einen Skjöld-Schild, der dem Symbol der Zivilisation der Waräger stark ähnelt."
+ ]
+}

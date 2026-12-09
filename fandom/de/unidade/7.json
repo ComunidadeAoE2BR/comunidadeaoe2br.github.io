@@ -1,0 +1,87 @@
+{
+ "tipo": "unidade",
+ "titulo": "Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "Der Plänkler ist eine Fußbogenschützen-Einheit gegen Bogenschützen in Age of Empires II, die im Schießstand ausgebildet werden kann. Plänkler ähneln dem Schleuderer in Age of Empires.",
+  "Plänkler sind gegen alles außer Bogenschützen und Speerkämpfer sehr schwach. Mit ihrem schwachen und langsamen Angriff sowie der Mindestreichweite richten sie gegen Infanterie und Kavallerie fast keinen Schaden an. Ihr Angriffsbonus gegen Bogenschützen kann sie jedoch gegen jeden Gegner mit Bogenschützen wertvoll machen, besonders wenn die Zivilisationsboni des Spielers Infanterie oder schwere Kavallerie begünstigen. Ihre Rolle gegen Bogenschützen wird durch ihre beeindruckende Basis-Durchschlagsrüstung stark unterstützt, die den Schaden gegnerischer Durchschlagsangriffe erheblich verringern kann.",
+  "Sofern sie nicht als Antwort auf gegnerische Bogenschützen ausgebildet werden, sind Plänkler eine schlechte Fernkampfunterstützung. Daher sollte man auf die Ausbildung von Plänklern verzichten, außer die Gegner setzen stark auf Bogenschützen-Einheiten.",
+  "Da Plänkler kein Gold kosten, gelten sie als Wegwerfeinheiten und werden besonders im späten Spiel wichtig, wenn Gold knapp wird und die Spieler auf eine Holz- und Nahrungswirtschaft angewiesen sind. Wegen ihrer günstigen Kosten und der kurzen Bauzeit ist es (unter Umständen) außerdem möglich, den Gegner allein durch schiere Masse zu überwältigen.",
+  "Obwohl Plänkler gegen Speerkämpfer Bonusschaden verursachen, können Speerkämpfer ihre Mindestreichweite ausnutzen. In kleiner Zahl können Speerkämpfer Plänkler besiegen, in großen Gruppen gewinnen aber die Plänkler."
+ ],
+ "historia": [
+  "Viele Armeen des Mittelalters setzten leicht gepanzerte Plänkler zur Unterstützung der Hauptkampftruppe aus gepanzerten Kämpfern ein. Sie waren schwer zu kontrollieren und auf dem Schlachtfeld von geringem Wert, doch einige Armeen setzten sie wirkungsvoll ein. Plänkler wurden vor der Hauptschlachtlinie aufgestellt und griffen den Feind mit Bögen, Schleudern und Wurfspeeren an. Die Absicht war, die feindliche Streitmacht zu stören und Verluste zu verursachen, bevor die Hauptschlachtlinien aufeinandertrafen. Die Plänkler zogen sich dann an die Seite der Hauptschlacht zurück und belästigten den Feind, wo es sich anbot. Sie konnten auch bei der Verfolgung eines geschlagenen Feindes nützlich sein, da sie sich schneller bewegen konnten als Männer in Rüstung. Gerieten sie jedoch in einen Kampf gegen Schwertkämpfer, konnten sie nicht standhalten und flohen schnell.",
+  "Plänkler waren Infanterie- oder sogar Kavalleriesoldaten, die vor oder neben einem viel größeren Verband eigener Truppen eingesetzt und in einer Plänklerlinie aufgestellt wurden, um den Feind zu belästigen oder die eigenen Truppen vor ähnlichen Angriffen des Feindes zu schützen. Sie waren meist leicht gepanzert, damit sie sich schnell über das Schlachtfeld bewegen konnten, und hatten gewöhnlich Fernwaffen mit größerer Reichweite. In früheren Schlachten waren Plänkler oft der Pöbel, der zu Beginn einer Schlacht auf das Schlachtfeld geworfen und dann von der Kavallerie beider Seiten überrannt wurde. Mit der Entwicklung der Kriegsführung wurden Plänkler jedoch zu einer wertvollen Ressource, die fliehende Armeen bedrängte und Beute machte."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Plänkler haben keinen besonderen Angriffsbonus gegen Speerkämpfer, Berittene Bogenschützen und Mamelucken.",
+    "Die Aufrüstung zum Elite-Plänkler kostet 250 Holz, 160 Gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Plänkler erhalten einen Angriffsbonus von +2 gegen Speerkämpfer. Mit Patch 1.0b wurde er auf +3 erhöht."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italiener: Pavese gewährt Plänklern +1 Nahkampf-/+1 Durchschlagsrüstung."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Mit Patch 4.8 kostet die Aufrüstung zum Elite-Plänkler 200 Holz, 100 Gold.",
+    "Äthiopier: Anfangs feuerten alle Fußbogenschützen 15% schneller. Mit Patch 4.8 haben Plänkler keine erhöhte Feuerrate mehr.",
+    "Italiener: Mit Patch 4.8 wirkt Pavese nicht mehr auf Plänkler."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Die Kosten der Aufrüstung zum Elite-Plänkler wurden auf 230 Holz, 130 Gold erhöht.",
+    "Litauer: Anfangs gewährt Turmschilde +1 Durchschlagsrüstung. Mit Update 36906 gewährt es +2 Durchschlagsrüstung."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: Hul’che-Speerschleuderer wird eingeführt und ersetzt Obsidianpfeile; Hul’che-Speerschleuderer verbessert Plänkler, indem sie ein zweites Geschoss werfen."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Plänkler verursachen nun 0 Bonusangriff gegen Berittene Bogenschützen, was zu zusätzlichem Schaden beim Angriff auf Einheiten mit negativen Werten bei der Rüstung gegen Berittene Bogenschützen führt, etwa Elefantenbogenschützen.",
+    "Inka:",
+    "Mit Update 61321 gibt der neue Teambonus Plänklern +2 Sichtweite.",
+    "Mit Update 81058 wird der Teambonus ersetzt.",
+    "Mit Update 81058 erhalten Plänkler eine neue gleichnamige Rüstungsklasse Plänkler."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015 wurde die Ausbildungszeit des Plänklers von 22 Sekunden auf 26 Sekunden erhöht."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 erhalten Plänkler +2 Bonusangriff gegen Mamelucken."
+   ]
+  }
+ ],
+ "trivia": [
+  "Plänkler sind die drittgünstigsten aller Militäreinheiten, gleichauf mit der Speerkämpfer-Linie. Sie kosten nur 60 Ressourcen und kein Gold und liegen nur hinter dem Flämischen Milizsoldaten und dem Karambitkämpfer (die 55 beziehungsweise 40 Ressourcen kosten, aber keine Wegwerfeinheiten sind).",
+  "Mit 2 hat der Plänkler zusammen mit dem Rammbock den schwächsten Basisangriff aller Landeinheiten.",
+  "Mit 30 hat der Plänkler außerdem die zweitwenigsten Trefferpunkte aller Militäreinheiten, hinter den 20 des Schwarzholz-Bogenschützen und gleichauf mit dem Bogenschützen und dem Karambitkämpfer.",
+  "Mittelalterliche Plänkler waren im Allgemeinen mit Armbrüsten und Langbögen bewaffnet. Ein treffenderer Name für die Einheit wäre \"Speerwerfer\".",
+  "Seit The Last Chieftains haben alle indianischen Zivilisationen außer den Muisca und Tupi eine einzigartige Technologie der Ritterzeit, die die Kampfstärke von Plänklern verbessert."
+ ]
+}
