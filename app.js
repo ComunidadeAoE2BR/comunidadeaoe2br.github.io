@@ -379,7 +379,7 @@
     }
   }
   function htmlJog(p) {
-    const civ = p.civImageUrl ? `<img src="${esc(p.civImageUrl)}" alt="${esc(p.civName)}" title="${esc(p.civName)}" loading="lazy">` : "";
+    const civ = p.civImageUrl ? `<a class="jog-civ" href="civ.html?c=${esc(p.civ)}"><img src="${esc(p.civImageUrl)}" alt="${esc(p.civName)}" title="${esc(p.civName)}" loading="lazy"></a>` : "";
     const foto = p.avatarHash && p.avatarHash !== PADRAO ? `<img class="av" src="https://avatars.akamai.steamstatic.com/${esc(p.avatarHash)}_medium.jpg" alt="" loading="lazy">` : avatar(p.profileId, p.name).replace(' data-pid="' + p.profileId + '"', "");
     return `<div class="jog ${p.country === "br" ? "br" : ""}">${civ}${foto}<span class="n">${bandeira(p.country)} <a href="${perfil(p.profileId)}">${esc(p.name)}</a></span><span class="rt">${p.rating ?? ""}</span></div>`;
   }

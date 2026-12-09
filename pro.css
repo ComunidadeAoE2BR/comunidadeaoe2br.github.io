@@ -826,3 +826,56 @@ body[data-modelo="b"] .bt-res-grade { grid-template-columns: minmax(0, 1fr) minm
   .jg-m-topo { flex-wrap: wrap; }
   .jg-rep { margin-left: auto; }
 }
+
+/* fandom: páginas de civ e unidade (civ.html, unidade.html, civs.html, unidades.html; wiki.js) */
+.wk .olho { margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ac); }
+.wk-topo { display: grid; grid-template-columns: auto 1fr auto; gap: 20px; align-items: center; padding: 22px; border-radius: 20px; background: var(--sup); border: 1px solid var(--linha); }
+.wk-ic { width: 96px; height: 96px; object-fit: contain; }
+.wk-ic-u { border-radius: 16px; border: 2px solid var(--ac); background: var(--sup2); }
+.wk-nome h1 { margin: 0 0 6px; font-size: clamp(26px, 3.6vw, 38px); }
+.wk-voltar { font-size: 13px; color: var(--tx2); text-decoration: none; }
+.bloco a.wk-voltar { color: var(--tx2); }
+.wk-sec { margin-top: 30px; }
+.wk-sec h2 { margin: 0 0 12px; font-size: 20px; font-weight: 750; }
+.wk-sec p { margin: 0 0 12px; line-height: 1.65; color: var(--tx); max-width: 78ch; }
+.wk-aviso { margin: 18px 0 0; padding: 9px 14px; border-radius: 10px; background: var(--ac-suave); color: var(--tx2); font-size: 13px; }
+.wk-bonus { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.wk-card { padding: 14px 16px; border-radius: 16px; background: var(--sup); border: 1px solid var(--linha); }
+.wk-card h3 { margin: 0 0 8px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ac); }
+.wk-card ul, .wk-lista, .wk-dlc ul { margin: 0; padding-left: 18px; line-height: 1.55; }
+.wk-card li, .wk-lista li, .wk-dlc li { margin: 0 0 6px; }
+.wk-time { border-style: dashed; }
+.wk-era { margin: 0 0 16px; }
+.wk-era h3 { margin: 0 0 8px; font-size: 13px; color: var(--tx2); font-weight: 700; }
+.wk-us { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.bloco a.wk-u, .wk-u { display: flex; align-items: center; gap: 10px; padding: 6px 10px 6px 6px; border-radius: 12px; background: var(--sup); border: 1px solid var(--linha); color: var(--tx); text-decoration: none; font-size: 13.5px; line-height: 1.2; }
+.wk-u:hover { border-color: var(--ac); }
+.wk-u img { width: 36px; height: 36px; border-radius: 8px; flex: none; }
+.wk-uu { border-color: var(--ac); background: var(--ac-suave); }
+.wk-sts { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-top: 16px; }
+.wk-st { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-radius: 14px; background: var(--sup2); border: 1px solid var(--linha); }
+.wk-st span { font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--tx3); }
+.wk-st b { font-size: 22px; line-height: 1.1; display: flex; gap: 8px; flex-wrap: wrap; }
+.wk-r { display: inline-flex; align-items: center; gap: 3px; font-size: 17px; }
+.wk-r img { width: 20px; height: 20px; }
+.wk-sts + .miudo { margin: 8px 0 0; }
+.wk-civs { display: flex; flex-wrap: wrap; gap: 8px; }
+.wk-civs a { display: flex; align-items: center; gap: 8px; padding: 5px 12px 5px 5px; border-radius: 999px; background: var(--sup); border: 1px solid var(--linha); color: var(--tx); text-decoration: none; font-size: 13px; }
+.bloco .wk-civs a { color: var(--tx); }
+.wk-civs a:hover { border-color: var(--ac); }
+.wk-civs img { width: 28px; height: 28px; object-fit: contain; }
+.wk-civs-g { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); margin: 6px 0 20px; }
+.wk-civs-g a { border-radius: 14px; padding: 10px 12px; font-size: 14.5px; font-weight: 600; }
+.wk-civs-g img { width: 40px; height: 40px; }
+.wk-dlcs { display: flex; flex-direction: column; gap: 8px; }
+.wk-dlc { border-radius: 14px; background: var(--sup); border: 1px solid var(--linha); }
+.wk-dlc summary { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 16px; cursor: pointer; font-weight: 650; }
+.wk-dlc summary small { padding: 1px 9px; border-radius: 999px; background: var(--sup2); color: var(--tx2); font-size: 12px; font-weight: 600; }
+.wk-dlc ul { padding: 0 18px 12px 34px; }
+.wk-lic { margin: 34px 0 0; padding-top: 14px; border-top: 1px solid var(--linha); font-size: 12.5px; color: var(--tx3); }
+.wk h1 { margin: 0 0 8px; }
+@media (max-width: 720px) {
+  .wk-topo { grid-template-columns: auto 1fr; padding: 16px; gap: 14px; }
+  .wk-topo .btn { grid-column: 1 / -1; justify-self: start; }
+  .wk-ic { width: 64px; height: 64px; }
+}

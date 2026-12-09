@@ -14,12 +14,24 @@
   const ri = (k) => `<img class="ri" src="calc/img/r/${k}.webp" alt="">`;
   const RES = [["f", "food"], ["w", "wood"], ["g", "gold"], ["s", "stone"]];
   const civsOrd = Object.keys(B.civs).filter((c) => c !== "_").sort();
-  const escudo = (c) => c === "_" ? `<span class="esc esc-vazio">⚔</span>` : `<img class="esc" src="img/civs/${c.toLowerCase()}.webp" alt="">`;
+  const escudo = (c) => c === "_" ? `<span class="esc esc-vazio">⚔</span>` : `<a href="civ.html?c=${c.toLowerCase()}" title="${t("Sobre a civilização")}"><img class="esc" src="img/civs/${c.toLowerCase()}.webp" alt=""></a>`;
   const nomeCiv = (c) => c === "_" ? t("Sem civ") : c;
 
   let S = { era: 3, ex: [{ civ: "_", itens: [{ uid: 38, n: 10 }], off: [] }, { civ: "_", itens: [{ uid: 358, n: 10 }], off: [] }] };
   try { const g = JSON.parse(localStorage.getItem("batalha") || "null"); if (g && g.ex) S = g; } catch {}
   const salvar = () => { try { localStorage.setItem("batalha", JSON.stringify(S)); } catch {} };
+  // batalha.html?u=<id>[&c=<civ>] (vem da página da unidade): essa unidade no exército A
+  {
+    const q = new URLSearchParams(location.search), u = q.get("u");
+    if (u && B.unidades[u]) {
+      const c = Object.keys(B.civs).find((k) => k.toLowerCase() === (q.get("c") || "").toLowerCase());
+      const tem = (k) => B.civs[k].u.some(([x]) => x === +u);
+      const civ = c && tem(c) ? c : tem("_") ? "_" : Object.keys(B.civs).find(tem);
+      const e = (B.civs[civ].u.find(([x]) => x === +u) || [0, 4])[1];
+      S.ex[0] = { civ, itens: [{ uid: +u, n: 10 }], off: [] };
+      S.era = Math.max(S.era, e);
+    }
+  }
 
   const disponiveis = (civ) => B.civs[civ].u.filter(([, e]) => e <= S.era).map(([u]) => u);
   // melhorias que valem pra esse exército (civ tem, era alcança, alguma unidade usa), na ordem do jogo:

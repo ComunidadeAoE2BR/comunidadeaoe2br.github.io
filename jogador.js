@@ -12,7 +12,7 @@
   const linkJ = (id) => `jogador.html?id=${id}`;
   const replay = (m, pid) => `https://aoe.ms/replay/?gameId=${m}&profileId=${pid}`;
   const bandeira = (cc) => /^[a-z]{2}$/i.test(cc || "") ? `<img class="flag" src="https://flagcdn.com/w40/${cc.toLowerCase()}.png" alt="${esc(cc.toUpperCase())}" loading="lazy">` : "";
-  const civIc = (p) => `<img class="jg-civ" src="img/civs/${esc(p.civ)}.webp" alt="" title="${esc(p.civName)}" loading="lazy" onerror="this.onerror=null;this.src='${esc(p.civImageUrl || "")}'">`;
+  const civIc = (p) => `<a href="civ.html?c=${esc(p.civ)}"><img class="jg-civ" src="img/civs/${esc(p.civ)}.webp" alt="" title="${esc(p.civName)}" loading="lazy" onerror="this.onerror=null;this.src='${esc(p.civImageUrl || "")}'"></a>`;
   const MODO = { rm_1v1: "1v1 ranqueada", rm_team: "Time ranqueada", qp_rm_1v1: "Partida rápida 1v1", qp_rm_team: "Partida rápida em time",
     ew_1v1: "Empire Wars 1v1", ew_team: "Empire Wars em time", qp_ew_1v1: "Partida rápida Empire Wars 1v1", qp_ew_team: "Partida rápida Empire Wars em time",
     unranked: "Sem ranking", rm_1v1_console: "1v1 ranqueada (console)", rm_team_console: "Time ranqueada (console)" };

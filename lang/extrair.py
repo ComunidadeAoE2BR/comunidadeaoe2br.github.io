@@ -38,7 +38,12 @@ pg = ler("jogador.html"); P().feed(pg[pg.index("<body"):])
 m = re.search(r"<title>(.*?)</title>", pg); textos["__titulo_jogador"] = m.group(1)
 m = re.search(r'name="description" content="(.*?)"', pg); textos["__descricao_jogador"] = m.group(1)
 
-app = ler("app.js") + ler("reel.js") + ler("i18n.js") + ler("calc/calc.js") + ler("batalha/batalha.js") + ler("jogador.js")
+for nome in ("civ", "unidade", "civs", "unidades"):
+    pg = ler(nome + ".html"); P().feed(pg[pg.index("<body"):])
+    m = re.search(r"<title>(.*?)</title>", pg); textos["__titulo_" + nome] = m.group(1)
+    m = re.search(r'name="description" content="(.*?)"', pg); textos["__descricao_" + nome] = m.group(1)
+
+app = ler("app.js") + ler("reel.js") + ler("i18n.js") + ler("calc/calc.js") + ler("batalha/batalha.js") + ler("jogador.js") + ler("wiki.js")
 for m in re.finditer(r'\bt\(\s*"((?:[^"\\]|\\.)*)"', app): textos[json.loads('"' + m.group(1) + '"')] = "app"
 textos["Todas"] = "app"
 jg = ler("jogador.js"); jg = jg[jg.index("const MODO"):jg.index("const modo")]
