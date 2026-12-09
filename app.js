@@ -482,8 +482,14 @@
     const grupos = new Map();
     const claDe = new Map();   // lista de membros do próprio clã (config) vale mais que a tag do jogo
     for (const [cla, lista] of Object.entries(S.clasMembros || {})) for (const [id] of lista) claDe.set(id, cla);
+    // tag do clã no nome ("[bK] milho", "GAX | Six Seven") vale quando o campo de clã do jogo está vazio.
+    // A tag vira o nome que a maioria de quem usa ela tem no campo (PNLN -> PNLIN, RZ -> RAIZ, DKT -> DRKT)
+    const tagDe = (n) => { const m = /^\s*[\[(]\s*([^\])]{1,8}?)\s*[\])]|^\s*([A-Za-z0-9]{2,6})\s*\|/.exec(n || ""); return m ? (m[1] || m[2]).trim() : ""; };
+    const votos = new Map();
+    for (const p of br) { const tg = tagDe(p.name), c = (p.clan || "").trim(); if (tg && c) { const v = votos.get(tg) || new Map(); v.set(c, (v.get(c) || 0) + 1); votos.set(tg, v); } }
+    const apelido = (tg) => { const v = votos.get(tg); if (!v) return tg; const tot = [...v.values()].reduce((a, b) => a + b, 0), [c, n] = [...v].sort((a, b) => b[1] - a[1])[0]; return n >= 2 && n / tot >= 0.75 ? c : tg; };
     for (const p of br) {
-      const nome = (claDe.get(p.profileId) || p.clan || "").trim();
+      const nome = (claDe.get(p.profileId) || p.clan || apelido(tagDe(p.name)) || "").trim();
       if (!nome) continue;
       if (!grupos.has(nome)) grupos.set(nome, { todos: 0, ativos: [] });
       const g = grupos.get(nome); g.todos++;
