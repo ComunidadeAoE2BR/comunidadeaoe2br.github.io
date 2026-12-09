@@ -74,6 +74,11 @@ ok(r.returncode == 0, "conferir.py en saiu %d: %s" % (r.returncode, r.stdout[-30
 disp = json.load(io.open(os.path.join(AQUI, "disponivel.json"), encoding="utf-8"))
 ok("civ/franks" in disp.get("en", []) and "unidade/38" in disp.get("en", []), "disponivel.json sem o en: %r" % disp.get("en"))
 
+# nome dentro de título de DLC não é exigido
+_tab_en = nomes.oficiais("en"); _tab = nomes.oficiais("pt")
+ok(not conferir._item("Added in Knights of the Mediterranean.", "Adicionado em Knights of the Mediterranean.", "pt", "x", _tab_en, _tab), "titulo DLC")
+ok(conferir._item("Knights are strong.", "Os guerreiros são fortes.", "pt", "x", _tab_en, _tab), "titulo DLC")
+
 if falhas:
     print("FALHOU:"); [print(" -", x) for x in falhas]; sys.exit(1)
 print("PASS")

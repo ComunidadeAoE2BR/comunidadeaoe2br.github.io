@@ -1,0 +1,133 @@
+{
+ "tipo": "civ",
+ "titulo": "Huns",
+ "url": "https://ageofempires.fandom.com/wiki/Huns",
+ "visao": [
+  "Os Hunos são uma civilização da Europa Central introduzida em Age of Empires II: The Conquerors. Baseiam-se no Império Huno controlado por Átila, o Huno. No jogo, concentram-se na cavalaria, com ênfase em ataques rápidos no início da partida.",
+  "Os Hunos são uma civilização de cavalaria. Por isso, têm uma ampla árvore tecnológica de cavalaria, com acesso ao raro Paladino com todas as melhorias. Seu Tarkan pode ser muito útil graças à alta armadura de perfuração e ao dano contra todas as construções. Seus Arqueiros Montados também se destacam, com desconto de 10%/20% na Idade dos Castelos/Idade Imperial, respectivamente, mas os arqueiros a pé são um pouco fracos, sem Armadura Ar. de Anéis nem Arbalesteiros. Mesmo assim, a linha do Arqueiro tem bom valor para agressão no início e no meio da partida, principalmente combinada com as opções de cavalaria. Um grande motivo de sua ótima agressividade é o bônus das Casas: a economia de madeira e a possibilidade de não se preocupar com o limite de população ajudam muito na criação de unidades. Além da cavalaria e dos arqueiros, os Hunos também têm Aríetes de Cerco e Trabucos mais precisos, além de uma marinha adequada para mapas mistos depois da adição dos Drómons.",
+  "Com toda essa agressividade, os Hunos têm de se preocupar com várias fraquezas marcantes. Sua infantaria não tem Armadura de Placas nem o Campeão, o que a deixa bastante fraca no geral. Os Hunos ficam bem abaixo da média nos Monges (faltam Redenção, Xilogravura e Teocracia). Além das unidades de cerco já citadas, faltam várias unidades importantes: Onagros, Escorpiões Pesados e Canhões, além de Engenharia de Cerco. As defesas são péssimas, sem Muralha Fortificada, sem nenhuma melhoria da Torre de Vigia e sem a maioria das tecnologias que afetam estruturas. Por fim, suas opções limitadas dificultam enfrentar certas composições de exército, por exemplo Alabardeiros e Aríetes de Cerco.",
+  "Em suma, os Hunos fazem extremamente bem o que fazem: atacar rápido, arrasar e assediar o inimigo com forças poderosas e móveis. Como têm várias opções no início e no meio da partida, são especialmente fortes em mapas abertos. No final da partida, ainda têm Paladinos, Arqueiros Montados Pesados e Tarkans, todas unidades poderosas por mérito próprio, mas que tendem a ficar para trás."
+ ],
+ "bonus": [
+  "#uu",
+  "Tarkan: unidade de cavalaria que se destaca em arrasar estruturas defensivas.",
+  "#ut",
+  "Saqueadores: permite criar Tarkans no Estábulo.",
+  "Ateísmo: acrescenta 100 anos às contagens regressivas de vitória por Maravilha e Relíquias e reduz em 50% a geração de recursos das Relíquias para jogadores inimigos e neutros.",
+  "#cb",
+  "Começam o jogo com -100 de madeira, mas com o limite de população no máximo.",
+  "Em mapas Nômades, o primeiro Centro da Cidade gera um Cavalo Huno.",
+  "Arqueiros montados custam 10%/20% menos na Idade dos Castelos/Idade Imperial.",
+  "Trabucos têm +35% de precisão contra unidades e alvos pequenos.",
+  "#tb",
+  "Estábulos trabalham 20% mais rápido."
+ ],
+ "historia": [
+  "Os Hunos eram um povo nômade da região da Mongólia, na Ásia Central, que começou a migrar para o oeste no século III, provavelmente por causa de mudanças climáticas. Eram um povo de cavalos, muito hábil na guerra montada, tanto com lanças quanto com arcos. Deslocando-se com suas famílias e grandes rebanhos de cavalos e animais domesticados, migraram em busca de novas pastagens para se estabelecer. Por sua habilidade militar e disciplina, mostraram-se imparáveis, deslocando tudo o que encontravam pelo caminho. Eles puseram em movimento uma onda de migração à sua frente, pois outros povos se mudavam para sair do seu caminho. Esse efeito dominó de grandes populações contornou o osso duro de Constantinopla e do Império Romano do Oriente, transbordou sobre os rios Danúbio e Reno e, por fim, esmagou o Império Romano do Ocidente em 476.",
+  "Encontrando terras de seu agrado, os Hunos se estabeleceram na planície húngara, na Europa Oriental, fazendo de Szeged, às margens do rio Tisza, seu quartel-general. Precisavam de grandes extensões de pastagens para alimentar seus cavalos e outros animais. A partir dessa região de planícies, os Hunos controlaram, por aliança ou conquista, um império que acabou se estendendo dos montes Urais, na Rússia, até o rio Ródano, na França. Os Hunos eram cavaleiros soberbos, treinados desde a infância, e alguns acreditam que inventaram o estribo, fundamental para aumentar o poder de combate de um cavaleiro que investe com a lança apoiada. Inspiravam terror nos inimigos pela velocidade com que se moviam, trocando de pônei várias vezes por dia para manter o avanço. Uma segunda vantagem era seu arco composto recurvo, muito superior a tudo o que se usava no Ocidente. De pé sobre os estribos, podiam disparar para a frente, para os lados e para trás. Suas táticas se baseavam na surpresa, nos ataques-relâmpago e no terror que vinha em seguida. Eram um exército de cavalaria ligeira e sua estrutura política exigia um líder forte para mantê-los unidos em torno de um propósito. O auge do poder huno ocorreu sob o governo de Átila, que se tornou líder dos Hunos em 433 e iniciou uma série de ataques ao sul da Rússia e à Pérsia. Depois voltou sua atenção para os Bálcãs, causando terror e devastação suficientes em duas grandes incursões para ser subornado a ir embora. Em 450, voltou-se para o Império do Ocidente, cruzando o Reno ao norte de Mainz com talvez 100.000 guerreiros. Avançando por uma frente de 160 quilômetros, saqueou a maior parte das cidades do que hoje é o norte da França. O general romano Aécio reuniu um exército galo-romano e avançou contra Átila, que sitiava a cidade de Orléans. Na grande batalha de Châlons, Átila foi derrotado, embora não destruído. A derrota em Châlons é considerada uma das batalhas decisivas da história, que poderia ter significado o colapso da religião cristã na Europa Ocidental e talvez o domínio da região por povos asiáticos. Átila então invadiu a Itália, em busca de novos saques. Quando ele entrou na Itália, refugiados fugiram para as ilhas do litoral, fundando, segundo a tradição, a cidade de Veneza. Embora as forças romanas estivessem esgotadas e seu exército principal ainda estivesse na Gália, os Hunos também estavam fracos, desgastados por campanhas incessantes, doenças e fome na Itália. Em um encontro memorável com o papa Leão I, Átila concordou em se retirar. O império huno se desintegrou após a morte de Átila, em 453, sem nenhum líder forte com sua capacidade para mantê-lo coeso. Os povos subjugados se revoltaram e facções dentro do próprio grupo lutaram entre si pelo domínio. Eles acabaram desaparecendo sob uma onda de novos invasores, como os Ávaros, e sumiram da história.",
+  "Historicamente, os Hunos eram uma civilização sem origem discernível além das estepes da Ásia Central, mais ativa na Europa Oriental durante a Idade Média. São uma das poucas civilizações que invadiram a Europa Oriental e deslocaram muitas outras tribos \"bárbaras\", o que levou o Império Romano a desmoronar. Grande parte das representações dos Hunos no jogo se baseia em várias descrições romanas e em evidências arqueológicas limitadas, já que boa parte de sua civilização continua desconhecida até hoje.",
+  "No ano de 483, um ramo dos Hunos, os Hunos Brancos, invadiu os Persas e depois invadiu a Índia. Durante esse período, misturaram-se intensamente com as populações indo-iranianas, adquirindo um caráter mais civilizado. Assim, o governante persa Cavades I recuperou o trono da Pérsia com a ajuda dos Hunos. Na Índia, eles foram mortos pelos Turcos no ano de 528, enquanto na Pérsia Cosroes I, aliado aos Turcos, expulsou os Hunos estabelecidos no Irã. No ano de 563, foram massacrados por uma aliança turco-persa, que os forçou a formar uma série de pequenos Estados-tampão entre os dois impérios. No século VII, aliaram-se aos Persas para combater a invasão sarracena. No entanto, na batalha de Badguis, em 654, os Persas e os Hunos foram finalmente derrotados pelos Sarracenos.",
+  "Apesar de seu desaparecimento da história, os Hunos influenciaram muitas tribos e povos que surgiram na Europa nos séculos seguintes. Entre eles estão os Magiares, cujo exônimo \"húngaros\" vem da palavra latina para Hunos, e os Búlgaros, cujo lendário primeiro governante é identificado como Átila ou um descendente seu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Tarkans não Elite têm 90 pontos de vida e 7 de ataque.",
+    "Tarkans têm 2 de armadura de perfuração (3 para os de Elite).",
+    "Tarkans têm taxa de disparo de 2,1.",
+    "Tarkans têm velocidade de 1,35."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Desconto do Arqueiro Montado diminuído (25% (Idade dos Castelos)/30% (Idade Imperial) → 15%/25% mais baratos).",
+    "Galeão Canhoneiro removido da árvore tecnológica.",
+    "Guindaste de Esteira removido da árvore tecnológica.",
+    "Tarkans não Elite agora têm 100 pontos de vida e 8 de ataque."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Desconto dos Arqueiros Montados diminuído em 5% (15% (Idade dos Castelos)/25% (Idade Imperial) → 10%/20% mais baratos).",
+    "O custo de comida de Saqueadores foi trocado por um custo menor de madeira (500 de comida → 300 de madeira).",
+    "Com o patch 4.8:",
+    "Seteiras foi removida da árvore tecnológica.",
+    "Tarkans têm +1 de armadura de perfuração base (2 (padrão)/3 (Elite) → 3/4)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Com a atualização 37650, Suprimentos foi removida de sua árvore tecnológica."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 44725, a redução no custo da tecnologia Espiões/Traição do Ateísmo foi removida e substituída por 50% menos geração de recursos para Relíquias inimigas."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, o custo de ouro do Ateísmo foi trocado por um custo menor de madeira (500 de ouro → 300 de madeira)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Drómon adicionado à árvore tecnológica."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Os Hunos agora começam com um cavalo batedor único em mapas de estilo nômade assim que o Centro da Cidade inicial é concluído.",
+    "Com a atualização 99311, Tarkans têm velocidade de 1,4."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 111772, em Empire Wars, os Hunos agora começam sem a penalidade de -100 de madeira e sem as Casas pré-geradas.",
+    "Com a atualização 125283, a velocidade de movimento do Cavalo Huno que surge em mapas Nômades foi reduzida de 1,2 para 1,05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, Tarkans têm taxa de disparo de 1,9."
+   ]
+  }
+ ],
+ "trivia": [
+  "Não há base histórica para o ícone da civilização huna, pois os Hunos foram completamente apagados da história sem deixar vestígios de sua cultura. A imagem da interface do usuário pode ser uma representação do Turul, uma ave mítica das tradições húngaras. Algumas teorias e lendas afirmam que os húngaros descendem dos Hunos.",
+  "Segundo a Gesta Hunnorum et Hungarorum, o escudo de Átila era decorado com o símbolo do Turul.",
+  "Durante o desenvolvimento de The Conquerors, os Magiares (junto com os Hunos, os Suíços, os Habsburgos e os Eslavos) foram considerados para ser a nova civilização representando a Europa Oriental. No entanto, a equipe da Ensemble Studios acabou escolhendo os Hunos porque ficou impressionada com a história de Átila, o Huno, e porque os Magiares medievais são menos famosos que os Hunos.",
+  "Antes de serem introduzidos em The Conquerors, os Hunos apareciam no cenário Coming of the Huns de Age of Empires: The Rise of Rome, representados pela civilização hitita e, mais tarde, pela civilização Yamato em Age of Empires: Definitive Edition.",
+  "A Maravilha huna, o Arco de Constantino, foi na verdade construída pelo imperador romano Constantino, o Grande, um século antes da chegada dos Hunos à Europa. Sua aparência no jogo simboliza a ameaça que os Hunos representavam para Roma (embora nunca tenham tomado a própria cidade).",
+  "Além de se basearem nos Hunos históricos, os Hunos do jogo também são uma civilização guarda-chuva para vários povos nômades das estepes eurasiáticas da Antiguidade Tardia e do início da Idade Média, como os Alanos e os Ávaros, que são representados pelos Hunos na campanha de Átila, o Huno, e na Batalha Histórica Honfoglalás, respectivamente.",
+  "Apesar de ser uma civilização que se originou nas estepes e manteve um estilo de vida nômade durante toda a sua existência, os Hunos não têm acesso a Lanceiros das Estepes.",
+  "Os seguintes heróis disponíveis no Editor de Cenários têm os Hunos como tema: Átila, o Huno, e Bleda, o Huno.",
+  "Os Hunos do jogo possuem a linha completa do Cavaleiro, embora historicamente os Hunos usassem sobretudo cavalaria ligeira, pois valorizavam a mobilidade.",
+  "A mecânica dos Hunos de começar com o limite de população no máximo, sem precisar construir Casas, e seu forte foco em cavalaria podem ser comparadas às de outras civilizações nômades em jogos futuros, a saber os Lakota em Age of Empires III: The WarChiefs e os Mongóis em Age of Empires IV.",
+  "Antes de The Forgotten, os Hunos eram a escolha mais comum em mapas abertos por causa de seu bônus pouco convencional de não precisar de Casas e do desconto maior nos Arqueiros Montados, além do acesso decente e das melhorias para muitos tipos de unidade na Idade Feudal e na Idade dos Castelos, o que levava a maior parte das partidas a serem meras \"guerras de Hunos\".",
+  "Apesar de sua tecnologia única se chamar Ateísmo, os Hunos provavelmente eram religiosos. Acredita-se que Hunos, Mongóis, Magiares pré-cristãos, Búlgaros e Turcos e Cumanos pré-islâmicos compartilhassem a adoração de Tengri, uma religião comum nas estepes eurasiáticas. No entanto, a descrição da tecnologia no jogo fala de desconfiança e desinteresse pela religião organizada, e não de uma negação direta da existência de quaisquer deuses.",
+  "Apesar de adorarem Tengri, o Mosteiro huno tem o aspecto de uma igreja ortodoxa georgiana. Isso se deve ao uso do conjunto de arquitetura da Europa Central. Isso foi corrigido na atualização 141935, em que os Hunos recebem o oovo como modelo de Mosteiro e o Xamã de Tengri como modelo de Monge, para representar suas crenças religiosas.",
+  "Sua árvore tecnológica é semelhante à dos Magiares.",
+  "Assim como os Magiares, os Hunos têm tanto Paladinos quanto Arqueiros Montados de destaque, que podem compensar a maioria das fraquezas um do outro quando usados em conjunto.",
+  "Apesar de ser uma civilização que muito provavelmente se originou nas estepes da Ásia, os Hunos têm arquitetura da Europa Central.",
+  "Os Hunos são a única civilização da Europa Central que pode pesquisar Anel de Arqueria. Também são a única civilização da Europa Central com acesso a Táticas Partas.",
+  "Não está claro por que os Hunos têm um bônus de civilização que fortalece os trabucos: o tipo mais sofisticado de trabuco, o trabuco de contrapeso, foi desenvolvido na Alta Idade Média, muitos séculos depois do desaparecimento dos Hunos. No entanto, o tipo mais primitivo, o trabuco de tração, foi desenvolvido na China antes da Idade Média europeia e levado para o oeste pelos Ávaros no final do século VI d.C. Portanto, é possível que os Hunos do jogo também representem os Ávaros, uma civilização nômade distinta da qual pouco se sabe (assim como os Hunos).",
+  "De fato, os Hunos são usados no jogo para representar os Ávaros na versão Definitive Edition do cenário Honfoglalás.",
+  "Outro grupo étnico frequentemente associado aos Hunos, mas muito debatido, são os Xiongnu, uma confederação nômade do norte da China que existiu durante o período dos Três Reinos, em que as Manganelas eram comuns. A possível ligação é o motivo pelo qual o povo Wuhuan é representado pelos Hunos em um dos cenários dos Três Reinos, já que os Wuhuan eram frequentemente súditos da confederação Xiongnu.",
+  "Os Hunos e os Godos compartilham semelhanças tanto nos bônus quanto nos temas. Historicamente, os dois grupos estiveram envolvidos na queda do Império Romano do Ocidente e foram seus contemporâneos. No jogo, as unidades únicas das duas civilizações têm alta armadura de perfuração e se destacam em arrasar construções; cada uma tem um bônus que dá desconto em uma unidade central (Arqueiros Montados para os Hunos e infantaria para os Godos), um bônus que favorece a capacidade de população, um bônus de equipe que faz seus Estábulos e Quartéis, respectivamente, trabalharem 20% mais rápido e, além disso, tecnologias únicas (Saqueadores e Anarquia) que permitem criar suas unidades únicas nesses respectivos edifícios.",
+  "Segundo Sandy Petersen, o bônus de população dos Hunos foi criado para que eles se sentissem como \"nômades em fúria\", e muitos outros desenvolvedores eram contra. Durante o desenvolvimento, depois de semanas de testes, os Hunos de repente foram obrigados a construir Casas depois que um bug foi introduzido, embora Petersen não tenha certeza de que não tenha sido uma mudança intencional, já que os desenvolvedores eram conhecidos por fazer coisas assim como \"uma maneira robusta de forçar alguém a pelo menos considerar seu ponto de vista\". Eles fizeram um teste em que os Hunos podiam construir Casas de graça, e foi \"desastroso\", pois todos estavam acostumados a não precisar delas. Sean Wolff era o \"opositor mais firme\" do bônus das Casas e mudou imediatamente de posição por causa desse teste.",
+  "Segundo Sandy Petersen, não houve inspiração histórica para o bônus de Trabuco dos Hunos. Ele foi projetado porque Petersen queria que tivessem um bônus \"divertido\" para o final da partida, e ele tinha visto jogadores tentarem mirar em tropas com Trabucos. \"Mesmo que nem sempre fosse um uso produtivo dos trabucos, era realmente divertido, e ouvir os gemidos e lamentos dos oponentes era música doce para os ouvidos de um Huno.\"",
+  "A bandeira de ponto de encontro única dos Hunos, a partir da atualização 141935, é um estandarte tug.",
+  "A bandeira dos Cumanos e a imagem da interface do usuário dos Mongóis também são estandartes tug."
+ ]
+}

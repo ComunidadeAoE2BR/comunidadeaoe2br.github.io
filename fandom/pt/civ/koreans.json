@@ -1,0 +1,166 @@
+{
+ "tipo": "civ",
+ "titulo": "Koreans",
+ "url": "https://ageofempires.fandom.com/wiki/Koreans",
+ "visao": [
+  "Os Coreanos são uma civilização do leste da Ásia introduzida em Age of Empires II: The Conquerors, baseada em vários reinos medievais da península coreana (ou seja, Silla Unificada, Goryeo e Joseon). Concentram-se em torres e na marinha.",
+  "Os Coreanos são comparados à civilização que os antecedeu, os Choson, de Age of Empires, pois ambos têm bônus para suas torres. A única diferença significativa é que os bônus de civilização dos Choson davam mais ênfase às unidades de infantaria, enquanto os Coreanos dão mais ênfase às unidades de ataque à distância.",
+  "Os Coreanos, junto com os Chineses, foram retrabalhados na atualização 141935, tornando-se a terceira e a quarta civilizações a receber um remake. Assim como os Chineses, os Coreanos foram retrabalhados para refletir seu próprio desenvolvimento da pólvora durante a era Joseon, a partir do químico Choi Mu-seon (incluindo o desenvolvimento do Hwacha e o retrabalho do funcionamento do Navio Tartaruga).",
+  "Os Coreanos se concentram em navios e torres. Por isso, sua marinha é muito boa, com 20% de desconto em madeira e todas as melhorias para os Galeões e os Navios de Fogo Velozes. O Navio Tartaruga também pode ser útil, pois tem muito poder e resistência, comparável a três Galeões. Seus arqueiros a pé são ótimos, pois recebem todas as melhorias possíveis, com as melhorias de Armadura Ar. gratuitas, além de 50% de desconto em madeira. Esse desconto também vale para os Alabardeiros, tornando-os especialmente úteis para fazer o papel de barreira. Sua unidade única, a Carroça de Guerra, é uma unidade muito poderosa e resistente. Eles também têm Onagros de Cerco e Canhões, e o primeiro recebe +1 de alcance com Shinkichon.",
+  "As estruturas defensivas são um ponto forte dos Coreanos, apesar da falta de Cadafalsos. As torres recebem todas as tecnologias, melhoram a si mesmas de graça (embora a Torre de Bombardeio ainda exija Química) e a tecnologia única Eupseong dá +2 de alcance à linha padrão de torres, elevando o alcance a um total de 13, o suficiente para revidar contra Canhões (exceto os turcos). Os Coreanos são notáveis por ser a única civilização com acesso a todas as tecnologias da Universidade (e ainda recebem as melhorias das torres de graça). Além disso, como dito antes, seus Escaramuçadores e Alabardeiros têm 50% de desconto em madeira, o que os deixa melhores na defesa, especialmente porque os primeiros também recebem melhorias de armadura gratuitas.",
+  "No entanto, por mais fortes que sejam as unidades de ataque à distância dos Coreanos, suas unidades corpo a corpo não são muito marcantes. A falta de Alto-Forno prejudica tanto a infantaria quanto a cavalaria, e embora a primeira ainda possa funcionar bem como barreira, a segunda é ainda mais limitada em suas capacidades pela falta de Linhagem e de Barda de Placas e, em geral, deve ser ignorada. Isso é especialmente notável sem o Aríete de Cerco. Além disso, apesar da grande capacidade à distância, a falta de Táticas Partas e de Linhagem prejudica bastante seus arqueiros montados.",
+  "Na água, os Coreanos não têm Navios de Demolição de forma alguma, o que é um grande obstáculo ao enfrentar uma marinha maior (especialmente as formadas por Navios de Fogo). Seus Monges estão abaixo da média, e a combinação da falta de Heresia com uma Cavalaria Ligeira fraca pode fazer dos Monges inimigos uma ameaça. Por fim, sua economia é lenta, com um único bônus de +20% na taxa de coleta de pedra, e os Coreanos geralmente terão de contar com suas defesas ou com unidades de ataque à distância com desconto para compensar.",
+  "No conjunto, os Coreanos são uma ótima civilização em mapas fechados, como Arena e Floresta Negra, e em mapas aquáticos, graças à formidável composição de exército no final da partida e aos ótimos bônus ofensivos. No entanto, a falta de bônus econômicos e uma árvore tecnológica limitada podem prejudicá-los quando são forçados a jogar de forma agressiva."
+ ],
+ "bonus": [
+  "#uu",
+  "Carroça de Guerra: arqueiro montado fortemente blindado.",
+  "Navio Tartaruga: navio fortemente blindado que dispara balas de canhão.",
+  "#ut",
+  "Eupseong: a linha da Torre de Vigia tem +2 de alcance.",
+  "Shinkichon: Carroças de Foguete e Navios Tartaruga têm +1 de alcance e disparam foguetes adicionais.",
+  "#cb",
+  "Mineradores de pedra trabalham 20% mais rápido.",
+  "As tecnologias da linha Armadura de Arqueiro Acolchoada, as melhorias da linha da Torre de Vigia e a tecnologia da Torre de Bombardeio são gratuitas (a Torre de Bombardeio exige Química).",
+  "Unidades de Arqueiro e de infantaria custam -50% de madeira.",
+  "Navios de guerra custam -20% de madeira.",
+  "#tb",
+  "Aldeões têm +3 de campo de visão."
+ ],
+ "historia": [
+  "Quando a Europa mergulhou em sua Idade das Trevas, a Coreia estava dividida em três reinos rivais: Koguryo ao norte, Paekche ao sudoeste e Shilla ao sudeste. Em aliança com a China, Shilla conquistou os outros dois reinos no século VII e depois expulsou seu antigo aliado chinês. A autoridade central de Shilla se desintegrou nos séculos VIII e IX, porém, sob a pressão dos senhores locais. A Coreia foi unificada outra vez como Koryo no século X e, depois disso, recuperou território até a fronteira do rio Amnok com a China, em 993. A nobreza civil foi tirada do poder por um golpe militar em 1170, e o governo militar durou então sessenta anos.",
+  "Os Mongóis invadiram em 1231, iniciando uma luta de 30 anos. Os Mongóis frequentemente se distraíam com suas guerras na China e em outros lugares, mas acabaram reunindo poder suficiente para que Koryo fizesse as pazes com os invasores em 1258. Sob os Mongóis, os Koryo mantiveram sua cultura distinta e foram inspirados a demonstrar sua superioridade a seus conquistadores por meio de uma explosão de realizações artísticas. A reforma agrária, o surgimento de uma nova burocracia, a diminuição do budismo e a ascensão do confucionismo por volta de 1400 fizeram parte da criação de um novo reino, o Choson, que governaria a Coreia até o século XX. A China influenciou fortemente os Choson, política e culturalmente. A Coreia tornou-se um importante centro de aprendizado, auxiliada pela invenção dos tipos móveis e da técnica de publicação com blocos de madeira por volta de 1234. O maior teste da dinastia Choson foi a invasão por exércitos de samurais do Japão em 1592, que supostamente pretendiam conquistar a China. Embora sete anos de combates tenham deixado grande parte da península coreana devastada, os Japoneses foram forçados a recuar porque suas frotas não conseguiam manter abertas as linhas marítimas de suprimento e reforço de volta ao Japão. O grande almirante coreano Yi Sun-Shin derrotou os Japoneses no mar. Uma das chaves das vitórias navais coreanas foram seus inovadores navios tartaruga, os primeiros navios blindados com canhões da história. Os Japoneses não tinham resposta para essas armas lentas, mas poderosas."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Shinkichon custa 800 de madeira e 500 de ouro. Dá +2 de alcance à linha da Manganela.",
+    "Com o patch 1.0b:",
+    "O alcance extra de Shinkichon diminuiu (+2 → +1).",
+    "O custo de madeira das Carroças de Guerra aumentou (80 de madeira → 120 de madeira).",
+    "Carroças de Guerra (de Elite) têm -1 de alcance (5 (não Elite)/6 (Elite) → 4/5).",
+    "O campo de visão extra dos Aldeões aumentou (+2 → +3).",
+    "Gráficos do Navio Tartaruga atualizados."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Novo bônus de civilização: fortificações são construídas 33% mais rápido.",
+    "Panokseon introduzido.",
+    "Custo dos Navios Tartaruga diminuído (200 de madeira, 200 de ouro → 180 de madeira, 180 de ouro).",
+    "Tempo de treinamento das Carroças de Guerra reduzido (25 → 21 segundos).",
+    "Custo de madeira das Carroças de Guerra diminuído (120 de madeira → 110 de madeira).",
+    "Bônus de equipe: a linha da Manganela tem o alcance mínimo reduzido em 1, em vez de +1 de alcance."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Custo do Panokseon diminuído (400 de comida, 400 de madeira → 300 de comida, 300 de madeira).",
+    "Navios Tartaruga não exigem mais um Castelo.",
+    "Classe de armadura de Arqueiros Montados adicionada às Carroças de Guerra.",
+    "Com o patch 4.8, o bônus de fortificações construídas mais rápido afeta corretamente as Muralhas Fortificadas."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Com o patch 5.8, as torres são construídas 5% mais rápido em vez de 33% mais rápido (todas as outras fortificações inalteradas)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "O bônus \"Fortificações construídas mais rápido\" é substituído por um novo bônus que dá a todas as unidades militares que não são de cerco 15% de desconto em madeira.",
+    "Como resultado, os custos de madeira da Carroça de Guerra e do Navio Tartaruga diminuíram (110 de madeira (Carroça de Guerra)/180 de madeira (Navio Tartaruga) → 94 de madeira/153 de madeira)",
+    "Redução do alcance mínimo do bônus de equipe aumentada (1 → 2).",
+    "Com a atualização 39284, a redução de custo das unidades militares aumentou (–15% de madeira → –20% de madeira). Os custos da Carroça de Guerra e do Navio Tartaruga foram ajustados para 92 de madeira e 152 de madeira, respectivamente, depois do desconto.",
+    "Com a atualização 42848:",
+    "Panokseon é removido da árvore tecnológica e substituído por Eupseong.",
+    "Torres não têm mais +1/+2 de alcance na Idade dos Castelos/Idade Imperial.",
+    "A velocidade do Navio Tartaruga de Elite aumentou (0,9 → 1,035).",
+    "Novo bônus de civilização: as melhorias de Armadura de Arqueiro são gratuitas."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 44725, o Galeão Canhoneiro de Elite é adicionado à sua árvore tecnológica."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 61321, o custo de madeira das Carroças de Guerra aumentou (92 de madeira → 100 de madeira) (125 de madeira sem o bônus de civilização).",
+    "Com a atualização 66692, a armadura de Arqueiro Montado das Carroças de Guerra diminuiu (0 → -1).",
+    "Com a atualização 81058:",
+    "O alcance do Navio Tartaruga de Elite aumentou (6 → 7).",
+    "Perpontes introduzido."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Com a atualização 87863:",
+    "O bônus de civilização de unidades militares (exceto cerco) custando -20% de madeira mudou para Arqueiros e Infantaria custam -50% de madeira, Navios de guerra custam -20% de madeira",
+    "O custo base de madeira da Carroça de Guerra foi ajustado para 200 de madeira (continua em 100 depois do desconto de madeira)",
+    "Navios Tartaruga afetados por Engenharia de Cerco."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 125283,",
+    "O custo da melhoria para Navio Tartaruga de Elite foi reduzido de 1.000 de comida, 800 de ouro → 650 de comida, 500 de ouro.",
+    "A velocidade de movimento base do Navio Tartaruga (de Elite) aumentou de 0,9 (1,035) → 1,05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935:",
+    "Ganham acesso a Lanceiros Montados de Fogo.",
+    "A linha da Manganela é substituída pela Carroça de Foguete.",
+    "O dano de bônus contra construções da Carroça de Guerra (de Elite) é reduzido de 5 → 2.",
+    "O ataque do Navio Tartaruga foi reformulado:",
+    "Agora dispara duas salvas de foguetes entre os disparos de canhão.",
+    "A velocidade de projétil de seus canhões é reduzida de 7,8 → 6.",
+    "Deixam de ser afetados por Balística.",
+    "A armadura de perfuração do Navio Tartaruga (de Elite) aumentou de 5 (6) → 7 (8).",
+    "A armadura contra Navios do Navio Tartaruga de Elite diminuiu de +11 → +10, e sua armadura contra Navios de Guerra Pesados diminuiu de +1 → 0.",
+    "Shinkichon custa 1.100 de comida e 800 de ouro. Dá às Carroças de Foguete e aos Navios Tartaruga +1 de alcance e a capacidade de disparar foguetes adicionais.",
+    "Bônus de equipe de alcance mínimo reduzido das Manganelas removido.",
+    "Aldeões com +3 de campo de visão: mudou de bônus de civilização para bônus de equipe."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872:",
+    "Os Coreanos perdem o acesso a Perpontes.",
+    "Pontos de vida do Navio Tartaruga reduzidos de 275 para 260."
+   ]
+  }
+ ],
+ "trivia": [
+  "O ícone da civilização coreana se baseia no Taegeuk, a versão coreana do símbolo yin-yang (Eoom-Yang). Também é usado pela civilização Choson de Return of Rome.",
+  "As imagens da interface do usuário, tanto na Definitive Edition quanto antes dela, são tigres desenhados no estilo da arte popular coreana chamado Minhwa, especificamente o gênero Jakhodo, que traz um tigre e uma pega.",
+  "Antes da Definitive Edition, os Coreanos eram a única civilização do leste da Ásia a ter Canhões. Atualmente, os Jurchéns e os Vietnamitas também podem treinar Canhões.",
+  "Antes da Definitive Edition, os Coreanos eram a única civilização do leste da Ásia a ter duas unidades únicas.",
+  "Desde o patch 4.8 (em que Seteiras foi removida da árvore tecnológica dos Portugueses), os Coreanos são a única civilização com acesso a todas as tecnologias da Universidade.",
+  "Embora não sejam identificados como uma civilização de pólvora, os Coreanos têm uma árvore tecnológica potente e também a mais diversificada em relação à pólvora:",
+  "Os Coreanos são a única civilização com acesso a todas as unidades de pólvora não únicas desde a atualização 141935, e também podem construir Torres de Bombardeio.",
+  "Uma das unidades únicas dos Coreanos, o Navio Tartaruga, é uma unidade de pólvora.",
+  "Todas essas unidades de pólvora e torres podem receber todas as melhorias, exceto a linha do Lanceiro Montado de Fogo (sem Alto-Forno e Perpontes).",
+  "A tecnologia única da Idade Imperial dos Coreanos, Shinkichon, melhora ainda mais suas Carroças de Foguete e seus Navios Tartaruga, ambos unidades de pólvora.",
+  "O almirante Yi Sun-Shin é o único herói disponível no Editor de Cenários que tem os Coreanos como tema.",
+  "O bônus de alcance das torres da tecnologia Eupseong é uma referência aos predecessores dos Coreanos, os Choson.",
+  "Os nomes dos Coreanos são diferentes na tradução chinesa, como 高丽/高麗 (Goryeo/Koryo, Gaoli), 韩国/韓國 (Hanguk, Hanguo) e 朝鲜/朝鮮 (Joseon/Choson, Chaoxian).",
+  "A partir de The Three Kingdoms, os Coreanos são a civilização com menos aparições nas Campanhas e Batalhas Históricas do jogo. Sem contar sua aparição jogável em um dos desafios de The Art of War, aparecem apenas em Noryang Point, tanto como a civilização do jogador quanto como a de um dos aliados do jogador nesse cenário, e em Shimazu como inimigo.",
+  "As faixas na Maravilha coreana dizem \"세종\" (sejong), referindo-se ao rei Sejong, que nasceu várias centenas de anos depois da construção do edifício. Além disso, por estarem escritas no alfabeto coreano, o Hangeul, são um tanto anacrônicas, porque o Hanja (caracteres chineses) era o sistema de escrita oficial durante a dinastia Joseon.",
+  "Os Coreanos e os Jurchéns são as duas civilizações que têm um bônus direto que afeta seus Arqueiros Montados sem ter acesso a Táticas Partas (no caso deles, seus Arqueiros Montados custam menos madeira). Eles têm os piores Arqueiros Montados Pesados dos dois, já que também não têm Linhagem, e seus Arqueiros Montados são superados por sua própria unidade única.",
+  "Os Arqueiros Montados abaixo da média dos Coreanos podem ser vistos como uma imprecisão histórica, pois os Coreanos não só tinham uma tradição de arco a cavalo, como o reino de Silla chegou a empregar os Hwarang (화랑), um grupo de jovens nobres de elite com reputação de arqueiros montados durante a época medieval."
+ ]
+}

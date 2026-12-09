@@ -1,0 +1,69 @@
+{
+ "tipo": "civ",
+ "titulo": "Khitans",
+ "url": "https://ageofempires.fandom.com/wiki/Khitans",
+ "visao": [
+  "Os Quitais são uma civilização do leste da Ásia introduzida em Age of Empires II: Definitive Edition - The Three Kingdoms. Baseiam-se na dinastia Liao e no Kara Khitai, ancestrais do povo daur, mas também nos Tanguts (como se vê no modelo de seu Castelo, na unidade única Trabuco Montado e no uso da civilização quitai para representar os Tanguts no cenário Into China)."
+ ],
+ "bonus": [
+  "#uu",
+  "Liao Dao: infantaria pesada que causa dano de sangramento",
+  "Trabuco Montado: unidade de cerco montada cujos ataques deixam fogo ardendo no chão",
+  "#ut",
+  "Armadura Lamelar: infantaria e escaramuçadores refletem 25% do dano corpo a corpo de volta ao atacante.",
+  "Cavalaria Ordo: a cavalaria corpo a corpo regenera 150% de pontos de vida por minuto em combate.",
+  "#cb",
+  "Os efeitos de Forja e Forja de Ferro são dobrados.",
+  "Escaramuçadores, Genitours e as linhas do Lanceiro e do Batedor a Cavalo são treinados e melhorados 15% mais rápido.",
+  "A melhoria para Arqueiro Montado Pesado está disponível na Idade dos Castelos e custa -50%",
+  "#tb",
+  "Unidades de infantaria +2 de ataque contra arqueiros"
+ ],
+ "historia": [
+  "Os Quitais eram um povo pastoril e nômade que vivia no lado leste dos montes Khingan, entre a Mongólia e o nordeste da China. Muito dependente da criação de gado e de cavalos, a economia quitai estava intrinsecamente ligada ao seu estilo de vida pastoril. A capacidade dos Quitais de criar cavalos com eficiência nas estepes seria um aspecto essencial do estabelecimento da dinastia Liao (907-1125 d.C.), já que sua excelente cavalaria lhes dava vantagem no campo de batalha contra os inimigos. Seus principais exércitos eram compostos por cavalaria ordo: soldados fortemente blindados que lutavam com lança, arco, espada e maça. Cada soldado ordo recebia um forrageador e um ordenança, que apoiavam o membro de elite do ordo e também lutavam em batalha. Os Liao também começaram aos poucos a aproveitar a tecnologia da pólvora, que adotaram dos Chineses. A dinastia Liao foi fundada por Abaoji Yelü, um brilhante líder militar que aproveitou o declínio da dinastia chinesa Tang para tomar território ao sul, incluindo a atual Pequim. Em vez de simplesmente saquear esses territórios, o Cã (\"Grande Cã\") Abaoji pretendia governá-los: ele estabeleceu, de forma famosa, um governo em duas partes, com duas capitais, para controlar tanto seus territórios chineses do sul quanto as terras quitais do norte. Notavelmente, Abaoji sintetizou a identidade tradicional quitai com as instituições e práticas chinesas. O povo quitai recebeu essa medida com resistência significativa, mas ela foi extremamente eficaz para controlar tanto os Quitais quanto seus súditos chineses. Os Quitais também criaram uma escrita baseada em caracteres chineses, que se mostrou essencial na administração de um império. Embora tenham praticado inicialmente uma religião xamanista, os Quitais também adotaram o budismo. Construíram muitos belos pagodes por todo o reino, e muitos ainda estão de pé hoje: um exemplo famoso é o Pagode de Yingxian, a mais antiga e mais alta estrutura de madeira de vários andares do mundo. A sociedade quitai produziu algumas líderes mulheres excepcionais. Depois da morte de Abaoji, em 926 d.C., o costume determinava que sua viúva fosse enterrada no túmulo imperial com ele. A imperatriz viúva Yingtian disse, em uma frase famosa: 'Não me recuso a seguir o imperador falecido para debaixo da terra. Mas meus filhos são jovens e o país não tem governante. Não posso ir.' Em vez disso, Yingtian cortou a própria mão, que foi enterrada com Abaoji. Ela passou a governar como regente de sucesso nas duas décadas seguintes, antes de perder o poder para seu neto. Depois da ascensão da dinastia Song, em 960 d.C., os Quitais mantiveram seu domínio sobre os territórios chineses por meio da força militar, obrigando os Chineses a pedir paz em 1004 d.C. Os Chineses pagaram pela paz em seda e prata, mas acabaram se cansando dessa relação com a dinastia Liao. No norte, outro grupo também se ergueu contra os Liao: os Jurchéns. Liderados pelo desafiador Wanyan Aguda, os exércitos jurchéns conquistaram a Manchúria e formaram uma aliança com a dinastia Song por volta de 1120 d.C. Cinco anos depois, esse pacto deu frutos quando a dinastia Liao finalmente caiu. No entanto, esse não foi o fim definitivo dos Liao: um pequeno grupo de membros da realeza e seus seguidores se mudou para o oeste para estabelecer a dinastia Liao Ocidental (Kara Khitai), que durou quase um século (1120-1218 d.C.)."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originalmente, as linhas do Escaramuçador, do Lanceiro e do Batedor a Cavalo eram treinadas e melhoradas 25% mais rápido.",
+    "Pastos custam 100 de madeira e são construídos em 18 segundos. Os animais do Pasto fornecem 105 de comida.",
+    "Com a atualização 147949:",
+    "Bônus de civilização de Pastores e Tropeiros gerarem +10% de comida adicional removido.",
+    "Distância de caminhada dos Tropeiros nos Pastos aumentada.",
+    "Taxa de coleta dos Tropeiros ajustada, de modo que a renda total é reduzida de +12% → +7% em comparação com fazendeiros genéricos sem melhorias."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Com a atualização 162286, o Pasto recebeu as seguintes mudanças:",
+    "Custo aumentado para 110 de madeira.",
+    "Comida dos animais aumentada para 115 de comida.",
+    "Tempo de construção aumentado para 22 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123,",
+    "Taxa de coleta dos Tropeiros reduzida em 4%.",
+    "O bônus de civilização de treinar e melhorar mais rápido as linhas do Escaramuçador, do Lanceiro e do Batedor a Cavalo foi reduzido de 25% → 15%."
+   ]
+  }
+ ],
+ "trivia": [
+  "O ícone da civilização quitai parece se basear na Ave Vermelha (Pássaro Vermelhão).",
+  "O emblema da interface do usuário se baseia na coroa de dragão Liao.",
+  "Os Quitais são a única civilização com Lanceiro das Estepes que não tem Linhagem. Também são a segunda civilização a ter acesso a Arqueiros Montados Pesados e a Táticas Partas sem Linhagem (a primeira foram os Japoneses em The Conquerors) e a primeira civilização da Definitive Edition com essa configuração de árvore tecnológica.",
+  "Os Quitais são a única civilização cujos bônus do Batedor a Cavalo não se estendem ao Lanceiro das Estepes nem ao Arqueiro Montado. Neste caso, a linha do Batedor a Cavalo quitai é treinada e melhorada +15% mais rápido e sua melhoria para Arqueiro Montado Pesado fica disponível uma Idade antes e com 50% de desconto, enquanto a linha do Lanceiro das Estepes não tem nenhum bônus. Por outro lado, a Cavalaria Ordo afeta as linhas do Batedor a Cavalo e do Lanceiro das Estepes, mas não a linha do Arqueiro Montado.",
+  "Os Quitais têm praticamente uma Ferraria completa. São a primeira civilização, desde os Berberes e os Portugueses em The African Kingdoms, a ter essa característica.",
+  "A civilização quitai incorpora elementos dos Tanguts, como sua unidade de cerco única (baseada no regimento Boxi (泼喜, 潑喜), em que soldados usavam camelos equipados com catapultas em miniatura ou fundas de cabo longo nas costas) e o design de seu Castelo (baseado nas fortificações da cidade Xi Xia de Khara-Khoto). Além disso, os Quitais são usados como civilização substituta dos Tanguts no cenário Into China. Isso gerou controvérsia, já que os Quitais e os Tanguts têm línguas e culturas muito distintas: os primeiros estão estreitamente associados aos Mongóis, enquanto os últimos às vezes são associados aos Tibetanos.",
+  "Historicamente, os Quitais e os Tanguts eram rivais pelo poder na Ásia Central e frequentemente lutavam entre si por influência e controle regionais. Ao mesmo tempo, os dois povos chegaram a formar alianças temporárias quando enfrentavam potências maiores, como a dinastia Jin dos Jurchéns e a dinastia Song dos Chineses.",
+  "Apesar de os Quitais representarem os Tanguts no jogo, a dinastia Xi Xia governada pelos Tanguts continua sendo representada pelos Chineses nos cenários Temujin e Into China, possivelmente para refletir a sinização do povo tangut e a adoção de um estilo de vida mais sedentário. Por outro lado, a civilização quitai é usada para representar os Tanguts em Into China, possivelmente para refletir suas raízes nômades das estepes.",
+  "Assim como a música-tema da civilização mongol, a música-tema quitai usa o khel khuur (xomus) junto com alguma vocalização e o shigshuur (chocalho do xamã).",
+  "São a única civilização introduzida em The Three Kingdoms que tem acesso a unidades de camelo e a única com acesso a Galeões Canhoneiros em vez de Lou Chuans.",
+  "Os Quitais são uma das cinco civilizações que têm acesso a uma unidade genérica antes das outras civilizações, sendo as demais os Cumanos, os Borgonheses, os Armênios e os Boêmios (Aríete/Aríete de Metal, Fidalgo, infantaria genérica exceto o Homem de Armas e Canhoneiro de Mão, respectivamente).",
+  "Os Jurchéns e os Quitais compartilham semelhanças tanto na jogabilidade quanto nos temas. Historicamente, ambos eram povos equestres do norte da China que formaram suas próprias \"dinastias de conquista\", com a Jin e a dinastia Liao, respectivamente. Eles frequentemente lutaram entre si e contra a dinastia Song e acabaram conquistados pelos Mongóis. Os dois povos também eram vistos pelos Chineses como civilizações \"nômades das estepes\" (embora os Jurchéns fossem agricultores mais sedentários). No jogo, ambas as civilizações têm bônus econômicos relacionados a gado (pastores e tropeiros gerando 10% mais comida e Pastos para os Quitais, carne que não apodrece para os Jurchéns), têm bônus e tecnologias únicas que afetam seus Lanceiros das Estepes, Arqueiros Montados e Cavalaria Ligeira (unidades montadas atacando 20% mais rápido para os Jurchéns; acesso à melhoria para Arqueiro Montado Pesado uma Idade antes e Cavalaria Ordo para Lanceiros das Estepes e cavalaria ligeira para os Quitais), têm armas de cerco muito potentes (Trabuco Montado para os Quitais; Engenharia de Cerco disponível na Idade dos Castelos, tecnologias de cerco que custam menos madeira e unidades que sofrem menos dano de fogo amigo para os Jurchéns) e têm acesso a unidades regionais de pólvora (ou seja, o Lanceiro Montado de Fogo e a Carroça de Foguete) para refletir sua adoção da pólvora vinda dos Chineses. Ambos têm Monges de médios a fracos. A única diferença significativa é que os Jurchéns têm defesas melhores, mas infantaria fraca, enquanto os Quitais são o oposto."
+ ]
+}

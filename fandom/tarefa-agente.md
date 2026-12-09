@@ -18,7 +18,8 @@ Não rode `lote.py`, `traduzir.py` nem `coletar.py`; não faça commit; não mex
    Um item em inglês = um item traduzido. Não junte, não divida, não pule, não resuma.
 3. No `bonus`, os marcadores `#uu`, `#ut`, `#cb`, `#tb` ficam exatamente como estão.
 4. Nome de civilização, unidade, prédio, tecnologia e era: o nome oficial do glossário. Plural e flexão gramatical
-   são permitidos (Cavaleiros, Ställe), sinônimo não. O campo `dlc` pode ficar com o título oficial da DLC em inglês.
+   são permitidos (Cavaleiros, Ställe), sinônimo não. Títulos de expansão/DLC/campanha (no campo `dlc` e no texto, ex.: "Knights of the Mediterranean",
+   "The Last Chieftains") ficam em inglês, sem tradução entre parênteses; o conferidor não exige nome oficial dentro deles.
 5. Números, porcentagens e "update 185872" ficam idênticos.
 6. Texto corrido, natural, como num guia escrito por um jogador experiente naquele idioma. Tradução completa e fiel:
    não corte frases nem informação. Sem HTML, sem `{{ }}`, sem notas do tradutor, sem markdown.
@@ -29,3 +30,8 @@ Não rode `lote.py`, `traduzir.py` nem `coletar.py`; não faça commit; não mex
 ## Resposta final
 Só: lista das páginas gravadas e a última linha do conferidor ("N de N arquivos passaram"). Se alguma página não
 passou depois de 3 tentativas, diga qual e por quê.
+
+## Se o conferidor reclamar de algo que está certo
+Se ele reprovar uma flexão ou forma correta do nome oficial (sufixo, caso gramatical, plural), NÃO distorça a frase
+para passar: deixe a forma correta e informe na resposta final a página, o item e o motivo. O conferidor é ajustado
+centralmente.

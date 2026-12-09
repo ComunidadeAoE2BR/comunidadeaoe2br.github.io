@@ -46,20 +46,29 @@ def _acha(oficial, texto, zh):
     return None
 
 
+# títulos de expansão/DLC/campanha: nome de unidade dentro deles não é exigido (o título pode ficar em inglês)
+TITULOS = re.compile(r"Knights of the Mediterranean|The Last Chieftains|The Last Khans|The African Kingdoms|"
+                     r"The Conquerors|The Age of Kings|The Forgotten|Rise of the Rajas|Lords of the West|"
+                     r"Dawn of the Dukes|Dynasties of India|Return of Rome|The Mountain Royals|"
+                     r"Victors and Vanquished|The Three Kingdoms|The Viking Sagas|Battle for Greece|"
+                     r"Chronicles: [A-Z][\w ]+|Definitive Edition|HD Edition")
+
+
 def _item(en, tr, idioma, onde, tab_en, tab):
     p = []
     zh = idioma.startswith("zh")
     if not isinstance(tr, str) or not tr.strip():
         return ["%s: item vazio" % onde]
-    for marca in ("{{", "}}", "<", "�", "???"):
+    for marca in ("{{", "}}", "�", "???"):
         if marca in tr: p.append("%s: tem %r" % (onde, marca))
+    if re.search(r"<[a-zA-Z/!]", tr): p.append("%s: tem marcação HTML" % onde)
     if idioma != "en" and len(en) > 25 and tr.strip() == en.strip():
         p.append("%s: igual ao inglês (não traduzido)" % onde)
     if zh and re.search(CJK + r" +" + CJK, tr):
         p.append("%s: espaço entre caracteres chineses" % onde)
     resto = tr
     esperados = set()
-    for n in nomes.achados(en, tab_en):
+    for n in nomes.achados(TITULOS.sub(" ", en), tab_en):
         of = nomes.por_extenso(n, tab)
         if of: esperados.add(of)
     for of in sorted(esperados, key=len, reverse=True):
