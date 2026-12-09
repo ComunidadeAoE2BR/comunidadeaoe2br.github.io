@@ -1,0 +1,50 @@
+{
+    "tipo":  "unidade",
+    "titulo":  "Knight (Age of Empires II)",
+    "url":  "https://ageofempires.fandom.com/wiki/Knight_(Age_of_Empires_II)",
+    "visao":  [
+                  "O Cavaleiro é uma unidade de cavalaria pesada de Age of Empires II, treinada no Estábulo a partir da Idade dos Castelos. Só as civilizações nativas americanas, indianas e dos Três Reinos não têm acesso ao Cavaleiro, embora Shu, Wei e Wu contem com a Cavalaria Hei Guang como substituta.",
+                  "Na Idade dos Castelos, a eficiência dos Cavaleiros para eliminar a maioria das unidades de infantaria, arqueiros a pé, cavalaria mais leve e armas de cerco é incomparável; por isso, eles costumam formar a principal força de combate. Ainda assim, têm fraquezas: poder de fogo avassalador, Monges, Cameleiros e Piqueiros podem ser eficazes contra eles.",
+                  "Como principal unidade de choque da maioria dos exércitos, o Cavaleiro é uma das unidades mais eficazes para invadir aldeias inimigas, destruir colônias ou reduzir uma guarnição inimiga. Com ataque elevado, muitos pontos de vida e armadura natural, ele consegue enfrentar facilmente a maioria dos adversários. Em poder de ataque e velocidade, só os Cameleiros conseguem rivalizar com sua ferocidade; uma linha de Piqueiros também pode ser uma boa defesa, desde que consiga alcançá-los. Monges também são uma ameaça, principalmente porque os Cavaleiros são muito caros e fortes o bastante para se tornarem alvos prioritários dos Monges inimigos, mas não têm resistência a conversão, ao contrário das unidades de batedor. Recomenda-se combinar arqueiros com Cavaleiros para lidar com esses três tipos de unidade.",
+                  "Os Cavaleiros são mais eficazes no início da Idade dos Castelos, quando têm poucos contra-ataques eficientes. Sua presença perde força conforme a economia se desenvolve e entram em jogo unidades únicas, Piqueiros, Cameleiros e armas de cerco. Nessa fase, os Besteiros também conseguem atingir uma massa crítica e enfrentar os Cavaleiros. Além disso, o enorme custo em ouro faz com que, no longo prazo, a infantaria se torne gradualmente mais fácil de produzir em massa e possa superar os Cavaleiros em número. Ainda assim, eles e suas versões aprimoradas têm um papel importante no fim do jogo."
+              ],
+    "historia":  [
+                     "O cavaleiro era um guerreiro montado e fortemente protegido por armadura, que havia alcançado certos requisitos mínimos de treinamento e posição na sociedade medieval. Ao ser sagrado cavaleiro, muitas vezes recebia terras para custear suas despesas militares, em troca da promessa de servir seu senhor em campanhas por determinado número de semanas a cada ano. Ao distribuir terras dessa maneira, um senhor poderoso controlava uma hierarquia de soldados que podia convocar quando necessário. Os cavaleiros passavam a maior parte do tempo combatendo ou treinando para a guerra. Praticavam em torneios, competindo por prêmios e honras. Como poucos outros podiam pagar pelo equipamento e pelo treinamento necessários para a guerra, os cavaleiros dominaram os campos de batalha medievais durante séculos. A evolução de novas táticas com piqueiros, arqueiros de arco longo, besteiros e armas de fogo primitivas pôs fim ao domínio da cavalaria pesada."
+                 ],
+    "changelog":  [
+                      {
+                          "dlc":  "The Age of Kings",
+                          "itens":  [
+                                        "O aprimoramento para Fidalgo leva 100 segundos para ser pesquisado."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Last Khans",
+                          "itens":  [
+                                        "Búlgaros: inicialmente, Estribos afetava apenas as linhas de Konnik e Batedor a Cavalo. Com o update 36906, toda a cavalaria passou a se beneficiar de Estribos.",
+                                        "Lituanos: no início, as linhas de Cavaleiros e Leitis recebiam +1 de ataque para cada Relíquia guarnecida em um Mosteiro, até o limite de +5. Com o update 34055, o limite foi reduzido para +4."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Dawn of the Dukes",
+                          "itens":  [
+                                        "Sicilianos: com o update 51737, Hauberk substituiu Scutage."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Mountain Royals",
+                          "itens":  [
+                                        "Com o update 99311, o tempo de pesquisa do aprimoramento para Fidalgo foi reduzido para 80 segundos."
+                                    ]
+                      }
+                  ],
+    "trivia":  [
+                   "Embora todos os cavaleiros treináveis usem espadas no jogo, historicamente eles empunhavam diversas armas (espadas, machados, armas de haste etc., como mostra a galeria). No início, os cavaleiros da linha do Cavaleiro foram concebidos para usar lanças, mas elas acabaram substituídas por espadas. Uma renderização do Cavaleiro empunhando uma lança aparece na galeria abaixo.",
+                   "Os cavaleiros realmente usavam lanças com proteção para as mãos em investidas; porém, muitas vezes elas eram feitas para um único uso, pois não resistiam ao impacto da carga.",
+                   "Apesar de só ficar disponível na Idade dos Castelos, o escudo do Cavaleiro lembra o símbolo da Idade Feudal, e o desenho de sua armadura se aproxima mais do Homem de Armas da Idade Feudal que do Espadachim da Idade dos Castelos.",
+                   "Os atributos do Cavaleiro e do Xolotl Warrior são idênticos.",
+                   "Nenhuma das novas civilizações introduzidas em Dynasties of India tem acesso à linha do Cavaleiro. Por isso, as civilizações do sul da Ásia não têm acesso a essa linha.",
+                   "Antes da Definitive Edition, a linha do Cavaleiro era uma das únicas quatro unidades sem bônus de ataque inato. As outras três eram a Milícia, o Navio Tartaruga e o Boiardo.",
+                   "Os atributos básicos do Cavaleiro nunca mudaram desde o lançamento inicial do jogo."
+               ]
+}

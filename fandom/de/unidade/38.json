@@ -1,0 +1,50 @@
+{
+ "tipo": "unidade",
+ "titulo": "Knight (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Knight_(Age_of_Empires_II)",
+ "visao": [
+  "Der Ritter ist eine schwere Kavallerieeinheit in Age of Empires II, die ab dem Ritterzeitalter im Stall ausgebildet werden kann. Nur die indigenen, indischen und die Zivilisationen aus The Three Kingdoms haben keinen Ritter (Shu, Wei und Wu können ihn jedoch durch die Hei-Guang-Kavallerie ersetzen).",
+  "Ritter sind im Ritterzeitalter unübertroffen darin, den Großteil der Infanterie, Bogenschützen zu Fuß, leichte Kavallerie und Belagerungswaffen niederzumachen. In dieser Phase bilden sie oft die Hauptstreitmacht. Dennoch haben sie bestimmte Schwächen: etwa überlegene Feuerkraft, Mönche, Kamelreiter oder Pikenier.",
+  "Als wichtigste Stoßeinheit der meisten Armeen gehört der Ritter zu den effektivsten Einheiten, um gegnerische Dörfer zu überfallen, Siedlungen zu zerstören oder eine feindliche Garnison zu dezimieren. Mit seinem hohen Angriff, vielen Trefferpunkten und seiner natürlichen Rüstung kann er den meisten Gegnern problemlos standhalten. Nur der Kamelreiter kann seiner Angriffsstärke und Geschwindigkeit zugleich etwas entgegensetzen. Auch eine Reihe Pikenier kann eine gute Verteidigung bilden, sofern sie die Ritter einholen kann. Mönche sind ebenfalls eine Gefahr, vor allem weil Ritter sehr teuer und stark genug sind, um für gegnerische Mönche ein Hauptziel zu sein, zugleich aber keinen Umwandlungswiderstand haben, anders als Späheinheiten. Es empfiehlt sich, Bogenschützen mit Rittern zu kombinieren, um diesen drei Einheitentypen entgegenzuwirken.",
+  "Am besten setzt man Ritter im frühen Ritterzeitalter ein, wenn es nur wenige wirksame Konter gibt. Mit dem Ausbau der Wirtschaft lässt ihre Bedeutung nach, sobald einzigartige Einheiten, Pikenier, Kamelreiter und Belagerungswaffen ins Spiel kommen. In dieser Phase erreichen auch Armbrustschützen eine kritische Masse und können es mit Rittern aufnehmen. Außerdem bedeutet ihr enormer Goldpreis, dass Infanterie auf lange Sicht nach und nach leichter in großen Mengen produziert werden kann und die Ritter zahlenmäßig übertrifft. Trotzdem spielen Ritter und ihre verbesserten Varianten auch im späten Spiel eine wichtige Rolle."
+ ],
+ "historia": [
+  "Ein Ritter war ein schwer gepanzerter und berittener Krieger, der bestimmte Mindestanforderungen an Ausbildung und Stellung in der mittelalterlichen Gesellschaft erfüllt hatte. Bei seiner Ernennung zum Ritter erhielt ein Krieger oft Land, um seine Militärausgaben zu finanzieren. Im Gegenzug verpflichtete er sich, seinem Lehnsherrn jedes Jahr für eine bestimmte Anzahl von Wochen auf Feldzügen zu dienen. Indem ein Hochadliger auf diese Weise Land vergab, kontrollierte er eine Hierarchie von Soldaten, die er bei Bedarf einberufen konnte. Ritter verbrachten die meiste Zeit mit Kämpfen oder mit dem Training dafür. Auf Turnieren übten sie den Krieg und kämpften um Preise und Ehre. Da sich nur wenige andere die Ausrüstung und Ausbildung für den Krieg leisten konnten, beherrschten Ritter jahrhundertelang die Schlachtfelder des Mittelalters. Neue Taktiken mit Pikenieren, Langbogenschützen, Armbrustschützen und frühen Handfeuerwaffen beendeten schließlich die Vorherrschaft der schweren Kavallerie."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Die Verbesserung zum Chevalier benötigt 100 Sekunden Forschungszeit."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgaren: Ursprünglich wirkten sich Steigbügel nur auf die Linien des Konnik und des Berittenen Spähers aus. Mit Update 36906 profitieren alle Kavallerieeinheiten von Steigbügeln.",
+    "Litauer: Zunächst erhielten Ritter und Leitis für jedes im Kloster einquartierte Relikt +1 Angriff, bis zu einem Maximum von +5. Mit Update 34055 wurde das Maximum auf +4 gesenkt."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Sizilianer: Mit Update 51737 ersetzt Panzerhemd die Technologie Scutage."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311 wurde die Forschungszeit für die Verbesserung zum Chevalier auf 80 Sekunden verringert."
+   ]
+  }
+ ],
+ "trivia": [
+  "Obwohl alle ausbildbaren Ritter im Spiel Schwerter führen, verwendeten historische Ritter verschiedene Waffen (Schwerter, Äxte, Stangenwaffen usw., wie in der Galerie zu sehen). Ursprünglich waren die Reiter der Ritterlinie mit Lanzen geplant, bevor diese durch Schwerter ersetzt wurden (eine Darstellung des lanzenführenden Ritters ist in der Galerie unten zu sehen).",
+  "Ritter verwendeten tatsächlich Lanzen mit Handschutz für Anstürme. Diese Lanzen waren jedoch oft nur für einen Einsatz gedacht, da sie den Aufprall des Angriffs häufig nicht überstanden.",
+  "Obwohl der Ritter erstmals im Ritterzeitalter verfügbar ist, ähnelt sein Schild dem Symbol des Feudalzeitalters, und sein Rüstungsdesign eher dem Schwertkämpfer des Feudalzeitalters als dem Langschwertkämpfer des Ritterzeitalters.",
+  "Die Werte von Ritter und Xolotl-Krieger sind identisch.",
+  "Keine der neuen Zivilisationen aus Dynasties of India hat Zugang zur Ritterlinie. Daher kann keine der südasiatischen Zivilisationen die Ritterlinie nutzen.",
+  "Vor der Definitive Edition gehörte die Ritterlinie zu nur vier Einheiten ohne eigenen Angriffsbonus. Die anderen drei waren Milizsoldat, Schildkrötenschiff und Bojar.",
+  "Die Grundwerte des Ritters wurden seit der Erstveröffentlichung des Spiels nie geändert."
+ ]
+}

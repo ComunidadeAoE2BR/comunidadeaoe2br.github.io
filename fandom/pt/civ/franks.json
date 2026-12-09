@@ -1,0 +1,125 @@
+{
+    "tipo":  "civ",
+    "titulo":  "Franks",
+    "url":  "https://ageofempires.fandom.com/wiki/Franks",
+    "visao":  [
+                  "Os Francos são uma civilização da Europa Ocidental em Age of Empires II, baseada principalmente no Império Carolíngio e no Reino medieval da França. O foco dos Francos é a cavalaria.",
+                  "Os Francos foram os ancestrais germânicos dos franceses, que também aparecem em Age of Empires III e Age of Empires IV. Assim como os Francos, nos jogos seguintes os franceses são retratados como uma civilização focada em cavalaria, com fortes bônus econômicos e mecânicas acessíveis para iniciantes.",
+                  "Os Francos são uma civilização de cavalaria fácil de aprender, com uma linha de Cavaleiros muito poderosa. O bônus de 20% nos pontos de vida dá vantagem a eles, pois economiza a pesquisa de Linhagem e ainda concede pontos de vida adicionais ao Fidalgo e ao Paladino. A tecnologia Ordens de Cavalaria não só ajuda a produzir cavalaria, como também acelera o aprimoramento de Paladino, que é muito lento, economizando 68 segundos. A infantaria é forte, com acesso a Campeões, Alabardeiros e Lançadores de Machado de Elite totalmente aprimorados; estes se destacam por atacar à distância. As armas de cerco dos Francos são medianas: eles não têm Onagro de Cerco nem Aríete de Cerco, mas contam com Engenharia de Cerco e Canhão.",
+                  "Os Francos podem usar Monges com algum potencial; faltam apenas Penitência e Redenção, embora esta última seja uma tecnologia muito importante. Como os Castelos custam 15%/25% menos na Idade dos Castelos/Idade Imperial, os Francos fazem deles o principal elemento de sua defesa, em vez de depender das torres, que mal são úteis. Mais importante, isso ajuda a garantir maior controle do mapa, combinando bem com suas unidades fortes. Os aprimoramentos de Fazenda são gratuitos, e os aldeões que coletam frutas trabalham 15% mais rápido, o que dá um impulso significativo no início e no meio do jogo e beneficia especialmente a cavalaria.",
+                  "Apesar de todos esses pontos fortes, os Francos têm algumas fraquezas. Por mais forte que seja a linha de Cavaleiros, a Cavalaria Ligeira deixa a desejar. O bônus de 20% nos pontos de vida faz com que ela tenha menos pontos de vida que a Cavalaria Ligeira genérica, e os Francos também não têm Hussardo. A falta de vários aprimoramentos importantes enfraquece, em geral, suas unidades de ataque à distância, embora os Canhoneiros de Mão ainda sejam úteis. A marinha tem dificuldade para acompanhar as outras, pois não tem Galeão Canhoneiro de Elite nem Construtores Navais; a falta de Braçadeira também prejudica bastante os Galeões dos Francos. Por fim, os Escaramuçadores de Elite fracos e a Cavalaria Ligeira abaixo da média deixam os Francos muito dependentes de ouro no fim do jogo, que perde força quando as fontes confiáveis de ouro se esgotam.",
+                  "No geral, os Francos são uma civilização forte e fácil de aprender. Sua cavalaria é poderosa durante todo o jogo, e eles têm várias opções para apoiá-la contra qualquer adversário. São uma escolha atraente tanto para jogadores iniciantes quanto veteranos que queiram investir em uma abertura de Cavaleiros."
+              ],
+    "bonus":  [
+                  "#uu",
+                  "Lançador de Machado: unidade de infantaria com ataque à distância.",
+                  "#ut",
+                  "Companhias de Ordenança: Besteiros Montados custam 40% menos ouro.",
+                  "Ordens de Cavalaria: os Estábulos trabalham 40% mais rápido.",
+                  "#cb",
+                  "Os aprimoramentos de Fazenda são gratuitos.",
+                  "Castelos custam 15%/25% menos na Idade dos Castelos/Idade Imperial.",
+                  "Unidades montadas têm +20% de pontos de vida (a partir da Idade Feudal).",
+                  "Os aldeões que coletam frutas trabalham 15% mais rápido.",
+                  "#tb",
+                  "Cavaleiros têm +2 de campo de visão."
+              ],
+    "historia":  [
+                     "Os Francos eram uma das tribos bárbaras germânicas conhecidas pelos romanos. No início do século V, começaram a se expandir para o sul, partindo de sua terra natal às margens do rio Reno em direção à Gália controlada pelos romanos (a atual França). Ao contrário de outras tribos germânicas, porém, não abandonaram sua terra natal; em vez disso, ampliaram seus domínios. Clóvis, um chefe franco, derrotou os últimos exércitos romanos na Gália e unificou os Francos até 509, tornando-se governante de grande parte da Europa Ocidental. Ao longo dos 1000 anos seguintes, esse reino franco se transformou gradualmente na França moderna.",
+                     "Após a morte de Clóvis, seu reino foi dividido entre seus quatro filhos, conforme o costume. Isso deu início a vários séculos de guerras civis e disputas entre sucessivos pretendentes ao trono. No fim do século VII, os reis merovíngios, descendentes de Clóvis, eram governantes apenas no nome. No início do século VIII, Carlos Martel tornou-se prefeito do palácio, o governante por trás do trono. Ele transformou os Francos em uma força de cavalaria e lutou tão bem que seus inimigos lhe deram o nome de Carlos, o Martelo. Em 732, a cavalaria franca derrotou invasores muçulmanos que avançavam para o norte vindos da Espanha, na Batalha de Poitiers, detendo para sempre o avanço do Islã pelo sudoeste. Pepino, filho de Carlos Martel, foi feito rei dos Francos pelo papa em troca de ajudar a defender a Itália dos lombardos. Pepino fundou a dinastia carolíngia, cujo maior governante foi Carlos Magno, que reinou de 768 a 814. Ele expandiu o reino franco até formar um império e promoveu um renascimento da cultura e do conhecimento no Ocidente. O império de Carlos Magno foi dividido entre seus netos e, depois disso, consolidou-se em duas partes principais. A parte ocidental tornou-se o reino da França. Com o tempo, porém, os reis perderam o controle político da França. Guerras civis, conflitos nas fronteiras e incursões vikings enfraqueceram a autoridade central. Só era possível reunir dinheiro e soldados fazendo concessões aos proprietários de terras. Os feudos tornaram-se hereditários, e seus senhores passaram a governar seus próprios vassalos. No século X, a França havia sido dividida em domínios feudais que agiam como estados independentes. Em 987, a nobreza francesa elegeu Hugo Capeto como rei, principalmente porque seu feudo, centrado em Paris, era fraco e ele não parecia representar uma ameaça. Ele fundou a dinastia capetíngia, cujos reis passaram dois séculos recuperando o poder aos poucos: tornaram seguras as estradas reais, ampliaram seus domínios, incentivaram o comércio e concederam cartas reais para novas cidades e feudos em terras desocupadas. Ao se aliar à Igreja, a dinastia capetíngia assumiu uma forte posição moral e se beneficiou da influência cultural, política e social da Igreja. A eliminação da hereditariedade dos cargos públicos tornou os administradores reais mais leais ao rei e mais eficientes. A partir de Filipe II, em 1180, três grandes governantes fizeram da França uma das nações mais importantes da Europa. Eles aperfeiçoaram o governo, estimularam um comércio próspero, arrecadaram tributos com eficiência e fortaleceram sua posição no topo da hierarquia feudal. Embora tenha sido criada uma assembleia nacional chamada Estados Gerais, ela não tinha poder real e foi sistematicamente ignorada. De 1337 a 1453, França e Inglaterra travaram a longa Guerra dos Cem Anos para decidir a posse de terras na França herdadas pelos reis ingleses. A vitória francesa ao fim do conflito confirmou o rei como a força política mais poderosa da França."
+                 ],
+    "changelog":  [
+                      {
+                          "dlc":  "The Age of Kings",
+                          "itens":  [
+                                        "Apenas os Cavaleiros recebem +20% de pontos de vida.",
+                                        "Castelos custam 25% menos em todas as eras.",
+                                        "Lançadores de Machado têm velocidade 0.9.",
+                                        "Lançadores de Machado (de Elite) têm 50 (60) pontos de vida."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Conquerors",
+                          "itens":  [
+                                        "Machado Barbado foi introduzido. Ele fica disponível na Idade Imperial e aumenta em +1 o alcance dos Lançadores de Machado.",
+                                        "Com o patch 1.0b, o Alabardeiro foi adicionado à árvore tecnológica."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Forgotten",
+                          "itens":  [
+                                        "Novo bônus de civilização: os aldeões que coletam frutas passaram a trabalhar 25% mais rápido.",
+                                        "Escudeiros foi adicionado à árvore tecnológica.",
+                                        "Ordens de Cavalaria foi introduzida e fica disponível na Idade dos Castelos.",
+                                        "O atraso de animação dos Lançadores de Machado sem Elite foi reduzido (12 → 10).",
+                                        "O aprimoramento para Lançador de Machado de Elite passou a custar menos ouro (850 ouro → 750 ouro)."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The African Kingdoms",
+                          "itens":  [
+                                        "Toda a cavalaria recebe +20% de pontos de vida em todas as eras, em vez de apenas os Cavaleiros.",
+                                        "Lançadores de Machado se movem mais rápido (0.9 → 1).",
+                                        "Com o patch 4.8, os Lançadores de Machado (de Elite) recebem +10 pontos de vida → 60 (70)."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Definitive Edition",
+                          "itens":  [
+                                        "O bônus de +20% de pontos de vida para a cavalaria só fica disponível a partir da Idade Feudal (antes, começava na Idade das Trevas)."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Lords of the West",
+                          "itens":  [
+                                        "O bônus de velocidade de trabalho dos aldeões que coletam frutas foi reduzido (25% → 15%).",
+                                        "Guindaste de Esteira foi removido da árvore tecnológica.",
+                                        "Com o update 47820:",
+                                        "O custo de Machado Barbado foi reduzido (400 comida, 400 ouro → 300 comida, 300 ouro), e ele passou a ficar disponível na Idade dos Castelos.",
+                                        "O custo de Ordens de Cavalaria foi aumentado (400 madeira, 400 ouro → 600 madeira, 500 ouro), e a tecnologia passou a ficar disponível na Idade Imperial."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Dynasties of India",
+                          "itens":  [
+                                        "Com o update 81058, os Francos passaram a ter acesso a Perpontes."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Return of Rome",
+                          "itens":  [
+                                        "Com o update 93001, Castelos passaram a custar 15%/25% menos na Idade dos Castelos/Idade Imperial."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Three Kingdoms",
+                          "itens":  [
+                                        "Com o update 153015, Machado Barbado passou a aumentar em +2 o alcance dos Lançadores de Machado."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Viking Sagas",
+                          "itens":  [
+                                        "Com o update 185872:",
+                                        "O alcance dos Lançadores de Machado (de Elite) aumentou de 3 para 5; o dos de Elite, de 4 para 6; e a tecnologia única Machado Barbado foi removida.",
+                                        "Companhias de Ordenança foi introduzida para substituir Machado Barbado. Ela reduz em 40% o custo em ouro dos Besteiros Montados.",
+                                        "Os Francos recuperaram acesso a Guindaste de Esteira.",
+                                        "Os Francos passaram a ter acesso a Besteiros Montados (Pesados) e Cranequins, e perderam acesso a Arqueiros Montados (Pesados)."
+                                    ]
+                      }
+                  ],
+    "trivia":  [
+                   "O ícone dos Francos na Definitive Edition é baseado na flor-de-lis, usada no brasão dos Capetíngios e de seus ramos cadetes.",
+                   "A imagem da interface na Definitive Edition mostra a cruz carolíngia de Fulda. Antes da Definitive Edition, o símbolo era uma coroa genérica e espadas cruzadas, com um estandarte pendurado à frente, imitando ilustrações desse tipo.",
+                   "Os seguintes heróis disponíveis no Editor de Cenários têm temática dos Francos: Carlos Magno, Carlos Martel, Constable Richemont, Duke D’Alençon, Paladino Franco, Guy Josselyne, Jean Bureau, Jean de Lorrain, Joana d’Arc, Joan the Maid, La Hire, Lancelot, Lord de Graville, Master of the Templar, Reynald de Chatillon, Roland, Sieur Bertrand, Sieur de Metz, Guilherme, o Conquistador (especificamente os normandos afrancesados) e Bernard d’Armagnac. Os Francos têm o maior número de heróis temáticos: 20.",
+                   "Historicamente, os Francos usavam a besta de armar, e a própria palavra vem da grafia francesa medieval de arcuballista, em latim. A falta desse aprimoramento para os Francos foi uma decisão de equilíbrio de jogo.",
+                   "Em Age of Empires IV, os franceses têm acesso ao Arbalétrier.",
+                   "Os Francos receberam Besteiros Montados e Cranequins, além de uma tecnologia única que os beneficia, para refletir uma interpretação histórica própria do uso de besteiros.",
+                   "No jogo, os Francos representam os franceses medievais. Porém, o Reino Franco incluía não só a França, mas também a Alemanha, os Países Baixos e parte da Itália. Isso aparece no fato de muitos reis do Reino Franco terem nascido na Bélgica e de muitas regiões dos Países Baixos serem representadas pelos Francos na campanha The Grand Dukes of the West.",
+                   "Francos, Teutões e Lituanos são as únicas civilizações com acesso a Paladinos, mas sem Hussardos. No caso dos Lituanos, eles têm um equivalente único no aprimoramento Hussardo Alado.",
+                   "Os Francos, junto com os Coreanos, Portugueses, Jurchéns, Chineses e Vietnamitas, eram uma das seis civilizações que tinham um bônus direto para seus Arqueiros Montados, mas não tinham acesso a Táticas Partas. No caso dos Francos, seus Arqueiros Montados tinham +20% de pontos de vida. Os Francos tinham os piores Arqueiros Montados entre as cinco, pois também não tinham vários aprimoramentos importantes, incluindo Braçadeira, Anel de Arqueria, Ring Archer Armor e Linhagem.",
+                   "Em Age of Empires II: Definitive Edition — Dawn of the Dukes, os Francos são a civilização mais presente nas Campanhas e Batalhas Históricas, com um total de 8 aparições jogáveis e 59 aparições não jogáveis.",
+                   "Os franceses e os Mongóis são as únicas civilizações com o mesmo ícone em todos os jogos em que aparecem: a flor-de-lis.",
+                   "Embora os clipes de voz de ataque dos Aldeões dos Francos não sejam exclusivos, foram gravadas falas de personagens dos dois gêneros dizendo “Ataque!”, usadas em Age of Empires: The Age of Kings para Nintendo DS."
+               ]
+}

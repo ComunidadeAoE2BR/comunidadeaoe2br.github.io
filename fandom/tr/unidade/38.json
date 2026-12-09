@@ -1,0 +1,50 @@
+{
+    "tipo":  "unidade",
+    "titulo":  "Knight (Age of Empires II)",
+    "url":  "https://ageofempires.fandom.com/wiki/Knight_(Age_of_Empires_II)",
+    "visao":  [
+                  "Şövalye, Age of Empires II\u0027de Kale Çağı\u0027na ulaşıldığında Ahır\u0027da üretilebilen ağır bir süvari birimidir. Amerika yerlisi, Hint ve Üç Krallık uygarlıkları Şövalye\u0027ye sahip değildir (ancak Shu, Wei ve Wu\u0027nun onun yerine kullandığı Hei Guang Süvarisi vardır).",
+                  "Şövalyeler Kale Çağı\u0027nda piyadelerin çoğunu, yaya okçuları, daha hafif süvarileri ve kuşatma silahlarını etkisiz hâle getirmede rakipsizdir; bu dönemde ordunun başlıca savaş gücünü çoğu zaman onlar oluşturur. Ancak yoğun ateş gücü, Keşişler, Deve Binicileri ve Mızraklı Askerler gibi tehditlere karşı hâlâ zayıftırlar.",
+                  "Orduların başlıca hücum birimi olan Şövalyeler; düşman köylerini dağıtmak, yerleşimleri yok etmek veya düşman garnizonundaki asker sayısını azaltmak için en etkili birimlerdendir. Yüksek saldırıları, can puanları ve doğal zırhları sayesinde çoğu rakibe kolayca karşı koyarlar. Saldırı gücü ve hız açısından Şövalyeleri ancak Deve Binicileri dengeleyebilir; Mızraklı Askerler de onları yakalayabildikleri takdirde iyi bir savunma hattı oluşturabilir. Keşişler de tehdittir; çünkü Şövalyeler çok pahalıdır, güçlü oldukları için düşman Keşişlerin öncelikli hedefi olurlar ve Gözcü Süvari gibi izci birimlerinin aksine dönüştürülmeye karşı dirençleri yoktur. Bu üç birim türüne karşı koymak için Şövalyeleri okçularla birlikte kullanmak önerilir.",
+                  "Şövalyeler en iyi, etkili karşı birimlerinin az olduğu erken Kale Çağı\u0027nda kullanılır. Ekonomi geliştikçe ve benzersiz birimler, Mızraklı Askerler, Deve Binicileri ve kuşatma silahları devreye girdikçe etkileri azalır. Bu dönemde Kundaklı Yaycılar da kritik bir sayıya ulaşarak Şövalyelere karşı koyabilir. Ayrıca yüksek altın maliyetleri, uzun vadede piyadelerin toplu hâlde üretilmesini giderek kolaylaştırır ve sayıca Şövalyeleri geçmelerini sağlar. Yine de Şövalyeler ve geliştirilmiş türevleri geç oyunda önemli rol oynar."
+              ],
+    "historia":  [
+                     "Şövalye, Orta Çağ toplumunda eğitim ve mevki bakımından belirli asgari koşulları karşılamış, ağır zırhlı ve atlı bir savaşçıydı. Bir savaşçı şövalye olduğunda, askerî giderlerini karşılaması için çoğu zaman kendisine toprak verilir; karşılığında her yıl belirli sayıda hafta seferde efendisine hizmet edeceğine söz verirdi. Bir üst lord, toprağı bu şekilde dağıtarak ihtiyaç duyduğunda çağırabileceği bir asker hiyerarşisi kurardı. Şövalyeler zamanlarının çoğunu savaşarak veya savaş eğitimi alarak geçirirdi. Turnuvalarda ödüller ve onurlar için yarışarak savaş talimi yaparlardı. Çok az kişi savaş teçhizatını ve eğitimini karşılayabildiğinden şövalyeler yüzyıllar boyunca Orta Çağ savaş meydanlarına hâkim oldu. Mızraklı Askerleri, uzun yaycıları, kundaklı yaycıları ve ilkel ateşli silahları öne çıkaran yeni taktiklerin gelişmesi, ağır süvarinin üstünlüğüne son verdi."
+                 ],
+    "changelog":  [
+                      {
+                          "dlc":  "The Age of Kings",
+                          "itens":  [
+                                        "Süvari geliştirmesinin araştırılması 100 saniye sürer."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Last Khans",
+                          "itens":  [
+                                        "Bulgarlar: Başlangıçta Üzengiler yalnızca Konnik ve Gözcü Süvari hatlarını etkiliyordu. 36906 güncellemesiyle tüm süvariler Üzengiler\u0027den yararlanmaya başladı.",
+                                        "Litvanyalılar: Başlangıçta Şövalye ve Leitis hatları, Manastır\u0027da garnizonda tutulan her Emanet için +1 saldırı kazanıyordu; üst sınır +5\u0027ti. 34055 güncellemesiyle bu sınır +4\u0027e düşürüldü."
+                                    ]
+                      },
+                      {
+                          "dlc":  "Dawn of the Dukes",
+                          "itens":  [
+                                        "Sicilyalılar: 51737 güncellemesiyle Hauberk, Scutage\u0027ın yerini aldı."
+                                    ]
+                      },
+                      {
+                          "dlc":  "The Mountain Royals",
+                          "itens":  [
+                                        "99311 güncellemesiyle Süvari geliştirmesinin araştırma süresi 80 saniyeye düşürüldü."
+                                    ]
+                      }
+                  ],
+    "trivia":  [
+                   "Oyunda üretilebilen tüm şövalyeler kılıç kullansa da tarihî şövalyeler çeşitli silahlar (kılıç, balta, sırıklı silah vb.) kullanırdı; bunlar galeride gösterilmiştir. Başlangıçta Şövalye hattındaki atlılar mızrak kullanacak şekilde tasarlanmıştı, ancak mızrakların yerini kılıçlar aldı (mızrak kullanan Şövalye\u0027nin bir görseli aşağıdaki galeride görülebilir).",
+                   "Şövalyeler hücumlarda el korumalı mızraklar kullanırdı; ancak bu mızraklar çoğu zaman yalnızca bir kez kullanılabilirdi, çünkü hücumun darbesine dayanamazlardı.",
+                   "Şövalye ilk kez Kale Çağı\u0027nda kullanılabilmesine rağmen kalkanı Feodal Çağ\u0027ın logosunu andırır; zırh tasarımı da Kale Çağı\u0027nın Uzun Kılıçlısından çok Feodal Çağ\u0027ın Silahşoruna benzer.",
+                   "Şövalye ile Xolotl Savaşçısı\u0027nın istatistikleri aynıdır.",
+                   "Dynasties of India\u0027da eklenen yeni uygarlıkların hiçbiri Şövalye hattına erişemez. Bu nedenle Güney Asya uygarlıklarının hiçbiri Şövalye hattını kullanamaz.",
+                   "Definitive Edition\u0027dan önce Şövalye hattı, doğuştan saldırı bonusu olmayan yalnızca dört birimden biriydi (diğer üçü Milis, Kaplumbağa Gemi ve Boyar\u0027dı).",
+                   "Şövalye\u0027nin temel istatistikleri, oyunun ilk çıkışından bu yana hiç değişmedi."
+               ]
+}
