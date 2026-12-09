@@ -20,3 +20,7 @@
 ## Clãs (08/12/2026)
 - Membros = ranked 1v1 + ranked de time (dados/clas.json, feito pelo coletar.py a cada 3 h). Clã = campo de clã do jogo ou, se vazio, a tag no nome ([bK], "GAX |").
 - Brasão de verdade: config.js brasoes + img/clas/. Sem logo = escudo com as letras.
+
+## Simulador de batalha (09/12/2026)
+- batalha.html + batalha/ (gerar_dados.py → dados.js, motor.js, batalha.js). Modelo A (Arena, replay animado) escolhido; ?modelo=b ainda existe (Duelo, sem animação).
+- Dados mudaram (patch novo)? `python batalha/gerar_dados.py`. Textos novos? lang/extrair.py + traduzir + lang/montar.py.

@@ -31,8 +31,11 @@ pg = ler("aldeoes.html"); P().feed(pg[pg.index("<body"):])
 m = re.search(r"<title>(.*?)</title>", pg); textos["__titulo_aldeoes"] = m.group(1)
 m = re.search(r'name="description" content="(.*?)"', pg); textos["__descricao_aldeoes"] = m.group(1)
 m = re.search(r'name="description" content="(.*?)"', html); textos["__descricao"] = m.group(1)
+pg = ler("batalha.html"); P().feed(pg[pg.index("<body"):])
+m = re.search(r"<title>(.*?)</title>", pg); textos["__titulo_batalha"] = m.group(1)
+m = re.search(r'name="description" content="(.*?)"', pg); textos["__descricao_batalha"] = m.group(1)
 
-app = ler("app.js") + ler("reel.js") + ler("i18n.js") + ler("calc/calc.js")
+app = ler("app.js") + ler("reel.js") + ler("i18n.js") + ler("calc/calc.js") + ler("batalha/batalha.js")
 for m in re.finditer(r'\bt\(\s*"((?:[^"\\]|\\.)*)"', app): textos[json.loads('"' + m.group(1) + '"')] = "app"
 textos["Todas"] = "app"
 cfg = ler("config.js")
@@ -49,6 +52,6 @@ for x in B:
 
 # chave = texto em pt; nas builds a chave é "b.<id>..." e o valor é o texto em pt
 saida = {k: (v if k.startswith("b.") else k) for k, v in textos.items()}
-for k in ("__titulo", "__descricao"): saida[k] = textos[k]
+for k in [k for k in textos if k.startswith("__")]: saida[k] = textos[k]
 io.open(os.path.join(R, "lang", "textos.json"), "w", encoding="utf-8").write(json.dumps(saida, ensure_ascii=False, indent=1))
 print(len(saida), "textos;", sum(1 for k in saida if k.startswith("b.")), "das builds")
