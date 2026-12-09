@@ -1,0 +1,50 @@
+{
+ "tipo": "unidade",
+ "titulo": "Knight (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Knight_(Age_of_Empires_II)",
+ "visao": [
+  "The Knight is a heavy cavalry unit in Age of Empires II that can be trained at the Stable once the Castle Age is reached. Only Native American, Indian, and The Three Kingdoms civilizations lack the Knight (though the Shu, Wei, and Wu have a replacement in the Hei Guang Cavalry).",
+  "The efficiency of Knights to slaughter most infantry, foot archers, lighter cavalry, and siege weapons is unparalleled in the Castle Age, where they often form the primary fighting force. However, they are still susceptible to certain weaknesses, such as overwhelming firepower, Monks, Camel Riders, or Pikemen.",
+  "The Knight, being the primary shock unit of most armies, is one of the most effective units used to disrupt enemy villages, destroy colonies, or diminish an enemy garrison. With its high attack, hit points, and natural armor, it can easily stand up against most opposition. Its ferocity can only be countered in terms of both attack power and speed by the Camel Rider, though a line of Pikemen could also serve as a good defense, provided they can catch them. Monks are also a threat, mostly because Knights are very expensive and strong enough to be a primary targets for enemy Monks while not having any conversion resistance, unlike scout units. It is advised to pair archers with Knights to counter these three types of units.",
+  "Knights are best used in the early Castle Age, when they have few effective counters. Their presence weakens as the economy develops, when unique units, Pikemen, Camel Riders, and siege weapons come into play. This is also when Crossbowmen are able to reach a critical mass and will be able to stand up against Knights. Also, their enormous gold cost means that, in the long run, infantry gradually becomes easier to produce en masse, and can outnumber the Knights. Still, they and their upgraded counterparts play a significant role in the late game."
+ ],
+ "historia": [
+  "The knight was a heavily armored and mounted warrior who have achieved certain minimums in training and position in Middle Age society. When made a knight, a warrior was often given land to support his military expenses in return for a pledge to serve his lord on campaign for so many weeks each year. By parceling out land in this manner, a high lord controlled a hierarchy of soldiers that could be called upon when needed. Knights spent most of their time fighting or training for fighting. They practiced war in tournaments, competing for prizes and honors. Because few others could afford the equipment and training for war, knights dominated Middle Age battlefields for centuries. The evolution of new tactics featuring pikemen, longbowmen, crossbowmen and primitive handguns brought the dominance of heavy cavalry to an end."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "The Cavalier upgrade takes 100 seconds to research."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgarians: Originally, Stirrups affected only the Konnik and Scout Cavalry lines. With update 36906, all cavalry benefit from Stirrups.",
+    "Lithuanians: Initially, the Knight and Leitis lines gain +1 attack for each Relic garrisoned in a Monastery with a limit of +5. With update 34055, the limit was reduced to +4."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Sicilians: With update 51737, Hauberk replaces Scutage."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311, the Cavalier upgrade research time reduced to 80 seconds."
+   ]
+  }
+ ],
+ "trivia": [
+  "Although all trainable knights wield swords in-game, historically knights wielded a variety of weapons (swords, axes, polearms, etc. as depicted in gallery). Initially, the Knight-line horsemen had been conceived as using lances, before lances were replaced with swords (a render of the lance-wielding Knight is seen in the gallery below).",
+  "Knights indeed used lances with handguards for charges; however, those lances were often restricted to one-time use, as they often did not survive the charge's impact.",
+  "Despite being first available in the Castle Age, the Knight's shield resembles the Feudal Age's logo, and his armor design is closer to the Feudal Man-at-Arms than the Castle Age's Long Swordsman.",
+  "The statistics of the Knight and Xolotl Warrior are identical.",
+  "None of the new civilizations introduced in Dynasties of India have access to the Knight line. As a result, the South Asian civilizations do not have access to the Knight line at all.",
+  "Before the Definitive Edition, the Knight line was one of only four units to not have an innate attack bonus (the other three being the Militia, the Turtle Ship, and the Boyar).",
+  "The base statistics of the Knight has never received changes since the game's first release."
+ ]
+}

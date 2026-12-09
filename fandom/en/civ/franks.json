@@ -1,0 +1,125 @@
+{
+ "tipo": "civ",
+ "titulo": "Franks",
+ "url": "https://ageofempires.fandom.com/wiki/Franks",
+ "visao": [
+  "The Franks are a Western European civilization in Age of Empires II primarily based on the Carolingian Empire and medieval Kingdom of France. The Franks focus on cavalry.",
+  "The Franks were the Germanic ancestors to the French, who also appear in Age of Empires III and Age of Empires IV (much like the Franks, the French are depicted in the successor games as a cavalry-focused civilization with strong economic bonuses and beginner-friendly mechanics).",
+  "The Franks are a straightforward cavalry civilization, with a very potent Knight line. The 20% hit points bonus gives them an advantage due to saving them on Bloodlines and receiving extra hit points for the Cavalier and Paladin. Chivalry not only helps them produce cavalry, but also speeds up the very slow Paladin upgrade (saves 68 seconds). Their infantry are strong with fully upgradable Champions, Halberdiers and their Elite Throwing Axemen, which is unique for being able to attack from range. The Frankish siege weapons are average, as they lack both the Siege Onager and the Siege Ram, but have Siege Engineers and Bombard Cannon.",
+  "The Franks can use Monks with some potential, lacking only Atonement and Redemption, though the latter is a very important technology. Due to the fact that Castles are 15%/25% cheaper in the Castle/Imperial Age, the Franks make Castles the key component of their defensive system, rather than their barely usable towers. More importantly, it helps them secure map control more, which pairs well with their strong units. The Franks get Farm upgrades for free and their Foragers work +15% faster, giving a significant boost in the early and mid-game, which particularly helps out their cavalry.",
+  "With all of their strengths, the Franks have several weak points. As strong as their Knight-line is, their Light Cavalry are lacking. The 20% hit points means that they have less hit points than a generic Light Cavalry, and they also lack the Hussar. Lacking several key upgrades, their ranged units are generally weak, although their Hand Cannoneers are still usable. Their navy has a hard time keeping up, lacking Elite Cannon Galleon and Shipwright, and the lack of Bracer is a big negative for Frankish Galleons. Lastly, with their poor Elite Skirmishers and below-average Light Cavalry, this gives them a very gold-intensive late game that stalls out when reliable sources of gold have been depleted.",
+  "Overall, the Franks are a strong civilization that is easy to learn. Their cavalry are strong through the entire game, and they have plenty of options to back them up against any opponent. The Franks are an appealing civilization for newer and veteran players alike who want to go for a Knight rush."
+ ],
+ "bonus": [
+  "#uu",
+  "Throwing Axeman: Ranged infantry unit.",
+  "#ut",
+  "Ordonnance Companies: Mounted Crossbowmen cost -40% gold.",
+  "Chivalry: Stables work 40% faster.",
+  "#cb",
+  "Farm upgrades are free.",
+  "Castles are 15%/25% cheaper in the Castle/Imperial Age.",
+  "Mounted units have +20% hit points (starting in the Feudal Age).",
+  "Foragers work 15% faster.",
+  "#tb",
+  "Knights have +2 Line of Sight."
+ ],
+ "historia": [
+  "The Franks were one of the Germanic barbarian tribes known to the Romans. In the early part of the fifth century, they began expanding south from their homeland along the Rhine River into Roman-controlled Gaul (modern France). Unlike other Germanic tribes, however, they did not move out of their homelands but, rather, added to them. Clovis, a Frankish chieftain, defeated the last Roman armies in Gaul and united the Franks by 509, becoming the ruler of much of western Europe. During the next 1000 years, this Frankish kingdom gradually became the modern nation of France.",
+  "The kingdom of Clovis was divided after his death among his four sons, according to custom. This led to several centuries of civil warfare and struggle between successive claimants to the throne. By the end of the seventh century, the Merovingian kings (descendants of Clovis) were rulers in name only. In the early eighth century, Charles Martel became mayor of the palace, the ruler behind the throne. He converted the Franks into a cavalry force and fought so well that his enemies gave him the name of Charles the Hammer. In 732 the Frankish cavalry defeated Muslim invaders moving north from Spain at the Battle of Poitiers, stopping forever the advance of Islam from the southwest. Charles Martel's son, Pepin, was made king of the Franks by the pope in return for helping to defend Italy from the Lombards. Pepin founded the dynasty of the Carolingians, and the greatest of these rulers was Charles the Great, or Charlemagne, who ruled from 768 to 814. He expanded the Frankish kingdom into an empire and was responsible for a rebirth of culture and learning in the West. Charlemagne's empire was divided among his grandsons and thereafter coalesced into two major parts. The western part became the kingdom of France. Later kings gradually lost political control of France, however. Central authority broke down under the pressure of civil wars, border clashes, and Viking raids. Money and soldiers could be raised only by making concessions to landholders. Fiefs became hereditary and fief holders became feudal lords over their own vassals. By the tenth century, France had been broken into feudal domains that acted as independent states. In 987 the French nobility elected Hugh Capet their king, mainly because his fief centered on Paris was weak and he was thought to pose no threat. He founded the Capetian line of kings, who worked slowly for two centuries regaining the power by making royal roads safe, adding land to their domain, encouraging trade, and granting royal charters for new towns and fiefs in vacant lands. By allying themselves with the church, the Capetians took a strong moral position and benefited from the church's cultural, political, and social influence. Royal administrators were made loyal to the king and more efficient by eliminating the inheritance of government offices. Beginning with Philip II in 1180, three superior rulers established France as one of the most important nations in Europe. They improved the working of the government, encouraged a booming trade, collected fees efficiently, and strengthened their position atop the feudal hierarchy. Although a national assembly called the Estates General was established, it held no real power and was successfully ignored. From 1337 to 1453 France and England fought the long conflict called the Hundred Years War to decide ownership of lands in France that had been inherited by English kings. The eventual French victory confirmed the king as the most powerful political force in France."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Only Knights get +20% hit points.",
+    "Castles are 25% cheaper in all ages.",
+    "Throwing Axeman have 0.9 speed.",
+    "(Elite) Throwing Axeman have 50 (60) hit points."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Bearded Axe introduced. It is is available in the Imperial Age and increases Throwing Axeman range by +1.",
+    "With patch 1.0b, the Halberdier is added to the technology tree."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "New civilization bonus: Foragers now work 25% faster.",
+    "Squires added to the technology tree.",
+    "Chivalry introduced and is available in the Castle Age.",
+    "Non-Elite Throwing Axemen frame delay reduced (12 → 10).",
+    "The upgrade to Elite Throwing Axeman costs less gold (850 gold → 750 gold)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "All cavalry get +20% HP instead of just Knights in all ages.",
+    "Throwing Axemen move faster (0.9 → 1).",
+    "With patch 4.8, (Elite) Throwing Axemen have +10 hit points → 60 (70)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Cavalry +20% HP bonus only available from the Feudal Age onwards (previously started in the Dark Age)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Forager work rate bonus reduced (25% → 15%).",
+    "Treadmill Crane removed from the technology tree.",
+    "With update 47820:",
+    "Bearded Axe cost decreased (400 food, 400 gold → 300 food, 300 gold) and is available in the Castle Age.",
+    "Chivalry cost increased (400 wood, 400 gold → 600 wood, 500 gold) and is available in the Imperial Age."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058, receive Gambesons."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 93001, Castles are 15%/25% cheaper in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, Bearded Axe increases Throwing Axeman range by +2."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872:",
+    "(Elite) Throwing Axeman range increased from 3 to 5, Elite 4 to 6, and the Bearded Axe unique technology was removed.",
+    "Ordonnance Companies introduced as a replacement for Bearded Axe. It reduces the gold cost of Mounted Crossbowmen cost by 40%.",
+    "The Franks regain access to Treadmill Crane.",
+    "The Franks gain access to (Heavy) Mounted Crossbowmen and Cranequins, and lose access to (Heavy) Cavalry Archers."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Franks' civilization icon in the Definitive Edition is based on the Fleur-de-lis which was used in the coat of arms of the Capets and his cadet branches.",
+  "The user interface image in the Definitive Edition displays the Fulda Carolingian cross. Before the Definitive Edition, the symbol was a nondescript crown and crossed swords with a hanging banner in front, imitating graphic art such as this and this.",
+  "The following heroes available in the Scenario Editor are themed on the Franks: Charlemagne, Charles Martel, Constable Richemont, Duke D'Alençon, Frankish Paladin, Guy Josselyne, Jean Bureau, Jean de Lorrain, Joan of Arc, Joan the Maid, La Hire, Lancelot, Lord de Graville, Master of the Templar, Reynald de Chatillon, Roland, Sieur Bertrand, Sieur de Metz, William the Conqueror (specifically the Francized Normans), and Bernard d'Armagnac. The Franks have the highest number of thematic heroes, at 20.",
+  "The Franks historically utilized the arbalest, and the word itself was from the Medieval French spelling of arcuballista in Latin. The Franks lacking this upgrade was for gameplay balance purposes.",
+  "In Age of Empires IV, the French have access to the Arbalétrier.",
+  "The Franks were given Mounted Crossbowmen and Cranequins with a unique technology that benefits them to reflect a unique historic take of their utilization of crossbowmen.",
+  "In the game, the Franks represent the Medieval French. However, the Frankish Kingdom not only consisted of France, but also Germany, Low Countries and part of Italy. This can be seen as the Kings of the Frankish Kingdom, many of whom were born in Belgium, and in the The Grand Dukes of the West campaign, a lot of Low Countries regions are represented by the Franks.",
+  "The Franks, Teutons, and Lithuanians are the only civilizations that have access to Paladins, but not Hussars. In the case of the Lithuanians, they have a unique equivalent in the Winged Hussar upgrade.",
+  "The Franks, along with the Koreans, Portuguese, Jurchens, Chinese, and Vietnamese, were one of the six civilizations that had a direct bonus to their Cavalry Archers, but lacked access to Parthian Tactics (for the Franks, their Cavalry Archers had +20% hit points). The Franks had the worst Cavalry Archers among the five, as they also lacked many other important technologies, including Bracer, Thumb Ring, Ring Archer Armor, and Bloodlines.",
+  "As of Age of Empires II: Definitive Edition - Dawn of the Dukes, the Franks are the most prominent civilization in the Campaigns and Historical Battles, with a total of 8 playable appearances and 59 non-playable appearances.",
+  "The French (along with the Mongols) are the only civilizations that have the same civilization icon in all games where they appear: the Fleur-de-lis.",
+  "Despite the Franks' unused voice clips for Villagers attacking not being unique, voice clips of both genders saying \"Assault!\" were recorded, and are used in Age of Empires: The Age of Kings for the Nintendo DS"
+ ]
+}
