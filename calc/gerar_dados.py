@@ -65,7 +65,27 @@ BONUS = {
              "lumberjack", "double-bit axe", "bow saw", "two-man saw", "gold miner", "gold mining", "gold shaft mining", "stone miner", "stone mining", "stone shaft mining"]},
   "Danes": {k: .05 for k in ["farmer", "farm heavy plow", "wheelbarrow", "wheelbarrow heavy plow", "hand cart", "hunter", "shepherd", "forager"]},
 }
-saida = {"unidades": unidades, "civs": civs, "taxas": TAXAS, "bonus": BONUS,
+# Melhorias de coleta: id, era e quais civs têm vêm dos dados do jogo; o nome oficial em cada idioma
+# vem dos arquivos de texto da instalação (resources/<idioma>/strings), pelo LanguageNameId.
+GAME = "C:/Program Files (x86)/Steam/steamapps/common/AoE2DE/resources"
+IDIOMAS = {"pt": "br", "en": "en", "es": "es", "de": "de", "fr": "fr", "tr": "tr", "zh": "zh", "zh-tw": "tw"}
+textos = {}
+for site, pasta in IDIOMAS.items():
+    tb = {}
+    for linha in io.open(f"{GAME}/{pasta}/strings/key-value/key-value-strings-utf8.txt", encoding="utf-8"):
+        m = re.match(r'^(\d+)\s+"(.*)"', linha)
+        if m: tb[int(m.group(1))] = m.group(2)
+    textos[site] = tb
+TECH = D["data"]["Tech"]
+MEL = ["Double-Bit Axe", "Bow Saw", "Two-Man Saw", "Horse Collar", "Heavy Plow", "Crop Rotation",
+       "Wheelbarrow", "Hand Cart", "Gold Mining", "Gold Shaft Mining", "Stone Mining", "Stone Shaft Mining"]
+melhorias = {}
+for nome in MEL:
+    kind, tid = d.resolve(nome)
+    lid = TECH[str(tid)]["LanguageNameId"]
+    melhorias[tid] = {"en": nome, "e": d.modal_age(nome), "civs": sorted(c.capitalize() if c.isupper() else c for c in d.availability(nome)),
+                      "nm": {k: textos[k].get(lid, nome) for k in IDIOMAS}}
+saida = {"melhorias": melhorias, "unidades": unidades, "civs": civs, "taxas": TAXAS, "bonus": BONUS,
          "fonte_jogo": "aoe2techtree (update 185872)", "fonte_coleta": "AoE2 DE Tools (Survivalist), 08/12/2026"}
 io.open(os.path.join(R, "dados.js"), "w", encoding="utf-8").write(
     "// gerado por calc/gerar_dados.py; não editar à mão\nwindow.CALC = " + json.dumps(saida, ensure_ascii=False, separators=(",", ":")) + ";\n")

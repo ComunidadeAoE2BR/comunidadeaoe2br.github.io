@@ -588,3 +588,27 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
   .calc-esq > .painel:nth-child(3) { order: 5; }
   .calc-dir .calc-aviso { order: 6; }
 }
+/* melhorias em quadradinhos */
+.calc-fonte-l { display: inline-grid; gap: 5px; margin-bottom: 14px; font-size: 12px; font-weight: 600; color: var(--tx3); text-transform: uppercase; letter-spacing: .05em; }
+.calc-fonte-l span { display: inline-flex; align-items: center; gap: 5px; }
+.calc-mel { display: grid; gap: 12px; }
+.mel-grupo { display: grid; grid-template-columns: 110px 1fr; gap: 10px; align-items: start; padding-top: 12px; border-top: 1px dashed var(--linha2); }
+.mel-grupo:first-child { border-top: 0; padding-top: 0; }
+.mel-rot { display: flex; align-items: center; gap: 6px; padding-top: 12px; font-size: 13px; font-weight: 650; }
+.mel-itens { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 8px; }
+.mel { display: flex; align-items: center; gap: 10px; padding: 7px 10px 7px 7px; border-radius: 12px; cursor: pointer; text-align: left;
+  background: var(--campo); border: 1px solid var(--linha); color: var(--tx); font: inherit; transition: border-color .15s, background-color .15s, opacity .15s; }
+.mel:hover:not(:disabled) { border-color: var(--canto); }
+.mel-ic { position: relative; flex: none; }
+.mel-ic img { width: 42px; height: 42px; border-radius: 8px; display: block; filter: grayscale(.85) brightness(.7); transition: filter .15s; }
+.mel-ck { position: absolute; top: -6px; right: -6px; width: 18px; height: 18px; border-radius: 5px; display: grid; place-items: center;
+  font-style: normal; font-size: 11px; font-weight: 800; background: var(--sup); border: 1.5px solid var(--linha2); color: transparent; }
+.mel.on { border-color: var(--ac); background: var(--ac-suave); }
+.mel.on .mel-ic img { filter: none; }
+.mel.on .mel-ck { background: var(--ac); border-color: var(--ac); color: var(--ac-tx); }
+.mel-tx { min-width: 0; display: grid; gap: 2px; }
+.mel-tx b { font-size: 13px; font-weight: 650; line-height: 1.2; }
+.mel-tx small { font-size: 11.5px; line-height: 1.25; color: var(--up); font-weight: 600; }
+.mel.zero .mel-tx small, .mel.nao .mel-tx small { color: var(--tx3); font-weight: 500; }
+.mel:disabled { cursor: not-allowed; opacity: .45; }
+@media (max-width: 560px) { .mel-grupo { grid-template-columns: 1fr; } .mel-rot { padding-top: 0; } }

@@ -537,7 +537,6 @@ window.I18N = {
 "Aldeões": "Villagers",
 "Quantos aldeões pra produzir sem parar?": "How many villagers to produce non-stop?",
 "Escolhe a civ, a era, as melhorias e o que você quer fazer sem parar. A conta mostra quantos aldeões precisa em cada recurso.": "Pick the civ, the age, the upgrades and what you want to produce non-stop. The math shows how many villagers you need on each resource.",
-"sem melhoria": "no upgrade",
 "Fazenda": "Farms",
 "Ovelhas": "Sheep",
 "Caça": "Hunt",
@@ -570,5 +569,12 @@ window.I18N = {
 "Civilização e era": "Civilization and age",
 "Melhorias de coleta": "Gathering upgrades",
 "Resultado": "Result",
-"Sua produção": "Your production"
+"Sua produção": "Your production",
+"Carrinhos": "Carts",
+"{civ} não tem": "{civ} doesn't have it",
+"−{n} aldeão(s)": "−{n} villager(s)",
+"Mais comida por fazenda, não acelera a coleta": "More food per farm, doesn't speed up gathering",
+"Só conta na fazenda": "Only counts on farms",
+"Nada aqui gasta {r}": "Nothing here costs {r}",
+"Ajuda pouco: não muda a conta": "Helps a little: doesn't change the count"
 };

@@ -502,7 +502,6 @@ window.I18N = {
 "Aldeões": "Aldeanos",
 "Quantos aldeões pra produzir sem parar?": "¿Cuántos aldeanos para producir sin parar?",
 "Escolhe a civ, a era, as melhorias e o que você quer fazer sem parar. A conta mostra quantos aldeões precisa em cada recurso.": "Elige la civ, la edad, las mejoras y lo que quieres producir sin parar. La cuenta muestra cuántos aldeanos necesitas en cada recurso.",
-"sem melhoria": "sin mejora",
 "Fazenda": "Granjas",
 "Ovelhas": "Ovejas",
 "Caça": "Caza",
@@ -532,5 +531,12 @@ window.I18N = {
 "Toque numa unidade pra adicionar": "Toca una unidad para añadirla",
 "Civilização e era": "Civilización y edad",
 "Melhorias de coleta": "Mejoras de recolección",
-"Sua produção": "Tu producción"
+"Sua produção": "Tu producción",
+"Carrinhos": "Carretillas",
+"{civ} não tem": "{civ} no la tiene",
+"−{n} aldeão(s)": "−{n} aldeano(s)",
+"Mais comida por fazenda, não acelera a coleta": "Más comida por granja, no acelera la recolección",
+"Só conta na fazenda": "Solo cuenta en granjas",
+"Nada aqui gasta {r}": "Nada aquí cuesta {r}",
+"Ajuda pouco: não muda a conta": "Ayuda poco: no cambia la cuenta"
 };

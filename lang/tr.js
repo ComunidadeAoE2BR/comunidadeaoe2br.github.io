@@ -555,7 +555,6 @@ window.I18N = {
 "Aldeões": "Villager'lar",
 "Quantos aldeões pra produzir sem parar?": "Durmadan üretim için kaç villager?",
 "Escolhe a civ, a era, as melhorias e o que você quer fazer sem parar. A conta mostra quantos aldeões precisa em cada recurso.": "Civ'i, çağı, geliştirmeleri ve durmadan ne üreteceğini seç. Hesap, her kaynakta kaç villager gerektiğini gösterir.",
-"sem melhoria": "geliştirme yok",
 "Fazenda": "Farm",
 "Ovelhas": "Koyun",
 "Caça": "Av",
@@ -588,5 +587,12 @@ window.I18N = {
 "Civilização e era": "Medeniyet ve çağ",
 "Melhorias de coleta": "Toplama geliştirmeleri",
 "Resultado": "Sonuç",
-"Sua produção": "Üretimin"
+"Sua produção": "Üretimin",
+"Carrinhos": "Arabalar",
+"{civ} não tem": "{civ}'da yok",
+"−{n} aldeão(s)": "−{n} villager",
+"Mais comida por fazenda, não acelera a coleta": "Farm başına daha çok yiyecek, toplamayı hızlandırmaz",
+"Só conta na fazenda": "Sadece farm'da sayılır",
+"Nada aqui gasta {r}": "Burada hiçbir şey {r} harcamıyor",
+"Ajuda pouco: não muda a conta": "Az yardım eder: hesabı değiştirmez"
 };

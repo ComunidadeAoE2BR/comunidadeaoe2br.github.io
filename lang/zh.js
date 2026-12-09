@@ -562,7 +562,6 @@ window.I18N = {
 "Aldeões": "村民",
 "Quantos aldeões pra produzir sem parar?": "持续出兵需要多少村民？",
 "Escolhe a civ, a era, as melhorias e o que você quer fazer sem parar. A conta mostra quantos aldeões precisa em cada recurso.": "选择文明、时代、升级和想持续生产的单位。结果会显示每种资源需要多少村民。",
-"sem melhoria": "无升级",
 "Fazenda": "农田",
 "Ovelhas": "羊",
 "Caça": "狩猎",
@@ -595,5 +594,12 @@ window.I18N = {
 "Civilização e era": "文明与时代",
 "Melhorias de coleta": "采集升级",
 "Resultado": "结果",
-"Sua produção": "你的生产"
+"Sua produção": "你的生产",
+"Carrinhos": "推车",
+"{civ} não tem": "{civ} 没有",
+"−{n} aldeão(s)": "−{n} 个村民",
+"Mais comida por fazenda, não acelera a coleta": "每块农田更多食物，不加快采集",
+"Só conta na fazenda": "只对农田有效",
+"Nada aqui gasta {r}": "这里没有东西花费{r}",
+"Ajuda pouco: não muda a conta": "作用很小：不改变结果"
 };

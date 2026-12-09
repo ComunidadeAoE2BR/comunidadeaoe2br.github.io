@@ -51,3 +51,10 @@ os.makedirs(os.path.join(R, "img", "r"), exist_ok=True)
 for r in ["food", "wood", "gold", "stone"]:
     im = Image.open(f"{ING}/icons/resource_{r}_transparent.png").convert("RGBA"); im.thumbnail((48, 48)); im.save(os.path.join(R, "img", "r", r + ".webp"), "WEBP", quality=90)
 im = Image.open(f"{ING}/icons/pop.png").convert("RGBA"); im.thumbnail((48, 48)); im.save(os.path.join(R, "img", "r", "pop.webp"), "WEBP", quality=90)
+# ícones das melhorias de coleta: IconID da tech no .dat -> widgetui/textures/ingame/tech/NNN_*.DDS
+os.makedirs(os.path.join(R, "img", "t"), exist_ok=True)
+for tid in C["melhorias"]:
+    i = dat.techs[int(tid)].icon_id
+    a = arq("tech", i)
+    print("tech", tid, C["melhorias"][tid]["en"], i, os.path.basename(a) if a else "SEM ÍCONE")
+    if a: salvar(a, os.path.join(R, "img", "t", f"{tid}.webp"))

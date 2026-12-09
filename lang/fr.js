@@ -539,7 +539,6 @@ window.I18N = {
 "Aldeões": "Villageois",
 "Quantos aldeões pra produzir sem parar?": "Combien de villageois pour produire sans arrêt ?",
 "Escolhe a civ, a era, as melhorias e o que você quer fazer sem parar. A conta mostra quantos aldeões precisa em cada recurso.": "Choisis la civ, l'âge, les améliorations et ce que tu veux produire sans arrêt. Le calcul montre combien de villageois il faut sur chaque ressource.",
-"sem melhoria": "sans amélioration",
 "Fazenda": "Fermes",
 "Ovelhas": "Moutons",
 "Caça": "Chasse",
@@ -572,5 +571,12 @@ window.I18N = {
 "Civilização e era": "Civilisation et âge",
 "Melhorias de coleta": "Améliorations de récolte",
 "Resultado": "Résultat",
-"Sua produção": "Ta production"
+"Sua produção": "Ta production",
+"Carrinhos": "Chariots",
+"{civ} não tem": "{civ} ne l'a pas",
+"−{n} aldeão(s)": "−{n} villageois",
+"Mais comida por fazenda, não acelera a coleta": "Plus de nourriture par ferme, ne récolte pas plus vite",
+"Só conta na fazenda": "Compte seulement sur les fermes",
+"Nada aqui gasta {r}": "Rien ici ne coûte de {r}",
+"Ajuda pouco: não muda a conta": "Aide un peu : ne change pas le calcul"
 };

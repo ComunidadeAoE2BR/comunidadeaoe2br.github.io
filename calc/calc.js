@@ -6,15 +6,17 @@
   if (!C || !raiz) return;
   const t = window.t || ((s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v && k in v ? v[k] : "")));
   const ERAS = [[1, "Dark"], [2, "Feudal"], [3, "Castle"], [4, "Imperial"]];
-  const SEM = t("sem melhoria");
-  const NIVEIS = {
-    farm: [["farmer", SEM], ["farm heavy plow", "Heavy Plow"], ["wheelbarrow", "Wheelbarrow"], ["wheelbarrow heavy plow", "Wheelbarrow + Heavy Plow"], ["hand cart", "Hand Cart + Heavy Plow"]],
-    wood: [["lumberjack", SEM], ["double-bit axe", "Double-Bit Axe"], ["bow saw", "Bow Saw"], ["two-man saw", "Two-Man Saw"]],
-    gold: [["gold miner", SEM], ["gold mining", "Gold Mining"], ["gold shaft mining", "Gold Shaft Mining"]],
-    stone: [["stone miner", SEM], ["stone mining", "Stone Mining"], ["stone shaft mining", "Stone Shaft Mining"]],
-  };
-  // padrão de cada era: o que um jogador normal já pesquisou
-  const PADRAO = { 1: [0, 0, 0, 0], 2: [3, 1, 1, 1], 3: [4, 2, 2, 2], 4: [4, 3, 2, 2] };
+  // melhorias por grupo, na ordem do jogo (cada uma pede a anterior)
+  const GRUPOS = [
+    ["wood", "w", t("Madeira"), [202, 203, 221]],
+    ["farm", "f", t("Fazenda"), [14, 13, 12]],
+    ["cart", "f", t("Carrinhos"), [213, 249]],
+    ["gold", "g", t("Ouro"), [55, 182]],
+    ["stone", "s", t("Pedra"), [278, 279]],
+  ];
+  const LG = { pt: "pt", en: "en", es: "es", de: "de", fr: "fr", tr: "tr", zh: "zh", "zh-tw": "zh-tw" }[window.LANG] || "en";
+  const nomeMel = (id) => C.melhorias[id].nm[LG] || C.melhorias[id].en;
+  const ERA_N = { 1: "Dark Age", 2: "Feudal Age", 3: "Castle Age", 4: "Imperial Age" };
   const FONTES = [["farm", t("Fazenda")], ["shepherd", t("Ovelhas")], ["hunter", t("Caça")], ["forager", t("Frutas")]];
   const ri = (k) => `<img class="ri" src="calc/img/r/${k}.webp" alt="">`;
   const RES = [["f", "food", ri("food"), t("Comida")], ["w", "wood", ri("wood"), t("Madeira")], ["g", "gold", ri("gold"), t("Ouro")], ["s", "stone", ri("stone"), t("Pedra")]];
@@ -26,8 +28,11 @@
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const nf = (x) => x.toLocaleString(window.LOCALE || "pt-BR", { maximumFractionDigits: 1, minimumFractionDigits: 1 });
 
-  let S = { civ: "Franks", era: 2, fonte: "farm", niv: PADRAO[2].slice(), lista: [] };
-  try { const g = JSON.parse(localStorage.getItem("calc") || "null"); if (g && C.civs[g.civ]) S = Object.assign(S, g); } catch {}
+  const temMel = (id, civ = S.civ, era = S.era) => C.melhorias[id].e <= era && C.melhorias[id].civs.includes(civ);
+  const padrao = () => GRUPOS.flatMap((g) => g[3]).filter((id) => temMel(id));   // o que um jogador normal já pesquisou na era
+  let S = { civ: "Franks", era: 2, fonte: "farm", on: null, lista: [] };
+  try { const g = JSON.parse(localStorage.getItem("calc") || "null"); if (g && C.civs[g.civ]) { S = Object.assign(S, g); delete S.niv; } } catch {}
+  if (!Array.isArray(S.on)) S.on = padrao();
   const salvar = () => { try { localStorage.setItem("calc", JSON.stringify(S)); } catch {} };
 
   const daCiv = () => C.civs[S.civ].filter(([, e]) => e <= S.era);
@@ -42,9 +47,41 @@
     if (b >= 1) return b / 60;           // taxa fixa por minuto (fazenda de Aztecs, Slavs...)
     return b ? base * (1 + b) : base;    // bônus em %
   }
-  function taxas() {
-    const comida = S.fonte === "farm" ? taxa(NIVEIS.farm[S.niv[0]][0], "food") : taxa(S.fonte, "food");
-    return { f: comida, w: taxa(NIVEIS.wood[S.niv[1]][0], "wood"), g: taxa(NIVEIS.gold[S.niv[2]][0], "gold"), s: taxa(NIVEIS.stone[S.niv[3]][0], "stone") };
+  // nível de cada grupo = quantas melhorias seguidas estão ligadas (e a civ tem nessa era)
+  function nivel(on, grupo) {
+    const ids = GRUPOS.find((g) => g[0] === grupo)[3]; let n = 0;
+    for (const id of ids) { if (on.includes(id) && temMel(id)) n++; else break; }
+    return n;
+  }
+  function taxas(on = S.on) {
+    let comida;
+    if (S.fonte !== "farm") comida = taxa(S.fonte, "food");
+    else {
+      const hp = nivel(on, "farm") >= 2, carro = nivel(on, "cart");  // só o Heavy Plow muda a velocidade
+      const k = carro >= 2 ? "hand cart" : carro === 1 ? (hp ? "wheelbarrow heavy plow" : "wheelbarrow") : (hp ? "farm heavy plow" : "farmer");
+      comida = taxa(k, "food");
+    }
+    const w = ["lumberjack", "double-bit axe", "bow saw", "two-man saw"][nivel(on, "wood")];
+    const g = ["gold miner", "gold mining", "gold shaft mining"][nivel(on, "gold")];
+    const st = ["stone miner", "stone mining", "stone shaft mining"][nivel(on, "stone")];
+    return { f: comida, w: taxa(w, "wood"), g: taxa(g, "gold"), s: taxa(st, "stone") };
+  }
+  // fração de aldeões por recurso pra uma lista de melhorias ligadas
+  function conta(on = S.on) {
+    const tx = taxas(on), soma = { f: 0, w: 0, g: 0, s: 0 };
+    S.lista.forEach((it) => {
+      if (!temNaCiv(it.u, it.p)) return;
+      const u = C.unidades[it.u];
+      RES.forEach(([k]) => { if (u[k]) soma[k] += (u[k] / (tx[k] * u.tt)) * it.q; });
+    });
+    const arred = {}; RES.forEach(([k]) => (arred[k] = Math.ceil(soma[k] - 1e-9)));
+    return { tx, soma, arred, tot: RES.reduce((a, [k]) => a + arred[k], 0) };
+  }
+  // ligar uma liga as anteriores do grupo; desligar desliga as de depois
+  function alternar(id) {
+    const ids = GRUPOS.find((g) => g[3].includes(id))[3], i = ids.indexOf(id), on = new Set(S.on);
+    if (on.has(id)) ids.slice(i).forEach((x) => on.delete(x)); else ids.slice(0, i + 1).forEach((x) => on.add(x));
+    return [...on];
   }
 
   const cab = (n, txt) => `<div class="painel-cab"><span class="num">${n}</span><h3>${txt}</h3></div>`;
@@ -60,13 +97,8 @@
         </div>
       </section>
       <section class="painel">${cab(2, t("Melhorias de coleta"))}
-        <div class="calc-niveis">
-          <label><span>${ri("food")} ${t("Comida de")}</span><select id="calc-fonte">${FONTES.map(([k, n]) => `<option value="${k}">${n}</option>`).join("")}</select></label>
-          <label id="calc-farm-l"><span>${ri("food")} ${t("Fazenda")}</span><select data-i="0">${NIVEIS.farm.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
-          <label><span>${ri("wood")} ${t("Madeira")}</span><select data-i="1">${NIVEIS.wood.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
-          <label><span>${ri("gold")} ${t("Ouro")}</span><select data-i="2">${NIVEIS.gold.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
-          <label><span>${ri("stone")} ${t("Pedra")}</span><select data-i="3">${NIVEIS.stone.map(([, n], i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
-        </div>
+        <label class="calc-fonte-l"><span>${ri("food")} ${t("Comida de")}</span><select id="calc-fonte">${FONTES.map(([k, n]) => `<option value="${k}">${n}</option>`).join("")}</select></label>
+        <div id="calc-mel" class="calc-mel"></div>
       </section>
       <section class="painel">${cab(3, t("Toque numa unidade pra adicionar"))}
         <div class="calc-add"><div id="calc-unid" class="calc-unid-grade"></div></div>
@@ -94,14 +126,36 @@
       grupos[p].map((u) => `<button type="button" class="cu-add" data-u="${u}" data-p="${esc(p)}" title="${esc(C.unidades[u].n)}">${icU(u)}<span>${esc(C.unidades[u].n)}</span></button>`).join("")}</div></div>`).join("");
   }
 
+  function desenharMel(atual) {
+    const nomeRes = Object.fromEntries(RES.map(([k, , , n]) => [k, n]));
+    $("#calc-mel").innerHTML = GRUPOS.map(([gid, rk, rot, ids]) => `<div class="mel-grupo"><div class="mel-rot">${ri({ w: "wood", f: "food", g: "gold", s: "stone" }[rk])}<span>${rot}</span></div><div class="mel-itens">${
+      ids.map((id) => {
+        const m = C.melhorias[id], ligado = S.on.includes(id) && temMel(id);
+        let efeito, cls = "";
+        if (!m.civs.includes(S.civ)) { efeito = t("{civ} não tem", { civ: S.civ }); cls = " nao"; }
+        else if (m.e > S.era) { efeito = ERA_N[m.e]; cls = " nao"; }
+        else {
+          const outro = conta(alternar(id)), dif = ligado ? outro.tot - atual.tot : atual.tot - outro.tot;
+          if (dif > 0) efeito = t("−{n} aldeão(s)", { n: dif });
+          else if (gid === "farm" && id !== 13) efeito = t("Mais comida por fazenda, não acelera a coleta");
+          else if ((gid === "farm" || gid === "cart") && S.fonte !== "farm") efeito = t("Só conta na fazenda");
+          else if (!atual.soma[rk]) efeito = t("Nada aqui gasta {r}", { r: ["de", "zh", "zh-tw"].includes(LG) ? nomeRes[rk] : nomeRes[rk].toLowerCase() });
+          else efeito = t("Ajuda pouco: não muda a conta");
+          if (dif <= 0) cls = " zero";
+        }
+        return `<button type="button" class="mel${ligado ? " on" : ""}${cls}" data-id="${id}" aria-pressed="${ligado}"${cls === " nao" ? " disabled" : ""}>
+          <span class="mel-ic"><img src="calc/img/t/${id}.webp" alt=""><i class="mel-ck">✓</i></span>
+          <span class="mel-tx"><b>${esc(nomeMel(id))}</b><small>${efeito}</small></span></button>`;
+      }).join("")}</div></div>`).join("");
+  }
+
   function desenhar() {
     $("#calc-civ-bt").innerHTML = `${escudo(S.civ)}<span>${S.civ}</span><i>▾</i>`;
     raiz.querySelectorAll("#calc-civ-lista [data-civ]").forEach((b) => b.setAttribute("aria-selected", b.dataset.civ === S.civ));
     raiz.querySelectorAll("#calc-eras .per").forEach((b) => b.classList.toggle("ativo", +b.dataset.era === S.era));
     $("#calc-fonte").value = S.fonte;
-    $("#calc-farm-l").hidden = S.fonte !== "farm";
-    raiz.querySelectorAll(".calc-niveis select[data-i]").forEach((s) => (s.value = S.niv[+s.dataset.i]));
-    const tx = taxas(), soma = { f: 0, w: 0, g: 0, s: 0 };
+    const atual = conta(), tx = atual.tx, soma = { f: 0, w: 0, g: 0, s: 0 };
+    desenharMel(atual);
     $("#calc-lista").innerHTML = S.lista.map((it, i) => {
       const u = C.unidades[it.u], ok = temNaCiv(it.u, it.p);
       const parte = RES.filter(([k]) => u[k]).map(([k, , ic]) => {
@@ -117,7 +171,7 @@
         <div class="ct"><button data-i="${i}" data-d="-1">−</button><span>${t("{n} prédio(s)", { n: it.q })}</span><button data-i="${i}" data-d="1">+</button></div>
       </div>`;
     }).join("") || `<p class="nota">${t("Adicione uma unidade pra ver a conta.")}</p>`;
-    const tot = RES.reduce((a, [k]) => a + Math.ceil(soma[k] - 1e-9), 0);
+    const tot = atual.tot;
     $("#calc-res").innerHTML = RES.map(([k, , ic, nome]) => `<div class="calc-r"><small>${ic} ${nome}</small><b>${Math.ceil(soma[k] - 1e-9)}</b><span>${t("{x} por aldeão/min", { x: nf(tx[k] * 60) })}</span></div>`).join("")
       + `<div class="calc-tot">${t("Total: <b>{n} aldeões</b> trabalhando só pra isso", { n: tot })}</div>`;
     salvar();
@@ -126,15 +180,15 @@
   const lista = $("#calc-civ-lista"), bt = $("#calc-civ-bt");
   const abrir = (sim) => { lista.hidden = !sim; bt.setAttribute("aria-expanded", sim); if (sim) lista.querySelector('[aria-selected="true"]')?.scrollIntoView({ block: "nearest" }); };
   bt.addEventListener("click", () => abrir(lista.hidden));
-  lista.addEventListener("click", (e) => { const b = e.target.closest("[data-civ]"); if (!b) return; S.civ = b.dataset.civ; abrir(false); opcoesUnid(); desenhar(); });
+  lista.addEventListener("click", (e) => { const b = e.target.closest("[data-civ]"); if (!b) return; S.civ = b.dataset.civ; S.on = padrao(); abrir(false); opcoesUnid(); desenhar(); });
   document.addEventListener("click", (e) => { if (!e.target.closest(".calc-civ")) abrir(false); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") abrir(false); });
   $("#calc-eras").addEventListener("click", (e) => {
     const b = e.target.closest(".per"); if (!b) return;
-    S.era = +b.dataset.era; S.niv = PADRAO[S.era].slice(); opcoesUnid(); desenhar();
+    S.era = +b.dataset.era; S.on = padrao(); opcoesUnid(); desenhar();
   });
   $("#calc-fonte").addEventListener("change", (e) => { S.fonte = e.target.value; desenhar(); });
-  raiz.querySelectorAll(".calc-niveis select[data-i]").forEach((s) => s.addEventListener("change", () => { S.niv[+s.dataset.i] = +s.value; desenhar(); }));
+  $("#calc-mel").addEventListener("click", (e) => { const b = e.target.closest(".mel"); if (!b || b.disabled) return; S.on = alternar(+b.dataset.id); desenhar(); });
   $("#calc-unid").addEventListener("click", (e) => {
     const b = e.target.closest(".cu-add"); if (!b) return;
     const uid = +b.dataset.u, p = b.dataset.p;
