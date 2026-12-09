@@ -29,10 +29,9 @@
   const nf = (x) => x.toLocaleString(window.LOCALE || "pt-BR", { maximumFractionDigits: 1, minimumFractionDigits: 1 });
 
   const temMel = (id, civ = S.civ, era = S.era) => C.melhorias[id].e <= era && C.melhorias[id].civs.includes(civ);
-  const padrao = () => GRUPOS.flatMap((g) => g[3]).filter((id) => temMel(id));   // o que um jogador normal já pesquisou na era
   let S = { civ: "Franks", era: 2, fonte: "farm", on: null, lista: [] };
   try { const g = JSON.parse(localStorage.getItem("calc") || "null"); if (g && C.civs[g.civ]) { S = Object.assign(S, g); delete S.niv; } } catch {}
-  if (!Array.isArray(S.on)) S.on = padrao();
+  if (!Array.isArray(S.on)) S.on = [];   // começa tudo desmarcado: a pessoa escolhe
   const salvar = () => { try { localStorage.setItem("calc", JSON.stringify(S)); } catch {} };
 
   const daCiv = () => C.civs[S.civ].filter(([, e]) => e <= S.era);
@@ -180,12 +179,12 @@
   const lista = $("#calc-civ-lista"), bt = $("#calc-civ-bt");
   const abrir = (sim) => { lista.hidden = !sim; bt.setAttribute("aria-expanded", sim); if (sim) lista.querySelector('[aria-selected="true"]')?.scrollIntoView({ block: "nearest" }); };
   bt.addEventListener("click", () => abrir(lista.hidden));
-  lista.addEventListener("click", (e) => { const b = e.target.closest("[data-civ]"); if (!b) return; S.civ = b.dataset.civ; S.on = padrao(); abrir(false); opcoesUnid(); desenhar(); });
+  lista.addEventListener("click", (e) => { const b = e.target.closest("[data-civ]"); if (!b) return; S.civ = b.dataset.civ; abrir(false); opcoesUnid(); desenhar(); });
   document.addEventListener("click", (e) => { if (!e.target.closest(".calc-civ")) abrir(false); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") abrir(false); });
   $("#calc-eras").addEventListener("click", (e) => {
     const b = e.target.closest(".per"); if (!b) return;
-    S.era = +b.dataset.era; S.on = padrao(); opcoesUnid(); desenhar();
+    S.era = +b.dataset.era; opcoesUnid(); desenhar();
   });
   $("#calc-fonte").addEventListener("change", (e) => { S.fonte = e.target.value; desenhar(); });
   $("#calc-mel").addEventListener("click", (e) => { const b = e.target.closest(".mel"); if (!b || b.disabled) return; S.on = alternar(+b.dataset.id); desenhar(); });
