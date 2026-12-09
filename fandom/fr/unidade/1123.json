@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Karambit Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Karambit_Warrior",
+ "visao": [
+  "Le Guerrier à karambit est l'unité unique des Malais dans Age of Empires II HD: Rise of the Rajas. C'est une unité d'infanterie très bon marché, rapide et frêle, qui ne prend que la moitié d'une place de population.",
+  "Les Guerriers à karambit peuvent être améliorés en Guerriers à karambit d'élite à l'Âge impérial.",
+  "Les Guerriers à karambit sont l'exemple parfait de « la quantité plutôt que la qualité ». Ils sont très bon marché et ne prennent que la moitié d'une place de population par unité. De plus, ils se déplacent plus vite que la plupart des autres unités d'infanterie. Il faut toujours les employer en essaim pour compenser leurs très faibles points de vie. Cependant, comme ils coûtent quand même de l'or, il est déconseillé de produire des Guerriers à karambit en masse sans objectif précis ni micro-gestion correcte. Bien qu'on puisse en produire à la chaîne, ils ne sont en aucun cas sacrifiables : ils ont une attaque plus faible et des points de vie encore plus bas que les Guerriers à shotel, tout en coûtant les trois quarts de l'or d'une unité de la lignée de la Milice. Les envoyer au compte-gouttes dans une armée ennemie est un très mauvais usage, car ils se feront éliminer facilement un par un.",
+  "Les Guerriers à karambit sont un excellent choix pour une tactique de raid. Un groupe de Guerriers à karambit peut être envoyé dans une base ennemie non protégée, tuer quelques Villageois, puis battre rapidement en retraite à l'arrivée des troupes ennemies. En les envoyant dans une base ennemie, le joueur doit s'assurer qu'il n'y a pas de bâtiments défensifs, d'unités à distance ou de cavalerie lourde à proximité, car les Guerriers à karambit meurent très vite lorsqu'ils sont touchés. Pour cette tactique, il est intéressant de noter qu'un Guerrier à karambit est affecté par Brasier et dispose aussi d'un bonus d'attaque de +1 contre les bâtiments standards (uniquement en élite), et que les Guerriers à karambit peuvent facilement envelopper des structures par leur seul nombre et infliger aux bâtiments ennemis une destruction par « mille coupures », de préférence loin des structures défensives. Des Fantassins à épée longue, qui ne coûtent pas d'or, et des Éléphants de combat moins chers (selon de nombreux facteurs, comme le stade de la partie et les ressources disponibles) peuvent aider à semer un maximum de chaos, car ils ont de meilleures statistiques et des bonus d'attaque contre les bâtiments.",
+  "Les Guerriers à karambit fonctionnent aussi bien comme renforts d'urgence. Ils sont créés très rapidement et peuvent être produits en masse en très peu de temps. Cela signifie que si la base du joueur est attaquée par des Béliers ou des Trébuchets et qu'aucune autre unité militaire n'est là pour la défendre, le joueur peut simplement entraîner un petit nombre de Guerriers à karambit et les envoyer détruire les unités de siège envahisseuses. Contre des Onagres ou des Scorpions, un groupe de Guerriers à karambit doit être envoyé en formation échelonnée ou en flanc pour réduire les dégâts de zone subis. Cependant, contre les Scorpions, leur quantité plutôt que leur qualité joue en leur défaveur.",
+  "De même, un essaim de Karambits, utilisant leur grande vitesse et leur nombre, peut envelopper des unités d'infanterie légère et de cavalerie légère afin de restreindre leurs mouvements et de les empêcher de s'en prendre à des unités plus importantes, comme les Canons à bombarde. Combinée à des archers, cette tactique peut causer des dégâts disproportionnés à des unités bon marché sacrifiables qui pourraient sinon poser problème. Leurs dégâts bonus contre l'infanterie de choc les rendent aussi particulièrement mortels contre les Guerriers aigles, les Lanciers de feu et les Fantassins à jian. De plus, à cause de leurs faibles statistiques individuelles, de leur faible coût et de leur grande vitesse, les Moines sont inefficaces contre eux et seront facilement submergés.",
+  "D'autres usages possibles en partie comprennent la diversion et le remplissage de béliers. Dans le premier cas, de manière un peu semblable à la tactique de raid décrite plus haut, le joueur peut utiliser de grands groupes de Karambits et probablement de la Cavalerie légère (bien que la cavalerie malaise compte parmi les pires du jeu) pour harceler une position ennemie non gardée (de préférence avec beaucoup de Villageois), afin de provoquer une réaction de panique chez un autre joueur, du fait de leur nombre, et de lui faire commettre une erreur (p. ex. une armée qui aurait frappé un allié proche pourrait être forcée de se replier). Dans le second cas, les Karambits peuvent remplir rapidement des béliers et faire gagner le temps nécessaire à la préparation d'un siège, ou même permettre un rush de béliers bien joué à l'Âge des châteaux.",
+  "Un aspect souvent négligé des Guerriers à karambit est qu'ils ont une taille de collision plus petite que l'infanterie ordinaire : la plupart ont un rayon de 0,2 unité, alors que les Karambits ont un rayon de 0,15 unité. Cela leur permet de se serrer davantage et aide à la recherche de chemin, mais, étant plus regroupés, les dégâts de zone les menacent davantage."
+ ],
+ "historia": [
+  "Le karambit ou kerambit est un couteau courbe d'origine indonésienne. Selon les folklores locaux, la forme du karambit s'inspire de la griffe d'un tigre. Conçu à l'origine pour la chasse et l'agriculture, le karambit fut par la suite utilisé comme arme. La forme unique du karambit permet à son utilisateur de changer de distance de combat sans mouvement du corps et de porter plusieurs coups avec un seul mouvement du bras."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Au départ, les Guerriers à karambit d'élite ont 2 d'armure perforante. Avec le patch 5.3, leur armure perforante est réduite à 1.",
+    "Les Guerriers à karambit non élite ont au départ 5 d'attaque de base. Avec le patch 5.5, ils ont désormais 6 d'attaque.",
+    "Les Guerriers à karambit d'élite ont au départ 8 d'attaque de base. Avec le patch 5.7, ils ont désormais 7 d'attaque.",
+    "Les Guerriers à karambit coûtaient au départ 25 nourriture, 10 or. Avec le patch 5.8, ils coûtent désormais 30 nourriture, 15 or."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Pistage est supprimé ; toute l'infanterie reçoit désormais +2 de portée de vue à partir de l'Âge féodal à la place.",
+    "Avec la mise à jour 39284, les Guerriers à karambit coûtent 25 nourriture, 15 or."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 47820, l'attaque des Guerriers à karambit (standard/d'élite) est augmentée à 7/8."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, en tant que nouveau bonus de civilisation, les technologies d'armure de l'infanterie sont gratuites."
+   ]
+  }
+ ],
+ "trivia": [
+  "Les Guerriers à karambit sont les moins chères de toutes les unités (en ressources brutes), ne coûtant que 40 ressources.",
+  "Le Guerrier à karambit est la première unité à ne prendre que la moitié d'une place de population, et par conséquent la première à prendre une place de population autre que 1. Depuis The Last Chieftains, les Villageois et Moines bengalis prennent 0,9 de population après la recherche de leur technologie unique de l'Âge impérial, Mahayana, les unités montées géorgiennes prennent 0,8 de population après la recherche de leur technologie de l'Âge impérial, Cavalerie aznaurie, et les Archers Bois noir tupi prennent une demi-population.",
+  "Avec 30, le Guerrier à karambit (non élite) a le moins de points de vie de toutes les unités militaires, à égalité seulement avec l'Archer et le Tirailleur.",
+  "Les Karambits, les Guerriers à shotel et les Prêtres guerriers sont les seules unités du jeu qui attaquent avec deux armes en même temps.",
+  "L'unité tient le karambit en prise marteau, ce qui est la mauvaise prise pour les guerriers traditionnels. Dans les arts martiaux traditionnels, la lame se trouve au bas du poing, courbée vers l'avant mais parfois vers l'arrière.",
+  "Le karambit montré dans le jeu est à peu près aussi grand qu'un avant-bras humain. Dans la réalité, cependant, un karambit est bien plus petit et n'est qu'à peu près aussi grand que la paume d'une main humaine.",
+  "La version d'élite de cette unité a une tenue mêlant des tenues de guerre sinisées et d'Asie du Sud-Est continentale :",
+  "La jupe latérale ou protection de cuisse vient apparemment d'armures chinoises, mongoles ou vietnamiennes ; certaines représentations d'armures birmanes y ressemblent aussi.",
+  "Les sangles de poitrine ressemblent à la tenue khmère représentée à Angkor Vat. Une reconstitution moderne de guerriers siamois ou thaïs en comporte aussi.",
+  "Les épaulières ou la pèlerine ressemblent aux épaulières birmanes ou siamoises.",
+  "Le casque semble tiré du casque chinois à ailes de phénix, avec une certaine ressemblance avec certains casques vietnamiens.",
+  "Le concept de jeu des Guerriers à karambit est très probablement inspiré des Zerglings, une unité emblématique de StarCraft. Comme les Guerriers à karambit, les Zerglings sont très bon marché et ne prennent qu'une demi-place de population. Contrairement aux Guerriers à karambit, cependant, les Zerglings peuvent être créés dès les tout premiers stades de la partie et servir à des rushs extrêmement précoces, alors que les Guerriers à karambit ne peuvent être entraînés qu'aux Châteaux, disponibles seulement à des stades plus avancés de la partie."
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "tipo": "unidade",
+ "titulo": "Arambai",
+ "url": "https://ageofempires.fandom.com/wiki/Arambai",
+ "visao": [
+  "El Arambai es la unidad única de los Birmanos en Age of Empires II HD: Rise of the Rajas. Es una unidad de caballería a distancia de tipo Conquistador que lanza dardos a los enemigos.",
+  "Los Arambai pueden mejorarse a Arambai de élite en la Edad Imperial.",
+  "El Arambai es una caballería a distancia que es más fuerte en grupo. Lanza dardos que causan mucho daño en comparación con otras unidades a distancia, aunque menos que el disparo de un Conquistador. Su velocidad y su cadencia de disparo los hacen idóneos para tácticas de ataque y retirada, pero su precisión y su alcance son pésimos: tiene la segunda peor precisión del juego; solo el Lanzapiedras al atacar unidades tiene peor precisión. Estas características hacen al Arambai parecido a los arqueros montados, pero requiere tácticas distintas.",
+  "El Arambai es comparativamente más robusto que el Arquero a caballo birmano. Aunque los Birmanos carecen de dos tecnologías de armadura para arqueros, los Arambai pueden resistir ataques con su armadura perforante innata de 1 (2 los de élite), complementada por Tácticas de los partias. Aun así, lo mejor es que no lo golpeen, ya que no está pensado para absorber daño como la mayoría de los arqueros montados. En la Herrería, solo se beneficia de Arm. acolch. para arqueros. También se ve afectado por Balística y Química.",
+  "Debido a la precisión y al alcance de los Arambai, o más exactamente a su carencia, las tácticas de ataque y retirada con un puñado de tropas no son apropiadas para ellos. Cuanto menor es el número de enemigos, peor. Sin embargo, si sus dardos fallan el objetivo original y caen sobre otro enemigo, causarán el daño completo, a diferencia del daño reducido a la mitad que causarían en este caso la mayoría de los demás proyectiles. Esto hace que los Arambai en masa sean fuertes contra unidades que están apiñadas.",
+  "Gracias a su alto ataque perforante, varias unidades resistentes a los arqueros, en particular sin contar los arietes, los Elefantes acorazados, los Lanzapiedras desplegados y las Torres de asedio, pierden su ventaja. Su alto ataque apenas se ve amortiguado por unidades levemente resistentes a los arqueros como el Guerrero águila, el Ghulam, el Guerrero champi y el Tarcano, y aun así rinde correctamente contra el Huscarle, las unidades de asedio, los edificios y los barcos.",
+  "En situaciones de combate normales, los Arambai pueden proporcionar apoyo a distancia con su gran daño. En este caso, la caballería, sobre todo los Elefantes de combate, debe escoltar a los Arambai para absorber daño, mientras que la fuerte infantería birmana y los Monjes pueden ayudar a los Arambai eliminando o convirtiendo, respectivamente, a las unidades que los contrarrestan.",
+  "Los Arambai mejoran enormemente con el control individual. Aunque funcionan decentemente como unidad de retaguardia, con control individual pueden vencer a casi todo. Pueden eliminar grupos de arqueros en segundos por los pocos puntos de vida de estos si los Arambai se acercan para reducir los efectos perjudiciales de su baja precisión.",
+  "En conjunto, los Arambai son unidades poderosas capaces de infligir grandes cantidades de daño, pero también se pierden con bastante facilidad porque muchas unidades los contrarrestan bien. Por eso siempre deben usarse con cautela, ya que las pérdidas pueden resultar bastante costosas."
+ ],
+ "historia": [
+  "Arambai es el nombre de un arma parecida a un dardo, con una punta afilada en el extremo y una cola de plumas en la empuñadura. Era el arma secreta de los meitei, la principal comunidad de Manipur, en el extremo oriental de la India. Los arambai se llevaban en un carcaj atado cerca de la silla del caballo y en tiempo de guerra se untaban las puntas con veneno. Los jinetes portadores de arambai llegaban al galope, lanzaban sus arambai y se marchaban antes de que el enemigo pudiera reaccionar. Hoy, la población local de Manipur todavía practica el arte del arambai durante el festival Kwak Jatra."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "El Arambai (de élite) tiene una cadencia de disparo de 2.",
+    "Al principio, Caballería manipur da a los Arambai (de élite) +6 de ataque contra Todos los edificios. Con el parche 5.3, el bonus se reparte a partes iguales entre las dos clases de edificio (edificio y Edificios estándar).",
+    "Al principio, los Arambai (de élite) tienen 18 (20) de ataque y se mueven a una velocidad de 1,35. Con el parche 5.7, tienen 17 (19) de ataque y se mueven a una velocidad de 1,3.",
+    "Al principio, los Arambai de élite tienen +2 de armadura contra ataques anti-Arqueros a caballo. Con el parche 5.7, ese bonus de armadura se eliminó.",
+    "Al principio, los Arambai (de élite) cuestan 50 de madera, 60 de oro. Con el parche 5.8, cuestan 80 de madera, 60 de oro.",
+    "El retardo de ataque se reduce de 0,7 a 0,6 segundos (sin especificar en las notas del parche).",
+    "Los Arambai (de élite) se entrenan en 21 segundos.",
+    "Los Arambai (de élite) no se ven afectados por Tácticas de los partias ni por Química.",
+    "La mejora a Arambai de élite cuesta 1100 de comida, 675 de oro."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Con la actualización 34699, los Arambai (de élite) cuestan 75 de madera, 60 de oro.",
+    "Con la actualización 37650, Caballería manipur da +6 de ataque contra Edificios estándar y ningún ataque contra Todos los edificios.",
+    "Con la actualización 42848, el Arambai (de élite) tiene una cadencia de disparo de 2,2. Con la corrección urgente 43210, el Arambai de élite tiene una cadencia de disparo de 2."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Con la actualización 44725, los Arambai (de élite) tienen 12 (15) de ataque, el Arambai que no es de élite tiene una cadencia de disparo de 2 y los disparos perdidos infligen el daño completo (en lugar de la mitad) a la unidad que golpean."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005, Caballería manipur ya no beneficia a los Arambai."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 61321, los Arambai (de élite) se entrenan en 18 segundos.",
+    "Con la actualización 73855, Tácticas de los partias también afecta a los Arambai (de élite).",
+    "Con la actualización 81058, la mejora a Arambai de élite cuesta 1000 de comida, 750 de oro."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Con la actualización 87863, los Arambai (de élite) se ven ahora afectados correctamente por Química, en lugar de usar solo un cambio gráfico en el proyectil. El ataque del Arambai de élite se reduce de 15 a 14."
+   ]
+  }
+ ],
+ "trivia": [
+  "Pertenecen al pueblo meitei (también conocido como manipuríes, por el estado de Manipur, en la frontera entre la India y Birmania), que habla una lengua sino-tibetana emparentada, entre otras, con el birmano y el mandarín, así como con otras variedades del chino como el cantonés, el wu, el min, etc.",
+  "Aunque sirven a la civilización birmana, el reino de Manipur (también conocido como reino de Kangleipak) fue en realidad a menudo enemigo del Imperio Toungoo, y tuvo que repeler múltiples invasiones birmanas. No fue hasta mucho más tarde, durante los siglos XVII y XVIII, mucho después de la muerte de Bayinnaung, cuando la Caballería manipur sirvió en la caballería birmana. Además, los manipuríes birmanos combatían principalmente como lanceros. Sin embargo, el arma principal tradicional de la caballería birmana era una jabalina corta que se usaba de forma similar al Arambai.",
+  "Los Arambai son una de las tres únicas unidades montadas del juego que atacan con un arma arrojadiza (junto con el Mameluco y el Escaramuzador zenete).",
+  "Los Arambai tampoco se ven afectados por Dactilera. No importa en partidas estándar, ya que los Birmanos carecen de la tecnología.",
+  "Los Arambai son las únicas unidades militares terrestres que no son de asedio ni de pólvora y que no se benefician de las tecnologías ofensivas de la Herrería.",
+  "En una guía para aprender la utilidad de las tecnologías de la Herrería, se mencionó al Arambai junto a las unidades de pólvora, pero no se lo describe como una unidad de pólvora: «Además, los Arambai, que lanzan dardos, solo se ven afectados por las mejoras de armadura»."
+ ]
+}

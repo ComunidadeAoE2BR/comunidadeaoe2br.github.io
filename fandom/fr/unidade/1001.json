@@ -1,0 +1,112 @@
+{
+ "tipo": "unidade",
+ "titulo": "Organ Gun (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Organ_Gun_(Age_of_Empires_II)",
+ "visao": [
+  "Le Ribaudequin est la première unité unique des Portugais dans Age of Empires II HD: The African Kingdoms. C'est une arme de siège à poudre qui tire une volée de balles. Comme toutes les autres unités à poudre uniques, les Ribaudequins n'ont pas besoin de la Chimie pour être entraînés.",
+  "Les Ribaudequins peuvent être améliorés en Ribaudequins d'élite à l'Âge impérial.",
+  "Remarque : cette section est rédigée pour les Ribaudequins depuis la mise à jour 81058.",
+  "Les Ribaudequins tirent de nombreuses balles faibles en une seule volée, en un jet en forme de cône, chacune ayant tendance à toucher une unité différente. Comme chacun de leurs projectiles est affecté par l'armure perforante ennemie, ils se comportent très bien contre les unités à faible armure perforante, mais leur efficacité chute fortement contre les unités à forte armure perforante ou dotées d'améliorations d'armure perforante (comme les technologies de la Forge, les Jaques, les Boucliers en tissu, etc.). Ils sont aussi peu efficaces contre les bâtiments, qui ont naturellement une forte armure perforante. Ils sont donc destinés à être utilisés contre des masses d'unités à pied. Leurs projectiles plus faibles ont des bonus d'attaque contre l'Infanterie et les Tirailleurs afin de compenser l'armure perforante modérée de ces derniers.",
+  "Il est conseillé de toujours protéger les Ribaudequins, car leur portée minimale et leur faible cadence de tir les rendent vulnérables aux attaques de mêlée et de siège. Tirer depuis l'arrière d'unités et de bâtiments alliés peut empêcher les ennemis qui approchent d'exploiter la portée minimale du Ribaudequin. Les Hallebardiers et les Canonniers à main s'associent bien aux Ribaudequins et peuvent les protéger efficacement des attaques de mêlée. Ils sont aussi vulnérables aux unités de siège, surtout aux Canons à bombarde et aux Onagres de siège, même si les Ribaudequins d'élite survivent de justesse à un coup d'Onagre ordinaire. De plus, bien qu'ils aient un bonus d'attaque contre les béliers, ils n'infligent qu'un point de dégâts par projectile, car le bonus d'attaque ne fait que faire passer le calcul des dégâts minimaux à un véritable point de dégâts (ce qui n'aide que pour attaquer des béliers en descente). Ils sont donc un mauvais choix contre eux, tandis que les béliers peuvent infliger des dégâts dévastateurs à un Ribaudequin si on leur ordonne de l'attaquer.",
+  "Les Ribaudequins et les Chariots hussites tirent plusieurs projectiles qui blessent des unités différentes",
+  "Les lignées du Mangonneau et du Canon à bombarde tirent un seul projectile très puissant qui inflige des dégâts de zone à plusieurs unités prises dans le rayon de l'explosion (les projectiles secondaires de la lignée du Mangonneau sont pour la plupart cosmétiques)",
+  "Les Scorpions et les Éléphants à baliste tirent des projectiles qui infligent des dégâts traversants à plusieurs unités dans la direction du projectile"
+ ],
+ "historia": [
+  "Un ribaudequin, aussi appelé orgue de guerre, était une arme à tir de volée de l'époque de la Renaissance, dotée de nombreux petits canons de fer parallèles montés sur une plateforme en bois, utilisée aux XIVe et XVe siècles. Lorsque l'arme tirait en volée, elle créait une pluie de projectiles de fer et servait surtout d'arme antipersonnel. Le nom « orgue de guerre » faisait référence à la ressemblance de cette artillerie avec un orgue à tuyaux, instrument de musique bien connu.",
+  "Le premier ribaudequin connu fut utilisé par l'armée d'Édouard III d'Angleterre en 1339 en France, pendant la guerre de Cent Ans. Des ribaudequins à neuf canons furent employés par Milan et d'autres participants aux guerres d'Italie (1494-1559)."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Les Ribaudequins non élite ont 60 points de vie, 9 de portée de vue et sont entraînés en 21 secondes.",
+    "Les Ribaudequins d'élite n'ont pas de bonus d'attaque contre tous les bâtiments.",
+    "Les Ribaudequins (d'élite) n'ont pas de portée minimale, ont +1 d'attaque bonus contre l'Infanterie, n'ont pas de bonus d'attaque contre les Tirailleurs et ont une vitesse de projectile de 5,5.",
+    "Au départ, les Ribaudequins ne profitent pas du bonus d'équipe des Turcs. Avec le patch 4.8, les Ribaudequins sont affectés par le bonus d'équipe des Turcs."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Les Ribaudequins ont 1 de portée minimale et perdent leur bonus d'attaque contre l'Infanterie.",
+    "Avec le patch 5.7, les dégâts des projectiles secondaires des Ribaudequins sont augmentés (1 → 2) lorsqu'ils touchent."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Avec la mise à jour 39284, la réduction du coût en or des Portugais est augmentée, ce qui diminue le coût du Ribaudequin (60 or → 56 or).",
+    "Avec la mise à jour 42848, en tant que nouveau bonus de civilisation, les technologies qui profitent aux Ribaudequins sont recherchées 30 % plus vite."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 47820, les projectiles secondaires qui manquent leur cible infligent 100 % (2) de dégâts, comme les projectiles secondaires qui touchent."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 51737, les Ribaudequins ont une vitesse de projectile de 7,5."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 73855, les technologies qui profitent aux Ribaudequins sont recherchées 25 % plus vite (au lieu de 30 %).",
+    "Avec la mise à jour 81058, les Ribaudequins sont remaniés :",
+    "Les projectiles principaux infligent 16 (20 pour l'élite) → 7 (9) de dégâts. Les projectiles secondaires qui infligeaient 2 de dégâts sont supprimés.",
+    "Ils tirent plus de projectiles 5 (5) → 6 (7).",
+    "La précision est réduite 50 % → 0 %",
+    "La dispersion est réduite 0,75 → 0,25.",
+    "Ils infligent +1 d'attaque bonus contre l'Infanterie (sauf le Condottière).",
+    "L'amélioration d'élite inflige +1 d'attaque bonus contre tous les bâtiments.",
+    "Avec le correctif 82587, les Ribaudequins reçoivent de nombreuses corrections :",
+    "Les projectiles secondaires des Ribaudequins ont été supprimés, de sorte que tous les projectiles sont principaux. Cela garantissait que tous les projectiles recevraient les bonus/pénalités de colline et que les Ribaudequins d'élite convertis infligeraient les dégâts prévus au lieu de ceux des Ribaudequins non améliorés.",
+    "Les projectiles qui ratent leur cible infligent 100 %.",
+    "Ils tirent moins de projectiles 6 (7) → 5 (6).",
+    "La dispersion est de 0,6.",
+    "Ils infligent +1 d'attaque contre les Tirailleurs.",
+    "Correction de problèmes qui empêchaient leurs projectiles de se disperser correctement et faisaient passer leurs projectiles entre les unités sans les toucher."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 99311, le Ribaudequin (d'élite) a 6 (8) d'attaque et a +2 d'attaque bonus contre l'Infanterie (sauf le Condottière) et les Tirailleurs."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283, les Ribaudequins non élite sont entraînés en 25 secondes."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Ribaudequins non élite ont 50 points de vie."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, les Ribaudequins non élite ont 8 de portée de vue."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, le temps d'entraînement du Ribaudequin passe de 25 secondes à 28 secondes (inchangé pour l'élite)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Avant la mise à jour 81058, de toutes les unités de siège capables d'attaquer, le Ribaudequin était la seule sans bonus d'attaque contre tous les bâtiments.",
+  "Il compensait l'absence de bonus d'attaque grâce à ses multiples projectiles qui infligeaient chacun 2 de dégâts, quelle que soit l'armure de l'unité, ou même en cas de tir raté.",
+  "Le Ribaudequin est aussi l'une des unités uniques des Portugais dans Age of Empires III. Il y apparaît en remplacement du Fauconneau plutôt que comme unité de siège.",
+  "Le Ribaudequin, avec la Tour de Bombarde, le Lou chuan (lorsqu'il attaque des unités) et le Char de guerre, est l'une des seules unités tirant plusieurs projectiles sans utiliser le concept de projectiles secondaires. Par conséquent, tous les projectiles sont affectés de la même manière par les bonus/pénalités de colline et par les améliorations."
+ ]
+}

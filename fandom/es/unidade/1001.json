@@ -1,0 +1,112 @@
+{
+ "tipo": "unidade",
+ "titulo": "Organ Gun (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Organ_Gun_(Age_of_Empires_II)",
+ "visao": [
+  "El Cañón de salvas es la primera unidad única de los Portugueses en Age of Empires II HD: The African Kingdoms. Es un arma de asedio de pólvora que dispara una salva de balas. Como el resto de las unidades únicas de pólvora, los Cañones de salvas no requieren Química para ser entrenados.",
+  "Los Cañones de salvas pueden mejorarse a Cañones de salvas de élite en la Edad Imperial.",
+  "Nota: esta sección está escrita para los Cañones de salvas desde la actualización 81058.",
+  "Los Cañones de salvas disparan muchas balas débiles en una sola salva, en forma de abanico cónico, y cada una de ellas tiende a alcanzar a una unidad distinta. Como cada uno de sus proyectiles se ve afectado por la armadura perforante del enemigo, rinden muy bien contra unidades con poca armadura perforante, pero su eficacia cae drásticamente contra unidades con mucha armadura perforante o con mejoras de armadura perforante (como las tecnologías de la Herrería, Gambesones, Escudos de tela, etc.). También rinden mal contra los edificios, que por naturaleza tienen mucha armadura perforante. Por eso están pensados para usarse contra masas de unidades a pie. Sus proyectiles más débiles tienen bonificaciones de ataque contra Infantería y Hostigadores para ayudar a contrarrestar la armadura perforante moderada de estos últimos.",
+  "Se aconseja proteger siempre a los Cañones de salvas, porque su alcance mínimo y su lenta cadencia de disparo los dejan vulnerables a los ataques cuerpo a cuerpo y de asedio. Disparar desde detrás de unidades y edificios aliados puede impedir que los enemigos que se acercan aprovechen el alcance mínimo del Cañón de salvas. Los Alabarderos y los Artilleros manuales combinan bien con los Cañones de salvas y pueden protegerlos eficazmente de los ataques cuerpo a cuerpo. También son vulnerables a las unidades de asedio, sobre todo a los Cañones de asedio y a los Onagros de asedio, aunque los Cañones de salvas de élite apenas sobreviven a un impacto de un Onagro normal. Además, pese a tener una bonificación de ataque contra arietes, solo infligen un punto de daño por proyectil, ya que la bonificación de ataque se limita a cambiar el daño mínimo por un punto de daño real (lo que solo ayuda al atacar arietes desde una cuesta arriba). Por ello, son una mala opción contra ellos, mientras que los arietes pueden infligir un daño devastador a un Cañón de salvas si se les ordena atacarlo.",
+  "Los Cañones de salvas y los Carros de guerra husitas disparan varios proyectiles que dañan a unidades distintas",
+  "Las líneas de la Mangana y del Cañón de asedio disparan un único proyectil de gran daño que inflige daño en área a varias unidades atrapadas en el radio de la explosión (los proyectiles secundarios de la línea de la Mangana son sobre todo estéticos)",
+  "Los Escorpiones y los Elefantes con balista disparan proyectiles que infligen daño de atravesamiento a varias unidades en la dirección del proyectil"
+ ],
+ "historia": [
+  "Un cañón de salvas, más conocido como ribauldequin o ribadoquín, era un arma de salvas de la época renacentista con muchos cañones de hierro de pequeño calibre dispuestos en paralelo sobre una plataforma de madera, utilizada durante los siglos XIV y XV. Al disparar en salva, producía una lluvia de balas de hierro y servía sobre todo como arma antipersonal. El nombre «cañón de salvas» hacía referencia a la semejanza de esta artillería con un órgano de tubos, un instrumento musical muy conocido.",
+  "El primer ribadoquín conocido fue utilizado por el ejército de Eduardo III de Inglaterra en 1339 en Francia durante la guerra de los Cien Años. Milán y otros participantes en las Guerras Italianas (1494-1559) emplearon ribadoquines de nueve cañones."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Los Cañones de salvas que no son de élite tienen 60 puntos de vida, 9 de línea de visión y se entrenan en 21 segundos.",
+    "Los Cañones de salvas de élite no tienen ataque adicional contra Todos los edificios.",
+    "Los Cañones de salvas (de élite) no tienen alcance mínimo, tienen +1 de ataque adicional contra Infantería, no tienen ataque adicional contra Hostigadores y tienen 5,5 de velocidad de proyectil.",
+    "Al principio, los Cañones de salvas no se benefician del bonus de equipo de los Turcos. Con el parche 4.8, los Cañones de salvas se ven afectados por el bonus de equipo de los Turcos."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Los Cañones de salvas tienen 1 de alcance mínimo y pierden su ataque adicional contra Infantería.",
+    "Con el parche 5.7, el daño de los proyectiles secundarios de los Cañones de salvas aumenta (1 → 2) al impactar."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Con la actualización 39284, el descuento de oro de los Portugueses aumenta y reduce el coste del Cañón de salvas (60 de oro → 56 de oro).",
+    "Con la actualización 42848, como nuevo bonus de civilización, las tecnologías que benefician a los Cañones de salvas se investigan un 30% más rápido."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Con la actualización 47820, los proyectiles secundarios que fallan infligen el 100% (2) de daño, igual que los proyectiles secundarios que impactan."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 51737, los Cañones de salvas tienen 7,5 de velocidad de proyectil."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 73855, las tecnologías que benefician a los Cañones de salvas se investigan un 25% más rápido (antes, 30%).",
+    "Con la actualización 81058, los Cañones de salvas se rediseñan:",
+    "Los proyectiles primarios infligen 16 (20 de élite) → 7 (9) de daño. Se eliminan los proyectiles secundarios que infligían 2 de daño.",
+    "Disparan más proyectiles: 5 (5) → 6 (7).",
+    "La precisión se reduce 50% → 0%",
+    "La dispersión se reduce 0,75 → 0,25.",
+    "Infligen +1 de ataque adicional contra Infantería (excepto Condotiero).",
+    "La mejora de élite inflige +1 de ataque adicional contra Todos los edificios.",
+    "Con la corrección urgente 82587, los Cañones de salvas reciben numerosas correcciones:",
+    "Se eliminaron los proyectiles secundarios de los Cañones de salvas, con lo que todos los proyectiles pasan a ser primarios. Esto garantizó que todos los proyectiles recibieran las bonificaciones y penalizaciones de colina y que los Cañones de salvas de élite convertidos infligieran el daño previsto en lugar del daño de los Cañones de salvas sin mejorar.",
+    "Los proyectiles que fallan infligen el 100%.",
+    "Disparan menos proyectiles: 6 (7) → 5 (6).",
+    "La dispersión es 0,6.",
+    "Infligen +1 de ataque contra Hostigadores.",
+    "Se corrigieron los problemas que impedían que sus proyectiles se dispersaran correctamente y hacían que los proyectiles pasaran entre las unidades sin alcanzarlas."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 99311, los Cañones de salvas (de élite) tienen 6 (8) de ataque y +2 de ataque adicional contra Infantería (excepto Condotiero) y Hostigadores."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 125283, los Cañones de salvas que no son de élite se entrenan en 25 segundos."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, los Cañones de salvas que no son de élite tienen 50 puntos de vida."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015, los Cañones de salvas que no son de élite tienen 8 de línea de visión."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, el tiempo de entrenamiento del Cañón de salvas aumenta de 25 segundos a 28 segundos (el de élite no cambia)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Antes de la actualización 81058, de todas las unidades de asedio capaces de atacar, el Cañón de salvas era la única sin ataque adicional contra Todos los edificios.",
+  "Compensaba la falta de ese ataque adicional con sus múltiples proyectiles, que hacían 2 de daño cada uno, sin importar la armadura de la unidad ni los fallos.",
+  "El Cañón de salvas es también una de las unidades únicas de los Portugueses en Age of Empires III. Allí aparece como sustituto del Falconete en lugar de como unidad de asedio.",
+  "El Cañón de salvas, junto con la Torre de bombardeo, el Lou Chuan (al atacar unidades) y el Carro de guerra, son las únicas unidades que disparan varios proyectiles sin usar el concepto de proyectiles secundarios. Como resultado, todos los proyectiles se ven afectados por igual por las bonificaciones y penalizaciones de colina y por las mejoras."
+ ]
+}

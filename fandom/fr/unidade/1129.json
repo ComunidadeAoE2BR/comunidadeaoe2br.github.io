@@ -1,0 +1,31 @@
+{
+ "tipo": "unidade",
+ "titulo": "Rattan Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Rattan_Archer",
+ "visao": [
+  "Le Fantassin à arc en rotin est la première unité unique des Vietnamiens dans Age of Empires II HD: Rise of the Rajas. C'est un archer à pied doté d'une très forte armure perforante.",
+  "Les Fantassins à arc en rotin peuvent être améliorés en Fantassins à arc en rotin d'élite à l'Âge impérial.",
+  "Le Fantassin à arc en rotin a une excellente armure perforante, comparable à celle du Huskarl. Il peut repousser de façon fiable les unités à distance ennemies, malgré l'absence de bonus d'attaque contre elles ; même les Tirailleurs d'élite et les Jinetes peuvent avoir du mal à les tuer (même s'ils restent rentables). Ils peuvent aussi résister aux carreaux de Scorpion et aux flèches de défense des bases.",
+  "Ils ont aussi une bonne attaque pour un archer, ainsi qu'une vitesse correcte, la deuxième plus élevée parmi les archers à pied, seulement dépassée par l'Archer à plumes. Cela leur permet de poursuivre des unités d'archers en retraite, comme de se replier face à des Tirailleurs en masse et à des armes de siège. Ils peuvent aussi profiter de leur vitesse pour des raids à la recherche de Villageois, aidés par leur armure, qui leur permet de survivre aux flèches des tours et du Forum.",
+  "Cependant, ils sont vulnérables à toute unité capable d'exploiter leurs faiblesses, en particulier leur manque d'armure de mêlée. Les Huskarls, l'infanterie rapide (surtout les Guerriers aigles et les Ghulams) et, bien sûr, la cavalerie peuvent aussi les mettre en pièces. Ils sont aussi assez coûteux en bois pour une unité d'archers à pied, et leur coût peut donc freiner la construction de bâtiments, de navires et d'armes de siège. Ils sont à leur meilleur lorsqu'ils sont escortés par des Éléphants de combat et des unités d'infanterie capables respectivement d'absorber des dégâts et de frapper les unités de mêlée.",
+  "Il faut noter que, contrairement aux Arbalétriers à l'Âge des châteaux, les Fantassins à arc en rotin avec Flèche à poinçon infligent en fait 2 de dégâts par tir aux Mangonneaux, tandis que leur plus grande vitesse leur permet d'esquiver bien plus facilement les projectiles de ces derniers. En contrepartie, ils ont aussi 1 de portée de moins que l'Arbalétrier. Cela signifie qu'avec une bonne micro-gestion, les Fantassins à arc en rotin ont de bonnes chances de détruire le contre direct habituel des archers en masse en début de partie. Cependant, à l'Âge impérial, plusieurs Onagres feront quand même rapidement le ménage parmi des Fantassins à arc en rotin en masse et constituent un contre efficace. Les Archers composites ignorent l'armure perforante du Fantassin à arc en rotin et sont légèrement moins chers en bois, mais l'absence de Bague de pouce chez les Arméniens fait pencher le combat en faveur des Fantassins à arc en rotin, grâce à leur cadence de tir plus rapide et, pour le Fantassin à arc en rotin d'élite, à leur meilleure portée. Les archers à pied tupi avec Curare (surtout les Archers Bois noir) peuvent rapidement submerger des Fantassins à arc en rotin à cause des dégâts de poison, qui peuvent se cumuler et contourner la forte armure perforante des Fantassins à arc en rotin.",
+  "Bien que la description officielle indique que les Fantassins à arc en rotin sont faibles face à la cavalerie, ils sont en réalité plus forts que la lignée de l'Archer, avec +1 d'attaque et une vitesse de déplacement 14,6 % plus rapide. Cependant, si l'on tient compte du coût total, les Fantassins à arc en rotin s'en sortent moins bien que la lignée ordinaire de l'Archer contre la cavalerie. Leur délai d'attaque plus long que celui de la lignée ordinaire de l'Archer rend aussi plus difficile le harcèlement contre des unités de mêlée rapides."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Au départ, les Fantassins à arc en rotin avaient un bonus d'attaque de +1 contre l'infanterie. Avec le patch 5.3, ce bonus a été supprimé.",
+    "Au départ, les Fantassins à arc en rotin (d'élite) avaient 35 (40) points de vie. Avec le patch 5.8, ils ont 40 (45) points de vie."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, les Fantassins à arc en rotin (d'élite) ont 35 (40) points de vie de base et profitent aussi du bonus de civilisation donnant +20 % de points de vie."
+   ]
+  }
+ ],
+ "trivia": []
+}

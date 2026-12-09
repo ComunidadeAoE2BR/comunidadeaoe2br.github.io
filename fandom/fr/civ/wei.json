@@ -1,0 +1,62 @@
+{
+ "tipo": "civ",
+ "titulo": "Wei",
+ "url": "https://ageofempires.fandom.com/wiki/Wei",
+ "visao": [
+  "Les Wei sont une civilisation d'Asie de l'Est introduite dans Age of Empires II: Definitive Edition - The Three Kingdoms, inspirée du royaume de Cao Wei à l'époque des Trois Royaumes et des Tuoba Wei xianbei des dynasties du Nord et du Sud."
+ ],
+ "bonus": [
+  "#uu",
+  "Cavalerie du tigre : cavalerie lourde qui gagne des points de vie et de l'attaque en battant des unités ennemies",
+  "Cavalier Xianbei : archer monté qui tire périodiquement plusieurs flèches",
+  "Cao Cao (héros) : héros de cavalerie, limité à 1 exemplaire, qui augmente la vitesse d'attaque des unités proches",
+  "#ut",
+  "Tuntian : les soldats produisent passivement de la nourriture.",
+  "Armure Ming Guang : unités montées +4 d'armure de mêlée.",
+  "#cb",
+  "Reçoivent un Villageois gratuit pour chaque technologie économique recherchée",
+  "Cavalerie Hei Guang et Cavalier Xianbei +20 %/30 % de points de vie à l'Âge des châteaux/à l'Âge impérial",
+  "Les Trébuchets à traction et les Lou chuan coûtent -25 %",
+  "#tb",
+  "Unités de cavalerie +2 d'attaque contre les armes de siège"
+ ],
+ "historia": [
+  "Bien qu'il n'ait pas été le premier empereur officiel des Wei, le seigneur de guerre Cao Cao est généralement considéré comme le fondateur du royaume de Wei. Il se fit un nom lors de la rébellion des Turbans jaunes en 184 apr. J.-C. et combattit Dong Zhuo en 190 apr. J.-C. aux côtés de figures comme Liu Bei, Yuan Shao et Sun Jian. Après la mort de Dong Zhuo, l'ambition impitoyable de Cao Cao devint plus évidente à ses anciens alliés : il lança une attaque féroce contre Tao Qian et la province de Xu, sous le prétexte de la prétendue implication de Tao Qian dans la mort du père de Cao Cao. Cette campagne causa la mort de milliers de civils. En 196 apr. J.-C., il s'empara de l'empereur fantoche et se nomma Premier ministre des Han, prenant ainsi de fait le contrôle de l'empire Han. Après avoir soumis divers autres seigneurs de guerre, Cao Cao commença à étendre son territoire vers le nord contre son ancien allié Yuan Shao. Il le vainquit à la bataille de Guan Du, sur les rives du fleuve Jaune. Après la défaite de Yuan Shao, ses fils querelleurs furent incapables de s'unir face à la menace de Cao Cao : celui-ci put s'emparer en environ sept ans de tous les territoires du nord contrôlés par la famille Yuan, unifiant le nord de la Chine. La conquête du nord donna à Cao Cao accès à une puissante cavalerie : l'une de ses unités les plus célèbres était sa précieuse Cavalerie du tigre, une unité de cavalerie lourde qui lui servait de garde personnelle. La soumission des tribus du nord lui permit aussi d'absorber des soldats des armées qu'il avait vaincues, comme les cavaliers de la tribu xianbei, qu'il vainquit à la bataille de la montagne du Loup blanc en 207 apr. J.-C. Avec son armée renforcée, Cao Cao se tourna ensuite vers le sud et affronta Liu Bei et Sun Quan à Chi Bi (la bataille de la Falaise rouge) en 208 apr. J.-C., où il fut vaincu à cause de sa marine plus faible et d'une maladie dans son camp. Il ne parvint jamais à conquérir quoi que ce soit au sud du Yangzi Jiang, mais il fut nommé roi de Wei par l'empereur Xian en 216 apr. J.-C. Cao Cao n'était pas seulement célèbre pour ses prouesses militaires : c'était aussi un poète talentueux, et il fit construire la célèbre terrasse de l'Oiseau de bronze en 210 apr. J.-C. dans la ville de Ye. La terrasse servait d'espace pour réciter de la poésie et honorer les accomplissements de Cao Cao. Ses fils et successeurs poursuivirent la tradition d'une grande maîtrise poétique. Après la mort de Cao Cao en 220 apr. J.-C., l'empire Wei fut officiellement fondé par son fils et successeur Cao Pi, lorsque l'empereur Xian lui « céda » le trône. Cao Pi ne régna que six ans comme empereur avant sa mort en 226 apr. J.-C. ; son fils Cao Rui lui succéda et régna jusqu'en 239 apr. J.-C. Son fils adoptif Cao Fang fut désigné successeur ; cependant, il n'avait que sept ans, et deux régents furent donc nommés : Cao Shuang et Sima Yi. Sima Yi avait longtemps travaillé au service de la famille Cao et était populaire auprès de l'armée et des militaires. En 249 apr. J.-C., il s'empara de Cao Fang et fit assassiner Cao Shuang. Cet acte mit fin de fait à la dynastie Wei : une série d'empereurs fantoches contrôlés par Sima Yi et ses descendants se succédèrent jusqu'en 266 apr. J.-C., date à laquelle Sima Yan, petit-fils de Sima Yi, força Cao Huan à abdiquer. Sima Yan fonda alors la dynastie Jin, qui dura jusqu'en 420 apr. J.-C."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "À la sortie, ils reçoivent un Villageois gratuit pour chaque technologie du Moulin, du Camp de bûcherons et du Camp de mineurs recherchée. Avec la mise à jour 153015, ils reçoivent un Villageois gratuit pour chaque technologie économique recherchée.",
+    "Les Wei n'ont pas accès à Puits de forage d'or.",
+    "Avec la mise à jour 147949 :",
+    "L'attaque du Cavalier Xianbei passe de 4 → 5. L'attaque de charge tire désormais aussi le projectile principal avec 5 de dégâts, en plus des 5 projectiles existants de 1 de dégât chacun, et l'attaque de charge est désormais correctement affectée par les Tactiques parthes.",
+    "La production de nourriture du Tuntian par soldat passe de 1,2 nourriture/minute → 1,8 nourriture/minute, et son coût est ajusté de 250 nourriture, 300 or → 250 nourriture, 300 bois.",
+    "Ils obtiennent l'accès à Puits de forage d'or.",
+    "À la sortie, le Cavalier Xianbei et la Cavalerie Hei Guang (lourde) avaient +15 % de points de vie à l'Âge des châteaux. Avec la mise à jour 153015, ce bonus est passé à +20 %. De plus, le bonus de l'Âge impérial du Cavalier Xianbei est passé de +30 % à +31,75 % afin que les points de vie de l'Âge impérial ne baissent pas de 40 à 39 à cause du changement de l'Âge des châteaux.",
+    "Les Cavaliers Xianbei coûtent 60 bois, 25 or et sont entraînés en 26 secondes.",
+    "La Cavalerie du tigre (d'élite) a 115 (130) points de vie et est entraînée en 15 secondes."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les Cavaliers Xianbei coûtent 65 bois, 25 or et sont entraînés en 29 secondes.",
+    "Avec la mise à jour 177723, la Cavalerie du tigre (d'élite) a 110 (125) points de vie et est entraînée en 18 secondes."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, les Cavaliers Xianbei coûtent 65 bois, 35 or."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône/blason de la civilisation Wei est de couleur bleue, couleur communément associée à la faction Wei dans la série Dynasty Warriors.",
+  "L'emblème de l'interface utilisateur des Wei représente un phénix chinois (fenghuang), que l'on voit souvent dans les motifs traditionnels des poutres de toit chinoises.",
+  "Le Château des Wei s'inspire d'une reconstruction moderne de la terrasse de l'Oiseau de bronze à Yecheng.",
+  "La Merveille des Wei est anachronique par rapport à l'époque des Trois Royaumes, car la pagode de Songyue fut construite vers 523 apr. J.-C. sous la dynastie des Wei du Nord, dirigée par le peuple nomade xianbei, et non par le royaume de Cao Wei mené par les Han.",
+  "Les Wei sont la troisième civilisation d'Age of Empires II à avoir une Merveille anachronique par rapport à la période dont elle s'inspire (les autres étant les Slaves et les Indiens avant le remplacement du Gol Gumbaz)."
+ ]
+}

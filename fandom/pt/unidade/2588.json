@@ -1,0 +1,38 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champi Runner",
+ "url": "https://ageofempires.fandom.com/wiki/Champi_Runner",
+ "visao": [
+  "O Guerreiro Champi Terrestre é uma unidade de infantaria exploradora em Age of Empires II: Definitive Edition - The Last Chieftains, que pode ser melhorada a partir do Campeão Explorador Terrestre no Quartel assim que se alcança a Idade Feudal. É um generalista veloz e resistente a arqueiros, que também pode construir Postos Avançados. É uma unidade regional, disponível apenas para os Incas, os Mapuches, os Chibchas e os Tupi.",
+  "O Guerreiro Champi Terrestre ocupa um nicho parecido com o do Homem de Armas, mas com peculiaridades e estatísticas semelhantes às do Batedor Águia, o que permite à unidade fazer incursões. Em comparação com a linha da Milícia, o Guerreiro Champi Terrestre tem menos pontos de vida e um ponto a menos de ataque corpo a corpo, o que o faz render pior contra unidades corpo a corpo do que a linha da Milícia, mas ele também tem um ponto a mais de armadura de projétil, melhor velocidade de movimento e um bom Campo de Visão, o que o torna melhor que a linha da Milícia contra ataques à distância e, consequentemente, melhor contra Arqueiros. Mesmo assim, ainda é aconselhável evitar unidades de arqueiros. Em comparação com um Batedor Águia, ele tem menos pontos de vida, mas mais ataque, e o Guerreiro Champi Terrestre também tem +1 de ataque contra infantaria de choque. Ao lutar contra a linha da Milícia, ele perde, então também é aconselhável evitá-la.",
+  "Em estatísticas, ele é melhor que o Campeão Explorador Terrestre para assediar Aldeões e arrasar bases, graças a +1 de ataque, embora a eficiência na prática dependa em grande parte do estágio de desenvolvimento do inimigo. Ainda assim, a melhoria é barata o bastante para quase sempre valer a pena, especialmente contra Batedores Águia. Além disso, embora seja relativamente eficaz contra Batedores a Cavalo, ele é suscetível a ser cercado e morre com muita facilidade se estiver em menor número.",
+  "Os Guerreiros Champi Terrestres funcionam melhor quando acompanhados de tropas de apoio. Uma boa composição para um grupo de incursão seria cerca de uma dúzia de Guerreiros Champi Terrestres, alguns Escaramuçadores para enfrentar os Arqueiros inimigos e, opcionalmente, alguns Lanceiros, se o inimigo usar muitos Batedores a Cavalo (por exemplo, ao jogar contra os Francos). Como Fossos Mortais não estão disponíveis na Idade Feudal, a fraqueza deles contra torres pode ser contornada avançando em zigue-zague até a base das estruturas, onde as torres não conseguem mirar as unidades. Se possível, misturar vários Arqueiros do próprio jogador pode render resultados de incursão muito melhores.",
+  "Assim como os Homens de Armas, os Guerreiros Champi Terrestres devem ser melhorados o mais rápido possível na transição para a Idade dos Castelos, pois a árvore tecnológica muito ampliada do inimigo lhe dá muitos counters eficazes. Melhorar a linha do Campeão Explorador Terrestre é mais caro que melhorar a linha da Milícia, mas ela tem apenas quatro melhorias, enquanto a linha da Milícia tem cinco.",
+  "Cada civilização com acesso ao Guerreiro Champi Terrestre tem particularidades que tornam o uso dele um pouco diferente.",
+  "Os Guerreiros Champi Terrestres dos Incas custam 20% menos de comida na Idade Feudal, o que os torna um pouco mais fáceis de treinar. Os Incas têm desconto de pedra no Posto Avançado.",
+  "Os Guerreiros Champi Terrestres dos Mapuches têm +5 pontos de vida, ficando no mesmo nível dos Homens de Armas e sendo mais resistentes que seus equivalentes das outras civilizações sul-americanas.",
+  "Os Campeões Exploradores Terrestres dos Chibchas têm +1 de armadura corpo a corpo na Idade Feudal, mas não têm Incêndio. Isso os torna melhores contra outras unidades corpo a corpo da Idade Feudal em geral, mas menos eficazes contra edifícios. Eles têm Povoados que curam 10 pontos de vida por minuto na Idade Feudal, o que ajuda o jogador a fazer seu rush da Idade Feudal, já que seus Guerreiros Champi Terrestres podem receber algum dano, recuar até o Povoado mais próximo e se curar.",
+  "Os Guerreiros Champi Terrestres dos Tupi devolvem 15% dos recursos investidos neles; assim, se a incursão falhar e o jogador perder seus Guerreiros Champi Terrestres, recuperará parte do investimento."
+ ],
+ "historia": [
+  "A maça champi, em geral com uma cabeça redonda ou em forma de estrela feita de pedra, cobre, tumbaga ou até ouro puro, era uma arma popular de combate corpo a corpo. Causava dano pesado, mas era pequena o bastante para não atrasar quem a carregava. Esses guerreiros eram ágeis, causando grande dano em incursões e atuando com confiança na linha de frente. Protegidos por armaduras e escudos feitos de algodão ou lã de lhama, resistiam a ataques à distância de arcos comuns ou fundas de pedra, o que fazia deles guerreiros versáteis e formidáveis."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "No lançamento, os Guerreiros Champi Terrestres custavam 45 de comida e 25 de ouro, eram treinados em 30 segundos, tinham bônus de ataque de +1 contra edifícios padrão e podiam construir um Posto Avançado em 15 segundos.",
+    "A melhoria para Guerreiro Champi custa 125 de comida e 100 de ouro.",
+    "Com a atualização 170934:",
+    "Os Guerreiros Champi Terrestres custam 50 de comida e 25 de ouro e são treinados em 40 segundos.",
+    "O bônus de ataque do Guerreiro Champi Terrestre contra edifícios padrão foi reduzido a 0.",
+    "Os Guerreiros Champi Terrestres podem construir um Posto Avançado em 25 segundos.",
+    "A melhoria para Guerreiro Champi custa 200 de comida e 175 de ouro.",
+    "Com a atualização 177723, os Guerreiros Champi Terrestres são treinados em 34 segundos, e a melhoria para Guerreiro Champi custa 150 de comida e 175 de ouro."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Guerreiro Champi Terrestre e o Batedor Águia são as únicas unidades regionais disponíveis na Idade Feudal."
+ ]
+}

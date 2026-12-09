@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Genitour (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Genitour_(Age_of_Empires_II)",
+ "visao": [
+  "Le Jinete est la deuxième unité unique des Berbères dans Age of Empires II HD: The African Kingdoms. Il peut être entraîné au Camp de tir à l'arc dès que l'Âge des châteaux est atteint. C'est en gros un Tirailleur monté. Comme les Jinetes ne coûtent pas d'or, ils sont considérés comme des unités bon marché.",
+  "Les Jinetes peuvent être améliorés en Jinetes d'élite à l'Âge impérial.",
+  "Le Jinete est le bonus d'équipe des Berbères ; c'est donc une unité unique partagée, c'est-à-dire disponible pour tout joueur allié à un joueur berbère.",
+  "Les Jinetes sont d'excellents contres face à tout adversaire qui utilise des archers. Grâce à leurs points de vie comparativement élevés et à leur bonus d'attaque contre toutes les unités d'archers, les Jinetes sortent victorieux face à presque toutes les unités d'archers du jeu (sauf l'Arbalétrier génois). Ils peuvent aussi servir à harceler l'infanterie, mais l'Archer de cavalerie ordinaire y est bien mieux adapté grâce à son attaque de base plus élevée. Il faut éviter les affrontements avec la cavalerie et les armes de siège, car les Jinetes ne peuvent tirer parti d'aucun de leurs atouts contre ces unités.",
+  "Étant donné que les Tirailleurs sont des unités de très faible valeur contre les unités qui ne sont pas des archers et qu'ils ont de la portée et une bonne vitesse, les Jinetes deviennent excellents pour dissuader les Moines. Même convertis, ils ne seront guère utiles à l'ennemi, surtout en 1 contre 1 face aux unités de cavalerie des Berbères."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Les Jinetes non élite ont au départ 4 d'attaque et 3 de portée. Avec le patch 4.8, ils ont 3 d'attaque et 4 de portée.",
+    "Les Jinetes non élite ont 3 d'armure perforante.",
+    "Les Jinetes coûtent 50 nourriture, 35 bois.",
+    "Aztèques : au départ, le bonus de civilisation qui accélère la création de toutes les unités militaires ne s'applique pas aux Jinetes. Avec le patch 4.8, cela a toutefois été corrigé.",
+    "Coréens : les Jinetes sont entraînés au coût normal."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Les Jinetes ont +2 d'attaque bonus contre les Lanciers. Les Jinetes n'ont pas de bonus d'attaque contre le Mamelouk.",
+    "Avec la mise à jour 35584, les Jinetes non élite ont 4 d'armure perforante.",
+    "Bulgares : au départ, le bonus d'équipe donnait à la Forge un bonus de 50 % de cadence de travail. Avec la mise à jour 42848, il est passé à un bonus de 80 % de cadence de travail et toutes les technologies de la Forge coûtent -50 % de nourriture.",
+    "Coumans : au départ, les Jinetes se déplacent 10 % plus vite. Avec la mise à jour 34055, le bonus devient progressif : 10 %/15 % à l'Âge des châteaux/à l'Âge impérial, et les Coumans perdent l'accès à l'Élevage.",
+    "Coréens : les Jinetes coûtent -15 % de bois. Avec la mise à jour 39284, ils coûtent -20 % de bois.",
+    "De plus, avec la mise à jour 42848, les technologies d'armure des Archers sont gratuites.",
+    "Portugais : avec la mise à jour 42848, les technologies qui profitent aux Jinetes sont recherchées 30 % plus vite.",
+    "Tatars : à l'origine, l'Armure de soie ne donnait que +1 d'armure perforante. Avec la mise à jour 42848, elle donne aussi +1 d'armure de mêlée."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mayas : avec la mise à jour 44725, Javeliniers à hul'che est introduit pour remplacer Flèches d'obsidienne ; Javeliniers à hul'che améliore les Jinetes en leur faisant lancer un second projectile.",
+    "Sarrasins : avec la mise à jour 44725, les Jinetes ne gagnent plus de bonus d'attaque contre les bâtiments standards."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, les Jinetes coûtent 40 nourriture, 35 bois.",
+    "Gurjaras : avec la mise à jour 66692, les Jinetes infligent +40 % de dégâts bonus. Avec la mise à jour 73855, le pourcentage est abaissé à +30 % à l'Âge des châteaux. Avec la mise à jour 78174, des erreurs d'arrondi ont été corrigées.",
+    "Portugais : avec la mise à jour 73855, les technologies qui profitent aux Jinetes sont recherchées 25 % plus vite en tant que bonus d'équipe.",
+    "Avec la mise à jour 81058 :",
+    "Les Jinetes (d'élite) reçoivent une nouvelle classe d'armure Tirailleurs.",
+    "Byzantins : les Jinetes profitent du bonus de réduction de coût des Tirailleurs.",
+    "Incas : les Jinetes coûtent -25 %/30 % de nourriture à l'Âge des châteaux/à l'Âge impérial. Le bonus d'équipe donnant aux Jinetes +2 de portée de vue est remplacé.",
+    "Lituaniens : les Jinetes profitent des Boucliers rectangulaires.",
+    "Magyars : les Jinetes profitent de l'Arc recourbé."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Chinois : avec la mise à jour 87863, les technologies qui profitent aux Jinetes sont 5 %/10 %/15 % moins chères à l'Âge féodal/à l'Âge des châteaux/à l'Âge impérial.",
+    "Coréens : avec la mise à jour 87863, les Jinetes coûtent -50 % de bois."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 95810, les Jinetes ont +3 d'attaque bonus contre les Lanciers.",
+    "Incas : avec la mise à jour 99311, les Jinetes coûtent -20 %/-25 % de nourriture à l'Âge des châteaux/à l'Âge impérial.",
+    "Perses : avec la mise à jour 95810, les Jinetes obtiennent 5 or pour chaque unité militaire tuée. Avec la mise à jour 99311, ce bonus est supprimé."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286 :",
+    "Jürchen : les unités montées attaquent 25 % plus vite."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les dégâts bonus du Jinete (d'élite) contre la classe d'armure Mamelouk passent de 0 à +2."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le terme « Genitour » dérive de « Jinete », qui signifie « cavalier » en espagnol, lui-même issu de « Zenata », une tribu berbère qui fut la première à employer de telles tactiques. Les jinetes étaient historiquement déployés comme une sorte de tirailleurs montés et rapides, ce qui est représenté assez fidèlement dans le jeu, même si l'emploi du terme est plutôt étrange pour une civilisation comme les Berbères. Une version plus exacte du nom dans le jeu serait la racine d'origine, Zenata, utilisée dans Age of Empires III: Definitive Edition - The African Royals sous le nom de Zenata Rider ; ou le nom de l'unité en espagnol : Escaramuzador Zenete.",
+  "La cavalerie zénète était souvent engagée au service de différents souverains, en échange de paiements sous diverses formes : « Ces Zanata se révélèrent les soldats les plus efficaces des armées nasrides [...] En 1301, Muhammad II accepta d'envoyer un corps de Zanata à Jacques II d'Aragon en échange de galères [...] Il y en eut parfois jusqu'à 10 000, bien que les 600 que Muhammad V envoya pour aider Pierre le Cruel de Castille constituent probablement une force plus typique » (Hugh Kennedy, Muslim Spain and Portugal: A Political History of al-Andalus). C'est probablement l'inspiration derrière sa disponibilité pour les joueurs alliés.",
+  "Les Jinetes sont l'une des trois seules unités uniques bon marché. Les autres sont les Tirailleurs impériaux et les Hussards hongrois (si l'Armée corvinienne est recherchée).",
+  "Les Turcs sont sans doute ceux qui profitent le plus de l'accès au Jinete. Leurs Tirailleurs sont les pires du jeu, et Sipahi place leurs Jinetes parmi les meilleurs, avec ceux des Gurjaras et des Tatars.",
+  "Le Jinete est la seule unité partagée qui peut être entraînée à l'Âge des châteaux, ce qui en fait l'unité partagée la plus précoce à pouvoir être entraînée.",
+  "Les changements de la Definitive Edition et de Dynasties of India ont été faits parce qu'il était peu utilisé : vulnérable à la lignée du Lancier sans attaque supplémentaire dans l'édition HD, avec une armure de moins à l'Âge des châteaux que les Tirailleurs d'élite et, surtout, un coût en nourriture trop élevé, ressource essentielle en début de partie. Par conséquent, hormis les Turcs, qui n'y ont pas accès, la plupart des civilisations préféraient utiliser des Tirailleurs d'élite.",
+  "Comme le Jinete est un bonus d'équipe, il est perdu en mode arbre technologique complet.",
+  "Les Jinetes sont les seuls archers de cavalerie qui ne sont pas affectés par les Tactiques parthes."
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "tipo": "unidade",
+ "titulo": "Organ Gun (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Organ_Gun_(Age_of_Empires_II)",
+ "visao": [
+  "Organ Topu, Age of Empires II HD: The African Kingdoms'ta Portekizlilerin ilk özel birimidir. Bir yaylım ateşi mermi atan barutlu bir kuşatma silahıdır. Diğer tüm özel barutlu birimler gibi Organ Topları da eğitilmek için Kimya gerektirmez.",
+  "Organ Topları İmparatorluk Çağı'nda Elit Organ Toplarına geliştirilebilir.",
+  "Not: Bu bölüm 81058 güncellemesinden itibaren Organ Topları için yazılmıştır.",
+  "Organ Topları tek bir yaylım ateşinde koni şeklinde bir yayılımla çok sayıda zayıf mermi atar; her biri farklı bir birime isabet etme eğilimindedir. Mermilerinin her biri düşmanın delici zırhından etkilendiği için düşük delici zırhlı birimlere karşı çok iyi performans gösterirler, ama yüksek delici zırhlı birimlere veya delici zırh geliştirmeleri olan birimlere (Demirci'deki teknolojiler, Gambesonlar, Kumaş Kalkanlar vb.) karşı etkinlikleri ciddi biçimde düşer. Doğal olarak yüksek delici zırhı olan binalara karşı da kötü performans gösterirler. Bu yüzden yaya birim kitlelerine karşı kullanılmaları amaçlanmıştır. Daha zayıf mermilerinin Piyadelere ve Akıncılara karşı saldırı bonusları vardır; bu, ikincilerin orta düzeydeki delici zırhını dengelemeye yardım eder.",
+  "Organ Toplarını her zaman korumanız önerilir, çünkü asgari menzilleri ve yavaş ateş hızları onları yakın dövüş ve kuşatma saldırılarına karşı savunmasız bırakır. Müttefik birimlerin ve binaların arkasından ateş etmek, gelen düşmanların Organ Topu'nun asgari menzilini istismar etmesini önleyebilir. Teberli Piyadeler ve Tüfekçiler Organ Toplarıyla iyi eşleşir ve onları yakın dövüş saldırılarından etkili biçimde koruyabilir. Ayrıca kuşatma birimlerine, özellikle Bombardıman Toplarına ve Kuşatma Mancınıklarına karşı savunmasızdırlar; ancak Elit Organ Topları sıradan bir Ağır Mancınık'ın isabetinden zor da olsa sağ çıkabilir. Ayrıca koçbaşlarına karşı saldırı bonusları olmasına rağmen mermi başına yalnızca bir hasar verirler, çünkü saldırı bonusu yalnızca dinamiği asgari hasardan gerçek bir hasara çevirir (bu yalnızca koçbaşlarına yokuş aşağıdan saldırırken işe yarar). Bu yüzden onlara karşı kötü bir seçimdir, koçbaşları ise saldırmaları emredilirse bir Organ Topu'na yıkıcı hasar verebilir.",
+  "Organ Topları ve Hussit Yük Arabaları farklı birimlere hasar veren birden fazla mermi atar",
+  "Mancınık ve Bombardıman Topu hatları, patlama yarıçapına yakalanan birden fazla birime Alan Etkili hasar veren tek bir yüksek hasarlı mermi atar (Mancınık hattının ikincil mermileri çoğunlukla görseldir)",
+  "Akrepler ve Balistalı Filler, merminin yönündeki birden fazla birime delip geçen hasar veren mermiler atar"
+ ],
+ "historia": [
+  "Çoğunlukla ribauldequin veya rabauld olarak bilinen organ topu, 14. ve 15. yüzyıllarda kullanılan, ahşap bir platform üzerine paralel olarak dizilmiş çok sayıda küçük çaplı demir namlusu olan Rönesans dönemi yaylım ateşi topuydu. Top yaylım halinde ateşlendiğinde bir demir saçma yağmuru oluşturur ve çoğunlukla personel karşıtı bir top olarak hizmet ederdi. \"Organ topu\" adı, topçunun tanınmış bir müzik aleti olan boru orgununa benzerliğinden gelir.",
+  "Bilinen ilk ribauldequin, İngiltere Kralı III. Edward'ın ordusu tarafından 1339'da Yüzyıl Savaşları sırasında Fransa'da kullanıldı. Dokuz namlulu ribaultlar Milano ve İtalya Savaşları'nın (1494-1559) diğer katılımcıları tarafından kullanıldı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Elit olmayan Organ Topları 60 can puanına, 9 Görüş Alanına sahiptir ve 21 saniyede eğitilir.",
+    "Elit Organ Topları Tüm Binalara karşı bonus saldırıya sahip değildir.",
+    "(Elit) Organ Topları asgari menzile sahip değildir, Piyadelere karşı +1 bonus saldırıya sahiptir, Akıncılara karşı bonus saldırıya sahip değildir ve mermi hızı 5,5'tir.",
+    "Başlangıçta Organ Topları Türklerin takım bonusundan yararlanmaz. 4.8 yamasıyla Organ Topları Türklerin takım bonusundan etkilenir."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Organ Topları 1 asgari menzile sahiptir ve Piyadelere karşı bonus saldırılarını kaybeder.",
+    "5.7 yamasıyla Organ Toplarının ikincil mermilerinin isabet başına hasarı artırıldı (1 → 2)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "39284 güncellemesiyle Portekizlilerin altın indirimi artırıldı ve Organ Topu'nun maliyeti düştü (60 altın → 56 altın).",
+    "42848 güncellemesiyle yeni bir medeniyet bonusu olarak Organ Toplarına fayda sağlayan teknolojiler %30 daha hızlı araştırılır."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "47820 güncellemesiyle ıskalayan ikincil mermiler, isabet eden ikincil mermilerle aynı şekilde %100 (2) hasar verir."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "51737 güncellemesiyle Organ Topları 7,5 mermi hızına sahiptir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "73855 güncellemesiyle Organ Toplarına fayda sağlayan teknolojiler %25 daha hızlı araştırılır (önceden %30).",
+    "81058 güncellemesiyle Organ Topları baştan elden geçirildi:",
+    "Birincil mermiler 16 (Elit için 20) → 7 (9) hasar verir. 2 hasar veren ikincil mermiler kaldırıldı.",
+    "Daha fazla mermi atarlar 5 (5) → 6 (7).",
+    "İsabet oranı düşürüldü %50 → %0",
+    "Dağılım düşürüldü 0,75 → 0,25.",
+    "Piyadelere karşı (Condottiero hariç) +1 bonus saldırı verirler.",
+    "Elit geliştirme Tüm Binalara karşı +1 bonus saldırı verir.",
+    "82587 hızlı yamasıyla Organ Topları çok sayıda düzeltme aldı:",
+    "Organ Toplarının ikincil mermileri kaldırıldı ve tüm mermiler birincil hale getirildi. Bu, tüm mermilerin yokuş bonuslarını/cezalarını almasını ve dönüştürülmüş Elit Organ Toplarının geliştirilmemiş Organ Topları yerine amaçlanan hasarı vermesini sağladı.",
+    "Iskalayan mermiler %100 hasar verir.",
+    "Daha az mermi atarlar 6 (7) → 5 (6).",
+    "Dağılım 0,6'dır.",
+    "Akıncılara karşı +1 saldırı verirler.",
+    "Mermilerinin düzgün biçimde dağılmasını engelleyen ve mermilerin birimlere isabet etmeden aralarından geçmesine neden olan sorunlar düzeltildi."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle (Elit) Organ Topu 6 (8) saldırıya sahiptir ve Piyadelere (Condottiero hariç) ve Akıncılara karşı +2 bonus saldırıya sahiptir."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "125283 güncellemesiyle elit olmayan Organ Topları 25 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle elit olmayan Organ Topları 50 can puanına sahiptir."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle elit olmayan Organ Topları 8 Görüş Alanına sahiptir."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Organ Topu'nun eğitim süresi 25 saniyeden 28 saniyeye çıkarıldı (Elit değişmedi)."
+   ]
+  }
+ ],
+ "trivia": [
+  "81058 güncellemesinden önce, saldırabilen tüm kuşatma birimleri arasında Organ Topu, Tüm Binalara karşı saldırı bonusu olmayan tek birimdi.",
+  "Saldırı bonusunun eksikliğini, birimin zırhına veya ıskalamaya bakılmaksızın her biri 2 hasar veren birden fazla mermisiyle telafi ediyordu.",
+  "Organ Topu aynı zamanda Age of Empires III'te Portekizlilerin özel birimlerinden biridir. Orada kuşatma birimi yerine Falconet'in yerine geçen bir birim olarak yer alır.",
+  "Organ Topu, Bombardıman Kulesi, Lou Chuan (birimlere saldırırken) ve Savaş Arabası, ikincil mermi kavramını kullanmayan, birden fazla mermi atan tek birimlerdir. Sonuç olarak tüm mermiler yokuş bonuslarından/cezalarından ve geliştirmelerden eşit şekilde etkilenir."
+ ]
+}

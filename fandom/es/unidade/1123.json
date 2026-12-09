@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Karambit Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Karambit_Warrior",
+ "visao": [
+  "El Recluta con karambit es la unidad única de los Malayos en Age of Empires II HD: Rise of the Rajas. Es una unidad de infantería muy barata, veloz y frágil que solo ocupa medio espacio de población.",
+  "Los Reclutas con karambit pueden mejorarse a Reclutas con karambit de élite en la Edad Imperial.",
+  "Los Reclutas con karambit son el ejemplo por excelencia de «cantidad antes que calidad». Son muy baratos y solo ocupan medio espacio de población por unidad. Además, se mueven más rápido que la mayoría de la infantería. Siempre deben usarse en enjambre para compensar sus puntos de vida muy bajos. Sin embargo, como siguen costando oro, no es aconsejable producirlos en masa sin un propósito correcto y un control individual adecuado. Aunque se pueden producir en cantidad, de ningún modo son prescindibles, ya que tienen peor ataque y aún menos puntos de vida que los Shotelai, mientras cuestan tres cuartas partes del oro que cuesta una unidad de la línea de la Milicia. Soltarlos a cuentagotas contra un ejército enemigo es un pésimo uso, ya que serán eliminados fácilmente de uno en uno.",
+  "Los Reclutas con karambit son una excelente opción para una táctica de incursión. Se puede enviar un grupo de Reclutas con karambit a una base enemiga desprotegida, matar a algunos de sus Aldeanos y luego retirarse rápidamente cuando lleguen las tropas enemigas. Al enviarlos a una base enemiga, el jugador debe asegurarse de que no haya edificios defensivos, unidades a distancia ni caballería pesada cerca, porque los Reclutas con karambit mueren muy rápido al ser golpeados. En cuanto a esta táctica, es interesante señalar que el Recluta con karambit se ve afectado por Incendiarismo y además cuenta con un ataque adicional de +1 contra Edificios estándar (solo siendo de élite); los Reclutas con karambit pueden rodear fácilmente las estructuras con su sola cantidad e infligir una destrucción de «muerte por mil cortes» a los edificios enemigos, preferiblemente lejos de estructuras defensivas. Los Soldados con espada larga sin coste de oro y los Elefantes de combate más baratos (según muchos factores, como la fase de la partida y los recursos disponibles) pueden ayudar aún más a causar el mayor estrago posible, ya que tienen mejores estadísticas y ataques adicionales contra edificios.",
+  "Los Reclutas con karambit también funcionan bien como refuerzo de emergencia. Se crean muy rápido y pueden producirse en masa en muy poco tiempo. Eso significa que, si la base del jugador es atacada con Arietes o Lanzapiedras y no hay otras unidades militares cerca para defenderla, el jugador puede simplemente entrenar una pequeña cantidad de Reclutas con karambit y enviarlos a destruir las unidades de asedio invasoras. Contra Onagros o Escorpiones, hay que enviar un grupo de Reclutas con karambit de forma escalonada o en formación de flanco para reducir el daño en área recibido. Sin embargo, contra los Escorpiones, su cantidad antes que calidad juega en su contra.",
+  "De forma similar, un enjambre de Reclutas con karambit, aprovechando su gran velocidad y su número, puede rodear unidades de infantería ligera y caballería ligera para limitar sus movimientos e impedir que ataquen a unidades más importantes, como los Cañones de asedio. Combinada con arqueros, esta táctica puede causar un daño desproporcionado a unidades baratas y prescindibles que de otro modo podrían causar problemas. Su daño adicional contra infantería de choque también los hace especialmente letales contra Guerreros águila, Lanceros incendiarios y Espadachines de Jian. Además, debido a sus débiles estadísticas individuales, su bajo coste y su gran velocidad, los Monjes son ineficaces contra ellos y se verán fácilmente desbordados.",
+  "Otros posibles usos en una partida son la distracción y el llenado de arietes. En el primer caso, algo parecido a la táctica de incursión descrita antes, el jugador puede usar grandes grupos de Reclutas con karambit y probablemente Caballería ligera (pese a que la caballería malaya es de las peores del juego) para acosar una posición enemiga sin guardia (preferiblemente con muchos Aldeanos) y provocar una reacción de pánico en otro jugador, debido a su número, para que haga un movimiento equivocado (por ejemplo, un ejército que atacaría a un aliado cercano podría verse obligado a retirarse). En el segundo caso, los Reclutas con karambit pueden llenar rápidamente los arietes y ahorrar el tiempo necesario para preparar un asedio, o incluso proporcionar un ataque temprano de arietes bien ejecutado en la Edad de los Castillos.",
+  "Un aspecto que a menudo se pasa por alto de los Reclutas con karambit es que tienen un tamaño de colisión menor que la infantería normal: la mayoría tiene un radio de 0,2 unidades, mientras que los Reclutas con karambit tienen un radio de 0,15 unidades. Esto les permite agruparse más estrechamente y ayuda con la búsqueda de rutas, pero, al estar más apiñados, el daño en área es una amenaza mayor para ellos."
+ ],
+ "historia": [
+  "El karambit o kerambit es un cuchillo curvo de origen indonesio. Según el folclore local, el diseño del karambit se inspiró en la garra de un tigre. Concebido originalmente para la caza y para fines agrícolas, el karambit se convirtió después en un arma. El diseño singular del karambit permite a quien lo usa cambiar de distancia de combate sin mover el cuerpo y asestar varios golpes con un solo movimiento del brazo."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Al principio, los Reclutas con karambit de élite tienen 2 de armadura perforante. Con el parche 5.3, su armadura perforante se reduce a 1.",
+    "Los Reclutas con karambit que no son de élite tienen al principio 5 de ataque base. Con el parche 5.5, ahora tienen 6 de ataque.",
+    "Los Reclutas con karambit de élite tienen al principio 8 de ataque base. Con el parche 5.7, ahora tienen 7 de ataque.",
+    "Los Reclutas con karambit costaban al principio 25 de comida, 10 de oro. Con el parche 5.8, ahora cuestan 30 de comida, 15 de oro."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Se elimina Rastreo; ahora toda la infantería recibe en su lugar +2 de línea de visión desde la Edad Feudal.",
+    "Con la actualización 39284, los Reclutas con karambit cuestan 25 de comida, 15 de oro."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Con la actualización 47820, el ataque de los Reclutas con karambit (estándar/de élite) aumenta a 7/8."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, como nuevo bonus de civilización, las tecnologías de armadura de infantería son gratuitas."
+   ]
+  }
+ ],
+ "trivia": [
+  "Los Reclutas con karambit son las más baratas de todas las unidades (en recursos brutos), ya que cuestan solo 40 recursos.",
+  "El Recluta con karambit es la primera unidad que ocupa solo medio espacio de población y, por consiguiente, la primera unidad que ocupa un espacio de población distinto de 1. A partir de The Last Chieftains, los Aldeanos y Monjes bengalíes ocupan 0,9 de población tras investigar su tecnología única de la Edad Imperial, Mahāyāna; las unidades montadas georgianas ocupan 0,8 de población tras investigar su tecnología de la Edad Imperial, Caballería aznauri; y los Arqueros de los bosques tupís ocupan la mitad de población.",
+  "Con 30, el Recluta con karambit (que no es de élite) tiene los menos puntos de vida de todas las unidades militares, empatado solo con el Arquero y el Hostigador.",
+  "Los Reclutas con karambit, los Shotelai y los Sacerdotes guerreros son las únicas unidades del juego que atacan con dos armas al mismo tiempo.",
+  "La unidad sostiene el karambit con agarre de martillo, que es el agarre incorrecto para los guerreros tradicionales. En las artes marciales tradicionales, la hoja se sitúa en la parte inferior del puño, curvándose hacia delante y, ocasionalmente, hacia atrás.",
+  "El karambit que se muestra en el juego es tan grande como el antebrazo de una persona. En la vida real, sin embargo, el karambit es mucho más pequeño y solo del tamaño de la palma de la mano.",
+  "La versión de élite de esta unidad tiene un atuendo que mezcla elementos de la indumentaria de guerra sínica y del Sudeste Asiático continental:",
+  "El faldón lateral o armadura de muslo parece proceder de armaduras chinas, mongolas o vietnamitas; algunas representaciones de armaduras birmanas también son similares.",
+  "Las correas del pecho se parecen al atuendo jemer representado en Angkor Wat. Una reconstrucción moderna de guerreros siameses o tailandeses también las tiene.",
+  "Las hombreras o el manto se parecen a las hombreras birmanas o siamesas.",
+  "El casco parece tomado del casco chino de alas de fénix, con cierto parecido con algunos cascos vietnamitas.",
+  "El concepto de juego de los Reclutas con karambit está muy probablemente inspirado en los Zerglings, una unidad emblemática de StarCraft. Como los Reclutas con karambit, los Zerglings son muy baratos y solo ocupan medio espacio de población. A diferencia de los Reclutas con karambit, sin embargo, los Zerglings pueden crearse en las primeras fases de la partida y usarse para ataques tempranos extremadamente rápidos, mientras que los Reclutas con karambit solo pueden entrenarse en Castillos, que solo están disponibles en fases más avanzadas de la partida."
+ ]
+}

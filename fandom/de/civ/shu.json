@@ -1,0 +1,60 @@
+{
+ "tipo": "civ",
+ "titulo": "Shu",
+ "url": "https://ageofempires.fandom.com/wiki/Shu",
+ "visao": [
+  "Shu ist eine ostasiatische Zivilisation, die in Age of Empires II: Definitive Edition - The Three Kingdoms eingeführt wurde und auf dem Königreich Shu Han in der Zeit der Drei Reiche basiert."
+ ],
+ "bonus": [
+  "#uu",
+  "Wächter der weißen Feder: Infanterie, deren Angriff Feinde verlangsamt",
+  "Kriegsstreitwagen: Kavallerie-Belagerungseinheit mit zwei Angriffsmodi, die die Skorpion-Linie ersetzt",
+  "Liu Bei (Held): Infanterieheld mit einer Baugrenze von 1, der Einheiten in der Nähe heilt",
+  "#ut",
+  "Gewundene Schlangenanordnung: Die Speerkämpfer-Linie und Wächter der weißen Feder erhalten zusätzliche Lebenspunkte, wenn sie nahe beieinander stehen.",
+  "Bolzenmagazin: Die Bogenschützen-Linie, Kriegsstreitwagen und Lou Chuans feuern zusätzliche Geschosse ab.",
+  "#cb",
+  "Holzfäller erzeugen für je 10 Holz 0,7 Nahrung.",
+  "Technologien für Bogenschützeneinheiten am Schießstand und in der Schmiede kosten -25 %",
+  "Alle Belagerungseinheiten an Land und Lou Chuans bewegen sich in der Ritterzeit um 10 % und in der Imperialzeit um 15 % schneller",
+  "#tb",
+  "Bogenschützeneinheiten zu Fuß außer Plänklern +2 Sichtweite"
+ ],
+ "historia": [
+  "Während Kriegsherren in ganz China um die Vorherrschaft kämpften, war ein Mann entschlossen, die einst große Han-Dynastie wiederzuerrichten: Liu Bei. Obwohl er ein entfernter Verwandter von Kaiser Jing von Han war, stammte Liu Bei aus einfachen Verhältnissen. Sein Vater starb, als Liu Bei noch jung war, und um seine Familie zu unterstützen, half Liu Bei seiner Mutter beim Flechten von Strohsandalen. Bald wuchs er zu einem beeindruckenden jungen Mann heran, und als er 184 n. Chr. vom Aufstand der Gelben Turbane erfuhr, wollte er unbedingt für das Reich kämpfen. Im legendären „Schwur im Pfirsichgarten“ wurde er zum Schwurbruder zweier anderer Männer, Guan Yu und Zhang Fei. Die drei Männer blieben ihr ganzes Leben lang einander treu und dienten zunächst als Freiwillige gegen die Gelben Turbane. In diesem Aufstand machte sich Liu Bei erstmals einen Namen: Als Anerkennung für seine Leistungen wurde er zum stellvertretenden Landrat von Pingyuan ernannt. Liu Bei diente in der unruhigen Zeit zwischen dem Ende des Aufstands der Gelben Turbane und der Gründung der Drei Reiche unter verschiedenen Kriegsherren, darunter Gongsun Zan, Tao Qian und Liu Biao. Nach dem Tod von Tao Qian hinterließ der Gouverneur Liu Bei seinen Titel als Gouverneur von Xu. Anschließend geriet er in einen Konflikt mit Yuan Shu, der zu einem Bündnis mit dem berüchtigten Kriegsherrn Cao Cao führte, einem Mann, der den Marionettenkaiser kontrollierte. Liu Bei und Cao Cao kämpften auch gemeinsam gegen den für seine Unbeständigkeit berüchtigten Lü Bu, der einst ein Verbündeter Liu Beis gewesen war. Schließlich wandte sich Liu Bei gegen Cao Cao, und im Jahr 200 n. Chr. griff Cao Cao Liu Bei und seine Gefährten an, sodass Liu Bei bei Liu Biao Schutz suchen musste. Während seines Aufenthalts bei Liu Biao lernte Liu Bei den berühmten Militärstrategen Zhuge Liang kennen und schloss ein Bündnis mit ihm. Zhuge Liang, der zu einer legendären Gestalt geworden ist, wird die Erfindung einer Armbrust zugeschrieben, die mehrere Bolzen gleichzeitig abschießt, sowie die Abfassung des Bazhentu (八陣圖) oder der Schlachtordnung der Acht Elemente, eines Textes, der beschreibt, wie wichtig das Zusammenspiel von Streitwagen, Armbrüsten, Kavallerie und Infanterie in der Schlacht ist. Liu Biao starb 208 n. Chr. und ließ Liu Bei in einer unsicheren Lage zurück: Um Cao Caos Zorn zu entgehen, floh er nach Süden und suchte ein Bündnis mit Sun Quan. Die beiden besiegten Cao Cao noch im selben Jahr bei Chi Bi (der Schlacht an den Roten Felsen), vor allem dank der Strategie von Zhuge Liang und Zhou Yu. Liu Bei heiratete daraufhin Sun Quans Schwester und wurde Gouverneur der Provinz Jing. Einige Jahre später eroberte Liu Bei erfolgreich die Provinz Yi von Liu Zhang und hielt plötzlich ein großes Gebiet: Er hatte 210 n. Chr. einen Teil der Provinz Jing von Sun Quan „geliehen“ und weigerte sich nun, ihn zurückzugeben. Nach der Eroberung von Hanzhong ernannte sich Liu Bei 219 n. Chr. offiziell zum König von Hanzhong. Als nun Herrscher über ein weites Gebiet in der heutigen Provinz Sichuan ernannte sich Liu Bei 221 n. Chr. zum Kaiser, als Reaktion auf Cao Pis Absetzung von Kaiser Xian im Jahr zuvor. Überzeugt, dass Kaiser Xian von Cao Pi ermordet worden sei, erklärte Liu Bei, er wolle das Han-Reich wiederherstellen. Er machte Chengdu zur Hauptstadt von Shu Han. Obwohl er ein Kaiserreich gegründet hatte, genoss Liu Bei keinen Frieden: Sun Quan und die Heere von Wu hatten die Provinz Jing zurückerobert und Liu Beis Schwurbruder Guan Yu getötet. Geschützt von seinen Wächtern der weißen Feder, einer Eliteinfanterieeinheit, kämpfte Liu Bei 221 n. Chr. gegen das Königreich Wu, wurde aber schließlich besiegt. Liu Bei starb 223 n. Chr. an einer Krankheit und ließ seinen vertrautesten Berater Zhuge Liang als Regenten für seinen Erben Liu Shan zurück. Zhuge Liang regierte bis zu seinem Tod im Jahr 234 n. Chr.: Die Regentschaft ging dann bis 246 n. Chr. auf Jiang Wan über, als Liu Shan schließlich als vollwertiger Kaiser die Herrschaft übernahm. Liu Shan konnte dem Ruf seines Vaters nie gerecht werden, und er übergab Chengdu 263 n. Chr. an Wei, womit das kurzlebige Kaiserreich Shu Han endete."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Bei der Veröffentlichung hatten Kriegsstreitwagen Geschwindigkeit 0,8 und eine Nachladezeit von 8. Mit Update 147949 wurde die Geschwindigkeit des Kriegsstreitwagens auf 0,9 erhöht und seine Nachladezeit auf 6,5 verringert.",
+    "Bei der Veröffentlichung kosteten Kriegsstreitwagen 50 Nahrung, 90 Gold. Mit Update 153015 kosten sie 65 Nahrung, 90 Gold.",
+    "Anfangs betrug die Nahrungsgewinnungsrate der Holzfäller 10 % des gesammelten Holzes. Mit Update 153015 wurde sie auf 9 % des gesammelten Holzes verringert."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit Update 162286 wurde der Zivilisationsbonus, dass Holzfäller zusätzlich zu Holz Nahrung erzeugen, von 9 % auf 7 % verringert."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 erhält Shu Zugang zum Baukran."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol/Wappen von Shu und die Spielerfarbe in der Shu-Kampagne ist Grün, was in der Reihe Dynasty Warriors die übliche Zuordnung für die Fraktion Shu ist. Das Symbol zeigt das chinesische Schriftzeichen „Han“ (漢). „Han“ war die Bezeichnung, mit der sich die Dynastie damals selbst benannte, während „Shu“ eine Fremdbezeichnung späterer Generationen ist – ähnlich wie beim Byzantinischen Reich.",
+  "Das Emblem der Benutzeroberfläche von Shu zeigt einen Jadedrachen aus der Zeit der Streitenden Reiche.",
+  "Shu ist die einzige Zivilisation ohne Zugang zum Eisengießen und zugleich die einzige Zivilisation mit Zugang zur Hei-Guang-Kavallerie, der die Zuchtauswahl fehlt, was insgesamt zu schwacher Kavallerie führt.",
+  "Historisch gesehen hatte Shu Han nach der Schlacht von Yiling einen Großteil von Liu Beis nördlicher Veteranenkavallerie verloren und hatte nur begrenzten Erfolg dabei, die Verluste zu ersetzen, da es für den Rest seines Bestehens weder in Qualität noch in Menge ausreichend Pferde beschaffen konnte.",
+  "Die Shu sind die erste Zivilisation, die seit Rise of the Rajas als Bogenschützen-Zivilisation eingestuft wird, und die zweite in der Definitive Edition eingeführte Zivilisation mit vollständig verbesserbaren Arbalestenschützen.",
+  "Die Shu sind die dritte Ausprägung einer chinesischen Zivilisation mit Zugang zu einer Streitwagen-Einheit (die anderen sind die Shang und ihr Gegenstück aus Tale of the Dragon).",
+  "Der Zugang von Shu zu Streitwagen ist anachronistisch und geografisch ungenau. Streitwagen wurden zwar in der Zeit der Drei Reiche eingesetzt, ihre Verwendung beschränkte sich jedoch größtenteils auf Transport und Kommandoposten, da die Streitwagenkriegsführung in der Zeit der Streitenden Reiche zugunsten von Fernkampf- und Stoßkavallerie auslief. Außerdem ist die gebirgige, von Flüssen durchzogene Geografie der Region für die Streitwagenkriegsführung ungeeignet.",
+  "Die Burg von Shu basiert auf dem Wubao, einem burgähnlichen Gutshof, der von der Han-Dynastie bis zur Zeit der Nördlichen und Südlichen Dynastien gebaut wurde, um Einfällen von Barbaren zu widerstehen.",
+  "Vor Update 144358 wurde der Name der Zivilisation in der offiziellen französischen Version mit „Royaume de Shu“ („Königreich Shu“) übersetzt und war damit die einzige Zivilisation in dieser Sprachversion, deren Name aus mehr als einem Wort bestand.",
+  "Obwohl das Königreich historisch keinen Zugang zum Meer hatte, besitzt Shu eine sehr schlagkräftige Marine mit jeder einzelnen Einheit und Verbesserung außer dem Schnellen Feuerschiff. Dies ist aus geografischer und historischer Sicht begründet, da die heutigen Provinzen Yunnan und Sichuan viele große Flüsse haben, die durch die Provinzen flossen und für verschiedene mittelalterliche Kriegsschiffe besser geeignet sind (einer der Flüsse ist der Jangtse, wo Liu Bei an der Schlacht an den Roten Felsen teilnahm, in der ein Bündnis mit Sun Quan Cao Caos Streitkräfte entscheidend besiegte)."
+ ]
+}

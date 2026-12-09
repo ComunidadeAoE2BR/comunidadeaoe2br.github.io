@@ -1,0 +1,31 @@
+{
+ "tipo": "unidade",
+ "titulo": "Rattan Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Rattan_Archer",
+ "visao": [
+  "El Arquero de ratán es la primera unidad única de los Vietnamitas en Age of Empires II HD: Rise of the Rajas. Es un arquero a pie con una armadura perforante muy alta.",
+  "Los Arqueros de ratán pueden mejorarse a Arqueros de ratán de élite en la Edad Imperial.",
+  "El Arquero de ratán tiene una gran armadura perforante, comparable a la del Huscarle. Pueden contener de forma fiable a las unidades a distancia enemigas, pese a carecer de ataques adicionales contra ellas; incluso los Hostigadores de élite y los Escaramuzadores zenetes pueden tener dificultades para matarlos (aunque siguen siendo rentables). También pueden resistir los virotes de Escorpión y las flechas de defensa de las bases.",
+  "También cuentan con un buen ataque para un arquero, además de una velocidad decente: la segunda más alta entre los arqueros a pie, solo superada por el Arquero emplumado. Esto les permite perseguir a unidades de arqueros que se retiran, así como retirarse ante Hostigadores en masa y armas de asedio. También pueden aprovechar su velocidad para hacer incursiones en busca de Aldeanos, ayudados además por su armadura, que les permite sobrevivir a las flechas de torres y Centros urbanos.",
+  "Sin embargo, son vulnerables a cualquier unidad que pueda explotar sus debilidades, en particular su falta de armadura cuerpo a cuerpo. Los Huscarles, la infantería rápida (sobre todo los Guerreros águila y los Ghulams) y, por supuesto, la caballería también pueden hacerlos trizas. Además, son bastante costosos en madera para una unidad de arquero a pie, por lo que su coste puede mermar la construcción de edificios, barcos y armas de asedio. Rinden al máximo cuando están escoltados por Elefantes de combate y unidades de infantería que puedan absorber daño y golpear a unidades cuerpo a cuerpo, respectivamente.",
+  "Cabe señalar que, a diferencia de los Ballesteros en la Edad de los Castillos, los Arqueros de ratán con Flecha de punzón infligen realmente 2 de daño por disparo contra Manganas, mientras que su mayor velocidad hace mucho más fácil esquivar los proyectiles de estas. A cambio, también tienen 1 menos de alcance que el Ballestero. Esto significa que, con un buen control individual, los Arqueros de ratán tienen buenas probabilidades de destruir el contraataque habitual contra los arqueros en masa tempranos. Sin embargo, en la Edad Imperial, varios Onagros seguirán dando buena cuenta de los Arqueros de ratán en masa y servirán como contraataque eficaz. Los Arqueros arco compuesto ignoran la armadura perforante del Arquero de ratán y son algo más baratos en madera, pero la falta de Dactilera de los Armenios deja el combate a favor de los Arqueros de ratán, por su mayor cadencia de disparo y su mejor alcance en el caso del Arquero de ratán de élite. Los arqueros a pie tupís con Curare (sobre todo los Arqueros de los bosques) pueden desbordar rápidamente a los Arqueros de ratán por el daño de veneno, que puede acumularse y sortear la alta armadura perforante de los Arqueros de ratán.",
+  "A pesar de que la descripción oficial dice que los Arqueros de ratán son débiles contra la caballería, en realidad son más fuertes que la línea del Arquero, con +1 de ataque y un 14,6% más de velocidad de movimiento. Sin embargo, al considerar el coste total, los Arqueros de ratán salen peor parados que la línea del Arquero normal contra la caballería. Su mayor retardo de ataque en comparación con la línea del Arquero normal también les dificulta el ataque y la retirada frente a unidades cuerpo a cuerpo veloces."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Al principio, los Arqueros de ratán tenían un ataque adicional contra infantería de +1. Con el parche 5.3, el bonus se eliminó.",
+    "Al principio, los Arqueros de ratán (de élite) tenían 35 (40) puntos de vida. Con el parche 5.8, tienen 40 (45) puntos de vida."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, los Arqueros de ratán (de élite) tienen 35 (40) puntos de vida base y también se benefician del bonus de civilización que da +20% de puntos de vida."
+   ]
+  }
+ ],
+ "trivia": []
+}

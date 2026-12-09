@@ -1,0 +1,114 @@
+{
+ "tipo": "civ",
+ "titulo": "Turks",
+ "url": "https://ageofempires.fandom.com/wiki/Turks",
+ "visao": [
+  "Türkler, Age of Empires II: The Age of Kings'teki bir Orta Doğu medeniyetidir ve Persia/İran'ın batısındaki Türk halkını (\"Türk\" halkı denen kesimi) temsil eder. Türkler, çeşitli Türk hanedanlarını (yani Selçuklu İmparatorluğu, Anadolu Selçuklu Sultanlığı ve Osmanlı İmparatorluğu) içeren Oğuz Türklerini temel alır. Barutlu birimlere odaklanırlar.",
+  "Türkler Age of Empires III'te de Osmanlılar olarak yer alır. Türkler ayrıca ücretsiz yıldönümü güncellemesinin bir parçası olarak Age of Empires IV'te de Osmanlılar olarak oynanabilir bir medeniyettir.",
+  "Age of Empires II'deki diğer Türk medeniyetleri şunlardır:",
+  "Türkler bir barutlu birim medeniyetidir ve bu kategorideki en iyilerden bazılarına sahiptir. Menzilleri daha geniştir (Tüfekçi hariç), daha hızlı üretilirler ve daha fazla can puanına sahiptirler. Kimya'nın bedava olması, onları İmparatorluk Çağı'nda anında kullanılabilir güçlü bir seçenek haline getirir ve güçlü bir Hızlı İmparatorluk stratejisi sağlar.",
+  "Atlı birimleri harikadır. Türklerin Paladin dışında eksiksiz bir süvari dizisi vardır. Hafif Süvari ve Hüssar geliştirmeleri bedavadır ve +1 ekstra delici zırhları vardır; ikincisi onları okçulara karşı harika yapar. Ayrıca Okçu Süvarileri, Sipahi sayesinde en iyiler arasındadır.",
+  "Türk donanması çok iyidir, yalnızca Hızlı Ateş Gemisi eksiktir. Keşişleri sağlamdır; tüm Kale Çağı geliştirmelerine sahiptir ve üretimleri Türklerin ekonomi bonusuyla hızlanır. Şampiyonları ve Okçuları da ikisi de fena değildir. Savunma yapılarının tüm geliştirmeleri vardır ve Bombardıman Kuleleri +2 menzile sahiptir.",
+  "Ancak Türk birimlerinin mükemmel dizisine rağmen Türklerin bazı önemli zayıflıkları vardır. Elit Akıncı ve Mızraklı Asker geliştirmelerinin olmaması iki büyük boşluktur. Bu, Türk olarak savunma yapmanın daha az alışılmış karşı birimleri kullanmayı gerektirdiği anlamına gelir: Kundaklı Yaycılara karşı Hafif Süvari ve Mancınıklar, Şövalyelere karşı ise Deve Binicileri ve Keşişler. Üstelik altın kaynakları tükendiğinde tartışmasız en kötü medeniyettir; özellikle Ağır Mancınık'a sahip olmadıkları düşünüldüğünde. Ayrıca Ürün Rotasyonu ve Yeraltı Taş Madenciliği olmadan ve altın madencisi bonusu dışında hiçbir ekonomi bonusu olmadan ekonomileri genel olarak ortalamanın altındadır; bu bonus güçlü olsa da altına bağımlılıklarını ve tükenmelerini daha da artırır.",
+  "Genel olarak Türkler, hepsi altın madenciliği bonuslarıyla birbirine bağlanan geniş bir güçlü seçenekler yelpazesine sahip bir medeniyettir. Ancak erken oyunda yavaştırlar ve altınları bittiğinde sönerler. En çok kapalı haritalara ve takım oyunu ayarlarına uygundurlar; çünkü ilki Hızlı Kale veya Hızlı İmparatorluk stratejisine gitmelerine imkan verebilir, ikincisi ise ordu bileşimleri için Ticaret yoluyla sürekli altın kaynağına sahip olmalarını sağlar."
+ ],
+ "bonus": [
+  "#uu",
+  "Yeniçeri: Tüfekçi'nin daha güçlü sürümü.",
+  "#ut",
+  "Sipahi: Atlı okçuların +20 can puanı olur.",
+  "Topçuluk: Bombardıman Kuleleri, Bombardıman Topları ve Toplu Kalyonlar için +2 menzil.",
+  "#cb",
+  "Barutlu birimlerin +%25 can puanı vardır.",
+  "Kimya bedavadır.",
+  "Barutlu birim teknolojileri %50 daha ucuzdur.",
+  "Altın madencileri %25 daha hızlı çalışır.",
+  "Hafif Süvari ve Hüssar geliştirmeleri bedavadır.",
+  "Gözcü Süvari hattı +1 delici zırh kazanır.",
+  "#tb",
+  "Barutlu birimler %25 daha hızlı üretilir."
+ ],
+ "historia": [
+  "Türk adı, Orta Doğu'daki iki farklı Müslüman grubu ifade eder: önce Selçukluları, sonra Osmanlıları. Hazar Denizi yakınındaki bozkırlardan gelen göçebeler olan Selçuklular, onuncu yüzyıl civarında İslam'ı kabul etti. Yaklaşık 70.000 Selçuklu, Bağdat halifesinin İslam ordusunun saflarını doldurmak için paralı asker olarak işe başladı. Bu paralı askerler İslam'ın Sünni koluna geçti. 1055'te Bağdat'taki halifenin ardındaki gerçek güç haline geldiler ve egemenliklerini genişletmeye başladılar. Liderleri \"gücü elinde tutanlar\" anlamına gelen sultan unvanını aldı. 1100'e gelindiğinde Anadolu'nun çoğunu (Bizanslılardan alınmıştı), Filistin'i, Basra Körfezi'ni çevreleyen toprakları, Arabistan'ın kutsal şehirlerini ve doğuda Semerkant'a kadar uzanan bölgeyi denetliyorlardı.",
+  "1071'de Selçuklular, günümüz Türkiye'sindeki Malazgirt'te bir Bizans ordusuna karşı çarpıcı bir zafer kazandı; bu zafer Türklerin Anadolu'nun büyük bölümünü işgal etmesine yol açtı. Hemen hemen aynı zamanda Kudüs'ü Mısırlı Müslüman yöneticilerinden başarıyla ele geçirdiler. Bu iki olay Bizanslıları, papalığı ve Hristiyan Avrupalıları şoke etti. Sonuç, sonraki 200 yıl boyunca süren Haçlı Seferleri oldu. Selçuklu Türkleri, sonunda Filistin'in denetimini yeniden ele geçirmeyi başarmış olsalar da Haçlılarla tekrarlanan savaşlarla yıprandı. Aynı zamanda İslam'ın sapkın bir mezhebi olan Haşhaşilerin faaliyetleri tarafından da tehdit ediliyorlardı. İç tarafta ise İslam, Sufi mistisizminin yaygınlaşması nedeniyle bir içe dönüş dönemine girdi. Bu yorgunluk ve zayıflık döneminde Moğolların ani saldırısına uğradılar ve çöktüler. Bağdat 1258'de istilacılara düştü ve Selçuklu İmparatorluğu ortadan kalktı. Anadolu'daki (Küçük Asya'daki günümüz Türkiyesi) İslam halkları on dördüncü yüzyılın başında Sultan I. Osman altında birleşti ve onun onuruna Osmanlı adını aldı. Osmanlılar, çöküş halindeki Bizans İmparatorluğu'na karşı cihat ilan etti ve seferlerini Konstantinopolis çevresinden Balkanlar'a taşıdı. 1389'da Sırplar yenildi. 1396'da Macaristan'dan gelen bir \"haçlı\" ordusu yenildi. Osmanlı başarıları, Tamerlane komutasındaki Moğollar[sic] tarafından geçici olarak durduruldu, ancak o ordusuyla ilerlemeye devam etti ve Osmanlılar toparlandı. Sultan II. Mehmed (\"Fatih\") sonunda 29 Mayıs 1453'te Konstantinopolis'i ele geçirdi. Konstantinopolis'in büyük surları sekiz hafta boyunca 70 top tarafından dövüldü ve ardından 15.000 Yeniçeri başarılı saldırıyı yürüttü. Osmanlılar, Konstantinopolis'in fethinin ardından Avrupa'ya doğru ilerledi ve bir tür ters Haçlı Seferi tehdidi oluşturdu. Ancak 1456'da Belgrad'da bir Macar ordusu tarafından durduruldular. Viyana'ya yönelik saldırılar 1529'da ve yine 1683'te püskürtüldü. On altıncı yüzyıldaki zirvesinde Osmanlı İmparatorluğu Avrupa'da Budapeşte ve Odessa'ya kadar uzandı; tüm Yunanistan'ı ve Balkanları, Karadeniz çevresindeki toprakları, Küçük Asya'yı, Levant'ı, Arabistan'ı, Mısır'ı ve Kuzey Afrika'nın çoğunu kapsıyordu. Osmanlı İmparatorluğu yirminci yüzyılda I. Dünya Savaşı'na kadar önemli bir dünya gücü olarak kaldı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Barutlu birimlerin +%50 can puanı vardır.",
+    "Altın madencileri %15 daha hızlı çalışır."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Barutlu birimlerin +%25 can puanı vardır.",
+    "Topçuluk eklendi.",
+    "Yeniçeriler yenilendi:",
+    "Saldırıları arttı (15 (elit olmayan)/18 (Elit) → 17/22), ancak piyadelere ve binalara karşı saldırı bonuslarını kaybettiler.",
+    "Piyadelere karşı saldırı bonuslarını kaybettiler (+4 (elit olmayan)/+8 (Elit) → +0/+0)",
+    "Elit sürüm Tüm Binalara karşı saldırı bonusunu kaybetti (+3 → +0)",
+    "İsabet oranı düşürüldü (%55 → %50)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Sipahi eklendi.",
+    "Elit Yeniçeriler artık Türk takım bonusundan etkilenir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "4.8 yamasıyla altın madencileri %20 daha hızlı çalışır."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "42848 güncellemesiyle:",
+    "Yeni medeniyet bonusu: Gözcü Süvari hattının +1 delici zırhı vardır.",
+    "Elit Yeniçeri'nin isabet oranı artırıldı (%50 → %65).",
+    "50292 güncellemesiyle Topçuluk'un taş maliyeti odun maliyetine çevrildi; böylece artık 450 odun, 500 altına mal olur (önceden 500 altın, 450 taştı)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle Topçuluk 450 odun yerine 600 yiyeceğe mal olur ve altın maliyeti artırıldı (500 altın → 650 altın)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle elit olmayan Yeniçerinin saldırı menzili düşürüldü (8 → 7)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "162286 güncellemesiyle altın madencileri %25 daha hızlı çalışır."
+   ]
+  }
+ ],
+ "trivia": [
+  "Türklerin medeniyet simgesi, Rumeli Eyaleti'nin bayrağı gibi Osmanlı İmparatorluğu'nda kullanılan çeşitli bayrakları temel alır; renk düzeni ise Konstantinopolis'in donanma sancağından alınmıştır.",
+  "Definitive Edition'daki arayüz görseli, Anadolu Selçuklu Sultanlığı'nın kullandığı 13. yüzyıla ait çift başlı kartalı gösterir.",
+  "Senaryo Düzenleyicisi'ndeki şu kahramanlar (Oğuz) Türkleri temalıdır: Osman, Mustafa Pasha ve Selim the Grim.",
+  "Türk (𐱅𐰇𐰼𐰏) / Türük (𐱅𐰇𐰼𐰰) etnonimi aslen yalnızca Göktürkleri ifade ediyordu. Onlar oyunda Türkler tarafından temsil edilir. Medeniyetin temelini oluşturan Oğuz Türkleri, muhtemelen Batı Türk Kağanlığı'nın üye kabilesi Gusu'dan (姑蘇) (muhtemelen Üç Qu (三窟 ~ 三屈) ve Üç Ġuz ordusuyla aynı) gelmektedir. Ayrıca Tatarların da bazı hükümdarları yapay zeka oyuncu adı olarak vardır.",
+  "Türk etnonimi sonradan başka Türkçe konuşan halklar için de kullanıldı, örneğin:",
+  "Oyunda etnolojik olarak ilgisiz Kumanlar tarafından temsil edilen Hazarlar;",
+  "Hükümdarları Tatar yapay zeka oyuncularının adı olarak görünen Karahanlılar;",
+  "8. yüzyıla ait bir Tibet belgesinde drugu rus dgu \"Dokuz Kemikli Türkler\" olarak anılan, Tiele bağlantılı Dokuz Oğuz (Dokuz Kabile) konfederasyonu;",
+  "Selçukluların ve Anadolu Türklerinin (Osmanlılar dahil) kaynağı olan, oyunda Türkler tarafından temsil edilen Oğuzlar;",
+  "Golden (1992), Oğuz Türklerinin muhtemelen Dokuz Oğuz klanları veya kabileleri tarafından yönetildiğini öne sürer,",
+  "Türk ayrıca çeşitli Türkmen halkları için de kullanıldı; iki terimin ortak kökenleri vardır ve birbirinin yerine kullanılabilirdi; bugün Türkmenler / Türkomanlar yalnızca Doğu Oğuz dilli halkları tanımlar.",
+  "Tuhaf biçimde Oğuz Yabgu, Kara Koyunlu ve Ak Koyunlu devletleri, tarihsel olarak Oğuz dilli olsalar da ilgisiz, Çağatay dilli Tatarlar tarafından temsil edilir; ya Tatarların yapay zeka oyuncu adları olarak ya da Türkmenler için oyunda Tatar olarak gösterilerek. Bunun nedeni muhtemelen bu halkların Selçuklulara ve Osmanlılara odaklanan özgün Türk tasarımının dışında bırakılmış olmasıdır.",
+  "Bunların hepsi geliştiricilerin gözden kaçırmasından da kaynaklanmış olabilir: oyundaki Tatarlar ve Kumanlar \"daha az Farslaşmış, daha az İslamlaşmış\" Türk devletlerini de temsil edecek olsa da Tatarların ve Kumanların oyundaki mimari seti Fars tarzındadır (üstü Timur tarzı yivli kubbelerle kaplı olsa da).",
+  "Türkler, Selçuklu Türklerini ve diğer Oğuz Türk imparatorluklarını (hepsi bir zamanlar göçebe halktı) temel almasına rağmen Bozkır Mızraklısı alamaz; bunun nedeni muhtemelen oynanış dengesi amaçlarıdır.",
+  "Senaryo Düzenleyicisi binası Camii, Türk Dünya Harikası ile aynıdır.",
+  "Senaryo Düzenleyicisi'nde Türklere başka barutlu birimler verildiğinde, can puanı bonusu Türklerin normalde eğitemediği barutlu birimlerin hiçbirine uygulanmaz; Obüs bunun dışındadır."
+ ]
+}

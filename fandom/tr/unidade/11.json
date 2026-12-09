@@ -1,0 +1,74 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mangudai (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Mangudai_(Age_of_Empires_II)",
+ "visao": [
+  "Mangudai, Age of Empires II oyununda Moğollar'ın özel birimidir. Kuşatma Silahlarına karşı saldırı bonusu olan atlı bir okçudur.",
+  "Mangudailer, İmparatorluk Çağı'nda Elit Mangudai'ye yükseltilebilir.",
+  "Mangudailer, Keşişler, Köylüler ve piyadeler gibi yavaş hareket eden birimlere karşı etkilidir. Şüphelenmeyen okçuları da etkisiz hale getirebilirler. Koçbaşlarına karşı verilen bonus hasar sayesinde Mangudailer, surların arkasından koçbaşlarına karşı da etkili biçimde kullanılabilir.",
+  "Ancak onlara karşı saldırı bonuslarına rağmen, makineyi tek salvoda yok edecek kadar Mangudai yoksa ve mermilerden kaçınmak için mikro yönetim yapılamıyorsa, (kalabalık) Akrepler'e ve Mancınıklar'a saldırmak önerilmez. Deve Binicileri ve Memluklar bir tehdittir. Ancak bu birimlerin delici zırhı düşüktür ve bu yüzden kendileri de çok hasar alırlar. Elit Akıncılar ve Hafif Süvari de yeterince kalabalık olduklarında Mangudailer için tehlikeli olabilir. Düşman ağır süvarisi (özellikle Savar) ve Genitour ile Japonlar'ın Ağır Okçu Süvarisi gibi belirli birimler de başka bir destek olmadan eşit değerdeki Mangudailer'i yenebilir.",
+  "Mangudailer genellikle Hüssarlar, Bozkır Mızraklıları ve kuşatma silahlarıyla birlikte kullanılır, çünkü bunların hepsi sırasıyla Moğollar'ın uygarlık bonuslarından ve özel teknolojisi Tatbikat'tan yararlanır.",
+  "Mangudailer'in saldırı gecikmesi de oldukça düşüktür; bu da onları mikro yönetmeyi Okçu Süvarilere göre çok daha kolay kılar. Okçu Süvarilere göre %20 daha fazla can puanları vardır, bu da onları hayatta tutmayı da çok daha kolaylaştırır.",
+  "Resmî açıklamaya rağmen Mangudailer, Okçu Süvarilerden daha yavaş saldırır. Ancak Zihgir, Mangudailer'e daha büyük bir atış hızı artışı sağladığından saldırı hızı bakımından biraz daha iyi hale gelirler."
+ ],
+ "historia": [
+  "Moğollar, onları Pasifik'ten Akdeniz'e ve Orta Avrupa'ya uzanan bir fetih seferine çıkaran Cengiz Han tarafından birleştirildi. Moğollar mükemmel atlılardı ve her savaşçı, taze binek her zaman hazır olsun diye bir ahır dolusu midilli tutardı. Moğol ordularının gücü, eyerden karma yay atan atlı okçuydu. Bu okçuların en iyileri olan mangudailer, düşmanları dezavantajlı duruma düşürmek için harika taktikler kullanırdı. Düşman süvarisini yormak ve parçalara ayırıp vurmak için hileli geri çekilmeler ve tuzaklar kullanırlardı. Daha yavaş birlikler az risk alınarak menzilden paramparça edilebilirdi. Düşman orduları, ele avuca sığmaz mangudailer ile hiç göğüs göğüse gelmeden bitkin düşürülüp darmadağın edilirdi. Moğol ordusunun başlıca zayıflığı, onu yalnızca büyük liderlerin bir arada tutabilmesiydi. Büyük Han ya da sonraki liderler öldüğünde ordu, üstünlük için çekişen hizipler halinde dağılırdı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Mangudailer'in Kuşatma Silahlarına karşı yalnızca tek bir +3 (Elit için +5) saldırı bonusu vardır.",
+    "Mangudailer'in temel yeniden doldurma süresi 2,0'dır.",
+    "Mangudailer'in isabet oranı %100'dür.",
+    "Mangudailer 1,43 hızla hareket eder.",
+    "Mangudailer'in eğitim süresi 21 saniyedir.",
+    "Elit olmayan ve Elit Mangudailer'in saldırı gecikmeleri sırasıyla 1 ve 0'dır.",
+    "Mangudailer, Elit Akıncılardan standart Okçu karşıtı saldırı alır."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Mangudailer, Mızraklı Adamlara karşı +1 saldırı bonusu kazanır.",
+    "Mangudailer, Elit Akıncılardan Okçu Süvari karşıtı saldırı (+2) alır.",
+    "Mangudailer'in temel yeniden doldurma süresi 2,1'e çıkarıldı (yavaşlatıldı).",
+    "Mangudailer'in isabet oranı %95'e düşürüldü.",
+    "Mangudailer'in hızı 1,45'e çıkarıldı.",
+    "Mangudailer'in eğitim süresi 26 saniyeye çıkarıldı.",
+    "Nesil eklendi.",
+    "Dalalet eklendi.",
+    "Parthialı Taktikleri eklendi. 1.0b yamasıyla Mangudailer'e Mızraklı Adamlara karşı ayrıca +2 saldırı bonusu da verir.",
+    "Zihgir eklendi."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Mangudailer'in kuşatma silahlarına karşı saldırı bonusu +1'e düşürüldü.",
+    "Mangudailer, Koçbaşlarına karşı +3 (Elit için +5) saldırı bonusu alır.",
+    "Elit olmayan Mangudailer'in saldırı gecikmesi 0,5'e düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "4.8 yamasıyla Elit Mangudailer'in saldırı gecikmesi 0,5'e çıkarıldı.",
+    "4.8 yamasıyla Mangudailer, kuşatma silahlarına karşı başlangıçtaki +3 (Elit için +5) saldırı bonusunu geri kazanır. Koçbaşlarına karşı saldırı bonusu kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "47820 güncellemesiyle Mangudailer 1,4 hızla hareket eder."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mangudai, Elit sürümüyle aynı can puanına, yani 60 can puanına sahip tek özel birimdir.",
+  "Tarihsel Mangudailer, Moğol ordusunun öncü birlikleriydi ve adlarını Cengiz Han'ın Kiyad klanıyla akraba bir Moğol klanı olan Manghud'dan alıyordu.",
+  "Mangudailer tarihsel olarak, dünyanın başka yerlerindeki bir savaş atından çok daha küçük, neredeyse midilli boyutunda olan Moğol atına biniyordu. Oyundaki Mangudailer ise diğer birimlerle aynı boyutta savaş atlarına biner.",
+  "Elit Mangudai, normal olana kıyasla daha kaliteli bir zırha ve değiştirilmiş silahlara sahiptir. Özellikle erken modern dönem örneklerinde görüldüğü gibi Qing Hanedanı miğferi takar.",
+  "56005 güncellemesinden beri \"yes we khan\" hile kodu, Cengiz Han kampanyasında oyuncunun tüm Mangudailerini Cengiz Han'a dönüştürür."
+ ]
+}

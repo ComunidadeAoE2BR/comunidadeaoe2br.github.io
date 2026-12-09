@@ -1,0 +1,123 @@
+{
+ "tipo": "civ",
+ "titulo": "Sicilians",
+ "url": "https://ageofempires.fandom.com/wiki/Sicilians",
+ "visao": [
+  "Die Sizilianer sind eine mediterrane Zivilisation, die in Age of Empires II: Definitive Edition - Lords of the West eingeführt wurde. Sie stellen die Siculo-Normannen dar, Nachfahren der Normannen (die ihrerseits von den Wikingern abstammen), die auf den Inseln Sizilien in Süditalien und Malta ihren eigenen Staat gründeten. Der Einfluss von Franzosen, Byzantinern, westlichen Lateinern und Arabern prägte ihre Kultur noch Jahre später, obwohl sie normannische Kultur und Traditionen bewahrten. Die Sizilianer blühten als Königreich Sizilien (mit der Hauptstadt Palermo) auf. Ihr Schwerpunkt liegt auf Infanterie und Kavallerie.",
+  "Die Sizilianer sind eine Infanterie- und Kavallerie-Zivilisation. Ihr charakteristischer Zivilisationsbonus besteht darin, dass ihre militärischen Landeinheiten 40 % weniger Bonusschaden erleiden, wodurch sie gegen Konter etwas länger überleben können, was sie zu einer idealen Zivilisation für Rush-Strategien macht. Dank ihrer soliden Wirtschaft und ihres einzigartigen defensiven Spielstils können die Sizilianer jedoch sowohl auf Turtle- als auch auf Boom-Strategien setzen. Die Sizilianer haben keinen Zugang zur gewöhnlichen Beobachtungsturm-Linie, können aber stattdessen ihren eigenen einzigartigen Turm bauen, den Donjon, der ihre einzigartige Einheit, den Serjeant, und die Speerkämpfer-Linie ausbilden kann, was sowohl für Rush- als auch für Turtle-Strategien Vielseitigkeit ermöglicht. Außerdem können sie Burgen 50 % schneller bauen, womit sie entweder ihre Verteidigung im mittleren Spiel aufbauen oder auf eine Strategie des Burg-Platzierens setzen können. Ihre Infanterie lässt sich vollständig verbessern, und ihre einzigartige Infanterieeinheit, der Serjeant, kann Donjons bauen, die ihrerseits weitere Serjeants ausbilden können. Ihr Stall hat zwar weder Husaren noch Paladine, doch ihre Kavallerie ist widerstandsfähiger gegen Konter, und ihre beiden einzigartigen Technologien, Erster Kreuzzug und Panzerhemd, verleihen ihrer Ritter-Linie mehr Widerstand gegen Bekehrung bzw. mehr Rüstung (wobei Ersteres das Fehlen der Ketzerei ausgleicht). Auch ihre Wirtschaft ist solide, da ihre Felder dank der Verbesserungen, die zusätzliche Nahrung liefern, nicht nur holzeffizienter sind, sondern sie ihre Dorfzentren auch 100 % schneller errichten können; die Zwei-Mann-Säge ist die einzige Wirtschaftstechnologie, die ihnen fehlt. Auch ihre Belagerungswaffen sind stark, wobei die Belagerungskanone die einzige Belagerungswaffe ist, die in ihrem Technologiebaum fehlt. Ihre Marine ist ebenfalls hervorragend; es fehlen nur Elite-Kanonenschiffe.",
+  "Die Sizilianer haben auch mehrere deutliche Schwächen. Es fehlen ihnen Daumenring, Kettenhemd f. Bogenschütz., Handkanoniere und Parthisches Manöver, wodurch ihre Bogenschützen im Vergleich zu vielen Zivilisationen schwächer sind, obwohl sie Arbalestenschützen haben und weniger Bonusschaden von gegnerischen Plänklern erleiden; ihre Berittenen Armbrustsch. sind ansonsten vollständig verbessert. Ihre Mönche sind schwach, da ihnen fast die Hälfte der Technologien des Klosters fehlt, was sie fast unbrauchbar macht. Zwar ist ihre Verteidigung dank des Donjons sehr solide und sie können Burgen schneller bauen als die meisten Zivilisationen, doch das Fehlen von Architektur und Befestigtem Wall bedeutet, dass ihre Burgen und Mauern im späten Spiel nicht so stark sein werden (die Sizilianer haben allerdings weiterhin Wehrgänge, von denen auch der Donjon profitiert). Während die Sizilianer eine sehr starke Rush-Zivilisation sind und in der frühen Imperialzeit sehr widerstandsfähige Chevaliers haben, ist ihr spätes Spiel ihre Schwäche, da starke „Power“-Einheiten wie Paladin, Handkanonier, Schwerer berittener Bogenschütze und Belagerungskanone fehlen und der gewöhnliche, vollständig verbesserte Belagerungsonager ihre einzige verlässliche Einheit im späten Spiel ist, um ihre Infanterie und Kavallerie zu unterstützen. Insgesamt haben sie eine solide Wirtschaft, die im frühen Spiel jedoch nicht gut funktioniert.",
+  "Insgesamt sind die Sizilianer unter den Zivilisationen sehr einzigartig, bedingt durch ihre einzigartige Verteidigung mit dem Donjon und ihre einzigartige Einheit, den Serjeant, der sowohl in Donjons als auch in Burgen ausgebildet werden und zusätzliche Donjons errichten kann. Sie sind unter den vielen mediterranen Zivilisationen einzigartig, da ihnen Pulvereinheiten und wichtige Technologien für ihre Mönche fehlen, sie aber stärker auf Infanterie und Kavallerie setzen. Die Sizilianer sind auf verschiedenen Karten verhältnismäßig flexibel: Auf offenen Karten wie Arabia können sie dank ihrer Einheiten, die weniger Bonusschaden erleiden, und ihrer Donjon-Rush-Strategien eine solide Wahl sein, und auf geschlossenen Karten wie Black Forest und Arena sind sie dank ihres defensiven Spielstils und einer sehr soliden Wirtschaft ebenfalls eine solide Wahl."
+ ],
+ "bonus": [
+  "#uu",
+  "Serjeant: Schwer gepanzerte Infanterieeinheit, die auch Donjons bauen kann. Sie ist ab der Feudalzeit verfügbar und wird beim Erreichen der Ritterzeit kostenlos verbessert.",
+  "#ut",
+  "Erster Kreuzzug: Jedes Dorfzentrum (bis zu 5) bringt einmalig eine Gruppe von 5 Serjeants hervor; erhöht außerdem den Widerstand gegen Bekehrung (+4/+4 minimale/maximale Bekehrungsintervalle, Effekt identisch mit Glauben).",
+  "Panzerhemd: Ritter-Linie +1/+2 Rüstung.",
+  "#cb",
+  "Beginnen mit +100 Stein.",
+  "Befestigungen werden 50 %, Dorfzentren 100 % schneller gebaut.",
+  "Militärische Landeinheiten (außer Belagerungswaffen) erleiden 40 % weniger Bonusschaden.",
+  "Feld-Verbesserungen liefern zusätzlich +125 % Nahrung.",
+  "#tb",
+  "Transportschiffe haben +5 Sichtweite und kosten -50 %."
+ ],
+ "historia": [
+  "Als das Weströmische Reich im 5. Jahrhundert n. Chr. der inneren Instabilität und dem Druck äußerer Bedrohungen erlag, wurde sogar sein Kernland überrannt; Italien und Sizilien fielen nacheinander an die Vandalen und dann an die Ostgoten. Kurz darauf startete Kaiser Justinian (482-565) des Byzantinischen Reiches eine Reihe von Feldzügen, die vor allem von seinen Generälen Belisar und Narses geführt wurden, um das verlorene Gebiet zurückzuerobern. Der daraus entstehende Konflikt, bekannt als der Gotenkrieg (535-554), endete mit einem byzantinischen Sieg, verwüstete aber den Großteil Italiens unwiederbringlich. Kurz nach Justinians Tod strömten die Langobarden nach Italien und besetzten den Großteil der Halbinsel, obwohl die Byzantiner Sizilien und den südlichen Teil Italiens behielten. Diese Regionen blieben in den nächsten Jahrhunderten in byzantinischer Hand, wurden aber ständig von Invasionen und Piratenüberfällen aus dem Süden bedroht, als die islamischen Kalifate ihre Einflusssphären über Nordafrika und das Mittelmeer ausdehnten. Eine regelrechte Eroberung fand im 9. Jahrhundert statt, dauerhafter in Sizilien als in Italien. In Apulien wurde das Emirat Bari 871 von karolingischen und byzantinischen Truppen zurückerobert, obwohl mehrere Buchten in der Region noch heute den Namen Covo dei Saracini („Bucht der Sarazenen“) tragen, ein Zeugnis ihres Erbes und der fortgesetzten Piratenaktivität. Bis 965 war Sizilien vollständig in den Händen islamischer Emire. Wirtschaftsreformen und eine stabile, friedliche Verwaltung unter islamischer Herrschaft führten zu einer Zeit des Wohlstands, doch der byzantinische Expansionismus im frühen 11. Jahrhundert führte zu erneuten Konflikten mit den Langobarden in Italien und den islamischen Emiren auf Sizilien. Das entstandene Machtvakuum lockte einen neuen Eindringling an: die Normannen. Ursprünglich als Söldner in die Region geholt, sahen diese unerschrockenen Abenteurer und furchterregenden Krieger in Italien die Möglichkeit, sich eine vielversprechendere und einträglichere Zukunft aufzubauen, als sie sie als kleine Adlige oder landlose Ritter in der Normandie finden konnten. Zwei normannische Familien im Besonderen, die Drengot und die Hauteville, wanderten aus und ließen sich mit der Zeit in Italien nieder. Einer von ihnen, Robert von Hauteville (1015-1085), von seinen Zeitgenossen „der Fuchs“ Guiscard genannt, traf um 1047 an der Spitze einer kleinen Schar von Gefolgsleuten in Italien ein. Bis 1059 herrschte er als Herzog über einen Großteil Apuliens und Kalabriens, und kurz darauf begannen er und sein Bruder Roger Bosso ihren Feldzug zur Eroberung Siziliens. Während Robert ein listiger Krieger war, war Roger ein ebenso scharfsinniger Staatsmann, der sich in den verwickelten politischen und administrativen Verhältnissen, denen er gegenüberstand, zurechtfand. Bald eroberte Roger Sizilien, während Guiscard weitere Feldzüge gegen die Byzantiner in Italien und Griechenland führte, 1071 Bari einnahm und 1081 zusammen mit seiner Frau Sikelgaita und seinem Sohn Bohemund von Tarent ein byzantinisches Heer bei Dyrrhachion zerschmetterte. Als nach Papst Urbans II. Aufruf zum Kreuzzug scharenweise europäische Ritter und ihr Gefolge nach Osten strömten, nahmen Bohemund und sein Neffe Tankred das Kreuz und schlossen sich dem Kreuzfahrerheer an. Nachdem Bohemund die Einnahme und anschließende Verteidigung von Antiochia gegen die seldschukischen Türken erfolgreich orchestriert hatte, setzte er sich als Herrscher der Stadt ein, während Tankred nach Jerusalem weiterzog. Während die meisten Kreuzfahrer berüchtigt gewalttätig und brutal waren, erwarb sich Tankred den Ruf eines listigen und doch edlen Kriegers, der sich bemühte, das Abschlachten unschuldiger Zivilisten und anderer Nichtkombattanten bei der raschen Eroberung Jerusalems, Palästinas und Teilen Syriens durch die Kreuzfahrer zu verhindern. Die Italo-Normannen, wie die Eroberer und Herrscher im normannischen Italien und Sizilien heute genannt werden, waren auf dem Schlachtfeld wegen ihres wilden Wesens, ihrer kraftvollen militärischen Tradition, ihres ausgeprägten Gespürs für Taktik und List und ihrer schieren glühenden Schnelligkeit erfolgreich. Darin ähnelten sie ihren wikingischen und fränkischen Vorfahren am meisten, doch als sie sich in Italien und Sizilien niederließen, übernahmen sie lokale kulturelle Bräuche und Regierungsnormen. Dieser Synkretismus schuf zusammen mit einem zunehmend toleranten Umgang mit der einheimischen Bevölkerung und den Religionsgruppen eine einzigartige und lebendige Kultur und legte den Grundstein für einen erfolgreichen Staat. Die Italo-Normannen waren außerdem beeindruckende Baumeister: Sie sicherten ihr Land mit gewaltigen Donjons (Haupttürmen) und errichteten zugleich prunkvolle Paläste und himmelhohe Kathedralen. Kein Herrscher verkörperte diese Vielzahl von Eigenschaften und Hintergründen besser als Roger II. von Sizilien (1095-1154), der inneren Aufständen und äußeren Invasionen trotzte, um das gesamte normannische Italien und Sizilien unter einer Krone zu vereinen und sein Königreich in eine wirtschaftliche Großmacht zu verwandeln. Durch die Ernennung von Höflingen und Funktionären unterschiedlicher Herkunft und die Förderung kontinentaler, griechischer und arabischer Kunst und Kultur schuf Roger einen wahrhaft weltoffenen Staat. Seine Nachfolger waren jedoch weniger fähig, und ihre Misswirtschaft ließ das Königreich in der Folge in deutsche, französische, spanische und byzantinische Einflusssphären fallen, unter denen es rasch verfiel und schließlich verschlungen wurde."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Burgen werden 100 % schneller gebaut.",
+    "Die Sizilianer haben -50 % Bonusschaden-Widerstand für militärische Landeinheiten.",
+    "Serjeants aus dem Donjon werden in 20 Sekunden erzeugt.",
+    "Serjeants kosten 60 Nahrung, 35 Gold.",
+    "Team-Bonus: Transportschiffe haben +5 Tragekapazität und +10 Schiffsrüstung.",
+    "Anfangs wurden alle Dorfzentren 100 % schneller gebaut. Hotfix 45185 entfernte den Baugeschwindigkeitsbonus für das erste Dorfzentrum auf Karten im Nomaden-Stil.",
+    "Anfangs galt der Bonusschaden-Widerstand für alle militärischen Landeinheiten. Mit Hotfix 45185 gilt der Bonusschaden-Widerstand nicht für Belagerungseinheiten.",
+    "Erster Kreuzzug: Anfangs brachte jedes der bis zu 5 Dorfzentren 10 Serjeants hervor. Mit Hotfix 45185 bringen sie nur noch 7 Serjeants hervor.",
+    "Anfangs können sie den Belagerungsonager nicht erforschen. Mit Update 47820 wurde er dem Technologiebaum hinzugefügt.",
+    "Donjons können in der Dunklen Zeit nicht gebaut werden."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 51737 wurde die einzigartige Technologie der Imperialzeit Schildgeld (jedes Teammitglied erhält Gold pro besessener Militäreinheit) durch das Panzerhemd ersetzt (Ritter-Linie +1/+2 Rüstung; kostet 500 Nahrung, 400 Gold).",
+    "Mit Update 51737 wurde der Team-Bonus dadurch ersetzt, dass das erste Transportschiff kostenlos ist und sofort erzeugt wird.",
+    "Mit Update 51737 beginnen die Sizilianer mit +100 Stein.",
+    "Mit Update 54480 wurde der Team-Bonus so geändert, dass Transportschiffe +5 Sichtweite erhalten und -50 % kosten."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 werden Serjeants aus dem Donjon in der Feudalzeit in 16 Sekunden ausgebildet. Ab der Ritterzeit werden (Elite-)Serjeants aus dem Donjon in 12 Sekunden ausgebildet, was der Ausbildungszeit von (Elite-)Serjeants aus Burgen entspricht.",
+    "Mit Update 61321 kostet das Panzerhemd 700 Nahrung, 600 Gold.",
+    "Mit Update 66692 haben die Sizilianer -33 % Bonusschaden-Widerstand für militärische Landeinheiten.",
+    "Mit Update 66692 verlieren sie den Zugang zum Baukran.",
+    "Mit Update 81058 werden Burgen 50 % schneller gebaut, der Bonus der Feld-Verbesserungen an Nahrung beträgt 125 %, Donjons werden von Wehrgängen beeinflusst, können die Speerkämpfer-Linie ausbilden und gelten als Voraussetzung für Schießstände und Ställe, der Erste Kreuzzug kostet 400 Nahrung, 300 Gold und bringt 5 Serjeants pro Dorfzentrum hervor, Serjeants haben in der Feudalzeit 50 Lebenspunkte und in der Ritterzeit 65, ihre Verbesserung zur Elite kostet 800 Nahrung, 675 Gold, und sie bauen/reparieren in der Feudalzeit 25 % langsamer. Die Sizilianer erhalten Gambesons, und der Bonus von 100 Stein wird nach der Fertigstellung des ersten Dorfzentrums erhalten.",
+    "Mit Update 93001 kosten Serjeants 50 Nahrung, 35 Gold."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 111772,",
+    "wurde der Zivilisationsbonus Burgen werden 50 %, Dorfzentren 100 % schneller gebaut in Befestigungen werden 50 %, Dorfzentren 100 % schneller gebaut geändert.",
+    "wurde die Basisbauzeit des Donjons von 90 Sekunden auf 125 Sekunden erhöht (83 Sekunden nach dem Zivilisationsbonus).",
+    "wurden die Kosten des Donjons von 75 Holz, 175 Stein auf 50 Holz, 175 Stein gesenkt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935:",
+    "Donjons können in der Dunklen Zeit gebaut werden.",
+    "Die Bewegungsgeschwindigkeit des (Elite-)Serjeants wurde von 0,9 → 0,95 erhöht.",
+    "Die Rüstung des Serjeants wurde von 2/2 in der Feudalzeit, 3/3 in der Ritterzeit → 2/1 in der Feudalzeit, 4/2 in der Ritterzeit erhöht.",
+    "Die Rüstung des Elite-Serjeants wurde von 4/4 → 6/3 erhöht."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015:",
+    "Der Zivilisationsbonus, dass Soldaten weniger Bonusschaden erhalten, wurde von 33 % → 40 % erhöht",
+    "(Elite-)Serjeant: Die Kosten wurden von 60 Nahrung, 25 Gold → 55 Nahrung, 25 Gold gesenkt.",
+    "Donjon:",
+    "Kann nun die Verbesserung zum Elite-Serjeant erforschen.",
+    "Kann nun die Verbesserung zum Pikenier und Hellebardier erforschen."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 erhalten die Sizilianer Zugang zu (Schweren) Berittenen Armbrustsch. und zu Armbrustspannern und verlieren den Zugang zu Berittenen Bogenschützen."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Sizilianer ist ein Drachenschild mit dem Wappen der normannischen Familie Hauteville, die Süditalien und Sizilien im 11. und 12. Jahrhundert vereinte. Denselben Schild trägt die einzigartige Einheit der Sizilianer, der Serjeant.",
+  "Das Bild der Benutzeroberfläche ist das Mosaikkunstwerk aus dem Saal König Rogers II. von Sizilien im Palazzo dei Normanni (12. Jahrhundert) in Palermo.",
+  "Die Sizilianer sind die einzige Zivilisation ohne die herkömmliche Turm-Linie (keine Beobachtungstürme, Wachtürme, Haupttürme) und ohne Kanonentürme. Der Turmersatz, den sie haben, der Donjon, verbessert stattdessen seine Werte, während er durch die Zeitalter fortschreitet. Dieser Mechanismus ähnelt dem kostenlosen Turmverbesserungsbonus der Koreaner.",
+  "Sowohl das einzigartige Burgdesign der Sizilianer als auch das besondere Gebäude Donjon tragen dekorative Schilde mit dem Malteserkreuz, einem Symbol, das mit den Kreuzritterorden und der nahe Sizilien gelegenen Insel Malta verbunden wird.",
+  "Bei der ersten Ankündigung absorbierten die militärischen Landeinheiten der Sizilianer nur 33 % des eingehenden Bonusschadens (was mit Update 66692 schließlich von 50 % wiederhergestellt wurde), Feld-Verbesserungen gewährten Bauern nur +1 Tragekapazität, und die einzigartige Technologie der Ritterzeit, der Erste Kreuzzug, brachte nur Gruppen von 7 Serjeants hervor, was schließlich der Nerf aus Hotfix 45185 war, mit dem die Zahl von 10 verringert wurde.",
+  "Im Ankündigungstrailer der Erweiterung sind einige Belagerungskanonen und Handkanoniere zu sehen, die im sizilianischen Heer kämpfen, was darauf hindeuten könnte, dass sie vor der Veröffentlichung beides hatten. Sie wurden höchstwahrscheinlich aus Gründen der Spielbalance aus ihrem Technologiebaum entfernt.",
+  "Folgende im Szenario-Editor verfügbare Helden sind thematisch den Sizilianern zugeordnet: Bohemund, Robert Guiscard und Roger Bosso.",
+  "Bei der Veröffentlichung wurden der Effekt des Ersten Kreuzzugs mit Serjeant-Gruppen von 10 und die Verringerung des eingehenden Bonusschadens, die auch für Belagerungswaffen galt, stark kritisiert, da ihr sehr großer Effekt für den Spieler zu belohnend war. Trotzdem werden die Sizilianer wegen ihres sehr begrenzten Technologiebaums als sehr schwache Zivilisation angesehen, besonders in der Imperialzeit. Aus diesem Grund erhielten sie Zugang zum Belagerungsonager sowie einen neuen dauerhaften Effekt des Ersten Kreuzzugs, die Werte des Serjeants wurden etwas verbessert, und Donjons kosten seit Update 47820 weniger Stein. Ihre Siegquote liegt aber weiterhin unter dem Durchschnitt, und die Verbesserung ihrer Siegchancen ist nicht sehr bedeutend. Der Hauptgrund ist, dass sie in der Dunklen Zeit keinen Vorteil haben und ihr Bonus sehr lange braucht, um wirksam zu werden. Daher sind sie bis zur Mitte der Feudalzeit sehr verwundbar. Mit Dawn of the Dukes beginnen sie mit zusätzlichem Stein, was ihre Feudalzeit unterstützt und ihnen praktikable Entscheidungen zwischen dem Donjon-Rush und einem neuen Dorfzentrum ermöglicht (da sie einen Donjon und ein Dorfzentrum bauen können, ohne Stein zu sammeln). Der Ersatz des Schildgelds durch das Panzerhemd verschafft ihnen außerdem eine neue Stärke in Eins-gegen-eins-Partien mit sehr widerstandsfähigen Chevaliers. Einige Spieler kritisierten es als unausgewogene Technologie, da sie bald 8 Stichrüstung erhalten, was gewöhnliche Einheiten in der frühen Imperialzeit schwerer zu kontern macht. Der Bonusschaden-Widerstand der Sizilianer wurde schließlich auf seinen Wert vor der Veröffentlichung von 33 % zurückgesetzt, wodurch die Sizilianer wieder unbeliebt wurden.",
+  "Aufgrund der großen Menge komplexer Mechanismen, die in schwierigen Partien gegen Sizilianer mit bestimmten Zivilisationen eine Rolle spielen können (Erster Kreuzzug, Bonusschaden-Widerstand, die 100 % schneller gebauten Burgen und Dorfzentren, der Team-Bonus, der zweimal geändert wurde – in einer dieser Änderungen war er ein kostenloses, sofort erzeugtes Transportschiff, das auf Wasserkarten als unfair galt), gelten die Sizilianer heute als die am schwierigsten zu entwerfende und richtig auszubalancierende Zivilisation. Das erklärt auch, warum in Update 81058 Feld-Verbesserungen nun 125 % mehr Nahrung statt 100 % geben, der Bonus für 100 % schnelleren Bau für Burgen auf 50 % verringert wurde, die Serjeants des Ersten Kreuzzugs auf 5 verringert wurden und dabei günstiger zu erforschen sind, Serjeants verbesserte Lebenspunkte erhielten und die Elite-Verbesserung günstiger wurde, Donjons nun Speerkämpfer ausbilden können, von Wehrgängen beeinflusst werden und außerdem Voraussetzung für Ställe und Schießstände sind, und sie Gambesons erhalten. Die Sizilianer spielen sich nun eher wie eine Infanterie-Zivilisation.",
+  "Damit sind die Sizilianer zusammen mit den Inka eine von nur zwei Zivilisationen, bei denen der Team-Bonus zweimal geändert wurde.",
+  "Selbst nach vielen Anpassungen für Serjeants und Donjons, bei denen auch ein Teil des Widerstands gegen Bonusangriffe leicht wiederhergestellt wurde, gehören die Sizilianer weiterhin zu den in Turnieren am seltensten gewählten Zivilisationen, da ihnen eine klare militärische Ausrichtung fehlt. Die Taktik des Serjeant- und Donjon-Rushs ist nicht so wirksam wie in niedrigen Rängen.",
+  "Obwohl ihnen die Ketzerei fehlt, haben die Sizilianer den stärksten Widerstand gegen Bekehrung, dank ihrer einzigartigen Technologie, dem Ersten Kreuzzug, der ihnen denselben Effekt wie der Glauben verleiht. Außerdem haben sie Zugang zum Glauben. Das kann noch stärker sein, wenn sie mit den Teutonen verbündet sind.",
+  "Der Bonus, der die Baugeschwindigkeit von Befestigungen erhöht und mit Update 111772 hinzugefügt wurde, gehörte zuvor den Koreanern, die ihn in The Forgotten erhielten und in der Definitive Edition verloren.",
+  "Die Malteser, eine auf Süditalien basierende Zivilisation, die in Age of Empires III: Definitive Edition - Knights of the Mediterranean eingeführt wurde, haben viele Ähnlichkeiten mit den Sizilianern:",
+  "Sie betonen einen einzigartigen defensiven Spielstil mit Festungsgeschützen, Depots und Kommandanturen, der sich von vielen europäischen Zivilisationen in Age of Empires III unterscheidet.",
+  "Sie betonen widerstandsfähige Infanterieeinheiten, ganz wie die Infanterieeinheiten der Sizilianer (nicht nur sind zwei ihrer einzigartigen Infanterieeinheiten widerstandsfähiger als ihre europäischen Gegenstücke, sondern eine ihrer einzigartigen Einheiten, der Wächter, kann Außenposten bauen, ähnlich wie Serjeants Donjons bauen können).",
+  "Zwei ihrer Heimatstadtkarten, De-Redin-Türme und Sizilianischer Nachschub, ähneln in ihrer Funktion dem Donjon bzw. dem Feld-Bonus der Sizilianer, da Erstere es ihnen erlaubt, ihre Infanterieeinheiten in Außenposten auszubilden, während Letztere die Effizienz ihrer Mühlen steigert.",
+  "Thematisch werden sowohl die Sizilianer als auch die Malteser als multiethnische und multikulturelle Zivilisation dargestellt, die sich um Süditalien dreht.",
+  "Die einzigartige sizilianische Wegpunktflagge ist seit Update 141935 die Flagge des Königreichs Sizilien.",
+  "Sie ist eine Senyera, wie die spanische Flagge."
+ ]
+}

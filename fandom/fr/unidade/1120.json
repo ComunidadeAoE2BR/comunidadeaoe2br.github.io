@@ -1,0 +1,80 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ballista Elephant (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Ballista_Elephant_(Age_of_Empires_II)",
+ "visao": [
+  "L'Éléphant à baliste est l'unité unique des Khmers dans Age of Empires II HD: Rise of the Rajas. C'est une unité de siège de cavalerie qui tire des carreaux comme un Scorpion. Les Éléphants à baliste sont l'un des 5 seuls types d'unités capables d'abattre des arbres, les autres étant le Villageois, le Trébuchet, l'Onagre (de siège) et le Chariot-fusée lourd.",
+  "Les Éléphants à baliste peuvent être améliorés en Éléphants à baliste d'élite à l'Âge impérial.",
+  "Le principal avantage de l'Éléphant à baliste sur le Scorpion standard est son plus grand degré d'autonomie, dû à la combinaison de ses points de vie bien plus élevés et de l'absence de portée minimale. L'absence de portée minimale le rend aussi meilleur en micro-gestion que les Scorpions. Associer des Hussards aux Éléphants à baliste est la meilleure façon de les aider, car les Hussards leur apportent la vitesse et le soutien anti-siège dont ils ont besoin.",
+  "Bien qu'ils aient les mêmes dégâts traversants que les Scorpions, le projectile de l'Éléphant à baliste fonctionne différemment : il ne dépasse que légèrement sa cible avant de toucher le sol, alors que le projectile du Scorpion parcourt toujours sa portée maximale, quelle que soit la distance de sa cible. Cela signifie que si l'Éléphant à baliste tire sur une cible proche, le projectile touchera le sol assez tôt.",
+  "Le principal concurrent de l'Éléphant à baliste est une composition d'Éléphants de combat d'élite et de Scorpions lourds. Le principal avantage des Éléphants à baliste est leur coût plus faible, tant en investissement qu'à l'unité, ce qui les rend meilleurs dans les parties en 1 contre 1. En revanche, ils n'ont pas la puissance de feu des Scorpions lourds ; les Éléphants de combat d'élite et les Scorpions lourds sont donc meilleurs dans les parties en équipe.",
+  "Comme l'Éléphant à baliste est classé en interne comme une unité de cavalerie, il présente de nombreuses différences avec les unités de siège normales. Les Moines peuvent le soigner et le convertir sans avoir besoin de la Rédemption. Il peut aussi s'abriter dans les Châteaux et est affecté par les technologies d'Écurie et par les technologies d'armure de cavalerie.",
+  "Le principal contre des Éléphants à baliste est l'Onagre, qui leur inflige d'importants dégâts bonus. De plus, ils subissent des dégâts bonus des unités anti-éléphants comme les Hallebardiers et les Chameliers lourds. Cependant, leur absence de portée minimale et leur attaque à distance leur permettent de repousser ces unités de façon correcte s'ils sont protégés. Ils sont aussi très chers et ne sont généralement pas utilisés avant l'Âge impérial. Les Béliers et les Éléphants de siège sont aussi des contres très efficaces, car tous deux ont une armure perforante assez élevée pour réduire les dégâts des Éléphants à baliste à 1 seul par tir, et tous deux ont des dégâts bonus contre les armes de siège, de sorte qu'ils infligent de lourds dégâts lorsqu'ils sont à leur contact. Les Chameliers incendiaires peuvent aussi être efficaces contre un grand groupe d'entre eux grâce à leur rayon d'explosion. Cependant, leur absence totale d'armure perforante signifie que certains peuvent être détruits avant d'atteindre les Éléphants à baliste.",
+  "Contrairement au Scorpion, l'Éléphant à baliste peut abattre des arbres. Cela peut être extrêmement utile sur les cartes à forêts denses comme Black Forest ou Arena, surtout qu'il est la seule unité disponible à l'Âge des châteaux capable de le faire. Cependant, c'est long, car un seul arbre est abattu à chaque tir."
+ ],
+ "historia": [
+  "L'éléphant est l'un des animaux militaires les plus importants de l'époque khmère. L'écrivain chinois Ma Duanlin affirmait que Suryavarman II (1113-1150) disposait d'au moins 200 000 éléphants. Plusieurs bas-reliefs conservés des XIIe et début du XIIIe siècles montrent aussi que les Khmers montaient des balistes ou des arbalètes sur des éléphants, au moins à titre expérimental."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Les Éléphants à baliste d'élite ont 290 points de vie.",
+    "Les Éléphants à baliste (d'élite) ont 8 (9) d'attaque.",
+    "Les carreaux secondaires des Éléphants à baliste (avec Double arbalète) ne sont pas affectés par la Chimie.",
+    "Les Éléphants à baliste ont -2 d'armure de cavalerie, -2 d'armure d'éléphant et -2 d'armure d'arme de siège.",
+    "Les Éléphants à baliste ont +8 d'attaque bonus contre les navires. Avec le patch 5.8, la classe d'armure Navire de pêche est séparée de la classe d'armure Navire. Les Éléphants à baliste ont le même bonus contre la nouvelle classe d'armure que contre la classe d'armure Navire."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "La Chimie affecte désormais correctement les carreaux secondaires des Éléphants à baliste.",
+    "Correction du problème d'incohérence de l'attaque de l'Éléphant à baliste.",
+    "À la sortie, les technologies d'armure des Éléphants à baliste étaient boguées : la version non élite ne recevait de l'armure perforante que des technologies de cavalerie de la Forge, tandis que la version d'élite ne recevait que de l'armure de mêlée. Si la partie était lancée en Post-Impérial (p. ex. Death Match), les Éléphants à baliste n'avaient que leur armure de mêlée améliorée. Ce bogue a été corrigé plus tard, mais n'a pas été mentionné dans les notes de mise à jour."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, les Éléphants à baliste (d'élite) ont 10 (11) d'attaque.",
+    "Les attaques ignorant l'armure pouvaient être utilisées contre les Éléphants à baliste, contrairement aux autres unités de siège qui avaient été rendues immunisées dans la mise à jour 61321. Avec la mise à jour 73855, les Éléphants à baliste résistent désormais aux attaques ignorant l'armure, comme les navires, les autres unités de siège et les bâtiments.",
+    "Avec la mise à jour 81058, les Éléphants à baliste ont 0 d'armure de cavalerie, 0 d'armure d'éléphant et 0 d'armure d'arme de siège. Ils gagnent aussi la classe d'armure de siège lourd, avec +20 d'armure."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283, les projectiles des Éléphants à baliste (d'élite) sont affectés par la Balistique."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Éléphants à baliste (d'élite) ont 9 (10) d'attaque."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, l'armure de siège lourd a +10 d'armure de siège lourd. Les Éléphants à baliste d'élite ont 280 points de vie."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, la classe d'armure Navire de pêche est rendue redondante et les Éléphants à baliste n'ont plus de bonus contre elle."
+   ]
+  }
+ ],
+ "trivia": [
+  "Contrairement à la plupart des autres unités de siège non suicide, l'Éléphant à baliste appartient à la classe d'unité « Cavalerie » (et non aux classes « Baliste » ou « Arme de siège »). Les conséquences en sont les suivantes :",
+  "L'Éléphant à baliste peut être soigné par un Moine (au lieu de devoir être réparé par un Villageois) ou abrité dans un Château ou dans un Krepost allié. Il peut aussi être converti sans la Rédemption.",
+  "L'Éléphant à baliste profite des technologies d'Écurie et des technologies d'armure de cavalerie. Il ne profite pas des technologies d'attaque de mêlée car, contrairement aux autres unités de cavalerie, il n'a pas d'attaque de mêlée.",
+  "Même si les béliers ont un fort bonus d'attaque contre les Éléphants à baliste, ils ne les attaquent pas automatiquement et il faut le leur ordonner manuellement.",
+  "L'Éléphant à baliste est la seule unité militaire de l'Âge des châteaux capable d'abattre des arbres.",
+  "Si un Éléphant à baliste attaque sa cible à portée de mêlée, les projectiles ne volent pas en ligne droite et ne causent pas de dégâts traversants comme d'habitude. Ils tombent simplement sur la première cible (comme les flèches d'une tour avec les Mâchicoulis recherchés). Cela vient du fait que la zone d'apparition des projectiles de l'unité se trouve directement au-dessus d'elle, ce qui donne un vecteur de direction vertical vers le bas.",
+  "Comme les projectiles de l'Éléphant à baliste ont une animation de projectile d'unité morte (qui apparaît probablement à l'intérieur de l'objet attaqué après la collision), ils infligent +1 de dégâts supplémentaires contre les bâtiments (cela n'affecte pas les unités). Aucune animation de « unité morte » de ce type n'existe pour les projectiles des autres unités de type baliste (Scorpions ou Caravelles).",
+  "Depuis la mise à jour 37650 de la Definitive Edition, des têtes d'éléphants apparaissent à la vue dans les Navires de transport chargés de 10 Éléphants à baliste ou d'autres unités d'éléphants."
+ ]
+}

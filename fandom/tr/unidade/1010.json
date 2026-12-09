@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Genitour (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Genitour_(Age_of_Empires_II)",
+ "visao": [
+  "Genitour, Age of Empires II HD: The African Kingdoms'ta Berberilerin ikinci özel birimidir. Kale Çağı'na ulaşıldığında Okçuluk Binası'nda eğitilebilir. Esasen atlı bir Akıncıdır. Genitourlar altına mal olmadığı için kitle birimi sayılır.",
+  "Genitourlar İmparatorluk Çağı'nda Elit Genitourlara geliştirilebilir.",
+  "Genitour, Berberilerin takım bonusudur; bu yüzden ortak bir özel birimdir, yani bir Berberi oyuncuyla müttefik olan her oyuncu tarafından kullanılabilir.",
+  "Genitourlar, okçu kullanan her rakibe karşı mükemmel karşı birimlerdir. Nispeten yüksek can puanları ve tüm okçu birimlerine karşı saldırı bonusları sayesinde Genitourlar oyundaki hemen her okçu birimine karşı (Cenevizli Kundaklı Yaycı hariç) galip gelir. Piyadelere karşı vur-kaç için de kullanılabilirler, ancak bunun için daha yüksek temel saldırısı nedeniyle sıradan Okçu Süvari çok daha uygundur. Süvari ve kuşatma silahlarıyla karşılaşmalardan kaçınılmalıdır, çünkü Genitourlar bu birimlere karşı avantajlı özelliklerinden hiçbirini kullanamaz.",
+  "Akıncıların okçu olmayan birimlere karşı çok düşük değerli birimler olduğu ve menzilleri ile iyi hızları olduğu düşünülürse, Genitourlar Keşişleri caydırıcı olarak mükemmel hale gelir. Dönüştürülseler bile düşmanın çok işine yaramazlar, özellikle Berberilerin süvari birimlerine karşı bire bir durumlarda."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Elit olmayan Genitourlar başlangıçta 4 saldırıya ve 3 menzile sahiptir. 4.8 yamasıyla 3 saldırıya ve 4 menzile sahiptirler.",
+    "Elit olmayan Genitourların 3 delici zırhı vardır.",
+    "Genitourlar 50 yiyecek, 35 oduna mal olur.",
+    "Aztekler: Başlangıçta tüm askeri birimlere üretim hızı artışı veren medeniyet bonusu Genitourlar için geçerli değildi. Ancak 4.8 yamasıyla bu düzeltildi.",
+    "Koreliler: Genitourlar normal maliyetle eğitilir."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Genitourların Mızraklı Adamlara karşı +2 saldırı bonusu vardır.Genitourların Memluklara karşı saldırı bonusu yoktur.",
+    "35584 güncellemesiyle elit olmayan Genitourların 4 delici zırhı vardır.",
+    "Bulgarlar: Başlangıçta takım bonusu Demirci'ye %50 çalışma hızı artışı veriyordu. 42848 güncellemesiyle bu %80 çalışma hızı artışına ve tüm Demirci teknolojilerinin yiyecek maliyetinin -%50 olmasına çevrildi.",
+    "Kumanlar: Başlangıçta Genitourlar %10 daha hızlı hareket eder. 34055 güncellemesiyle bonus Kale/İmparatorluk Çağı'nda %10/%15 olarak kademelendirildi ve Kumanlar Hayvancılık'a erişimi kaybetti.",
+    "Koreliler: Genitourlar -%15 odun maliyetlidir. 39284 güncellemesiyle -%20 odun maliyetlidir.",
+    "Ayrıca 42848 güncellemesiyle Okçu zırh teknolojileri bedavadır.",
+    "Portekizliler: 42848 güncellemesiyle Genitourlara fayda sağlayan teknolojiler %30 daha hızlı araştırılır.",
+    "Tatarlar: Başlangıçta İpek Zırh yalnızca +1 delici zırh sağlıyordu. 42848 güncellemesiyle +1 yakın dövüş zırhı da sağlar."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mayalar: 44725 güncellemesiyle Obsidian Arrows yerine Hul'che Mızraklıları eklendi; Hul'che Mızraklıları Genitourlara ikinci bir mermi attırarak onları geliştirir.",
+    "Sarazenler: 44725 güncellemesiyle Genitourlar artık Standart Binalara karşı saldırı bonusu kazanmaz."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Genitourlar 40 yiyecek, 35 oduna mal olur.",
+    "Gurjaralar: 66692 güncellemesiyle Genitourlar +%40 bonus hasar verir. 73855 güncellemesiyle yüzde Kale Çağı'nda +%30'a düşürüldü. 78174 güncellemesiyle yuvarlama hataları giderildi.",
+    "Portekizliler: 73855 güncellemesiyle Genitourlara fayda sağlayan teknolojiler takım bonusu olarak %25 daha hızlı araştırılır.",
+    "81058 güncellemesiyle:",
+    "(Elit) Genitourlar yeni bir Akıncılar zırh sınıfı alır.",
+    "Bizanslılar: Genitourlar Akıncı indirimi bonusundan yararlanır.",
+    "İnkalar: Genitourlar Kale/İmparatorluk Çağı'nda -%25/30 yiyecek maliyetlidir. Genitourlara +2 Görüş Alanı veren takım bonusu değiştirildi.",
+    "Litvanyalılar: Genitourlar Kule Kalkanları'ndan yararlanır.",
+    "Macarlar: Genitourlar Eğimli Yay'dan yararlanır."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Çinliler: 87863 güncellemesiyle Genitourlara fayda sağlayan teknolojiler Feodal/Kale/İmparatorluk Çağı'nda %5/%10/%15 daha ucuzdur.",
+    "Koreliler: 87863 güncellemesiyle Genitourlar -%50 odun maliyetlidir."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "95810 güncellemesiyle Genitourların Mızraklı Adamlara karşı +3 saldırı bonusu vardır.",
+    "İnkalar: 99311 güncellemesiyle Genitourlar Kale/İmparatorluk Çağı'nda -%20/-%25 yiyecek maliyetlidir.",
+    "Persler: 95810 güncellemesiyle Genitourlar öldürülen her askeri birim için 5 altın alır. 99311 güncellemesiyle bu bonus kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "162286 güncellemesiyle:",
+    "Curçenler: Atlı birimler %25 daha hızlı saldırır."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle (Elit) Genitour'un Memluk zırh sınıfına karşı bonus hasarı 0'dan +2'ye çıkarıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "\"Genitour\" terimi, İspanyolcada \"atlı\" anlamına gelen \"Jinete\"den türemiştir; bu da kendisi bu tür taktikleri ilk kullanan bir Berberi kabilesi olan \"Zenata\"dan türemiştir. Jinetler tarihsel olarak hızlı hareket eden atlı bir tür akıncı olarak konuşlandırıldı; bu oyunda oldukça doğru biçimde gösterilir, ancak terimin Berberiler gibi bir medeniyet için kullanılması oldukça tuhaftır. Oyun içi adın daha doğru bir biçimi, Age of Empires III: Definitive Edition - The African Royals'ta Zenata Rider olarak kullanılan özgün kök Zenata olurdu; ya da birimin İspanyolca adı: Escaramuzador Zenete.",
+  "Zenata Süvarisi sıklıkla farklı hükümdarlar adına, çeşitli biçimlerde ödeme karşılığında istihdam edilirdi: \"Bu Zanata'lar Nasrî ordularının en etkili askerleri olduğunu kanıtladı [...] 1301'de II. Muhammed, Aragon Kralı II. Jaime'ye galeriler karşılığında bir Zanata birliği göndermeyi kabul etti [...] Zaman zaman 10.000 kadar olabiliyordu, ancak V. Muhammed'in Kastilya'lı Zalim Pedro'ya yardım etmek için gönderdiği 600 kişi muhtemelen daha tipik bir güçtü\" (Hugh Kennedy, Muslim Spain and Portugal: A Political History of al-Andalus). Bu, müttefik oyuncular tarafından kullanılabilir olmasının muhtemel esin kaynağıdır.",
+  "Genitourlar yalnızca üç özel kitle biriminden biridir. Diğerleri İmparatorluk Akıncıları ve Macar Huszarlardır (Corvinia Ordusu araştırılırsa).",
+  "Genitour'a erişimi olmasına en çok Türkler minnettar olabilir. Akıncıları oyundaki en kötüsüdür ve Sipahi, Genitourlarını Gurjaralar ve Tatarlarla birlikte en iyiler arasına koyar.",
+  "Genitour, Kale Çağı'nda eğitilebilen tek ortak birimdir; bu da onu eğitilebilen en erken ortak birim yapar.",
+  "Definitive Edition ve Dynasties of India'daki değişiklikler, az kullanıldıkları için yapıldı: HD Edition'da ek saldırı olmadan Mızraklı Adam hattına karşı savunmasızdılar, Kale Çağı'nda Elit Akıncılardan bir zırh daha azdı ve çoğunlukla erken oyunda çok önemli olan yiyeceğe çok fazla mal oluyorlardı. Sonuç olarak, buna erişimi olmayan Türkler dışında çoğu medeniyet Elit Akıncıları kullanmayı tercih etti.",
+  "Genitour bir takım bonusu olduğu için Tam Teknoloji Ağacı modunda kaybolur.",
+  "Genitourlar, Parthialı Taktikleri'nden etkilenmeyen tek okçu süvarilerdir."
+ ]
+}

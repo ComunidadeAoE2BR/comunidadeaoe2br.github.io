@@ -1,0 +1,53 @@
+{
+ "tipo": "civ",
+ "titulo": "Wu",
+ "url": "https://ageofempires.fandom.com/wiki/Wu",
+ "visao": [
+  "Los Wu son una civilización asiática introducida en Age of Empires II: Definitive Edition - The Three Kingdoms, basada en el reino de Wu Oriental durante el período de los Tres Reinos."
+ ],
+ "bonus": [
+  "#uu",
+  "Arquero de fuego: arquero antiedificios que tiene distintos modos de ataque según ataque a unidades o a edificios",
+  "Espadachín de Jian: espadachín pesado que pierde su escudo cuando recibe suficiente daño, con lo que gana ataque y velocidad pero pierde armadura",
+  "Sun Jian (héroe): héroe de caballería con un límite de construcción de 1 que acelera a las unidades cercanas",
+  "#ut",
+  "Tácticas de los Acantilados Rojos: los Buques de demolición y los Arqueros de fuego infligen daño de fuego a barcos y edificios.",
+  "Tigre sentado: las armas de los Mangonel y de los lanzapiedras Lou Chuan disparan proyectiles adicionales.",
+  "#cb",
+  "Los Cuarteles, las Galerías de tiro con arco, los Establos, los Talleres de asedio, los Castillos y los Muelles proporcionan +55 de comida al construirse.",
+  "La infantería regenera 10/15/30 puntos de vida por minuto en la Edad Feudal/Edad de los Castillos/Edad Imperial.",
+  "Los Espadachines de Jian y la Caballería de Hei Guang tienen +2 de ataque en la Edad Imperial.",
+  "Carenado y Dique seco son gratuitos.",
+  "#tb",
+  "Las Casas se construyen un 100% más rápido"
+ ],
+ "historia": [
+  "La historia del reino de Wu comienza con Sun Jian, padre del primer emperador de Wu, Sun Quan. Sun Jian era un hombre de origen modesto, pero afirmaba descender de Sun Tzu, el célebre general y autor de El arte de la guerra. Como muchos de sus contemporáneos, Sun Jian aprovechó la Rebelión de los Turbantes Amarillos para labrarse un nombre; sin embargo, fue su participación en la coalición contra Dong Zhuo la que consolidó su reputación. Sun Jian fue elegido para dirigir la ofensiva principal contra los ejércitos de Dong Zhuo. Fue el primero en entrar en la capital abandonada, Luoyang: la ciudad había sido arrasada, pero los hombres de Sun Jian encontraron el legendario Sello Imperial en un pozo. Los relatos sobre el destino de ese misterioso objeto varían, pero los historiadores tienden a creer que, pese a los intentos de Yuan Shao por quitarle el sello a Sun Jian, este logró escapar a su tierra con él. Una vez en casa, Sun Jian cayó bajo la influencia del medio hermano de Yuan Shao, Yuan Shu. Yuan Shu ordenó a Sun Jian atacar a Liu Biao en la provincia de Jing, lo que provocó la prematura muerte de Sun Jian a los treinta y siete años. Su hijo Sun Ce siguió sirviendo a Yuan Shu, pero su creciente ambición le impedía conformarse. Según el Romance, en el año 195 d. C. Sun Ce entregó el Sello Imperial a Yuan Shu a cambio de tropas de élite y empezó a ganar territorio al sur del río Yangtsé, incluidas las comandancias de Danyang, Wu y Kuaiji. Después de que Yuan Shu se proclamara emperador en el año 197 d. C., Sun Ce se apartó de su antiguo comandante y estableció en su lugar una alianza con Cao Cao, quien le nombró General Exterminador de Rebeldes. En el año 198 d. C., Sun Ce conquistó Lujiang y se hizo también con el territorio de Yuzhang. Tras este rápido éxito, Sun Ce se vio obligado a volver a Wu para sofocar una rebelión dirigida por Xu Gong y Yan el Tigre Blanco. Sun Ce capturó y mató a Xu Gong con éxito; sin embargo, más tarde fue atacado por algunos seguidores leales de Xu Gong durante una cacería y acabó muriendo a causa de sus heridas. El Romance cuenta una historia distinta: que Sun Ce murió acosado por el espectro de Yu Ji, un sacerdote taoísta al que Sun Ce había hecho ejecutar. De un modo u otro, Sun Ce murió a los veintiséis años y dejó al mando a su hermano menor, Sun Quan. Sun Quan asumió el mando en el año 200 d. C. Aunque era joven, su destreza militar y sus dotes de liderazgo quedaron confirmadas en una serie de campañas navales contra Huang Zu, con las que estableció su control sobre buena parte del río Yangtsé. Después, Liu Bei buscó a Sun Quan, pues deseaba formar una alianza contra Cao Cao. Sun Quan aceptó la oferta de Liu Bei: junto con sus dos famosos estrategas, Zhou Yu y Zhuge Liang, sus fuerzas combinadas destruyeron la flota de Cao Cao, numéricamente superior, con los brulotes de Wu en Chi Bi (la batalla de los Acantilados Rojos). Sun Quan siguió construyendo una formidable armada, que llegó a ser la dominante en la región media del Yangtsé. Los Wu también eran conocidos por su poderosa infantería. En particular, su infantería «audaz ante la muerte» era tan temible que en una ocasión se despojó de sus armaduras para trepar y atacar a un ejército de Wei: los Wei se rieron de ellos al principio, pero enseguida quedaron abrumados por la feroz infantería. Tras combatir con Liu Bei por el territorio, Sun Quan restableció los lazos con el imperio de Wei en el año 221 d. C., cuando Cao Pi lo nombró Rey de Wu, una medida claramente destinada a castigar a Liu Bei por haberle robado Jingzhou. Sun Quan logró recuperar la provincia de Jing en el año 222 d. C.: después de esto, rompió de nuevo con Wei y volvió a aliarse con los Shu Han. Por fin, en el año 229 d. C., Sun Quan se proclamó también emperador y fundó el último de los Tres Reinos. Gobernó hasta su muerte en el año 252 d. C. Los sucesores de Sun Quan se centraron más en las luchas internas que en mantener el reino de Wu, y la inestabilidad causada por esas disputas dejó a la familia Sun expuesta a la conquista: bajo Sun Hao, el reino de Wu fue conquistado por el clan Sima en el año 280 d. C., lo que puso fin al período de los Tres Reinos y absorbió el territorio en el imperio Jin."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "La infantería regenera 10/20/30 puntos de vida por minuto en la Edad Feudal/Edad de los Castillos/Edad Imperial.",
+    "Carenado y Dique seco están disponibles una edad antes; el coste y el tiempo de investigación se reducen un 75%.",
+    "Al principio, los edificios de producción militar proporcionan +65 de comida al construirse. Con la actualización 153015, proporcionan +55 de comida."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123:",
+    "La infantería regenera 10/15/30 puntos de vida por minuto en la Edad Feudal/Edad de los Castillos/Edad Imperial.",
+    "Carenado y Dique seco están disponibles una edad antes, el coste y el tiempo de investigación se reducen un 75%; el bonus de civilización cambia a Carenado y Dique seco gratuitos."
+   ]
+  }
+ ],
+ "trivia": [
+  "El escudo de la civilización Wu muestra un escudo de «doble arco» (雙弧盾 - Shuang Hu Dun) adornado con una forma antigua del logograma chino 吳 (Wu). El escudo presenta el color rojo, que es la asociación habitual de la facción Wu en la franquicia Dynasty Warriors.",
+  "El emblema de la interfaz de usuario de los Wu representa un gancho de cinturón con forma de tigre de la dinastía Zhou Oriental, durante el período de los Reinos Combatientes.",
+  "Los Wu son la única civilización capaz de entrenar Arietes que no puede mejorarlos a Arietes cubiertos.",
+  "Los Wu son la única civilización de The Three Kingdoms que tiene acceso a Redención, lo que los convierte en la segunda civilización de Asia Oriental con Redención desde que los Chinos perdieron el acceso a ella.",
+  "El Castillo de los Wu se basa en una recreación moderna (de 1936) del Castillo de Chibi, en la localidad de Chibi, ciudad de Xianning, provincia de Hubei, China, que fue escenario de la batalla de los Acantilados Rojos durante el período de los Tres Reinos.",
+  "Que los Wu tengan acceso a caballería totalmente mejorada pero a arqueros mediocres es históricamente inexacto, ya que las llanuras del río Yangtsé no son adecuadas para la cría de caballos y el sur montañoso de China era un entorno más propicio para el tiro con arco que para la equitación. Sin embargo, los Wu del juego tienen Arqueros a caballo poco destacados."
+ ]
+}

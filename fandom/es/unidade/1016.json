@@ -1,0 +1,58 @@
+{
+ "tipo": "unidade",
+ "titulo": "Shotel Warrior (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Shotel_Warrior_(Age_of_Empires_II)",
+ "visao": [
+  "El Shotelai es la unidad única de los Etíopes en Age of Empires II HD: The African Kingdoms. Es una unidad de infantería veloz y frágil con un ataque muy alto y una rápida velocidad de creación.",
+  "Los Shotelai pueden mejorarse a Shotelai de élite en la Edad Imperial.",
+  "Los Shotelai destacan en las incursiones por su alto daño y velocidad de movimiento, y pueden servir como defensa de última hora por su rápida velocidad de creación. Se entrenan muy rápido cuando se mejoran a élite.",
+  "Son extremadamente eficaces para eliminar Aldeanos: solo necesitan dos golpes para matarlos en la Edad Imperial, algo que pocas otras unidades cuerpo a cuerpo pueden presumir. También atacan edificios con bastante eficacia, aunque no deben enfrentarse a estructuras defensivas. Si nadie se lo impide, un grupo formado rápidamente puede destruir un Centro urbano en segundos.",
+  "Los Shotelai son muy blandos: la versión de élite solo aporta +1 de armadura perforante y +5 puntos de vida. En consecuencia, mueren rápido ante cualquier cosa que inflija una cantidad razonable de daño, como Paladines, Campeones o Arbalesteros en gran número. Hablando en sentido figurado, los Shotelai son cañones de cristal: matan con facilidad pero también mueren con facilidad.",
+  "Aun así, a principios de la Edad de los Castillos pueden ser valiosos cuando el jugador decide colocar un Castillo ofensivo, porque pueden repeler con facilidad los arietes enemigos y garantizar así que el Castillo siga en pie. En batallas campales, los Shotelai son eficaces contra unidades de asedio y Monjes por su alta velocidad de movimiento y su ataque.",
+  "Una vez investigada Centralización, se vuelven resistentes al ataque de las unidades montadas. Esto puede compensar la principal debilidad de los Shotelai al luchar contra unidades montadas, y aumenta su supervivencia lo suficiente como para ganar una batalla campal que se perdería sin la tecnología.",
+  "Dado el poderío de asedio de los Etíopes, también es una estrategia sólida guarnecer grupos de Shotelai dentro de arietes antes de enviarlos hacia el enemigo. Siempre que el enemigo se incline más por los arqueros y use Castillos y torres como protección, o que los propios arietes estén adecuadamente mejorados y escoltados, se pueden transportar grandes ejércitos de Shotelai sin demasiados problemas hasta el corazón de una ciudad enemiga, donde pueden descargarse y causar grandes daños. Los arietes también sirven como destructores de edificios adicionales durante un asedio.",
+  "El uso de los Shotelai depende de la situación, ya que exigen una cantidad razonable de oro, aunque menos que los Caballeros o los Arqueros. En general, el Shotelai está pensado sobre todo como unidad de incursión, y un ataque temprano de Shotelai es una alternativa algo mejor que el de Caballeros, ya que un grupo de Shotelai es más rentable que los Caballeros para asaltar aldeas enemigas por su gran movilidad y su ataque mucho más alto (junto con Incendiarismo) que el de los Caballeros. Además, los Etíopes carecen de mejoras importantes para su caballería, como Pureza de sangre, Arm. placas de cab. y la mejora a Paladín, lo que hace que su ataque temprano de Caballeros sea mucho más débil que el de otras civilizaciones como los Bereberes, los Hunos y los Francos. Sin embargo, dados los fuertes bonus económicos de los Etíopes, con la mejora gratuita de Piquero además de su comida y oro gratuitos cada vez que avanzan de edad, tienen mejores alternativas de ataque temprano que los Shotelai o su ataque de Caballeros, por debajo de la media (como un ataque temprano de Arqueros en la Edad Feudal/Edad de los Castillos). Como los Etíopes carecen de Gambesones y de Campeones, los Guerreros águila y los Huscarles enemigos pueden ser una amenaza para los arqueros y las armas de asedio del jugador. Los Shotelai hacen un buen trabajo contrarrestando estas amenazas."
+ ],
+ "historia": [
+  "El shotel es una espada en forma de hoz originaria de Etiopía. Su singular diseño curvo permite a quien la maneja rodear un escudo y herir las partes vitales del cuerpo del enemigo. Contra la caballería, el shotel podía usarse para enganchar al guerrero y tirar de él para derribarlo del caballo."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Al principio, los Shotelai tienen +2 (+3 los de élite) de ataque contra Edificios estándar. Con el parche 4.8, ese bonus se redujo a +1 para los de élite (0 para los que no son de élite).",
+    "El Shotelai cuesta 50 de comida, 35 de oro.",
+    "Los Shotelai que no son de élite tienen 40 puntos de vida.",
+    "La mejora a Shotelai de élite cuesta 1200 de comida, 550 de oro.",
+    "Los Shotelai de élite tardan 8 segundos en entrenarse.",
+    "Centralización hace que los Shotelai se entrenen un 100% más rápido."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Se elimina Rastreo; ahora toda la infantería recibe en su lugar +2 de línea de visión desde la Edad Feudal.",
+    "Con la actualización 42848, el Shotelai cuesta 50 de comida, 30 de oro."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005, los Shotelai que no son de élite tienen 45 puntos de vida y la mejora a Shotelai de élite cuesta 900 de comida, 450 de oro."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, el efecto de Centralización cambia: los Shotelai reciben -3 de daño de las unidades montadas.",
+    "Con la actualización 81058, los Shotelai de élite tardan 4 segundos en entrenarse."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Shotelai de élite tiene 18 de ataque y 22 con todas las mejoras, y antes de la actualización 141935 más que cualquier otra unidad de infantería. También tenía el segundo mayor ataque base cuerpo a cuerpo en total y el segundo con todas las mejoras, empatado con la Leitis de élite con las 4 reliquias recogidas; solo el Elefante de guerra de élite tiene un ataque más potente (20 y 24 con todas las mejoras). Tras la actualización, el Guerrero jaguar de élite tiene el ataque más alto de todas las unidades cuerpo a cuerpo del juego.",
+  "Los Shotelai de élite son la unidad que se entrena más rápido del juego: solo tardan 4 segundos en entrenarse. Con Leva investigada, el tiempo de entrenamiento se reduce a 3 segundos.",
+  "Los Shotelai, los Reclutas con karambit (que además son la segunda unidad que se entrena más rápido, después de los Shotelai) y los Sacerdotes guerreros son las únicas unidades del juego que atacan con armas empuñadas en ambas manos. Las Guardianas gbeto y los Lanzadores de chakrams llevan armas en ambas manos, pero solo usan una mano al atacar.",
+  "Históricamente, a los usuarios del shotel se les llamaba «shotelai» (un nombre que se muestra correctamente en ciertas localizaciones del juego, como la versión española)."
+ ]
+}

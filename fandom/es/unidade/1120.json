@@ -1,0 +1,80 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ballista Elephant (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Ballista_Elephant_(Age_of_Empires_II)",
+ "visao": [
+  "El Elefante con balista es la unidad única de los Jemeres en Age of Empires II HD: Rise of the Rajas. Es una unidad de asedio de caballería que dispara virotes como un Escorpión. Los Elefantes con balista son uno de los únicos 5 tipos de unidad que pueden talar árboles; los demás son el Aldeano, el Lanzapiedras, el Onagro (de asedio) y el Carro de cohetes pesado.",
+  "Los Elefantes con balista pueden mejorarse a Elefantes con balista de élite en la Edad Imperial.",
+  "La principal ventaja del Elefante con balista sobre el Escorpión estándar es su mayor grado de autosuficiencia. Esto se debe a la combinación de sus puntos de vida mucho más altos y de no tener alcance mínimo. Que no tengan alcance mínimo también los hace mejores para el control individual que los Escorpiones. Combinar Húsares con el Elefante con balista es la mejor forma de ayudarlos, ya que los Húsares les dan la velocidad y el apoyo antiasedio que necesitan.",
+  "Aunque tienen el mismo daño de atravesamiento que los Escorpiones, el proyectil del Elefante con balista funciona de forma distinta: solo viaja un poco más allá de su objetivo antes de golpear el suelo, mientras que el proyectil del Escorpión siempre viaja hasta su alcance máximo sin importar lo lejos que esté el objetivo. Esto significa que, si el Elefante con balista dispara a un objetivo cercano, el proyectil golpeará el suelo bastante pronto.",
+  "La principal competencia del Elefante con balista es una composición de Elefantes de combate de élite y Escorpiones pesados. La principal ventaja de los Elefantes con balista es su menor coste, tanto en inversión como por unidad, lo que los hace mejores en partidas 1 contra 1. Por otro lado, carecen del daño de los Escorpiones pesados, por lo que los Elefantes de combate de élite y los Escorpiones pesados son mejores en partidas por equipos.",
+  "Como el Elefante con balista está clasificado internamente como unidad de caballería, tiene muchas diferencias con las unidades de asedio normales. Los Monjes pueden curarlos y convertirlos sin necesidad de Redención. También pueden guarnecerse en Castillos y se ven afectados por las tecnologías del Establo y por las tecnologías de armadura de caballería.",
+  "El principal contraataque a los Elefantes con balista es el Onagro, ya que inflige un daño adicional considerable contra ellos. Además, reciben daño adicional de unidades antielefante como los Alabarderos y los Jinetes de camello pesados. Sin embargo, al no tener alcance mínimo ni ataque a distancia, pueden defenderse de estas unidades en buena medida si están protegidos. También son muy caros y normalmente no se usan hasta la Edad Imperial. Los Arietes y los Elefantes de asedio también son contraataques muy potentes, ya que ambos tienen suficiente armadura perforante para reducir el daño de los Elefantes con balista a solo 1 por disparo, y ambos tienen daño adicional contra armas de asedio, por lo que acaban infligiendo daños graves cuando están cerca de ellos. Los Camellos llameantes también pueden ser buenos contra un grupo numeroso por su radio de explosión. Sin embargo, su falta de armadura perforante hace que algunos puedan ser destruidos antes de llegar a los Elefantes con balista.",
+  "A diferencia del Escorpión, el Elefante con balista puede talar árboles. Esto puede ser increíblemente útil en mapas con bosques densos como Black Forest o Arena, sobre todo teniendo en cuenta que es la única unidad disponible en la Edad de los Castillos que puede hacerlo. Sin embargo, es una tarea lenta, ya que con cada disparo solo se tala un único árbol."
+ ],
+ "historia": [
+  "El elefante es uno de los animales militares más importantes de la era jemer. El escritor chino Ma Duanlin afirmó que Suryavarman II (1113-1150) disponía de una fuerza de no menos de 200 000 elefantes. Varios relieves conservados de los siglos XII y principios del XIII también muestran que los jemeres montaban balistas o ballestas sobre elefantes, al menos de forma experimental."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Los Elefantes con balista de élite tienen 290 puntos de vida.",
+    "Los Elefantes con balista (de élite) tienen 8 (9) de ataque.",
+    "Los virotes secundarios de los Elefantes con balista (con Ballesta doble) no se ven afectados por Química.",
+    "Los Elefantes con balista tienen -2 de armadura de caballería, -2 de armadura de elefante y -2 de armadura de armas de asedio.",
+    "Los Elefantes con balista tienen +8 de ataque adicional contra barcos. Con el parche 5.8, la clase de armadura de Pesquero se separa de la clase de armadura de barco. Los Elefantes con balista tienen el mismo bonus contra la nueva clase de armadura que contra la clase de armadura de barco."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Ahora Química afecta correctamente a los virotes secundarios de los Elefantes con balista.",
+    "Se corrigió el problema de la inconsistencia del ataque del Elefante con balista.",
+    "En el lanzamiento, las tecnologías de armadura del Elefante con balista tenían un error: la versión que no es de élite solo obtenía armadura perforante de las tecnologías de la Herrería para caballería, mientras que la versión de élite solo recibía armadura cuerpo a cuerpo. Si la partida se iniciaba en la era Postimperial (p. ej., Combate a muerte), los Elefantes con balista solo mejoraban su armadura cuerpo a cuerpo. Este error se corrigió más tarde, pero no se mencionó en las notas del parche."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 61321, los Elefantes con balista (de élite) tienen 10 (11) de ataque.",
+    "Los ataques que ignoran armadura podían usarse contra los Elefantes con balista, a diferencia de otras unidades de asedio, que se hicieron inmunes en la actualización 61321. Con la actualización 73855, los Elefantes con balista son ahora resistentes a los ataques que ignoran armadura, igual que los barcos, otras unidades de asedio y los edificios.",
+    "Con la actualización 81058, los Elefantes con balista tienen 0 de armadura de caballería, 0 de armadura de elefante y 0 de armadura de armas de asedio. También obtienen la clase de armadura de asedio pesado, con +20 de armadura."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 125283, los proyectiles de los Elefantes con balista (de élite) se ven afectados por Balística."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, los Elefantes con balista (de élite) tienen 9 (10) de ataque."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015, el asedio pesado tiene +10 de armadura de asedio pesado. Los Elefantes con balista de élite tienen 280 puntos de vida."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, la clase de armadura de Pesquero se vuelve redundante y los Elefantes con balista ya no tienen ningún bonus contra ella."
+   ]
+  }
+ ],
+ "trivia": [
+  "A diferencia de la mayoría de las otras unidades de asedio que no son suicidas, el Elefante con balista pertenece a la clase de unidad «Caballería» (en lugar de las clases «Balista» o «Arma de asedio»). Como consecuencia de esto:",
+  "El Elefante con balista puede ser curado por un Monje (en lugar de tener que ser reparado por un Aldeano) o guarnecido en un Castillo o en un Krepost aliado. También puede ser convertido sin Redención.",
+  "El Elefante con balista se beneficia de las tecnologías del Establo y de las tecnologías de armadura de caballería. No se beneficia de las tecnologías de ataque cuerpo a cuerpo porque, a diferencia de otras unidades de caballería, no tiene ataque cuerpo a cuerpo.",
+  "Aunque los arietes tienen un gran ataque adicional contra los Elefantes con balista, no los atacan automáticamente y hay que ordenárselo manualmente.",
+  "El Elefante con balista es la única unidad militar de la Edad de los Castillos capaz de talar árboles.",
+  "Si un Elefante con balista ataca a su objetivo a alcance cuerpo a cuerpo, los proyectiles no volarán en línea recta ni causarán daño de atravesamiento como de costumbre. En su lugar, los proyectiles simplemente caerán sobre el primer objetivo (de forma similar a las flechas de una torre con Matacanes investigado). Esto se debe a que el área de aparición de proyectiles de la unidad se encuentra justo encima de ella, lo que hace que el vector de dirección apunte verticalmente hacia abajo.",
+  "Como los proyectiles del Elefante con balista tienen una animación de proyectil de unidad muerta ya existente (que probablemente aparece dentro del objeto que el Elefante con balista está atacando tras producirse la colisión), infligen +1 de daño adicional contra edificios (no afecta a las unidades). No existen animaciones de «unidad muerta» para proyectiles en otras unidades de tipo balista (Escorpiones o Carabelas).",
+  "Desde la actualización 37650 de la Definitive Edition, las cabezas de elefante asoman por los Barcos de transporte cargados con 10 Elefantes con balista u otras unidades de elefante."
+ ]
+}

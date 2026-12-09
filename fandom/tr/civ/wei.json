@@ -1,0 +1,62 @@
+{
+ "tipo": "civ",
+ "titulo": "Wei",
+ "url": "https://ageofempires.fandom.com/wiki/Wei",
+ "visao": [
+  "Wei, Age of Empires II: Definitive Edition - The Three Kingdoms ile oyuna eklenen bir Doğu Asya medeniyetidir; Üç Krallık döneminin Cao Wei krallığını ve Kuzey ve Güney hanedanlarının Siyenpi Tuoba Wei'sini temel alır."
+ ],
+ "bonus": [
+  "#uu",
+  "Kaplan Süvari: Düşman birimlerini yendikçe can puanı ve saldırı kazanan ağır süvari",
+  "Siyenpi Akıncısı: Belirli aralıklarla birden fazla ok atan atlı okçu",
+  "Cao Cao (kahraman): İnşa sınırı 1 olan, yakındaki birimlerin saldırı hızını artıran süvari kahramanı",
+  "#ut",
+  "Tuntian: Askerler pasif olarak yiyecek üretir.",
+  "Ming Guang Zırhı: Atlı birimlere +4 yakın dövüş zırhı.",
+  "#cb",
+  "Araştırılan her ekonomik teknoloji için bir bedava Köylü alınır",
+  "Hei Guang Süvarisi ve Siyenpi Akıncısı Kale/İmparatorluk Çağı'nda +%20/30 can puanı kazanır",
+  "Mancınıklar ve Lou Chuanlar %25 daha ucuzdur",
+  "#tb",
+  "Süvari birimleri kuşatma silahlarına karşı +2 saldırı kazanır"
+ ],
+ "historia": [
+  "Wei'nin resmi ilk imparatoru olmasa da savaş ağası Cao Cao genellikle Wei Krallığı'nın kurucusu olarak kabul edilir. MS 184'teki Sarı Sarıklar isyanı sırasında kendine bir ad yaptı ve MS 190'da Liu Bei, Yuan Shao ve Sun Jian gibi isimlerle birlikte Dong Zhuo'ya karşı savaştı. Dong Zhuo'nun ölümünden sonra Cao Cao'nun acımasız hırsı eski müttefikleri için daha belirgin hale geldi: Tao Qian'ın Cao Cao'nun babasının ölümüne karıştığı iddiası bahanesiyle Tao Qian'a ve Xu Eyaleti'ne vahşi bir saldırı başlattı. Bu sefer binlerce sivilin ölümüyle sonuçlandı. MS 196'da kukla imparatoru ele geçirdi ve kendisini Han Başbakanı ilan ederek fiilen Han imparatorluğunun denetimini aldı. Diğer çeşitli savaş ağalarını boyun eğdirdikten sonra Cao Cao topraklarını kuzeye doğru, eski müttefiki Yuan Shao'ya karşı genişletmeye başladı. Onu Sarı Nehir kıyısındaki Guan Du Muharebesi'nde yendi. Yuan Shao'nun yenilgisinden sonra kavga eden oğulları Cao Cao'nun tehdidine karşı birleşemedi: Cao Cao, Yuan ailesinin denetlediği kuzey topraklarının tamamını yaklaşık yedi yılda ele geçirip Kuzey Çin'i birleştirdi. Cao Cao'nun kuzeyi fethetmesi ona güçlü bir süvariye erişim sağladı: en ünlü birimlerinden biri, kişisel muhafızı olarak hizmet eden ağır süvari birimi olan değerli Kaplan Süvarisiydi. Kuzey kabilelerini boyun eğdirmesi ayrıca fethettiği ordulardaki askerleri, örneğin MS 207'deki Beyaz Kurt Dağı Muharebesi'nde fethettiği Siyenpi kabilesinden akıncıları saflarına katmasına da imkan verdi. Güçlenen ordusuyla Cao Cao güneye döndü ve MS 208'de Chi Bi'de (Kızıl Kayalar Muharebesi) Liu Bei ve Sun Quan ile çatıştı; burada daha zayıf donanması ve kampındaki bir hastalık nedeniyle yenildi. Yangtze Nehri'nin güneyinde hiçbir şeyi fethetmeyi başaramadı, ancak MS 216'da İmparator Xian tarafından Wei Kralı ilan edildi. Cao Cao yalnızca askeri yeteneğiyle değil, aynı zamanda usta bir şair olarak da ünlüydü ve MS 210'da Ye şehrinde ünlü Bronz Kuş Terası'nı inşa ettirdi. Teras şiir okumak ve Cao Cao'nun başarılarını anmak için bir alan olarak kullanıldı. Oğulları ve halefleri yüksek şiir yeteneği geleneğini sürdürdü. Cao Cao'nun MS 220'deki ölümünden sonra Wei İmparatorluğu, İmparator Xian'ın tahtı ona \"devretmesinin\" ardından Cao Cao'nun oğlu ve halefi Cao Pi tarafından resmen kuruldu. Cao Pi, MS 226'daki ölümüne kadar yalnızca altı yıl imparator olarak hüküm sürdü; yerine MS 239'a kadar hüküm süren oğlu Cao Rui geçti. Evlatlık oğlu Cao Fang halef ilan edildi; ancak yalnızca yedi yaşında olduğu için ona iki naip atandı: Cao Shuang ve Sima Yi. Sima Yi uzun süredir Cao ailesinin hizmetinde çalışmıştı ve ordu ile asker çevrelerinde popülerdi. MS 249'da Cao Fang'ı ele geçirdi ve Cao Shuang'ı öldürdü. Bu eylem Wei hanedanını fiilen sona erdirdi: Sima Yi'nin torunu Sima Yan'ın Cao Huan'ı tahttan feragat etmeye zorladığı MS 266'ya kadar Sima Yi ve torunlarının denetlediği bir dizi kukla imparator oldu. Sima Yan daha sonra MS 420'ye kadar süren Jin Hanedanı'nı kurdu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Çıkışta, araştırılan her Değirmen, Kereste Kampı ve Maden Kampı teknolojisi için bir bedava Köylü alırlardı. 153015 güncellemesiyle araştırılan her ekonomik teknoloji için bir bedava Köylü alırlar.",
+    "Wei, Yeraltı Altın Madenciliği'ne erişemez.",
+    "147949 güncellemesiyle:",
+    "Siyenpi Akıncısı'nın saldırısı 4'ten 5'e çıkarıldı. Hücum saldırısı artık mevcut her biri 1 hasarlı 5 mermiye ek olarak 5 hasarlı ana mermiyi de atar ve hücum saldırısı artık Parthialı Taktikleri'nden doğru şekilde etkilenir.",
+    "Tuntian'ın asker başına yiyecek üretimi 1,2 yiyecek/dakikadan 1,8 yiyecek/dakikaya çıkarıldı ve maliyeti 250 yiyecek, 300 altından 250 yiyecek, 300 oduna çevrildi.",
+    "Yeraltı Altın Madenciliği'ne erişim kazandılar.",
+    "Çıkışta Siyenpi Akıncısı ve (Ağır) Hei Guang Süvarisi Kale Çağı'nda +%15 can puanına sahipti. 153015 güncellemesiyle bu +%20'ye çıkarıldı. Ayrıca Siyenpi Akıncısı için İmparatorluk Çağı bonusu, Kale Çağı değişikliği nedeniyle İmparatorluk Çağı can puanının 40'tan 39'a düşmemesi için +%30'dan +%31,75'e çıkarıldı.",
+    "Siyenpi Akıncıları 60 odun, 25 altına mal olur ve 26 saniyede eğitilir.",
+    "(Elit) Kaplan Süvarisinin can puanı 115 (130)'dur ve 15 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Siyenpi Akıncıları 65 odun, 25 altına mal olur ve 29 saniyede eğitilir.",
+    "177723 güncellemesiyle (Elit) Kaplan Süvarisinin can puanı 110 (125)'tir ve 18 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Siyenpi Akıncıları 65 odun, 35 altına mal olur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Wei'nin medeniyet simgesi/arması, Dynasty Warriors serisinde Wei grubuyla yaygın olarak ilişkilendirilen mavi rengi içerir.",
+  "Wei'nin arayüz amblemi, Çinlilerin geleneksel çatı kirişi desenlerinde sıkça görülen bir Çin Anka Kuşu'nu (fenghuang) tasvir eder.",
+  "Wei Kalesi, Yecheng'deki Bronz Kuş Terası'nın modern bir rekonstrüksiyonunu temel alır.",
+  "Wei Dünya Harikası Üç Krallık dönemi için anakronistiktir; çünkü Songyue Pagodası, Han Çinlilerinin yönettiği Cao Wei krallığı tarafından değil, Siyenpi göçebe halkının yönettiği Kuzey Wei hanedanı altında MS 523 civarında inşa edilmiştir.",
+  "Wei, Age of Empires II'de temel aldığı zaman dilimi için anakronistik bir Dünya Harikası'na sahip üçüncü medeniyettir (diğerleri Slavlar ve Gol Gumbaz değiştirilmeden önceki Hintlilerdi)."
+ ]
+}

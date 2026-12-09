@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Imperial Skirmisher",
+ "url": "https://ageofempires.fandom.com/wiki/Imperial_Skirmisher",
+ "visao": [
+  "El Hostigador imperial es una unidad de arquero a pie antiarqueros en Age of Empires II HD: Rise of the Rajas. Los Vietnamitas y sus aliados pueden mejorarlo de forma exclusiva a partir del Hostigador de élite en la Galería de tiro con arco una vez alcanzada la Edad Imperial.",
+  "El Hostigador imperial es una unidad única compartida, es decir, está disponible para cualquier jugador aliado con los Vietnamitas (excepto los Turcos, que no pueden entrenar Hostigadores de élite) como su bonus de equipo.",
+  "Los Hostigadores son muy débiles ante todo salvo arqueros, algunas unidades de pólvora como los Artilleros manuales y los Conquistadores, y los Piqueros (hasta cierto punto). Con un ataque débil y lento, además de un alcance mínimo, infligen casi ningún daño a la infantería y la caballería. Aun así, su ataque adicional contra arqueros puede hacerlos valiosos contra cualquier oponente que use arqueros, sobre todo si los bonus de civilización del jugador benefician a los Hostigadores.",
+  "En comparación con su predecesor, los Hostigadores imperiales tienen +1 de ataque, +1 de armadura perforante, +1 de daño adicional contra arqueros y +1 de daño adicional contra arqueros a caballo. Es un aumento notable contra los Arbalesteros, a los que reciben la mitad de daño e infligen ~28,5% más de daño. Como los Hostigadores imperiales no cuestan oro, son unidades baratas y, como tales, resultan especialmente importantes en la fase final de la partida, cuando el oro escasea. El Hostigador imperial también tiene +4 de ataque adicional contra Piqueros, lo que permite a grupos de ellos eliminar rápidamente a los Piqueros que se acercan, pero su alcance mínimo y su baja armadura cuerpo a cuerpo los hacen algo vulnerables.",
+  "Como bonus de equipo de los Vietnamitas, los Hostigadores imperiales solo pueden entrenarse si el jugador tiene un aliado Vietnamita (del mismo modo que los Condotieros y los Escaramuzadores zenetes se comparten con los aliados) o juega como los Vietnamitas. Sin embargo, a diferencia de las otras unidades compartidas, debe investigarse para cada jugador aliado en la Galería de tiro con arco. También es una unidad barata, lo que la hace menos útil en un entorno de partidas por equipos que en uno 1 contra 1. Como el Hostigador imperial cuenta como unidad genérica, no se ve afectado por el ataque adicional de los Samurai.",
+  "Por desgracia, los Turcos no pueden usar el Hostigador imperial porque es una mejora del Hostigador de élite, al que los Turcos no tienen acceso. En cambio, otras civilizaciones pueden sacar gran partido de estas unidades, sobre todo los Aztecas, los Britanos, los Bizantinos, los Dravídicos, los Incas, los Coreanos, los Lituanos y los Mayas; los primeros en particular, que tienen Arbalesteros algo flojos, mientras que los Hostigadores imperiales potenciados con Atlatl son superiores en la mayoría de los ámbitos, incluidos la rentabilidad de coste, el tiempo de entrenamiento y los bonus."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "En partidas donde la era Postimperial se establece como edad inicial, el Hostigador imperial queda investigado para los Turcos, ya que se omite la condición de investigación del Hostigador de élite.",
+    "Los Hostigadores imperiales no tienen un ataque adicional especial contra Lanceros ni Mamelucos"
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Turcos: el Hostigador imperial está desactivado en el árbol tecnológico, lo que impide por completo que se investigue.",
+    "Lituanos: con la actualización 36906, Escudos rectangulares concede +2 de armadura perforante en lugar de +1."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mayas: con la actualización 44725, se introduce Lanzadores de hul'che en sustitución de Flechas de obsidiana; Lanzadores de hul'che mejora a los Hostigadores imperiales haciendo que lancen un segundo proyectil."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Incas:",
+    "Con la actualización 61321, el nuevo bonus de equipo da +2 de línea de visión a los Hostigadores imperiales.",
+    "Con la actualización 81058, el bonus de equipo se sustituye.",
+    "Con la actualización 81058, los Hostigadores imperiales reciben una nueva clase de armadura de Hostigadores."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 95810, el ataque adicional del Hostigador imperial contra Lanceros aumenta de 3 a 4."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, el daño adicional del Hostigador imperial contra la clase de armadura Mameluco aumenta de 0 a +3."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Hostigador imperial lituano tiene la mayor armadura perforante de cualquier unidad que no sea de asedio en el juego, con un total de 11.",
+  "Los Hostigadores son la tercera unidad militar más barata, empatados con la línea del Lancero, ya que cuestan solo 60 recursos y nada de oro; solo están por detrás de la Milicia flamenca y del Recluta con karambit (que cuestan 55 y 40 recursos, respectivamente, pero no son unidades baratas).",
+  "Con la actualización 44725, todas las civilizaciones nativoamericanas tienen una tecnología única de la Edad de los Castillos que beneficia la fuerza de combate de los Hostigadores."
+ ]
+}

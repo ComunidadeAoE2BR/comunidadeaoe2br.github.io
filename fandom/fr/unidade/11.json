@@ -1,0 +1,74 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mangudai (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Mangudai_(Age_of_Empires_II)",
+ "visao": [
+  "Le Mangudaï est l'unité unique des Mongols dans Age of Empires II. C'est un archer monté doté d'un bonus d'attaque contre les armes de siège.",
+  "Les Mangudaï peuvent être améliorés en Mangudaï d'élite à l'Âge impérial.",
+  "Les Mangudaï sont efficaces contre les unités lentes, comme les Moines, les Villageois et l'infanterie. Ils peuvent aussi abattre des archers pris au dépourvu. Grâce à leurs dégâts bonus contre les béliers, les Mangudaï peuvent aussi les contrer efficacement depuis l'arrière de fortifications.",
+  "Cependant, malgré leur bonus d'attaque, attaquer des Scorpions et des Mangonneaux (en masse) n'est pas recommandé, sauf s'il y a assez de Mangudaï pour détruire la machine en une seule volée et qu'on peut les micro-gérer pour esquiver les projectiles. Les Chameliers et les Mamelouks sont une menace. Toutefois, ces unités ont une faible armure perforante et subissent donc elles-mêmes beaucoup de dégâts. Les Tirailleurs d'élite et la Cavalerie légère peuvent aussi être dangereux pour les Mangudaï en nombre suffisant. La cavalerie lourde ennemie (surtout les Savaran) et certaines unités comme les Jinetes et les Archers de cav. lourde japonais peuvent aussi vaincre une valeur égale de Mangudaï sans autre soutien.",
+  "Les Mangudaï sont généralement associés aux Hussards, aux Lanciers des steppes et aux armes de siège, car tous profitent respectivement des bonus de civilisation des Mongols et de leur technologie unique, Manœuvres.",
+  "Les Mangudaï ont aussi un délai d'attaque assez faible, ce qui rend leur micro-gestion bien plus facile que celle des Archers de cavalerie. Ils ont +20 % de points de vie par rapport aux Archers de cavalerie, ce qui facilite aussi beaucoup leur survie.",
+  "Malgré la description officielle, les Mangudaï attaquent plus lentement que les Archers de cavalerie. Cependant, comme la Bague de pouce donne aux Mangudaï un plus grand gain de cadence de tir, ils deviennent légèrement meilleurs en vitesse d'attaque."
+ ],
+ "historia": [
+  "Les Mongols furent unis par Gengis Khan, qui les entraîna dans une campagne de conquête allant du Pacifique à la Méditerranée et à l'Europe centrale. Les Mongols étaient d'excellents cavaliers, et chaque guerrier possédait une écurie de poneys afin d'avoir toujours des montures fraîches. La force des armées mongoles était l'archer à cheval tirant à l'arc composite depuis la selle. Les meilleurs de ces archers, appelés mangudaï, employaient d'excellentes tactiques pour prendre leurs ennemis en position de faiblesse. Ils utilisaient des feintes et des pièges pour épuiser la cavalerie ennemie et la cribler de flèches. Les troupes plus lentes pouvaient être mises en pièces à distance avec peu de risque. Les armées ennemies étaient épuisées et brisées sans jamais en venir aux mains avec les insaisissables mangudaï. La principale faiblesse de l'armée mongole était que seuls de grands chefs pouvaient la maintenir unie. À la mort du grand Khan ou de ses successeurs, l'armée se dissolvait en factions se disputant la primauté."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Mangudaï n'ont qu'un seul bonus d'attaque contre les armes de siège, de +3 (+5 pour l'élite).",
+    "Les Mangudaï ont un temps de rechargement de base de 2,0.",
+    "Les Mangudaï ont une précision de 100 %.",
+    "Les Mangudaï se déplacent à une vitesse de 1,43.",
+    "Les Mangudaï ont un temps d'entraînement de 21 secondes.",
+    "Les Mangudaï non élite et les Mangudaï d'élite ont respectivement des délais d'attaque de 1 et de 0.",
+    "Les Mangudaï reçoivent l'attaque anti-archers standard des Tirailleurs d'élite."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Mangudaï gagnent +1 d'attaque bonus contre les Lanciers.",
+    "Les Mangudaï reçoivent l'attaque anti-archers de cavalerie (+2) des Tirailleurs d'élite.",
+    "Le temps de rechargement de base des Mangudaï est augmenté (rendu plus lent) à 2,1.",
+    "La précision des Mangudaï est abaissée à 95 %.",
+    "La vitesse des Mangudaï est augmentée à 1,45.",
+    "Le temps d'entraînement des Mangudaï est augmenté à 26 secondes.",
+    "Lignes de sang est introduit.",
+    "Hérésie est introduit.",
+    "Tactiques parthes est introduit. Avec le patch 1.0b, cette technologie donne aussi aux Mangudaï un autre +2 d'attaque bonus contre les Lanciers.",
+    "Bague de pouce est introduit."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Le bonus d'attaque des Mangudaï contre les armes de siège est réduit à +1.",
+    "Les Mangudaï reçoivent un bonus d'attaque contre les Béliers de +3 (+5 pour l'élite).",
+    "Le délai d'attaque des Mangudaï non élite est réduit à 0,5."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Avec le patch 4.8, le délai d'attaque des Mangudaï d'élite est augmenté à 0,5.",
+    "Avec le patch 4.8, les Mangudaï retrouvent leur bonus d'attaque initial de +3 (+5 pour l'élite) contre les armes de siège. Le bonus d'attaque contre les béliers est supprimé."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 47820, les Mangudaï se déplacent à une vitesse de 1,4."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le Mangudaï est la seule unité unique qui a les mêmes points de vie que sa version d'élite, avec 60 points de vie.",
+  "Les Mangudaï historiques formaient l'avant-garde de l'armée mongole ; leur nom vient des Manghud, un clan mongol apparenté au clan Kiyad de Gengis Khan.",
+  "Historiquement, les Mangudaï montaient le cheval mongol, bien plus petit que les chevaux de guerre du reste du monde, presque de la taille d'un poney. Les Mangudaï du jeu montent des chevaux de guerre de la même taille que ceux des autres unités.",
+  "Le Mangudaï d'élite a une armure de meilleure qualité et des armes modifiées par rapport à la version ordinaire. Notamment, il porte un casque de la dynastie Qing, comme on en voit sur des exemplaires du début de l'époque moderne.",
+  "Depuis la mise à jour 56005, le code de triche « yes we khan » transforme tous les Mangudaï du joueur en Gengis Khan dans la campagne Gengis Khan."
+ ]
+}

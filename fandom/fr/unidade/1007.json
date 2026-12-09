@@ -1,0 +1,48 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "L'Archer de chamellerie est la première unité unique des Berbères dans Age of Empires II HD: The African Kingdoms. C'est un archer monté doté d'un bonus d'attaque contre les Archers de cavalerie.",
+  "Les Archers de chamellerie peuvent être améliorés en Archers de chamellerie d'élite à l'Âge impérial.",
+  "L'Archer de chamellerie s'intègre très bien à l'armée berbère axée sur la cavalerie. Grâce à leur forte attaque et à leur vitesse, ils peuvent soutenir la cavalerie contre toutes sortes d'unités à distance et sont aussi un bon choix si des Hallebardiers ennemis submergent l'armée, car ils peuvent pratiquer contre eux des tactiques de harcèlement. Sur le plan de l'utilité, c'est une unité polyvalente : en plus de contrer sans difficulté les autres archers montés, ils peuvent aussi servir d'unité anti-infanterie solide, et même affronter directement la plupart des archers à pied, car ils ont 1 d'armure perforante de base.",
+  "Les Archers de chamellerie sont assez robustes pour des archers montés : ils ont de bons points de vie, de la régénération (avec les Chameaux du Maghreb) et une meilleure résistance aux vulnérabilités courantes de la cavalerie, car ils ne subissent pas les dégâts des attaques anti-cavalerie, mais ceux des attaques anti-chameaux, qui sont plus faibles (sauf celles des structures défensives). Par exemple, les Chameliers infligent beaucoup moins de dégâts bonus (5 au lieu de 9) et les Mamelouks n'infligent aucun dégât bonus, ce qui les met en difficulté face à des Archers de chamellerie en masse. En revanche, les contres des Archers et des Archers de cavalerie, comme les Jinetes et les Tirailleurs d'élite, restent très rentables contre eux. Le bonus d'attaque que la plupart des structures défensives ont contre les unités de chameaux est de 1, ce qui correspond à l'avantage d'armure perforante des Archers de chamellerie sur les Archers de cavalerie. Ils ont donc une survie égale ou meilleure que celle des Archers de cavalerie.",
+  "Il faut aussi noter que, grâce à la Kasbah, les Archers de chamellerie ne mettent que 20 secondes à être entraînés, bien plus vite qu'un Archer de cav. lourde générique (30 secondes). Ils sont une meilleure alternative aux Archers de cavalerie à presque tous points de vue, sauf pour le coût en bois, l'attaque contre les Lanciers et la difficulté d'avoir assez de Châteaux.",
+  "Comme les Berbères n'ont pas les Tactiques parthes, leurs archers montés sont légèrement moins résistants à la plupart des attaques et causent aussi moins de dégâts aux Lanciers que des Archers de cav. lourde entièrement améliorés. Cependant, ils s'en sortent généralement mieux face aux unités ayant de forts bonus d'attaque anti-cavalerie, comme le Chamelier lourd, car ils font partie des unités de chameaux et ont des points de vie légèrement supérieurs. Ils ont aussi un délai d'attaque plus faible, ce qui les rend plus efficaces dans les tactiques de harcèlement.",
+  "Comme tous les archers montés, les Archers de chamellerie fonctionnent bien s'ils sont associés à la Cavalerie légère (qui ne coûte que de la nourriture, ce qui permet de consacrer le bois et l'or aux Archers de chamellerie, et d'utiliser la Cavalerie légère comme « chair à canon » en première ligne).",
+  "Si l'or est rare ou si l'ennemi s'appuie beaucoup sur des archers à pied, il faut remplacer l'Archer de chamellerie par le Jinete.",
+  "Les Archers de chamellerie peuvent être contrés par des Tirailleurs d'élite et, en masse, par des Mangonneaux et des Scorpions. Des unités de cavalerie comme le Chamelier, la Cavalerie légère et les Pillards Shrivamsha peuvent aussi être assez efficaces contre les Archers de chamellerie.",
+  "Les Jinetes reçoivent des dégâts bonus des Archers de chamellerie et perdent en combat singulier, mais restent rentables face à eux. En fait, ils sont un bon choix, car ils peuvent battre en retraite si de la cavalerie de mêlée arrive en soutien des Archers de chamellerie (contrairement aux Tirailleurs).",
+  "Les Guerriers aigles sont aussi un choix correct contre les Archers de chamellerie, car ils ont une bonne armure perforante et plus de vitesse que les Huskarls et les Hallebardiers, ainsi qu'une attaque fiable et un bonus d'attaque contre les unités de chameaux."
+ ],
+ "historia": [
+  "Historiquement, les Berbères étaient bien connus pour leurs raids dans les déserts. Ils montaient des chameaux, car ceux-ci étaient idéaux pour se déplacer rapidement dans le sable. Utiliser des arcs à dos de chameau aidait énormément lors des raids."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Les Archers de chamellerie ont +1 d'attaque bonus contre l'Infanterie et +2 d'attaque bonus contre les Béliers.",
+    "Les Archers de chamellerie (d'élite) ont 60 (65) PV, +2 d'armure contre les unités de chameaux et +2 d'armure contre les Archers de cavalerie.",
+    "Les Archers de chamellerie sont entraînés en 21 secondes."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le patch 5.3, les Archers de chamellerie n'ont plus de bonus d'attaque contre l'infanterie.",
+    "Avec le patch 5.7, les Archers de chamellerie (d'élite) ont 55 (60) PV et perdent leur armure bonus contre les attaques anti-chameaux et anti-archers de cavalerie. Ils perdent aussi leur bonus d'attaque contre les béliers.",
+    "Avec le patch 5.8, les Archers de chamellerie sont entraînés en 25 secondes."
+   ]
+  }
+ ],
+ "trivia": [
+  "Avec un coût total de 7 075 ressources (3 100 nourriture, 1 550 bois, 2 425 or), les Archers de chamellerie sont l'unité la plus chère à améliorer entièrement dans Age of Empires II (d'après toutes les technologies listées ci-dessus, hors Foi et Hérésie).",
+  "L'Archer de chamellerie est la seule unité unique du Château qui ne produit pas le son habituel d'unité militaire lors de sa création. Il émet à la place le cri du chameau, comme les Chameliers entraînés à l'Écurie.",
+  "C'est la seule unité de chameaux qui inflige des dégâts perforants.",
+  "Les Archers de chamellerie sont les seuls archers montés sans la classe d'armure Cavalerie. Ils ont à la place la classe d'armure des unités de chameaux.",
+  "L'Archer de chamellerie est, en tant qu'unité unique, celle qui profite le plus d'accélérations de création : Conscription, Kasbah, et les bonus d'équipe des Magyars et des Gurjaras.",
+  "L'Archer de chamellerie porte une épée sur le côté, uniquement pour le décor (il n'utilise pas le mécanisme du Ratha consistant à changer d'arme d'attaque).",
+  "L'Archer de chamellerie, avec le Chariot de guerre coréen, est l'une des deux unités uniques d'archers de cavalerie sans Tactiques parthes."
+ ]
+}

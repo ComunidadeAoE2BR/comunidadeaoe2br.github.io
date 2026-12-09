@@ -1,0 +1,52 @@
+{
+ "tipo": "unidade",
+ "titulo": "Gbeto",
+ "url": "https://ageofempires.fandom.com/wiki/Gbeto",
+ "visao": [
+  "Le Gbeto est l'unité unique des Maliens dans Age of Empires II HD: The African Kingdoms. C'est une unité d'infanterie légère et rapide dotée d'une forte attaque à longue portée. Les Gbetos attaquent en lançant sur leur cible des armes semblables à des couteaux.",
+  "Les Gbetos peuvent être améliorés en Gbetos d'élite à l'Âge impérial.",
+  "Les Gbetos sont des unités d'infanterie à distance, qui infligent des dégâts de mêlée à distance comme le Mamelouk et le Lanceur de hache. Ils ont la plus longue portée de ces unités, la plus forte attaque et une grande vitesse de déplacement. Ils sont fragiles, faute d'armure de base et avec peu de points de vie, mais capables d'infliger des dégâts considérables. Comme ils se déplacent assez vite, ils peuvent employer des tactiques de harcèlement contre toutes les autres unités d'infanterie, à l'exception des Guerriers aigles d'élite, des Guerriers de guède et des Condottières. Mais en utilisant leur portée et leur forte attaque de mêlée, ils peuvent vaincre rapidement les Guerriers aigles ; au total, ils sont donc efficaces contre toute la branche de l'infanterie, hormis le Chevalier teutonique.",
+  "Malgré leur bonne portée de base, les Gbetos peuvent être surpassés en portée par les archers à pied et sont vulnérables à la plupart des unités à distance à cause de leurs faibles PV et de leur faible armure perforante. Les Onagres et les Scorpions lourds peuvent être mortels pour les Gbetos, mais avec une bonne micro-gestion, ils peuvent s'approcher efficacement des machines et les détruire. Dans tous les cas, il est recommandé de n'utiliser qu'une petite armée pour cette tactique, car les coups encaissés ont un effet dévastateur. Les Canonniers à main sont eux aussi assez efficaces contre les Gbetos.",
+  "À certains égards, les Gbetos sont une meilleure alternative aux Archers de cavalerie pour les attaques de harcèlement. D'abord, comme les Gbetos infligent des dégâts de mêlée, ils peuvent facilement éliminer des unités à forte armure perforante comme les Huskarls, les Tirailleurs d'élite et les Béliers, alors que les Archers de cavalerie auront quelques difficultés même une fois améliorés. Ensuite, les Gbetos ne partagent pas la faiblesse de ces derniers face aux Piquiers, et l'emportent même si l'ennemi se rapproche.",
+  "Les Gbetos sont très polyvalents et peuvent remplir efficacement divers rôles. Par exemple, des Gbetos améliorés avec Brasier peuvent détruire rapidement des bases non protégées et se retirer sans risque quand la situation devient désavantageuse. Les Gbetos fonctionnent aussi bien avec les unités de cavalerie (surtout la Cavalerie légère), car les deux sont rapides et peuvent couvrir mutuellement leurs faiblesses. La cavalerie joue le rôle de bouclier de chair et élimine les unités dangereuses pour les Gbetos (surtout les armes de siège et les archers), tandis que les Gbetos infligent des dégâts supplémentaires par l'arrière et protègent la cavalerie des Piquiers."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "À la sortie, les Gbetos d'élite avaient 14 d'attaque. Avec le patch 4.8, leur attaque est réduite à 13.",
+    "Les Gbetos (d'élite) ont 30 (45) points de vie.",
+    "Les Gbetos ont un délai d'attaque de 1,2."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Avec la mise à jour 42848, les Gbetos ont un délai d'attaque de 1,0."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005, les Gbetos non élite ont 35 points de vie."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, le Gbeto (d'élite) a 40 (50) points de vie."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le Gbeto est la deuxième unité féminine pouvant être entraînée, après la Villageoise. Les Gbetos utilisent les répliques vocales de la Villageoise.",
+  "Si un Gbeto reste inactif, elle se met à lancer son kpinga verticalement avec une main, puis à rattraper le couteau avec la même main.",
+  "En langue fon (langue originaire du Bénin, petit pays d'Afrique de l'Ouest), le mot gbeto signifie « chasseresse ». Et selon Hélène d'Almeida-Topor (historienne française spécialiste de l'histoire du Dahomey), les Amazones du Dahomey (régiment militaire entièrement féminin du royaume du Dahomey, situé dans l'actuel Bénin) étaient issues de chasseresses d'éléphants. On ignore pourquoi elles ont été choisies comme unité unique des Maliens, puisque, historiquement, elles ne faisaient pas partie de l'empire du Mali ; il reste toutefois possible que la civilisation malienne du jeu représente non seulement l'empire du Mali mais aussi d'autres peuples d'Afrique de l'Ouest, dont les Fon, auxquels appartiennent le Gbeto et les Amazones du Dahomey.",
+  "Le Gbeto est armé d'un couteau de jet kpinga, que l'on voit dans la réalité chez les Azandé, et non chez les Fon.",
+  "Cependant, sur son icône d'unité dans la Definitive Edition avant la mise à jour 141935, elle brandit des couteaux de jet à lame unique et à un seul tranchant, qui semblent ressembler (sans rapport) à des kukris.",
+  "Une unité unique historiquement appropriée pour les Maliens serait le corps de cavalerie d'élite de l'empire du Mali, les Farari (sg. Farariya). D'ailleurs, un type de farari donne son nom à la technologie unique des Maliens, Farimba (« grand brave »).",
+  "Le Gbeto apparaît sous le nom d'Amazone du Dahomey dans Age of Empires III: Definitive Edition - The African Royals, en tant qu'unité d'infanterie à distance mercenaire.",
+  "Leurs équivalents dans Age of Empires IV sont le Musofadi Warrior et le Musofadi Gunner, tous deux propres aux Maliens."
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "tipo": "civ",
+ "titulo": "Vikings (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Vikings_(Age_of_Empires_II)",
+ "visao": [
+  "Vikingler, Age of Empires II'deki bir Kuzey Avrupa medeniyetidir. Viking Çağı İskandinavyası'nı, özellikle ortaçağ Norveç'ini ve İzlanda'sını temel alır. Piyadeye ve donanmaya odaklanırlar.",
+  "The Viking Sagas, mevcut Viking medeniyetinin yerini almadan ortaçağ İskandinavyası'nı temel alan iki yeni medeniyet ekler: Danimarkalılar (Orta Çağ Danimarkası'nı temel alır) ve Varegler (ağırlıklı olarak İsveç'ten gelen, Slav topraklarında ticaret yapıp yerleşen Vikingleri temel alır). Sonuç olarak Vikingler artık ortaçağ İskandinavyası'nın tamamını temsil etmez.",
+  "Danimarkalılar, Age of Empires III: Definitive Edition - The Baltic Powers'ta Danimarka-Norveç Krallığı'nı temsil eder ve Age of Empires II'deki Vikinglerin halefleridir. Vikingler ayrıca Age of Mythology'de Norse olarak ve Age of Empires IV: Raiders of the North'ta aynı adla yer alır.",
+  "Vikingler bir donanma ve piyade medeniyetidir. Gemileri gerçekten mükemmeldir; Tersane İşçisi eksikliğini dengeleyen ve onlara diğer tüm medeniyetlerden daha çok üretim yapma yeteneği veren bir indirim ile mükemmel Uzun Gemi sayesinde. Teberli Piyade geliştirmesinden yoksun olmalarına rağmen piyadeleri de dikkat çekicidir: tüm geliştirmeleri, ek can puanları ve süvari birimleriyle çatışırken ve baskın yaparken performanslarını artıran mükemmel bir özel teknolojileri vardır. Kale özel birimleri Berserk, kendi kendini iyileştiren ve her bakımdan fena olmayan istatistikleri olan değerli bir çok amaçlı yaya askerdir. Ekonomileri, 5 Köylü avantajı, Köylü toplama artışı ve kayda değer miktarda kaynak tasarrufu (475 yiyecek, 250 odun) sağlayan bedava El Arabası ve El Arabası sayesinde Feodal Çağ'ın ortasından İmparatorluk Çağı'nın başına kadar tartışmasız oyundaki en iyisidir. Ayrıca fena olmayan yaya okçuları vardır; Zihgir olmasa da İmparatorluk Çağı'nda Bogsveigar'a sahiptirler ve ekonomileri sayesinde Kale Çağı'nda da fena değildirler. Viking kuşatma silahları ve savunma yapıları ikisi de oldukça sağlamdır; özellikle Şahmerdan, Viking piyadeleriyle iyi uyum sağlar.",
+  "Bütün bu güçlü yönlerle birlikte birkaç önemli zayıflık da gelir. Viking süvarileri çok zayıftır, çünkü her alanda geliştirmeler eksiktir (Plaka Donatmalı Zırh, Hayvancılık ve Nesil ile tüm son kademe geliştirmeler); bu yüzden erken oyun baskınları dışında kullanımlarını haklı çıkarmak zordur. Benzer durum Okçu Süvarileri için de geçerlidir; Zihgir, Parthialı Taktikleri ve Ağır Okçu Süvari geliştirmesi ile önceki süvari eksiklikleri de yoktur. Keşişleri Kurtarılma, Kutsallık ve Teokrasi gibi teknolojiler olmadan ortalamanın altındadır. Son olarak Kurtarılma, Bombardıman Topu veya uygulanabilir süvari olmadan düşman kuşatmasına karşı kullanabilecekleri herhangi bir uygulanabilir karşı birimleri yoktur.",
+  "Genel olarak Vikingler, birinci sınıf ekonomileri ve harika piyadeleri ile donanmalarıyla güçlü bir medeniyettir. Ekonomileri onlara orta oyunda çok esneklik sağlar; en büyük sorunları kuşatmaya karşı savunmasız olmalarıdır."
+ ],
+ "bonus": [
+  "#uu",
+  "Berserk: Yenilenebilen piyade.",
+  "#ut",
+  "Klan Şefleri: Piyadelerin süvarilere karşı +5, deve birimlerine karşı +4 saldırısı olur",
+  "Bogsveigar: Okçu ve Uzun Gemi hatları +1 saldırı kazanır.",
+  "#cb",
+  "El Arabası ve El Arabası bedavadır.",
+  "Savaş gemileri Feodal/Kale/İmparatorluk Çağı'nda -%10/-%15/-%20 daha ucuzdur.",
+  "Piyadelerin Feodal Çağ'dan başlayarak +%20 can puanı vardır.",
+  "#tb",
+  "Rıhtımlar %15 daha ucuzdur."
+ ],
+ "historia": [
+  "Vikingler (\"kuzeyliler\" anlamına gelir), Romalıların Germen dediği, Avrupa'ya dehşet salan barbar kabilelerin sonuncusuydu. İskandinavya'daki anavatanlarından yayılarak ejderha teknelerinden (pruvalarında ve kıçlarında ejderha başları oyulduğu için böyle denirdi) denizler ötesinden aniden saldırdılar. Ciddi bir silahlı direniş örgütlenmeden önce baskın yapıp yağmalayıp geri çekilerek başladılar, ancak yavaş yavaş daha cesur hale geldiler. Sonunda Avrupa'nın önemli bölgelerini işgal edip oralara yerleştiler. Pagan oldukları için din adamlarını öldürmekten ve kilise mülklerini yağmalamaktan çekinmediler ve acımasızlıkları ve vahşetleriyle korkuldular. Aynı zamanda olağanüstü zanaatkarlar, denizciler, kaşifler ve tüccarlardı.",
+  "Viking anavatanları Norveç, İsveç ve Danimarka'ydı. Onlar ve torunları, en azından geçici olarak, Baltık kıyısının çoğunu, Rusya'nın iç kesimlerinin büyük bölümünü, Fransa'daki Normandiya'yı, İngiltere'yi, Sicilya'yı, güney İtalya'yı ve Filistin'in bazı bölgelerini denetledi. İzlanda'yı 825'te keşfettiler (İrlandalı keşişler orada zaten vardı) ve 875'te oraya yerleştiler. Grönland'ı 985'te sömürgeleştirdiler. Bazıları Vikinglerin Newfoundland'e ulaştığını ve Kolomb'un yolculuğundan 500 yıl önce Kuzey Amerika'nın bir bölümünü keşfettiğini düşünür. Vikingler altıncı ve yedinci yüzyıllarda doğu Baltık Denizi boyunca önce baskın yapmaya, sonra yerleşmeye başladı. Sekizinci yüzyılın sonunda günümüz Rusya'sının nehirleri boyunca uzun akınlar yapıyor ve yol boyunca savunma için kaleler kuruyorlardı. Dokuzuncu yüzyılda Kiev'i yönetiyorlardı ve 907'de 2000 gemi ile 80.000 kişilik bir güç Konstantinopolis'e saldırdı. Bizans imparatoru onları çok elverişli ticaret şartlarıyla satın aldı. Vikingler Batı'da ilk kez sekizinci yüzyılın sonlarında saldırdı. Danimarkalılar, İngiltere'nin kuzeydoğu kıyısındaki ünlü ada manastırı Lindisfarne'e saldırıp onu yağmaladı ve bu bir eğilimi başlattı. İngiltere, Fransa, İrlanda ve Almanya'ya yönelik akınların büyüklüğü ve sıklığı istila boyutuna ulaşacak kadar arttı. Yerleşimler, sonraki akınlar için üs olarak kuruldu. Kuzeybatı Fransa'daki Viking yerleşimleri Normandiya (\"kuzeylilerden\") olarak bilinir oldu ve sakinlerine Normanlar denildi. 865'te büyük bir Danimarka ordusu İngiltere'yi istila etti ve sonraki iki yüzyıl boyunca İngiltere'nin büyük bölümünü elinde tuttu. 1066'dan önceki tüm İngiltere'nin son krallarından biri, aynı anda Danimarka'yı ve Norveç'i yöneten Canute'du. 871'de bir başka büyük filo Seine Nehri'nden yukarı yelken açıp Paris'e saldırdı. Şehri iki yıl kuşattılar ve sonunda büyük bir nakit ödeme ile batı Fransa'nın bir bölümünü engelsiz yağmalama izni karşılığında satın alındılar. 911'de Fransız kralı, Hristiyanlığa geçmesi ve baskınları bırakması karşılığında Normandiya'nın Viking şefini dük yaptı. Normandiya Dukalığı'ndan dikkat çekici bir savaşçı dizisi çıktı: 1066'da İngiltere'yi fetheden I. William, 1060 ile 1091 arasında Sicilya'yı Araplardan alan Robert Guiscard ve ailesi ve haçlı Kudüs krallığının kralı I. Baldwin bunlar arasındaydı. Viking baskınları onuncu yüzyılın sonunda durdu. Danimarka, İsveç ve Norveç krallık haline gelmişti ve krallarının enerjisinin büyük kısmı topraklarını yönetmeye ayrılmıştı. Hristiyanlığın yayılması eski pagan savaşçı değerlerini zayıflattı ve bu değerler yok oldu. İskandinavlar ayrıca istila ettikleri kültürler tarafından emildi. İngiltere'nin işgalcileri ve fatihleri İngiliz oldu, Normanlar Fransız oldu ve Rus'lar Rus oldu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Uzun Kayık Vikinglerin ikincil özel birimidir.",
+    "Okçu Süvariye ve (Elit) Toplu Kalyon'a erişimleri vardır.",
+    "Orta Avrupa mimari setini kullanırlar."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Berserkergang eklendi.",
+    "Berserk'in hareket hızı artırıldı (0,9 → 1,05).",
+    "Berserk'in delici zırhı artırıldı (0 → 1)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Savaş gemisi indirimi kademeli hale getirildi (%20 (tüm çağlar) → %10 (Feodal)/%15 (Kale)/%20 (İmparatorluk)).",
+    "Çarklı Vinç teknoloji ağacına eklendi.",
+    "Berserkergang'ın yiyecek maliyeti artırıldı (500 yiyecek → 850 yiyecek)",
+    "Berserkergang'ın altın maliyeti düşürüldü (850 altın → 400 altın).",
+    "Klan Şefleri eklendi. Berserklere süvarilere karşı +4 bonus saldırı verir.",
+    "Takım bonusu: Rıhtım indirimi düşürüldü (%25 → %15).",
+    "Berserk'in can puanı artırıldı (48 (elit olmayan)/60 (Elit) → 54/62)",
+    "Berserk'in eğitim süresi kısaltıldı (16 → 14 saniye)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Klan Şefleri'nin maliyeti düşürüldü (700 yiyecek, 400 altın → 400 yiyecek, 300 altın)",
+    "Klan Şefleri artık süvari karşıtı saldırıyı +5 artırır (önceden +4).",
+    "4.8 yamasıyla Klan Şefleri yalnızca Berserkleri değil tüm piyade birimlerini etkiler.",
+    "4.8b yamasıyla Klan Şefleri piyadelere deve birimlerine karşı +2 saldırı verir."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.5 yamasıyla Feodal Çağ'daki savaş gemisi indirimi artırıldı (%10 → %15).",
+    "5.7 yamasıyla Klan Şefleri'nin deve karşıtı hasarı artırıldı (+2 → +4)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "42848 güncellemesiyle Klan Şefleri'nin maliyeti artırıldı (400 yiyecek, 300 altın → 700 yiyecek, 500 altın)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle:",
+    "Vikingler artık Zihgir teknolojisini araştıramaz.",
+    "Piyade can puanı bonusu artık tutarlıdır (%10 (Feodal)/%15 (Kale)/%20 (İmparatorluk) → %20 (hepsi)).",
+    "Elit olmayan Berserklerin saldırısı (9 → 12) ve yakın dövüş zırhı (0 → 1) arttı.",
+    "Elit Berserkler daha hızlı eğitilir (14 → 12 saniye).",
+    "Elit Berserk geliştirmesinin maliyeti düşürüldü (1.300 yiyecek, 550 altın → 1.075 yiyecek, 475 altın)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gambesonlar'ı aldılar.",
+    "73855 güncellemesiyle savaş gemisi indirimi bonusu artık Taşıma Gemileri için geçerli değildir.",
+    "81058 güncellemesiyle:",
+    "Berserkergang kaldırıldı. Yerine Bogsveigar geldi.",
+    "Klan Şefleri'nin maliyeti düşürüldü (700 yiyecek, 500 altın → 600 yiyecek, 450 altın)",
+    "Klan Şefleri'nin yeni bir etkisi var: Piyadeler bir Köylü öldürdüğünde 5 altın, Keşiş ve Ticaret Arabası başına 20 altın üretir.",
+    "(Elit) Berserk'in iyileşme hızı artırıldı (dakikada 20 → 40 can puanı)"
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle (Elit) Berserk'in maliyeti 65 yiyecek, 25 altından 65 yiyecek, 20 altına düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle:",
+    "Alev Kadırgası'na ve Ateş Gemisi'ne erişim kazanırlar.",
+    "Savaş gemilerinin daha ucuz olması medeniyet bonusu, Feodal/Kale/İmparatorluk Çağı'nda %15/15/20'den %10/15/20'ye düşürüldü.",
+    "İmha Gemisi'ne erişimi kaybederler."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Gambesonlar'a, Okçu Süvariye ve (Elit) Toplu Kalyon'a erişimi kaybederler.",
+    "Atlı Okçu'ya, Mancınık Kalyon'a ve (Elit) Vareg Muhafızı'na erişim kazanırlar.",
+    "Klan Şefleri: Artık siviller ve dini birimler öldürüldüğünde altın vermez.",
+    "Uzun Kayık'ın adı Uzun Gemi olarak değiştirildi ve artık Vikinglerin, Danimarkalıların, Saksonların ve Varegler'in kullanabildiği bölgesel bir birimdir.",
+    "Kuzey Avrupa mimari setini kullanırlar."
+   ]
+  }
+ ],
+ "trivia": [
+  "Vikinglerin medeniyet simgesi karga sancağını temel alır.",
+  "Arayüz görselini üç kez değiştiren tek medeniyettir:",
+  "Definitive Edition öncesinde Yunan mitolojisinden bir yaratık olan Triton'a benziyordu.",
+  "Definitive Edition'da ve The Viking Sagas öncesinde, taşıyıcısının zorlu havada yolunu bulmasına yardım etmesi amaçlanan İzlandalı büyülü bir değnek olan vegvísir'i gösterir.",
+  "The Viking Sagas'tan beri, ejderha başı şeklinde oyulmuş (sıkça dreki denir) bir uzun gemi pruvasını gösterir.",
+  "Kralın kayıp bir ses klibi vardır (Move 4).",
+  "Vikinglerin Dünya Harikası bir kilisedir. Oysa gerçekte Viking Çağı Vikingleri ağırlıklı olarak çok tanrılı paganlardı. İskandinav yarımadasının kitlesel Hristiyanlaşması 12. yüzyılın başında gerçekleşti ve o zamana gelindiğinde Viking Çağı çoktan bitmişti.",
+  "Senaryo Düzenleyicisi'ndeki şu kahramanlar Vikingler temalıdır: Erik the Red, Hrolf the Ganger, Siegfried, Harald Hardrada (ve onun eski kaldırılmış sürümü Harold Haardraade), Norse Chieftain ve Leif Erikson. Ayrıca The Middlebrook tamamen modern bir göndermedir, ancak bir Uzun Gemi modeli kullanır.",
+  "Yıllardır Vikingler, bedava El Arabası ve El Arabası teknolojileri sayesinde erken oyundaki son derece etkili ekonomileri nedeniyle çeşitli turnuvalarda en çok yasaklanan medeniyetlerden biri olmuştur; bu ekonomi, kara haritalarında çok sınırlı askeri seçeneklere (çoğunlukla okçulara ve özellikle güçlü piyadelerine) sahip olmalarına rağmen İmparatorluk Çağı'nda da sağlam ve istikrarlı bir Köylü ve askeri üretime dönüşür. Ayrıca Vikingler, savaş gemileri ve Rıhtımlardaki indirimleri ve güçlü bir özel savaş gemisine sahip olmaları sayesinde su haritalarında İtalyanlarla birlikte en güçlü ve etkili medeniyettir.",
+  "Birçok turnuvada Vikingler normalde bir okçu medeniyeti olarak oynanırdı: tamamen geliştirilebilen Arbaletçilere erişimleri vardı ve sağlam ekonomileri, Arbaletçiler ve Şahmerdanlarla erken bir İmparatorluk Çağı hamlesi seçeneğiyle bir okçu baskını stratejisine girişmelerine imkan veriyordu. Bu, 56005 güncellemesinin neden piyade can puanı bonusunu güçlendirmek karşılığında Zihgir'i kaldırdığını açıklayabilir, çünkü Vikingler aslında bir okçu baskını medeniyeti yerine piyade baskını medeniyeti olarak tasarlanmıştı. Zihgir'in kaybından sonra piyadeleri güçlendirilmiş olsa bile Vikingler kara haritalarında eskisi kadar güçlü değildi. Hâlâ yüksek kazanma oranlarına sahip olmalarına rağmen üst düzey turnuvalarda en az seçilen medeniyetlerden biriydiler. Gücü Zihgir ile karşılaştırılabilir olan yeni özel teknolojileriyle Arbaletçilerdeki güçlerini geri kazandılar. Bu, harika ekonomilerinin orta oyunda Okçu oyunuyla kötüye kullanılmamasını sağladı.",
+  "Ancak harika bir ekonomiye sahip bir piyade medeniyeti olan Vikingler, sonraki güncellemelerdeki piyade güçlendirmelerinden büyük fayda sağladı ve bu da onların en yüksek kazanma oranlarından birine sahip medeniyet olarak yerlerini geri kazanmalarıyla sonuçlandı.",
+  "Vikingler iki özel birime sahip ilk medeniyettir.",
+  "Dravidlerin 141935 güncellemesiyle Hayvancılık'a erişim kazanmasıyla Vikingler artık her iki Ahır teknolojisinden de yoksun Ahır inşa edebilen tek medeniyettir.",
+  "Savaş gemisi indirimi bonusu, askeri birim olmamalarına rağmen çıkışından 73855 güncellemesine kadar Taşıma Gemileri için de geçerliydi. Bu belirsizlik, indirimli askeri birimlerinin Taşıma Gemilerini içermediği yeni Kore bonusuyla daha belirgin hale geldi.",
+  "Vikinglerin tamamen geliştirilebilen Kaleleri, tarihsel halka kalelerine bir gönderme olabilir, ancak tasarımları tipik bir oyun içi Kale'den çarpıcı biçimde farklıydı.",
+  "The Three Kingdoms'ın çıkışına kadar Vikingler, Age of Empires II'nin tüm varlığı boyunca alfabetik olarak son medeniyetti."
+ ]
+}
