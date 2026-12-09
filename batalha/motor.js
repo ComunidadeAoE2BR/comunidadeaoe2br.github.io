@@ -99,6 +99,8 @@
     });
     const golpes = [];   // {t, de, para, dmg}
     const quadros = [], serie = [[], []];
+    const tiros = [], danos = [];   // pra animação: flechas [solta, chega, x0, y0, x1, y1] e golpes [t, alvo, dano]
+    const R2 = (x) => Math.round(x * 100) / 100;
     const hpMax = [0, 1].map((l) => us.filter((u) => u.lado === l).reduce((s, u) => s + u.hp, 0));
     let t = 0, proxQuadro = 0, proxSeg = 0;
     const vivos = (l) => us.filter((u) => u.vivo && u.lado === l);
@@ -113,6 +115,7 @@
         const alvo = us[g.para];
         if (!alvo.vivo || (g.melee && !us[g.de].vivo)) continue;
         alvo.hp -= g.dmg;
+        if (opt.quadros) danos.push([R2(t), alvo.id, Math.round(g.dmg * 10) / 10]);
         if (alvo.hp <= 0) { alvo.vivo = false; alvo.hp = 0; alvo.morreuEm = t; }
       }
       const ordem = r() < 0.5 ? us : [...us].reverse();
@@ -136,6 +139,11 @@
             const voo = u.s.melee ? 0 : dist / 7;
             if (acerta) golpes.push({ t: t + u.s.del + voo, de: u.id, para: e.id, dmg: dano(u.s, e.s), melee: u.s.melee });
             u.atirou = t;
+            if (opt.quadros && !u.s.melee) {
+              // a flecha sai depois do atraso do disparo; a que erra cai perto do alvo
+              const ex = acerta ? e.x : e.x + (r() - 0.5) * 1.6, ey = acerta ? e.y : e.y + (r() - 0.5) * 1.6;
+              tiros.push([R2(t + u.s.del), R2(t + u.s.del + voo), R2(u.x), R2(u.y), R2(ex), R2(ey)]);
+            }
           }
         } else {
           const p = Math.min(u.s.vel * dt, dist - alcance + 0.01);
@@ -161,7 +169,7 @@
       return { total: todos.length, vivos: vv.length, hp: Math.round(vv.reduce((s, u) => s + u.hp, 0)), hpMax: hpMax[l], perdas };
     });
     const venc = res[0].vivos && !res[1].vivos ? 0 : res[1].vivos && !res[0].vivos ? 1 : -1;
-    return { venc, res, tempo: Math.round(t), serie, quadros, unidades: us.map((u) => ({ lado: u.lado, uid: u.s.uid, raio: u.s.raio, melee: u.s.melee })) };
+    return { venc, res, tempo: Math.round(t), serie, quadros, tiros, danos, unidades: us.map((u) => ({ lado: u.lado, uid: u.s.uid, raio: u.s.raio, melee: u.s.melee, morreu: u.morreuEm })) };
   }
 
   // 10 lutas com começos diferentes; a "típica" é a do meio pela diferença de HP que sobrou

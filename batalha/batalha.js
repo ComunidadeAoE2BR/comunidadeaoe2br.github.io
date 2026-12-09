@@ -218,7 +218,7 @@
     const Q = run.quadros, U = run.unidades;
     let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
     for (const q of Q) for (const [x, y] of q) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
-    const pad = 1.5; x0 -= pad; x1 += pad; y0 -= pad; y1 += pad;
+    const pad = 1.5; x0 -= pad; x1 += pad; y0 -= pad + 2; y1 += pad;  // espaço em cima pro placar
     const dpr = Math.min(2, window.devicePixelRatio || 1);
     const W = cv.clientWidth || 900, H = cv.clientHeight || 460;
     cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -227,28 +227,79 @@
     const px = (x) => ox + (x - x0) * esc_, py = (y) => oy + (y - y0) * esc_;
     U.forEach((u) => img(u.uid));
     let f = 0, vel = 1, tocando = true, ultimoT = performance.now();
+    const T = run.tiros || [], D = run.danos || [];
+    const golpesDe = U.map(() => []); for (const d of D) golpesDe[d[1]].push(d[0]);
+    const ultimoGolpe = (i, tt) => { let g = -1; for (const x of golpesDe[i]) { if (x > tt) break; g = x; } return g; };
+    function placar(q) {
+      const n = [0, 0]; q.forEach(([, , hp], i) => { if (hp > 0) n[U[i].lado]++; });
+      const tot = [0, 0]; U.forEach((u) => tot[u.lado]++);
+      cx.font = "700 15px Inter, system-ui, sans-serif"; cx.textBaseline = "middle";
+      const txt = [`${n[0]} / ${tot[0]}`, `${n[1]} / ${tot[1]}`], w = 74, h = 30, y = 12;
+      [0, 1].forEach((l) => {
+        const x = l ? W - w - 12 : 12;
+        cx.fillStyle = "rgba(10,12,16,.72)"; cx.beginPath(); cx.roundRect(x, y, w, h, 15); cx.fill();
+        cx.fillStyle = COR[l]; cx.beginPath(); cx.arc(x + 15, y + h / 2, 6, 0, 7); cx.fill();
+        cx.fillStyle = "#fff"; cx.textAlign = "left"; cx.fillText(txt[l], x + 27, y + h / 2 + 1);
+      });
+    }
     function quadro() {
-      const q = Q[Math.max(0, Math.min(Q.length - 1, Math.floor(f)))];
+      const fi = Math.max(0, Math.min(Q.length - 1, Math.floor(f))), q = Q[fi], tt = f / 10;
+      // posição suave entre dois quadros
+      const q2 = Q[Math.min(Q.length - 1, fi + 1)], fr = Math.min(1, Math.max(0, f - fi));
+      const pos = (i) => [q[i][0] + (q2[i][0] - q[i][0]) * fr, q[i][1] + (q2[i][1] - q[i][1]) * fr];
       cx.clearRect(0, 0, W, H);
-      // chão
-      cx.fillStyle = getComputedStyle(cv).getPropertyValue("--chao") || "#1c2416"; cx.fillRect(0, 0, W, H);
+      cx.fillStyle = "#1d2617"; cx.fillRect(0, 0, W, H);
       cx.strokeStyle = "rgba(255,255,255,.04)"; cx.lineWidth = 1;
       for (let gx = Math.ceil(x0); gx < x1; gx++) { cx.beginPath(); cx.moveTo(px(gx), 0); cx.lineTo(px(gx), H); cx.stroke(); }
       for (let gy = Math.ceil(y0); gy < y1; gy++) { cx.beginPath(); cx.moveTo(0, py(gy)); cx.lineTo(W, py(gy)); cx.stroke(); }
-      // mortos por baixo
-      q.forEach(([x, y, hp], i) => { if (hp > 0) return; cx.fillStyle = "rgba(0,0,0,.28)"; cx.beginPath(); cx.arc(px(x), py(y), U[i].raio * esc_ * 0.8, 0, 7); cx.fill(); });
-      q.forEach(([x, y, hp, at], i) => {
-        if (hp <= 0) return;
-        const u = U[i], r = Math.max(5, u.raio * esc_), X = px(x), Y = py(y);
+      // quem morreu há tempo: sombra no chão
+      U.forEach((u, i) => { if (u.morreu == null || tt < u.morreu + 0.6) return; const [x, y] = q[i]; cx.fillStyle = "rgba(0,0,0,.3)"; cx.beginPath(); cx.ellipse(px(x), py(y), u.raio * esc_ * 0.9, u.raio * esc_ * 0.55, 0, 0, 7); cx.fill(); });
+      U.forEach((u, i) => {
+        const morto = u.morreu != null && tt >= u.morreu;
+        if (morto && tt >= u.morreu + 0.6) return;
+        const [x, y] = pos(i), hp = q[i][2], at = q[i][3];
+        const r = Math.max(5, u.raio * esc_), X = px(x), Y = py(y);
+        cx.save();
+        // morte: some aos poucos e afunda um pouco
+        if (morto) { const k = (tt - u.morreu) / 0.6; cx.globalAlpha = 1 - k; cx.translate(X, Y); cx.scale(1 - k * 0.3, 1 - k * 0.3); cx.translate(-X, -Y); }
         cx.fillStyle = COR[u.lado]; cx.beginPath(); cx.arc(X, Y, r + 2, 0, 7); cx.fill();
         const im = imgs[u.uid];
         if (im && im.complete && im.naturalWidth) { cx.save(); cx.beginPath(); cx.arc(X, Y, r, 0, 7); cx.clip(); cx.drawImage(im, X - r, Y - r, r * 2, r * 2); cx.restore(); }
-        if (at) { cx.strokeStyle = "rgba(255,240,200,.95)"; cx.lineWidth = 2; cx.beginPath(); cx.arc(X, Y, r + 4, 0, 7); cx.stroke(); }
-        // barrinha de vida
-        cx.fillStyle = "rgba(0,0,0,.6)"; cx.fillRect(X - r, Y - r - 6, r * 2, 3);
-        cx.fillStyle = hp > 0.5 ? "#7bd88f" : hp > 0.25 ? "#f2c14e" : "#ef5350"; cx.fillRect(X - r, Y - r - 6, r * 2 * hp, 3);
+        if (morto) { cx.fillStyle = "rgba(120,0,0,.45)"; cx.beginPath(); cx.arc(X, Y, r, 0, 7); cx.fill(); }
+        // clarão de quem levou golpe agora
+        const g = morto ? -1 : ultimoGolpe(i, tt);
+        if (g >= 0 && tt - g < 0.18) { cx.fillStyle = `rgba(255,255,255,${0.55 * (1 - (tt - g) / 0.18)})`; cx.beginPath(); cx.arc(X, Y, r, 0, 7); cx.fill(); }
+        if (at && !morto) { cx.strokeStyle = "rgba(255,240,200,.95)"; cx.lineWidth = 2; cx.beginPath(); cx.arc(X, Y, r + 4, 0, 7); cx.stroke(); }
+        if (!morto) {
+          cx.fillStyle = "rgba(0,0,0,.6)"; cx.fillRect(X - r, Y - r - 6, r * 2, 3);
+          cx.fillStyle = hp > 0.5 ? "#7bd88f" : hp > 0.25 ? "#f2c14e" : "#ef5350"; cx.fillRect(X - r, Y - r - 6, r * 2 * hp, 3);
+        }
+        cx.restore();
       });
-      barra.value = Math.floor(f); tempo.textContent = `${(Math.floor(f) / 10).toFixed(0)} s / ${run.tempo} s`;
+      // flechas no ar: um risco claro que sobe e desce no caminho
+      cx.lineCap = "round";
+      for (const [a, b, ax, ay, bx, by] of T) {
+        if (tt < a || tt > b || b <= a) continue;
+        const k = (tt - a) / (b - a), d = Math.hypot(bx - ax, by - ay), arco = Math.min(1.2, d * 0.12);
+        const xa = ax + (bx - ax) * k, ya = ay + (by - ay) * k - Math.sin(Math.PI * k) * arco;
+        const k2 = Math.max(0, k - 0.06), xb = ax + (bx - ax) * k2, yb = ay + (by - ay) * k2 - Math.sin(Math.PI * k2) * arco;
+        cx.strokeStyle = "rgba(255,236,190,.95)"; cx.lineWidth = 2;
+        cx.beginPath(); cx.moveTo(px(xb), py(yb)); cx.lineTo(px(xa), py(ya)); cx.stroke();
+      }
+      // números de dano subindo
+      cx.font = "700 13px Inter, system-ui, sans-serif"; cx.textAlign = "center"; cx.textBaseline = "alphabetic";
+      for (const [t0, alvo, dmg] of D) {
+        if (t0 > tt) break;
+        const k = (tt - t0) / 0.8; if (k > 1) continue;
+        const [x, y] = q[alvo], r = Math.max(5, U[alvo].raio * esc_);
+        const txt = "-" + (Number.isInteger(dmg) ? dmg : dmg.toFixed(1));
+        cx.globalAlpha = 1 - k; cx.lineWidth = 3; cx.strokeStyle = "rgba(0,0,0,.75)";
+        const ty = py(y) - r - 10 - k * 18;
+        cx.strokeText(txt, px(x), ty); cx.fillStyle = U[alvo].lado ? "#ffd2cf" : "#d4e4ff"; cx.fillText(txt, px(x), ty);
+        cx.globalAlpha = 1;
+      }
+      placar(q);
+      barra.value = fi; tempo.textContent = `${Math.floor(tt)} s / ${run.tempo} s`;
     }
     function passo(agora) {
       const dt = Math.max(0, (agora - ultimoT) / 1000); ultimoT = agora;
