@@ -8,6 +8,7 @@ linkedProfiles da aoe2companion. O site mostra só a conta de maior rating de ca
 Cada perfil é reconsultado a cada 7 dias, no máximo MAX_PERFIS por rodada (a API dá 429 se correr).
 """
 import json
+import re
 import sys
 import pathlib
 import time
@@ -85,6 +86,53 @@ def contas(ids):
     print(f"contas: {feitos} perfis consultados, {len(fila) - feitos} na fila, {len(lista)} grupos")
 
 
+TIME = "https://data.aoe2companion.com/api/leaderboards/rm_team?country=br&page={}"
+TAG = re.compile(r"^\s*[\[(]\s*([^\])]{1,8}?)\s*[\])]|^\s*([A-Za-z0-9]{2,6})\s*\|")
+
+
+def clas(um):
+    """dados/clas.json: membros dos clãs no ranked 1v1 E no ranked de time (muita gente de clã joga mais em time).
+    Clã = campo de clã do jogo; se vazio, a tag no nome ("[bK] milho", "GAX | Six Seven"), que vira o nome do clã
+    da maioria de quem usa a mesma tag (PNLN -> PNLIN). Mesma regra do site (app.js, desenharClas)."""
+    time_ = []
+    for p in range(1, 80):
+        try:
+            d = pegar(TIME.format(p))
+        except Exception as e:
+            print(f"time pág. {p}: {e}"); break
+        time_ += d["players"]
+        if len(d["players"]) < d["perPage"]:
+            break
+        time.sleep(0.5)
+    tag = lambda n: (lambda m: (m.group(1) or m.group(2)).strip() if m else "")(TAG.match(n or ""))
+    votos = {}
+    for x in um + time_:
+        t, c = tag(x["name"]), (x.get("clan") or "").strip()
+        if t and c:
+            votos.setdefault(t, {}); votos[t][c] = votos[t].get(c, 0) + 1
+    def apelido(t):
+        v = votos.get(t)
+        if not v:
+            return t
+        c, n = max(v.items(), key=lambda kv: kv[1])
+        return c if n >= 2 and n / sum(v.values()) >= 0.75 else t
+    m = {}
+    for qual, lista in (("u", um), ("t", time_)):
+        for x in lista:
+            c = (x.get("clan") or "").strip() or apelido(tag(x["name"]))
+            if not c:
+                continue
+            e = m.setdefault(x["profileId"], {"n": x["name"], "c": c, "u": ["", 0], "t": ["", 0]})
+            if qual == "u":
+                e["c"], e["n"] = c, x["name"]            # o 1v1 vale mais se os dois divergirem
+            e[qual] = [(x.get("lastMatchTime") or "")[:10], x["rating"]]
+    # [id, nome, clã, último 1v1, rating 1v1, último time, rating time]
+    linhas = [[i, e["n"], e["c"], *e["u"], *e["t"]] for i, e in m.items()]
+    (AQUI / "dados" / "clas.json").write_text(json.dumps({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"), "m": linhas},
+                                                        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"clãs: {len(time_)} no ranking de time, {len(linhas)} jogadores com clã, {len({l[2] for l in linhas})} clãs")
+
+
 def main():
     agora = datetime.now(timezone.utc)
     jogadores = coletar()
@@ -117,6 +165,10 @@ def main():
         except Exception:
             pass
     contas(mundo + [x[0] for x in linhas])
+    try:
+        clas(jogadores)
+    except Exception as e:
+        print("clãs:", e)
 
 
 if __name__ == "__main__":

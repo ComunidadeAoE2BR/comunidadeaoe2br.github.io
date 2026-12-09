@@ -113,11 +113,8 @@ window.I18N = {
 "Ninguém da lista ao vivo agora": "Nadie de la lista en vivo ahora",
 "conferido às {h}, a cada {n} min": "comprobado a las {h}, cada {n} min",
 "Ninguém da lista ao vivo por enquanto. Cola no Discord pra ser avisado quando alguém abrir live.": "Nadie de la lista en vivo por ahora. Únete al Discord para que te avisemos cuando alguien abra directo.",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} clanes con {m} o más brasileños que jugaron ranked 1v1 en los últimos {d} días, de mayor a menor, y los clanes de la comunidad al final. Haz clic en un clan para ver los miembros.",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "{n} clanes con {m} o más brasileños que jugaron ranked 1v1 en los últimos {d} días, de mayor a menor. Haz clic en un clan para ver los miembros.",
 "clã da comunidade": "clan de la comunidad",
 "{n} membros · joga mais em time": "{n} miembros · juega más en equipo",
-"{n} ativos · média {m}": "{n} activos · media {m}",
 "Ver os {n} clãs": "Ver los {n} clanes",
 "Joga mais em time e no lobby, por isso não entra na contagem do ranked 1v1. Membros:": "Juega más en equipo y en el lobby, por eso no entra en la cuenta de ranked 1v1. Miembros:",
 "O clã <b>{c}</b> não tem {m} brasileiros ativos nos últimos {d} dias.": "El clan <b>{c}</b> no tiene {m} brasileños activos en los últimos {d} días.",
@@ -551,5 +548,9 @@ window.I18N = {
 "Nada ainda. Toque numa unidade embaixo pra começar.": "Nada todavía. Toca una unidad abajo para empezar.",
 "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "El bonus de la civ cuenta en la recolección, el costo y la velocidad de producción (texto oficial de cada civ, bonus de equipo incluido). Tecnologías como Conscription y descuentos que dependen de la partida (Saxons por TC) no cuentan.",
 "{n}% mais rápido": "{n}% más rápido",
-"Bônus dos {civ}": "Bonus de {civ}"
+"Bônus dos {civ}": "Bonus de {civ}",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} clanes con {m} o más brasileños que jugaron ranked (1v1 o equipo) en los últimos {d} días, de mayor a menor, y los clanes de la comunidad al final. Haz clic en un clan para ver sus miembros.",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "{n} clanes con {m} o más brasileños que jugaron ranked (1v1 o equipo) en los últimos {d} días, de mayor a menor. Haz clic en un clan para ver sus miembros.",
+"{n} ativos de {t} · média {m}": "{n} activos de {t} · media {m}",
+"time": "equipo"
 };

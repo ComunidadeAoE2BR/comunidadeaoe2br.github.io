@@ -134,11 +134,8 @@ window.I18N = {
 "Ninguém da lista ao vivo agora": "名單上目前沒有人在直播",
 "conferido às {h}, a cada {n} min": "{h} 確認，每 {n} 分鐘一次",
 "Ninguém da lista ao vivo por enquanto. Cola no Discord pra ser avisado quando alguém abrir live.": "名單上暫時沒有人在直播。加入 Discord，有人開台時就會通知你。",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} 個戰隊在過去 {d} 天內有 {m} 位以上巴西玩家打過 ranked 1v1，由大到小排列，社群戰隊排在最後。點選戰隊可查看成員。",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "{n} 個戰隊在過去 {d} 天內有 {m} 位以上巴西玩家打過 ranked 1v1，由大到小排列。點選戰隊可查看成員。",
 "clã da comunidade": "社群戰隊",
 "{n} membros · joga mais em time": "{n} 位成員 · 多為組隊遊玩",
-"{n} ativos · média {m}": "{n} 位活躍 · 平均 {m}",
 "Ver os {n} clãs": "查看 {n} 個戰隊",
 "Joga mais em time e no lobby, por isso não entra na contagem do ranked 1v1. Membros:": "主要打組隊與大廳對戰，所以不計入 ranked 1v1 統計。成員：",
 "O clã <b>{c}</b> não tem {m} brasileiros ativos nos últimos {d} dias.": "戰隊 <b>{c}</b> 在過去 {d} 天內沒有 {m} 位活躍的巴西玩家。",
@@ -608,5 +605,9 @@ window.I18N = {
 "Nada ainda. Toque numa unidade embaixo pra começar.": "還沒有。點下方的單位開始。",
 "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "文明加成計入採集、花費和生產速度（各文明官方說明，含團隊加成）。Conscription 等科技和隨對局變化的折扣（Saxons 按城鎮中心）不計入。",
 "{n}% mais rápido": "快 {n}%",
-"Bônus dos {civ}": "{civ} 加成"
+"Bônus dos {civ}": "{civ} 加成",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} 個戰隊，過去 {d} 天內有 {m} 名或以上巴西玩家打過天梯（1v1 或團隊），從大到小排列，社群戰隊在最後。點擊戰隊查看成員。",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "{n} 個戰隊，過去 {d} 天內有 {m} 名或以上巴西玩家打過天梯（1v1 或團隊），從大到小排列。點擊戰隊查看成員。",
+"{n} ativos de {t} · média {m}": "{t} 人中 {n} 人活躍 · 平均 {m}",
+"time": "團隊"
 };

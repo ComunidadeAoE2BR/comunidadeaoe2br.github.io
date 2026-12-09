@@ -728,5 +728,9 @@
  "Nada ainda. Toque numa unidade embaixo pra começar.": "还没有。点下方的单位开始。",
  "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "文明加成计入采集、花费和生产速度（各文明官方说明，含团队加成）。Conscription 等科技和随对局变化的折扣（Saxons 按城镇中心）不计入。",
  "{n}% mais rápido": "快 {n}%",
- "Bônus dos {civ}": "{civ} 加成"
+ "Bônus dos {civ}": "{civ} 加成",
+ "{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} 个战队，过去 {d} 天内有 {m} 名或以上巴西玩家打过天梯（1v1 或团队），从大到小排列，社区战队在最后。点击战队查看成员。",
+ "{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "{n} 个战队，过去 {d} 天内有 {m} 名或以上巴西玩家打过天梯（1v1 或团队），从大到小排列。点击战队查看成员。",
+ "{n} ativos de {t} · média {m}": "{t} 人中 {n} 人活跃 · 平均 {m}",
+ "time": "团队"
 }

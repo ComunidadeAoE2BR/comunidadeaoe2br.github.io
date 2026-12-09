@@ -320,6 +320,7 @@
       }
       $("#rank-hora").textContent = t("Ao vivo · atualizado às {h} · nova olhada a cada {n} min", { h: hora(), n: S.atualizarRankingMin });
       await desenharRanking();
+      await carregarClasDados();
       desenharClas();
       hojeETicker();
       if (!$("#podio").children.length) podio();
@@ -477,9 +478,14 @@
   // CLÃS ATIVOS
   // ======================================================================
   let clas = [], claAberto = null, mostrarClas = 24;
+  // membros dos clãs no ranked 1v1 e no de time (dados/clas.json, robô a cada 3 h) + o 1v1 ao vivo por cima
+  let clasDados = null, clasEm = 0;
+  async function carregarClasDados() {
+    if (clasDados && Date.now() - clasEm < 600000) return;
+    try { clasDados = await pegar("dados/clas.json"); clasEm = Date.now(); } catch {}
+  }
   function desenharClas() {
     const limite = Date.now() - S.claDiasAtivo * 86400000;
-    const grupos = new Map();
     const claDe = new Map();   // lista de membros do próprio clã (config) vale mais que a tag do jogo
     for (const [cla, lista] of Object.entries(S.clasMembros || {})) for (const [id] of lista) claDe.set(id, cla);
     // tag do clã no nome ("[bK] milho", "GAX | Six Seven") vale quando o campo de clã do jogo está vazio.
@@ -488,18 +494,33 @@
     const votos = new Map();
     for (const p of br) { const tg = tagDe(p.name), c = (p.clan || "").trim(); if (tg && c) { const v = votos.get(tg) || new Map(); v.set(c, (v.get(c) || 0) + 1); votos.set(tg, v); } }
     const apelido = (tg) => { const v = votos.get(tg); if (!v) return tg; const tot = [...v.values()].reduce((a, b) => a + b, 0), [c, n] = [...v].sort((a, b) => b[1] - a[1])[0]; return n >= 2 && n / tot >= 0.75 ? c : tg; };
+    // cada jogador: {profileId, name, clan, p (linha do 1v1 ao vivo), u/ru (último 1v1 e rating), t/rt (último time e rating)}
+    const mem = new Map();
+    for (const [id, n, c, u, ru, tt, rt] of clasDados?.m || []) mem.set(id, { profileId: id, name: n, clan: c, u, ru, t: tt, rt, p: null });
+    const noBr = new Set(br.map((p) => p.profileId));
+    for (const [id, e] of mem) if (e.ru && !noBr.has(id)) e.ru = 0, e.u = "";   // 1v1 de smurf escondida não conta
     for (const p of br) {
-      const nome = (claDe.get(p.profileId) || p.clan || apelido(tagDe(p.name)) || "").trim();
-      if (!nome) continue;
-      if (!grupos.has(nome)) grupos.set(nome, { todos: 0, ativos: [] });
-      const g = grupos.get(nome); g.todos++;
-      if (new Date(p.lastMatchTime) >= limite) g.ativos.push(p);
+      const e = mem.get(p.profileId) || { profileId: p.profileId, t: "", rt: 0 };
+      Object.assign(e, { name: p.name, clan: (p.clan || "").trim() || apelido(tagDe(p.name)) || e.clan || "", p, u: p.lastMatchTime, ru: p.rating });
+      mem.set(p.profileId, e);
     }
-    clas = [...grupos.entries()].filter(([, g]) => g.ativos.length >= S.claMinAtivos)
-      .map(([nome, g]) => {
-        const m = g.ativos.sort((a, b) => b.rating - a.rating);
-        return { nome, membros: m, todos: g.todos, melhor: m[0], media: Math.round(m.reduce((s, x) => s + x.rating, 0) / m.length) };
-      })
+    for (const [id, cla] of claDe) { const e = mem.get(id); if (e) e.clan = cla; }
+    const grupos = new Map(), visto = new Map();
+    for (const e of mem.values()) {
+      if (!e.clan) continue;
+      e.rating = e.ru || e.rt;
+      // a mesma pessoa com duas contas no clã conta uma vez (fica a de 1v1 ou a de maior rating)
+      const gp = grupoDe && grupoDe.get(e.profileId);
+      if (gp) { const k = e.clan + "|" + gp, o = visto.get(k); if (o && (o.p || o.rating >= e.rating)) continue; if (o) { const g = grupos.get(e.clan); g.todos.delete(o); } visto.set(k, e); }
+      if (!grupos.has(e.clan)) grupos.set(e.clan, { todos: new Set() });
+      grupos.get(e.clan).todos.add(e);
+    }
+    clas = [...grupos.entries()].map(([nome, g]) => {
+      const todos = [...g.todos];
+      const m = todos.filter((e) => (e.u && new Date(e.u) >= limite) || (e.t && new Date(e.t) >= limite))
+        .sort((a, b) => (b.ru - a.ru) || (b.rt - a.rt));
+      return { nome, membros: m, todos: todos.length, melhor: m[0], media: m.length ? Math.round(m.reduce((s, x) => s + x.rating, 0) / m.length) : 0 };
+    }).filter((c) => c.membros.length >= S.claMinAtivos)
       .sort((a, b) => b.membros.length - a.membros.length || b.media - a.media);
     // clãs fixos (config): entram no fim se não passaram na regra dos ativos
     for (const [nome, f] of Object.entries(S.clasFixos || {})) {
@@ -509,7 +530,7 @@
     }
     const max = clas[0] ? clas[0].membros.length : 1;
     const nAtivos = clas.filter((c) => !c.fixo).length;
-    $("#clas-nota").textContent = (clas.length > nAtivos ? t("{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.", { n: nAtivos, m: S.claMinAtivos, d: S.claDiasAtivo }) : t("{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.", { n: nAtivos, m: S.claMinAtivos, d: S.claDiasAtivo }));
+    $("#clas-nota").textContent = (clas.length > nAtivos ? t("{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.", { n: nAtivos, m: S.claMinAtivos, d: S.claDiasAtivo }) : t("{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.", { n: nAtivos, m: S.claMinAtivos, d: S.claDiasAtivo }));
     $("#lista-clas").innerHTML = [...clas.filter((c) => !c.fixo).slice(0, mostrarClas), ...clas.filter((c) => c.fixo)].map((c, i) => c.fixo ? `
       <button class="cla" data-cla="${esc(c.nome)}" style="animation-delay:${Math.min(i, 20) * 30}ms">
         <span class="crista">${brasao(c.nome, 46)}<span class="pos-cla">${i + 1}</span></span>
@@ -521,7 +542,7 @@
       <button class="cla ${c.nome === S.meuClan ? "meu" : ""} ${c.nome === claAberto ? "ativo" : ""}" data-cla="${esc(c.nome)}" style="animation-delay:${Math.min(i, 20) * 30}ms">
         <span class="crista">${brasao(c.nome, 46)}<span class="pos-cla">${i + 1}</span></span>
         <span class="nome">${esc(c.nome)}</span>
-        <span class="info">${c.cidade ? "📍 " + esc(c.cidade) + " · " : ""}${t("{n} ativos · média {m}", { n: c.membros.length, m: c.media })}</span>
+        <span class="info">${c.cidade ? "📍 " + esc(c.cidade) + " · " : ""}${t("{n} ativos de {t} · média {m}", { n: c.membros.length, t: c.todos, m: c.media })}</span>
         <span class="info">⭐ ${esc(c.melhor.name)} (${c.melhor.rating})</span>
         <span class="barra-cla"><i style="width:${Math.round((c.membros.length / max) * 100)}%"></i></span>
       </button>`).join("") + (nAtivos > mostrarClas ? `<button class="btn btn-linha" id="mais-clas" type="button">${t("Ver os {n} clãs", { n: nAtivos })}</button>` : "");
@@ -550,10 +571,13 @@
     const outros = lista ? lista.filter(([id, n]) => !naTela.has(id) && !nomesNaTela.has(n.trim().toLowerCase())) : [];
     box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)} · ${lista ? t("{a} ativos de {n} membros", { a: c.membros.length, n: lista.length }) : t("{a} ativos de {n} no ranking", { a: c.membros.length, n: c.todos })} · ${t("média {m}", { m: c.media })}</span></h3>
       <div class="tabela-wrap"><table class="tabela"><thead><tr><th>BR</th><th>${t("Jogador")}</th><th>Rating</th><th class="hide-sm">${t("Pico")}</th><th class="hide-sm">${t("V / D")}</th><th class="hide-sm">${t("Última")}</th></tr></thead><tbody>
-      ${c.membros.map((p, i) => `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms"><td class="pos">${p.rankCountry}</td>
+      ${c.membros.map((e, i) => { const p = e.p; return p ? `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms"><td class="pos">${p.rankCountry}</td>
         <td class="jogador">${avatar(p.profileId, p.name)}<a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a></td>
         <td class="rating">${p.rating}</td><td class="hide-sm">${p.maxRating ?? ""}</td>
-        <td class="hide-sm">${p.wins} / ${p.losses}</td><td class="hide-sm">${quando(p.lastMatchTime)}</td></tr>`).join("")}
+        <td class="hide-sm">${p.wins} / ${p.losses}</td><td class="hide-sm">${quando(p.lastMatchTime)}</td></tr>` : `<tr style="animation-delay:${Math.min(i, 30) * 18}ms"><td class="pos">–</td>
+        <td class="jogador">${avatar(e.profileId, e.name)}<a href="${perfil(e.profileId)}" target="_blank" rel="noopener">${esc(e.name)}</a></td>
+        <td class="rating">${e.rt} <small class="so-time">${t("time")}</small></td><td class="hide-sm"></td>
+        <td class="hide-sm"></td><td class="hide-sm">${quando(e.t)}</td></tr>`; }).join("")}
       </tbody></table></div>${outros.length ? `<p class="outros-membros"><b>Demais membros:</b> ${outros.map(([id, n]) => `<a href="${perfil(id)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" · ")}</p>` : ""}`;
     carregarAvatares();
     if (!silencioso) box.scrollIntoView({ block: "nearest", behavior: "smooth" });

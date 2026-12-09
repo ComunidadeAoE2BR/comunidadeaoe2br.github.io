@@ -131,11 +131,8 @@ window.I18N = {
 "Ninguém da lista ao vivo agora": "Niemand aus der Liste ist gerade live",
 "conferido às {h}, a cada {n} min": "geprüft um {h}, alle {n} Min.",
 "Ninguém da lista ao vivo por enquanto. Cola no Discord pra ser avisado quando alguém abrir live.": "Niemand aus der Liste ist gerade live. Tritt dem Discord bei, um benachrichtigt zu werden, wenn jemand streamt.",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} Clans mit {m} oder mehr Brasilianern, die in den letzten {d} Tagen Ranked 1v1 gespielt haben, vom größten zum kleinsten, und am Ende die Community-Clans. Klick auf einen Clan, um die Mitglieder zu sehen.",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "{n} Clans mit {m} oder mehr Brasilianern, die in den letzten {d} Tagen Ranked 1v1 gespielt haben, vom größten zum kleinsten. Klick auf einen Clan, um die Mitglieder zu sehen.",
 "clã da comunidade": "Community-Clan",
 "{n} membros · joga mais em time": "{n} Mitglieder · spielt meist im Team",
-"{n} ativos · média {m}": "{n} aktiv · Schnitt {m}",
 "Ver os {n} clãs": "Die {n} Clans ansehen",
 "Joga mais em time e no lobby, por isso não entra na contagem do ranked 1v1. Membros:": "Spielt meist im Team und in der Lobby und zählt deshalb nicht bei Ranked 1v1. Mitglieder:",
 "O clã <b>{c}</b> não tem {m} brasileiros ativos nos últimos {d} dias.": "Der Clan <b>{c}</b> hat in den letzten {d} Tagen keine {m} aktiven Brasilianer.",
@@ -605,5 +602,9 @@ window.I18N = {
 "Nada ainda. Toque numa unidade embaixo pra começar.": "Noch nichts. Tippe unten auf eine Einheit, um zu starten.",
 "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "Der Zivi-Bonus zählt beim Sammeln, bei Kosten und Produktionstempo (offizieller Text jeder Zivi, Teambonus inklusive). Techs wie Conscription und spielabhängige Rabatte (Saxons pro TC) zählen nicht.",
 "{n}% mais rápido": "{n}% schneller",
-"Bônus dos {civ}": "Bonus der {civ}"
+"Bônus dos {civ}": "Bonus der {civ}",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} Clans mit {m} oder mehr Brasilianern, die in den letzten {d} Tagen Ranked (1v1 oder Team) gespielt haben, der größte zuerst, und die Community-Clans am Ende. Klick auf einen Clan, um die Mitglieder zu sehen.",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "{n} Clans mit {m} oder mehr Brasilianern, die in den letzten {d} Tagen Ranked (1v1 oder Team) gespielt haben, der größte zuerst. Klick auf einen Clan, um die Mitglieder zu sehen.",
+"{n} ativos de {t} · média {m}": "{n} aktiv von {t} · Schnitt {m}",
+"time": "Team"
 };

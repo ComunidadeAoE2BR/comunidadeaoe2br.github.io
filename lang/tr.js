@@ -133,11 +133,8 @@ window.I18N = {
 "Ninguém da lista ao vivo agora": "Listeden şu an canlı yayında kimse yok",
 "conferido às {h}, a cada {n} min": "{h} itibarıyla kontrol edildi, her {n} dakikada bir",
 "Ninguém da lista ao vivo por enquanto. Cola no Discord pra ser avisado quando alguém abrir live.": "Listeden şimdilik canlı yayında kimse yok. Biri yayın açınca haberin olması için Discord'a katıl.",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "Son {d} günde ranked 1v1 oynamış {m} veya daha fazla Brezilyalısı olan {n} klan, büyükten küçüğe; topluluk klanları en sonda. Üyeleri görmek için bir klana tıkla.",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked 1v1 nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "Son {d} günde ranked 1v1 oynamış {m} veya daha fazla Brezilyalısı olan {n} klan, büyükten küçüğe. Üyeleri görmek için bir klana tıkla.",
 "clã da comunidade": "topluluk klanı",
 "{n} membros · joga mais em time": "{n} üye · çoğunlukla takım oynar",
-"{n} ativos · média {m}": "{n} aktif · ortalama {m}",
 "Ver os {n} clãs": "{n} klanın hepsini gör",
 "Joga mais em time e no lobby, por isso não entra na contagem do ranked 1v1. Membros:": "Çoğunlukla takım ve lobi oyunları oynar, bu yüzden ranked 1v1 sayımına girmez. Üyeler:",
 "O clã <b>{c}</b> não tem {m} brasileiros ativos nos últimos {d} dias.": "<b>{c}</b> klanında son {d} günde {m} aktif Brezilyalı yok.",
@@ -607,5 +604,9 @@ window.I18N = {
 "Nada ainda. Toque numa unidade embaixo pra começar.": "Henüz bir şey yok. Başlamak için aşağıdan bir birime dokun.",
 "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "Medeniyet bonusu toplama, maliyet ve üretim hızında sayılır (her medeniyetin resmi metni, takım bonusu dahil). Conscription gibi teknolojiler ve oyuna bağlı indirimler (TC başına Saxons) sayılmaz.",
 "{n}% mais rápido": "%{n} daha hızlı",
-"Bônus dos {civ}": "{civ} bonusu"
+"Bônus dos {civ}": "{civ} bonusu",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "Son {d} günde dereceli (1v1 veya takım) oynayan {m} veya daha fazla Brezilyalısı olan {n} klan, büyükten küçüğe, topluluk klanları en sonda. Üyeleri görmek için bir klana tıkla.",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "Son {d} günde dereceli (1v1 veya takım) oynayan {m} veya daha fazla Brezilyalısı olan {n} klan, büyükten küçüğe. Üyeleri görmek için bir klana tıkla.",
+"{n} ativos de {t} · média {m}": "{t} üyeden {n} aktif · ort. {m}",
+"time": "takım"
 };

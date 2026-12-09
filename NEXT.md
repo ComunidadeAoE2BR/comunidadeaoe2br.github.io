@@ -16,3 +16,7 @@
   Mudou texto? `python lang/extrair.py` (gera lang/textos.json), traduzir as chaves novas em lang/<código>.json
   (regras em lang/INSTRUCOES-TRADUCAO.md) e `python lang/montar.py` (confere e gera os .js).
 - Builds sem conta de aldeões (dicas por etapa) mostram trilha das eras + barra de progresso.
+
+## Clãs (08/12/2026)
+- Membros = ranked 1v1 + ranked de time (dados/clas.json, feito pelo coletar.py a cada 3 h). Clã = campo de clã do jogo ou, se vazio, a tag no nome ([bK], "GAX |").
+- Brasão de verdade: config.js brasoes + img/clas/. Sem logo = escudo com as letras.
