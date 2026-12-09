@@ -76,6 +76,8 @@ def _item(en, tr, idioma, onde, tab_en, tab):
         p.append("%s: espaço entre caracteres chineses" % onde)
     resto = tr
     esperados = set()
+    # "Castle/Imperial Age": eras abreviadas com barra (não é o prédio); cada idioma escreve de um jeito, não exijo
+    en = re.sub(r"\b(?:Dark|Feudal|Castle|Imperial)(?:/(?:Dark|Feudal|Castle|Imperial))+ Age\b", " ", en)
     for n in nomes.achados(TITULOS.sub(" ", en), tab_en):
         of = nomes.por_extenso(n, tab)
         if of: esperados.add(of)
@@ -167,7 +169,12 @@ def main(argv):
         except FileExistsError: time.sleep(0.1)
     else: fd = None                                    # trava esquecida há 60 s: segue
     try:
-        disp = _disponivel(); disp[idioma] = sorted(lista)
+        # aplica só o que ESTA rodada decidiu (outros processos do mesmo idioma podem ter gravado no meio)
+        decididos = {os.path.basename(os.path.dirname(os.path.abspath(a))) + "/" + os.path.basename(a)[:-5] for a in arqs}
+        disp = _disponivel()
+        atual = {q for q in set(disp.get(idioma, [])) - decididos
+                 if os.path.exists(os.path.join(AQUI, idioma, q + ".json"))}   # arquivo apagado sai da lista
+        disp[idioma] = sorted(atual | (lista & decididos))
         tmp = os.path.join(AQUI, "disponivel.json.tmp")
         with io.open(tmp, "w", encoding="utf-8", newline="\n") as f:
             json.dump(dict(sorted(disp.items())), f, ensure_ascii=False, indent=1)

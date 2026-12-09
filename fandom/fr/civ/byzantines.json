@@ -1,0 +1,124 @@
+{
+ "tipo": "civ",
+ "titulo": "Byzantines (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Byzantines_(Age_of_Empires_II)",
+ "visao": [
+  "Les Byzantins sont une civilisation d'Europe méditerranéenne dans Age of Empires II (du Moyen-Orient avant la Definitive Edition), inspirée de l'empire éponyme situé autour de l'actuelle Grèce et de la Turquie. Ils sont classés comme une civilisation défensive.",
+  "Bien que la Grèce soit tombée aux mains de l'Empire ottoman, la civilisation byzantine est représentée dans Age of Empires III: Definitive Edition - Knights of the Mediterranean par la maison royale de Phanar, inspirée des Phanariotes (qui étaient des descendants directs des familles impériales et aristocratiques byzantines, ainsi que des familles de riches marchands grecs du quartier de Phanar à Constantinople). La technologie phanariote Héritage byzantin offre aussi une amélioration des points de vie des bâtiments, similaire au propre bonus inhérent de points de vie des bâtiments des Byzantins d'Age of Empires II.",
+  "Les Byzantins apparaissent aussi comme civilisation jouable dans Age of Empires IV: The Sultans Ascend.",
+  "Le plus grand atout des Byzantins est leur défense. Non seulement ils ont des points de vie supplémentaires sur tous leurs bâtiments (bien que l'absence de Maçonnerie et d'Architecture signifie que la différence est moins significative hors des murs), mais ils ont aussi des réductions sur leurs lignées du Chamelier, du Tirailleur et du Lancier. Cela leur donne une grande capacité à tenir une position, et leurs Arbalétriers lourds entièrement améliorés et leurs très puissants Cataphractaires uniques leur permettent aussi de pousser. Ils sont encore plus forts sur l'eau, grâce à leur arbre technologique complet et à leurs Navires d'incendie qui tirent plus vite. Leur Âge impérial moins cher ne doit pas non plus être oublié, car il leur donne un fort pic de puissance. Ils ont un large arbre technologique pour ce qui est des Casernes, du Camp de tir à l'arc, du Monastère et de l'économie.",
+  "Les Byzantins sont polyvalents mais ont quelques faiblesses. D'abord, l'absence de fort bonus de début de partie peut mener à un démarrage lent, et signifie qu'ils doivent souvent beaucoup compter sur leurs défenses pour rattraper leur retard. Ils ont aussi de mauvais Archers de cavalerie, faute de Tactiques parthes et, plus important, de Lignes de sang. Leurs Écuries restent utilisables : malgré l'absence de Lignes de sang et de Haut fourneau (ce dernier affaiblissant aussi la puissance offensive de leur infanterie), ils ont toujours accès aux Hussards, aux Paladins et aux Chameliers lourds, et leurs chameaux sont moins chers. Enfin, ils n'ont ni Experts de siège, ni Onagres de siège, ni Scorpions lourds, ce qui rend leur département de siège assez pauvre, rend ces deux lignées d'unités inutilisables et nuit à l'utilité des autres unités de siège (qui restent utilisables, puisqu'ils ont toujours accès aux Béliers de siège et aux Canons à bombarde).",
+  "Au total, en raison de leur large arbre technologique et de leur vaste éventail de bonus, les Byzantins sont difficiles à prévoir dans les parties multijoueurs. Leurs fortes défenses fonctionnent bien pour sécuriser le contrôle de la carte, et leurs Tirailleurs, Chameliers et Lanciers bon marché, ainsi que leurs puissants Cataphractaires, leur donnent la capacité de contrer les armées de la plupart des civilisations. Leurs Navires d'incendie et leurs Dromons en font un excellent choix sur les cartes d'eau comme mixtes, ce qui en fait globalement une civilisation solide. Les Byzantins sont une civilisation polyvalente qui s'appuie sur une grande variété d'unités de toutes les catégories pour des stratégies offensives comme défensives, ce qui la rend attrayante pour les nouveaux joueurs."
+ ],
+ "bonus": [
+  "#uu",
+  "Cataphractaire : cavalerie lourde qui excelle au combat contre l'infanterie et les Chameliers.",
+  "#ut",
+  "Feu grégeois : donne aux Navires d'incendie +1 de portée ; aux Dromons +0,2 de rayon d'explosion ; aux Tours de Bombarde +0,5 de rayon d'explosion [effet de 25 % sans dégâts aux alliés]",
+  "Logistique : les Cataphractaires et les Gardes Varègues gagnent des dégâts de piétinement dans un rayon de 0,5 case (5 dégâts purs).",
+  "#cb",
+  "Les bâtiments, les Murs/Portes et les Fermes ont +10 %/+20 %/+30 %/+40 % de points de vie à l'Âge sombre/Âge féodal/Âge des châteaux/Âge impérial.",
+  "Les lignées du Chamelier, du Tirailleur et du Lancier sont 25 % moins chères.",
+  "Les Navires d'incendie et les Dromons tirent 25 % plus vite.",
+  "Passer à l'Âge impérial coûte 33 % moins cher.",
+  "La Tour de guet et la Patrouille de ville sont gratuites.",
+  "#tb",
+  "Les unités du Monastère soignent 100 % plus vite."
+ ],
+ "historia": [
+  "Les Byzantins tirent leur nom de Byzance, une ancienne cité sur le Bosphore, la voie d'eau stratégique reliant la mer Noire à la mer Égée. L'empereur romain Constantin avait rebaptisé cette ville Constantinople au IVe siècle et en avait fait la capitale sœur de son empire. Cette partie orientale de l'Empire romain survécut mille ans à sa moitié occidentale, défendant l'Europe contre les invasions venues de l'est par les Perses, les Arabes et les Turcs. Les Byzantins tinrent bon parce que Constantinople était bien défendue par ses murailles et que la ville pouvait être ravitaillée par la mer. À leur apogée, au VIe siècle, les Byzantins couvraient une grande partie des territoires de l'Empire romain d'origine, à l'exception de la péninsule Ibérique (l'actuelle Espagne et le Portugal), de la Gaule (l'actuelle France) et de la Bretagne. Les Byzantins tenaient aussi la Syrie, l'Égypte et la Palestine, mais au milieu du VIIe siècle ils les avaient perdues au profit des Arabes. Dès lors, leur empire se composa surtout des Balkans et de l'actuelle Turquie.",
+  "Le premier grand empereur byzantin fut Justinien Ier (482 à 565). Son ambition était de restaurer l'ancien Empire romain et il y parvint presque. Son instrument fut le plus grand général de l'époque, Bélisaire, qui sillonna l'empire en battant les Perses à l'est, les Vandales en Afrique du Nord, les Ostrogoths en Italie, et les Bulgares et les Slaves dans les Balkans. En plus des campagnes militaires, Justinien posa les bases de l'avenir en établissant un solide système juridique et administratif et en défendant l'Église chrétienne. L'économie byzantine fut la plus riche d'Europe pendant de nombreux siècles car Constantinople était idéalement située sur les routes commerciales entre l'Asie, l'Europe, la mer Noire et la mer Égée. C'était une destination importante de la route de la soie venant de Chine. Le nomisma, la principale pièce d'or byzantine, fut l'étalon monétaire de toute la Méditerranée pendant 800 ans. La position stratégique de Constantinople finit par attirer l'envie et l'animosité des cités-États italiennes. L'une des grandes forces de l'Empire byzantin était son armée généralement supérieure, qui s'appuyait sur les meilleurs éléments de l'expérience romaine, grecque, gothique et moyen-orientale de la guerre. Le noyau de l'armée était une force de choc de cavalerie lourde soutenue à la fois par de l'infanterie légère (archers) et de l'infanterie lourde (épéistes cuirassés). L'armée était organisée en unités et entraînée aux tactiques et aux manœuvres. Les officiers recevaient une éducation en histoire et en théorie militaires. Bien que généralement en infériorité numérique face à des masses de guerriers non entraînés, elle l'emportait grâce à des tactiques intelligentes et à une bonne discipline. L'armée était soutenue par un réseau d'espions et d'agents secrets qui fournissaient des informations sur les plans ennemis et pouvaient servir à corrompre ou à détourner les agresseurs. La marine byzantine maintenait les voies maritimes ouvertes au commerce et libres les lignes de ravitaillement, de sorte que la ville ne pouvait être affamée jusqu'à la reddition lorsqu'elle était assiégée. Au VIIIe siècle, une attaque terrestre et maritime des Arabes fut repoussée en grande partie grâce à une arme secrète, le feu grégeois. Cette arme chimique, dont la composition est aujourd'hui inconnue, était une sorte de napalm liquide qui pouvait être projeté par un tuyau. La marine arabe fut dévastée en mer par le feu grégeois. Aux VIIe et VIIIe siècles, les Arabes submergèrent l'Égypte, le Moyen-Orient, l'Afrique du Nord et l'Espagne, retirant définitivement ces régions au contrôle byzantin. Une victoire turque à Manzikert en 1071 mena à la dévastation de l'Asie Mineure, la source la plus importante de céréales, de bétail, de chevaux et de soldats de l'empire. En 1204, des croisés menés par le doge de Venise pillèrent et occupèrent Constantinople par trahison. Au XIVe siècle, les Turcs envahirent l'Europe, prenant Andrinople et contournant Constantinople. Ils s'installèrent en grand nombre dans les Balkans et battirent une grande armée de croisés à Nicopolis en 1396. En mai 1453, le sultan turc Mehmed II s'empara d'une Constantinople faiblement défendue avec l'aide de canons lourds. La chute de la ville mit fin à l'Empire byzantin."
+ ],
+ "changelog": [
+  {
+   "dlc": "Age of Empires II",
+   "itens": [
+    "Au départ, le bonus de cadence d'attaque du Navire d'incendie était de +20 %. Lors d'une mise à jour, il a été porté à 25 %.",
+    "Ils utilisent le style architectural moyen-oriental.",
+    "Leurs unités parlent le latin médiéval."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Bonus d'équipe : le bonus de vitesse de soin des Moines diminue (200 % → 50 % plus rapide).",
+    "Les Cataphractaires s'entraînent plus vite (23 → 20 secondes).",
+    "Les Cataphractaires ont une cadence de tir plus rapide (2,0 → 1,8 (standard)/1,7 (élite)).",
+    "La défense bonus des Cataphractaires contre la cavalerie augmente (0 → +12 (standard)/+16 (élite)).",
+    "Avec le correctif 1.0b, les Byzantins reçoivent un nouveau bonus de civilisation : la Tour de guet est gratuite et recherchée instantanément."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Avec le correctif 4.8, le coût en or du Feu grégeois diminue (450 d'or → 300 d'or)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Ils utilisent le style architectural méditerranéen.",
+    "Avec la mise à jour 39284, les coûts en nourriture de l'amélioration Cataphractaire d'élite et de la Logistique ont diminué :",
+    "Cataphractaire d'élite : 1 600 de nourriture → 1 200 de nourriture.",
+    "Logistique : 1 000 de nourriture → 800 de nourriture."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 51737, la Patrouille de ville est gratuite et recherchée instantanément.",
+    "Bonus d'équipe : avec la mise à jour 56005, le bonus de vitesse de soin des Moines augmente (50 % → 100 % plus rapide)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 66692, les Byzantins reçoivent l'accès à la Grue à poulie.",
+    "Avec la mise à jour 81058, le Feu grégeois donne désormais en plus +5 de dégâts de zone aux Tours de Bombarde."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Dromon ajouté à l'arbre technologique.",
+    "Le bonus de 25 % de vitesse d'attaque du Navire d'incendie est étendu au Dromon.",
+    "Galion à canon (d'élite) retiré de l'arbre technologique.",
+    "Avec la mise à jour 87863, le Feu grégeois ajoute désormais aussi des dégâts de zone aux Dromons."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283, le bonus de civilisation d'attaque plus rapide de la lignée du Navire d'incendie et des Dromons passe de 25 % à 20 %."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, le bonus de civilisation d'attaque plus rapide de la lignée du Navire d'incendie et des Dromons passe de 20 % à 25 %."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Ils gagnent l'accès à la lignée de la Garde Varègue.",
+    "L'attaque des Cataphractaires (d'élite) contre l'infanterie passe de +9 (+12) à +13 (+18).",
+    "La Logistique profite aussi à la lignée de la Garde Varègue et le bonus d'attaque anti-infanterie de +6 a été retiré.",
+    "Leurs unités parlent désormais le grec médiéval."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation byzantine dans la Definitive Edition est un bouclier en amande comme celui utilisé par le Cataphractaire. Il porte la croix tétragrammique, utilisée comme emblème par la dynastie des Paléologue à partir du milieu du XIIIe siècle.",
+  "L'image de l'interface utilisateur dans la Definitive Edition montre un aigle byzantin à deux têtes. Avant la Definitive Edition, l'illustration représentait un pêcheur et un poisson, qui étaient des symboles chrétiens primitifs dans l'Empire romain et survécurent à l'iconoclasme dans l'Empire byzantin.",
+  "Après le passage au style architectural méditerranéen dans la Definitive Edition, les Byzantins sont la seule civilisation à l'architecture européenne pouvant entraîner des Chameliers.",
+  "Les Byzantins sont la seule civilisation avec la lignée de la Garde Varègue qui ait aussi accès aux unités à poudre.",
+  "Les Byzantins et les Teutons étaient les seules civilisations « défensives » dans The Age Of Kings.",
+  "Bélisaire et le tsar Konstantin sont les seuls héros disponibles dans l'éditeur de scénarios qui s'inspirent des Byzantins.",
+  "La réduction de 33 % de l'Âge impérial des Byzantins est d'environ 3 d'or de plus que ce qu'elle devrait être (les deux tiers de 800 d'or font environ 533 d'or, le coût réel est de 536 d'or).",
+  "Les Byzantins sont l'une des quatre civilisations qui ont accès aux Paladins mais pas aux Lignes de sang (les autres étant les Bourguignons, les Celtes et les Francs, bien que ces derniers aient un bonus de civilisation qui donne à leurs unités de cavalerie +20 % de PV), et l'une des trois civilisations qui ont accès aux Chameliers sans les Lignes de sang (les deux autres étant les Éthiopiens et les Khitan, bien que la technologie unique de l'Âge impérial de ces derniers permette à leurs Chameliers de se régénérer pendant le combat).",
+  "Bien qu'ils soient la continuation de l'Empire romain et utilisent des Scorpions et des Onagres malgré leur abandon dans les anciens territoires de l'Empire romain d'Occident, ils n'ont pas accès aux Onagres de siège ni aux Scorpions lourds.",
+  "Bien que les Byzantins aient des Archers de cavalerie médiocres, ils étaient historiquement connus pour employer l'archerie montée afin de repousser les tribus arabes et les nomades, et les cataphractaires étaient souvent entraînés au combat de mêlée comme à distance. Les Byzantins formèrent même leur propre régiment d'archers montés appelé turcoples pendant les croisades.",
+  "Bien que principalement de langue grecque dans la réalité, les Byzantins n'ont pas eu de répliques en grec dans le jeu avant The Viking Sagas. Historiquement, lorsque Rome conquit l'Orient, elle choisit de gouverner à travers les habitudes administratives locales existantes plutôt que d'imposer le latin à la population. Au VIIe siècle, l'empereur Héraclius fit officiellement du grec la langue administrative de l'empire, remplaçant le cadre latin plus ancien devenu obsolète pour la population orientale. À partir de ce moment, le grec fonctionna comme seule langue du gouvernement, du droit et de la culture, cimentant l'identité de l'Empire romain d'Orient médiéval."
+ ]
+}

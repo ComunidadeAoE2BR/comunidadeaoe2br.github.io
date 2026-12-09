@@ -1,0 +1,98 @@
+{
+ "tipo": "civ",
+ "titulo": "Bohemians",
+ "url": "https://ageofempires.fandom.com/wiki/Bohemians",
+ "visao": [
+  "Die Böhmen sind eine osteuropäische Zivilisation, die in Age of Empires II: Definitive Edition - Dawn of the Dukes eingeführt wurde und auf dem mittelalterlichen Königreich Böhmen und den böhmischen Kronländern (Böhmen, Mähren, Schlesien und Lausitz) in Mitteleuropa basiert. Sie konzentrieren sich auf Schießpulvereinheiten und Mönche. Ihre einzigartigen Einheiten sind der Hussitenwagen und die Haufnitze, beides Belagerungseinheiten mit Schießpulver.",
+  "Die Böhmen sind eine Zivilisation mit Schwerpunkt auf Schießpulvereinheiten und Mönchen. Entsprechend haben sie solide Schießpulvervorteile wie Chemie und Handkanoniere, die schon in der Ritterzeit verfügbar sind. Auch ihre einzigartigen Einheiten sind Schießpulvereinheiten, die ebenfalls von der Wagenburg profitieren, die die Geschwindigkeit aller Schießpulvereinheiten erhöht. Für ihre Mönche sind alle Technologien des Klosters verfügbar, und die Hussitenreformen verwandeln die gesamten Goldkosten aller Technologien des Klosters und der Mönche in Nahrung, wodurch sie zu einer möglichen Trash-Einheit werden. Auch ihre Infanterie ist recht solide, da sie alle verfügbaren Technologien erhält (außer Gambesons) und ihre Speerkämpfer-Linie mehr Bonusangriff hat. Ihre Bogenschützen sind ordentlich, es fehlt nur der Daumenring, was durch die bereits erwähnten frühen Handkanoniere ausgeglichen wird. Die frühe Chemie verschafft ihren Armbrustschützen und Plänklern in der Ritterzeit außerdem einen Vorteil. Ihre Belagerungswaffen sind mächtig, mit Belagerungsingenieuren, Belagerungskanonen (und deren Upgrade), Schweren Skorpionen sowie Hussitenwagen. Ihre Verteidigung ist respektabel, es fehlen nur Wehrgänge und Glühendes Geschoss. Schließlich ist die Wirtschaft solide, denn billigere Schmieden und Universitäten sparen ihnen Holz, und sie erhalten kostenlose Technologien des Bergarbeiterlagers, wobei von ihren Wirtschaftsverbesserungen nur die Dreifelderwirtschaft fehlt.",
+  "Ihre Kavallerie gehört zu den schlechtesten überhaupt, denn ihr fehlen Zuchtauswahl, Plattenpanzer für Pferde und die letzten Einheiten-Upgrades. Ihre Marine ist genauso schlecht wie die Kavallerie, da beide Technologien des Hafens in der Imperialzeit, Schwere Brander und Schnelle Feuerschiffe, fehlen. Schließlich kann die böhmische Wirtschaft für offene Karten zu langsam sein.",
+  "Insgesamt sind die Böhmen in dem, worauf sie sich konzentrieren, sehr gut: auf geschlossenen Karten. Sie haben eine sehr breite und starke Auswahl an Einheiten mit großer Reichweite für das späte Spiel und die Fähigkeit, sie mit ihrer Infanterie gut zu beschützen."
+ ],
+ "bonus": [
+  "#uu",
+  "Hussitenwagen: Belagerungswaffe mit hohen Trefferpunkten, die dahinter stehende Einheiten vor Geschossangriffen schützen kann.",
+  "Haufnitze: Upgrade der Belagerungskanone, bietet zusätzliche Trefferpunkte, Angriff und Explosionsradius.",
+  "#ut",
+  "Wagenburg: Schießpulvereinheiten bewegen sich 10 % schneller.",
+  "Hussitenreformen: Bei Mönchen und Technologien des Klosters werden die Goldkosten durch gleich hohe Nahrungskosten ersetzt.",
+  "#cb",
+  "Schmieden und Universitäten kosten -100 Holz.",
+  "Chemie und Handkanonier sind in der Ritterzeit verfügbar.",
+  "Speerkämpfer-Linie verursacht +25 % Bonusschaden.",
+  "Eifer und Heiligkeit wirken auf Dorfbewohner.",
+  "Technologien des Bergarbeiterlagers sind kostenlos.",
+  "#tb",
+  "Marktplätze arbeiten 80 % schneller."
+ ],
+ "historia": [
+  "Böhmens reiche Geschichte ist eine von raschem Wandel und zäher Widerstandskraft. Römische Autoren der frühen Kaiserzeit prägten den Namen der Region nach den örtlichen Boiern, einem antiken keltischen Feind Roms. Als das Römische Reich zu verfallen begann, bewohnten germanischsprachige Bündnisse wie die Langobarden und die Alemannen die Region. Als die Völkerwanderungszeit (4.-6. Jahrhundert n. Chr.) Europa und seine Bewohner tiefgreifend veränderte, zogen die germanischen Gruppen weiter und ließen Böhmen für eine neue Welle von Zuwanderern offen. Diese Neuankömmlinge sprachen Sprachen des westslawischen Zweigs und waren die Vorfahren der heutigen Bewohner der Region. Obwohl sich diese Gruppen gelegentlich zu kleinen Quasi-Staaten zusammenschlossen, etwa dem Samos im frühen 7. Jahrhundert, waren das eher Ausnahmen als die Regel. Die wichtigsten Faktoren für diesen verzögerten Staatsbildungsprozess waren wahrscheinlich geografische Gegebenheiten, anhaltende Wanderungen und die Bedrohung durch das Awarenkhaganat, ein Bündnis räuberischer nomadischer Reiter, die im Osten in Pannonien lebten. Als größere Siedlungen entstanden und der Handel zunahm, standen die Bewohner Böhmens häufiger im Austausch mit ihren fränkischen Nachbarn im Westen. Die dadurch bedingte Ausbreitung des Christentums nach Osten verursachte zunächst Reibung wegen des heidnischen Glaubens vieler slawischer Bewohner Böhmens, doch als sich der neue Glaube ausbreitete, bildete sich eine zaghafte Verbindung zwischen den Regionen. Diese Entwicklung trug bald Früchte, denn im späten 8. Jahrhundert stieß ein Bündnis aus Franken und Slawen nach Osten vor und fügte den Awaren eine katastrophale Niederlage zu, die sie aus der Region vertrieb. Das entstandene Machtvakuum füllte bald das aufstrebende Großmährische Reich. Auf der Suche nach Legitimität nahmen seine frühen Herrscher Beziehungen zum Byzantinischen Reich auf und luden orthodoxe Missionare in ihre Länder ein. Dieser kurze Trend wurde unter Svatopluk I. (ca. 840-894) umgekehrt, der an die Macht kam, indem er sich mit den Franken verbündete und seinen Onkel Rastislav absetzte. Als schlauer Politiker und fähiger Befehlshaber nutzte Svatopluk seine Herrschaft, um sein Reich von Mähren und Böhmen nach Polen und Pannonien auszudehnen, und starb schließlich, wie er gelebt hatte: im Krieg. Durch den Streit seiner Nachfolger geschwächt und anfällig für Aufstände und Invasionen überlebte Großmähren Svatopluks Tod nicht lange. Um die Wende zum 10. Jahrhundert brachen die Magyaren in Pannonien und Mähren ein und zwangen den brüchigen Staat in die Knie. Aus Verzweiflung, sich zu schützen, stellten sich die Přemysliden, die Herzöge einer neuen christlichen Dynastie, die die Region um Prag beherrschte, unter den Schutz ihrer deutschen Nachbarn im Westen. Das war die erste in einer Reihe politischer Entscheidungen, die dazu führen sollten, dass Böhmen in das Heilige Römische Reich eingegliedert wurde. Gestärkt durch ihren westlichen Verbündeten unternahmen die Přemysliden eine Reihe von Feldzügen, um Böhmen zu erobern und einen neuen Staat aufzubauen. Dieses Ziel wurde rasch vorangetrieben, als Herzog Boleslav I. (ca. 908-972) Mähren erwarb, nachdem er Otto dem Großen geholfen hatte, die Magyaren 955 auf dem Lechfeld zu zerschlagen. Drei Jahrhunderte lang herrschten die Přemysliden über Böhmen und häuften durch rege Handelswege, reichhaltige Mineralvorkommen, die eine starke Währung stützten, und erfolgreiche Kriegsführung gewaltige Reichtümer an. Schon bald wuchs das Herzogtum so sehr an Stärke, dass diese Magnaten nach und nach in den Rang von Königen erhoben wurden. Ein besonders ehrgeiziger König, Ottokar II. (1233-1278), wegen seiner militärischen Stärke und seines Reichtums „der Eiserne und Goldene König“ genannt, strebte danach, Kaiser des Heiligen Römischen Reiches zu werden. In der Instabilität, die durch die jüngsten mongolischen Invasionen in Mittel- und Osteuropa entstanden war, sah er eine Chance und führte Feldzüge in alle Richtungen, wobei er sein Herrschaftsgebiet bis an die Küste der Adria ausdehnte und sogar einen Kreuzzug gegen die heidnischen baltischen Prußen führte. Aus Furcht vor seiner wachsenden Macht wählten Ottokars Standesgenossen stattdessen Rudolf von Habsburg zum Kaiser des Heiligen Römischen Reiches und forderten den böhmischen Koloss heraus. In einer erbitterten Entscheidungsschlacht auf dem Marchfeld im Jahr 1278 wurde Ottokar besiegt und getötet. Nach dem Untergang der Dynastie der Přemysliden im Jahr 1306 ging die Herrschaft über Böhmen an das berühmte Haus Luxemburg über. Obwohl es fähige Könige waren, die Böhmen in ein kurzes goldenes Zeitalter führten, ist ihre Regierungszeit vor allem für die religiösen Kriege bekannt, die sie heimsuchten. Im Jahr 1415 ordnete der Kaiser des Heiligen Römischen Reiches Sigismund die Hinrichtung von Jan Hus an, einem Universitätsgelehrten, der religiöse Reformen predigte, und löste damit die Hussitenkriege aus, einen Vorläufer der protestantischen Reformation. Allen Widrigkeiten zum Trotz setzten sich die Hussiten gegen die kaiserlichen Truppen durch und erlangten Religionsfreiheit, dank der taktischen Brillanz genialer Anführer wie Jan Žižka und Prokop der Große, die Schießpulverwaffen, Geländeformen und mit Artillerie bestückte befestigte Wagen mit tödlicher Wirkung einsetzten. Die hussitische Bewegung löste einen weiteren böhmischen Vorstoß in Richtung Autonomie aus, doch die Region geriet nach und nach in den Einflussbereich ihrer polnischen, ungarischen und österreichischen Nachbarn. Nach dem Tod Ludwigs II. in der Schlacht gegen die osmanischen Türken bei Mohács im Jahr 1526 ging Böhmen in den Besitz der Habsburger über, die es noch fast vier weitere Jahrhunderte beherrschen sollten."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Anfangs bewegen sich (Elite-)Hussitenwagen mit einer Geschwindigkeit von 0,85. Mit Update 56005 bewegen sich (Elite-)Hussitenwagen mit einer Geschwindigkeit von 0,8.",
+    "Klöster haben einen Rabattbonus von 100 Holz.",
+    "Haufnitzen haben 55 Angriffsschaden und Angriffsbonus sowie 0,85 Explosionsradius. Das Haufnitze-Upgrade kostet 950 Nahrung, 750 Gold.",
+    "Die Hussitenreformen kosten 800 Nahrung, 450 Gold."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 sind Klöster nicht mehr vom Holzrabattbonus betroffen.",
+    "Mit Update 61321 haben Haufnitzen 50 Angriffsschaden und Angriffsbonus sowie 0,80 Explosionsradius.",
+    "Mit Update 78174 kostet das Haufnitze-Upgrade 1100 Nahrung, 800 Gold, und der Explosionsradius beträgt 0,7.",
+    "Mit Update 81058 kosten die Hussitenreformen 500 Nahrung, 450 Gold."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863 wurde die Bildverzögerung des Hussitenwagens von 30 auf 20 verringert.",
+    "Mit Update 93001, (Elite-)Hussitenwagen:",
+    "Trefferpunkte von 200 (250) auf 180 (230) verringert.",
+    "Angriff von 17 (20) auf 11 (13) verringert.",
+    "Anzahl der sekundären Geschosse von 3 auf 5 erhöht.",
+    "Angriff der sekundären Geschosse von immer 2 (rüstungsignorierend) auf 4 (6) Stich (von Rüstung betroffen) erhöht, mit einem Bonus von +3 gegen Gebäude und +3 gegen Rammen.",
+    "Alle Geschosse werden gleichzeitig abgefeuert."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311 wurden die Trefferpunkte des Hussitenwagens von 180 auf 160 verringert, der Angriff von 11 auf 10 verringert und die Ausbildungszeit von 21 Sekunden auf 26 Sekunden erhöht."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 125283 wurde die Ausbildungszeit des Hussitenwagens von 26 Sekunden auf 30 Sekunden erhöht."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872:",
+    "Die Böhmen erhalten Zugang zum Berittenen Armbrustsch. und verlieren den Zugang zum Baukran.",
+    "Die Wirkung der Wagenburg wurde bei der Bewegungsgeschwindigkeit von Schießpulvereinheiten von 15 % auf 10 % verringert."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Symbol der böhmischen Zivilisation ist eine Kombination aus dem königlichen Wappen Böhmens, dessen Hintergrund ganz rot ist, und der Flagge von Tábor, die rot und schwarz ist, aber zusätzlich zum weißen Löwen das Kelchsymbol der Hussiten trägt. Tábor wurde von den radikalen Hussiten gegründet und wurde ihre Hauptstadt; sie wurden fortan Taboriten genannt.",
+  "Das ganz rote böhmische Wappen ist über dem Haupteingang der böhmischen Burg abgebildet.",
+  "Das Bild der Benutzeroberfläche zeigt die Prager Astronomische Uhr, eine mittelalterliche astronomische Uhr am Altstädter Rathaus in Prag.",
+  "Der Bonus, durch den Dorfbewohner von Heiligkeit und Eifer profitieren, geht auf den Eifer und den Anlass der hussitischen Revolution unter den einfachen Leuten zurück, wie ein Dialog im Szenario The Iron Lords zeigt.",
+  "Vor The Viking Sagas waren die Böhmen die einzige nichtamerikanische Zivilisation, die keinerlei berittene Fernkampfeinheit hatte. Seit The Viking Sagas haben sie Zugang zu Berittenen Armbrustschützen, sodass es keine Zivilisation der Alten Welt mehr gibt, die keinen Zugang zu einer berittenen Fernkampfeinheit hat.",
+  "Die Böhmen sind neben den Polen eine von zwei osteuropäischen Zivilisationen, die statt Berittener Bogenschützen Zugang zu Berittenen Armbrustschützen haben; die Polen sind wie die Böhmen in Wirklichkeit mitteleuropäischen Ursprungs.",
+  "Die Böhmen sind die einzige osteuropäische Zivilisation, die keinen Zugang zur Zuchtauswahl oder zu einem Upgrade ihrer Leichten Kavallerie hat.",
+  "Die Böhmen sind eine von fünf Zivilisationen, die früher als andere Zivilisationen Zugang zu einer allgemeinen Einheit haben; die anderen vier sind die Burgunder, Kumanen, Armenier und Kitan (Chevalier, Rammbock/Sturmbock, allgemeine Infanterie außer dem Schwertkämpfer beziehungsweise Schwerer berittener Bogenschütze). Bei den Böhmen betrifft das den Handkanonier, der ein Zeitalter früher verfügbar ist.",
+  "Obwohl Böhmen in Mitteleuropa liegt und viel germanische Kultur vom Heiligen Römischen Reich aufgenommen hat, ist ihr Architektursatz osteuropäisch.",
+  "Das liegt wahrscheinlich daran, dass die osteuropäische Architektur der Imperialzeit den tschechischen gotischen Gebäuden stark ähnelt und somit zu ihrer Burg und ihrem Weltwunder passt. Außerdem wollten die Entwickler die Böhmen in ihrer Kampagne wahrscheinlich von den Teutonen abgrenzen.",
+  "Beide einzigartigen Einheiten der Böhmen sind Belagerungseinheiten, sie sind die einzige solche Zivilisation mit mehr als einer einzigartigen Einheit. Beide sind außerdem Schießpulvereinheiten.",
+  "Jan Žižka ist der einzige im Szenario-Editor verfügbare Held, der den Böhmen nachempfunden ist.",
+  "Bevor sie ihre eigene Zivilisation hatten, wurden die Böhmen zunächst in Holy Roman Emperor und The Promise durch Teutonen dargestellt, dann in der Definitive-Edition-Version des Ersteren durch Slawen.",
+  "In einem Interview mit Cysion hieß es, die Böhmen seien gezielt darauf ausgelegt worden, auf geschlossenen Karten wie Arena und Schwarzwald zu glänzen. Wie von ihm gesagt, hat der Böhme eine der höchsten Gewinnraten auf geschlossenen Karten, dank verschiedener Zivilisationsboni, die es den Böhmen erlauben, eine „schnelle Imperialzeit-Strategie“ umzusetzen (etwa kostenlose Verbesserungen des Bergarbeiterlagers, Schmiede, Kloster und Universität, die weniger Holz kosten, sowie Zugang zu mehreren starken Einheiten im späten Spiel). Umgekehrt haben die Böhmen auf offenen Karten wie Arabia eine der niedrigsten Gewinnraten, möglicherweise wegen fehlender starker wirtschaftlicher und militärischer Boni im frühen Spiel, abgesehen von den kostenlosen Verbesserungen des Bergarbeiterlagers (die nur ihren Bogenschützen-Rushs in der Feudalzeit helfen), und weil frühe Rushs ihre schnelle Imperialzeit-Strategie bestrafen. Wegen dieser Stärke auf geschlossenen Karten bekommen die Böhmen seit Dynasties of India keine Klöster mehr mit Rabatt. Außerdem wurden Angriff und Explosionsradius der Haufnitze verringert. In späteren Updates wurden auch die Kosten des Haufnitze-Upgrades erhöht und der Explosionsradius weiter verringert. Auch die Hussitenwagen werden größtenteils angepasst und abgeschwächt, um sie schwerer massenhaft einsetzbar zu machen, da sie in großen Schlachten übermächtig waren. Selbst nach diesen Änderungen haben die Böhmen auf geschlossenen Karten noch immer eine hohe Gewinnrate, sind aber auf offenen Karten deutlich schwächer."
+ ]
+}

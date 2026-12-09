@@ -1,0 +1,84 @@
+{
+ "tipo": "civ",
+ "titulo": "Bulgarians",
+ "url": "https://ageofempires.fandom.com/wiki/Bulgarians",
+ "visao": [
+  "Les Bulgares sont une civilisation d'Europe de l'Est introduite dans Age of Empires II: Definitive Edition. Ils misent sur l'infanterie et la cavalerie.",
+  "Historiquement, les Bulgares englobent deux cultures distinctes : les Bulgares nomades d'origine asiatique (aussi appelés proto-bulgares) et les Slaves du Sud sédentaires des Balkans orientaux, qui s'unirent pour s'opposer aux Byzantins (l'Empire romain d'Orient) et finirent par former un État uni (le Premier Empire bulgare), fusionnant Slaves du Sud et Bulgares en une seule identité bulgare avec l'adoption du christianisme et de l'alphabet cyrillique. Les Bulgares connurent des périodes de paix et de conflit jusqu'à leur domination par l'Empire ottoman à la fin du XIVe siècle.",
+  "Les Bulgares sont classés comme une civilisation d'infanterie et de cavalerie, ce qui se reflète dans leurs Konniks, mais leurs deux branches sont excellentes à part entière. Ils obtiennent toutes les technologies de leurs Hussards et de leurs Cavaliers, et ils ont aussi les Étriers, qui augmentent de 33 % la vitesse d'attaque de toute leur cavalerie. Malgré l'absence de l'amélioration de Champion, les améliorations de la lignée des Miliciens sont gratuites et profitent de l'armure de mêlée supplémentaire des Bagains, ce qui les rend excellents pour les attaques rapides et pour les combats de mêlée de fin de partie avec des Fantassins à épée à deux mains et des Hallebardiers. Quant à leurs Konniks, leur capacité à revenir après leur mort les rend puissants dans les combats. Leurs Archers de cavalerie sont aussi solides, avec presque toutes les améliorations disponibles. Toutes leurs unités sont aidées par leurs Forges, qui travaillent plus vite (ce qui profite aussi à leurs coéquipiers) et dont chaque technologie coûte 50 % de nourriture en moins. Leurs armes de siège sont excellentes, car ils ont toutes les technologies, ne manquent que du Canon à bombarde et économisent une bonne quantité de nourriture en améliorant le siège. Leur bâtiment unique, le Krepost, leur donne un excellent outil pour sécuriser des zones de la carte, car il maintient la pression offensive des Châteaux pour presque moitié moins cher, tout en leur permettant de sortir leur unité unique plus tôt que la plupart des civilisations. Les défenses sont correctes grâce au Krepost, qui est en pratique un Château à moitié prix, ce qui leur permet d'exercer plus de pression sur davantage de zones de la carte. Pour leur économie, ils ont une réduction de 50 % de pierre sur leurs Forums, ce qui leur permet de créer plus facilement plusieurs Forums.",
+  "Malheureusement, les Bulgares ont plusieurs faiblesses dont il faut se soucier. Leur Camp de tir à l'arc est faible, faute d'Arbalétrier, de Canonnier à main et d'Arm. d'archer à chaînes, ce qui rend leurs archers à pied très médiocres en dehors du Tirailleur d'élite, plus ou moins utilisable. Leur marine est faible, sans Navire de démolition lourd, sans Cale sèche ni Chantier naval, ainsi que sans aucun bonus de début de partie. S'ils ont le Krepost, il leur manque des bâtiments et technologies défensifs clés, dont le Mur fortifié, la Tour de Bombarde et les Hourds. Enfin, leur économie est très faible, le seul bonus qu'ils reçoivent étant une économie de pierre modérée sur leurs Forums.",
+  "Dans l'ensemble, malgré l'absence de puissants archers à pied et de bonus économiques, les Bulgares sont un adversaire redoutable, avec de nombreuses options offensives solides à chaque étape de la partie."
+ ],
+ "bonus": [
+  "#uu",
+  "Konnik : cavalier qui continue de se battre comme fantassin démonté lorsqu'il est tué.",
+  "Konnik démonté : l'unité d'infanterie démontée qui apparaît après la mort du Konnik de cavalerie.",
+  "#ut",
+  "Étriers : la cavalerie attaque 33 % plus vite.",
+  "Bagains : les unités de la lignée des Miliciens +5 d'armure.",
+  "#cb",
+  "Les unités de la lignée des Miliciens sont améliorées gratuitement.",
+  "Les Forums coûtent 50 % de pierre en moins (sauf le Forum de départ).",
+  "Les technologies de la Forge et de l'Atelier de siège coûtent 50 % de nourriture en moins.",
+  "#tb",
+  "Les Forges travaillent 80 % plus vite."
+ ],
+ "historia": [
+  "Au IVe siècle apr. J.-C., l'Empire romain peinait à garder le contrôle de son vaste territoire. Dans les Balkans, différents groupes saisirent l'occasion de piller. Si la plupart de ces incursions furent passagères, les raids de deux groupes eurent un caractère plus durable. À partir du VIe siècle, des tribus slaves commencèrent à coloniser de vastes régions de l'actuelle Bulgarie. Malgré leur culture commune, les Slaves ne développèrent aucun État. Cette tâche serait accomplie par les Bulgares, des cavaliers semi-nomades d'Asie centrale. Ensemble, ces nouveaux venus formeraient le peuple bulgare et établiraient deux puissants empires dans les Balkans médiévaux. Vers 670 apr. J.-C., Asparoukh, fils d'un khan (roi) proto-bulgare tombé au combat, mena son peuple vers le delta du Danube à la recherche de nouveaux pâturages. Durant les années suivantes, Asparoukh unit les colons slaves sous son autorité. Cependant, en tant qu'État successeur de l'Empire romain, l'Empire byzantin revendiquait toujours la région. L'empereur Constantin IV lança plusieurs campagnes pour défendre son territoire, mais se heurta à une forte résistance. Les envahisseurs combinaient le meilleur de deux mondes : les Slaves alignaient de nombreux fantassins légers, tandis que les proto-Bulgares employaient des cavaliers entièrement cuirassés, chacun équipé d'un large arsenal d'armes. Tout au long de la période médiévale, la cavalerie lourde resterait l'épine dorsale de l'armée bulgare et fut l'une des forces les plus redoutées de toute l'Europe. Après plusieurs défaites, Constantin IV fut contraint d'abandonner la revendication byzantine sur les terres au nord des monts Balkans, marquant la naissance du Premier Empire bulgare (681-1018). Son avenir était néanmoins loin d'être assuré, car les Byzantins tenteraient continuellement de reconquérir le territoire perdu. À l'intérieur, le nouvel État était divisé entre l'aristocratie proto-bulgare et la population slave, malgré le développement précoce du vieux bulgare. Ce n'est qu'au IXe siècle que Boris Ier (r. 852-889) posa les bases d'une identité unifiée. En adoptant le christianisme comme religion d'État, il créa un terrain d'entente pour tous les groupes ethniques. Il fonda aussi l'école littéraire de Pliska-Preslav, qui stimula la création de l'alphabet cyrillique et permit la production d'œuvres écrites en vieux bulgare. Sous le fils de Boris, Siméon le Grand (r. 893-927), le Premier Empire bulgare entra dans un âge d'or. Après des campagnes victorieuses contre les Byzantins et les Magyars, Siméon avait étendu l'empire à sa plus grande taille, contrôlant presque l'ensemble des Balkans. Tandis que l'art et la littérature s'épanouissaient, la Bulgarie devint le centre culturel de l'Europe slave et le vieux bulgare remplaça le grec comme lingua franca. La richesse qui finançait ces campagnes culturelles et militaires provenait principalement du commerce. Grâce à sa position centrale entre les Rus' et les Byzantins, la Bulgarie fonctionnait comme une importante plaque tournante du commerce de métaux précieux, de chevaux et d'esclaves. Bien que l'intensification du commerce ait créé certains des plus hauts niveaux d'urbanisation de toute l'Europe, la plupart des Bulgares vivaient de l'agriculture et de l'élevage. Après la mort de Siméon, son empire tomba en déclin. Affaiblie par une guerre continuelle, la Bulgarie fut conquise par les armées byzantines en 1018. Malgré de fortes réformes politiques, les Bulgares conservèrent le sentiment d'appartenir à une culture distincte. Chaque fois que les Byzantins levaient de lourds impôts, cette identité s'avérait un puissant moyen de canaliser le malaise social vers des rébellions. En 1185, un soulèvement mené par les frères aristocrates Asen et Pierre réussit à chasser les Byzantins. Le Second Empire bulgare (1186-1396) devint rapidement une puissance majeure des Balkans sous le tsar Ivan Asen II (r. 1218-1241). L'art, l'architecture et la littérature prospéreraient jusqu'au XIVe siècle, faisant de la Bulgarie de nouveau le principal centre culturel de l'Europe slave. Politiquement, cependant, l'empire n'égalerait jamais le statut de son prédécesseur. Après Ivan II, il fut constamment menacé par ses voisins et par des soulèvements internes, comme la révolte de 1277 du porcher Ivaylo. En 1396, une nouvelle superpuissance mit enfin fin à l'indépendance bulgare : les Ottomans domineraient les Balkans pendant les 500 années suivantes."
+ ],
+ "changelog": [
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Les Krepost ont 9 de dégâts pour la flèche principale et 11 de dégâts pour les flèches secondaires.",
+    "Au départ, les Bagains donnent +3 d'armure. Avec la mise à jour 34055, ils donnent désormais +5 d'armure.",
+    "Au départ, les Konniks (démontés) ont 1,9 (2) de temps de rechargement. Avec la mise à jour 34055, ils ont désormais un temps de rechargement de 2,4.",
+    "Au départ, les Konniks (d'élite) ont 110 (130) points de vie. Avec la mise à jour 34055, ils ont désormais 100 (120) PV.",
+    "Au départ, les Konniks démontés ne subissaient pas de dégâts bonus du Samouraï. Avec la mise à jour 34055, ils subissent désormais des dégâts bonus du Samouraï.",
+    "Au départ, les Krepost avaient une taille de 4x4 cases et pouvaient être convertis. Avec la mise à jour 34055, ils ont désormais une taille de 3x3 cases et ne peuvent plus être convertis.",
+    "Au départ, ils pouvaient entraîner des Paladins. Avec la mise à jour 36906, ils perdent l'accès au Paladin, mais les Étriers affectent aussi la lignée des Chevaliers.",
+    "Au départ, le bonus d'équipe donnait à la Forge un gain de 50 % de vitesse de travail. Avec la mise à jour 42848, il a été changé en un gain de 80 % de vitesse de travail.",
+    "La mise à jour 42848 ajoute un nouveau bonus unique : les technologies de la Forge et de l'Atelier de siège coûtent 50 % de nourriture en moins."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 54480, les Krepost ont 10 de dégâts pour la flèche principale et 10 de dégâts pour les flèches secondaires."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Reçoivent les Jaques.",
+    "Avec la mise à jour 81058, la réduction de pierre ne s'applique pas au Forum de départ."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "L'armure de base du Konnik démonté (d'élite) passe de 0/0 (0/1) à 2/1 (2/2)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 111772, le temps d'entraînement du Konnik (d'élite) passe de 19 secondes à 16."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation bulgare s'inspire des armoiries de la maison Chichmanides, qui régna sur l'Empire bulgare au Moyen Âge.",
+  "L'image de l'interface utilisateur montre la rosace de Pliska, qui est aussi utilisée comme icône de la campagne d'Ivaylo.",
+  "Avec les Espagnols, les Bulgares sont les seuls à ne pas avoir accès à l'Arbalétrier au Camp de tir à l'arc.",
+  "Avec la mise à jour 36906, les Bulgares sont devenus la première de deux civilisations à avoir perdu l'accès à l'amélioration Paladin, l'autre étant les Perses dans The Mountain Royals.",
+  "Après la mise à jour, les Bulgares sont la seule civilisation axée sur l'infanterie et la cavalerie à n'avoir pas les dernières améliorations de leurs lignées de Chevaliers et de Miliciens, mais ils obtiennent des technologies uniques qui améliorent la force de combat des deux.",
+  "Pendant la bêta, les Bulgares avaient accès au Canonnier à main, ce qui était étrange puisqu'il n'existe aucune trace d'armes à feu chez les Bulgares au Moyen Âge, ce qui est peut-être la raison pour laquelle ils l'ont perdu. Cependant, dans la partie de test pour le multijoueur, le joueur IA bulgare utilise encore des Canonniers à main.",
+  "Les Bulgares sont la seule civilisation introduite dans The Last Khans à avoir accès aux Provisions.",
+  "Ivaylo (dans ses formes montée et démontée) est le seul héros disponible dans l'éditeur de scénarios qui s'inspire des Bulgares.",
+  "Les Bulgares étaient l'une des civilisations les moins choisies dans les tournois par les joueurs compétitifs, considérés comme impopulaires et peu efficaces car unidimensionnels (avec l'attaque rapide d'Hommes d'armes comme seule stratégie efficace sur cartes ouvertes en début de partie, et des options de cavalerie et d'infanterie pour le milieu et la fin de partie), et à cause de l'absence de bonnes unités à distance, malgré des Archers de cavalerie corrects. Ils manquaient aussi d'un bonus économique significatif. Le bonus introduit avec la mise à jour 42848 leur permet d'économiser une bonne quantité de nourriture sur les technologies de la Forge, qui sont aussi recherchées bien plus vite qu'avant, ce qui permet de lancer efficacement des attaques rapides d'éclaireurs et rend le Konnik nettement plus rapide et moins cher à améliorer. Cela a aussi ouvert une force entièrement nouvelle : les armes de siège en fin de partie.",
+  "D'un autre côté, le Konnik était de loin l'unité unique la plus puissante et la plus rentable face à presque toutes les autres unités militaires, à l'exclusion des Éléphants, des Leiciai et des Chevaliers teutoniques. Il parvenait même à entamer fortement la résistance de ceux-ci, surtout grâce à sa cadence de tir bien plus rapide avec la technologie Étriers et à ses meilleurs points de vie. Combiné à des Krepost plus grands (aussi efficaces que des Châteaux couvrant la même zone), cela rendait les Bulgares déséquilibrés et joués exclusivement en spam de Konniks, presque impossibles à contrer pour plusieurs civilisations. À la sortie, ce fut l'un des aspects les plus critiqués de la Definitive Edition.",
+  "Les Bulgares sont très proches des Slaves : non seulement ils ont une langue très similaire dans le jeu, mais ils partagent aussi les mêmes avantages et faiblesses. Les deux sont forts en infanterie, en cavalerie et en armes de siège, et faibles en lignées d'archers et en marine. Cependant, les Bulgares ont de meilleurs Archers de cavalerie que les Slaves, tandis que les Slaves ont de meilleurs archers à pied que les Bulgares.",
+  "Cela se justifie par le fait que les Bulgares historiques descendent principalement de Slaves plus anciens qui se sont rassemblés autour de la confédération des Bulgares (à l'origine un peuple turcique) dans les Balkans. Ils descendent aussi en partie des anciens Thraces (représentés par la civilisation éponyme dans Chronicles), qui furent assimilés par les vagues de peuplement durant l'Antiquité tardive et le haut Moyen Âge."
+ ]
+}

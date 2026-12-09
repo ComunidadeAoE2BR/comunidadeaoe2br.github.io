@@ -85,6 +85,8 @@ ok(conferir._acha("Bombardıman Topu", "Bombardıman Topları atar", False) is n
 ok(conferir._acha("Harp Fili", "Harp gemisi", False) is None, "tr Harp gemisi negativo")
 ok(not conferir._item("Ruled by the House of Bagratuni.", "Bagratuni Hanedanı tarafından yönetildi.", "tr", "x", _tab_en, nomes.oficiais("tr")), "House of X")
 
+ok(not conferir._item("+1/+2 range in the Castle/Imperial Age", "in der Ritterzeit/Imperialzeit +1/+2 Reichweite", "de", "x", _tab_en, nomes.oficiais("de")), "Castle/Imperial Age")
+
 if falhas:
     print("FALHOU:"); [print(" -", x) for x in falhas]; sys.exit(1)
 print("PASS")

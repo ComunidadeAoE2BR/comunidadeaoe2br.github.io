@@ -1,0 +1,100 @@
+{
+ "tipo": "civ",
+ "titulo": "Poles (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Poles_(Age_of_Empires_II)",
+ "visao": [
+  "Os Poloneses são uma civilização do Leste Europeu introduzida em Age of Empires II: Definitive Edition - Dawn of the Dukes, baseada na Polônia medieval, que mais tarde formaria a Comunidade Polaco-Lituana com os Lituanos. Focam em cavalaria.",
+  "Os Poloneses aparecem como civilização jogável em Age of Empires III: Definitive Edition - The Baltic Powers, onde representam a aliança polaco-lituana. Além disso, aparecem como Casa Real europeia em Age of Empires III: Definitive Edition - Knights of the Mediterranean: a Casa de Vasa. O Reino da Polônia aparece como aliado de comanderia dos Cavaleiros Templários em Age of Empires IV: Knights of Cross and Rose.",
+  "Os Poloneses são uma civilização versátil, com acesso a uma grande variedade de unidades, semelhante aos Malineses e aos Chineses. Sua cavalaria pesada tem um enorme desconto de 60% em ouro graças aos Privilégios de Szlachta. A linha da Cavalaria Ligeira é forte graças a um bônus de ataque contra arqueiros, a um desconto na Linhagem e nas melhorias da linha da unidade, e, mais tarde, ao acesso ao Hussardo Alado e ao Legado Lequítico. Seus arqueiros são sólidos, com acesso a todas as tecnologias e unidades importantes, exceto Armadura Ar. de Anéis, Táticas Partas e Canhoneiros de Mão. Sua unidade única, o Obuch, é uma unidade de infantaria com forte resistência e uma habilidade de destruir armaduras. O cerco é sólido, já que têm acesso a Canhões, Aríetes de Cerco e Engenharia de Cerco. Seus Monges são sólidos, faltando apenas a Penitência e a Iluminação. A economia é forte, pois seus mineiros de pedra geram ouro, seus Aldeões regeneram vida e eles têm acesso a um prédio único, o Folwark, que ajuda na geração de comida coletando imediatamente a comida das Fazendas próximas construídas. As defesas são sólidas, faltando apenas a Arquitetura e o Tiro Aquecido, e os aldeões têm uma camada extra de proteção contra ataques inimigos por regenerarem vida lentamente.",
+  "Os Poloneses não têm a Barda de Placas, o que torna sua cavalaria muito mais vulnerável a arqueiros do que o normal. Somado à falta da Armadura Ar. de Anéis, eles dependem muito dos Aríetes de Cerco para anular os arqueiros. Além disso, não têm o Alabardeiro e, por isso, não têm unidades anticavalaria fortes. A marinha é abaixo da média, pois faltam algumas tecnologias importantes, notadamente os Construtores Navais e a Doca Seca."
+ ],
+ "bonus": [
+  "#uu",
+  "Obuch: Infantaria cujo ataque reduz a armadura da unidade-alvo.",
+  "Hussardo Alado: Melhoria única da Cavalaria Ligeira que substitui o Hussardo (compartilhada com os Lituanos).",
+  "#ut",
+  "Privilégios de Szlachta: A linha do Cavaleiro custa -60% de ouro.",
+  "Legado Lequítico: A linha do Batedor a Cavalo causa 33% de dano de pisoteio em um raio de 0,5 quadrado.",
+  "#cb",
+  "Aldeões regeneram 10/15/20 pontos de vida por minuto nas Idade Feudal/Idade dos Castelos/Idade Imperial.",
+  "Mineiros de pedra geram 33% de ouro além da pedra.",
+  "A Linhagem e as melhorias da linha do Batedor a Cavalo custam -50% de comida.",
+  "#tb",
+  "A linha do Batedor a Cavalo tem +1 de ataque contra Arqueiros."
+ ],
+ "historia": [
+  "Evidências arqueológicas e vestígios codificados da tradição oral indicam que as regiões que formam a atual Polônia eram habitadas por povos de língua germânica durante grande parte do Período das Migrações (séculos IV a VI d.C.). No século VI, porém, esses grupos haviam migrado para o oeste e o sul, e novos povos começaram a ocupar a região. Pequenos grupos de povos de língua báltica se estabeleceram no nordeste, enquanto o restante da área passou a ser lar principalmente de falantes do ramo lequítico das línguas eslavas ocidentais. As evidências não arqueológicas que narram os eventos dos séculos seguintes são escassas, mas a cultura material indica o crescimento gradual de povoados, centros de comércio e artesanato e gords, comunidades fortificadas que sugerem uma disputa tensa por território e apontam para a consolidação do poder político. Estes se tornaram cada vez mais comuns durante os séculos VIII e IX, época em que a região era frequentemente ameaçada por invasores ávaros e morávios. Por volta da virada do século X, os magiares invadiram a Europa Central, derrubando o equilíbrio de poder existente e vários Estados junto com ele. Nessa época, o cristianismo já havia começado a se espalhar para a região, vindo do oeste e do sul, enquanto carolíngios e bizantinos competiam por influência entre os habitantes locais. Em parte porque os magiares interromperam a comunicação entre Bizâncio e a Europa Central, o catolicismo latino ganhou maior força e estabeleceu um vínculo tênue entre os novos convertidos e seus vizinhos ocidentais. Nas décadas seguintes, a dinastia piasta de duques consolidou o poder aos poucos, formando um Estado polonês primitivo. Sob Mieszko I (c. 930-992), o Estado passou por um processo de cristianização estimulado pela esposa de Mieszko, Dobrawa, expandiu suas fronteiras e estabeleceu contatos mais firmes com as potências vizinhas, particularmente a Boêmia e o Sacro Império Romano-Germânico, a oeste. Em 1025, o filho de Mieszko, Boleslau, o Valente (967-1025), conhecido por campanhas bem-sucedidas contra o Sacro Império Romano-Germânico e a Rus' de Quieve, foi elevado à realeza pouco antes de sua morte. O período de crescimento e expansão da Polônia continuou por cerca de um século sob os sucessores de Boleslau. Nessa época, imitando seus vizinhos ocidentais, o reino desenvolveu uma estrutura social feudal baseada principalmente na agricultura servil, facilitada pela natureza extremamente fértil da região. Essa época de sucesso e consolidação, contudo, foi interrompida abruptamente quando Boleslau III Boca Torta dividiu o reino entre seus filhos em 1138, estimulando uma tendência de maior localismo e divisão que atormentaria a Polônia por décadas. No início do século XIII, ocorreram dois fatos que se mostrariam desastrosos para o reino em dificuldades. Primeiro, um duque local recrutou a Ordem Teutônica para uma guerra contra os prussianos pagãos, estabelecendo sua presença na região do Báltico. Segundo, as hordas mongóis avançaram sobre a Europa Central em 1240-41, devastando grande parte da infraestrutura local e matando milhares. Só no início do século XIV os reis poloneses recuperaram a soberania sobre os territórios que seus antepassados haviam governado. No entanto, tinham um novo e formidável rival na Ordem Teutônica, que procurava expandir seus domínios até a Pomerânia. O conflito fervia em vários níveis, pois a Ordem não só cobiçava os territórios vizinhos, como também desaprovava a política de tolerância religiosa da monarquia polonesa: em comparação com seus vizinhos ocidentais, a Polônia era extremamente progressista em estabelecer e manter os direitos e privilégios de suas minorias religiosas, especialmente os judeus. A Polônia também se destacou por ser relativamente poupada pela pandemia de peste bubônica de 1346-1353, principalmente graças às medidas de quarentena rígidas, mas bem-sucedidas, impostas por Casimiro III, o Grande (1310-1370), rei conhecido também por sua habilidade como administrador, por promover a educação e como líder militar. Em 1384, a primeira rainha da Polônia, Edviges (1373-1399), herdou o trono. Apesar da pouca idade, mostrou-se uma estrategista política de elite e administradora local, conquistando o coração do povo e arquitetando uma união política, por meio do casamento, com o poderoso duque lituano pagão Jogaila e, por extensão, seu primo Vytautas. Após a morte prematura de Edviges, Jogaila, batizado como Ladislau II Jagelão, governaria com sucesso por mais de três décadas, quebrando de forma mais célebre o poder da Ordem Teutônica em Grunwald, em 1410. Os reinos que Edviges reuniu acabariam por formar a Comunidade Polaco-Lituana, um poderoso Estado conjunto que dominou grande parte da Europa Central e Oriental nos séculos seguintes. Vários fatores contribuíram para um crescimento sem precedentes na Polônia do fim da Idade Média. Técnicas agrícolas aprimoradas reforçaram a produtividade e as exportações, causando um enorme influxo de riqueza. Isso levou a um aumento do poder da nobreza, fortalecendo o Estado local e centralmente. Por fim, uma política reforçada de tolerância religiosa promoveu a estabilidade interna numa época em que o resto da Europa era assolado por conflitos religiosos. Como resultado, a Polônia-Lituânia se tornou um grande agente na Europa Centro-Oriental e frequentemente esteve ao lado da Hungria na luta para resistir à expansão otomana na Europa durante o fim da Idade Média e o início da era moderna."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Inicialmente, o Obuch (de Elite) é treinado em 9 segundos. Com a atualização 56005, o Obuch (de Elite) é treinado em 12 segundos.",
+    "Inicialmente não podiam pesquisar Engenharia de Cerco. Com a atualização 56005, ela foi adicionada à árvore tecnológica deles.",
+    "Aldeões regeneram 5 pontos de vida por minuto na Idade das Trevas.",
+    "Mineiros de Pedra geram 50 de ouro a cada 100 de pedra coletada.",
+    "A conversão instantânea de comida do Folwark é de 10% e só conta Fazendas novas."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 73855, Mineiros de Pedra geram 33 de ouro a cada 100 de pedra coletada.",
+    "Com a atualização 78174, a conversão instantânea de comida do Folwark é de 8%.",
+    "Com a atualização 81058, o bônus de regeneração dos Aldeões agora começa na Idade Feudal."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 95810, perdem o acesso às Guildas."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 125283, a Linhagem e as melhorias da linha do Batedor a Cavalo custam -50% de comida."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015, a conversão instantânea de comida do Folwark é de 10%.",
+    "Devido a um bug desde a atualização 153015, apenas Aldeões do sexo masculino geravam ouro ao coletar pedra; as Aldeãs não se beneficiavam desse bônus. Isso foi corrigido com a atualização 155976."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, 10% da comida adicionada às Fazendas existentes pelas melhorias de Fazenda é coletada imediatamente pelos Folwarks, se estiverem ao alcance."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, passaram a ter acesso ao Besteiro Montado (Pesado), perdendo o acesso ao Arqueiro Montado (Pesado)."
+   ]
+  }
+ ],
+ "trivia": [
+  "O ícone da civilização polonesa é baseado no brasão de armas do Reino da Polônia no século XIV.",
+  "A imagem da interface do usuário é uma combinação de um elmo zischägge (usado pelo Hussardo Alado) e dois nadziaki (a arma empunhada pelo Obuch).",
+  "Os Poloneses são a primeira civilização a ter acesso a um prédio único na Idade das Trevas.",
+  "Os Poloneses são a única civilização do Leste Europeu sem acesso ao Alabardeiro.",
+  "Os seguintes heróis disponíveis no Editor de Cenários têm tema dos Poloneses: Zawisza, o Negro, Edviges e Edviges Jovem. Jogaila, que originalmente é lituano, também está tematicamente relacionado aos Poloneses por ter sido o rei da união desses dois Estados e por ser jogável como tal na campanha polonesa.",
+  "Os Poloneses são considerados parecidos com os Malineses e os Chineses por serem civilizações \"pau para toda obra\", com a capacidade de seguir qualquer um dos 3 principais tipos de unidade militar (arqueiros, infantaria e cavalaria). Os Chineses têm cavalaria melhor, além de variedade (Cameleiros), enquanto os Poloneses têm cerco muito melhor. Além disso:",
+  "Os Poloneses e os Malineses têm um bônus econômico que melhora a geração de ouro de seus mineiros (os mineiros de pedra poloneses gerando ouro é comparável ao ouro extra entregue pelos Malineses), além de terem uma unidade única de infantaria com acesso a pelo menos uma tecnologia única que melhora sua cavalaria.",
+  "Os Chineses e os Poloneses têm bônus de civilização que beneficiam diretamente suas Fazendas (no caso dos Poloneses, o Folwark é comparável ao bônus de equipe de Fazenda dos Chineses, que também beneficia os Poloneses em jogos de equipe) e bônus que envolvem seus Aldeões. Tanto os Poloneses quanto os Chineses também são projetados mais para jogadores experientes do que para iniciantes.",
+  "Os Poloneses também são, até certo ponto, parecidos com os Mongóis. Sua árvore tecnológica da Ferraria é a mesma, e eles têm melhorias para suas unidades de Cavalaria Ligeira (enquanto os Mongóis têm mais pontos de vida e acesso aos Lanceiros das Estepes, os Poloneses têm o Hussardo Alado, que tem maior ataque e dano de pisoteio, e um bônus de ataque contra arqueiros e unidades de pólvora). Ambos têm exatamente os mesmos Arbalesteiros, que ficam ofuscados pelos Mangudai e até pelos Arqueiros Montados comuns no caso dos Mongóis. Ambos têm exatamente o mesmo Quartel, exceto pela falta dos Suprimentos para os Mongóis, o que não afeta o combate em números iguais. A falta de Alabardeiros os impede de ter uma forma custo-efetiva de anular a cavalaria pesada; no caso dos Mongóis, eles têm Cameleiros sem a Barda de Placas, enquanto os Poloneses precisam usar uma combinação de Obuchs, Monges, unidades à distância, Fidalgos mais baratos e parte da melhor cavalaria ligeira no combate corpo a corpo. Também lhes faltam esses contra-ataques contra as unidades de elefante (apesar de os Poloneses terem Monges medianos, enquanto os dos Mongóis são péssimos). Ambos têm uma boa economia de comida e são fracos na coleta de madeira. A maior diferença é que os Mongóis são mais focados em arqueiros montados e armas de cerco, enquanto os Poloneses focam em infantaria e na linha do Cavaleiro, mais barata.",
+  "O bônus de civilização dos Poloneses de gerar ouro a partir das minas de pedra é semelhante a um dos bônus de civilização dos Incas em Rise of Nations, onde estes também produzem ouro, além de metal, a partir das montanhas.",
+  "Assim como os Boêmios, os Poloneses têm taxas de vitória muito altas em mapas fechados, mas ligeiramente abaixo da média em mapas abertos. Isso provavelmente se deve ao Folwark, que dá aos Poloneses uma vantagem econômica grande, porém arriscada, em mapas abertos, enquanto os mineiros de pedra que geram ouro os tornam uma boa civilização em mapas fechados, com uma boa estratégia de lançar Castelos.",
+  "Os Poloneses são uma civilização de Arena por acidente. Quando a expansão estava sendo desenvolvida, os Boêmios foram projetados como civilização de Arena. No entanto, o Folwark e a geração de ouro por meio da mineração de pedra atrás da segurança das muralhas permitiram que os Poloneses desenvolvessem a economia e preparassem as defesas, tornando-os uma das melhores civilizações na Arena.",
+  "Assim como os Chineses, os Poloneses têm uma taxa de vitória significativamente menor em Elo mais baixo, enquanto têm taxas de vitória ligeiramente maiores em Elo mais alto, provavelmente porque jogadores mais novos podem não conseguir aproveitar totalmente o Folwark.",
+  "Com The Viking Sagas, o Arqueiro Montado dos Poloneses é substituído pelo Besteiro Montado. Embora o acesso aos Besteiros Montados reflita principalmente como os exércitos poloneses medievais lutavam durante os séculos XII e XIII, antes das invasões mongóis, os Poloneses acabariam abandonando o uso de besteiros montados em favor da arqueria montada, incorporando tártaros lipka ao exército e adotando eles mesmos a arqueria montada. Isso se deveu ao fato de os primeiros serem ineficazes contra os nômades das estepes, que usavam táticas de falsa retirada ao lutar nos campos abertos da Polônia.",
+  "O equivalente deles em Age of Empires III ter acesso a Arqueiros Montados reflete as muitas reformas militares feitas na Comunidade Polaco-Lituana para combater as tribos nômades das estepes.",
+  "Os Poloneses são uma das duas civilizações do Leste Europeu a ter acesso a Besteiros Montados em vez de Arqueiros Montados, sendo a outra os Boêmios, que, assim como os Poloneses, são na realidade de origem centro-europeia.",
+  "Os Poloneses são a única civilização cujo tema tem letra.",
+  "O coro recita a letra da peça de canto gregoriano In paradisum, mas em uma versão truncada. Esse canto ainda é entoado até hoje no Réquiem católico, em sua forma mais antiga: a Missa Tridentina, ou Missa Latina Tradicional. As letras que podem ser ouvidas no jogo estão em negrito:",
+  "Vários elementos da civilização polonesa foram incorporados em Age of Empires III. Uma das Cartas da Cidade Natal dos Alemães pode enviar 6 de seus icônicos Hussardos Alados com a carta \"Hussardo Alado Polonês\" (refletindo a partilha do Estado polaco-lituano pela Prússia e pela Áustria no fim do século XVIII), que também aparecem como unidade da Casa de Vasa sueco-polonesa em Age of Empires III: Definitive Edition - Knights of the Mediterranean, usando as mesmas falas militares de Age of Empires II. O Uhlan, uma unidade única dos Alemães, tem origem polonesa. A Carta da Cidade Natal \"Legião de Pulaski\", disponível para os Estados Unidos, faz referência a um regimento de cavalaria e infantaria sob o comando do general nascido na Polônia Casimir Pulaski e do nobre húngaro Michael Kovats de Fabriczy. Além disso, o legado histórico do povo polonês e seus Folwarks únicos são fornecidos pela Casa polonesa de Jagiellon."
+ ]
+}

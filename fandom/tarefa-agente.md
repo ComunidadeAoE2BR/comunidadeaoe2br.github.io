@@ -20,7 +20,8 @@ Não rode `lote.py`, `traduzir.py` nem `coletar.py`; não faça commit; não mex
 4. Nome de civilização, unidade, prédio, tecnologia e era: o nome oficial do glossário. Plural e flexão gramatical
    são permitidos (Cavaleiros, Ställe), sinônimo não. Títulos de expansão/DLC/campanha (no campo `dlc` e no texto, ex.: "Knights of the Mediterranean",
    "The Last Chieftains") ficam em inglês, sem tradução entre parênteses; o conferidor não exige nome oficial dentro deles.
-5. Números, porcentagens e "update 185872" ficam idênticos.
+5. Eras sempre com o nome completo de cada uma ("Idade Feudal e Idade dos Castelos", nunca "Idades Feudal/dos Castelos").
+   Números, porcentagens e "update 185872" ficam idênticos.
 6. Texto corrido, natural, como num guia escrito por um jogador experiente naquele idioma. Tradução completa e fiel:
    não corte frases nem informação. Sem HTML, sem `{{ }}`, sem notas do tradutor, sem markdown.
 7. Chinês: zh = simplificado (China continental), zh-tw = tradicional com vocabulário de Taiwan (não é conversão do

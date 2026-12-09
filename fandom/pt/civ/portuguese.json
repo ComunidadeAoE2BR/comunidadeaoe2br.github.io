@@ -1,0 +1,156 @@
+{
+ "tipo": "civ",
+ "titulo": "Portuguese (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Portuguese_(Age_of_Empires_II)",
+ "visao": [
+  "Os Portugueses são uma civilização mediterrânea introduzida em Age of Empires II HD: The African Kingdoms, baseada no reino de mesmo nome, no oeste da Península Ibérica, vizinho dos Espanhóis. Focam em marinha e unidades de pólvora.",
+  "Os Portugueses também aparecem em Age of Empires III, que compartilha a característica de seu equivalente em Age of Empires II de ter unidades à distância e marinha fortes, com uma economia sólida.",
+  "Como civilização naval, os Portugueses têm uma das melhores marinhas. Seus navios são mais resistentes devido ao bônus de civilização de +10% de pontos de vida e ao aumento de +33% na velocidade de criação da Circunavegação. Além disso, os navios são mais custo-efetivos, com -20% de ouro, algo que se estende ao restante de suas unidades. Os Portugueses também têm acesso à Caravela, que pode ser um trunfo poderoso em grandes combates navais, pois consegue causar dano a vários navios ao mesmo tempo.",
+  "Em terra, os Portugueses se destacam pela diversidade, colocando em campo um exército versátil. Têm todas as tecnologias da Ferraria e quase todas da Universidade. Seus arqueiros a pé têm acesso a todas as tecnologias, a infantaria só perde os Escudeiros, e a cavalaria tem todas as tecnologias (exceto as melhorias finais). A flexibilidade deles é amarrada pelo desconto de -20% de ouro em todas as unidades militares. As unidades de pólvora merecem uma menção especial entre os Portugueses, pois todas podem ser totalmente melhoradas e ganham um companheiro de armas com o Rabadoquim, além de um importante aumento de precisão com o Arcabuz. Seus Monges são muito bons, faltando apenas a Iluminação. Mais uma vez, o desconto de ouro é útil aqui, já que essas unidades consomem muito ouro.",
+  "A economia portuguesa é forte tanto no início quanto no fim do jogo. No início, os coletores geram 0,33 de madeira por comida, o que dá um impulso ao suprimento inicial de madeira. Mais adiante, eles têm a Feitoria, que fornece um fluxo contínuo de recursos. É um prédio muito útil, com uma variedade de usos em qualquer modo de jogo, especialmente em mapas com recursos limitados. Além disso, as tecnologias dos Portugueses e de seus aliados são pesquisadas 25% mais rápido, o que lhes permite manter a vantagem tecnológica sobre as outras civilizações.",
+  "No entanto, os Portugueses têm algumas fraquezas. Sua infantaria sente muita falta dos Escudeiros, pois isso significa perder um importante bônus de velocidade. Além disso, os Portugueses não têm as melhorias finais de todas as suas unidades montadas e de cerco terrestre, a saber, não têm o Hussardo, o Paladino, o Besteiro Montado Pesado, o Aríete de Cerco, o Onagro de Cerco nem o Escorpião Pesado. Não têm nem as Táticas Partas. No entanto, a falta do Escorpião Pesado não os incomoda muito, já que sua unidade única do Castelo cumpre um papel semelhante. Além disso, Onagros com Engenharia de Cerco e Fidalgos totalmente melhorados são utilizáveis como sempre, e os Portugueses ainda têm desconto neles. Por fim, a falta de Cadafalsos e de Seteiras limita o potencial do Castelo e das Torres de Menagem, respectivamente.",
+  "No geral, os Portugueses são uma civilização muito flexível, com grande variedade de unidades fortes. Sua força naval é excepcional, enquanto suas forças terrestres têm muita versatilidade. O plano de jogo em terra deve ser tirar proveito dessa versatilidade."
+ ],
+ "bonus": [
+  "#uu",
+  "Rabadoquim: Unidade de cerco de pólvora com função semelhante à do Escorpião.",
+  "Caravela: Navio de guerra que causa dano que atravessa os alvos, como o Escorpião.",
+  "#ut",
+  "Circunavegação: Define o mapa inteiro como explorado, e os Navios são treinados +33% mais rápido.",
+  "Arcabuz: As unidades de pólvora conseguem acompanhar alvos em movimento.",
+  "#cb",
+  "Todas as unidades custam –20% de ouro.",
+  "Todos os navios têm +10% de pontos de vida.",
+  "Coletores geram madeira além de comida (0,33 de madeira por comida).",
+  "#tb",
+  "Todas as tecnologias (exceto avanços de Idade) são pesquisadas 25% mais rápido."
+ ],
+ "historia": [
+  "Assim como a da Espanha, a história medieval de Portugal pode ser dividida em três capítulos principais: a expansão do reino visigodo após a desintegração do Império Romano, o surgimento da Ibéria islâmica e a reconquista pelos reinos cristãos da Ibéria. Principalmente durante o terceiro capítulo, a história dos Portugueses e a dos Espanhóis divergiram uma da outra, resultando em duas culturas distintas.",
+  "A Reconquista da Península Ibérica foi iniciada por Pelágio, um nobre visigodo que se rebelou com sucesso contra os conquistadores muçulmanos por volta de 722 d.C. Com esse ato, foi o primeiro a restabelecer uma base cristã, a saber, o reino das Astúrias. Nos dois séculos seguintes, os sucessores de Pelágio expandiriam seu domínio sobre a parte noroeste da península. Mais notavelmente, em 868 d.C., Vímara Peres conquistou a cidade de Portucale (atual Porto) e a região ao redor. Como gesto de gratidão, o rei Afonso III o nomeou Conde de Portugal. Isolado geograficamente e, como região de fronteira, longe da corte real, o Condado Portucalense gozava de um grau relativamente alto de autonomia política. Culturalmente, o desenvolvimento da língua portuguesa revelou uma diferença em relação a Leão, o Estado sucessor das Astúrias, do qual o Condado era vassalo. Como resultado, o sentimento de identidade própria estimulou o desejo dos portugueses de obter independência de fato em relação a Leão. Isso foi alcançado, por fim, entre 1128 d.C. e 1143 d.C., quando Afonso Henriques se revoltou contra sua mãe, a condessa de Portugal, e contra o rei de Leão. No século seguinte, os portugueses expandiram seu território mais ao sul. Afonso Henriques aproveitou o colapso do Califado Omíada de al-Andalus para obter grandes ganhos territoriais. Com a ajuda de um exército de cruzados de passagem, conseguiu tomar a cidade de Lisboa em 1147 d.C. O Algarve, a região mais ao sul, foi finalmente conquistado em 1250 d.C., permitindo que Portugal consolidasse suas fronteiras naturais. Desde então, os limites do país são relativamente estáveis. A economia portuguesa tradicionalmente se concentrava na pesca e na agricultura. Além disso, o reino possuía uma das fontes mais ricas de cobre e estanho da Europa medieval. Com a incorporação da região do Algarve, vinho e sal puderam ser exportados para a Inglaterra e Flandres. A partir do século XIV, o comércio, especialmente o marítimo, tornou-se ainda mais importante. O rei Afonso IV (1291 d.C. - 1357 d.C.) e o infante Dom Henrique (1394 d.C. - 1460 d.C.) investiram pesadamente na marinha portuguesa e em missões exploratórias. Por isso, o Infante Dom Henrique é amplamente visto como o principal iniciador da Era dos Descobrimentos. Ele não só supervisionou o desenvolvimento da caravela, um navio leve e rápido, como também patrocinou pessoalmente muitas expedições ao continente africano, lançando as bases do Império Português. A imensa rede comercial criada pelas missões de exploração inaugurou a era de ouro de Portugal. Entre os séculos XV e XVI, o exército português seria um dos mais avançados tecnologicamente do mundo, fazendo amplo uso de armas de pólvora. No entanto, a riqueza obtida com o comércio também foi usada para patrocinar avanços nas artes e nas ciências. Eruditos e artistas foram atraídos para Portugal de toda a Europa e deram início a um Renascimento português singular. Durante a maior parte do Período Moderno Inicial, Portugal continuaria sendo uma grande potência econômica, política e cultural."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Têm acesso à linha da Balsa de Demolição.",
+    "Com o patch 4.8:",
+    "As Seteiras foram removidas da árvore tecnológica.",
+    "O custo em madeira das Feitorias foi substituído por custo em pedra (250 de madeira → 250 de pedra)",
+    "O fluxo de comida e madeira da Feitoria aumentou (0,7 de comida, 0,7 de madeira → 0,8 de comida, 0,8 de madeira por segundo); o fluxo de pedra diminuiu (0,45 de pedra → 0,25 de pedra por segundo).",
+    "O alcance mínimo dos Rabadoquins aumentou (0 (Nenhum) → 1) e seu bônus de ataque anti-infantaria de +1 foi removido."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "O Arcabuz tem um efeito menor nas unidades de pólvora; o modificador de velocidade foi reduzido em 75%.",
+    "Com o patch 5.2, o modificador de velocidade do Arcabuz para Canhões e Torres de Bombardeio foi removido (de +0,5).",
+    "Com o patch 5.7:",
+    "O modificador de velocidade do Arcabuz para Canhões e Torres de Bombardeio é +0,2.",
+    "O dano dos projéteis secundários dos Rabadoquins aumentou (1 → 2) ao acertar.",
+    "A Cartografia foi efetivamente removida do jogo (agora é pesquisada automaticamente após a construção de um Mercado). Antes dessa atualização, os Portugueses a obtinham de graça desde a Idade das Trevas. No entanto, o bônus de equipe dos Portugueses ainda compartilha a Linha de Visão de todos os aliados desde o início dos jogos de equipe, enquanto todas as outras civilizações precisam construir um Mercado para compartilhar a sua."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Com a atualização 35584, o fluxo de recursos das Feitorias aumentou (0,8 de comida, 0,8 de madeira, 0,45 de ouro, 0,25 de pedra → 1,6 de comida, 1,0 de madeira, 0,7 de ouro, 0,3 de pedra por segundo).",
+    "Com a atualização 39284, o desconto de ouro nas unidades aumentou (-15% de ouro → -20% de ouro).",
+    "O custo da Caravela foi ajustado para manter um custo de 34 de ouro após o desconto.",
+    "Com a atualização 42848, novo bônus de civilização: todas as tecnologias são pesquisadas 30% mais rápido."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 47820, os projéteis secundários do Rabadoquim que erram o alvo também causam 100% de dano."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 51737, a velocidade dos projéteis dos Rabadoquins aumentou (5,5 → 7,5).",
+    "Com a atualização 54480, os pontos de vida das Feitorias diminuíram (5.200 → 2.700)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 61321:",
+    "O fluxo de madeira das Feitorias diminuiu (1,0 de madeira → 0,7 de madeira por segundo); o fluxo de ouro aumentou (0,7 de ouro → 1,0 de ouro por segundo).",
+    "Os Rabadoquins agora são resistentes a ataques que ignoram armadura, de forma semelhante aos prédios.",
+    "Com a atualização 73855:",
+    "Como todas as equipes em jogos de equipe começam com visão compartilhada por padrão, o bônus de civilização de pesquisa mais rápida passou a ser o bônus de equipe deles, sendo reduzido no processo (30% → 25% mais rápido).",
+    "Novo bônus de civilização: Coletores geram 0,33 de madeira por comida coletada.",
+    "Com a atualização 81058:",
+    "Rabadoquins reformulados:",
+    "Os projéteis primários causam 16 (não Elite)/20 (Elite → 7/9) de dano. Os projéteis secundários causam o mesmo que o projétil principal (antes 2).",
+    "Dispara mais projéteis (5 (ambos) → 6 (não Elite)/7 (Elite)), a precisão foi reduzida (50% → 0%) e a dispersão foi reduzida (0,75 → 0,25).",
+    "+1 de ataque bônus contra Infantaria adicionado apenas para o Elite, +1 de ataque bônus contra Todos os Prédios adicionado para ambos.",
+    "A melhoria Caravela de Elite foi modificada (750 de comida, 475 de ouro → 700 de comida, 525 de ouro).",
+    "Com o hotfix 82587, os Rabadoquins recebem diversas correções:",
+    "Os projéteis secundários dos Rabadoquins foram removidos, tornando todos os projéteis primários. Isso garantiu que todos os projéteis recebessem bônus/penalidades de elevação e que os Rabadoquins de Elite convertidos causassem o dano pretendido, em vez do dano dos Rabadoquins sem melhoria.",
+    "Projéteis que erram causam 100%.",
+    "Disparam menos projéteis (6 (não Elite)/7 (Elite) → 5/6) adicionais (mas primários), e a dispersão é 0,6.",
+    "Recebem +1 de ataque contra Escaramuçadores.",
+    "Corrigidos problemas que impediam a dispersão correta dos projéteis e faziam os projéteis passarem entre as unidades sem acertá-las."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Com a atualização 87863, o custo da Feitoria aumentou (250 de ouro, 250 de pedra → 350 de ouro, 300 de pedra)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 99311, o dano do Rabadoquim (de Elite) diminuiu de 7 (9) para 6 (8). O dano bônus do Rabadoquim (de Elite) contra infantaria e escaramuçadores aumentou de 1 para 2."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 125283,",
+    "O tempo de treinamento da Caravela (de Elite) foi reduzido de 36 segundos para 25 segundos.",
+    "O tempo de treinamento do Rabadoquim aumentou de 21 segundos para 25 segundos."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, os pontos de vida do Rabadoquim não Elite foram reduzidos de 60 → 50."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123:",
+    "A Carraca foi substituída pela Circunavegação.",
+    "Perdem o acesso à linha da Balsa de Demolição."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Perdem o acesso aos Arqueiros Montados e ganham acesso aos Besteiros Montados.",
+    "Perdem o acesso à Redenção."
+   ]
+  }
+ ],
+ "trivia": [
+  "A imagem da interface do usuário deles na Definitive Edition é uma Caravela, seu navio único.",
+  "Antes da Definitive Edition, os cantos inferiores esquerdo e direito da barra de navegação na interface do usuário traziam azulejos azuis, uma forma de trabalho em ladrilhos de cerâmica pintados e vidrados com estanho, típica da Espanha e de Portugal. O meio da barra de navegação mostrava o tradicional brasão de armas real português.",
+  "O brasão de armas da HD Edition também é usado como ícone da civilização portuguesa na Definitive Edition.",
+  "Vasco da Gama é o único herói disponível no Editor de Cenários com tema dos Portugueses.",
+  "Os Portugueses foram a primeira civilização de Age of Empires II a ter um prédio único: a Feitoria.",
+  "Junto com os Boêmios, os Portugueses são a única civilização cuja unidade única do Castelo não pode ser curada por um Monge e também não pode ser convertida por monges que não tenham pesquisado a Redenção.",
+  "Antes do lançamento de Dynasties of India, os Portugueses eram a única civilização com um navio único que tinha acesso tanto aos Navios de Fogo quanto aos Navios de Demolição; depois disso, os Dravidianos também passaram a ter a mesma característica.",
+  "Antes da estreia dos Boêmios, os Portugueses eram a última civilização introduzida com foco em unidades de pólvora.",
+  "Com aliados Búlgaros (que dão Ferrarias trabalhando 80% mais rápido), Lituanos (que dão Mosteiros trabalhando 20% mais rápido) e Malineses (que dão Universidades trabalhando 80% mais rápido), os Portugueses conseguem pesquisar quase todas as tecnologias muito mais rápido do que qualquer outra civilização do jogo.",
+  "Os navios de guerra portugueses são afetados por todos os bônus militares e tecnologias únicas da civilização: todos custam -20% de ouro, têm +10% de pontos de vida, podem ser melhorados 25% mais rápido, são treinados +33% mais rápido com a Circunavegação e, no caso do Galeão Canhoneiro, ganham projéteis melhores por meio do Arcabuz. O bônus de coleta também ajuda as unidades navais, pois facilita a coleta de madeira no início do jogo.",
+  "Os Portugueses são a única civilização com acesso a um navio único e a um prédio único.",
+  "Os Portugueses, junto com os Francos, os Coreanos, os Jurchéns e os Vietnamitas, são uma das cinco civilizações que têm um bônus direto para seus Arqueiros Montados sem ter acesso às Táticas Partas (no caso deles, os Arqueiros Montados custam menos ouro). Embora os Arqueiros Montados portugueses sejam utilizáveis na Idade dos Castelos, eles também não têm o Arqueiro Montado Pesado, o que os torna, no máximo, unidades situacionais."
+ ]
+}

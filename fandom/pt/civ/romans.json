@@ -1,0 +1,90 @@
+{
+ "tipo": "civ",
+ "titulo": "Romans (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Romans_(Age_of_Empires_II)",
+ "visao": [
+  "Os Romanos são uma civilização europeia do Mediterrâneo em Age of Empires II: Definitive Edition - Return of Rome, baseada no Império Romano do Ocidente, centrado em Roma e Ravena.",
+  "Os Romanos apareceram pela primeira vez como civilização jogável em Age of Empires: The Rise of Rome. A continuação oriental de seu império e de sua cultura é representada em Age of Empires II pelos Bizantinos. Eles também são um dos ancestrais dos Italianos.",
+  "Os Romanos são classificados como uma civilização de infantaria e, além disso, têm Escorpiões muito poderosos, uma marinha potente e cavalaria pesada. Sua infantaria recebe o dobro do efeito das melhorias de armadura da Ferraria, o que é compensado pela falta da Armadura de Placas (deixando a infantaria deles com +1/0 de armadura no fim da partida em comparação com a infantaria genérica). Em vez de ter acesso às melhorias do Espadachim de Duas Mãos e do Campeão, os Romanos têm acesso à melhoria única final do seu Espadachim, o Legionário, que pode ser visto como uma versão mais resistente do Campeão e muito mais barata de melhorar por completo. A cavalaria deles tem todas as melhorias de que precisa para a Cavalaria Ligeira e o Fidalgo, além de acesso à sua unidade única, o Centurião, que aumenta a eficácia em combate das unidades da linha da Milícia próximas.",
+  "Assim como os Romanos de Age of Empires: The Rise of Rome, eles têm armas de cerco muito potentes, ficando sem apenas o Onagro de Cerco e o Canhão. Em particular, seus Escorpiões Pesados são muito mais baratos em ouro e disparam mais rápido com as Balistas (que também beneficiam a linha da Galé), o que ajuda bastante a compensar o desastroso Campo de Arqueiros. Na marinha, eles têm quase todas as melhorias de que precisam, e a linha da Galé não só tem um ataque adicional com as Balistas, como também é mais resistente do que a da maioria das civilizações. Seus Monges são medianos: embora tenham a Redenção para responder ao Canhão inimigo, a falta da Santidade faz com que morram facilmente para o cerco inimigo, e a falta da Teocracia deixa os Monges com usos muito limitados na Idade Imperial. A economia é sólida, já que os Aldeões trabalham 5% mais rápido e só ficam sem a Mineração Sub. de Pedra e a Serra de Dois Homens.",
+  "Os Romanos têm fraquezas notáveis. Assim como sua contraparte de Age of Empires: The Rise of Rome, o Campo de Arqueiros é terrível, sem a Braçadeira, o Anel de Arqueria, o Arbalesteiro e as Táticas Partas. A falta da Braçadeira também prejudica a linha da Galé, que ainda é menos móvel por não ter a Doca Seca. A linha da Milícia tem durabilidade maior graças ao dobro do efeito das melhorias de armadura da infantaria. Por isso, eles apostam em unidades de qualidade, e não em quantidade, bem diferente de seus adversários da vida real, os Godos. A cavalaria também está longe da perfeição, sem nenhuma das melhorias finais de unidade nem unidade regional. A unidade única do Castelo ocupa o papel do Paladino, com a vantagem adicional do efeito de aura e a desvantagem do custo. A tecnologia única da Idade Imperial, Comitatenses, é bem interessante: faz as unidades pesadas deles (as linhas dos Espadachins, do Cavaleiro e do Centurião) serem treinadas 50% mais rápido e dá um golpe extra de +5 de ataque de investida durante 20 segundos, reforçando de novo o tema da qualidade sobre a quantidade. Além disso, os Romanos não têm a Heresia, o que deixa sua composição de exército, relativamente cara, vulnerável à conversão. As defesas são irregulares: embora tenham Torres de Menagem, a Arquitetura e Muralhas Fortificadas, faltam Seteiras, Cadafalsos, Tiro Aquecido e a Torre de Bombardeio."
+ ],
+ "bonus": [
+  "#uu",
+  "Legionário: Unidade de infantaria resistente. Substitui as melhorias do Espadachim de Duas Mãos e do Campeão.",
+  "Centurião: Unidade de cavalaria pesada que aumenta a velocidade de ataque e de movimento das unidades próximas da linha da Milícia.",
+  "#ut",
+  "Balistas: Os Escorpiões disparam 33% mais rápido, e a linha da Galé tem +2 de ataque.",
+  "Comitatenses: A linha da Milícia, a linha do Cavaleiro e os Centuriões são treinados 50% mais rápido e recebem +5 de ataque de investida durante 20 segundos.",
+  "#cb",
+  "Aldeões coletam, constroem e consertam 5% mais rápido.",
+  "A linha da Galé e o Drómon têm +1/+1 de armadura.",
+  "A infantaria recebe o dobro do efeito das melhorias de armadura da Ferraria.",
+  "Escorpiões custam -50% de ouro.",
+  "#tb",
+  "O alcance mínimo da linha do Escorpião é reduzido para 1."
+ ],
+ "historia": [
+  "Com a morte do imperador Teodósio I em 395 d.C., o Império Romano foi dividido em dois pela última vez. Inúmeros problemas e mudanças atingiram Roma e a Europa como um todo nessa época. Décadas de instabilidade interna e de guerra civil haviam corroído o Império por dentro, enquanto as migrações dos Hunos vindas do leste desencadearam uma reação em cadeia que fez onda após onda de migrantes germânicos e alanos avançar rumo às fronteiras romanas no Reno e no Danúbio. Em 395, apesar de acostumada a séculos de supremacia militar, Roma estava mal preparada para enfrentar essas ameaças. As outrora formidáveis fortificações de fronteira estavam em ruínas, as outrora numerosas legiões estavam mal pagas e com poucos soldados, e as outrora prósperas terras imperiais estavam devastadas e precisavam urgentemente de reformas. O exército romano foi forçado a mudar sua estratégia de defesa: se antes era capaz de defender tudo o tempo todo, a nova estratégia era guardar as fronteiras com uma força simbólica e contar com uma reserva móvel de elite para responder rapidamente a qualquer ameaça que ultrapassasse a fronteira. Para piorar, muitos dos vizinhos do norte de Roma já haviam forçado a passagem pela fronteira e se estabelecido em território romano no início do século V, fosse como invasores hostis, fosse como federados aliados, mercenários a quem o Império fornecia terras e dinheiro em troca de serviço militar. Esses federados, embora úteis em momentos de aperto, passaram a representar um problema de longo prazo. Muitas vezes sem querer se assimilar à cultura e à lei romanas, eram na prática povos independentes, cujas lealdades mudavam por capricho e que drenavam enormemente as finanças de Roma. Federados descontentes podiam se rebelar; os Visigodos, por exemplo, chegaram a saquear Roma em 410 e tomar boa parte da Gália (a atual França). À medida que o século V avançava, Roma enfrentou uma nova ameaça: o Império Huno, uma enorme confederação de povos germânicos, alanos e hunos que se estabelecera na Panônia e na Germânia e passou a atacar as fronteiras romanas de forma constante. Esse rival atingiu seu apogeu sob Átila, que pilhou boa parte dos Impérios do Oriente e do Ocidente antes de marchar sobre o norte da Itália e quase saquear Roma. Fontes contemporâneas atribuem ao papa em exercício, Leão I, a intervenção que convenceu Átila a recuar, embora a fome e a peste em seus exércitos, conforme a campanha se arrastava, provavelmente tenham pesado mais do que a ameaça de retribuição divina. Após a morte de Átila em 453 d.C., o Império Huno se fragmentou, rompendo o equilíbrio de poder entre a confederação huna e Roma e seus poucos aliados germânicos. Governantes ineficazes, uma economia em colapso e a escassez de soldados deixaram o Império Romano do Ocidente, menos defensável e mais pobre, incapaz de impedir que grupos invasores arrancassem territórios imperiais. Enquanto os Vândalos tomavam o celeiro do Império no norte da África, generais bárbaros ambiciosos mostravam sua força diante da corte imperial. Por fim, um chefe germânico, Odoacro, depôs o último imperador romano do Ocidente em 476, encerrando a era do domínio romano no Ocidente."
+ ],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Os Romanos são a única civilização cujos Escorpiões se beneficiam da Balística.",
+    "Eles têm acesso ao Incêndio.",
+    "Não têm toda a linha da Balsa de Demolição.",
+    "Com a atualização 87863:",
+    "Os Romanos são habilitados para o jogo ranqueado.",
+    "Bônus de civilização de +1 de ataque da linha da Galé removido.",
+    "O bônus de civilização de +1/+1 de armadura para Galés de Guerra e +2/+2 para Galeões e Drómons mudou para +1/+1 de armadura para a linha da Galé e os Drómons.",
+    "O efeito das Balistas na linha da Galé mudou de +33% de velocidade de ataque para +2 de ataque; o efeito nos Escorpiões não mudou.",
+    "A posição da formação do Centurião foi movida para trás das unidades de infantaria, em vez de na frente delas.",
+    "Com a atualização 93001, os pontos de vida do Centurião (apenas o não Elite) foram reduzidos de 120 para 110."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "O efeito de aura do Centurião para ataque mais rápido da linha da Milícia foi reduzido de 25% (33%) para 20%."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 125283, todos os Escorpiões se beneficiam da Balística. Por isso, o bônus foi reescrito."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, eles perdem o acesso ao Incêndio."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015, o bônus de civilização de Escorpiões custarem menos ouro foi reduzido de -60% para -50%."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, a Balsa de Demolição e o Navio de Demolição foram adicionados à árvore tecnológica deles."
+   ]
+  }
+ ],
+ "trivia": [
+  "O ícone da civilização romana (um escudo com uma águia) é baseado nas insígnias de escudo usadas pela guarda real dos Palatini (que substituiu os Pretorianos) no fim do Império Romano do Ocidente, em especial pelos Jovianos e pelos Herculianos.",
+  "A imagem da interface do usuário retrata a estátua de mármore de corpo inteiro do primeiro imperador romano, Augusto César, datada do século I d.C.",
+  "Embora tenham sido disponibilizados no jogo ranqueado para criadores de conteúdo na prévia para criadores de conteúdo, no lançamento os Romanos só podiam ser jogados inicialmente em partidas de um jogador e em partidas multijogador não ranqueadas. Em 26 de maio de 2023, anunciou-se que também seriam disponibilizados no ranqueado em junho de 2023. Em 28 de junho de 2023, junto com a atualização 87863, os Romanos foram disponibilizados na escada ranqueada.",
+  "Antes dessa atualização, também era impossível obtê-los pela opção de civilização aleatória em partidas multijogador não ranqueadas.",
+  "Esta civilização é a terceira civilização romana da franquia, depois dos Romanos do Age of Empires original e dos Bizantinos em Age of Empires II.",
+  "Os Romanos de Age of Empires II compartilham muitos pontos fortes e fracos com sua contraparte do primeiro jogo, já que ambos têm infantaria, marinha e cerco relativamente fortes, com cavalaria razoável. Assim como sua contraparte de Age of Empires, os Romanos de Age of Empires II também têm opções de unidades do Campo de Arqueiros relativamente fracas.",
+  "Além disso, os Romanos de Age of Empires II usam o mesmo tema musical de civilização que seus equivalentes do primeiro jogo.",
+  "O modelo da Maravilha é reaproveitado do Anfiteatro, embora exista no jogo um prédio distinto chamado Coliseu.",
+  "O modelo do Castelo lembra um par de portões fortificados de um Castra ligados por muralhas, com um dos portões tendo um par de torres de paredes arredondadas por fora e o outro, um par de torres retangulares. Castelos assim podem ser encontrados por toda a Europa, especialmente nas fronteiras distantes do Império, como na Britânia (Inglaterra) ao longo da Muralha de Adriano, na Hispânia (Espanha), na Germânia (Alemanha) etc.",
+  "O tema musical apresenta no início um instrumento greco-romano semelhante a uma gaita de foles, chamado aulos/tibia. Ele compartilha esse tema com os Romanos de Age of Empires, já que ambos os temas foram introduzidos ao mesmo tempo.",
+  "O papa Leão I é o único herói disponível no Editor de Cenários com tema dos Romanos (do Ocidente)."
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "tipo": "civ",
+ "titulo": "Maya (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Maya_(Age_of_Empires_II)",
+ "visao": [
+  "Os Maias (chamados de Mayans antes da atualização 141935) são uma civilização nativa americana introduzida em Age of Empires II: The Conquerors. Focam em arqueiros, ou, mais precisamente, arqueiros a pé.",
+  "Os Maias aparecem como nativos menores em Age of Empires III e como opção de revolução para os Mexicanos na Definitive Edition.",
+  "A maior força dos Maias é a economia. Eles têm um ótimo bônus no início do jogo, com um Aldeão adicional, um forte bônus de longo prazo, com recursos que duram mais, e o bônus de equipe facilita muito para eles cercarem-se totalmente com muralhas e proteger a economia.",
+  "Sua outra grande força são as unidades à distância. As unidades da linha do Arqueiro têm desconto de 10%/20%/30% nas Idade Feudal/Idade dos Castelos/Idade Imperial, enquanto os Escaramuçadores ganham um projétil adicional com os Lançadores de Dardos com Hul'che. O Arqueiro Plumado, a unidade única maia, é uma versão mais resistente e mais rápida da linha do Arqueiro. Para apoiar os arqueiros, os Maias têm Alabardeiros e Guerreiros Águia de Elite totalmente melhorados, e estes últimos aproveitam muito os +40 pontos de vida dos Holcans.",
+  "No entanto, os Maias têm várias fraquezas notáveis. Eles não têm nenhum tipo de unidade montada nem de pólvora. Isso, somado à falta de Redenção, significa que os Maias têm pouquíssimas respostas aos Onagros inimigos. Antes de The Last Chieftains, a falta de Galeões Canhoneiros deixava a marinha deles sem condições de derrubar fortificações inimigas, embora agora tenham Galeões Catapulta. Por fim, a linha do Espadachim não tem a melhoria de Campeão nem os Perpontes."
+ ],
+ "bonus": [
+  "#uu",
+  "Arqueiro Plumado: Arqueiro a pé veloz, com muitos pontos de vida e armadura perfurante, mas ataque baixo.",
+  "#ut",
+  "Lançadores de Dardos com Hul'che: Os Escaramuçadores lançam um projétil adicional, que causa um ataque perfurante.",
+  "Holcans: Guerreiros Águia com +40 pontos de vida.",
+  "#cb",
+  "Começa o jogo com um Batedor Águia.",
+  "Começa o jogo com +1 Aldeão, mas com -50 de comida.",
+  "Os recursos duram 15% mais.",
+  "Arqueiros a pé (exceto Escaramuçadores) são 10%/20%/30% mais baratos nas Idade Feudal/Idade dos Castelos/Idade Imperial.",
+  "#tb",
+  "Muralhas e portões (tanto de Paliçada quanto de Pedra) são 50% mais baratos."
+ ],
+ "historia": [
+  "Os maias ocuparam a península de Yucatán, o atual território de Honduras e o da Guatemala. Sua origem remonta talvez ao segundo milênio a.C., mas atingiram o auge entre 600 e 900 d.C. Embora vivessem em terras de valor agrícola marginal, criaram monumentos e centros cerimoniais quase tão impressionantes quanto os do Egito. A extensão das construções cerimoniais surpreende, porque sua religião era relativamente simples. Sua arquitetura também era menos desenvolvida, embora inegavelmente impressionante, em comparação com os avanços contemporâneos feitos em outras partes do mundo. Eles inventaram uma língua escrita única que só hoje está sendo decifrada. Três livros maias sobrevivem até o presente, restos de um número muito maior destruído por europeus que temiam que contivessem heresia.",
+  "Os maias eram muito competentes em matemática e astronomia. O entendimento e a previsibilidade dos movimentos das estrelas e dos planetas eram essenciais para o cálculo de seu calendário e a datação das cerimônias importantes. Viviam em pequenos povoados que não sobreviveram, mas se reuniam em seus centros para eventos importantes. Guerreiros nobres e sacerdotes controlavam sua sociedade. Os maias entraram em declínio no século X, talvez por causa de terremotos ou erupções vulcânicas. Muitos de seus importantes locais cerimoniais foram então abandonados. Guerreiros do centro do México invadiram então seu território, e eles se dividiram em pequenos agrupamentos de cidades na floresta tropical. O último centro maia foi capturado pelos espanhóis no século XVII, mas até dois milhões de pessoas de descendência maia vivem hoje em Yucatán."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "A civilização se chama Mayans."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Agora começam com um Batedor Águia em vez de um Guerreiro Águia.",
+    "Flechas de Obsidiana introduzidas. Dão à linha do Arqueiro um bônus de +4 de ataque contra Prédios Comuns.",
+    "O custo dos Arqueiros Plumados aumentou (46 de madeira, 46 de ouro → 50 de madeira, 50 de ouro).",
+    "O custo de comida da melhoria Arqueiro Plumado de Elite aumentou (500 de comida → 700 de comida).",
+    "O cultivo é ~14% / 10,5% / 6,5% mais lento sem melhorias / com Carrinho de Mão / com Carroça de Mão, respectivamente (antes ~2,5% / 5,5% / 2,5%)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Os Batedores Águia agora ficam disponíveis na Idade Feudal (antes só estavam disponíveis a partir da Idade dos Castelos).",
+    "O bônus de duração dos recursos diminuiu (20% → 15%).",
+    "Com o patch 4.8:",
+    "As Seteiras foram removidas da árvore tecnológica.",
+    "A linha do Arqueiro ganha um bônus adicional de +6 de ataque contra Defesas de Pedra com as Flechas de Obsidiana (antes não tinha)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Com o patch 5.8, as taxas de cultivo voltaram ao estado de The Conquerors."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Com a atualização 34055, o custo dos Arqueiros Plumados aumentou (50 de madeira, 50 de ouro → 55 de madeira, 55 de ouro).",
+    "Com a atualização 34699, o Aldeão extra deles está atrelado ao Centro da Cidade inicial; assim, em mapas do tipo Nômade, ele aparece quando o Centro da Cidade fica pronto (antes aparecia desde o início).",
+    "Com a atualização 37650, os Suprimentos foram removidos da árvore tecnológica deles.",
+    "Com a atualização 42848, o bônus das Flechas de Obsidiana contra defesas de pedra foi removido (+6 → +0).",
+    "Com a atualização 44725, os Lançadores de Dardos com Hul'che substituem as Flechas de Obsidiana; os Lançadores de Dardos com Hul'che melhoram os Escaramuçadores, fazendo-os lançar um segundo projétil."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 61321, os Peixes e as Armadilhas de Peixe agora são afetados corretamente pelo bônus de civilização maia de recursos mais duradouros (antes não eram afetados)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 141935, a civilização passa a se chamar Maya."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, os Maias ganham acesso aos Galeões Catapulta."
+   ]
+  }
+ ],
+ "trivia": [
+  "O ícone da civilização maia é baseado no glifo maia Men, que significa \"águia\", um dos nomes de dia do calendário Tzolk'in.",
+  "A imagem da interface do usuário na Definitive Edition exibe Kukulkan, uma divindade serpente mesoamericana, como retratada em Yaxchilán.",
+  "Kukulkan, também escrito K'uk'ulkan (\"Serpente Emplumada\"), é o nome de uma divindade serpente mesoamericana. Kukulkan era adorado pelos maias iucatecas da península de Yucatán, no atual México. Kukulkan está intimamente relacionado à divindade Q'uq'umatz do povo k'iche' e a Quetzalcoatl da mitologia asteca.",
+  "Pacal II é o único herói disponível no Editor de Cenários com tema dos Maias.",
+  "O bônus de civilização dos Maias de começar com mais Aldeões é totalmente anulado em mapas ou modos de jogo que permitem apenas um número específico de Aldeões existentes no início do mapa, embora os Maias ainda mantenham a contrapartida de começar com menos recursos, o que representa uma desvantagem.",
+  "Os Maias são uma das civilizações mais fortes em mapas abertos, tanto em partidas 1 contra 1 quanto em jogos de equipe, na posição de flanco, graças ao sólido bônus econômico e às unidades militares, que são resistentes em batalhas longas (os Arqueiros Plumados e os Guerreiros Águia com a tecnologia Holcans). Isso levou a aumentos de preço dos Arqueiros Plumados tanto em The Forgotten quanto na Definitive Edition, mas a linha do Arqueiro deles passou a ter a fama de \"Arbalesteiros de Canhão\", porque, depois de pesquisadas as Flechas de Obsidiana, os arqueiros ficavam extremamente poderosos para derrubar prédios e estruturas defensivas, o que também levou à remoção do dano dobrado contra estruturas defensivas na atualização 42848. As Flechas de Obsidiana acabaram sendo substituídas pelos Lançadores de Dardos com Hul'che na atualização 44725.",
+  "Além disso, os Maias são uma das civilizações de arqueiros mais fáceis para iniciantes. A boa economia e os arqueiros mais baratos são uma grande ferramenta. O Arqueiro Plumado também é um arqueiro fácil de controlar no micro por causa da velocidade, que também lhe dá uma opção de uso contra unidades de arqueria.",
+  "Embora as armas à distância preferidas dos maias da vida real fossem as fundas e os dardos, o foco em arqueiros provavelmente foi dado para distingui-los dos Astecas, a outra civilização mesoamericana introduzida em The Conquerors, cujo design era focado em infantaria.",
+  "Os Maias são a civilização com menos acesso a unidades de cavalaria. Por não terem a Redenção, seus Monges não conseguem converter Estábulos, então só podem treinar Guerreiros Xolotl (como os Astecas e os Incas) se começarem com um no MegaRandom. Ainda podem obter Genitours se tiverem um aliado Berbere e Quipchacos de Elite se um aliado Cumano pesquisar Mercenários Cumanos.",
+  "Desde a atualização 61321, as Armadilhas de Peixe maias são construídas 15% mais rápido, mas isso não é perceptível porque os Navios de Pesca maias trabalham igualmente mais devagar. Para verificar, pode-se converter um Navio de Pesca que não seja maia nem japonês para construir uma Armadilha de Peixe, ou um jogador maia pode colocar a fundação de uma Armadilha de Peixe para ser construída por um aliado.",
+  "Segundo Sandy Petersen, os Maias foram escolhidos em parte para que o conjunto de prédios asteca pudesse ser usado por mais de uma civilização. Como os Astecas já tinham um design voltado para o ataque, os Maias precisavam ser uma civilização econômica. Os Maias foram escolhidos em vez dos Incas porque sua arquitetura era parecida com o conjunto de prédios asteca, eram um inimigo que os Astecas conhecidamente enfrentavam, os conflitos dos Maias com a Espanha duraram séculos, e a doutrina militar maia era mais fácil para Petersen encontrar informações, em comparação com os Incas.",
+  "O bônus dos Maias para os Guerreiros Águia foi escolhido para diferenciá-los dos bônus de infantaria dos Astecas. Petersen escolheu focar nos Arqueiros como unidade principal e também decidiu não dar desconto nos Escaramuçadores, para que fossem \"comparativamente piores\" que os Arqueiros e a civilização não pudesse \"fazer tudo\". Petersen afirma que decidiram não criar para os Maias um substituto do Besteiro com atributos idênticos por falta de mão de obra e por terem que \"escolher as nossas batalhas\" durante o desenvolvimento, já que a equipe de desenvolvimento tinha \"menos de um décimo\" do tamanho da equipe de Age of Empires II.",
+  "Petersen queria que o bônus econômico dos Maias tivesse efeito imediato assim que o jogo começasse, para que jogadores de primeira viagem vissem rapidamente como os Maias eram diferentes, e decidiu por um Aldeão inicial extra. Isso causou certa preocupação em outros desenvolvedores e, depois de um teste de jogo, decidiu-se que era bom demais para ficar como estava. Petersen queria muito que esse bônus continuasse e decidiu reduzir a comida inicial deles em 50 para compensar. O bônus do Aldeão inicial não foi visto como suficiente para uma civilização econômica, e Petersen queria algo duradouro e único, então teve a ideia de fazer os recursos deles durarem mais. Angelo Laudon ficou encarregado de programar esse bônus no jogo. Esse bônus se tornou o segundo favorito de Petersen entre os que ele criou, ficando a falta de casas dos Hunos em primeiro."
+ ]
+}

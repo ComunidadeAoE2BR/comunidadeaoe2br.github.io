@@ -1,0 +1,79 @@
+{
+ "tipo": "civ",
+ "titulo": "Armenians",
+ "url": "https://ageofempires.fandom.com/wiki/Armenians",
+ "visao": [
+  "Les Arméniens sont une civilisation méditerranéenne introduite dans Age of Empires II: Definitive Edition - The Mountain Royals, inspirée de l'Arménie des Bagratides et de l'Arménie cilicienne.",
+  "Les Arméniens sont classés comme une civilisation d'infanterie et navale. Ils disposent de toutes les technologies et unités des Casernes (hors unités régionales). Ils ont aussi une technologie unique de l'Âge impérial qui augmente les points de vie de l'infanterie, à l'exception de la lignée des Lanciers. De plus, ils ont le Prêtre guerrier, qui fonctionne à la fois comme unité d'infanterie et comme Moine (il soigne les unités alliées et ramasse les reliques), ce qui permet aux Arméniens de s'emparer des reliques assez facilement. Ils possèdent en outre toutes les technologies de l'Église fortifiée (le Monastère unique). Côté marine, il leur manque le Nav. incendie rapide, mais leur lignée des Galères et leurs Dromons tirent un projectile supplémentaire. L'effet est négligeable pour la première, qui n'inflige que +1 de dégâts, mais pour les seconds il augmente les dégâts de 20 % (puisque tous les projectiles infligent les mêmes dégâts). Une fois la Flotte cilicienne recherchée, leurs Navires de démolition ont aussi un rayon d'explosion plus grand, et leurs Dromons et leur lignée des Galères gagnent en portée. En combinant ces deux propriétés, le comportement des Dromons arméniens contre les bâtiments ressemble à celui d'un Dromon générique avec les Experts de siège, que les Arméniens n'ont pas, tout en étant meilleur contre les unités. Point notable : ils accèdent aux unités des Casernes un âge plus tôt, à l'exception de l'Homme d'armes et du Condottiere d'un allié italien. Leur unité unique du Château, l'Archer composite, a une précision de base de 100 % et peut ignorer l'armure perforante, sauf contre les navires et les unités de siège. Leur économie en début de partie est également solide, car leurs Charrettes à mule sont non seulement moins chères, mais les technologies qu'elles recherchent (c'est-à-dire les améliorations de bûcheronnage et d'extraction minière) sont 40 % plus efficaces. Leur économie en milieu de partie peut encore être renforcée en construisant leur première Église fortifiée, qui leur offre une relique gratuite.",
+  "En dehors de leur infanterie, de leurs archers à pied, de leur marine et de leurs Moines, les Arméniens sont médiocres dans les autres domaines. Le Camp de tir à l'arc n'a pas de Canonnier à main et leurs Archers de cavalerie sont à la limite de l'inutilisable, faute de l'amélioration d'Archer de cav. lourde, des Tactiques parthes et de la Bague de pouce. L'absence de Canonnier à main n'est pas très grave, puisqu'ils peuvent utiliser des Archers composites, des Arbalétriers lourds ou leur infanterie supérieure pour contrer l'infanterie. L'absence de Bague de pouce pénalise leurs Arbalétriers lourds et leurs Archers composites, mais ce n'est qu'un inconvénient mineur. S'ils ont les Lignes de sang à l'Âge des châteaux, leur cavalerie de l'Âge impérial est médiocre, sans Hussard, sans Paladin ni Barde plaquée. Leur siège est décevant, sans Canon à bombarde, sans Onagre de siège ni Experts de siège. Leurs défenses sont un peu lacunaires, car ils n'ont ni Donjons, ni Meurtrières, ni Architecture, mais ils obtiennent au moins la Tour de Bombarde et les Hourds.",
+  "Pour conclure, les Arméniens disposent de nombreuses stratégies viables grâce à leur bonne économie du début au milieu de partie : ils peuvent lancer une attaque rapide d'infanterie (soutenue par leurs unités de Casernes avancées) ou d'archers (avec les Archers composites), et même passer de l'une à l'autre. Ils peuvent aussi jouer une attaque rapide de Moines, puisqu'ils ont toutes les technologies de l'Église fortifiée, et même tenter une attaque rapide de Chevaliers, envisageable à l'Âge des châteaux. Grâce à leurs bonnes technologies et bonus de Port, ils sont une civilisation forte sur les cartes d'eau et hybrides, tout en restant solides sur les cartes ouvertes grâce à leur économie de début de partie et à leur attaque rapide d'infanterie. En revanche, des armes de siège et une cavalerie de fin de partie médiocres peuvent poser problème sur les cartes fermées, surtout Black Forest. Leur composition d'armée faite d'Archers composites et d'infanterie les rend aussi relativement vulnérables aux compositions ennemies qui utilisent des Onagres de siège et des Béliers de siège."
+ ],
+ "bonus": [
+  "#uu",
+  "Archer composite : archer à pied qui ignore l'armure.",
+  "Prêtre guerrier : fantassin religieux qui peut combattre, porter des reliques et soigner les unités alliées.",
+  "#ut",
+  "Flotte cilicienne : Navires de démolition +20 % de rayon d'explosion ; lignée des Galères et Dromons +1 de portée.",
+  "Reliquaires : infanterie (sauf lignée des Lanciers) +30 points de vie, Prêtres guerriers +100 % de vitesse de soin.",
+  "#cb",
+  "Les Charrettes à mule coûtent 25 % de moins. Les Charrettes à mule remplacent les Camps de bûcherons et les Camps de mineurs.",
+  "Les technologies des Charrettes à mule sont 40 % plus efficaces.",
+  "Les Églises fortifiées remplacent les Monastères, et la première construite reçoit une relique gratuite.",
+  "Fantassin à épée longue et supérieurs, ainsi que la lignée des Lanciers, disponibles un âge plus tôt.",
+  "La lignée des Galères et les Dromons tirent chacun un projectile supplémentaire, qui inflige respectivement 1 d'attaque et l'attaque affichée.",
+  "#tb",
+  "L'infanterie a +2 de champ de vision."
+ ],
+ "historia": [
+  "Au début de la période médiévale, l'Arménie, un État dont l'histoire remontait à près d'un millénaire, se trouvait prise au milieu d'un conflit entre deux géants. Les hostilités avaient repris entre l'Empire romain d'Orient et l'Empire perse sassanide, qui cherchaient tous deux à faire de l'Arménie un État tampon pour décourager les invasions le long de leur frontière nord. Lorsque la puissance romaine déclina, les Perses prirent le dessus, mais leur suzeraineté oppressive, en particulier la persécution des chrétiens arméniens dans le but de répandre le zoroastrisme, provoqua des tensions constantes. Celles-ci culminèrent lors de la bataille d'Avarayr (451), où le magnat Vardan Mamikonian, qui demeure vivant dans la tradition nationale arménienne, mourut en défendant sa patrie. Le Proche-Orient fut changé à jamais au VIIe siècle, lorsque les forces du califat arabe naissant déferlèrent sur le Levant. Affaiblies par des crises internes croissantes et des conflits incessants, la Perse et Byzance, la version médiévale de l'Empire romain d'Orient, furent incapables de repousser les invasions arabes, ce qui entraîna l'effondrement total de la première et la perte de la plus grande partie de ses territoires du Levant et d'Afrique pour la seconde. L'Arménie, jadis convoitée par les deux puissances, fut alors conquise par les armées du nouveau califat omeyyade. Mais l'histoire se répéta : la domination oppressive d'un étranger provoqua de nouveau des rébellions violentes. Après que le califat abbasside eut remplacé le califat omeyyade, l'Arménie dériva peu à peu vers l'autonomie. À la fin du IXe siècle, l'équilibre des forces avait de nouveau changé. Une Byzance revigorée avait réduit la puissance abbasside le long de la frontière, offrant à l'Arménie l'occasion de se libérer de la domination étrangère. Ashot Ier (IXe siècle), de la famille des Bagratides, s'allia habilement aux Byzantins et devint le premier roi d'Arménie depuis quatre siècles. Le jeune royaume arménien resta dans une position précaire et fut envahi à plusieurs reprises par les vassaux du califat, mais il se stabilisa peu à peu au Xe siècle, tirant parti de la reprise des routes commerciales lucratives et de la fortune politique de ses puissants voisins. Les ennuis revinrent pourtant au XIe siècle, lorsque les Byzantins cherchèrent à incorporer pleinement l'Arménie à leur domaine. Au même moment, d'immenses invasions de Turcs seldjoukides ébranlèrent le Moyen-Orient, redéfinissant en profondeur l'équilibre des forces et ravageant une grande partie de la région. Tandis que les incursions seldjoukides déchiraient l'Arménie, Byzance en incorpora, bien que de façon lâche, les morceaux restants. Ces bouleversements provoquèrent une migration massive d'Arméniens vers la Cilicie, dans le sud-est de l'Anatolie, où ils établirent un nouvel État à la périphérie de l'Empire byzantin. Fait crucial, ces invasions nomades amenèrent aussi les Arméniens à intégrer des cohortes d'archers composites dans leurs armées, comme parade face aux grandes forces montées. L'Arménie cilicienne se trouva d'abord dans une position précaire, mais cela changea vite lorsque les croisades poussèrent des milliers de soldats européens à attaquer les Seldjoukides et les États islamiques voisins en Palestine et au Levant. Les Arméno-Ciliciens s'allièrent aux croisés et combattirent à leurs côtés à plusieurs reprises contre leurs ennemis communs. Byzance forma de nouveaux projets sur la région au XIIe siècle, mais sous la direction de Thoros II le Grand, les Arméno-Ciliciens l'emportèrent. Alors que les invasions mongoles du XIIIe siècle sonnaient le glas de nombreux États de la région, l'Arménie cilicienne s'allia sagement aux Mongols, mais lutta ensuite contre le sultanat mamelouk d'Égypte et de Syrie, en pleine ascension. La goutte d'eau pour le royaume meurtri fut l'invasion de Tamerlan en 1400, qui le réduisit à une petite entité coincée entre les superpuissances montantes à venir."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "À la sortie, les Dromons tiraient le nombre générique de projectiles, soit 5. Avec la mise à jour 99311, ils tirent un projectile supplémentaire, comme la lignée des Galères.",
+    "À la sortie, les technologies des Charrettes à mule étaient 25 % plus efficaces. Avec la mise à jour 99311, elles sont 40 % plus efficaces.",
+    "À la sortie, la Flotte cilicienne augmentait le rayon d'explosion des Navires de démolition de 33 %. Avec la mise à jour 99311, l'augmentation est de 20 %.",
+    "Les Arméniens ont accès au Chantier naval et n'ont pas accès au Bélier de siège.",
+    "L'Archer composite d'élite a 45 points de vie."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 111772, les Arméniens perdent l'accès au Chantier naval."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 177723 :",
+    "Les Arméniens gagnent l'accès au Bélier de siège.",
+    "L'Archer composite d'élite a 50 points de vie."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, les Arméniens gagnent l'accès à la Grue à poulie."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation s'inspire des armoiries de la maison Bagratuni, de la dynastie éponyme, qui régna sur l'Arménie d'environ 885 à 1045.",
+  "L'image de l'interface utilisateur représente l'Arevakhach (croix solaire), un ancien symbole national et culturel de l'Arménie.",
+  "La Merveille arménienne est la cathédrale d'Etchmiadzin à Vagharshapat, en Arménie. Son modèle s'inspire d'une reconstruction ultérieure de l'édifice, achevée après la période médiévale.",
+  "Le Château arménien est la forteresse de Yılankale (nom actuel en turc ; en arménien : Levonkla).",
+  "Les Arméniens sont la première civilisation à avoir un archer à pied pour unité unique depuis l'arrivée des Vietnamiens dans Rise of the Rajas.",
+  "Les Arméniens sont l'une des cinq civilisations qui ont accès à une unité générique plus tôt que les autres civilisations, les quatre autres étant les Bourguignons, les Coumans, les Bohémiens et les Khitan (Cavalier, Bélier/Bélier renforcé, Canonnier à main et Archer de cav. lourde, respectivement). Dans le cas des Arméniens, ils ont accès aux améliorations des lignées des Miliciens et des Lanciers un âge plus tôt (dès l'Âge féodal).",
+  "Cela signifie aussi que les Arméniens sont la seule civilisation capable d'entraîner plus d'un type d'unité militaire à l'Âge sombre.",
+  "Les Arméniens sont l'une des deux seules civilisations capables de construire des Tours de Bombarde sans avoir le Donjon, avec les Tatars.",
+  "Si le Dromon n'est pas considéré comme une unité à poudre, les Arméniens sont la seule civilisation qui ne peut entraîner aucune unité à poudre mais peut construire des Tours de Bombarde.",
+  "Les héros suivants disponibles dans l'éditeur de scénarios s'inspirent des Arméniens : Ivane, Mleh, Stephan, Thoros et Zakare.",
+  "Les Arméniens utilisent le style architectural méditerranéen, bien que l'architecture arménienne médiévale soit distincte.",
+  "Dans Return of Rome pour Age of Empires, comme les Arméniens ne figurent pas parmi les civilisations, la civilisation perse a servi de substitut dans le quatrième scénario de la campagne de Trajan. La civilisation perse reflète leur influence sur l'Arménie durant l'Antiquité, par opposition à l'influence byzantine sur l'Arménie durant la période médiévale.",
+  "Historiquement, les Arméniens étaient réputés pour leur usage de l'archerie montée et de la cavalerie lourde depuis l'Antiquité ; les royaumes arméniens fournissaient même à l'Empire sassanide de la cavalerie comme troupes d'élite. Les Arméniens continuèrent d'employer la cavalerie de tir et de choc à l'époque médiévale, où elle joua un rôle crucial dans la défense de leur patrie contre les Turcs seldjoukides et la dynastie abbasside ; l'Arménie cilicienne adopta les tactiques et l'équipement de cavalerie lourde des croisés francs. Malgré cela, les archers de cavalerie et la cavalerie arméniens sont médiocres, privés de technologies importantes sur toute la ligne.",
+  "Bien que le chameau de Bactriane soit indigène du nord du Caucase et que les Arméniens l'aient historiquement utilisé à des fins militaires et domestiques, les Arméniens n'ont pas accès au Chamelier.",
+  "Bien que l'Arménie soit enclavée, l'Arménie cilicienne disposait historiquement d'une flotte qui était engagée par les croisés en Méditerranée. Cela peut expliquer pourquoi leur marine est supérieure à la moyenne. En raison du lien avec l'Empire byzantin, ils ont aussi accès aux Dromons."
+ ]
+}

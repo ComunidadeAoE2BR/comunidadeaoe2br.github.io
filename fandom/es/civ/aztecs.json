@@ -1,0 +1,117 @@
+{
+ "tipo": "civ",
+ "titulo": "Aztecs (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Aztecs_(Age_of_Empires_II)",
+ "visao": [
+  "Los Aztecas son una civilización nativa americana introducida en Age of Empires II: The Conquerors, basada en el imperio homónimo situado en el actual México. Se centran en la infantería y los Monjes.",
+  "La mayor fortaleza de los Aztecas es su capacidad para producir unidades militares más rápido que sus rivales. Esto se debe en parte a su mayor ritmo de producción en todos los edificios militares, pero también a su economía. La economía azteca es una de las más fuertes del juego, y lo fue especialmente en su lanzamiento. Sus Aldeanos llevan +3 recursos, lo que les da un impulso sólido y general a su ritmo de recolección, sobre todo en el cultivo. La producción de oro de las Reliquias un 33% más rápida es una gran bonificación para el final de la partida. Los 50 de oro adicionales al inicio los convierten en una de las civilizaciones más fuertes para los ataques de Milicia. Tanto su economía como su impulso a la producción militar los hacen una civilización agresiva con gran capacidad de ataque temprano.",
+  "Los Aztecas poseen algunas de las opciones de infantería más fuertes del juego. Además de su acceso a los Guerreros águila, Guerras Floridas da a toda la infantería azteca +4 de ataque, lo que les da ventaja en los combates cuerpo a cuerpo. La unidad única, el Guerrero jaguar, es un contraataque muy potente contra la infantería gracias a su ataque adicional. Átlatl da a sus Hostigadores +1 de ataque y +1 de alcance, aunque les falta la última mejora de armadura. Los Aztecas son fuertes en el apartado de armas de asedio, con Arietes de asedio, Onagros de asedio e Ingenieros de asedio. Sus Monjes son los mejores del juego, con acceso a todas las tecnologías religiosas y +5 puntos de vida acumulables con cada una que se investiga, hasta alcanzar unos monstruosos 100 puntos de vida con todas las mejoras, aunque algunas de las tecnologías son muy caras (en especial, Fe y Herejía).",
+  "Al ser una civilización nativa americana, no tienen ningún acceso al Establo (ni a ninguna unidad del Establo salvo el Guerrero xolotl), ni a los Arqueros a caballo (ni a sus alternativas), ni a las unidades de pólvora. La falta de Alabarderos significa que dependen de sus Monjes contra la caballería pesada enemiga. Aunque sus arqueros a pie se benefician de la economía azteca, la falta de Dactilera y de Arm. anillos para arqueros los perjudica en conjunto. Su marina es débil, pues no tienen el Galeón. Antes de The Last Chieftains, la falta de Galeones artillados dejaba a su marina sin capacidad de hostigar las fortificaciones enemigas, aunque esto se ha mitigado ahora con la presencia de los Galeones con catapulta. Sus estructuras defensivas están por debajo de la media, pues carecen de todas las tecnologías de puntos de vida de edificios y de Fortalezas.",
+  "En general, los Aztecas son excelentes tanto en mapas abiertos como cerrados, gracias a la combinación de una fuerte producción militar y unas opciones poderosas."
+ ],
+ "bonus": [
+  "#uu",
+  "Guerrero jaguar: infantería anti-infantería",
+  "#ut",
+  "Átlatl: los Hostigadores tienen +1 de ataque y alcance.",
+  "Guerras Floridas: la infantería tiene +4 de ataque.",
+  "#cb",
+  "Empiezan la partida con un Explorador águila.",
+  "Los Aldeanos llevan +3 recursos adicionales.",
+  "Todas las unidades militares se crean un 15% más rápido.",
+  "Los Monjes ganan 5 PV por cada tecnología del Monasterio investigada.",
+  "Empiezan con +50 de oro.",
+  "#tb",
+  "Las Reliquias generan +33% de oro."
+ ],
+ "historia": [
+  "El control político del populoso y agrícolamente rico valle central de México cayó en la confusión después del año 1100. Los Aztecas, probablemente una tribu del norte que había emigrado al valle y ocupado una pequeña población en la orilla del gran lago central, fueron asumiendo gradualmente un poder cada vez mayor. Era una sociedad que valoraba las habilidades de los guerreros por encima de todas las demás, y este énfasis les dio ventaja frente a las tribus rivales de la región. A finales del siglo XV, los Aztecas controlaban todo el centro de México como un imperio militar que cobraba tributo a sus rivales.",
+  "La cultura azteca se nutrió de la experiencia de las que la precedieron e inventó poco que fuera nuevo. Tenían una agricultura avanzada que sostenía a una población muy numerosa. Construyeron inmensos edificios de gran diseño y florecieron en muchas artes. Eran hábiles metalúrgicos, pero no tenían hierro. Al carecer de animales de tiro adecuados, no hicieron ningún uso motriz de la rueda. Una de las características distintivas de la cultura azteca era su inclinación por el sacrificio. Los mitos aztecas dictaban que había que alimentar al Sol con sangre humana para darle la fuerza de salir cada día. Los sacrificios humanos se realizaban a gran escala; varios miles en un solo día no eran raros. Las víctimas solían ser decapitadas o desolladas, y se les arrancaba el corazón mientras seguían vivas. Los sacrificios se llevaban a cabo en lo alto de grandes pirámides para estar cerca del sol, y la sangre corría por las escaleras. Aunque la economía azteca se basaba sobre todo en el maíz, el pueblo creía que las cosechas dependían del suministro regular de sangre sacrificial. La incesante demanda de víctimas sacrificiales hacía que los Aztecas toleraran un control laxo sobre las ciudades satélite, porque las frecuentes revueltas ofrecían oportunidades de capturar nuevas víctimas. En tiempos de paz se organizaban “guerras floridas”, concebidas estrictamente como pruebas de valor y de habilidad guerrera, y con el fin de capturar víctimas. Combatían con garrotes de madera para mutilar y aturdir, más que para matar. Cuando luchaban para matar, los garrotes se tachonaban con hojas de obsidiana. A pesar de su gran agricultura y sus artes, los Aztecas parecen haber sido, en retrospectiva, una sociedad en declive. No transmitieron ninguna tecnología importante ni ideas de religión o de teoría política. Su civilización terminó de forma abrupta con la llegada de los españoles a principios del siglo XVI. Ya devastados por las enfermedades europeas transmitidas por los primeros comerciantes, cayeron ante un pequeño ejército español armado con armas de acero y armas de fuego, que montaba unos pocos caballos. La crueldad de los Aztecas contribuyó a su caída, al facilitar a los españoles reclutar aliados entre los pueblos no aztecas de México."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Guerreros jaguar normales tienen 50 puntos de vida.",
+    "Los Guerreros jaguar (de élite) tienen 10 (12) de ataque, una bonificación anti-infantería de +10 y 0 de armadura perforante base.",
+    "Con el parche 1.0b, obtienen una nueva bonificación de civilización: el Telar es gratis."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Se elimina el Telar gratis; en su lugar, empiezan con +50 de oro desde el inicio.",
+    "Ahora empiezan con un Explorador águila en lugar de un Guerrero águila.",
+    "Los Guerreros jaguar tienen más armadura perforante base (0 → 1).",
+    "La bonificación anti-infantería del Guerrero jaguar de élite aumenta (+10 → +11).",
+    "Los Guerreros jaguar (de élite) tienen más armadura perforante base (0 → 1)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Con el parche 4.8, el Buque de demolición y la Balsa de demolición se añadieron al árbol tecnológico.",
+    "Con el parche 4.8, la bonificación de creación más rápida ya no se aplica a los Monjes y beneficia correctamente a los Escaramuzadores zenete."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Con la actualización 37650, la bonificación de velocidad de creación de unidades militares disminuye (18% → 11%).",
+    "Con la actualización 42848:",
+    "La capacidad extra de carga de recursos de los Aldeanos disminuye (+5 → +3).",
+    "Los Guerreros jaguar se entrenan más rápido (20 → 12 segundos)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005, los Guerreros jaguar normales tienen más puntos de vida (50 → 65)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058:",
+    "Los Guerreros jaguar (de élite) tienen más armadura perforante base (1 → 2).",
+    "Los 50 de oro adicionales iniciales se reciben solo después de completar el primer Centro urbano."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 99311 se introdujo Devoción, que también aumenta los puntos de vida del Monje (95 → 100)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 125283, la bonificación de civilización de unidades militares creadas más rápido aumenta del 11% al 15%."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935:",
+    "Los Guerreros jaguar (de élite) tienen 15 (19) de ataque y una bonificación anti-infantería de +5 (+6).",
+    "El Guerrero jaguar obtiene una habilidad por la que su ataque aumenta en 1 por cada unidad eliminada, hasta un máximo de 4 unidades."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, los Aztecas obtienen acceso a los Galeones con catapulta."
+   ]
+  }
+ ],
+ "trivia": [
+  "Los Aztecas también aparecen como civilización jugable en Age of Empires III: The WarChiefs y como el panteón azteca en Age of Mythology: Retold - Obsidian Mirror.",
+  "El icono de la civilización azteca está inspirado en un diseño de escudo azteca representado varias veces en el Códice Mendoza (1541), que era el diseño del escudo del Guerrero jaguar antes de la Definitive Edition.",
+  "La imagen de la interfaz de usuario en la Definitive Edition muestra la piedra del sol azteca. La ilustración anterior representa el mismo artefacto, con un acercamiento a la cabeza.",
+  "Los Guerreros jaguar llevan un escudo distinto en la Definitive Edition, con un diseño similar al del Guerrero águila pero con el fondo en el color del jugador en lugar del primer plano. Estos dos diseños también aparecen en el Códice Mendoza.",
+  "El diseño original del escudo del Guerrero jaguar lo llevan el Guerrero xolotl y el héroe Itzcoatl.",
+  "La presencia de armas de asedio es anacrónica, pero se dejó a propósito por el tiempo y los demás recursos limitados de los diseñadores.",
+  "Durante años, los Aztecas fueron una de las civilizaciones más fuertes tanto en Arabia como en Arena, además de en muchos otros mapas terrestres, por sus importantes bonificaciones del inicio de la partida, que les permitían ser muy flexibles en esa fase con una gran ventaja militar; esto también hizo que se eligieran mucho en la mayoría de los torneos de la escena competitiva o que se vetaran en la fase de selección. Esto posiblemente explica los recortes a su creación más rápida de unidades militares, el cambio del Telar gratis por +50 de oro (con lo que se eliminó su ventaja extra de Aldeanos) y los recursos adicionales que llevaban los Aldeanos. Sin embargo, su unidad única, el Guerrero jaguar, era de las unidades únicas menos usadas, lo que también explica la gran reducción del tiempo de entrenamiento introducida en la actualización 42848, y el aumento de los puntos de vida del Guerrero jaguar no de élite y de la armadura perforante en actualizaciones posteriores.",
+  "Los siguientes héroes disponibles en el Editor de escenarios tienen temática azteca: Cuauhtemoc e Itzcoatl."
+ ]
+}

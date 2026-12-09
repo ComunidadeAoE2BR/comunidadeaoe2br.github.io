@@ -1,0 +1,79 @@
+{
+ "tipo": "civ",
+ "titulo": "Armenians",
+ "url": "https://ageofempires.fandom.com/wiki/Armenians",
+ "visao": [
+  "Die Armenier sind eine mediterrane Zivilisation, die in Age of Empires II: Definitive Edition - The Mountain Royals eingeführt wurde. Sie basieren auf dem Armenien der Bagratiden und dem Kleinarmenien in Kilikien.",
+  "Die Armenier gelten als Infanterie- und Marinezivilisation. Sie verfügen über alle Technologien und Einheiten der Kaserne (ohne regionale Einheiten). Dazu kommt eine einzigartige Technologie der Imperialzeit, die die Trefferpunkte der Infanterie mit Ausnahme der Speerkämpfer-Linie erhöht. Außerdem haben sie den Kriegerpriester, der zugleich als Infanterieeinheit und als Mönch funktioniert (er heilt verbündete Einheiten und sammelt Reliquien ein), sodass die Armenier sich Reliquien verhältnismäßig leicht sichern können. Hinzu kommen alle Technologien der Befestigten Kirche (ihr einzigartiges Kloster). Bei der Marine fehlen ihnen die Schnellen Feuerschiffe, dafür feuern ihre Galeeren-Linie und ihre Dromonen ein zusätzliches Geschoss ab. Bei den Galeeren ist der Effekt vernachlässigbar, denn er bringt nur +1 Schaden, bei den Dromonen steigert er den Schaden dagegen um 20 % (da alle Geschosse gleich viel Schaden verursachen). Mit der erforschten Kleinarmenischen Flotte haben ihre Brander zudem einen größeren Explosionsradius, und ihre Dromonen und die Galeeren-Linie erhalten mehr Reichweite. Zusammengenommen verhalten sich die armenischen Dromonen gegen Gebäude ähnlich wie eine gewöhnliche Dromone mit Belagerungsingenieuren, die den Armeniern fehlen, sind aber gegen Einheiten besser. Bemerkenswert ist, dass sie Einheiten der Kaserne ein Zeitalter früher erhalten, mit Ausnahme des Schwertkämpfers und des Coutiliers eines italienischen Verbündeten. Ihre einzigartige Einheit aus der Burg, der Kompositbogenschütze, hat 100 % Grundtrefferquote und kann Stichrüstung ignorieren, außer bei Schiffen und Belagerungswaffen. Auch ihre Wirtschaft im frühen Spiel ist solide, denn ihre Maultierkarren sind nicht nur billiger, sondern die dort erforschten Technologien (also die Verbesserungen für Holzfällen und Bergbau) wirken um 40 % stärker. Ihre Wirtschaft im mittleren Spiel lässt sich zusätzlich stärken, indem man die erste Befestigte Kirche baut, die eine kostenlose Reliquie gewährt.",
+  "Abgesehen von Infanterie, Fußbogenschützen, Marine und Mönchen sind die Armenier in den übrigen Bereichen schwach. Dem Schießstand fehlen die Handkanoniere, und ihre Berittenen Bogenschützen sind kaum zu gebrauchen, da ihnen das Upgrade zum Schweren berittenen Bogenschützen, das Parthische Manöver und der Daumenring fehlen. Das Fehlen der Handkanoniere ist nicht schlimm, denn gegen Infanterie können sie Kompositbogenschützen, Arbalestenschützen oder ihre überlegene Infanterie einsetzen. Der fehlende Daumenring behindert ihre Arbalestenschützen und Kompositbogenschützen, sollte aber nur als kleines Ärgernis gelten. Zwar haben sie in der Ritterzeit die Zuchtauswahl, doch ihre Kavallerie der Imperialzeit ist schwach: Husaren, Paladine und Plattenpanzer für Pferde fehlen. Ihre Belagerungswaffen überzeugen nicht, denn Belagerungskanone, Belagerungsonager und Belagerungsingenieure fehlen. Auch die Verteidigung ist lückenhaft, da ihnen Hauptturm, Schießscharten und Architektur fehlen, aber immerhin bekommen sie den Kanonenturm und die Wehrgänge.",
+  "Zusammenfassend haben die Armenier dank ihrer guten Wirtschaft im frühen bis mittleren Spiel eine Vielzahl brauchbarer Strategien. Sie können einen Infanterie-Rush (unterstützt von ihren vorgezogenen Einheiten der Kaserne) oder einen Bogenschützen-Rush (mit Kompositbogenschützen) spielen und sogar von einem zum anderen wechseln. Sie können auch einen Mönchs-Rush spielen, da sie alle Technologien der Befestigten Kirche haben, und sogar einen Ritter-Rush ausführen, der in der Ritterzeit durchaus in Frage kommt. Wegen ihrer guten Technologien und Boni im Hafen sind sie eine starke Zivilisation auf Wasser- und Hybridkarten, und dank ihrer Wirtschaft im frühen Spiel und ihres Infanterie-Rushs sind sie auf offenen Karten solide. Schwache Belagerungswaffen und eine schwache Kavallerie im späten Spiel können auf geschlossenen Karten, besonders im Schwarzwald, jedoch ein Problem sein. Ihre Armeezusammensetzung aus Kompositbogenschützen und Infanterie macht sie außerdem verhältnismäßig anfällig gegen gegnerische Armeen, die Belagerungsonager und Belagerungsrammen einsetzen."
+ ],
+ "bonus": [
+  "#uu",
+  "Kompositbogenschützen: Fußbogenschütze, der Rüstung ignoriert.",
+  "Kriegerpriester: Religiöse Infanterie, die kämpfen, Reliquien tragen und verbündete Einheiten heilen kann.",
+  "#ut",
+  "Kleinarmenische Flotte: Brander +20 % Explosionsradius; Galeeren-Linie und Dromonen +1 Reichweite.",
+  "Fereter: Infanterie (außer Speerkämpfer-Linie) +30 Trefferpunkte, Kriegerpriester +100 % Heilgeschwindigkeit.",
+  "#cb",
+  "Maultierkarren kosten -25 %. Maultierkarren ersetzen Holzfällerlager und Bergarbeiterlager.",
+  "Technologien der Maultierkarren sind 40 % wirksamer.",
+  "Befestigte Kirchen ersetzen Klöster, und die erste errichtete erhält eine kostenlose Reliquie.",
+  "Langschwertkämpfer und höher sowie die Speerkämpfer-Linie sind ein Zeitalter früher verfügbar.",
+  "Die Galeeren-Linie und die Dromonen feuern je ein zusätzliches Geschoss ab, das 1 Angriff beziehungsweise den angegebenen Angriff verursacht.",
+  "#tb",
+  "Infanterie hat +2 Sichtweite."
+ ],
+ "historia": [
+  "Zu Beginn des Mittelalters geriet Armenien, ein Staat mit einer fast tausendjährigen Geschichte, mitten in den Konflikt zweier Giganten. Zwischen dem Oströmischen Reich und dem persischen Sassanidenreich waren Feindseligkeiten aufgeflammt, und beide versuchten oft, Armenien als Pufferstaat einzusetzen, um Invasionen entlang ihrer Nordgrenze abzuschrecken. Als die römische Macht schwand, gewannen die Perser die Oberhand, doch ihre drückende Oberherrschaft, besonders die Verfolgung der armenischen Christen im Versuch, den Zoroastrismus zu verbreiten, löste ständige Spannungen aus. Diese gipfelten in der Schlacht von Avarayr (451), in der der Magnat Vardan Mamikonian, der in der armenischen Nationalüberlieferung weiterlebt, bei der Verteidigung seiner Heimat starb. Im 7. Jahrhundert veränderte sich der Nahe Osten für immer, als die Heere des aufstrebenden Arabischen Kalifats in die Levante strömten. Persien und Byzanz, die mittelalterliche Gestalt Ostroms, waren von wachsenden inneren Krisen und ständigen Kämpfen ausgezehrt und konnten die arabischen Invasionen nicht abwehren: Das Erstere brach völlig zusammen, das Letztere verlor den Großteil seiner Gebiete in der Levante und in Afrika. Armenien, zuvor von beiden Mächten begehrt, wurde dann von den Heeren des neuen Kalifats der Umayyaden erobert. Die Geschichte wiederholte sich jedoch, denn auch die drückende Herrschaft eines Fremden führte erneut zu gewaltsamen Aufständen. Nachdem das Kalifat der Abbasiden das der Umayyaden abgelöst hatte, driftete Armenien nach und nach immer weiter in Richtung Autonomie. Im späten 9. Jahrhundert hatte sich das Kräfteverhältnis erneut verschoben. Ein neu erstarktes Byzanz hatte die abbasidische Macht entlang der Grenze geschwächt und bot Armenien die Gelegenheit, sich aus der Fremdherrschaft zu lösen. Aschot I. (9. Jahrhundert) aus der Familie der Bagratiden verbündete sich klug mit den Byzantinern und wurde zum ersten König Armeniens seit vier Jahrhunderten. Das junge armenische Königreich blieb in einer prekären Lage und wurde mehrmals von Vasallen des Kalifats überfallen, stabilisierte sich aber im Laufe des 10. Jahrhunderts allmählich, indem es das Wiederaufleben einträglicher Handelswege und das politische Glück seiner mächtigen Nachbarn nutzte. Im 11. Jahrhundert kam jedoch erneut Ärger, als die Byzantiner versuchten, Armenien vollständig in ihr Herrschaftsgebiet einzugliedern. Gleichzeitig erschütterten gewaltige Invasionen der seldschukischen Türken den Nahen Osten, definierten das Machtgefüge gründlich neu und verwüsteten einen Großteil der Region. Während die seldschukischen Einfälle Armenien zerrissen, gliederte Byzanz die übrig gebliebenen Teile, wenn auch nur lose, ein. Diese Verschiebungen führten zu einer Massenauswanderung der Armenier nach Kilikien im Südosten Anatoliens, wo sie am Rand des Byzantinischen Reiches einen neuen Staat gründeten. Entscheidend ist, dass diese nomadischen Invasionen die Armenier auch dazu brachten, Abteilungen von Kompositbogenschützen in ihre Heere aufzunehmen, als Mittel gegen große berittene Verbände. Kleinarmenien in Kilikien stand anfangs auf unsicherem Boden, doch das änderte sich rasch, als die Kreuzzüge Tausende europäische Soldaten dazu brachten, die Seldschuken und benachbarte islamische Staaten in Palästina und der Levante anzugreifen. Die armenischen Kilikier verbündeten sich mit den Kreuzfahrern und kämpften mehrmals an ihrer Seite gegen die gemeinsamen Feinde. Byzanz schmiedete im 12. Jahrhundert weitere Pläne für die Region, doch unter der Führung von Thoros II. dem Großen setzten sich die armenischen Kilikier durch. Als die mongolischen Invasionen des 13. Jahrhunderts vielen Staaten der Region das Totenglöckchen läuteten, verbündete sich Kleinarmenien klugerweise mit den Mongolen, kämpfte dann aber gegen das aufstrebende Sultanat der Mamluken in Ägypten und Syrien. Der letzte Schlag für das angeschlagene Königreich war die Invasion Timurs im Jahr 1400, die es zu einem kleinen Gemeinwesen herabsetzte, eingeklemmt zwischen den kommenden aufsteigenden Supermächten."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Bei Veröffentlichung feuerten Dromonen die übliche Zahl von 5 Geschossen ab. Mit Update 99311 feuern sie wie die Galeeren-Linie ein zusätzliches Geschoss ab.",
+    "Bei Veröffentlichung waren die Technologien der Maultierkarren 25 % wirksamer. Mit Update 99311 sind sie 40 % wirksamer.",
+    "Bei Veröffentlichung erhöhte die Kleinarmenische Flotte den Explosionsradius der Brander um 33 %. Mit Update 99311 beträgt die Erhöhung 20 %.",
+    "Die Armenier haben Zugang zum Schiffbauer und keinen Zugang zur Belagerungsramme.",
+    "Der Elite-Kompositbogenschütze hat 45 Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 111772 verlieren die Armenier den Zugang zum Schiffbauer."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 177723:",
+    "Die Armenier erhalten Zugang zur Belagerungsramme.",
+    "Der Elite-Kompositbogenschütze hat 50 Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 erhalten die Armenier Zugang zum Baukran."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol basiert auf dem Wappen des Hauses Bagratuni, der gleichnamigen Dynastie, die etwa von 885 bis 1045 über Armenien herrschte.",
+  "Das Bild der Benutzeroberfläche zeigt das Arevakhach (Sonnenkreuz), ein altes nationales und kulturelles Symbol Armeniens.",
+  "Das armenische Weltwunder ist die Kathedrale von Etschmiadsin in Wagharschapat, Armenien. Sein Modell beruht auf einem späteren Wiederaufbau des Bauwerks, der nach dem Mittelalter abgeschlossen wurde.",
+  "Die armenische Burg ist die Festung Yılankale (heutiger türkischer Name, auf Armenisch: Levonkla).",
+  "Die Armenier sind die erste Zivilisation, die seit der Einführung der Vietnamesen in Rise of the Rajas einen Fußbogenschützen als einzigartige Einheit hat.",
+  "Die Armenier sind eine von fünf Zivilisationen, die früher als andere Zivilisationen Zugang zu einer allgemeinen Einheit haben; die anderen vier sind die Burgunder, Kumanen, Böhmen und Kitan (Chevalier, Rammbock/Sturmbock, Handkanonier beziehungsweise Schwerer berittener Bogenschütze). Bei den Armeniern betrifft das die Upgrades der Milizsoldaten- und der Speerkämpfer-Linie, die ein Zeitalter früher verfügbar sind (ab der Feudalzeit).",
+  "Das bedeutet auch, dass die Armenier die einzige Zivilisation sind, die in der Dunklen Zeit mehr als eine Art von Militäreinheit ausbilden kann.",
+  "Die Armenier sind neben den Tataren eine von nur zwei Zivilisationen, die Kanonentürme bauen können, obwohl ihnen der Hauptturm fehlt.",
+  "Wenn man die Dromone nicht als Schießpulvereinheit betrachtet, sind die Armenier die einzige Zivilisation, die keine Schießpulvereinheit ausbilden, aber Kanonentürme bauen kann.",
+  "Die folgenden im Szenario-Editor verfügbaren Helden sind den Armeniern nachempfunden: Ivane, Mleh, Stephan, Thoros und Zakare.",
+  "Die Armenier verwenden den mediterranen Architektursatz, obwohl sich die mittelalterliche armenische Architektur davon unterscheidet.",
+  "In Return of Rome für Age of Empires, wo die Armenier nicht als Zivilisation vorkommen, wurde im vierten Szenario der Trajan-Kampagne die persische Zivilisation als Platzhalter für sie verwendet. Die persische Zivilisation spiegelt ihren Einfluss auf Armenien in der Antike wider, im Gegensatz zum byzantinischen Einfluss auf Armenien im Mittelalter.",
+  "Historisch waren die Armenier seit der Antike für ihren Einsatz von berittenen Bogenschützen und schwerer Kavallerie bekannt; armenische Königreiche versorgten das Sassanidenreich sogar mit Kavallerie als Eliteeinheiten. Die Armenier setzten auch im Mittelalter weiterhin Fernkampf- und Stoßkavallerie ein, die eine entscheidende Rolle bei der Verteidigung ihrer Heimat gegen die seldschukischen Türken und die Dynastie der Abbasiden spielte; und Kleinarmenien in Kilikien übernahm Taktiken und Ausrüstung der schweren Kavallerie von den fränkischen Kreuzfahrern. Trotzdem sind die armenischen Berittenen Bogenschützen und die Kavallerie schwach, denn auf der ganzen Linie fehlen wichtige Technologien.",
+  "Obwohl das Baktrische Kamel im nördlichen Kaukasus heimisch ist und die Armenier es historisch sowohl militärisch als auch im Alltag nutzten, haben die Armenier keinen Zugang zum Kamelreiter.",
+  "Obwohl Armenien ein Binnenland ist, hatte Kleinarmenien in Kilikien historisch eine Flotte, die von den Kreuzfahrern im Mittelmeer angeheuert wurde. Das kann erklären, warum ihre Marine überdurchschnittlich ist. Wegen der Verbindung zum Byzantinischen Reich haben sie außerdem Zugang zu Dromonen."
+ ]
+}
