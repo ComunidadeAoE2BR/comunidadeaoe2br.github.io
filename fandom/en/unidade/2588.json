@@ -1,0 +1,38 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champi Runner",
+ "url": "https://ageofempires.fandom.com/wiki/Champi_Runner",
+ "visao": [
+  "The Champi Runner is an infantry scout unit in Age of Empires II: Definitive Edition - The Last Chieftains that can be upgraded from the Champi Scout at the Barracks once the Feudal Age is reached. It is a speedy archer-resistant generalist and can also construct Outposts. It is a regional unit, available only to the Inca, Mapuche, Muisca, and Tupi.",
+  "The Champi Runner fills a similar niche to that of the Man-at-Arms, but with quirks and statistics similar to an Eagle Scout that enable the unit to raid. Compared to the Militia line, the Champi Runner has less hit points and one less melee attack, which means it performs worse against melee units than the Militia line, but it also gets one more pierce armor, better movement speed, and a sizeable Line of Sight, making the unit better than the Militia line against ranged attacks and consequently better against Archers. However, avoiding archer units is still advised. Compared to an Eagle Scout, they have less hit points, but more attack, and the Champi Runner also has +1 attack against shock infantry. When fighting against the Militia line, they will lose, so avoiding them is also advised.",
+  "Statistics-wise, they are better than the Champi Scout when it comes to Villager harassment and base razing, thanks to a +1 attack, though whether or not they are efficient in practice largely depends on the development status of the enemy. Still, the upgrade is cheap enough to be almost always worth it, especially when against Eagle Scouts. Also, while somewhat effective against Scout Cavalry, they are susceptible to mobbing and will die very easily if outnumbered.",
+  "Champi Runners work best when paired with additional support troops. A good raiding party composition should be of around a dozen Champi Runners, some Skirmishers to counter enemy Archers, and optionally some Spearmen if the enemy employs a large number of Scout Cavalry (e.g., when playing against the Franks). As Murder Holes is not available in the Feudal Age, their weakness against towers can be circumvented by zig-zagging towards the structures' bases where the towers cannot target the units. If possible, having several of the player's own Archers mixed in can yield much greater raiding results.",
+  "Like Men-At-Arms, Champi Runners should be upgraded as quickly as possible when transitioning towards the Castle Age, due to the enemy's greatly expanded tech tree providing them with many effective counters. Upgrading the Champi Scout line is more expensive than the Militia line, but they only have four upgrades while the Militia line has five.",
+  "Each civilization with access to the Champi Runner has specialties that make their use slightly different",
+  "Inca Champi Runners cost 20% less food in the Feudal Age, making them slightly easier to train. The Incas have a stone discount on the Outpost.",
+  "Mapuche Champi Runners have +5 hit points, putting them on par with Men-at-Arms, making them more resilient than their counterparts from the other South American civilizations.",
+  "Muisca Champi Scouts have +1 melee armor in the Feudal Age, but lack Arson. This makes them better against other Feudal Age melee units in general, but they are not as effective against buildings. They have Settlements that can heal 10 hit points per minute in the Feudal Age, and this helps the player to perform their Feudal Age rush, as their Champi Runners can receive some damage and then retreat to the closest Settlement and heal.",
+  "Tupi Champi Runners return 15% of the resources invested on them, so if the raid fails and the player loses their Champi Runners, the player will recover some of their investment."
+ ],
+ "historia": [
+  "The champi mace, typically featuring a round or star-shaped head made of stone, copper, tumbaga, or even pure gold, was a popular close combat weapon. It delivered heavy damage but remained small enough to not slow the bearer down. These warriors were swift, inflicting heavy damage during raids and serving reliably on the frontline. Protected by armor and shields made of cotton or llama wool, they were resistant to ranged attacks from common bows or rock slings, making them a versatile and formidable warrior."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "At release, Champi Runners cost 45 food, 25 gold, train in 30 seconds, have an attack bonus of +1 vs. standard buildings, and can construct an Outpost in 15 seconds.",
+    "The Champi Warrior upgrade costs 125 food, 100 gold.",
+    "With update 170934:",
+    "Champi Runners cost 50 food, 25 gold and train in 40 seconds.",
+    "Champi Runner attack bonus vs. standard buildings reduced to 0.",
+    "Champi Runners can construct an Outpost in 25 seconds.",
+    "The Champi Warrior upgrade costs 200 food, 175 gold.",
+    "With update 177723, Champi Runners train in 34 seconds, and the Champi Warrior upgrade costs 150 food, 175 gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Champi Runner and the Eagle Scout are the only regional units available in the Feudal Age."
+ ]
+}

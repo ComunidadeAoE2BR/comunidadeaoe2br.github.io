@@ -1,0 +1,74 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mangudai (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Mangudai_(Age_of_Empires_II)",
+ "visao": [
+  "The Mangudai is the unique unit of the Mongols in Age of Empires II. It is a mounted archer with an attack bonus against Siege Weapons.",
+  "Mangudai can be upgraded to Elite Mangudai in the Imperial Age.",
+  "Mangudai are effective against slow-moving units, such as Monks, Villagers, and infantry. They can also take down unsuspecting archers. With bonus damage dealt to rams, Mangudai can also be used to counter them effectively from behind fortifications.",
+  "However, despite their attack bonus against them, attacking (massed) Scorpions and Mangonels is not recommended unless there are enough Mangudai to destroy the machine in one volley and they can be micromanaged to dodge the projectiles. Camel Riders and Mamelukes are a threat. However, these units have low pierce armor and hence take a lot of damage themselves. Elite Skirmishers and Light Cavalry can also be dangerous to Mangudai in sufficiently large numbers. Enemy heavy cavalry (especially the Savar) and specific units such as Genitours and Japanese Heavy Cavalry Archers, can also defeat an equal value of Mangudai without any other support.",
+  "Mangudai are usually paired with Hussars, Steppe Lancers, and siege weapons, because they all benefit from the Mongols' civilization bonuses and unique technology Drill, respectively.",
+  "Mangudai also have pretty low attack delay, meaning micromanaging them is much easier than Cavalry Archers. They have +20% hit points over Cavalry Archers, meaning keeping them alive is much easier too.",
+  "Despite the official description, Mangudai attack slower than Cavalry Archers. However, since Thumb Ring grants a bigger Rate of Fire boost to Mangudai, they become slightly better in attack speed."
+ ],
+ "historia": [
+  "The Mongols were united by Genghis Khan, who took them off on a campaign of conquest that reached from the Pacific to the Mediterranean to Central Europe. The Mongols were superb horsemen and each warrior kept a stable of ponies so that fresh mounts were always available. The strength of the Mongol armies was the horse archer firing a composite bow from the saddle. The best of these archers, called the mangudai, used great tactics to catch enemies at a disadvantage. They used feints and traps to wear out enemy cavalry and shoot it to pieces. Slower troops could be shot to pieces at range with little risk. Enemy armies were exhausted and shattered without ever coming to grips with the elusive mangudai. The main weakness of the Mongol army was that only great leaders could keep it together. When the great Khan or later leaders died, the army dissolved into factions bickering for primacy."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Mangudai only have a single attack bonus against Siege Weapons of +3 (+5 for Elite).",
+    "Mangudai have a base reload time of 2.0.",
+    "Mangudai have an accuracy of 100%.",
+    "Mangudai move at a speed of 1.43.",
+    "Mangudai have a train time of 21 seconds.",
+    "Non-Elite and Elite Mangudai have attack delays of 1 and 0 respectively.",
+    "Mangudai receive standard anti-Archers attack from Elite Skirmishers."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Mangudai gain a +1 attack bonus against Spearmen.",
+    "Mangudai receive anti-Cavalry Archers attack (+2) from Elite Skirmishers.",
+    "Mangudai base reload time increased (made slower) to 2.1.",
+    "Mangudai accuracy lowered to 95%.",
+    "Mangudai speed increased to 1.45.",
+    "Mangudai train time increased to 26 seconds.",
+    "Bloodlines introduced.",
+    "Heresy introduced.",
+    "Parthian Tactics introduced. With patch 1.0b, it also gives Mangudai another +2 attack bonus against Spearmen.",
+    "Thumb Ring introduced."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Mangudai attack bonus against siege weapons reduced to +1.",
+    "Mangudai receive an attack bonus against Rams of +3 (+5 for Elite).",
+    "Non-Elite Mangudai's attack delay reduced to 0.5."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "With patch 4.8, Elite Mangudai's attack delay increased to 0.5.",
+    "With patch 4.8, Mangudai get back their initial attack bonus of +3 (+5 for Elite) against siege weapons. The attack bonus against rams is removed."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 47820, Mangudai move at a speed of 1.4."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Mangudai is the only unique unit that has the same hit points as its Elite version, with 60 hit points.",
+  "Historical Mangudai were Mongol army's vanguards, named after the Manghud, a Mongol clan related to Genghis Khan's Kiyad clan.",
+  "The Mangudai historically rode the Mongolian horse, which is much smaller than a warhorse elsewhere in the world, and almost pony-sized. The Mangudai in-game ride the same sized warhorses as other units.",
+  "The Elite Mangudai has better quality armor and modified weapons compared to the regular. Notably, he wears a Qing Dynasty helmet as seen in early modern era specimens.",
+  "Since update 56005, the \"yes we khan\" cheat code turns all of the player's Mangudai into Genghis Khan in the Genghis Khan campaign."
+ ]
+}

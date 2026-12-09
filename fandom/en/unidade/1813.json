@@ -1,0 +1,36 @@
+{
+ "tipo": "unidade",
+ "titulo": "Savar",
+ "url": "https://ageofempires.fandom.com/wiki/Savar",
+ "visao": [
+  "The Savar is a heavy cavalry unit in Age of Empires II: Definitive Edition - The Mountain Royals available only to the Persians. The Savar is a unique upgrade of the Cavalier, replacing the Paladin and fulfilling a similar role.",
+  "Savars are some of the strongest units. A large group can easily destroy any ill-prepared town or army, but Savars are still countered by standard anti-cavalry measures. In one-on-one combat, Savars can slay Halberdiers, but lose in cost efficiency by a wide margin, and lose to Heavy Camel Riders in both population efficiency and cost efficiency. Savars are susceptible to enemy Monks because of their high gold cost and the lack of Heresy for the Persians.",
+  "Siege weapons are ineffective against Savars in most situations, but if cautiously used, Onagers can deal a great amount of damage. However, if used against ordinary infantry, archers, siege units, and unsuspecting towns, Savars dominate the field. Still, Savars should always be used with caution, as flaws in the implementation of these units can prove very costly.",
+  "Savars are significantly superior to Cavaliers, with +25 hit points, +2 melee attack, and +1/+2 armor. Compared to the Paladin it replaces, the Savar sacrifices 15 hit points in exchange for +1/+1 armor, +2 attack against Archers, and a better Rate of Fire (attacking as fast as the Cavalier). Finally, Savars are significantly easier to upgrade, costing only 1,200 food, 600 gold compared to the Paladin's 1,300 food, 750 gold, and the upgrade takes 160 seconds, 10 seconds faster than the Paladin upgrade. Unlike the Paladin, a fully upgraded Savar can kill Arbalesters that lack the Ring Archer Armor upgrade in two hits instead of three (thanks to the attack bonus) and take 83 Arbalester shots instead of 60, making Savars much better at dealing with enemy archer units. However, Genoese Crossbowmen (which have a large anti-Cavalry attack), Composite Bowmen (whose attack ignores pierce armor), and Bolas Riders (who have an attack bonus against cavalry and can snare) can pose a major threat to the Savar."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Originally, Savars have +3 attack vs. Archers and generate 5 gold for each military unit killed. The Savar upgrade takes 150 seconds to research.",
+    "With update 99311:",
+    "Savars have +2 attack vs. Archers.",
+    "Savars no longer generate gold when killing military units.",
+    "The Savar upgrade takes 160 seconds to research.",
+    "The Savar upgrade costs 1,000 food, 600 gold."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, The Savar upgrade costs 1,200 food, 600 gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Savar is based on the Sasanian Aswaran, which is also the basis of the Byzantine Cataphract. However, the former is archer-resistant, whereas the latter is anti-Infantry and resistant to to anti-Cavalry attacks.",
+  "Sprite files for the model of the Savar were initially part of the game files during the first release of the Definitive Edition, which were subsequently removed, until being re-added as this unit.",
+  "The appearance of the Savar is similar to the Cataphract as well as the Centurion, the latter of which is also archer-resistant."
+ ]
+}

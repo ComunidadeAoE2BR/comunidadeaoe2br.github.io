@@ -1,0 +1,144 @@
+{
+ "tipo": "civ",
+ "titulo": "Italians (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Italians_(Age_of_Empires_II)",
+ "visao": [
+  "The Italians are a Southern European civilization introduced in Age of Empires II HD: The Forgotten. The civilization is primarily based on various Italian city-states, duchies, republics, and leagues that emerged during the Middle Ages, following the Holy Roman Empire's loss of imperial control over Imperial Italy. They focus on archers and ships.",
+  "The Italians were originally one of the planned civilizations to be added in Age of Empires III, with their design to be more \"medieval\" when compared to other European civilizations, but were scrapped in the final release of the game. The Italians also appear in Age of Empires III: Definitive Edition - Knights of the Mediterranean. They are among descendants of the Romans.",
+  "The Italians are mainly an archer and naval civilization. Their Archery Range is pretty fit with all upgrades and technologies for the foot soldiers there. Only their Cavalry Archers are weak. Their Stable units however are good, featuring Hussars and Cavaliers with all relevant technologies. In the infantry department there is only the Halberdier missing, but they have the Condottiero at their disposal. Apart from the Bombard Cannon which they get at a lower cost, the siege weapons are underwhelming for the Italians. However, their Monks and navy are excellent with only one missing feature each. Same goes for their economy, which only lacks Gold Shaft Mining, and their defensive structures, which do not lack a single feature at all.",
+  "Their first unique unit, the Genoese Crossbowman, is a foot archer unit that deals anti-cavalry attack, while their second unique unit, the Condottiero, is an anti-gunpowder unit infantry unit that can be trained at the Barracks as a team bonus, making the Italians one of the three civilizations that can share a unique unit with their allies unconditionally (i.e. disregarding mercenary Kipchaks). Despite their archer and naval focus, they have a reasonably diverse tech tree, meaning the Italians can mix in a wide variety of units with their archers and gunpowder units.",
+  "Overall, the Italians have a very wide technology tree that leaves little to be desired."
+ ],
+ "bonus": [
+  "#uu",
+  "Genoese Crossbowman: Foot archer with an attack bonus against cavalry.",
+  "Condottiero: Infantry with an attack bonus against gunpowder units.",
+  "#ut",
+  "Silk Road: Halves trade units' cost.",
+  "Pirotechnia: Hand Cannoneers are more accurate and deal pass-through damage.",
+  "#cb",
+  "Advancing to the next Age is 15% cheaper.",
+  "Foot archers (except Skirmishers) and Condottieri +1/+1 armor.",
+  "Dock and University technologies are 25% cheaper.",
+  "Fishing Ships are 15% cheaper.",
+  "Gunpowder units are 20% cheaper.",
+  "#tb",
+  "Condottieri are available at the Barracks."
+ ],
+ "historia": [
+  "The Italians are the peoples who have continuously populated the Apennine Peninsula since roughly 572 AD. Although the Italian Peninsula served as the seat of power for the Roman Empire, in 476 AD Rome fell to the Germanic tribes under the rule of Odoacer. In 493, the Byzantines (Eastern Romans) succeeded in convincing the king of the Ostrogoths, Theodoric the Great, to conquer Odoacer's Italy. When Theodoric died in 526, the peninsula fell back into disorder, leaving it open to a Byzantine invasion led by General Flavius Belisarius in 535. However, Byzantine rule was mostly displaced by 572, when the Lombards, another Germanic tribe, invaded the region. The Italian people can thus be identified as the descendants of both the Latin peoples and the Germanic tribes.",
+  "Succeeding centuries saw the Italians form a series of different city-states, independent entities whose rule generally did not extend beyond a central city and the surrounding villages. In Northern Italy, the fall of Charlemagne's Holy Roman Empire, which had ousted the Lombards, caused a long period of instability that resulted in the creation of several city-states, including Milan, Genoa, Florence, and Venice. Central Italy fared somewhat better under the control of the Papacy in Rome, but when the Pope crowned the German Otto I the Holy Roman Emperor in 962, both northern and central Italy became involved in the convoluted affairs of the German city-states. On the other hand, Southern Italy remained under the control of Lombards and Byzantines until the eleventh century, when the Normans invaded the area and founded the Kingdom of Sicily. By the Late Middle Ages, the Italian armies were generally composed of and led by condottieri, professional mercenaries whose allegiance was given to the highest payer. Interstate conflicts usually served to maintain the status-quo of the city-states. The Italian Wars (or Renaissance Wars) of the 16th century saw the peak of these conflicts, ultimately causing the weakening of the Italian city-states. In terms of naval warfare, the Italian navies were among the best in Europe. The region's geography made domination of the Mediterranean crucial for commerce and culture. Venice and Genoa used their navies to effectively form remarkable maritime empires which competed with other major European states and the Ottoman Empire. Medieval Italy was an intoxicating mix of ancient Roman architecture, rising theocratic power, and artistic rebellion. Central Italy, under the control of the Catholic Popes, exercised a prominent position in the religious and political matters of European Christendom. Northern Italy's Florence became particularly important during the Late Middle Ages as the seat of the Renaissance, a period of great advances in the arts, music, and science. Florence's Leonardo da Vinci was one of the major figures of the era, developing amazing works of art and pushing the limits of technology. Nevertheless, the constant conflicts among the Italian city-states made them susceptible to foreign control. Neighboring France, Spain, and Austria proved particularly meddlesome in Italian affairs. It would not be until 1861 that, under the leadership of Victor Emmanuel II of Savoy and Giuseppe Garibaldi, the Italians finally unified into a single nation that exists to this day."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italian unique technologies in the Castle and Imperial Ages are Pavise and Silk Road, respectively.",
+    "Advancing to the next Age is 10% cheaper.",
+    "Gunpowder units are 15% cheaper.",
+    "Fishing Ships have +2 Line of Sight.",
+    "Cannot research Hussar.",
+    "Initially cannot research Squires. With a later update[When?], it was added to their technology tree.",
+    "Pavise costs 550 food, 300 gold and only affects Genoese Crossbowmen.",
+    "Condottieri require a Castle.",
+    "Condottieri have 9 attack and 1 speed.",
+    "Condottieri train in 11 seconds.",
+    "Genoese Crossbowmen cost 50 wood, 50 gold and are trained in 22 seconds (19 for Elite).",
+    "Non-Elite Genoese Crossbowmen have a reload time of 3.0.",
+    "Dock technologies are 50% cheaper."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Advancing to the next Age is 15% cheaper.",
+    "Gunpowder units are 20% cheaper.",
+    "Fishing Ships are 33% cheaper instead of having +2 Line of Sight.",
+    "Pavise costs 300 food, 150 gold and affects all foot archers.",
+    "Hussars added to the technology tree.",
+    "Condottieri no longer require a Castle.",
+    "Condottieri have 10 attack and 1.2 speed.",
+    "Elite Genoese Crossbowmen have +5 attack against Camel Units.",
+    "With patch 4.8, Pavise no longer incorrectly affects Skirmishers.",
+    "With patch 4.8, Condottieri train in 13 seconds."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Genoese Crossbowmen cost 45 wood, 45 gold.",
+    "With patch 5.5, Fishing Ships are 20% cheaper.",
+    "With patch 5.7, Elite Genoese Crossbowmen have +6 attack against camel units.",
+    "With patch 5.7, Condottieri have 9 attack and 0 pierce armor.",
+    "With patch 5.7, Condottieri receive the eponymous Condottieri armor class that resists bonus damage from gunpowder units (+10 armor), but not from other anti-infantry attacks.",
+    "With patch 5.7, Condottieri train in 18 seconds.",
+    "With patch 5.8, Fishing Ships are supposedly 15% cheaper, but this was not implemented correctly."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Non-Elite Genoese Crossbowman reload time is reduced from 3 to 2.",
+    "With update 36906: Fishing Ships correctly cost -15%.",
+    "With update 39284: Condottieri have 10 attack, and are affected by Pavise.",
+    "With update 42848, the training time of (Elite) Genoese Crossbowman is reduced from 22 (19) to 18 (14) seconds."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 44725, Dock technologies are 33% cheaper. The civilization also receives a 33% discount for all University technologies.",
+    "With update 44725, Genoese Crossbowmen cost 45 wood, 40 gold."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, Pavise cost changed from 300 food, 150 gold → 200 wood, 150 gold."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 107882, Genoese Crossbowman train time decreased from 18 seconds to 14 seconds."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Pavise is transformed into a civilization bonus unchanged.",
+    "Italian unique technologies in the Castle and Imperial Ages are Silk Road and Pirotechnia, respectively.",
+    "Silk Road cost changed from 500 food, 250 gold → 200 wood, 250 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, Dock and University technologies cost less civilization bonus reduced from 33% to 25%."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, they gain access to Mounted Crossbowmen and lose access to Cavalry Archers."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Italians' civilization icon is based on the Cross of Saint George, which is used by numerous Italian cities, like Milan and Genoa, but it is referring to Saint Ambrose for the former. It was also used in the Guelph-Ghibelline Wars as the symbol of the Guelphs (supporters of the Pope).",
+  "Before the Definitive Edition user interface image displayed the Genoese coat of arms. In the Definitive Edition, it was changed to the Biscione, a historic symbol of the city of Milan.",
+  "The Italians in the Barbarossa and Saladin campaigns, before the The Forgotten, are represented by several European civilizations such as Britons, Teutons, Franks, and Byzantines.",
+  "The Mediterranean Monastery features architectural elements of both Gothic and Romanesque architecture. This combination is typical in Northern Italian churches and cathedrals, as well as in some chapels through Tuscany, Marche, and Umbria.",
+  "Before patch 4.4, the Mediterranean architecture set (which was then unique to the Italians) shared the same Feudal Age buildings as the Western European set (Britons, Celts, Franks, Spanish). They now have unique Feudal Age buildings of their own after the release of The African Kingdoms and patch 4.4, though they still use exactly the same Lumber and Mining Camps as the Western European civilizations.",
+  "The Feudal Age architecture for the Mediterranean set actually comes from a fan-made mod, which became official after the release of The African Kingdoms.",
+  "The following heroes available in the Scenario Editor are themed on the Italians: Francesco Sforza and Guglielmo Embriaco.",
+  "It is salient that most of the unique traits for the Italians are cost reductions, possibly referring to the historical fact that Italian maritime republics established extensive trade networks.",
+  "While Italian mercenaries' loyalties were infamously fickle, Italian mercenaries played an important role in slowing down the expansion of the Ottoman Empire as evident in the historical battle of Lepanto and in the final Dracula scenario. True to gameplay, the Italian unique units, the Genoese Crossbowman and Condottiero, counters the Turks' cavalry and gunpowder units respectively, as the the Turks lack concrete answers to the Genoese Crossbowman due to lacking the Onagers and Elite Skirmishers upgrades in their tech tree.",
+  "In the beta, the Italians' background music was different to later patches. Also, one of the bonuses planned for them was free War Galley upgrade.",
+  "The unique Italian waypoint flag as of update 141935 is a combination of the coats of arms of Venice, Genoa, Pisa and Amalfi, matching the modern Italian Navy flag.",
+  "During the development of The Conquerors, the Italians had been considered to appear as the new civilization representing Western Europe region already. However, the Ensemble Studios team eventually picked the Spanish because they were impressed by El Cid's story and they planned to pit the Spanish against two new Native American civilizations (later Montezuma campaign).",
+  "When the Forgotten Empires team was working on the Forgotten Empires mod (which eventually became The Forgotten expansion), they initially planned to add the Lombards as one of the new civilizations. But in the end, the developers modified and renamed them as the more generic Italians.",
+  "Italians were also considered for Age of Empires III, along with the Swedes, before both were cut. With the release of Knights of the Mediterranean, Italians are in the game like originally planned."
+ ]
+}

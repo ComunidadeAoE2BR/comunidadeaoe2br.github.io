@@ -1,0 +1,61 @@
+{
+ "tipo": "unidade",
+ "titulo": "Huskarl (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Huskarl_(Age_of_Empires_II)",
+ "visao": [
+  "The Huskarl is the unique unit of the Goths in Age of Empires II: The Age of Kings. It is an infantry unit that is highly resistant to pierce attack.",
+  "Huskarls can be upgraded to Elite Huskarls in the Imperial Age.",
+  "Huskarls are infantry units that have decent attack and speed, but their biggest asset is their high base pierce armor. This makes them one of the best raiding units in the game, and an absolute nightmare for archers (they even deal a large amount of anti-Archers attack). Their pierce armor, base bonus attack vs buildings and the Goth anti-building infantry civilization bonus means that Huskarls can destroy a Castle with minimal effort.",
+  "As with every unique unit, they require a Castle to be created. While Anarchy alleviates this by allowing Barracks to train Huskarls, the Goths still need a Castle for the technology. This means that an opponent can amass a group of archers well before a Goth player has the opportunity to respond with Huskarls, and for this reason Elite Skirmishers will remain necessary against archers before the player can create a Castle. Even once Huskarls are on the field, they can struggle to approach a large group of archers without sufficient numbers, so trickling them into the enemy should be avoided in the Castle Age. Once Perfusion and Anarchy are researched, though, the Goths can spam them enough to easily overwhelm just about any archer army.",
+  "With 0 base melee armor and relatively low hit points, they are not recommended for any melee combat except possibly against other weak melee units (including Camel Riders, Light Cavalry, Halberdiers, and Eagle Warriors). The Goths are able to field Huskarls very cheaply and rapidly, so they may still be able to overwhelm standard melee units (such as Paladins or Champions) by sheer numbers. Generally, though, it is more cost-efficient and population-efficient to create Champions and Halberdiers to counter melee units.",
+  "Melee units with higher armor (Boyar, Teutonic Knight), with an attack bonus against Huskarls (Jaguar Warrior, Cataphract, Samurai), or simply with high damage output (Shotel Warrior, Leitis, Obuch (to which the last can also reduce their high pierce armor by attacks), Urumi Swordsman) should generally be avoided. War Elephants and Battle Elephants can also decimate them thanks to their high hit points, powerful attacks, and splash damage, but must be wary of Halberdiers that are usually a part of a Goth player's army composition. Ranged melee units viz Throwing Axemen, Gbetos, Mamelukes, and Chakram Throwers are also effective against Huskarls, since they neither take bonus damage, nor is their attack reduced by the Huskarl's pierce armor.",
+  "Onagers can also be a threat since they deal high melee-type damage and large area damage. Scorpions, however, are not effective since they deal mediocre pierce damage, and can be easily handled if not protected well. Organ Guns and Hussite Wagons are also ineffective due to their low projectile damage. Hand Cannoneers and Slingers can be effective against Huskarls due to their attack bonus and long range, but as both of the units take huge bonus damage themselves (an Elite Huskarl kills them in two strikes), they must be massed or protected by melee units in order to be effective. Composite Bowmen will also ignore the Huskarl's pierce armor, but their shorter range and the bonus damage they will take from Huskarls still makes the Huskarl an effective counter. Chu Ko Nu can be hard to tackle if they are in a large group since their bonus projectiles will add up even against the Huskarl's pierce armor, but will die quickly if the Huskarls can close the distance."
+ ],
+ "historia": [
+  "Within the Germanic tribes that overran the Western Roman Empire and brought in the Dark Ages, including the Goths, tribal leaders kept a personal retinue of warriors known as huskarls. These men served their chiefs fanatically in return for a large share in any plunder the tribe could grab. Huskarls trained for battle continuously and had few other duties. A chief had to be successful in acquiring plunder, however, or risk being removed or abandoned. As the Dark Ages progressed, huskarls were absorbed into the feudal system as vassals of lords. They remained a lord's or king's personal fighting force but often became responsible for their own support on lands given to them by their chief. This system replaced much of the sharing of plunder."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Non-Elite and Elite Huskarls train in 26 and 16 seconds respectively.",
+    "Non-Elite and Elite Huskarls have 4 and 6 pierce armor respectively.",
+    "Non-Elite and Elite Huskarls Huskarls have +3 and +4 attack bonuses against Archers respectively.",
+    "Huskarls move at a speed of 0.9.",
+    "Huskarls have a base cost of 80 food, 40 gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Both Elite and non-Elite Huskarls now train in 16 seconds.",
+    "Non-Elite and Elite Huskarls have 6 and 8 pierce armor respectively.",
+    "Non-Elite and Elite Huskarls Huskarls have +6 and +10 attack bonuses against Archers respectively.",
+    "Huskarls now move at a speed of 1.05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Huskarl base cost reduced to 75 food, 35 gold.",
+    "Huskarls train at the Castle in 13 seconds. Their base training time at the Barracks remains unchanged, so the unit has the same training time at both buildings."
+   ]
+  }
+ ],
+ "trivia": [
+  "In the fifth Design Document of Ensemble Studios (dated 17 July 1998), the planned unique unit of the Goths was the Berserk, while the Vikings were planned to have the Longship only. No characteristics are specified, but it is likely the early concept of the Berserk was split into the Berserk and the Huskarl.",
+  "The Huskarl's speed represents both the mobility of the Goths and the fast but disorganized charges of the Germanic 'barbarians' when compared to Roman infantry in formation.",
+  "The high pierce armor is likely a stand-in for the Shield Wall, which was planned to be an alternative stance of the Militia line during development. This would actually reduce the speed of infantry but make it more resistant to arrows.",
+  "A unique technology with the same historical inspiration was later introduced in The Viking Sagas for the Saxons, whose Hearth Troop unique unit has the same inspiration as the Huskarl.",
+  "Before the Definitive Edition, Huskarls trained at the Castle and Barracks could not be grouped together; that is, double-clicking either would not select the units trained at the other building.",
+  "The word huskarl is not a Gothic word, but Old Norse and translates to \"house-man\". Old Norse karl and Old English ceorl (> churl) both descend from Proto-Germanic *karilaz, which, however, had no Gothic reflex.",
+  "Still, Goths indeed originated from Iron Age Scandinavia. However, Goths spoke East Germanic dialects like their Vandal cousins, while Goths' Norse cousins spoke North Germanic dialects.",
+  "The Old Norse word huskarl was also borrowed into Old English, later giving the modern form \"housecarl\". Housecarls were commonly found among the retinues of Saxon and Norse warlords well into the 11th century. The housecarls of Harold Godwinson, last Saxon king of England, fought at Hastings in 1066.",
+  "In the Visigothic kingdom of Toledo, the equivalent of the Huskarl was the Gardingo < Gardingus (attested Latinized version given in Lex Visigothorum) < hypothetical Gothic *𐌲𐌰𐍂𐌳𐌹𐌲𐌲𐍃 *gardiggs (-𐌲𐌲- -gg- was pronounced [ŋ]). Gothic *𐌲𐌰𐍂𐌳𐌹𐌲𐌲𐍃 *gardiggs was most likely derived from the same Proto-Germanic root *gard(a)-, which also yielded *gardaz > Gothic 𐌲𐌰𐍂𐌳𐍃 gards \"court, household > lineage\", Old English ġeard > yard, etc.;",
+  "Gardingo was the only rank of Germanic origin that survived in the heavily Romanized late Visigothic army. Originally, Gardingos were bodyguards of kings who lived in their palace and had no property of their own, but as time passed they gained the right to own and inherit lands, raise their own troops (called Buccellarii, a late Roman rank), and became part of the high nobility (Maiores). They were still renowned for their loyalty, and legend has it that they managed to carry away the body of the last king Roderic after the Battle of Guadalete.",
+  "The in-game Huskarl unit is armed with a spatha sword and a shield, which were indeed the Goths' principal arms. The historical Norse-speaking huskarls more likely armed themselves with axes, like the Varangian Guard. It also wears a Germanic tunic and periskelis trousers, a Spangenhelm, inaccurately a muscle cuirass (instead of a more appropriate chain mail), and sandals, as seen in the anniversary avatar. The Elite version wears a Langobard-style lamellar helmet and armor and splint vambraces.",
+  "The Huskarl can be defeated by a fully-upgraded cavalry trash unit, the Hussar.",
+  "The Huskarl is affected by all of the civilization's military bonuses, unique technologies and team bonus, as it is 30%/35% cheaper and gets +2/+3 attack vs. buildings in the Castle/Imperial Age, can be created at the Barracks with the Anarchy technology, and the training speed is more than doubled with the Perfusion technology and the 20% faster working Barracks by the Goths' team bonus."
+ ]
+}

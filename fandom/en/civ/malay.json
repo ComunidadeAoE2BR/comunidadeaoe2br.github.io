@@ -1,0 +1,121 @@
+{
+ "tipo": "civ",
+ "titulo": "Malay",
+ "url": "https://ageofempires.fandom.com/wiki/Malay",
+ "visao": [
+  "The Malay are a Southeast Asian civilization introduced in Age of Empires II HD: Rise of the Rajas based on various kingdoms in the the Malay archipelago such as the Majapahit Empire and Srivijaya Empire. In game, they focus on infantry and navy.",
+  "The Malay are primarily a naval civilization. Consequently, their naval technology tree is flawless apart from the missing Heavy Demolition Ship. Their true strength lies in naval economy, however. Their Fish Traps are cheaper and provide 3x food meaning a lot of wood will be saved over the course of the game. Additionally, they can upgrade their Docks to Harbors which comes in handy when defending Fishing Ships on the shore.",
+  "Their infantry units are strong thanks to receiving the infantry armor upgrades for free and having Forced Levy, which makes their Two-Handed Swordsmen trash units. Their Battle Elephants are also strong with a cost reduction in the Castle/Imperial Ages. Additionally, they have fully upgraded Arbalesters, Elite Skirmishers, and Bombard Cannons. Their Monks are good as only two techs are missing. Lastly, their faster age up bonus not only allows them to access the power spike associated with further ages faster, but also gives them a Villager lead against an opponent.",
+  "However, the Malay have several notable gaps in their technology tree. The biggest one is their cavalry, where they are not only the only civilization to lack Chain Barding Armor, but they also miss out on Bloodlines and Hussar, weakening their Battle Elephants and making their Cavaliers and Light Cavalry practically unusable in the late-game. Additionally, while their Two-Handed Swordsmen are very cheap, the lack of Champion and Gambesons makes them poor individually. Lastly, their defensive structures are lacking without Architecture, Fortified Wall, Hoardings, or Arrowslits.",
+  "Overall, the Malay are a civilization who focuses on quantity over quality. However, they do have some good units in their Arbalesters and Bombard Cannons, and their economy is strong enough to enable a lot of strategies through the mid-game."
+ ],
+ "bonus": [
+  "#uu",
+  "Karambit Warrior: Cheap infantry that only takes up half a population space.",
+  "#ut",
+  "Thalassocracy: Upgrades Docks to Harbors.",
+  "Forced Levy: Militia line costs +20 food, -20 gold.",
+  "#cb",
+  "Advancing in Age is +66% faster.",
+  "Fish Traps are 33% cheaper and provide 3× food.",
+  "Battle Elephants are 25% cheaper in the Castle Age, 35% cheaper in the Imperial Age.",
+  "Infantry armor upgrades are free.",
+  "#tb",
+  "Docks have +6 Line of Sight."
+ ],
+ "historia": [
+  "The Malay Archipelago is the world's largest archipelago, consisting of more than 25,000 islands in present-day Indonesia, the Philippines, Brunei, East Timor, Malaysia and Singapore. To travel and colonize so many islands, the islanders developed sophisticated navigation and boat building skills beginning in 50,000 BC. From the first millennium AD, multiple port towns expanded into small kingdoms thanks to a profitable trade position between India and China. As a result of this interaction with India, these early states adopted many elements from Hinduism and Buddhism. During the Middle Ages, some port cities managed to conquer large parts of the archipelago. Three maritime empires, also called thalassocracies, were particularly influential:",
+  "One of the first states to dominate the archipelago was Srivijaya (671-1377) in Southern Sumatra. To secure their trade with China, the maharajas of Srivijaya conquered several kingdoms in Sumatra, the Malaysian peninsula, and Java. Naval expeditions even ventured up the Mekong river in mainland Southeast Asia, but the emergence of the powerful Khmer Empire prevented a long-lasting presence. As an international center for Buddhism and education, the capital of Palembang attracted many pilgrims and scholars from all over Asia. Although the maharajas did not erect many temples themselves, their vassals in Java constructed some of the largest Buddhist monuments in the world, such as Borobudur and Sewu. Despite these economic and cultural achievements, the Srivijaya empire gradually disintegrated under the pressure of Indian raids and Javanese conquests beginning in the eleventh century. After Srivijaya, Javanese kingdoms rose to prominence. One of them, the Majapahit Empire (1293-1527), eventually became one of the most powerful states in Southeast Asia. In 1293, Raden Wijaya founded the empire by allying with the invading Mongol armies to depose his rival, after which he vanquished the Mongols in a surprise attack. Under the military leadership of Gajah Mada (1313-1364), prime minister to two emperors, Majapahit reached its largest extent: from the Malaysian peninsula in the west to New Guinea in the east. During this golden era, arts, literature, and architecture flourished. Puppet theatre and orchestras were developed. A truly Javanese culture emerged through the synthesis of Shiva worship and Tantric Buddhism. In the fifteenth century, internal strife and the emergence of a new trading power called Malacca led to the decline of the Majapahit. In 1398, the Majapahit had invaded Singapura, a small kingdom in the Malaysian peninsula. Their king, Parameswara, fled the state and founded the city of Malacca. Thanks to good relations with the Chinese Ming dynasty, the city attracted merchants and gradually became one of the major ports on the Indo-Chinese trade route. At the end of his reign, King Paramesware converted to Islam, thereby founding the Malacca Sultanate (1414-1511). Although Southeast Asia had come into contact with Islam from an early date via traders, Muslim communities had remained limited. With the territorial expansion of the Sultanate, Malacca became an important center from which Islam spread. Subsequently, the Malay culture, initially inspired by Hinduism and Buddhism, underwent profound cultural changes inspired by their new Islamic faith. Lured by the rich trade of the archipelago, European explorers came to Southeast Asia from the end of the Middle Ages. In 1511, a Portuguese army under Afonso de Albuquerque conquered the port of Malacca, marking the end of the Sultanate. For the next several centuries, European states would dominate the trade in the archipelago."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Team bonus: Docks (and Harbors) have +100% Line of Sight.",
+    "With patch 5.3:",
+    "Their age advance speed up reduced (+100% → +80%).",
+    "Their civilization bonus granting them 33% cheaper Fishing Ships was removed.",
+    "Their Battle Elephant discount was increased (20% → 25%).",
+    "Harbors' hit points decreased (2,200 → 2,000) and Rate of Fire increased (2.5 → 3).",
+    "Elite Karambit Warriors' pierce armor reduced (2 → 1).",
+    "With patch 5.5, Non-Elite Karambit Warriors' base attack increased (5 → 6).",
+    "With patch 5.7:",
+    "Elite Karambit Warriors' base attack decreased (8 → 7).",
+    "Battle Elephants' discount increased (25% → 30%).",
+    "With patch 5.8 (Elite) Karambit Warriors cost increased (25 food, 10 gold → 30 food, 15 gold)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Age advance speed up reduced (+80% → +66%).",
+    "Harbors minimum range increased (0 → 1), and they are now affected by Murder Holes.",
+    "Harbors base attack reduced (6 → 3).",
+    "Harbor bonus attack vs. ships increased (9 → 10).",
+    "Forced Levy now changes Militia line gold cost into additional food cost (so they cost +20 food),",
+    "Forced Levy's price dropped (1,000 food, 600 gold → 850 food, 500 gold).",
+    "With update 39284, Karambit Warriors' food cost reverted (30 food → 25 food).",
+    "With update 47820:",
+    "Malay Fish Traps provide 3 times more food instead of unlimited food.",
+    "Battle Elephants' Imperial age discount increased (30% → 40%) (unchanged in Castle Age).",
+    "(Elite) Karambit Warriors' attack is increased (6 (non-Elite)/7 (Elite) → 7/8)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 66692, Malay receive access to Treadmill Crane.",
+    "With update 81058, as a new civilization bonus, infantry armor upgrades are free."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, Gambesons is removed."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 111772, the Battle Elephant discount civilization bonus was decreased from -30/40% in the Castle/Imperial Age to 25/35%."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, the team bonus is changed to Docks (and Harbors) having +6 Line of Sight."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Malay's civilization icon is based on an Acehnese shield called Peurise Awe. The shield is made of rattan with hexagonal brass decorations.",
+  "Before the Definitive Edition, the bottom left and center of the navigation bar showed a ship image and a sun-like symbol, respectively. The ship is based on a ship relief on the Borobudur Temple, while the sun is based on the Surya Majapahit (Sun of Majapahit).",
+  "In the Definitive Edition, the ship image is displayed in the center of the navigation bar.",
+  "The ship presented in the history section and used as the Gajah Mada campaign icon resembles the Borobudur ship. However, recent studies showed that this kind of ship was not used by the Majapahit Empire; the Majapahit's main type of naval ship was the jong (related to the Chinese Junk).",
+  "The ethnic Malays prefer to use shallow draught, oared, longships similar to the galley, such as lancaran, penjajap, and kelulus. This is very different from the Javanese who prefer long-range, deep-draught round ships such as jong and malangbang. The reason for this difference is that the Malay operated their ships in sheltered straits zone and riverine water, while the Javanese are often active in the open sea.",
+  "In the Serving the New King scenario of the Gajah Mada campaign in the Definitive Edition, a sketch of a pinisi-rigged vessel is used to represent an east Indonesian ship. However, this is inaccurate, as pinisi-rigged vessels just started appearing after the 1900s.",
+  "The Malay are the only civilization that can train cavalry but lack Chain Barding Armor.",
+  "Since the Definitive Edition, the Malay are only civilization introduced in Rise of the Rajas to have access to Shipwright.",
+  "Covering more than 1,500 ethnic groups (many of which are drastically different from their neighboring ethnic groups), the Malay are currently the largest umbrella civilization. It comprises not only their namesake but also other closely related Austronesians from the Malay archipelago:",
+  "The name \"Malay\" in this case represents the term Malay race, a concept that is no longer used in modern times. The modern equivalent would be the Austronesian people (which covers the ethnic Malay, Malagasy people in Madagascar, Polynesians, and Taiwanese indigenous peoples).",
+  "Their campaign focuses on Gajah Mada, the chief minister of the Majapahit Empire based on the island of Java, who is considered a significant figure in Indonesian history. Their Wonder is the Kalasan Temple, which is located in Yogyakarta, Java, Indonesia. Yogyakarta is also the Home City of the Indonesia revolution in Age of Empires III.",
+  "The Karambit however, while a popular weapon with the peasants of Java, is actually said to originate from Sumatra (from where the Srivijaya Empire originated), and more specifically from the Minangkabau people, based in West Sumatra (Sumatera Barat) and known today as the largest matrilineal society in the world.",
+  "The Malay Castle is based on Rumah Gadang (also called Rumah Bagonjong), a type of Minangkabau traditional house from Central Sumatra. A stone structure is added for the base floor as a creative liberty, as the house is built on wooden stilts. Medieval Malay people did not build castles, only wooden or bamboo stockades, unlike the Javanese who built plenty stone and brick structures as fortification and defense works.",
+  "The Malay are the second civilization in the game to receive a unique building, after the Portuguese. The Malay's unique building is also the only unique building which needs to be upgraded from a generic building.",
+  "According to Majapahit era literature, the Majapahit Empire controlled parts of the island of New Guinea, which geographically belongs to Australasia. This technically means that with the inclusion of the Malay, Age of Empires II now represents parts from all continents except Antarctica.",
+  "Before The Last Chieftains, excluding European colonies, the Malay were one of only two civilizations in Age of Empires II that had/have territories in the southern hemisphere (in the Malay's case, most of the Indonesian archipelago), the Inca being the other.",
+  "The Malay are one of the two only civilizations in the game that have access to Bombard Towers, but not Fortified Walls, the other being the Mapuche.",
+  "Malay also have access to both Bombard Cannons and Cannon Galleons. This may be a reference to the Cetbang, which was a Majapahit invention. In Age of Empires III: Definitive Edition, Cetbang Cannon is available when revolting as Indonesia.",
+  "While in the game, they do not have access to Hand Cannoneer, historically, the Malay used a hand cannon called Bedil Tombak.",
+  "However, ethnic Malays are not familiar with firearms and cannons (or, at least unfamiliar with their use as a weapon) until the arrival of the Portuguese in 1509, as recorded in Sejarah Melayu and various Portuguese books. Before this, the ethnicities who got hold of gunpowder weapons seemed to be only restricted to the island of Java and Bali. Before the capture of Malacca in 1511, ethnic Malays purchased cannons and muskets from the Javanese and Gujarati people.",
+  "The Malay, as of Return of Rome, are the only civilization in the game that has access to Battle Elephants and Heresy.",
+  "One of the in-game dialogues of the Monk (Om Maheshwaraya) is one of the praising forms associated with the Hindu god Shiva.",
+  "The civilization theme of the Malay prominently features the instruments gamelan, gendang, and serunai.",
+  "The following heroes available in the Scenario Editor are themed on the Malay: Gajah Mada, Jayanegara, Jayaviravarman (as per campaign depiction), Raden Wijaya, and Sunda Royal Fighter.",
+  "The Malay were originally going to have the Champion upgrade in exchange for not having Plate Mail Armor, but the developers realized the power-spike of the Champion would be too huge in conjunction with Forced Levy (the unique technology that makes the Militia line cost no gold) that it was decided to remove the Champion upgrade since the Two-Handed Swordsman upgrade is enough to be an effective gold-free late-game (aka \"trash\") unit. This explains why, in the Malay campaign before the Definitive Edition, the player had starting Champions in some scenarios.",
+  "The Malay is also one of the most nerfed civilizations in the Definitive Edition, as their Battle Elephants, Age advancing speed, Harbor, unique unit, gold-free Two-Handed Swordsmen and Fish Traps have all been weakened.",
+  "The Malay are similar to the Japanese in gameplay, as both civilizations have the same technology tree in the Dock. Both have a strong economy from fishing (for Malay, the triple Fish Trap food will delay its renewal, while it is also cheaper, saving wood). Both are infantry civilizations on land maps with fully upgraded Arbalesters. Both have good Monks, and their cavalry are lackluster with average siege units and defense. The main difference between them is the Japanese have more versatile Archery Range units and good quality infantry, while the Malay are a civilization that relies on quantity.",
+  "The Malay are also similar to the Vikings, as both are naval and infantry civilizations with a similar technology tree with weak cavalry and are often played as an archer civilization in land maps due to their access to the Arbalester (although update 56005 removed Thumb Ring for the Vikings to encourage the use of their infantry). Both civilizations have strong early-game rushing potential and are at their strongest in the Castle Age. The biggest difference is the Vikings are considered to be very weak in the Imperial Age in land maps due to a very limited tech tree, while the Malay are considered to be at their strongest in the Imperial Age when gold runs out in one-on-one matches due to their ability to out-attrition their opponent.",
+  "The unique Malay waypoint flag as of update 141935 is the Majapahit flag."
+ ]
+}

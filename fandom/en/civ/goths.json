@@ -1,0 +1,132 @@
+{
+ "tipo": "civ",
+ "titulo": "Goths",
+ "url": "https://ageofempires.fandom.com/wiki/Goths",
+ "visao": [
+  "The Goths are a Central European civilization in Age of Empires II. They are based on the medieval Germanic Gothic tribes and kingdoms, primarily the Visigoths and the Ostrogoths. They focus on infantry.",
+  "The Goths are one of the best infantry civilizations. Their main advantages are a faster creation speed and massive discount, which scales through the Ages. This grants them an effective infantry early on, as well as great infantry in the late game. Their unique unit, the Huskarl, is a mobile high-pierce armor anti-archer infantry unit with low base melee armor, reversing the traditional rock-papers-scissors paradigm that infantry has with archers and cavalry. It is arguably the best anti-archer unit in the entire game, despite being one of the most expensive infantry units by base costs. They are also boosted by Anarchy, which allows them to be created from Barracks. Combined with Perfusion, their late-game infantry is easily replenished while being effective.",
+  "The Goths also have an effective early-game economy, as their hunters have extra carry capacity and collect additional food. They can also research Loom instantly, which gives a slight edge in the Dark Age while hunting, while letting them have one Villager advantage when other civilizations have to research Loom. The Gothic technology tree provides their infantry the bare minimum support in the form of Hand Cannoneers to counter stronger infantry, Bombard Cannons to counter siege, and Skirmishers (to counter enemy Hand Cannoneers).",
+  "The Goths have several notable weak points, some of which impact their infantry. The lack of Gambesons and Plate Mail Armor means that their infantry are statistically weak individually. Additionally, while their infantry are a notorious deathball, civilizations with melee counters to infantry (like the Teutonic Knight and Cataphract), gunpowder, or Siege Onagers can prove to be tough opponents.",
+  "Outside of their infantry, the Goths have limited options. The Goths have decent archers in the early game, though the lack of Arbalester and Thumb Ring makes them questionable past the Castle Age. However, they can fully upgrade their Hand Cannoneers and have solid Skirmishers. Their cavalry is overall mediocre, featuring Bloodlines, Husbandry, and Hussars, but lacking Plate Barding Armor and Paladins. This makes their cavalry usable in the Castle Age, and Hussars as an adequate option when needed. They have infamously poor defenses, lacking both Stone Walls and Guard Towers. The Siege Workshop is lackluster without Siege Rams, Siege Onagers, or Siege Engineers. Their navy is fairly usable, but Dry Dock is missing, so their ships lack speed. The Gothic Monks are way below average, missing four out of ten technologies (including the very important Redemption and Block Printing technologies).",
+  "The Goths are a straightforward and strong civilization to play. However, their options are limited and restricted."
+ ],
+ "bonus": [
+  "#uu",
+  "Huskarl: Archer-resistant infantry unit.",
+  "#ut",
+  "Anarchy: Allows the creation of Huskarls at the Barracks.",
+  "Perfusion: Increases the working speed of Barracks by +100%.",
+  "#cb",
+  "Infantry units are 15%/20%/25%/30% cheaper in the Dark/Feudal/Castle/Imperial Age.",
+  "Infantry units have +1/+2/+3 attack bonus against Standard Buildings in the Feudal/Castle/Imperial Age.",
+  "Hunters carry +15 food; hunt lasts 20% longer.",
+  "Loom is researched instantly.",
+  "+10 population cap in the Imperial Age.",
+  "#tb",
+  "Barracks work 20% faster."
+ ],
+ "historia": [
+  "The Goths were a Germanic tribe on the Danube River frontier known to the Romans from the first century AD. Pressured and then displaced when the Huns moved west out of Central Asia, the Goths moved west into Europe and over the Danube River to escape the oncoming hordes. After taking part in the fall of Rome, they vied with other barbarians for the leavings of the Western Roman Empire during the Early Middle Ages.",
+  "The Goths originated on the island of Gotland in the Baltic, to the best of our knowledge, and split into two groups as they migrated south across Central Europe. The Visigoths, or West Goths, settled in modern Romania during the second century. The Ostrogoths, or East Goths, settled farther to the east on the northwest coast of the Black Sea. In 376 AD the Visigoths were driven from modern Romania by the Huns and moved south across the Danube. Their strength was estimated at 60,000 men, women, and children. They defeated a Roman army from Constantinople, settled briefly south of the Danube, and then pushed into Italy. In 409 they sacked Rome under their king Alaric and then moved north into Gaul. The Romans gave them southwestern Gaul. From there they eventually extended their rule into all of modern Spain and Portugal. The Ostrogoths broke away from Hunnish rule and followed their cousins into Italy late in the fifth century. They were encouraged to invade by the Eastern emperor, who wanted deposed the barbarian then ruling as viceroy. Under Theodric, king of modern Switzerland and the Balkans already, the Goths entered Italy in 488, completing its conquest in 493. Theodric's kingdom did not last long following his death in 526. Using a struggle for succession as an excuse, the Byzantines sent an army to Italy in 536 led by their great general Belisarius. The Byzantines hoped to regain Italy and restore the old Roman Empire in the West. The war dragged on, devastating the countryside in conjunction with plague and famine. In 552 the Ostrogoths were finally defeated in Italy. They ceased to exist as a separate group by the late sixth century when northern Italy was invaded by a new group of barbarians called the Lombards. The Visigoth kingdom lasted somewhat longer. In the late fifth century Clovis of the Franks pushed the Visigoths out of France and over the Pyrenees Mountains. Following the death of Clovis his kingdom fragmented and the Visigoths were temporarily left alone. In 711 a new threat appeared from the south. Islamic armies crossed over from North Africa and destroyed the last Gothic kingdom in four years. The Goths are remembered for being the first to sack Rome and thereby beginning the final collapse of the ancient world order in Europe. Their admiration for Rome and attempts to preserve it, however, allowed much of the Roman culture to survive. For example, the modern languages of Italy, France, Spain, Portugal, and Romania are derived from Latin influenced by later settlers. They are not variations of German, as was the case in England.",
+  "The Goths were a collection of Eastern Germanic tribes that constantly warred with the Roman Empire during its later years, known for bringing Rome to its knees and traveling all over Europe, bringing devastation with them. Following the fall of the Empire, the Goths divided into the Ostrogoths (East Goths) who settled in Italy, and the Visigoths (West Goths) who settled in the region that would later become Portugal and Spain."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "(Elite) Huskarls train in 26 (16) seconds, have 4 (6) pierce armor, have +3 (+4) attack bonuses against Archers, have 0.9 movement speed and have 80 food, 40 gold base cost.",
+    "Non-Elite Huskarls train in 26 seconds.",
+    "Infantry units are 10%/15%/25% cheaper in the Feudal/Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Anarchy introduced.",
+    "Perfusion introduced.",
+    "(Elite) Huskarls have 6 (8) pierce armor, have +6 (+10) attack bonuses against Archers and have 1.05 movement speed.",
+    "Non-Elite Huskarls train in 16 seconds.",
+    "New civilization bonus: Hunters' have 50 carry capacity.",
+    "Boars are given their separate armor class (previously shared it with siege weapons). This means that Villagers no longer deal extra damage to siege weapons.",
+    "With patch 1.0b, infantry units are 35% cheaper starting in Feudal Age."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Treadmill Crane removed from the technology tree."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Arson introduced.",
+    "With patch 4.8, Arrowslits was removed from the technology tree."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "With update 35584, infantry discount applies in the Dark Age.",
+    "With update 36202:",
+    "Infantry units are 20%/25%/30%/35% cheaper in the Dark/Feudal/Castle/Imperial Age.",
+    "They lose access to Arson.",
+    "New civilization bonus: Infantry get +1/+2/+3 attack bonuses against Standard Buildings in the Feudal/Castle/Imperial Age.",
+    "With update 36906, they get free Loom as a civilization bonus.",
+    "With update 42848, Loom is no longer free or automatic, but it can be researched instantly."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058, they gain a new civilization bonus: food from hunt lasts 20% longer."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 83607, the Cannon Galleon is replaced by the Dromon."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Infantry units are 15%/20%/25%/30% cheaper in the Dark/Feudal/Castle/Imperial Age.",
+    "(Elite) Huskarl have 75 food, 35 gold base cost.",
+    "(Elite) Huskarl base training time only at Castles reduced from 16 seconds → 13 seconds."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, the Goths' hunters no longer have +5 attack against aggressive huntables."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, the Goths gain access to Treadmill Crane."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Goths' civilization icon is a round shield typically used in Late Antiquity and the early Middle Ages, with an eagle symbol modeled on Ostrogothic and Visigothic fibulae.",
+  "The Gothic user interface image in the Definitive Edition is a Spangenhelm, an Iranian nomadic (Scythian and Sarmatian) helmet in origin which arrived in Western Europe during their migrations, and by the 6th century became the most widely used helmet among the Germanic peoples such as Goths and Franks. Before the Definitive Edition, the artwork depicted the King's model from the Lewis chessmen, which is odd, as those chess pieces were found in Scotland.",
+  "The Goths' portrayal as a heavy-infantry-rush civilization Age of Empires II is somewhat historically accurate; however, contemporary authors also recognized the supportive role of Gothic heavy, light, and missile cavalry. This is partially represented in-game, as they have access to solid (albeit generic) cavalry in the early-game that fall off in the Imperial Age.",
+  "The Goths have among the weakest defenses in the game; they lack all tower upgrades, the Bombard Tower, and until the introduction of the Cumans in the Definitive Edition, they were the only civilization unable to build Stone Walls and Gates.",
+  "According to the fifth Design Document of Ensemble Studios (dated 17 July 1998), the inspiration for the Goths lacking any Stone Walls is the strategy followed by Totila in the Gothic War, in which he would tear down the walls of the cities he captured as a way to avoid fighting sieges (as the Byzantines had better siege weapons) and force the Byzantines to fight battles on open ground (where the Goths had the numerical advantage); this strategy was also followed by the Goths' Vandal relatives in the earlier Vandalic War. Naturally, the Goths could actually build walls otherwise; the Visigoths were even the only people to build new (walled) cities in Western Europe between the 5th and 8th centuries.",
+  "In The Conquerors, the Goths are the only civilization with two unique technologies. As a side effect, they were the only civilization to not receive a new unique technology in The Forgotten.",
+  "In the The Conquerors instruction booklet, the Goths are represented by a Hussar, as opposed to the other civilizations, which are represented by their unique unit(s). This is probably a mistake, as \"Huskarl\" and \"Hussar\" sound similar and follow each other alphabetically.",
+  "Since update 36202, the Goths are the only civilization that lacks Arson, which was done to adjust their civilization bonus of attack bonus vs buildings.",
+  "Before update 37650, the Goths were the only civilization that lacked Supplies, which was likely because they already had a stronger discount for their infantry as a civilization bonus.",
+  "The Goths' free Loom bonus was originally given to the Aztecs in patch 1.0b of The Conquerors. In The Forgotten, the Aztec bonus was changed to +50 gold at the start of the game.",
+  "The following heroes available in the Scenario Editor are themed on the Goths: Theodoric the Goth, Alaric the Goth, and Ataulf.",
+  "It is a common joke among fans that complaints about historical accuracy in the game are moot when the Goths have access to most gunpowder units (Hand Cannoneer, Bombard Cannon, and Cannon Galleon before it was replaced by the Dromon in Return of Rome), because both the Ostrogothic and Visigothic kingdoms fell centuries before the invention of gunpowder. However, it is also a common rationalization (though not official) that the Goths are forerunners of the Portuguese, Spanish, and Italians, all of which used gunpowder extensively but weren't included in Age of Empires II: The Age of Kings. Another is to point that the Crimean Goths only lost their independence to the Turks in 1475, when gunpowder was common.",
+  "The Goths and Teutons were the only civilizations with shared voiced lines in The Age of Kings. The Conquerors later introduced the Huns with the same lines as the Mongols, and The Forgotten introduced the Italians with the same lines as the Byzantines.",
+  "The Goths are viewed as one of the most controversially handled civilization, possibly due to the several changes that they received through the updates of the Definitive edition, because of being very predictable and one-dimensional, thus being considered as mediocre in the competitive scene (with infantry as their only option to go). Their former big discount in the Dark Age made their Militia rush very annoying to all players, their modified bonus against buildings and the loss of Arson only affected them in the Castle Age, and their Militia rush was severely weakened. Their new bonus of free Loom allowed them to gain an economic advantage, but also gained a reputation of various commentators and expert players as the \"Laming civilization\" (stealing or killing the enemy herdable animals, Deer, and Wild Boars) due to the free protection of their Villagers in the Dark Age and the extra attack against Boars. In addition, it gave a very big advantage on Nomad maps for Villager fights early, eventually ending in the Loom technology researched instantly rather than free. This still gives an extra Villager before aging up, but restricts their Drushing potential. Eventually, their hunting bonus also gave them longer-lasting food from hunted animals. This greatly improved their offensive potential, to the point where they are now considered a viable pick at high level play, but are still limited by their predictability.",
+  "The Goths have the second fewest fully–upgraded units, only ahead of the Gurjaras; only their Hand Cannoneers can be fully upgraded.",
+  "The Huns and Goths share similarities in both bonuses and themes. Historically, both groups were involved in the downfall of the Western Roman Empire. In-game, the unique units of both civilizations have high pierce armor and excel at razing buildings, they have a bonus each which discounts a core unit (Cavalry Archers for Huns and infantry for Goths), a bonus benefiting their population capacity, a team bonus that make their Stables and Barracks, respectively, work 20% faster, and furthermore, have unique technologies (Marauders and Anarchy) that allow the creation of their unique units in these buildings. They also lack a common building each (Houses and Stone Walls, respectively) which affects their ability to wall, and have poor defenses overall, as they lack all tower upgrades and Hoardings.",
+  "The in-game history section names the Swedish island of Gotland as the original home of the Goths. While this is a distinct possibility, other theories connect them to Götaland (also in Sweden), with the native Geats as remnants of the original population, or else accept that the names are etymologically related, without pointing to a single geographic origin."
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champi Scout",
+ "url": "https://ageofempires.fandom.com/wiki/Champi_Scout",
+ "visao": [
+  "The Champi Scout is an infantry scout unit in Age of Empires II: Definitive Edition - The Last Chieftains that can be trained at the Barracks. It is a speedy archer-resistant generalist and can also construct Outposts. It is a regional unit, available only to the Inca, Mapuche, Muisca, and Tupi.",
+  "Unlike its regular counterpart, the Militia, civilizations with access to the Champi Scout get one as their initial scouting unit. In this role, Champi Scouts are comparable to Eagle Scouts regarding their movement speed and Line of Sight, but unlike Militia or Eagle Scouts, the Champi Scout can build Outposts.",
+  "Militarily speaking, the Champi Scout can be used for a Dark Age rush in a similar manner to the Militia, with some differences. A Champi Scout drush involves quickly training and sending a small band of Champi Scouts into the enemy base to harass, disrupt their economic activities, and often prevent early walling. Killing Villagers is not a priority. The player's scout is used to block fleeing low-hit-point Villagers for the Champi Scouts to try to kill them. Given the extremely poor town defensive capabilities of the Dark Age, this tactic is viable if the player can get the drop on their opponents. Enemy Villagers may still attack, though without Loom, they will still be felled very quickly by the player's Champi Scouts. However, caution is still advisable, as enemy Villagers with Loom may be able to defeat their aggressors if they manage to land the first strike or by garrisoning in the Town Center. Usually, the aim of a drush is to disrupt enemy walling and/or add extra time for the player to wall. In the first case, players should follow up their drush with fast Feudal Age and grab the Champi Runner upgrade, which helps kill Villagers, scouts, and walls faster.",
+  "Champi Scouts are better than Militia against ranged attacks due to having one more pierce armor, better movement speed, and a sizeable Line of Sight, but generally perform worse against other melee units, as they have less hit points. Their gold cost and training time makes a little bit harder to perform a Champi Scout rush than a Militia rush.",
+  "Each civilization with access to the Champi Scout has specialties that may make their use slightly different.",
+  "Inca Champi Scouts cost 15% less food in the Dark Age, making them slightly easier to train. The Incas have a stone discount on the Outpost.",
+  "The Mapuche Champi Scouts are the most generic in the Dark Age, as all bonuses that apply to the unit comes in later ages.",
+  "Muisca Champi Scouts do not have any direct bonuses in the Dark Age, but they have Settlements that can heal 5 hit points per minute, and this helps the player to perform their drush, as their Champi Scouts can receive some damage and then retreat to the closest Settlement and heal.",
+  "Tupi Champi Scouts return 15% of the resources invested on them, so if the drush fails and the player loses their Champi Scouts, the player will recover some of their investment."
+ ],
+ "historia": [
+  "The champi mace, typically featuring a round or star-shaped head made of stone, copper, tumbaga, or even pure gold, was a popular close combat weapon. It delivered heavy damage but remained small enough to not slow the bearer down. These warriors were swift, inflicting heavy damage during raids and serving reliably on the frontline. Protected by armor and shields made of cotton or llama wool, they were resistant to ranged attacks from common bows or rock slings, making them a versatile and formidable warrior."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "At release, Champi Scouts cost 45 food, 25 gold and train in 30 seconds.",
+    "Champi Scouts have 4 attack, +1 attack vs. shock infantry, and no attack bonuses vs. cavalry and camel units. They have a movemnt speed of 1.1.",
+    "Champi Scouts can construct an Outpost in 15 seconds.",
+    "The Champi Runner upgrade costs 100 food, 60 gold and takes 40 seconds to research.",
+    "With update 170934:",
+    "Champi Scouts cost 50 food, 25 gold and train in 45 seconds.",
+    "Champi Scouts have 3 attack, +3 attack vs. shock infantry, +1 vs. cavalry, and +1 vs. camel units.",
+    "Movement speed reduced to 1.0.",
+    "Champi Scouts can construct an Outpost in 30 seconds.",
+    "The Champi Runner upgrade costs 120 food, 60 gold and takes 50 seconds to research.",
+    "With update 177723:",
+    "Champi Scouts train in 42 seconds.",
+    "The Champi Runner upgrade costs 90 food, 60 gold and takes 40 seconds to research."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 188329, Champi Scouts have +2 attack vs. cavalry and camel units."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Champi Scout line is the first regional unit line which starts in the Dark Age.",
+  "Due to being a replacement of the Militia line, the Champi Scout is the only scout which can be trained in the Dark Age. Consequently, it is also the only starting scout that can be actively upgraded in the Feudal Age.",
+  "With update 188329, Champi Scouts and Runners have the same attack vs. most shock infantry and mounted units. This is because the former has 3 (base) + 3 (attack bonus vs shock infantry)/2 (attack bonus vs mounted units) attack while the latter has 5 + 1/0 attack.",
+  "The Champi Runner's attack statistics are better against Cataphracts, Sicilian mounted units, and Bengali elephants.",
+  "The Champi Scout's attack statistics are better against heavily armored units."
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "tipo": "civ",
+ "titulo": "Chinese (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Chinese_(Age_of_Empires_II)",
+ "visao": [
+  "The Chinese are an East Asian civilization in Age of Empires II. They are descendants of the Shang, Zhou, Han, and other civilizations which inhabited the same area. They are based on medieval Chinese dynasties, such as the Tang, Song, and Ming. In the game, they focus on archers and gunpowder units.",
+  "The Chinese appear as the Shang in Age of Empires, and as a civilization also appear in subsequent games (Age of Empires III: The Asian Dynasties, Age of Mythology: Tale of the Dragon, and Age of Empires IV), making the Chinese the only playable civilization that appears in every Age of Empires game. In all future installments of the Chinese civilization, they share the same characteristic of the Chinese of Age of Empires II being a \"jack of all trades\" civilization with very complex gameplay mechanics.",
+  "With update 141935 preceding the release of The Three Kingdoms, the Chinese were reworked to represent the early developments and innovations of gunpowder during the Jin–Song wars (such as the Rocket Cart, Fire Lancer, and Lou Chuan), and the Jurchens and Khitans were added to represent the ethnic diversity of the Sinosphere. Additionally, the Wei, Wu, and Shu civilizations represent the major kingdoms during the Three Kingdoms period of China.",
+  "The Chinese are a very versatile civilization with an overall incredible technology tree. Their foot archers get every upgrade available, and their Cavalry Archers only lack Parthian Tactics. Their unique unit, the Chu Ko Nu, has a massive damage output thanks to its extra arrows and is relatively effective against the standard archer counters. Another powerful ranged option is the Chinese Scorpion, as Rocketry grants them +25% attack. While not the strongest, their infantry and cavalry are decent, with a strong array of technologies and upgrades available.",
+  "The Chinese's flexibility is mainly brought on by their technology discount, saving a lot of resources throughout the game, and keeping them ahead of the technology curve. Furthermore, they start with an additional 3 Villagers from the start of the game, giving them a large head-start that persists for a while. Their Farms also have +10% food, which is also shared with their teammates. Their navy is solid, missing only the Cannon Galleon, but gaining the Dragon Ship and the Lou Chuan. Their Monks are average, lacking Redemption but still having every other upgrade. Their defenses are particularly good, with the only hole being Hoardings, as well as Great Wall and a fairly diverse mix of counter units.",
+  "While the Chinese are very well-rounded, they do have several notable weaknesses. The most notable is that they start with -200 food, -50 wood. This means that they are forced to manually drop off and require more practice and micromanagement to start than the average civilization. Even when the player knows what they are doing, they must still watch out for poor resource locations or laming by opponents. Their siege tree is mediocre, as they lack Siege Engineers and the Bombard Cannon, though the Heavy Rocket Cart is more effective against units than the generic Siege Onager. The lack of Bombard Cannons in particular, along with the lack of Redemption, means they are forced to use their cavalry options against enemy siege.",
+  "Overall, the Chinese is a well-rounded civilization with a multitude of strong options throughout the mid and late game. While they have a higher learning curve than most civilizations due to their difficult start, the practice is well worth it. Their strong economy and wide array of options lead to them being a powerhouse that can counter most civilizations while being hard to counter themselves."
+ ],
+ "bonus": [
+  "#uu",
+  "Chu Ko Nu: Foot archer that fires multiple arrows.",
+  "Dragon Ship: Unique upgrade to the Fire Ship, replacing the Fast Fire Ship.",
+  "#ut",
+  "Great Wall: Increases the hit points of walls and towers by +30%.",
+  "Rocketry: Scorpions, Rocket Carts, Lou Chuans +25% attack. Lou Chuans fire rockets instead of arrows in their anti-unit attacks, which deal Area of Effect damage.",
+  "#cb",
+  "Start game with +3 Villagers, but with -200 food, -50 wood.",
+  "Town Centers support 15 population (instead of 5) and have +7 Line of Sight.",
+  "Technologies are 5%/10%/15% cheaper in the Feudal/Castle/Imperial Age, respectively.",
+  "Fire Galley line and Fire Lancers move 5%/10% faster in the Castle/Imperial Ages, respectively.",
+  "#tb",
+  "Farms and Pastures contain +10% food."
+ ],
+ "historia": [
+  "China was reunited in 581 AD after a long period of internal war by the founders of the Sui dynasty. For most of the 1000 years that followed, China was one of the largest and most advanced civilizations in the world. Because of its geographic isolation from the West, it was able to develop and maintain a unique culture that spread its influence over much of Asia. An emperor generally held supreme power as the son of heaven. Natural disasters or other calamities were taken as proof that the mandate of heaven had been withdrawn, however, and could justify revolt. Mandarins were conservative civil servants who operated most of the government at the local, province, and imperial level. Mandarins earned their positions by passing detailed civil service examinations based mainly on the works of Confucius.",
+  "The T'ang dynasty ruled China from 618 to 907. China under the T'ang was large, wealthy, and powerful. There was extensive foreign trade and interest in the arts among the upper class. Printing and gunpowder were invented. The last 100 years of T'ang rule witnessed tumultuous peasant revolts, however, and wars between local military rulers that the imperial court could not end. The years from 907 to 960 were known as the Five Dynasties period. Northern China was held by barbarians, and southern China split into 10 rival states. From one of these, an army general named Zhao Kuang-ying seized power and unified the southern states, founding the Song dynasty. His descendants reunited China within 20 years. The Song dynasty ruled at least part of China until 1279. This was another period of cultural brilliance, and it was considered the great age of Chinese landscape painting. There was a dramatic improvement in economic activity, including a large overseas trade. Population and cities grew, food production grew faster than population, a money economy developed, and industrial output increased. No city in Europe could approach the populations of Chang An, Beijing, and Guang Zhou, all with more than 2 million inhabitants. The wealth of China attracted enemies, however, and the Mongols began attacks in 1206. By 1279 they had completed the conquest of Song China and moved the capital to Beijing. The dramatic economic improvement of the Song dynasty ended with the Mongol conquests and the estimated 30 million deaths that they caused. The Mongol Yuan dynasty reunited China and reestablished it as a great military and world power. Chinese influence was spread into Asia. Hanoi was captured three times and tribute was extracted from Burma. Trade with India, Arabia, and the Persian Gulf was developed. Marco Polo visited China during this period. Natural disasters and higher taxes in the fourteenth century caused rural rebellions. A Buddhist monk rose to be one of the leaders of the Red Turbans, a secret society opposed to the emperor in Beijing. The rebels seized Nanjing in 1356 and drove the Mongols from Beijing 12 years later, establishing the Ming dynasty. The Ming presided over another cultural flowering and established a political unity that outlasted the Ming and continued into the twentieth century. The Ming clamped down a strict conservatism and isolation, however, discouraging change and innovation, banning foreign travel, and closing the Silk Road. Some of the most noteworthy aspects of medieval China are the technologies that were invented there, usually many centuries before a similar technology was invented in, or transmitted to, the West. Important Chinese inventions included the compass, the wheelbarrow, the abacus, the horse harness, the stirrup, the clock, iron-casting, steel, paper, moveable type (printing), paper money, gunpowder, and the stern-post rudder."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "The Chinese are described as an Archer civilization.",
+    "Elite Chu Ko Nu have a base pierce attack of 8.",
+    "The Elite Chu Ko Nu upgrade has a base cost of 950 food, 950 gold.",
+    "The Chinese have access to the Mangonel, Onager, Camel Rider, Heavy Camel Rider, and Cannon Galleon."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Now start the game with –50 wood (from standard starting wood).",
+    "With patch 1.0b, they start the game with less food (–150 food → –200 food).",
+    "Town Centers provide +5 population space.",
+    "Their Fire Ship could not be upgraded further (to the Fast Fire Ship).",
+    "They have a civilization bonus: Demolition Ships have +50% hit points.",
+    "Rocketry has a base cost of 750 wood, 750 gold. It increases Chu Ko Nu attack by +2, and Scorpion attack by +4."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "New civilization bonus: Town Centers gain +5 Line of Sight.",
+    "Non-Elite Chu Ko Nu train faster (19 → 16 seconds)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "With update 34699:",
+    "The Chinese receive Block Printing.",
+    "Their three extra Villagers are tied to their initial Town Center, so in Nomad type maps, they will show up when the Town Center is constructed. Previously, they generated at the start like the standard three Villagers.",
+    "With update 36202, Redemption is removed from their tech tree.",
+    "With update 37650, Supplies was removed from their technology tree."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 51737, team bonus is changed to Farms have +10% food (from a flat +45 food)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, technology bonus decreased by 5% (10% (Feudal Age)/15% (Castle Age)/20% (Imperial Age) → 5%/10%/15% cheaper)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311, Town Centers provide +10 population space and +7 Line of Sight."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, several aspects of the civilization were reworked:",
+    "The Chinese are described as an Archer and Gunpowder civilization.",
+    "The Chinese gain the Dragon Ship as a unique upgrade for the Fire Ship, where previously their Fire Ships were not upgradeable.",
+    "They gain access to the new regional units Rocket Cart, Fire Lancer, and Lou Chuan.",
+    "They lose access to the Mangonel, Camel Rider, and Cannon Galleon lines.",
+    "They lose the Demolition Ship hit point bonus and gain a new civilization bonus: Fire Ships and Fire Lancers move 5%/10% faster in the Castle/Imperial Ages, respectively.",
+    "Elite Chu Ko Nu have a base pierce attack of 10.",
+    "The Elite Chu Ko Nu upgrade has a base cost of 1,300 food, 1,300 gold.",
+    "Rocketry has a base cost of 1,100 food, 900 gold. It increases the attack of Lou Chuans, Rocket Carts, and Scorpions by +25%, and allows Lou Chuans to fire rockets at enemy units."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, they can no longer research and train Heavy Cavalry Archers."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Chinese civilization icon is based on traditional Chinese knotting (中国结; Zhongguo Jie).",
+  "The same symbol is used as the logo for China Unicom (Chinese: 中国联通 Zhongguo Liantong), a telecommunication company in China. The term liantong (联通) has become an unofficial term for the civilization among Chinese players, same as for their counterpart in Age of Empires IV.",
+  "The user interface is a Chinese dragon (中国龙; Zhongguo Long), which has been the symbol of the emperor holding the mandate of heaven.",
+  "Including the Shang in Age of Empires, the Chinese appear in all games in the Age of Empires series, a distinction shared with their neighbors, the Japanese.",
+  "During the Alpha development of the game, the Chinese were referred to as \"Sung\" to reflect the Song Dynasty.",
+  "The Chinese and the Koreans received a rework in update 141935 in the lead up to The Three Kingdoms, making them the third and fourth civilizations to receive a rework (after the Indians and Persians).",
+  "The rework for the Chinese is similar to the rework of their counterpart in Age of Mythology: Retold - Immortal Pillars, as the rework was not only done for an expansion related to the Three Kingdoms period, but the Chinese were reworked to accurately reflect various military and technological innovations from their respective time periods. In this case, the Chinese were reworked to accurately reflect the early development of gunpowder during the Song dynasty.",
+  "For gameplay purposes, developers do not give the in-game Chinese civilization many technologies historically invented by real-life Chinese:",
+  "The Chinese were most famous for their advanced fortification techniques, heavily walled cities (which aided Chinese defenders as late as World War II), and excellent siege engineers. Chinese siege engineers were instrumental to the rapid Mongol conquest of Persia and Russia, yet ironically the Mongols have better siege weapons than the Chinese, who do not even receive Siege Engineers. This may refer to the newer siege weapon developments in the middle east being adopted by the Mongols, such as Kublai Khan bringing in Arab siege engineers to construct Counterweight Trebuchets to successfully destroy the Southern Song dynasty holdout at the Battle of Xiangyang.",
+  "The Chinese lack access to the Bombard Cannon and Hand Cannoneer despite these being Chinese inventions. This is because the Chinese are loosely based on the Song dynasty, where gunpowder was used in more primitive forms as opposed to later dynasties (e.g. Ming dynasty), when developments in cannons and muskets were made in China.",
+  "The lack of Bombard Cannon and Hand Cannoneer (and prior to update 34699, Block Printing) in their tech tree is often used as a meme within the community when discussing historical accuracy and gameplay balance for civilizations depicted in the game.",
+  "Chinese gunpowder units like the Fire Lancer and Rocket Cart are early gunpowder weapons during the late Tang and Song dynasties. These units make up for the lack of Hand Cannoneers and Bombard Cannons.",
+  "The Chinese historically had a tradition of mounted archery since the Warring States period, often adopting mounted archery techniques from nomadic tribes such as Xiongnu and Xianbei (the latter being one of the ancestors to the Mongols). Various medieval Chinese dynasties continued to adopt mounted archery as a means of fighting toe-to-toe against various nomadic tribes (i.e. Tibetans, eastern Turkic tribes, Mongols) or the sedentary Jurchens; and some Imperial examinations require expertise in mounted archery to hold certain military positions in the government. Despite this, the Chinese do not have access to Parthian Tactics (although upgrading their cavalry archers is cheaper thanks to their civilization bonus).",
+  "Update 185872 saw the Chinese lose access to the Heavy Cavalry Archer. The Chinese are the first civilization to maintain access to Cavalry Archers, but lose access to Heavy Cavalry Archers.",
+  "Despite records of the Chinese utilizing mounted crossbowmen since the classical times, the Chinese maintain access to Cavalry Archers instead of the Mounted Crossbowman. This may reflect the fact that Chinese mounted crossbowmen were used as a defensive doctrine in a more favorable terrain (i.e. the mountainous and forested regions in southern China) against steppe nomads where their mounted crossbowmen utilized lighter-weight crossbows that could easily be wielded in one hand. By contrast, European crossbows for their mounted crossbowmen were designed with a heavier crank and load designed to pierce through the armor of heavy infantry and cavalry in open battlefields, which is less effective against steppe nomads fought in open terrain.",
+  "The hero unit, Sun Quan, is a mounted crossbowman unit whose model utilizes a one-handed crossbow that reflects the Chinese practice.",
+  "While the Chinese civilization is supposed to represent various Chinese dynasties within the medieval time period, the Chinese in-game also represent various non-Han ethnic groups within China, some of which formed their own \"conquest dynasties\" (i.e. Mongol-ruled Yuan dynasty, the Tangut Xi Xia, the Khitan Liao dynasty, the Jurchen Jin Dynasty) which were also considered \"Chinese\" dynasties. This is reflected in the Into China scenario, where the Chinese civilization was once used as the umbrella civilization to represent the Tangut and Jin cultures; and the first two scenarios of the Bayinnaung campaign, where the Chinese civilization was used to represent the Shan people.",
+  "The Jurchens and Khitans were added to represent China's ethnic diversity for The Three Kingdoms, but the Tibetans (吐蕃, Tubo), a civilization often associated with the Sinosphere and an important regional power in medieval times, were not included. Forgotten Empires hinted at the inclusion of Tibetans during the development of their expansion, but ended up favoring more recognizable Asian civilizations, such as the Indians.",
+  "While neither Ensemble Studios nor Forgotten Empires have officially stated the reason for the exclusion of the Tibetans, it is speculated among the community that Microsoft's legal team likely prevented any implementation of the civilization, possibly due to strict Chinese censorship laws that would conflict with Chinese sovereignty claims on Tibet.",
+  "Several fanmade mods (e.g Dharma Expansion and Age of Realms) add Tibetans as a fanmade playable civilization.",
+  "The Khitans could be seen as the closest representation of a Tibetan civilization, as they are considered to also represent a related people, the Tanguts, and much of Tangut architecture (including the Castle model used for the Khitans) was historically influenced by the Tibetans, utilizing similar white-washed stone walls for their buildings. Additionally, the Tibetans were historically nomadic pastoralists during medieval times and their armies consisted of heavy cavalry resembling Steppe Lancers, heavy infantry, and mounted archers (units for which the Khitans have bonuses). The Tibetans were also known for their use of lamellar armor.",
+  "The Tanguts, another Sino-Tibetan people within the Sinosphere, are not present in the game. Instead, elements of their culture were incorporated into the Khitans civilization (which is represented by their unique Castle model and the Mounted Trebuchet, as well as a planned update to change the Tanguts faction in the Into China scenario to Khitans).",
+  "Despite the Khitans representing the Tanguts, the Tangut-ruled Xi Xia dynasty remains represented by the Chinese in the scenarios Temujin and Into China, possibly to reflect the Sinicization of the Tangut people during the medieval times.",
+  "The Bai, another ethnic group that had their own kingdoms in the Middle Ages (the Dali Kingdom and Nanzhao), were also not included in the game despite fan speculation about their inclusion in Three Kingdoms before the new civilizations were revealed. However, the Shu kingdom also covered Yunnan province, where the Bai people are located. The civilization is also referenced in other Age of Empires games (e.g. the Dali Horses technology in Age of Empires IV).",
+  "The following untrainable heroes available in the Scenario Editor are themed on the Chinese: Su Dingfang and Wang Tong. The following heroes from The Three Kingdoms are also Chinese, even though some of them concurrently also belong to Shu, Wei, or Wu: Cao Cao, Dong Zhuo, Emperor in a Litter, Guan Yu, Liu Bei, Liu Biao, Lü Bu, Sun Ce, Sun Quan, Sun Jian, White Tiger Yan, Yu Ji, Yuan Shao, Zhang Fei, Zhang Jue, Zhao Yun, Zhou Yu, and Zhuge Liang.",
+  "Prior to update 141935, the Chinese had access to Camel Riders, most likely due to the import of Bactrian camels when the Chinese expanded their empire into Central Asia during the Tang Dynasty. However, it is unknown if the Chinese utilized camels in warfare, although they were ridden by Silk Road merchants and used for transportation. This is a similar characteristic to the one that the Mongols have.",
+  "The Chinese are the only civilization to lose access to Camel Riders, which they did in The Three Kingdoms.",
+  "The Chinese are the only civilization which is labeled as a gunpowder civilization to lack the Bombard Cannon.",
+  "The Chinese and the Jurchens are the only civilizations which are labeled as gunpowder civilizations to lack the Hand Cannoneer, though the latter gets the Grenadier as a replacement.",
+  "The Chinese Wonder is also available in the Scenario Editor as a distinct building, the Temple of Heaven, which is larger than the Wonder due to including the stepped base that the main temple is built upon. It appears as a constructible building in the historical battle Lake Poyang.",
+  "The in-game Chinese Castle features a main gate with a tower on each side. In history, however, such flanking towers were commonly built in Europe but were rare for Chinese fortifications. Instead, Chinese gates were built with a central gate tower right on top of the gate. See for example, Jiayu Pass, Juyong Pass, Zhengyang Gate, etc.",
+  "Incidentally, central gate towers are ubiquitous for the in-game Castles of other East Asian civilizations (e.g., the Jurchens, Khitans, Koreans, Mongols, Vietnamese, etc)."
+ ]
+}

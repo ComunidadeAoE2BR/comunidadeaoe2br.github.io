@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Woad Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Woad_Raider",
+ "visao": [
+  "The Woad Raider is the unique unit of the Celts in Age of Empires II. It is a quick infantry unit with an attack bonus against Standard Buildings that is produced very quickly.",
+  "Woad Raiders can be upgraded to Elite Woad Raiders in the Imperial Age.",
+  "The Woad Raider is the second-fastest infantry unit in the entire game, only outsped by Elite Eagle Warriors with Squires. Because of this, they are very effective as a raiding unit. Given that the main weakness of infantry is their inability to force fights, this is a very useful trait, especially as the Celts otherwise have few good fast options. The standard variant has fairly similar stats to the Long Swordsman; the elite variant is most comparable to the Champion. Apart from speed, Woad Raiders cost more food and slightly more gold, but have more hit points and attack in both cases.",
+  "Due to their high attack and hit points they can hold their own against most infantry, though they pale in comparison to cavalry and stronger variants of infantry. They are also effective against siege weapons and are useful for destroying meddling Trebuchets.",
+  "They are somewhat fragile to other unique infantry, mainly Teutonic Knights, Samurai, Jaguar Warriors, Obuchs, Urumi Swordsmen and Legionaries. As infantry units, they also struggle against heavy cavalry and massed archers."
+ ],
+ "historia": [
+  "Woad is a plant found in the British Isles from which a blue pigment can be extracted. Celtic warriors painted themselves with this pigment prior to battle to look more fearsome and unnerve their enemies. Celtic warriors had been raiding more developed areas of Britain and Europe since ancient times. The Scots, for example, were originally Irish raiders who took lands from the Picts in north Britain that became Scotland. When the English sought to conquer the Celts inhabiting Ireland, Wales, and Scotland during the Middle Ages, the Celts were at a great disadvantage against the English mounted knights. The Celts often turned to guerrilla tactics, raiding English settlements and withdrawing before English armies arrived. Raiders painted with woad devastated the borderlands. A renowned woad raider was William Wallace of Scotland who rampaged through Northern England for a decade."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Woad Raiders train in 16 seconds, move at a base speed of 1.03, and have 0 pierce armor.",
+    "(Elite) Woad Raiders have 65 (80) hit points and 8 (13) base attack.",
+    "Woad Raiders cost 65 food, 25 gold.",
+    "Woad Raiders move 15% faster."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Woad Raiders train in 10 seconds and have 1 pierce armor.",
+    "With patch 1.0b, Woad Raiders move at a base speed of 1.2.",
+    "Heresy introduced."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Arson introduced."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Tracking removed; all infantry now receive +2 Line of Sight from the Feudal Age instead."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005, Non-Elite Woad Raiders have 10 attack."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058, (Elite) Woad Raiders have 70 (85) hit points and 11 (14) base attack."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Woad Raider cost increased to 70 food, 25 gold.",
+    "Woad Raider base movement speed reduced (1.2 → 1.17).",
+    "Elite Woad Raider base attack increased to 15.",
+    "Woad Raiders move 15%/20% faster in the Castle/Imperial Age."
+   ]
+  }
+ ],
+ "trivia": [
+  "This unit is an anachronism, as the practice of using woad as face paint was done by the Picts roughly 1,000 years before the medieval period. The manual's history section calling William Wallace a renowned woad raider is also historically false, and is instead based on the character's depiction in the movie Braveheart, which released and became popular before the release of Age of Empires II: The Age of Kings.",
+  "Historically appropriate units could be either the kerns, light Medieval Irish infantry; the gallowglasses, mercenary Norse-Gael heavy infantry from High Medieval Scotland and Ireland; or the light hobelar cavalry from Late Medieval Ireland (used as mercenaries by both sides of the Wars of Scottish Independence).",
+  "Age of Empires III: Definitive Edition features similar Scottish units like the Clansman and the Gallowglass, as well as the Irish Horseman.",
+  "In Age of Empires IV: Raiders of the North, the Scots can train the Cateran, which is similar to Woad Raiders but more historically appropriate, as well as the Gallowglass, as their unique units.",
+  "The (Elite) Woad Raider is tied with the Celtic Condottiero as the second fastest infantry unit in the game, only behind an Elite Eagle Warrior with Squires."
+ ]
+}

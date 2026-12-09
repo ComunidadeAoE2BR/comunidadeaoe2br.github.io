@@ -1,0 +1,59 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "The Elite Skirmisher is an anti-archer foot archer in Age of Empires II that can be upgraded from the Skirmisher at the Archery Range once the Castle Age is reached. They have an attack bonus against archers and, as opposed to its predecessor, an extra attack bonus against Cavalry Archers. They also have increased hit points, attack, and pierce armor. This makes Elite Skirmishers more useful against other ranged units even beyond the Castle Age.",
+  "The Elite Skirmisher is available to all civilizations except for the Turks.",
+  "The Imperial Skirmisher is the unique upgrade for the Vietnamese and their allies.",
+  "The Elite Skirmisher upgrade notably grants +1 attack, +1 anti-archer bonus damage, +2 anti-cavalry archer bonus damage, +1 pierce armor, and +1 range. Given the moderately low price of the upgrade, it is almost always worth obtaining early.",
+  "Most of the time, Skirmishers are very weak to everything except Archers, Hand Cannoneers, and Pikemen (to a degree). With a weak and slow attack, as well as a minimum range, they deal almost no damage to infantry and cavalry. Nevertheless, their attack bonus against archers and high pierce resilience can make them valuable against any archer-using opponent, especially if the player's civilization bonuses benefit infantry or heavy cavalry. Unless created to retaliate against enemy archers, each unit does poor damage. Elite Skirmishers also have a +4 attack bonus against Pikemen, allowing groups of them to quickly take out approaching Pikemen, but their minimum range still makes them vulnerable. However, they work great as support for cavalry because of this and their cheap cost.",
+  "While Elite Skirmishers make poor ranged support in small numbers, they are extremely cheap. As they cost no gold, they are considered trash units and can be easily massed in significant numbers enough to kill units with a single volley. The size of the mob of units should also prevent enemy units from coming close enough to all of the units, allowing them to continue to fire. Therefore the Elite Skirmisher becomes especially important in the late game when gold becomes scarce and players have to rely on a wood and food economy. In a trash war, their bonus against the Spearman line also becomes more useful."
+ ],
+ "historia": [
+  "In many Middle Age armies skirmishers were the rabble that was thrown in at the start of a battle and then often overrun by the heavy cavalry of both sides. A few armies trained elite skirmishers who could disrupt enemy formations, fall back, and support the main friendly fighting force from the sides. An army that could put elite skirmishers in the field to support its main army had an advantage over an army that did not. The Swiss, for example, often employed up to a quarter of their force in a skirmish role. Elite Swiss skirmishers supported the dense phalanxes of Swiss pikemen by disrupting enemy troops before the pikes made their attack. In an emergency, the skirmishers could take cover under the rows of pointed pikes and then stand up once more to engage a withdrawing enemy."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Elite Skirmishers do not have special attack bonuses against Spearmen, Mameluke, or Cavalry Archers."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Elite Skirmishers receive an attack bonus of +2 against Spearmen. With patch 1.0b, it was increased to +3.",
+    "Elite Skirmishers receive an attack bonus of +2 against Cavalry Archers."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058, Elite Skirmishers receive a new Skirmishers armor class."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, Imperial Skirmisher upgrade cost reduced from 300 wood, 450 gold to 300 wood, 300 gold."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 95810, Elite Skirmisher bonus attack vs. Spearmen increased from 3 to 4."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, Elite Skirmishers gain +2 bonus attack vs. Mamelukes."
+   ]
+  }
+ ],
+ "trivia": [
+  "Skirmishers are the third cheapest of all military units, tied with the Spearman line, costing only 60 resources and no gold, only behind the Flemish Militia and the Karambit Warrior (which cost 55 and 40 resources, respectively, but are not trash units).",
+  "With update 44725, all Native American civilizations have a Castle Age unique technology that benefits the combat strength of Skirmishers."
+ ]
+}

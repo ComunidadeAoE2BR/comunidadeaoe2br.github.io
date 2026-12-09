@@ -1,0 +1,84 @@
+{
+ "tipo": "civ",
+ "titulo": "Bulgarians",
+ "url": "https://ageofempires.fandom.com/wiki/Bulgarians",
+ "visao": [
+  "The Bulgarians are an Eastern European civilization introduced in Age of Empires II: Definitive Edition. They focus on infantry and cavalry.",
+  "Historically, the Bulgarians encompass two distinct cultures: the Asian-origin nomadic Bulgars (also known as Proto-Bulgarians) and the sedentary South Slavs of the eastern Balkans who united to oppose the Byzantines (the Eastern Roman Empire) and eventually formed a united state (the First Bulgarian Empire) which merged the South Slavs and Bulgars into a single Bulgarian identity with the adoption of Christianity and the Cyrillic script. The Bulgarians experienced periods of peace and strife until they were dominated by the Ottoman Empire in the late 14th century.",
+  "Bulgarians are classified as an infantry and cavalry civilization, which is reflected in their Konniks, but both their branches are great in their own right. They get all technologies for their Hussars and Cavaliers, and they also have Stirrups to boost the attack speed of all their cavalry by 33%. Despite lacking the Champion upgrade, their Militia-line upgrades are free and benefit from the additional melee armor of Bagains, making them great at rushing and late game melee fights with Two-Handed Swordsmen and Halberdiers. As for their Konniks, their ability to come back after dying makes them strong when engaged in fights. Their Cavalry Archers are also solid, with almost every upgrade available. All their units are helped by their faster-working Blacksmiths (which also benefits their teammates), which also have a -50% food cost on each technology. Their siege weapons are excellent, as they have all technologies and only lack Bombard Cannons and save a good amount of food upgrading siege. Their unique building Krepost gives them a great tool at securing areas of the map, as they maintain the offensive pressure of Castles with almost half of the cost, as well as getting their unique unit out earlier than most civilizations. Defenses are decent thanks to the Krepost, which is effectively a half cost Castle, allowing them to create more pressure on more areas on the map. For their economy, they have a 50% stone discount for their Town Centers, which allows them to more easily create multiple Town Centers.",
+  "Unfortunately, the Bulgarians have several weaknesses to worry about. Their Archery Range is weak due to the lack of Crossbowman, Hand Cannoneer, and Ring Archer Armor, which makes their foot archers very poor outside of the somewhat usable Elite Skirmisher. Their navy is weak without Heavy Demolition Ship, Dry Dock, or Shipwright, as well as any early game bonus. While they have the Krepost, they lack key defensive buildings and technologies, including Fortified Wall, Bombard Tower, and Hoardings. Lastly, their economy is very weak, with the only bonus they receive being moderate stone savings on their Town Centers.",
+  "Overall, despite the lack of strong foot archers and the lack of economic bonuses, the Bulgarians are a formidable opponent, with plenty of strong offensive options at every stage of the game."
+ ],
+ "bonus": [
+  "#uu",
+  "Konnik: Cavalry that keeps on fighting as a dismounted infantry when killed.",
+  "Dismounted Konnik: The dismounted infantry unit which appears after the death of the cavalry Konnik.",
+  "#ut",
+  "Stirrups: Cavalry attack 33% faster.",
+  "Bagains: Militia line units +5 armor.",
+  "#cb",
+  "Militia line units are upgraded for free.",
+  "Town Centers cost -50% stone (except starting Town Center).",
+  "Blacksmith and Siege Workshop technologies cost -50% food.",
+  "#tb",
+  "Blacksmiths work 80% faster."
+ ],
+ "historia": [
+  "By the fourth century AD, the Roman Empire was struggling to keep control of its vast territory. In Balkans, different groups seized the opportunity to plunder. While most of these incursions were transient, the raids of two groups were of a more permanent character. From the sixth century on, Slavic tribes began colonizing large areas in present-day Bulgaria. Despite their common culture, Slavs did not develop any state. This task would be accomplished by the Bulgars, semi-nomadic horsemen from Central Asia. Together, these newcomers would form the Bulgarian people and establish two powerful empires in the medieval Balkans. Around 670 AD, Asparukh, the son of a fallen Proto-Bulgarian Khan (king), led his people to the Danube delta in search of new grazing grounds. During the following years, Asparukh united the Slavic settlers under his rule. However, as the successor state to the Roman Empire, the Byzantine Empire still claimed the region. Emperor Constantine IV launched several campaigns to defend his territory but encountered strong resistance. The invaders combined the best of two worlds: the Slavs fielded numerous light infantry, while the Proto-Bulgarians employed fully armored horsemen, each one equipped with a wide arsenal of weapons. Throughout the medieval period, the heavy cavalry would remain the backbone of the Bulgarian army and was one of the most feared forces in all of Europe. After several defeats, Constantine IV was forced to relinquish the Byzantine claim to the lands north of the Balkan Mountains, marking the birth of the First Bulgarian Empire (681-1018). Nevertheless, its future was far from certain, as the Byzantines would continuously try to reconquer the lost territory. Internally, the new state was divided between the Proto-Bulgarian aristocracy and the Slavic population despite the early development of the Old Bulgarian language. Only in the ninth century would Boris I (r. 852-889) form the basis of a unified identity. By adopting Christianity as the state religion, he created a common ground for all ethnic groups. He also founded the Pliska-Preslav literary school, which stimulated the creation of the Cyrillic script, allowing the production of written works in the Old Bulgarian language. Under Boris' son, Simeon the Great (r. 893-927), the First Bulgarian Empire entered a golden age. After successful campaigns against the Byzantines and the Magyars, Simeon had expanded the empire to its greatest extent, controlling almost the entirety of the Balkans. As art and literature boomed, Bulgaria became the cultural center of Slavic Europe and Old Bulgarian replaced Greek as the lingua franca. The wealth to finance these cultural and military campaigns came primarily from trade. Thanks to its central position between the Rus' and the Byzantines, Bulgaria functioned as an important trade hub for precious metals, horses and slaves. Although the intensified trade created some of the highest levels of urbanization in all of Europe, most Bulgarians made a living off agriculture and animal husbandry. After Simeon's death, his empire fell into decline. Weakened by continuous warfare, Bulgaria was conquered by the Byzantine armies in 1018. Despite strong political reforms, the Bulgarians retained their sense of a separate culture. Whenever the Byzantines levied heavy taxes, this identity proved a strong medium to channel social unrest into rebellions. In 1185, an uprising led by the aristocratic brothers Asen and Peter succeeded in driving out the Byzantines. The Second Bulgarian Empire (1186-1396) quickly became a major power in the Balkans under Tsar Ivan Asen II (r. 1218-1241). Art, architecture and literature would thrive until the fourteenth century, making Bulgaria once again the leading cultural center of Slavic Europe. Politically, however, the empire would never match the status of its predecessor. After Ivan II, it was constantly threatened by its neighbors and by internal uprisings, such as the 1277 rebellion of the swineherd Ivaylo. In 1396, a new superpower finally put an end to Bulgarian independence: the Ottomans would dominate the Balkans for the next 500 years."
+ ],
+ "changelog": [
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Kreposts have 9 main arrow damage, and 11 secondary arrows damage.",
+    "Initially, Bagains gives +3 armor. With update 34055, it now gives +5 armor.",
+    "Initially, (Dismounted) Konniks have 1.9 (2) reload time. With update 34055, they now have reload time of 2.4.",
+    "Initially, (Elite) Konniks have 110 (130) hit points. With update 34055, they now have 100 (120) HP.",
+    "Initially, Dismounted Konniks do not take bonus damage from the Samurai. With update 34055, they now take bonus damage from the Samurai.",
+    "Initially, Kreposts have a size of 4x4 tiles and can be converted. With update 34055, they now have a size of 3x3 tiles and cannot be converted.",
+    "Initially can train Paladins. With update 36906, they lost access to the Paladin, but Stirrups affects the Knight-line as well.",
+    "Initially, the Team Bonus gave the Blacksmith a 50% work rate boost. With update 42848, this was changed to a 80% work rate boost.",
+    "Update 42848 adds a new unique bonus: Blacksmith and Siege Workshop technologies cost -50% food."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 54480, Kreposts have 10 main arrow damage, and 10 secondary arrows damage."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Receive Gambesons.",
+    "With update 81058, Stone discount does not apply to starting Town Center."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "(Elite) Dismounted Konnik base armor increased from 0/0 (0/1) to 2/1 (2/2)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 111772, (Elite) Konnik train time decreased from 19 seconds to 16."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Bulgarians' civilization icon is based on the House of Shishman's coat-of-arms which ruled the Bulgarian Empire in the Middle Ages.",
+  "The user interface image displays the Pliska rosette, which is also used by the Ivaylo campaign as campaign icon.",
+  "Along with the Spanish, the Bulgarians are the only civilization that don't have access to the Crossbowman at the Archery Range.",
+  "With update 36906, the Bulgarians became the first of two civilizations that have lost access to the Paladin upgrade, the other being the Persians in The Mountain Royals.",
+  "After the update, Bulgarians are the only civilization focused on infantry and cavalry that lack the final upgrades to their Knight and Militia lines, but get unique technologies that improve the combat strength of both.",
+  "During the beta, Bulgarians had access to the Hand Cannoneer. which was strange since there aren't records of Bulgarians using firearms during the middle ages, which is the possible reason of why they lost it. However, in the testing game for multiplayer, the Bulgarian AI player still uses Hand Cannoneers.",
+  "The Bulgarians are the only civilization introduced in The Last Khans that have access to Supplies.",
+  "Ivaylo (in both his mounted and dismounted forms) is the only heroes available in the Scenario Editor that is themed on the Bulgarians.",
+  "The Bulgarians were one of the least picked civilizations in tournaments by competitive players, being considered unpopular and not effective due to being one-dimensional (with Men-at-Arms rush as their only effective strategy on open maps in the early game and with cavalry and infantry options for the mid and late game), and by the lack of good ranged units, despite having decent Cavalry Archers. They also lacked a significant economic bonus. The bonus introduced in update 42848 allows them to save a good amount of food on Blacksmith technologies, which are also researched much faster than before, thus being able to effectively scout rush and makes the Konnik significantly faster and cheaper to upgrade. It also opened a completely new strength: siege weapons in the late game.",
+  "On the other hand, the Konnik was by far the strongest and most cost-effective unique unit against almost all other military units, excluding Elephants, Leiciai, and Teutonic Knights. It was even capable of deeply dropping the resistance of those, mostly due to their much faster firing rate with the Stirrups technology and better hit points. In combination with bigger Kreposts (being as good as Castles covering the same area), it made Bulgarians unbalanced and played exclusively with Konnik spam, being almost impossible to deal with for several civilizations. At release, this was one of the most criticized things of the Definitive Edition.",
+  "The Bulgarians are very similar to Slavs, as they not only have very similar language in the game, but share the same advantages and weaknesses as well. Both are prominent in infantry, cavalry and siege weapons, and weak in archery lines and navy. However, the Bulgarians have better Cavalry Archers than the Slavs, while the Slavs have better foot archers than the Bulgarians.",
+  "This is justified by the fact that the historical Bulgarians are descended primarily from earlier Slavs who coalesced around the confederation of the Bulgars (originally a Turkic people) in the Balkans. They are also descended in part from the ancient Thracians (represented by the namesake civilization in Chronicles), who would be assimilated by waves of settlement during Late Antiquity and the early Middle Ages."
+ ]
+}

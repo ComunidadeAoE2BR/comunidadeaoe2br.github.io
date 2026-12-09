@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mounted Trebuchet",
+ "url": "https://ageofempires.fandom.com/wiki/Mounted_Trebuchet",
+ "visao": [
+  "The Mounted Trebuchet is the second unique unit of the Khitans in Age of Empires II: Definitive Edition - The Three Kingdoms. It is a camel cavalry siege unit with a long-lasting area damage attack. It can be trained at the Siege Workshop once the Imperial Age is reached. It has no Elite upgrade. The unit is functionally similar to a Bombard Cannon, despite being a Trebuchet. Unlike the Trebuchet and like the Bombard Cannon, they prioritize attacking enemy units over buildings.",
+  "Mounted Trebuchets are best treated as an alternative to the Bombard Cannon, being better suited to taking on units rather than buildings, due to being unable to outrange Castles and having poor anti-building bonus damage. Their blast radius, lingering fire damage, and reasonable mobility makes them effective against other siege units, but since they count as heavy siege, they will easily be knocked out if an enemy Bombard Cannon or Onager lands a shot on them, but thanks to a faster movement speed compared to the Bombard Cannon, they are easier to micromanage. They also benefit from cavalry armor technologies, which can make it hard for enemy archers to bring them down, but Mangudai are an exception due to their attack bonus. Unlike most siege units, they are not that vulnerable to melee units with their five melee armor, but units with high damage like Heavy Camel Riders, Halberdiers, and Magyar Huszars due to their attack bonuses, and Paladins and Champion due to their high base attack, can kill them easily. As such, their high melee armor among siege units is most useful against weaker units like Hussars and Karambit Warriors.",
+  "Mounted Trebuchets do not need Chemistry to be unlocked, thus having a major advantage in the early Imperial Age as a good way to push back attacks from siege weapons from a safe distance. However, since they cost food instead of wood, production will be a bottleneck for players with smaller economies."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originally, the Mounted Trebuchet did not benefit from camel-unit-related team bonuses. With update 153015, this was fixed."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "With update 162286, lingering fire tile area increased from 0.65 to 0.7, and lingering fire duration increased from 8 seconds to 10 seconds."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Mounted Trebuchet is specifically excluded from gaining melee attack from the Forging line of technologies, despite being a cavalry unit dealing melee attack.",
+  "Mounted Trebuchets do not benefit from Ordo Cavalry either, because they do not have the properties defined which help other cavalry units benefit from the technology.",
+  "If the Mounted Trebuchet is given to a civilization with Bloodlines via the Scenario Editor, it will gain +20 hit points.",
+  "Enemy AI units do not try to dodge the projectiles of Mounted Trebuchets, unlike other similar siege units like Trebuchets, the Bombard Cannon line, the Mangonel line, etc. This is because it is a projectile melee cavalry, like the Mameluke, and not a siege weapon.",
+  "The unique unit is not Khitan in origin. Instead, the Mounted Trebuchet is based on the Tangut military regiment, Boxi (泼喜, 潑喜), where soldiers utilized camels equipped with miniature catapults or long staff slings on their backs.",
+  "The unique unit is one of the two elements of the Tangut civilization that was incorporated into the Khitans (the other being the Castle design)."
+ ]
+}

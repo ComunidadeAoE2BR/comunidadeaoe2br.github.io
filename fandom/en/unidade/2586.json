@@ -1,0 +1,45 @@
+{
+ "tipo": "unidade",
+ "titulo": "Temple Guard",
+ "url": "https://ageofempires.fandom.com/wiki/Temple_Guard",
+ "visao": [
+  "The Temple Guard is the second unique unit of the Muisca in Age of Empires II: Definitive Edition - The Last Chieftains. It is a powerful infantry unit that can be trained at both the Barracks and the Monastery once the Castle Age is reached.",
+  "It can be upgraded to the Elite Temple Guard in the Imperial Age at the Barracks only.",
+  "The Temple Guard is a peculiar infantry unit. It has high hit points and a high attack, the reload time of which is reduced with each hit to its target. Temple Guards also have attack bonuses against cavalry units in general, putting this unit somewhere in between the Militia line and the Spearman line in its utility.",
+  "Temple Guards are effective against units that either have high hit points or high melee armor, since their ability accelerates their attack speed when fighting those units, enabling them to be effective counters against elephant units, Boyars, Paladins, etc. However, Cataphracts remain as a major exception, as the Temple Guards' lower bonus attack against cavalry is entirely negated, and they are decisively defeated by them in pitched battles, especially with Logistica. Konniks are also another exception due to turning into their dismounted forms.",
+  "They should avoid heavy infantry, since Temple Guards are shock infantry, with Danish and Khitan infantry being notable threats, due to Hamask and Lamellar Armor causing their increasing damage output to backfire, and archers, since they have average movement speed. Unlike most other infantry, their high hit points and decent pierce armor make them better at resisting Arbalesters, though mounted archers remain a major threat. They are still effective against trash units and other shock infantry. Depending on positioning and micromanagement, Temple Guards can be effective against many siege weapons, such as rams, Siege Elephants, Trebuchets, Bombard Cannons, and Onagers, but should avoid masses of Scorpions. For dealing with siege weapons, the Muisca should generally use Champi Warriors, Slingers with Huaracas (gaining the same range as Onagers with Siege Engineers), and their excellent Monks instead.",
+  "Temple Guards should be supported by Slingers for countering infantry, and Guecha Warriors, Champi Warriors, or Skirmishers for countering archers. Since the Muisca lack the Halberdier and Blast Furnace, the Temple Guard should be their cavalry-counter unit of choice, except in the cases when they run out of gold, which is an unlikely scenario until the very late game, due to their team bonus of natural gold sources (Gold Mines, Oysters, etc.) lasting longer.",
+  "Temple Guards can also be trained at Monasteries, so in case the player needs to protect Relics, they can train this unit from the Monastery that holds the Relic, making it particularly useful for Capture the Relic or any game where the player aims for a Relic victory.",
+  "The Muisca can perform a Temple Guard Rush in two ways. The first is to perform an early Champi rush in the Feudal Age and then incorporate Temple Guards upon reaching the Castle Age. Alternatively, they may perform a Fast Castle, followed by building many Monasteries and combine Temple Guards with Monks, which will help to heal them and convert enemies when possible.",
+  "Temple Guards are also excellent against buildings, as their ability, high hit points, decent pierce armor, and bonus damage helps them to destroy buildings with ease. One useful tactic for this is to use either rams or Siege Towers to get close to buildings such as Castles and Town Centers."
+ ],
+ "historia": [
+  "These humble guardians of the Muisca's many holy sites did not share the high status of the Guecha Warriors. They kept their temples secure using pole weapons, which resembled a long war pick or a thin hammer made of tumbaga, an alloy of gold and copper. Temple Guards wore cotton clothing like the Guecha Warriors, but for ceremonies they added ornaments like animal furs, gold, and emeralds. Religious art pieces, such as face masks or delicate animal statues crafted from clay, copper, or gold, were central to Muisca worship."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Initially, (Elite) Temple Guards cost 80 food, 45 gold.",
+    "(Elite) Temple Guards have an attack bonus of +3 (+6) vs. cavalry, +2 (+4) vs. camel units, +3 (+5) vs. elephant units, and +2 (+4) vs. ships.",
+    "With update 177723:",
+    "(Elite) Temple Guards cost 70 food, 45 gold.",
+    "(Elite) Temple Guards have an attack bonus of +5 (+8) vs. cavalry, +4 (+6) vs. camel units, +5 (+8) vs. elephant units, and +4 (+6) vs. ships."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, Temple Guard attack reduced from 12 to 11 (Elite unchanged)."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Temple Guard wears a mask based on real-life Muisca artifacts, with the Elite version wearing a golden mask reflective of the celebrated Muisca goldwork.",
+  "The Temple Guard and the Warrior Priest are the only military units can be trained at the Monastery or regional equivalent.",
+  "The Missionary, Warrior Priest, and Temple Guard are the only unique units trained at the Monastery or regional equivalent.",
+  "The Temple Guard is the only Monastery-equivalent unit that does not have the Monk armor class, nor benefits from Monastery technologies, nor needs Atonement to be converted.",
+  "The Konnik, Serjeant, and Temple Guard lines are the only military units that can be trained at two unrelated buildings intrinsically, as opposed to requiring a unique technology or civilization bonus.",
+  "The reduction to the reload time is a flat -0.2 and not a percentage. As such, if its reload time is lowered, for example, when converted by a Wei player and brought in the aura of their hero Cao Cao, its base reload time drops to 1.826 seconds. When this Temple Guard comes into sustained combat, its reload time can drop to 0.026 seconds after 9.886 seconds, at which point the unit's attack animation breaks down. This reload time is kept even after the unit moves away from the hero's aura if it remains in sustained combat."
+ ]
+}

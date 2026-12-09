@@ -1,0 +1,129 @@
+{
+ "tipo": "unidade",
+ "titulo": "Man-at-Arms (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Man-at-Arms_(Age_of_Empires_II)",
+ "visao": [
+  "The Man-at-Arms is an infantry unit in Age of Empires II that can be trained at the Barracks once the Feudal Age is reached. They hold a strong advantage against most units in the Feudal Age, making them an effective unit at disrupting an opponent's economy. It is available to all civilizations which have the Militia. Hence, it is unavailable to the South American civilizations, viz the Inca, Mapuche, Muisca, and Tupi, who instead have the Champi Runner.",
+  "As a military unit, the Man-at-Arms fills a similar niche to the Militia, having enough attack to be occasional raiders. Statistics-wise, they are better than the Militia when it comes to Villager harassment and base razing thanks to a +2 attack (a 50% increase), though whether or not they are efficient in practice largely depends on the development status of one's enemy. Still, the upgrade is cheap enough to be almost always worth it, especially when against Eagle Scouts or buildings. As they are slow, they are particularly weak against Archers. Also, while somewhat effective against Scout Cavalry, they are susceptible to mobbing and will die very easily if outnumbered.",
+  "Men-at-Arms work best when paired with additional support troops. A good raiding party composition should be of around a dozen Men-at-Arms, some Skirmishers to counter enemy Archers, and optionally some Spearmen if the enemy employs a large number of Scout Cavalry (e.g., when playing against Franks). As Murder Holes is not available in the Feudal Age, their weakness against Towers can be circumvented by zig-zagging towards the structures' bases where the towers cannot target the units. If possible, having several of the player's own Archers mixed in can yield much greater raiding results.",
+  "Men-at-Arms should be upgraded as quickly as possible when transitioning towards the Castle Age due to the enemy's greatly expanded tech tree providing them with many effective counters."
+ ],
+ "historia": [
+  "Men who had received weapons training and wore armor of some sort in battle were referred to as men-at-arms. By definition, all knights were men-at-arms, but not all men-at-arms were knights. The class of men-at-arms also included professional fighting men of no nobility called sergeants and knights in training called squires. The armies of feudal lords were divided into two distinct groups, the men-at-arms of all classes and the peasant militia. The training fighting men provided the principal fighting power of the army. Men-at-arms on foot fought with swords. This was an effective weapon and helped distinguish the men-at-arms from soldiers of lower social standing like Spearmen, Skirmishers, and missile troops. Men-at-arms wore armor, usually from head to toe, and were highly trained. They were especially effective against Spearmen if they could close under the spear points. They fought beside dismounted knights under certain conditions, such as castle assaults. During the Hundred Years War, the English often fought dismounted because the French knights usually outnumbered them by a large margin. On the open battlefield, a man-at-arms was at a great disadvantage against a mounted knight. Knights kept a body of men-at-arms on retainer to help maintain local order within the local fief and to accompany the knight when called up for military service."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Men-at-Arms have +1 attack against Standard Buildings, 0 pierce armor, and 0.9 speed, and cost 60 food, 20 gold.",
+    "Upgrade cost of Long Swordsmen is 200 food, 65 gold and takes 45 seconds to research.",
+    "Celts: Men-at-Arms move 15% faster.",
+    "Goths: Men-at-Arms are 10%/15%/25% cheaper in the Feudal/Castle/Imperial Age and have an extra +1 attack against Standard Buildings.",
+    "Vikings: Men-at-Arms have +10%/+15%/+20% HP in the Feudal/Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Men-at-Arms have 1 pierce armor.",
+    "Heresy introduced.",
+    "Aztecs: Garland Wars introduced.",
+    "Goths: With patch 1.0b, Men-at-Arms are 35% cheaper. Perfusion introduced."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Men-at-Arms have +2 attack against Standard Buildings.",
+    "Inca: The Man-at-Arms is available."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Arson introduced.",
+    "Vikings: With patch 4.8, Chieftains affects Men-at-Arms. It gives Men-at-Arms +2 attack against Camel Units."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vikings: With patch 5.7, Chieftains gives Men-at-Arms +4 attack against Camel Units.",
+    "Malay: Forced Levy removes Men-at-Arms' gold cost."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Tracking is free.",
+    "Supplies introduced.",
+    "Bulgarians: With update 42848, Blacksmith upgrades that benefit Men-at-Arms cost -50% food.",
+    "Initially, the team bonus gave the Blacksmith a 50% work rate boost. With update 42848, this was changed to a 80% work rate boost.",
+    "Goths: With update 36202, cost bonus is 25%/30%/35% in the Feudal/Castle/Imperial Age, and bonus damage against Standard Buildings is +1/+2/+3 in the Feudal/Castle/Imperial Age. Goths lose access to Arson.",
+    "Malay: Forced Levy changes Men-at-Arms' gold cost to additional food cost.",
+    "Portuguese: With update 42848, technologies that benefit Men-at-Arms are researched 30% faster as a civilization bonus.",
+    "Teutons: With update 35584, Men-at-Arms have +1 melee armor in the Castle/Imperial Age. With update 36906, they receive another +1 melee armor in the Imperial Age (for a total of +2 melee armor in the Imperial Age)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilians: Men-at-Arms resist 50% bonus damage. With update 47820, First Crusade increases the conversion resistance of Men-at-Arms."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 54480 the cost of the Long Swordsman research was reduced to 150 food, 65 gold.",
+    "Vikings: With update 56005, Men-at-Arms have +20% HP."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilians: With update 66692, Men-at-Arms resist only 33% bonus damage.",
+    "Portuguese: With update 73855, technologies that benefit Men-at-Arms are researched 25% faster as a team bonus.",
+    "With update 81058:",
+    "The Long Swordsman upgrade takes 40 seconds to research.",
+    "Gambesons is introduced."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Supplies is removed.",
+    "Men-at-Arms have 0.96 speed and cost 50 food, 20 gold.",
+    "Celts: Men-at-Arms move 10%/15%/20% faster in the Feudal/Castle/Imperial Age.",
+    "Goths: Men-at-Arms are 20%/25%/30% cheaper in the Feudal/Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilians: With update 153015, Men-at-Arms resist 40% bonus damage."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inca: With update 169123, they lose access to the Man-at-Arms."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 169123, Man-at-Arms bonus damage vs. shock infantry increased from +2 to +3."
+   ]
+  }
+ ],
+ "trivia": [
+  "Before The Last Chieftains, the Man-at-Arms is one of only two upgraded forms of military units (the other being the War Galley) to be available to all civilizations.",
+  "The Chronicles equivalent of the unit is the Maceman.",
+  "The Militia line is the only unit line in the game with more than three upgrades.",
+  "The name \"Man-at-Arms\" is incorrect: in history, a man-at-arms was a soldier (either noble or non-noble) from the High Medieval to Renaissance periods who was typically well-versed in the use of arms and served as a fully armored heavy cavalryman. A more correct term would be Swordsman.",
+  "The non-noble, heavily armored, mounted Elmetto in Age of Empires III more accurately portrays the historical men-at-arms.",
+  "The Malay is the only civilization to have the Militia line (except the Champion) as trash units (once Forced Levy is researched).",
+  "In the alpha version, they are trash units, costing only food."
+ ]
+}

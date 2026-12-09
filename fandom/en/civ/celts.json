@@ -1,0 +1,109 @@
+{
+ "tipo": "civ",
+ "titulo": "Celts",
+ "url": "https://ageofempires.fandom.com/wiki/Celts",
+ "visao": [
+  "The Celts are a Western European civilization in Age of Empires II: The Age of Kings based on medieval Ireland and Scotland. They focus on infantry and siege weapons.",
+  "Their descendants are the Scottish and Irish nations. Wales is also considered a Celtic nation, but is not represented by the Celtic civilization. The Bretons are likewise a Celtic tribe in Europe, but their culture and Duchy was assimilated by France during the late Medieval Age, and is more represented by the Franks.",
+  "Wales and Ireland came under control of the English nation (another partial descendant of the Britons) during the 1200s and 1500s respectively, with the Scottish parliament voting to merge with the other three in 1706 during a time when a Scottish king inherited the English throne, which created the United Kingdom. The United Kingdom is featured in Age of Empires III as the British civilization. The Celts do not reappear as such, but Morgan Black, the Highlander, the Irish Brigadier, and the House of Stuart are descended from them. The Celts appear as the Scots in Age of Empires IV: Raiders of the North.",
+  "The Celts have very good infantry units with their major advantage being their faster movement speed. This is especially noticeable in their Woad Raiders. Their Siege Workshop is the best of any civilization, as the siege units it produces attack quicker (also affects Trebuchets), are built faster, and have more hit points due to Furor Celtica. The civilization's defenses are average, with two missing upgrades (Bracer and Architecture, in addition to Bombard Tower), but their Castle Age unique technology Stronghold helps slightly. They have a strong early- to mid-game game economy due to their civilization bonus of efficient lumberjacks (+15%). This also means they have a fairly effective navy until the late game.",
+  "As great as their strengths are, they also have major weaknesses. Their archers are very underwhelming, lacking key technologies all over the board. Their cavalry are mediocre at best, as while they have access to Hussars and Paladins, they lack Bloodlines and Plate Barding Armor, which makes their cavalry very poor unless they invest heavily, and even then they are only average at best. Their late-game navy is weak, as they lack Bracer which puts their Galleons at a disadvantage, while also lacking Fast Fire Ships and Elite Cannon Galleons. Their Monks are among the weakest of all, lacking five of ten technologies, most of which are crucial for using Monks. Their trash units are quite pitiful, with poor Skirmishers and Hussars, and their faster Halberdiers unable to fully compensate.",
+  "Overall, the Celts have a very lacking technology tree and predictable game plan, but if they play to their strengths, their army of infantry (usually Halberdiers and Woad Raiders) and siege weapons (usually Siege Rams and Siege Onagers) can easily be enough to defeat any army. While their archers and cavalry are situational at best, their strong economy helps them in playing outside their strengths in the Castle Age."
+ ],
+ "bonus": [
+  "#uu",
+  "Woad Raider: Fast-moving infantry unit.",
+  "#ut",
+  "Stronghold: Castles and towers fire 33% faster; Castles can heal allied infantry units by 30 hit points per minute in an 18 tile square.",
+  "Furor Celtica: Gives Siege Workshop units +40% hit points.",
+  "#cb",
+  "Infantry units move 5%/10%/15%/20% faster in the Dark/Feudal/Castle/Imperial Age.",
+  "Lumberjacks work 15% faster.",
+  "Siege weapons fire 25% faster.",
+  "Non-Celt herdable animals can be converted regardless of units next to them.",
+  "#tb",
+  "Siege Workshops work 20% faster."
+ ],
+ "historia": [
+  "The Celts (pronounced \"kelts\") were the ancient inhabitants of Northern Europe and the builders of Stonehenge 5000 years ago. Julius Caesar had battled them during his conquest of Gaul. The Romans eventually took most of Britain and the Iberian Peninsula from them as well. At the end of the ancient Roman Empire, the Celts occupied only parts of northwestern France, Ireland, Wales, and parts of Scotland. During the course of the Middle Ages, they strengthened their hold on Scotland and made several attempts to take more of England.",
+  "The Irish remained in small bands during the early Middle Ages. By 800 the four provinces of Leinster, Munster, Connaught, and Ulster had risen to power under \"high kings.\" Viking raids began in 795 and then Viking settlements were established in the middle ninth century. The most important of these was at Dublin. Brian Boru became the first high king of all Ireland around 1000. In 1014 the Irish defeated the Danes of Dublin at Clontarf, although Brian Boru was killed. An Irish tribe called the Scotti invaded what is now southern Scotland during the early Middle Ages, settling permanently and giving the land its name. They pushed back and absorbed the native Picts who had harassed the Romans to the south. The Scottish kingdom took its present shape during the eleventh century but attracted English interference. The Scots responded with the \"auld (old) alliance\" with France, which became the foundation of their diplomacy for centuries to come. Edward I of England (Longshanks, or \"hammer of the Scots\") annexed Scotland in 1296. William Wallace (Braveheart) led a revolt of Scotland, winning virtual independence at the Battle of Stirling Bridge in 1297. Defeated the next year at Falkirk, Wallace waged a guerrilla war until he was betrayed, captured, and executed in 1305. Robert the Bruce declared himself king of Scotland after murdering his main rival. He drove out the English, winning the battle of Bannockburn in 1314. Edward III of England recognized Scotland's independence in 1328, but war between the Scots and English carried on for several centuries. The crowns of the two countries were united in 1603, long after the Middle Ages were over. No prince in Wales proved strong enough to unite the country. In the late thirteenth century, Edward I took over the government of Gwynedd, one of the strongest Welsh principalities in Wales. He proceeded to build five great castles in Wales, effectively placing the country under English rule."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Infantry units move 15% faster starting from the Dark Age.",
+    "Woad Raiders cost 65 food, 25 gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Woad Raiders buffed:",
+    "Train time reduced (16 → 10 seconds).",
+    "Base pierce armor increased (0 → 1).",
+    "With patch 1.0b, base movement speed increased (1.03 → 1.2).",
+    "Furor Celtica introduced."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Stronghold introduced.",
+    "Furor Celtica hit point boost reduced (+50% → +40%)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "With update 42848, infantry units move 15% faster starting from the Feudal Age.",
+    "With update 81058:",
+    "Stronghold effect is 33% attack speed to towers and castles. Additionally, it now heals allied infantry near castles by 30 HP per minute.",
+    "(Elite) Woad Raiders gain +5 hit points (65 (standard)/80 (Elite) → 70/85) and +1 attack(10 (standard)/13 (Elite) → 11/14)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 95810, can research Ring Archer Armor."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Infantry units move 5%/10%/15%/20% faster in Dark/Feudal/Castle/Imperial Age.",
+    "Woad Raider base movement speed reduced (1.2 → 1.17).",
+    "Woad Raider cost increased to 70 food, 25 gold.",
+    "Elite Woad Raider base attack increased to 15."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872:",
+    "Gain access to (Heavy) Mounted Crossbowmen.",
+    "Lose access to (Heavy) Cavalry Archers.",
+    "Lose access to Treadmill Crane."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Celts' civilization icon in the Definitive Edition is based on a Celtic triskelion.",
+  "The user interface image in the Definitive Edition displays a triquetra.",
+  "The Celts were the only civilization with a civilization bonus that increased unit speed until the The African Kingdoms expansion's release.",
+  "The Celts are the tutorial civilization, being playable in the William Wallace campaign.",
+  "The Celts are one of the four civilizations that have access to Paladins, but not Bloodlines (the other civilizations being Byzantines, Burgundians, and Franks, although the latter have a civilization bonus that increases cavalry HP by +20%).",
+  "The Celts' access to Paladins is considered to be historically inaccurate, as Celtic armies in Ireland and Scotland were often overwhelmed by the English's superior cavalry.",
+  "Before The Mountain Royals, the Celts were the only civilization to have only two Imperial Age Blacksmith upgrades. However, they gained Ring Archer Armor with the said expansion's release.",
+  "Despite the history section naming them as the builders of Stonehenge, the name \"Celts\" properly refers to a group of Indo-European peoples, whose languages spread across Europe starting in the late Bronze Age. Given that the Celts in Age of Empires II are primarily based on the Scots and Irish, a more appropriate name would be Gaels.",
+  "The Celts are the only civilization to lack both Bracer and Fast Fire Ship.",
+  "The following heroes available in the Scenario Editor are themed on the Celts: Aethelfrith, Gawain, King Arthur, Mordred, William Wallace, Tristan, Dafydd ap Gruffydd, and the Llywelyn ap Gruffydd.",
+  "Two Celts' AI players are Anglo-Saxon kings. Aethelfrith and Athelred the Unready. Although the populations of Bernicia and Wessex comprised both Anglo-Saxon settlers and a minority of local Celts, the latter would have spoken Brittonic languages (like Old Welsh), related to yet distinct from the Goidelic Middle Irish spoken by the in-game Celts. Moreover, the in-game Britons already represent the Normans and Brittonic Celts, and also the Anglo-Saxons before The Viking Sagas.",
+  "Several AI player names also reference Welsh or ancient British leaders, as well as a Duke of Brittany, despite the Brythonic peoples being mostly represented by the Britons in-game, and the in-game Celts being primarily based on the Gaels.",
+  "The loss of the infantry speed bonus in the Dark Age with update 42848 was motivated by the unconventional play with Dark Age Militia rush and Castle Age aggression at the cost of the economy by the famous Vietnamese competitive player Hoang \"Hoang\" Nguyen, who uses this strategy particularly with the Celts. This change was in line with no civilization having a military stat buff bonus in the Dark Age.",
+  "The fact that the Celts lack cannons in spite of their focus on siege might be read as a reference to the Glyndŵr Rising, where the lack of artillery prevented the Welsh rebels from capturing several key castles held by the English.",
+  "Historically, the ancient Celts were not particularly adept at using or manufacturing siege weapons, though the Scottish (represented by the Celts in-game) excelled at constructing defensive buildings and conducting infantry guerrilla warfare.",
+  "The unique Celtic waypoint flag as of update 141935 is the Royal Banner of Scotland."
+ ]
+}

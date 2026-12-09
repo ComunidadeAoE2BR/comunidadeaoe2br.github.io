@@ -1,0 +1,107 @@
+{
+ "tipo": "civ",
+ "titulo": "Maya (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Maya_(Age_of_Empires_II)",
+ "visao": [
+  "The Maya (Mayans before update 141935) are a Native American civilization introduced in Age of Empires II: The Conquerors. They focus on archers, or more correctly foot archers.",
+  "The Maya appear as a minor native in Age of Empires III and as a revolution option for the Mexicans in the Definitive Edition.",
+  "The greatest strength of the Maya is their economy. They have a great early-game bonus in an additional Villager, a strong long-term bonus in their longer-lasting resources, and team bonus makes it much easier for them to fully wall themselves and protect their economy.",
+  "Their other great strength is ranged units. Their Archer-line units get a 10%/20%/30% discount in the Feudal/Castle/Imperial Age, while their Skirmishers get an additional projectile with Hul'che Javelineers. The Plumed Archer, the Mayan unique unit, is a more durable and faster version of the Archer-line. To support their archers, the Maya have fully upgraded Halberdiers and Elite Eagle Warriors, the latter greatly appreciating the +40 hit points from Holcans.",
+  "However, the Maya have several notable weaknesses. The Maya lack any form of mounted and gunpowder units. These, combined with the lack of Redemption, mean that the Maya have very few answers to enemy Onagers. Before The Last Chieftains, the lack of Cannon Galleons left their navy without the ability to take down enemy fortifications, though they now have Catapult Galleons. Lastly, their swordsman line lacks the Champion upgrade and Gambesons."
+ ],
+ "bonus": [
+  "#uu",
+  "Plumed Archer: Quick foot archer with high hit points and pierce armor, but low attack.",
+  "#ut",
+  "Hul'che Javelineers: Skirmishers throw an additional projectile, which deals one pierce attack.",
+  "Holcans: Eagle Warriors +40 hit points.",
+  "#cb",
+  "Start the game with an Eagle Scout.",
+  "Start the game with +1 Villager, but with -50 food.",
+  "Resources last 15% longer.",
+  "Foot archers (except Skirmishers) are 10%/20%/30% cheaper in the Feudal/Castle/Imperial Age.",
+  "#tb",
+  "Walls and gates (both Palisade and Stone) are 50% cheaper."
+ ],
+ "historia": [
+  "The Mayans occupied the Yucatan peninsula, modern Honduras, and modern Guatemala. They date back perhaps to the second millennium BC, but peaked between 600 and 900 AD. Though they lived on lands of marginal agricultural value, they created monuments and ceremonial centers nearly as impressive as those in Egypt. The extent of the ceremonial building is surprising because their religion was relatively simple. Their architecture was also less developed, though undeniably impressive, compared to contemporary advances made elsewhere in the world. They invented a unique written language that is only being deciphered today. Three Mayan books survive to the present, the remnants of a much larger number destroyed by Europeans who feared they contained heresy.",
+  "The Mayans were very proficient in mathematics and astronomy. The understanding and predictability of star and planet movements was critical to the calculation of their calendar and the dating of important ceremonies. They lived in small hamlets that have not survived but congregated at their centers for important events. Noble warriors and priests controlled their society. The Mayans went into decline in the tenth century, perhaps due to earthquake or volcanic eruption. Many of their important ceremonial sites were thereafter abandoned. Warriors from central Mexico then invaded their territory and they broke into small town groupings in the rain forest. The last Mayan center was captured by the Spanish in the 17th century, but as many as two million people of Mayan descent reside in the Yucatan today."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "The civilization is named Mayans."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Now start with an Eagle Scout instead of an Eagle Warrior.",
+    "Obsidian Arrows introduced. It gives the Archer line a +4 attack bonus against Standard Buildings.",
+    "Plumed Archers' cost increased (46 wood, 46 gold → 50 wood, 50 gold).",
+    "The Elite Plumed Archer upgrade's food cost increased (500 food → 700 food).",
+    "Farming is ~14% / 10.5% / 6.5% slower with no upgrades / Wheelbarrow / Hand Cart, respectively (from ~2.5% / 5.5% / 2.5%)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Eagle Scouts now become available in the Feudal Age (previously they were available from the Castle Age).",
+    "Resource longevity bonus decreased (20% → 15%).",
+    "With patch 4.8:",
+    "Arrowslits was removed from the technology tree.",
+    "Archer line gains an additional +6 attack bonus against Stone Defense from Obsidian Arrows (from none)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.8, farming rates restored to The Conquerors state."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "With update 34055, Plumed Archers' cost increased (50 wood, 50 gold → 55 wood, 55 gold).",
+    "With update 34699, their extra Villager is tied to their initial Town Center, so in Nomad type maps, it will appear once the Town Center is finished (previously appeared from the start).",
+    "With update 37650, Supplies was removed from their technology tree.",
+    "With update 42848, Obsidian Arrows anti-stone defense bonus removed (+6 → +0).",
+    "With update 44725, Hul'che Javelineers replaces Obsidian Arrows; Hul'che Javelineers improves Skirmishers by making them throw a second projectile."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, Fish and Fish Traps are now properly affected by the Mayan civilization bonus of longer-lasting resources (previously were unaffected)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 141935, the civilization is renamed Maya."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Maya gain access to Catapult Galleons."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Mayan civilization icon is based on the maya glyph Men, meaning \"eagle\", one of the day names on the Tzolk'in calendar.",
+  "The user interface image in the Definitive Edition displays Kukulkan, a Mesoamerican serpent deity as depicted in Yaxchilan.",
+  "Kukulkan, also spelled K'uk'ulkan, (\"Plumed Serpent\", \"Feathered Serpent\") is the name of a Mesoamerican serpent deity. Kukulkan was worshipped by the Yucatec Maya people of the Yucatán Peninsula, in what is now Mexico. Kukulkan is closely related to the deity Q'uq'umatz of the K'iche' people and to Quetzalcoatl of Aztec mythology.",
+  "Pacal II is the only hero available in the Scenario Editor who is themed on the Maya.",
+  "The civilization bonus of the Maya starting with more Villagers is completely negated in maps or game modes that only allow a specific number of Villagers to exist at the start of a map, though the Maya still retain the trade-off of starting off with less resources, presenting a disadvantage.",
+  "The Maya are one of the strongest civilizations for open maps in both 1 vs 1 and team games as the flank, due to their solid economic bonus and their military units, which are durable for long battles (their Plumed Archers and Eagle Warriors with the Holcans technology). This led to the Plumed Archers having a price increase both in The Forgotten and the Definitive Edition, but their Archer line then gained the reputation of \"Bombard Arbalesters\" because once Obsidian Arrows was researched, their archers became extremely powerful at taking down buildings and defensive structures, which also led to the removal of the double damage against defensive structures in update 42848. Obsidian Arrows ended up being replaced by Hul'che Javelineers with update 44725.",
+  "In addition, the Maya are one of the easiest archer civilizations for beginners. Their good economy and cheaper archers are a great tool. The Plumed Archer is also an easy archer to micromanage thanks to their speed, which also gives them an option to use against archery units.",
+  "While the preferred ranged weapons of the real life Maya were slings and javelins, the archery focus was probably given to distinguish them from the Aztecs, who were the other Mesoamerican civilization introduced in The Conquerors with its design focused on infantry.",
+  "The Maya are the civilization with the least access to cavalry units. Due to lacking Redemption, their Monks cannot convert Stables so they can only train Xolotl Warriors (like the Aztecs and Inca) if they start with one in MegaRandom. They still can get Genitours if they have a Berber ally, and Elite Kipchaks if a Cuman ally researches Cuman Mercenaries.",
+  "Since update 61321, Mayan Fish Traps are built 15% faster, but this is not noticeable because Mayan Fishing Ships work equally slower. To verify this, a non-Mayan non-Japanese Fishing Ship can be converted to build a Fish Trap, or a Mayan player can place foundation of a Fish Trap to be built by an ally.",
+  "According to Sandy Petersen, the Maya were selected in part so that the Aztec building set could be used for more than one civilization. Due to the Aztecs already having an offense-oriented design, the Maya needed to be an economic civilization. The Maya were selected instead of the Inca because their architecture was similar to the Aztec building set, they were an enemy the Aztecs were known to fight and the Maya conflicts with Spain lasted for centuries, and the Mayan military doctrine was easier for Petersen to find information on compared to the Inca.",
+  "The Maya bonus to Eagle Warriors was selected to differentiate them from the Aztecs' infantry bonuses. Petersen selected a focus on Archers as their main unit, and also chose to not give them a discount on Skirmishers so that they would be \"comparitively worse\" than their Archers and the civilization would not be able to \"do everything.\" Petersen states that they chose not to make a Crossbowman replacement with identical stats for the Maya due to a lack of manpower and having to \"pick and choose our battles\" during development, as the development team was \"less than a 10th\" the size of Age of Empires II's team.",
+  "Petersen wanted the Mayan economic bonus to immediately take effect as soon as the game started, so that first-time players could quickly see how different the Maya were, and decided on an extra starting Villager. This caused some concern from other developers, and after one playtest it was decided it was too good to stay as it was. Petersen really wanted this bonus to remain and decided to reduce their starting Food by 50 to compensate. The starting Villager bonus was not seen as enough for an economic civilization, and Petersen wanted something long-lasting and unique, so he came up with the idea of making their resources last longer. Angelo Laudon was tasked with programming this bonus into the game. This bonus became Petersen's second favorite which he created, with the Huns' lack of housing being the first."
+ ]
+}

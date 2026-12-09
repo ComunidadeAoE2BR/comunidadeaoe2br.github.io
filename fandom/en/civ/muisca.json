@@ -1,0 +1,45 @@
+{
+ "tipo": "civ",
+ "titulo": "Muisca",
+ "url": "https://ageofempires.fandom.com/wiki/Muisca",
+ "visao": [
+  "The Muisca are a South American civilization introduced with Age of Empires II: Definitive Edition - The Last Chieftains. They are based on the Muisca confederations of present-day Colombia, who formed the most notable civilization in the northern Andes at the time of the Spanish conquest. They focus on archers, or more correctly foot archers, and Monks."
+ ],
+ "bonus": [
+  "#uu",
+  "Guecha Warrior: Javelineer whose death heals nearby Guecha Warriors",
+  "Temple Guard: Heavy infantryman that attacks faster the longer it remains in combat",
+  "#ut",
+  "Herbalism: Archer and Champi Scout lines move 15% faster.",
+  "Huaracas: Slingers have +1 range and are trained 50% faster.",
+  "#cb",
+  "Advancing to the next Age costs -50% gold.",
+  "Settlements cost -33% and heal allied human units within 3 tiles by 5/10/15/15 HP/min in the Dark/Feudal/Castle/Imperial Age.",
+  "The Champi Scout line and Archery Range units have +1/2/3 melee armor in the Feudal/Castle/Imperial Age.",
+  "Monks regain faith 100% faster.",
+  "Caravan and Guilds are free.",
+  "#tb",
+  "Natural gold sources (Foxes, Gold Mines, Oysters, and Whales) last 15% longer."
+ ],
+ "historia": [
+  "The Muisca (also known as the Chibcha) are an indigenous tribe originally inhabiting the mountain plains of eastern Colombia, a territory that includes the modern-day capital, Bogotá. In modern memory, the Muisca are most famous for their association with the El Dorado legend: they had a ritual where they would cover their future chieftain in gold dust and bring him out to the middle of Lake Guatavita. They also made material offerings to this lake, which further fueled the legend of El Dorado. After encountering the Muisca, the Spanish sent out multiple expeditions, believing that there was a large city of gold waiting to be found. Before the Spanish arrived in 1537 CE, the Muisca flourished in the highlands. The earliest evidence of this civilization dates to roughly around 600 CE. As indicated by the El Dorado myth, the Muisca were known for their intricate gold work and ceramic art. They had a strong religious tradition, which they practiced at locations such as the beautiful Sun Temple of Sogamoso. Agriculturally, their major crops included maize, potatoes, beans, and chilies. The Muisca also grew various fruits and vegetables, as well as tobacco and cotton, and mined large salt deposits. The Muisca were divided into two major territories: the northern territory was called Hunza and was ruled by the Zaque; while the southern territory was called Muyquytá and was ruled by the Zipa. From a military history perspective, the Zipa and Zaque were locked in constant conflict. One of the earliest and largest recorded battles between the Zipa, Saguamanchica, and the Zaque, Michuá, occurred at Chocontá in 1490 CE, in which both monarchs were killed. Conflict between the two groups continued for the next fifty years, before the Spanish arrived and overwhelmed both groups. Elite Muisca soldiers were called Guecha warriors. These men could gain significant social status through military victories, sometimes being awarded their own chiefdoms after major triumphs. They carried a variety of weapons, but commonly utilized javelins in conflict, along with long shields for defense. Perhaps the most unique tradition associated with the Guecha warrior is the mummification of dead Guecha warriors. Other soldiers would carry these mummies into battle, believing that the dead warrior’s body could provide their bearers with strength, fierceness, and prowess in battle. When the Spanish arrived in 1537 CE, roughly 500,000 Muisca people were living in the Colombian mountain plains. Seeking emeralds and gold, the Spanish first encountered the Zipa at a salt mine in Nemocón, where they soundly defeated an army of 600. They then turned their attention to the Zaque, a man named Quemuenchatocha. He tried to bribe the Spanish to stay out of his kingdom, but to no avail. The Spanish found Quemuenchatocha sitting inside his palace at Hunsa, adorned in gold and jewels. They questioned him, seeking the location of the rest of his wealth, but Quemuenchatocha refused to tell them where it was hidden. Quemuenchatocha died later that year, leaving the Spanish to fruitlessly search for the lost city of the Muisca kingdom – El Dorado."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 177723, Settlement discount civilization bonus increased from 25% to 33%."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Muisca civilization icon resembles a ceramic head attributed to them.",
+  "The user interface image displays a Muisca golden bird-shaped pendant.",
+  "The Muisca Wonder bears resemblance to a modern reconstruction of the Sun Temple at Sogamoso, one of the holiest shrines of the Muisca people, created by Colombian anthropologist Eliécer Silva Celis.",
+  "The Muisca Castle is based on traditional Muisca bohío huts.",
+  "After their conquest by the Spanish, the lands of the Muisca confederations became the core of the Spanish colonial New Kingdom of Granada, which in turn became the republic of Gran Colombia, featured in Age of Empires III: Definitive Edition, upon independence from Spain.",
+  "The Muisca are the only Native American civilization that appears in Age of Empires II, but not Age of Empires III.",
+  "The Muisca are the third civilization introduced since The Age of Kings to have access to all economic technologies.",
+  "The Muisca have potentially the smallest historical population of any civilization in the game, with an estimated minimum population of 500,000 at the time of Spanish contact."
+ ]
+}

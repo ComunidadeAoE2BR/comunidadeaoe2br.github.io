@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "Blackwood Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Blackwood_Archer",
+ "visao": [
+  "The Blackwood Archer is the first unique unit of the Tupi in Age of Empires II: Definitive Edition - The Last Chieftains. It is a foot archer with low damage and high attack speed that is trained in pairs at the Castle, taking up only half a population slot each.",
+  "It can be upgraded to the Elite Blackwood Archer in the Imperial Age.",
+  "Blackwood Archers are incredibly weak individually, with the lowest hit points of any unit in the game (besides certain cheat units) and a weak pierce attack, but they make up for this with numbers and relatively cheap cost. Their fast attack speed can make up for their low damage, especially against units with high pierce armor that might otherwise negate another archer's damage (such as Huskarls). Like with Karambit Warriors, it is not advised to trickle them into a fight, as they can be easily picked off in small numbers - mass their numbers first before sending them into battle.",
+  "They are very good against Pikemen and Halberdiers thanks to their bonus damage, and their reasonably good movement speed lets them kite slower infantry, but they are easily slaughtered by Elite Skirmishers and Genitours. Against other archers, they generally do well via numerical superiority, the likelihood that the enemy archers will overkill them and waste shots, and due to the Tupi being partially refunded for units they lose in combat. Against Rattan Archers, War Wagons, and Elephant Archers, however, they are very ineffective.",
+  "They will lose against heavy cavalry due to their low hit points and weak damage, and even when micromanaged, they do not do well against Knights. Even Light Cavalry will be reasonably cost-effective against them. They are also terrible against anything that can deal splash damage to them, especially ranged siege weapons like Mangonels and Scorpions.",
+  "The Elite upgrade for the Blackwood Archer is valuable when training large numbers, as it adds 5 hit points and slightly increases their accuracy, as well as decreasing their training time by 4 seconds, making them even easier to mass. Against certain enemies, the extra hit points may not make a difference (such as against Mangonels or Onagers), but against others it can let the Blackwood Archers survive an extra hit, such as against an Elite Huskarl, which can kill an un-upgraded Blackwood Archer in one hit, but requires two hits for an Elite Blackwood Archer.",
+  "The Curare technology makes the Blackwood Archer much deadlier against units with high pierce armor, as the poison damage ignores armor and can stack if applied by multiple archers. Even some of the strongest units with high pierce armor (like Paladins, Rattan Archers, Huskarls, Ghulams, and Tiger Cavalry) take higher damage from Blackwood Archers with Curare than from other archer units, thereby allowing them to better hold their own against their traditional counters. However, it can also lead to overkill if a target is already doomed, or may not work fast enough against some opponents. The poison also does not affect siege weapons, ships, or buildings.",
+  "Having a Saracen teammate can make Blackwood Archers surprisingly deadly against buildings, as each archer will deal bonus damage to structures. With their high numbers and fast Rate of Fire, they can capitalize on this bonus to tear down weaker buildings. They should still avoid defensive structures such as Castles and Keeps, though."
+ ],
+ "historia": [
+  "Living in the dense Brazilian rainforests, the Tupi warriors were renowned for their strength in numbers and exceptional archery, relying on their unique skills and deep knowledge of the environment. Dressed in colorful feather dresses, they were famed for using large bows made of black wood, which allowed them to shoot deadly poison arrows with high frequency. European sources highlight Tupi warfare as one of exceptional bravery and short distance archery, establishing Tupi archers as formidable forces in the New World."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Initially, each Blackwood Archer returned 15% of its cost in resources when killed, resulting in a 30% refund when two Blackwood Archers are killed. With update 170934, each Blackwood Archer returns 7.5% of its cost, resulting in a 15% refund when two are killed.",
+    "Initially, (Elite) Blackwood Archers train in 14 seconds. With update 177723, Blackwood Archer train time increased to 18 seconds (Elite unchanged).",
+    "A pair of (Elite) Blackwood Archers costs 35 wood, 45 gold."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, a pair of (Elite) Blackwood Archers costs 40 wood, 45 gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Tupi Blackwood Archer is a similar native warrior provided by the Tupi minor civilization in Age of Empires III. It is also available to Brazil after sending the \"Tupi Blackwood Archers\" Home City Card.",
+  "The Blackwood Archer and the Karambit Warrior are the only units to take up half a population slot.",
+  "The ability to train more than one unit at once is reminiscent of how military units are trained in Age of Empires III, where units are trained in batches, and of the Mongols' Ovoo mechanic in Age of Empires IV.",
+  "Blackwood Archers, along with the Guecha Warrior and the Bolas Rider introduced in the same expansion, share the unused armor class 40 with Houses and Palisade Walls, but no unit has an attack bonus against this class.",
+  "Despite the Blackwood Archer being trained in pairs for 40 wood, 45 gold, each one counts for the entire cost for the purpose of score, but not for the Tupi refund bonus.",
+  "For the refund bonus, training four Blackwood Archers costs 40 wood, 45 gold × 2 = {\\displaystyle \\times 2=} 80 wood, 90 gold. Prior to update 170934, when all four units died, the player got back 21 wood, 27 gold, which was 30% of their initial investment (70 wood, 90 gold before update 170934).",
+  "For the purpose of score, both for the player (value of remaining units while alive) and for enemies (value of killed units) get double the value of the initial cost. Hence, while the player paid 90 resources for two units, they gained score worth 90 resources for every unit."
+ ]
+}

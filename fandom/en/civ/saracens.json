@@ -1,0 +1,132 @@
+{
+ "tipo": "civ",
+ "titulo": "Saracens",
+ "url": "https://ageofempires.fandom.com/wiki/Saracens",
+ "visao": [
+  "The Saracens are a Middle Eastern civilization in Age of Empires II. They focus on camels and ships. They represent the medieval Arabian peoples of the Middle East and North Africa and their polities such as the caliphates and emirates, as well as other Muslim peoples and states in and around the region like the Zengids, and the Ayyubid and Mamluk Sultanates.",
+  "The Saracens are represented as the Abbasid Dynasty and the Ayyubids in Age of Empires IV. In Age of Empires III, they appear as a part of the Ottomans, as mercenary and outlaw units such as the Mameluke and Desert Archer, as well as alliance options like the Arabs.",
+  "The Saracens are classified as a camel and naval civilization. Apart from lacking the Cavalier upgrade, their mounted units are excellent, because they get all other upgrades, +25% hit points on their Camel Riders, and the very threatening Mameluke. On the sea, they get excellent Galleons that fire faster, and extra garrison capacity and hit points for their Transport Ships. Their archers get every single upgrade, and deal additional damage against buildings, making it harder to defend against a Saracen Archer rush. Their siege weapons are strong as they have everything except for the Heavy Scorpion, and Counterweights offsets this, as it gives their Trebuchets and Siege Onagers increased damage. Their Monks are good, as they have access to all Monastery technologies. Their Market bonus is very powerful, as it lets them exchange any resource for another for much lower cost.",
+  "Despite their well-rounded nature, the Saracens do have several notable weaknesses. The strengths of the Saracen Camel Rider does not completely cover the lack of Cavaliers or Halberdiers. The lack of Shipwright means that their late-game navy can fall behind if they are unable to match the opponent's production. Lastly, as strong as their Markets are, the lack of a clear and consistent bonus means it requires a lot of strategizing to be used to its fullest.",
+  "Overall, the Saracens are a very flexible civilization with a tricky but powerful economy bonus. They are also one of the best late-game civilizations due to their powerful Mamelukes and Siege Onagers."
+ ],
+ "bonus": [
+  "#uu",
+  "Mameluke: Camel cavalry with ranged melee attack, and an attack bonus against Cavalry.",
+  "#ut",
+  "Bimaristan: Monks automatically heal multiple nearby units.",
+  "Counterweights: Trebuchets and Mangonel line +15% attack.",
+  "#cb",
+  "The commodity trading fee is 5%.",
+  "Markets cost 75 wood.",
+  "Transport Ships have double hit points and +20 carry capacity.",
+  "Galleys attack 25% faster.",
+  "Camel units +25% hit points.",
+  "#tb",
+  "Foot archers have +3 attack vs. standard buildings."
+ ],
+ "historia": [
+  "The name Saracen applied originally to nomadic desert peoples from the area stretching from modern Syria to Saudi Arabia. In broader usage the name applied to all Arabs of the Middle Ages. These desert nomads erupted suddenly in the seventh century and established a far-reaching empire within a century and a half. Their conquest was fueled by faith and high morale. Following the teachings of the prophet Mohammed, their intent was to change the religious and political landscape of the entire planet.",
+  "By 613 the prophet Mohammed was preaching a new religion he called Islam. Largely ignored in his home city of Mecca, he withdrew to Medina, built up a strong following there, and returned to attack and capture Mecca. Following his death in 632, his teachings were collected to form the Koran, the Islamic holy book. In 634 his followers began their jihad, or holy war. Within five years they had overrun Egypt, Palestine, and Syria. Their tolerance of Jews and Christians eased their conquest because these people had been suffering some persecution under the Byzantines. In the next 60 years, both North Africa to the west and Persia to the east fell to Islam. In the early eighth century, Saracens from Tangiers invaded the Iberian Peninsula and conquered the Visigoth kingdom established there after the fall of Rome. In Asia they took Asia Minor from the Byzantines and attempted to capture Constantinople with a combined attack from land and sea. The great walls of the city frustrated the land attack and the Saracen fleet was defeated at sea. In the west, Charles Martel of the Franks stopped a Saracen invasion of modern France in 732 at Poitiers. Frustrated in the west, the forces of Islam turned east. By 750 they had conquered to the Indus River and north over India into Central Asia to the borders of China. In 656 the Muslim world fell into civil war between two factions, the Sunnites and the Shiites. They differed on several points, including who should be caliph and interpretation of the Koran. The result of the 60-year war was that the Islamic state broke into pieces, some governed by Sunnites (the Iberian Peninsula) and others by Shiites (Egypt and modern Iraq). The new Islamic states acted independently, thereafter. Muslim Spain developed into one of the great states of Europe during the early Middle Ages. Muslims, Jews, and Christians lived together in relative harmony, and a rich culture rose out of these multiple influences. There was a flowering of the arts, architecture, and learning. By 1000, however, Muslim Spain had divided into warring factions. This civil war facilitated the slow reconquest of the peninsula (the Reconquista) by the emerging states of Castile and Aragon, completed finally in 1492. Asia Minor and the Middle East were conquered by Muslim Turks in the early eleventh century. In response to a call for aid from the Byzantines, a series of Crusades was launched from Europe to regain Palestine from the Turks. The independent Muslim states in the area lost Palestine and the Eastern Mediterranean coast to the First Crusade. In the last part of the twelfth century, the great Saracen leader Saladin succeeded in uniting Egypt, Syria, and smaller states, and he retook Jerusalem. The Muslim states remained independent long after the Middle Ages and eventually developed into the modern Arab nations of the Middle East and North Africa. They went into economic decline, however, when the European nations opened trade routes of their own to Asia in the fifteenth and sixteenth centuries."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Mamelukes movement speed decreased (1.41 → 1.4).",
+    "Mamelukes receive +11 bonus armor against anti-Cavalry attacks.",
+    "Mamelukes get the new ship/camel armor class.",
+    "Mamelukes no longer have the Infantry, and gain the Archers.",
+    "Zealotry, Thumb Ring, Bloodlines, Parthian Tactics, Heresy, Theocracy, and Herbal Medicine introduced.",
+    "Elite Mamelukes receive +25 Cavalry armor during post-imperial starts, due to Camelry."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "New bonus: Markets cost -75 wood (100 wood).",
+    "Non-Elite Mamelukes attack increased (7 → 8).",
+    "Madrasah introduced.",
+    "Camelry removed, classified as a bug."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "The ship armor class is removed from Mamelukes, and they receive a new Camel Units armor class. Now only anti-camel, but not anti-ship attacks affect Mamelukes.",
+    "With patch 4.8, Elite Mamelukes' attack delay increased (0 → 0.5 seconds)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.8, the Cavalry is replaced with a new Mamelukes. This effectively reduces their damage taken from Halberdiers by 5 (47 → 42), while leaving them the same against every other unit."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Civilization bonus granting Cavalry Archers +4 attack against Standard Buildings changed to all Archers (except Skirmishers) deal +3 bonus damage vs. standard buildings.",
+    "Market cost reduction increased (-75 wood → -100 wood) (new build cost after discount: 75 wood).",
+    "(Elite) Mameluke firing delay reduced (0.6 (Non-Elite)/0.5 (Elite) → 0.4/0.2).",
+    "Halberdiers deal less bonus damage to Mamelukes (42 → 37).",
+    "With update 34055, the archer anti-building bonus was staggered (+3 (All) → +1 (Feudal Age)/+2 (Castle Age)/+3 (Imperial Age)).",
+    "With update 37650, Zealotry costs less gold (800 gold → 700 gold)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 44725:",
+    "Archer anti-building bonus replaced with a new bonus granting camel units +10 hit points.",
+    "Zealotry effect decreased (+30 → +20 hit points) but cost decreased (750 food, 700 gold → 500 food, 450 gold).",
+    "Team bonus's anti-building damage increased (+2 → +3)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321:",
+    "Zealotry is available earlier (Imperial Age → Castle Age).",
+    "Counterweights becomes available in the Imperial Age and Madrasah is removed from the game.",
+    "(Elite) Mamelukes no longer have the archer armor class.",
+    "With update 66692, Saracens Market's minimum buy price is now (re)set to 21 to avoid an exploit that could generate infinite gold.",
+    "With update 81058:",
+    "Zealotry cost reduced (500 food, 450 gold → 400 food, 400 gold).",
+    "Gambesons introduced."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 95810,",
+    "Camel units +10 hit points civilization bonus changed to Camel units +25% hit points.",
+    "(Elite) Mameluke hit points increased (65 (80) → 80 (90)).",
+    "Zealotry unique technology replaced with Bimaristan: Monks automatically heal multiple nearby units."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, the Transport Ship garrison capacity civilization bonus was increased (+5 → +20)."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, the Saracens lose access to Treadmill Crane."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Saracens' civilization icon is based on the Rub el Hizb, an Islamic symbol, and the black represents the Abbasid Caliphate.",
+  "The user interface artwork in the Definitive Edition is a calligraphic rendition of the Arabic word \"Bismillah\" (meaning In the name of the Lord). Before the Definitive Edition, it depicted Bahamut, an Arabic variation of the Behemoth.",
+  "The following heroes available in the Scenario Editor are themed on the Saracens: Archer of the Eyes (alongside Ethiopians who represent Nubians), Imam (as per campaign appearance), Saladin, and Musa ibn Nusayr.",
+  "The Saracens are one of the two civilizations to get all seven technologies introduced in The Conquerors, the other being the Magyars who were added in The Forgotten.",
+  "The Saracens are one of eight civilizations with access to all Monastery technologies.",
+  "They, alongside the Japanese, are also the only civilization that have access to all Archery Range units and technologies (with the exception of Elephant Archers, which are regional units).",
+  "The Saracens, along with the Dravidians and Japanese, are one of the three civilizations that have access to fully upgradable Champions and Arbalesters.",
+  "Along with the Danes, they are the only civilization with access to Knights that cannot upgrade them to Cavaliers.",
+  "The Saracens are also the only civilization that can fully upgrade their Cavalry Archers, but have no bonus for them.",
+  "With The Mountain Royals, the Saracens and Persians become the first civilizations to have both of their original unique technologies changed."
+ ]
+}

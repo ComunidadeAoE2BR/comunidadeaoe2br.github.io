@@ -1,0 +1,87 @@
+{
+ "tipo": "unidade",
+ "titulo": "Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "The Skirmisher is an anti-archer foot archer unit in Age of Empires II that can be trained at the Archery Range. Skirmishers are similar to the Slinger in Age of Empires.",
+  "Skirmishers are very weak to everything except archers and spearmen. With a weak and slow attack, as well as a minimum range, they deal almost no damage to infantry and cavalry. However, their attack bonus against archers can make them valuable against any archer-using opponent, especially if the player's civilization's bonuses benefit infantry or heavy cavalry. Their anti-archer role is helped greatly by their impressive base pierce armor, which can highly reduce damage from enemy pierce attacks.",
+  "Unless created to retaliate against enemy archers, Skirmishers make poor ranged support. Thus, training Skirmishers should be avoided unless opponents are going heavy on archer units.",
+  "As Skirmishers cost no gold, they are considered trash units and as such become especially important in the late game when gold becomes scarce and players have to rely on a wood and food economy. However, because of their cheap cost and quick build time, it is possible (in some circumstances) to overwhelm the opposition with sheer quantity.",
+  "Although Skirmishers deal bonus damage against Spearmen, their minimum range can be exploited by them. In small numbers, Spearmen can defeat Skirmishers, but in large groups the Skirmishers will win."
+ ],
+ "historia": [
+  "Many armies of the Middle Ages used lightly armored skirmishers in support of the main fighting force of armored fighting men. They could be difficult to control and of little value on the battlefield, but some armies used them effectively. Skirmishers were deployed in front of the main battle line and engaged the enemy with bows, slings, and javelins. The intent was to disrupt the enemy force and cause casualties before the main battle lines clashed. The skirmishers would retire to the side of the main battle and harass the enemy as practical. They could also be useful in pursuit of a beaten enemy because they could move more quickly than men wearing armor. If caught in battle against men-at-arms, however, they could not stand and routed quickly.",
+  "Skirmishers were infantry or even cavalry soldiers who were used ahead or alongside a much larger body of friendly troops and were put in a skirmish line to harass the enemy or to protect their own troops from similar attacks by the enemy. They were usually lightly armored so they could move around the battlefield quickly and usually had longer ranged firearms. In earlier battles, skirmishers were often the rabble that was thrown into the battlefield at the start of a battle before being overrun by the cavalry of both sides. As warfare evolved, however, skirmishers became a valuable commodity, harassing fleeing armies and capturing loot."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Skirmishers do not have a special attack bonus against Spearmen, Cavalry Archers, and Mamelukes.",
+    "The Elite Skirmisher upgrade costs 250 wood, 160 gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Skirmishers receive an attack bonus of +2 against Spearmen. With patch 1.0b, it was increased to +3."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italians: Pavise grants +1 melee / +1 pierce armor to Skirmishers."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "With patch 4.8, the Elite Skirmisher upgrade costs 200 wood, 100 gold.",
+    "Ethiopians: Initially, all foot archers fired 15% faster. With patch 4.8, Skirmishers no longer have an increased Rate of Fire.",
+    "Italians: With patch 4.8, Pavise no longer affect Skirmishers."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Elite Skirmisher upgrade cost increased to 230 wood, 130 gold.",
+    "Lithuanians: Initially, Tower Shields grants +1 pierce armor. With update 36906, it grants +2 pierce armor."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: Hul'che Javelineers is introduced to replace Obsidian Arrows; Hul'che Javelineers improves Skirmishers by making them throw a second projectile."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Skirmishers now deal 0 bonus attack vs. Cavalry Archers, resulting in additional damage when attacking units with negative values of Cavalry Archer Armor, like Elephant Archers.",
+    "Inca:",
+    "With update 61321, the new team bonus gives Skirmishers +2 Line of Sight.",
+    "With update 81058, the team bonus is replaced.",
+    "With update 81058, Skirmishers receive a new eponymous Skirmishers armor class."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, Skirmisher train time increased from 22 seconds to 26 seconds."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, Skirmishers gain +2 bonus attack vs. Mamelukes."
+   ]
+  }
+ ],
+ "trivia": [
+  "Skirmishers are the third cheapest of all military units, tied with the Spearman line, costing only 60 resources and no gold, only behind the Flemish Militia and the Karambit Warrior (which cost 55 and 40 resources, respectively, but are not trash units).",
+  "With 2, the Skirmisher has the weakest base attack of all land units, alongside the Battering Ram.",
+  "With 30, the Skirmisher also has the second-fewest hit points of all military units, after the 20 of the Blackwood Archer and tied with the Archer and the Karambit Warrior.",
+  "Medieval skirmishers were generally armed with crossbows and longbows. A more accurate name for the unit would be \"Javelineer\".",
+  "As of The Last Chieftains, all Native American civilizations except the Muisca and Tupi have a Castle Age unique technology that benefits the combat strength of Skirmishers."
+ ]
+}

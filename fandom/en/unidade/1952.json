@@ -1,0 +1,42 @@
+{
+ "tipo": "unidade",
+ "titulo": "Xianbei Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Xianbei_Raider",
+ "visao": [
+  "The Xianbei Raider is the second unique unit of the Wei in Age of Empires II: Definitive Edition - The Three Kingdoms. It is an anti-infantry mounted archer unit that can be trained at the Archery Range once the Castle Age is reached.",
+  "It replaces the Cavalry Archer line for the Wei, but has no Elite upgrade.",
+  "The Xianbei Raider is a weak mounted archer, both in terms of hit points and attack, due to which it cannot be directly compared to the Cavalry Archer. Its hit points without Bloodlines are very similar to those of the Archer line. Its attack is pretty low, the same as the Crossbowman's. However, the Xianbei Raider gets +1 attack vs. infantry, and its charge attack has five additional projectiles. The charged projectiles are even stronger against spearman units, dealing approximately 30 damage before Parthian Tactics. Lastly, the Xianbei Raider attacks 11.1% faster than the Archer (and can be enhanced if Cao Cao is near them). The biggest drawback of the unit is its long attack delay, which is slightly worse than the Cavalry Archer's.",
+  "It costs 65 wood, 35 gold, which is the Cavalry Archer's cost reshuffled between wood and gold. The unit is super cheap on gold, making it extremely affordable in the late game, and as a mounted archer, it is very easy to keep alive. Lastly, it is trained at the Archery Range in 29 seconds, which is very similar to the Crossbowman, ensuring that production is easily available. Unlike most mounted archers, Xianbei Raiders can obtain high melee armor with Ming Guang Armor, at a total of 8, which makes them very durable against low-attack units such as Hussars or Karambit Warriors, though their low health makes them very vulnerable to units with bonus damage.",
+  "As with most mounted archers, Xianbei Raiders can do acceptably against cavalry if using hit-and-run tactics, but Paladins and, especially, Savars and Tiger Cavalry will generally be too much for them to handle. They are hard-countered by Elite Skirmishers and Genitours, and Camel Riders are also deadly against Xianbei Raiders. Elephant Archers are very effective at countering them as well. Unique unit counters include Genoese Crossbowmen, Bolas Riders, (especially with Malon), Camel Archers, and Mamelukes, all of which deal bonus damage to Xianbei Raiders, as well as Rattan Archers due to their high pierce armor. Fast infantry with high pierce armor, such as Huskarls, Ghulams, and Elite Eagle Warriors can also give them trouble, though not as much as the other counters due to the Xianbei Raider's high speed and bonus damage against infantry (though the damage negated against fully-upgraded Elite Huskarls). Their volley attack is also not used when targeting siege weapons, making them ineffective against Mangonels, Scorpions, and rams.",
+  "Monks are ineffective against Xianbei Raiders due to their relatively cheap cost and their volley attack letting them quickly snipe Monks when the Xianbei Raiders have even a modest group. Converting a Xianbei Raider also generally isn't worthwhile due to each one being individually weak."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originally, the Xianbei Raider did not have the Unique Units armor class and its anti-infantry attack did not apply to the Condottiero. With update 144358, both issues were fixed.",
+    "With update 147949, Xianbei Raider attack was increased from 4 to 5. The charge attack now also shoots the main projectile with 5 damage, in addition to the existing 5 projectiles with 1 attack each, and the charge attack is now properly affected by Parthian Tactics.",
+    "Originally, the Xianbei Raider had +15%/+30% hit points in the Castle/Imperial Age, bumping its hit points from 30 to 35 and 40 respectively (the latter due to a rounding error). With update 153015, the bonus was changed to +20% (Castle Age hit points increased from 35 to 36) in the Castle Age, and specifically +31.75% in the Imperial Age for the Xianbei Raider to ensure that the Imperial Age hit points did not fall back to 39.",
+    "Xianbei Raiders cost 60 wood, 25 gold and are trained in 26 seconds."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, Xianbei Raiders cost 65 wood, 25 gold and are trained in 29 seconds."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, Xianbei Raiders cost 65 wood, 35 gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "The unit is named after the Xianbei, a proto-Mongolic people who ruled the eastern Eurasian steppe from about 300 BC to 300 AD, then their descendants formed their own kingdoms in the later periods (e.g. Northern Wei, Tuyuhun, and Rouran Khaganate). The Xianbei were considered the ancestors of the Khitans and Mongols.",
+  "Fully upgraded, the Xianbei Raider has the highest melee armor of all archer units in the game at 8.",
+  "The Xianbei Raider is very similar to the Centaur in Age of Mythology: Retold. Both units function like regular cavalry archers, and their unique abilities allow them to shoot multiple projectiles in a high arc."
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hussite Wagon",
+ "url": "https://ageofempires.fandom.com/wiki/Hussite_Wagon",
+ "visao": [
+  "The Hussite Wagon is the first unique unit of the Bohemians in Age of Empires II: Definitive Edition - Dawn of the Dukes. It is a gunpowder siege weapon with high hit points and pierce armor, and the ability to protect units behind them by halving the damage dealt by enemy projectiles passing through the Hussite Wagon.",
+  "Hussite Wagons can be upgraded to Elite Hussite Wagons in the Imperial Age.",
+  "The Hussite Wagon can be seen as a 'mobile tower', with its high pierce armor and ability to protect units from harm. To facilitate this, when selecting a mixed group of units that includes them and placing them in a formation, the Hussite Wagons will always be placed in front of other ranged units, but behind melee units. Because of this ability alone, this unit is designed to be an effective pairing for Bohemian ranged units, as it serves as protection from ranged attacks. The \"Box\" Unit formation is useful at sheltering units behind Hussite Wagons (one of if not the only legitimately useful case for the less used formation).",
+  "While they have a similar-sounding name to the Korean War Wagon, they are not classified as Archers or Cavalry. Therefore, they do not take bonus damage from Halberdiers, Heavy Camel Riders, or Elite Skirmishers.",
+  "Especially for more experienced players, the Hussite Wagon's ability can be difficult to utilize in a real game due to the intentional lack of micro it requires, as well as its sacrificial nature, given its relatively high cost. In addition, the Hussite Wagon will usually draw fire from the enemy units due to its position, so its ability can be unnecessary. In practice, it serves as an analogue for a Skirmisher or a ram, soaking up enemy fire, rather than as a dedicated damage-dealer in its own right. Overall, while it can be useful against ranged units, the Hussite Wagon is by no means a necessary part of the Bohemian late-game army.",
+  "The Hussite Wagon can be sent into an enemy's base and harass their economy. With its high durability, it requires investment on behalf of the enemy to be taken care of, and the unit's attack issues are less noticeable against Villagers. Several wagons can completely shut down an enemy's economy for a short time. However, Villagers were given a +6 bonus against Hussite Wagons in the The Mountain Royals patch, making them go from 2 to 8 damage per attack against them. With the combined weakening of the Hussite Wagon's hit points and attack values, it is advisable to not stand against a defensive Villager rush. The economic disruption could be worthwhile if it can drag out for some time, but for an opponent making Villagers out of 4+ Town Centers, the damage could be mitigated quickly, meaning it is likely to be a net loss due to the high cost both to upgrade and field the Hussite Wagons. Pay attention to the wagons to get the most out of them."
+ ],
+ "historia": [
+  "A medieval European war wagon was developed in the Hussite Wars around 1420 by Hussite forces rebelling in Bohemia. It was a heavy wagon given protective sides with firing slits and heavy firepower from either a cannon or a force of hand-gunners, archers and crossbowmen, supported by infantry using spears, pikes and flails. Groups of them could form defensive works, but they also were used as hardpoints for formations or as firepower in pincer movements. This early use of gunpowder and innovative tactics helped a largely peasant infantry stave off attacks by the Holy Roman Empire's larger forces of mounted knights.",
+  "After the Hussite Wars, they stayed in usage as the special tactical weapon of Bohemian mercenaries which prevailed against knights or foot soldiers."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005:",
+    "Hussite Wagons correctly reduce damage of area-of-effect attacks (blast damage) and Scorpion attacks.",
+    "Movement speed is reduced (0.85 → 0.8).",
+    "The Burgundian Bombard Cannon's attack bonus correctly increases the damage dealt against Hussite Wagons.",
+    "Hussite Wagons have a new projectile graphic to differentiate them better from Mangonel projectiles."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, Hussite Wagons are now resistant to armor-ignoring attacks similarly to buildings."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, Hussite Wagon frame delay decreased from 30 to 20.",
+    "With update 93001, (Elite) Hussite Wagon:",
+    "Hit points reduced from 200 (250) to 180 (230).",
+    "Attack reduced from 17 (20) to 11 (13).",
+    "Number of secondary projectiles increased from 3 to 5.",
+    "Secondary projectile attack increased from always 2 (armor-ignoring) to 4 (6) pierce (affected by armor), with a bonus of +3 vs All Buildings and +3 vs Rams.",
+    "All projectiles are fired at the same time."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311, Hussite Wagon hit points reduced from 180 to 160, attack reduced from 11 to 10, and training time increased from 21 seconds to 26 seconds."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283, Hussite Wagon train time increased from 26 seconds to 30 seconds."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, (Elite) Hussite Wagon Secondary projectile damage reduced from 4 (6) to 3 (5)."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, (Elite) Hussite Wagon cost increased from 110 wood, 70 gold to 110 wood, 80 gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Hussite Wagon does not have any draft animals to pull it.",
+  "In Age of Empires III, they appear as the German War Wagon, as well as the Fortified Wagon mercenary unit.",
+  "Along with the Ballista Elephant, the Hussite Wagon is the only ranged siege unit which has no minimum range.",
+  "Along with the Organ Gun, the Hussite Wagon is the only Castle unique unit who cannot be healed by a Monk.",
+  "The Hussite Wagon is one of only two ranged units whose projectiles have different sizes (the other being Wu's Lou Chuan with Sitting Tiger). Their main projectile is about as large as an Onager's individual projectile, while their additional projectiles are about as large as a Hand Cannoneer's.",
+  "Unlike the Mangonel-line or Organ Guns, which have a \"Siege\" unit class, the Hussite Wagon has a unit class \"Ballista\" (akin to Scorpion-line). AI units are programmed to dodge projectiles of \"Siege\" units like Mangonels and Bombard Cannons, but they will not dodge attacks of \"Ballista\" units like Scorpions and Hussite Wagons.",
+  "While superficially similar, the Korean War Wagon is a mounted archer, rather than a siege unit.",
+  "Similar vehicles used as mobile defensive fortifications appeared in Russia, China, and the Ottoman Empire between the 15th and 17th centuries."
+ ]
+}

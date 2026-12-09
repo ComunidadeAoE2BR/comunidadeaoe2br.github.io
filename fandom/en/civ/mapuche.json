@@ -1,0 +1,55 @@
+{
+ "tipo": "civ",
+ "titulo": "Mapuche (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Mapuche_(Age_of_Empires_II)",
+ "visao": [
+  "The Mapuche are a South American civilization introduced with Age of Empires II: Definitive Edition - The Last Chieftains. They are based on a group of indigenous South American tribes native to the Southern Andes and Patagonia who famously resisted Inca and Spanish attempts to conquer their homelands. They focus on cavalry and counter-units.",
+  "They also appear in Age of Empires III: The WarChiefs as a minor civilization."
+ ],
+ "bonus": [
+  "#uu",
+  "Bolas Rider: Ranged cavalryman whose projectiles slow down enemy units",
+  "Kona: Melee cavalryman that deals increased damage to injured targets",
+  "#ut",
+  "Malon: Bolas Riders, Slingers, and Skirmishers deal pass-through damage.",
+  "Butalmapu: Team Castle unique units and Bolas Riders cost -15%.",
+  "#cb",
+  "Foragers drop off +25% food.",
+  "Settlements can train the Spearman and Skirmisher lines in 2.15×/1.61×/same time as regular production buildings in the Feudal/Castle/Imperial Ages, respectively.",
+  "Settlements can upgrade the Spearman and Skirmisher lines in the same time as their regular production buildings.",
+  "Infantry, Slingers, and Skirmishers get +5/10/15 hit points in the Feudal/Castle/Imperial Age.",
+  "Mounted units generate +3 gold per military unit killed.",
+  "Enemy Castles are revealed on the map.",
+  "#tb",
+  "Spearmen and Skirmishers have +2 Line of Sight."
+ ],
+ "historia": [
+  "The Mapuche are an indigenous people primarily located in modern-day Chile and Argentina. Currently, they are the largest native group in South America, but their story begins many years ago. Archeological evidence of the Mapuche civilization dates to the 5th century BCE. Pre-Spanish contact, the Mapuche were hunter-gatherers that practiced basic farming techniques for crops like maize, squash, and chili peppers. They resided in small communities in wooden longhouses called rukas, and organized their society under the cacique (chief). The Mapuche are most famous for the Araucanian Wars, a 300 year struggle against the Spanish starting in 1541 CE. The Spanish were initially led by Pedro de Valdivia, who had fought in the Peruvian civil war with Francisco Pizarro before marching into northern Chile in 1540 CE, establishing the city of Santiago the following year. de Valdivia then marched further south, towards the Biobío River. This brought him into conflict with the leaders of the Mapuche, igniting the Araucanian Wars. On the other side of the conflict was a Mapuche man named Lautaro, who had been kidnapped by the Spanish when he was young. Legend states that Lautaro was the personal page of Valdivia, but then escaped captivity and returned to his people with valuable knowledge: he had learned how to utilize cavalry and gunpowder in battle. Perhaps more importantly, he had learned that the Spanish were not gods: they could fall ill or die in the same way as the Mapuche. Armed with this information, Lautaro revolutionized Mapuche military strategy alongside the toqui (military chieftain) Caupolicán. The Mapuche used cavalry for the first time in the Battle of Tucapel in 1553 CE, defeating the Spanish with a combination of military strategies and weapons. Along with typical arms like spears, bows and arrows, and the club, the Mapuche also utilized the bolas – originally a hunting tool comprised of two or three weighted stones on a cord – which they threw at their enemies to snare them. Elite young warriors called Konas were educated in physical combat and tribal history by the Weupife (the tribe historian). A high regard for the importance of tribal tradition and history still runs through the lifeblood of the Mapuche. The Mapuche victory at Tucapel was one of many battles in the 300 year conflict between the Spanish and Mapuche, which saw several victories on both sides and lives vividly in Mapuche collective memory."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Initially, Settlements can train the Spearman and Skirmisher lines in 2×/1.5×/same time as regular production buildings in the Feudal/Castle/Imperial Ages, respectively. With update 170934, they are trained in 2.15×/1.6125×/same time.",
+    "Initially, foragers drop off +20% food. With update 177723, foragers drop off +25% food."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Mapuche civilization icon is a round shield depicting a symmetrical symbol similar to the chakana or Andean cross that can be found in their handcrafts, and a Star of Arauco within.",
+  "The user interface image displays a cultrun drum.",
+  "The Mapuche are the only civilization in Age of Empires II that is designated as a cavalry civilization, but lacks access to the Stable. It is also the only American cavalry civilization.",
+  "The Mapuche are the only American civilization with access to the Bombard Tower.",
+  "The Mapuche are also the only civilization that can build Bombard Towers, but are unable to upgrade their Watch Towers.",
+  "Despite the Mapuche historically capturing and utilizing muskets and cannons against the Spanish, the Mapuche do not have access to any other gunpowder weapon in standard games. According to Tristan Rémond (TriRem), the developers wanted the Mapuche to be very unique as a Native American civilization by giving them access to cavalry, but felt that giving them standard gunpowder units alongside cavalry would make the Mapuche \"too unique\".",
+  "Although they are not explicitly classified as gunpowder units, the Mapuche are also the only American civilization that can upgrade their Fire Ships with Siphons, which grants an explosive attack possibly indicating the use of gunpowder.",
+  "The Mapuche Wonder is a ruka hut with chemamüll wooden statues, cultrun drums, and trarikan makuñ textiles. The hut stands on a rocky outcropping that may represent a cuel. The outcropping may be based on the Cerro Huelén hill in Santiago, Chile, while the ruka hut may be based on the one in O'Higgins Park (Parque O'Higgins).",
+  "The Mapuche are one of only four civilizations whose Wonder is not based on a real-life monument (the other being the Mongols, the Tupi, and the Danes).",
+  "The Mapuche Castle is based on the gateways of the Sacsayhuaman.",
+  "The fortress of Sacsayhuamán also played a big role in shaping Fortified Walls and Universities of the South American architecture set.",
+  "The bonus of mounted units generating gold with each killed military unit was originally a bonus given to the Persians at the release of The Mountain Royals (at +5 gold per military unit killed), which was later removed with update 99311.",
+  "The team bonus of Spearmen and Skirmishers getting +2 Line of Sight was originally the new team bonus granted for the Inca at the release of Dynasties of India, replacing the original one, and was replaced again with update 81058.",
+  "Prior to update 185872, the in-game technology tree mistakenly indicated that the Mapuche lacked Architecture. This may have been a holdover from early development, as the officially released technology tree preview likewise showed the Mapuche as lacking that technology.",
+  "The unique Mapuche waypoint flag as of update 141935 is the Lautaro flag."
+ ]
+}

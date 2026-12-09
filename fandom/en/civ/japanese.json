@@ -1,0 +1,107 @@
+{
+ "tipo": "civ",
+ "titulo": "Japanese (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Japanese_(Age_of_Empires_II)",
+ "visao": [
+  "The Japanese are an East Asian civilization in Age of Empires II. They are an infantry-based civilization, with their infantry possessing the fastest attack speed in the game. They are the descendants of the Yamato civilization, which inhabited the same island. The Japanese civilization is based on Japan from the Nara to the later Sengoku periods, the latter of which was dominated by the powerful regional families (daimyō) and the military rule of warlords (shōgun).",
+  "The Japanese also appear in Age of Empires III: The Asian Dynasties as a playable civilization, which covers the Japanese from the late Sengoku period to the Meiji Restoration period. The Japanese also return in Age of Empires IV: The Sultans Ascend, which much like this version of the Japanese, covers the medieval era of Japan.",
+  "The Japanese are an infantry civilization and command what is the most deadly infantry of any civilization, with all upgrades available plus a faster attack rate on their infantry, effectively giving them +33% attack, including bonus damage. The Japanese also have fully upgradable archers, including Cavalry Archers that deal +2 damage to all Archers except Skirmishers. Kataparuto makes their Trebuchets much more powerful, as not only do they fire faster, they are significantly more mobile as their pack/unpack time was reduced. Their navy is solid, the absence of Heavy Demolition Ships being compensated by longer-sighted and fully upgradable Galleons. Their Monks are very good as well, with all technologies available, except for Heresy. Yasama gives them arguably the best Keeps in the game, increasing the damage output of Japanese towers significantly. They have one of the best fishing economies on maps with fish as their Fishing Ships not only fish faster but are significantly more durable, a bonus that is especially important due to the lack of walling on water. Their land economy is worse, but still decent due to their discounted drop-off buildings.",
+  "However, the Japanese have several weaknesses. While their Knights are perfectly viable in the Castle Age, their cavalry options in the late game are poor without the Hussar, Paladin, or Plate Barding Armor. Their Siege Workshop units are unremarkable as well, missing Bombard Cannons, Siege Rams, and Siege Onagers. Both of these combined means that the Japanese can struggle to make an offensive push.",
+  "Overall, the Japanese are a civilization with a solid variety of options. This makes the Japanese an appealing civilization for players who can transition to other units after their initial infantry rush in the Dark Age or Feudal Age. Their simplistic and straightforward bonuses for their Fishing Ships and Galleys (combined with their cheaper Mills, Lumber Camps, and Mining Camps) also make them a beginner-friendly civilization to learn how to play in water maps."
+ ],
+ "bonus": [
+  "#uu",
+  "Samurai: Fast-attacking infantry with a charge attack and an attack bonus against Unique Units.",
+  "#ut",
+  "Yasama: Gives towers two extra arrows.",
+  "Kataparuto: Makes Trebuchets pack, unpack, and fire faster.",
+  "#cb",
+  "Fishing Ships have double hit points, +2 pierce armor, and work 5%/10%/15%/20% faster in the Dark/Feudal/Castle/Imperial Age.",
+  "Mills, Lumber Camps and Mining Camps are 50% cheaper.",
+  "Infantry attack 33% faster starting in the Feudal Age.",
+  "Mounted archers +2 attack vs. Archers (except Skirmishers).",
+  "#tb",
+  "Galleys have +4 Line of Sight."
+ ],
+ "historia": [
+  "Located 100 miles off the mainland of Asia, at its closest point, Japan was a land of mystery at the edge of civilization. Isolated at first by geography and later by choice, the Japanese developed a distinctive culture that drew very little from the outside world. At the beginning of what were the Middle Ages in Europe, the advanced culture of Japan was centered at the north end of the Inland Sea on the main island of Honshu. Across the Hakone Mountains to the east lay the Kanto, an alluvial plain that was the single largest rice-growing area on the islands. To the north and east of the Kanto was the frontier, beyond which lived aboriginal Japanese who had occupied the islands since Neolithic times.",
+  "Some believe that by the fifth century AD the Yamato court had become largely ceremonial. Independent clans, known as uji, held the real power behind the throne. Clan leaders formed a sort of aristocracy and vied with each other for effective control of land and the throne. In 536 the Soga clan became predominant and produced the first great historical statesman, Prince Shotoku, who instituted reforms that laid the foundation of Japanese culture for generations to come. In 645, power shifted from the Soga clan to the Fujiwara clan. The Fujiwara presided over most of the Heian period (794 to 1185). The new leadership imposed the Taika Reform of 645, which attempted to redistribute the rice-growing land, establish a tax on agricultural production, and divide the country into provinces. Too much of the country remained outside imperial influence and control, however. Real power shifted to great families that rose to prominence in the rice-growing lands. Conflict among these families led to civil war and the rise of the warrior class. Similar to the experience of medieval western Europe, the breakdown of central authority in Japan, the rise of powerful local nobles, and conflict with barbarians at the frontier combined to create a culture dominated by a warrior elite. These warriors became known as Samurai, (\"those who serve\"), who were roughly equivalent to the European knight. A military government replaced the nobility as the power behind the throne at the end of the twelfth century. The head of the military government was the Shogun. Samurai lived by a code of the warrior, something like the European code of chivalry. The foundation of the warrior code was loyalty to the lord. The warrior expected leadership and protection. In return he obeyed his lord's commands without question and stood ready to die on his lord's behalf. A Samurai placed great emphasis on his ancestry and strove to carry on family traditions. He behaved so as to earn praise. He was to be firm and show no cowardice. Warriors went into battle expecting and looking to die. It was felt that a warrior hoping to live would fight poorly. The Kamakura period (1185 to 1333) was named after a region of Japan dominated by a new ruling clan that took power after civil war. The Mongols attempted to invade Japan twice, in 1274 and 1281, but were repulsed both times. A fortuitous storm caused great loss to the second Mongol invasion fleet."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Infantry attack speed standardized to 33% from the Feudal Age (from 11%/18%/33% in the Feudal/Castle/Imperial Age).",
+    "Kataparuto introduced.",
+    "(Elite) Samurai receive several buffs:",
+    "Train time reduced by 5 seconds (16 → 9 seconds).",
+    "Base pierce armor increased by 1 (0 → 1)",
+    "Rate of Fire reduced by 0.1 (2.0 → 1.9)",
+    "Movement speed increased by 0.1 (0.9 → 1).",
+    "Anti-Unique Units attack bonus doubled (+5 (+6) → +10 (+12))."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Bloodlines and Gold Shaft Mining added to the technology tree.",
+    "Yasama introduced."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Yasama's wood cost is reduced by 100 (400 → 300 wood).",
+    "With patch 4.8:",
+    "Yasama's extra arrows reduced by 1 (+3 → +2 additional arrows).",
+    "Treadmill Crane was added to the technology tree."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005:",
+    "Non-Elite Samurai gain +10 hit points (60 → 70) and +2 attack (8 → 10).",
+    "The Elite Samurai upgrade cost was reduced by 200 food, 225 gold (950 food, 875 gold → 750 food, 650 gold)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058:",
+    "Hoardings is added to the technology tree.",
+    "(Elite) Samurai food cost reduced by 10 (60 → 50 food).",
+    "Kataparuto's cost reduced by 200 wood, 100 gold (750 wood, 400 gold → 550 wood, 300 gold)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 95810, gain a new civilization bonus: Cavalry Archers deal +2 attack vs. Archers. With update 99311, it is adjusted to Cavalry Archers deal +2 attack vs. Archers (except Skirmishers)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "(Elite) Samurai food cost reduced again from 50 → 45 food.",
+    "(Elite) Samurai now gain additional movement speed and +1 attack when charging at an enemy unit.",
+    "Team bonus adjusted from the Galley-line having +50% Line of Sight → +4 Line of Sight."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Japanese civilization icon is based on kikumon, the emblem of the Japanese imperial family.",
+  "The user interface image in the Definitive Edition represents the emblems of the Tokugawa, Toyotomi, and Oda clans, respectively. Each clan emblem represents one of the \"three unifiers\" of Japan (Tokugawa Ieyasu, Toyotomi Hideyoshi, and Oda Nobunaga respectively).",
+  "One of the Japanese AI player names, Tokugawa Ieyasu, appears as the AI personality and as one of the characters of the Japanese campaign in Age of Empires III: The Asian Dynasties.",
+  "Including the Yamato in Age of Empires, the Japanese appear in all games in the Age of Empires series, a distinction shared with their neighbors, the Chinese.",
+  "The following heroes available in the Scenario Editor are themed on the Japanese: Kitabatake, Minamoto, and Nobunaga. The Ninja and Mounted Samurai are Scenario Editor units associated with the Japanese that appear in several official scenarios.",
+  "Alongside Saracens, the Japanese are the only civilization with access to all Archery Range units and technologies (with the exception of Elephant Archers, which are regional units).",
+  "The Japanese, along with the Saracens and Dravidians, are one of the three civilizations that have access to fully upgradable Champions and Arbalesters.",
+  "Before The Forgotten, the Japanese were the only civilization that was able to research Parthian Tactics, but not Bloodlines. After the release of The Forgotten, there were no civilizations in the game that can research Parthian Tactics, but not Bloodlines, until the introduction of the Khitans in The Three Kingdoms.",
+  "Prior the introduction of Wu, the Japanese were the only East Asian civilization that had access to Redemption since the Chinese lost it.",
+  "The Japanese are the only East Asian civilization that do not have access to any regional unit.",
+  "The Japanese, alongside the Magyars and Slavs, are one of only three civilizations with only one unique unit and no unique buildings, regional units, or regional buildings.",
+  "Later depictions of the Japanese civilization in other games of the series maintain many of the same characteristics, with the Samurai remaining the most iconic heavy infantry unit. They also continue to have access to strong foot archers, cavalry archers, and a powerful navy; with limited siege options as one of the glaring weaknesses in their technology tree."
+ ]
+}

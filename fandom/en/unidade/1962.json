@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "War Chariot (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/War_Chariot_(Age_of_Empires_II)",
+ "visao": [
+  "The War Chariot is the second unique unit of the Shu in Age of Empires II: Definitive Edition - The Three Kingdoms. It is a cavalry siege unit that replaces the Scorpion line and can be trained at the Siege Workshop once the Castle Age is reached. It has no Elite upgrade.",
+  "The War Chariot is functionally a mounted Organ Gun-Scorpion hybrid, which can switch to function like one unit or the other at a time.",
+  "Most infantry will be ineffective against War Chariots due to their speed, letting them avoid close-range fights. Eagle Warriors are a major threat, however, having high pierce armor and speed, and dealing bonus damage to both cavalry and siege. Champi Warriors are also a strong counter for the same reasons, only lacking the bonus damage against cavalry. Huskarls and Ghulams take little damage from War Chariots, but do not deal bonus damage to them either.",
+  "Due to benefiting from cavalry armor technologies, War Chariots are very resistant to archers and will handle them fairly easily. Focus-fire mode is better against archers than barrage mode, due to the pass-through damage and the tendency of archers to cluster together. Due to being classified as siege units, Composite Bowmen and Leiciai attacks do not ignore their armor. Against Rattan Archers, both are equally ineffective against each other due to their respective pierce armor, though War Chariots have a slight advantage due to their pass-through damage. Genoese Crossbowmen are extremely deadly, however, due to their high bonus damage and cheaper cost. Camel Archers are not particularly effective, due to War Chariots not having cavalry archer armor.",
+  "Against cavalry, War Chariots are a bad choice due to their minimum range, lack of base melee armor, and insufficient damage output if the cavalry have high pierce armor. Camel Riders are particularly dangerous due to their bonus damage and high speed, despite lacking pierce armor. Magyar Huszars and Shrivamsha Riders are also excellent counters to War Chariots: the former has anti-siege weapon bonus damage and a cheap cost, while the latter's dodging mechanic can block a large number of War Chariot projectiles. If these are unavailable, a large amount of Light Cavalry can do the trick, since they can easily exploit the minimum range of War Chariots.",
+  "Enemy siege weapons are the biggest threat to War Chariots, especially Mangonels and Bombard Cannons, since they outrange them and War Chariots are classified as heavy siege.",
+  "While Monks are a deadly counter with protection, War Chariots can quickly overwhelm a small group of Monks if not properly defended by melee units. Therefore, players should keep Monks protected from attack, whether it is by placing melee units in front of them or having them behind walls.",
+  "War Chariots are often used during the early Castle Age due to their easy production (not requiring much food), being trained at the Siege Workshop and generally trading well against Feudal Age units. A few War Chariots can easily catch an unsuspecting player off guard, which could be lethal to an enemy's economy."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originally, the War Chariot had a movement speed of 0.8 tiles/s and a reload time of 8 seconds. With update 147949, it has a movement speed of 0.9 tiles/s and a reload time of 6.5 seconds.",
+    "Originally, War Chariots cost 50 food, 90 gold and train in 28 seconds. With update 153015, they cost 65 food, 90 gold."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, War Chariot cost increased to 75 food, 90 gold, and train time increased to 32 seconds."
+   ]
+  }
+ ],
+ "trivia": [
+  "The presence of the war chariot is seen as anachronistic. While chariots were used during the Three Kingdoms period, their use was primarily limited to transportation and command posts, as chariot warfare was already phased out since the Warring States period in favor of shock and ranged cavalry. Additionally, chariot warfare would have been ill-suited for the more dense, mountainous geography with river valleys in Yunnan and Sichuan, where the Shu Han kingdom was based.",
+  "A potential origin for the unit is the Wuhou Chariot, a purported mobile war machine invented by Zhuge Liang that was equipped with an Automatic Crossbow.",
+  "The War Chariot looks the same in both modes, unlike the Ratha or Jian Swordsman.",
+  "Since War Chariots can switch modes (just like switching tasks of a converted Villager does), it resets them to the owning player. Hence, they can be made to benefit from the technology tree of another civilization when converted. However, in doing so, they lose the benefits they had as a Shu unit, i.e. faster movement speed and Bolt Magazine. As a non-mechanical unit, the War Chariot does not require enemy Monks to research Redemption, so every civilization can convert it. Many civilizations also have Bloodlines, which the Shu lack. This can be an advantageous strategy if the civilization has bonuses to their mounted units or siege units.",
+  "Georgian War Chariots regenerate 8/14 hit points per minute in the Castle/Imperial Age, take less damage at higher elevations (though this does not require mode switching to get activated), and take less population with Aznauri Cavalry.",
+  "Wei War Chariots trade Plate Barding Armor for Ming Guang Armor, effectively increasing its armor from 0/5 (base) to 6/7 for the Wei (3/9 for generic civilizations). They also generate 1.8 food per minute per unit.",
+  "Jurchen War Chariots attack 25% faster.",
+  "Mapuche War Chariots generate 3 gold per military unit killed.",
+  "Sicilian War Chariots receive -40% bonus damage and with First Crusade researched, also resist conversion. Since War Chariots receive many kinds of bonus damage, especially from Mangonel line, reducing these increases their survival. With all technologies researched on both sides (except for the Onager upgrade), a Mangonel deals 40 + 1 − 3 {\\displaystyle 40+1-3} melee + 12 × 0.6 {\\displaystyle 12\\times 0.6} anti-siege + 40 × 0.6 {\\displaystyle 40\\times 0.6} anti-heavy siege + 5 (from secondary projectiles) damage, for a total of 74.2. Due to this, they are the only civilization whose War Chariots can survive a direct Mangonel volley, surviving at 10 hit points (the UI shows rounded down values for hit points).",
+  "Varangian War Chariots have 95 hit points, thanks to the increased effect of Bloodlines."
+ ]
+}

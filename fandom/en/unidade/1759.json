@@ -1,0 +1,76 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ratha",
+ "url": "https://ageofempires.fandom.com/wiki/Ratha",
+ "visao": [
+  "The Ratha is the unique unit of the Bengalis in Age of Empires II: Definitive Edition - Dynasties of India. It is a sturdy cavalry archer that can be switched to melee attack mode and back.",
+  "Rathas can be upgraded to Elite Rathas in the Imperial Age.",
+  "In practice, the Ratha are two separate units rather than one (ranged and melee), which can turn into the other by clicking on a button. Unupgraded Rathas have the same ranged attack as a Crossbowman and the same melee attack as a Knight. Because of this, they serve simultaneously as the Bengalis' replacement for the Cavalry Archer and Knight lines, which they have no access to.",
+  "Unlike Knights, Rathas have the Archers and the Cavalry Archers armor classes, even while fighting in melee mode, which makes them vulnerable to anti-archer units (such as Elite Skirmishers, Huskarls, and Ghulams) and Camel Archers. They are also slower than most mounted archers, and more difficult to mass because of having to be produced from Castles. Additionally, due to the vast number of technologies needed to get Rathas to full strength, it takes a long time and a lot of resources for them to reach their full potential.",
+  "Since Bengalis lack the entire Knight line, the Ratha can be used as a wood-costing Knight, with 10% slower attack (Rathas attack 8% faster than Knights after Paiks), 3.7% slower movement, difficulty to mass, and vulnerability to anti-archer units, especially Skirmishers. Although Elephant Archers are more durable than common Cavalry Archers, they are 35.7% slower and demand much food. The Ratha does a better job at being Cavalry Archers, as they are cheaper and faster than Elephant Archers. However, the Elite upgrade only gives +10 hit points, slightly better accuracy, +1 pierce armor, +1 pierce attack in range mode, and +2 attack in melee mode, but the upgrade to Elite has no gold cost, making it much more affordable.",
+  "The Ratha's starting armor is set at 3/2 for the standard and 3/3 in Elite forms, making it one of the tankier units. Additionally, it does 20% Area of Effect damage to surrounding units and buildings in melee mode, which adds more damage output compared to the equivalent Knight, though not as high as the damage done by Battle Elephants. Thanks to their trample damage, melee Rathas are strong enough to beat even generic Paladins in massed battles. However, Camel Riders still pose a major threat to them.",
+  "The main advantage of the Ratha is that switching modes enables flexibility for dealing with different types of units. For example, in ranged mode, the Rathas are able to hit-and-run slower and non-ranged units, such as Champions or Halberdiers (though the player has to be cautious with Halberdiers if they cut distance); and in melee mode, they can better attack siege units and Skirmishers (they have +2 bonus damage vs Skirmishers in melee mode), due to the minimum range. Switching attack modes also enables the Ratha to better respond to units with good melee armor, but bad pierce armor, and vice versa; for example, it is more convenient to use Rathas in ranged mode against Teutonic Knights, which have a lot of melee armor, but are slow and have bad pierce armor; and in the case of Huskarls, it is better to switch to melee mode, since they have low melee armor, but much higher pierce armor."
+ ],
+ "historia": [
+  "Though chariots declined in India from around 300 B.C., their high cultural and religious significance prevented their abandonment despite being less effective in battle than mounted cavalry and elephants, and continued to be deployed alongside them. They were last used in war during the Muslim invasions of the 8th century."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Non-Elite Rathas have 105 hit points and train in 18 seconds.",
+    "Upon release, melee Rathas did not benefit from the Tatar team bonus. This was fixed in update 66692 without mentioning it in patch notes.",
+    "With update 81058, melee Rathas gain +2 bonus damage vs Skirmishers."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311, the Ratha in melee mode does 20% trample damage, and Cavalry Archers increased from 0 to 1."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 111772, (Elite) Ratha armor increased from 2/1 → 3/2 (3/3). The (Elite) Ratha now deals +1 (+2) bonus damage vs. the Spearman armor class. This change was done to compensate for the Bengalis having lost Parthian Tactics."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, non-Elite Rathas have 100 hit points and train in 20 seconds."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, non-Elite Ratha pierce armor reduced from 2 to 1. (Elite) Ratha Cavalry Archer armor class armor reduced from 1 to 0."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, Ratha train time increased from 20 seconds to 24 seconds (Elite unchanged)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Ratha is the Indo-Iranian word for a spoked-wheel chariot or cart.",
+  "Though the Ratha is the first unit in the game that can switch between melee and ranged attack, this same feature had been considered at different times during the development of Age of Empires II: The Age of Kings, at one point for the unique unit of the Japanese (Samurai) and the Persians (provisionally called \"Multipurpose Cavalry\").",
+  "The feature is common among ranged units in Age of Empires III, where all can switch between ranged and melee attacks, as well as the Chinese Immortal of Age of Mythology: Tale of the Dragon (although the Immortal automatically chooses the attack mode depending on the target and it cannot be manually set).",
+  "While in melee mode, the Ratha fights with a Khanda sword.",
+  "The ranged Ratha is the only mounted archer unique unit that does not have access to Thumb Ring.",
+  "Since Rathas have melee and ranged modes, the Ratha is the unit that requires the most upgrades in all the game in order to have it fully upgraded even surpassing the Bulgarian Konnik.",
+  "Line of Sight of the melee Ratha is increased by the Fletching line of upgrades, just like the ranged version.",
+  "The Ratha is the only unit to possess both melee attack type and archer armor class. Before the release of Dynasties of India and since The Conquerors, the Mameluke originally also possessed the same trait.",
+  "Along with the Plumed Archer and Kipchak, the Ratha is one of the few Castle unique units whose Elite upgrade costs no gold.",
+  "Alongside the Konnik, the Ratha is one of the two unique units whose firing rate can be improved with a Castle Age unique technology. Stirrups doesn't improve the attack rate of the dismounted Konnik, while Paiks affects both melee and ranged Rathas, making it the only unique unit where both forms are affected by a unique technology.",
+  "Since update 99311, the melee Ratha does trample damage. This is similar to the Scythe Chariot in Age of Empires which also does trample damage.",
+  "Since Rathas can normally switch modes (just like switching tasks of a converted Villager does), it resets them to the owning player, so it can be made to benefit from the technology tree of the new civilization. This can be an overpowered strategy if the civilization has bonuses to their cavalry or mounted archers.",
+  "Parthian Tactics benefits both melee and ranged Rathas, but this is not visible in standard games ever since the Bengalis lost Parthian Tactics with update 111772. Their armor can be increased to a whopping 7/9 if all armor technologies are available.",
+  "Mongol Rathas attack faster only in their ranged mode, Cuman Rathas move faster, and Frank Rathas have more hit points.",
+  "Armor value can reach 8/10 if the Ratha is converted by a Tatar enemy.",
+  "The Magyars can have Recurve Bow for their ranged mode, and always have Blacksmith melee attack technologies researched.",
+  "Turk Rathas with Sipahi have more hit points in both melee and ranged modes."
+ ]
+}

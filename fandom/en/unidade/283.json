@@ -1,0 +1,71 @@
+{
+ "tipo": "unidade",
+ "titulo": "Cavalier (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Cavalier_(Age_of_Empires_II)",
+ "visao": [
+  "The Cavalier is a heavy cavalry unit in Age of Empires II that can be upgraded from the Knight to be trained at the Stable once the Imperial Age (Castle Age for the Burgundians) is reached. The Cavalier builds on the strengths of its predecessor with a 20% increase in both attack and hit points.",
+  "Only the Saracens and the Danes cannot upgrade their Knights to Cavaliers. The Shu, Wei, and Wu have an alternative in the Heavy Hei Guang Cavalry.",
+  "Cavaliers are a powerful and versatile addition to almost any army composition. Their high attack and speed make them great for raiding and flanking, coupled with high hit points and damage resistance to provide a perfect meatshield for ranged units and siege on the frontline.",
+  "As an upgrade, the Cavalier gives +20 hit points and +2 attack. With its cheap cost, this makes it a great upgrade to pick up early on.",
+  "Also suffering from the same pitfalls as the Knight, Cavaliers are hard countered by Halberdiers and Heavy Camel Riders, and are vulnerable to conversion by Monks.",
+  "Although some civilizations can upgrade to Paladins, the Cavalier is often a more cost-effective choice, especially in 1v1 matches where the supply of gold is limited. If the player's army composition is not weighted towards heavy cavalry, Cavaliers with Bloodlines and Plate Barding Armor should suffice. However, their durability against ranged attacks is still notably inferior to even Byzantine Paladins (who lack Bloodlines, but have Plate Barding Armor). For instance, 35 Arbalester shots or 28 Heavy Cavalry Archer shots are enough to kill one, which make Cavaliers overall a weaker counter to archers in general, but with enough numbers, they can still last enough to reduce the larger number of archers that threaten them.",
+  "Some civilizations that lack the Paladin upgrade have either a civilization bonus or unique technology that improves combat strength or cost-effectiveness: the Portuguese Cavalier costs -20% gold and the upgrade, as well the Blacksmith technologies affecting them, are researched 25% faster, being able to be deployed and upgraded in a reasonable time. The Berber Cavalier is 20% cheaper, which helps create more of them. Despite lacking Plate Barding Armor, the Poles can get Cavaliers costing only 60 food, 30 gold with the Szlachta Privileges technology, essentially making them a viable option when gold starts to run out and still allowing them to overwhelm enemies in melee combat. The Burmese Cavalier gets extra attack against archers by researching Manipur Cavalry, making it a strong counter to archer units (and compensating for the Burmese having some of the worst Skirmishers in the game). The Malian Cavalier, despite lacking Blast Furnace, gets +5 attack by researching Farimba, which puts them at the second strongest Cavalier in melee combat (it gets one more attack than a fully upgraded generic Paladin).",
+  "The Bulgarian Cavalier attacks 33% faster, thanks to Stirrups, making it the strongest Cavalier in melee combat and giving it the highest potential damage per second among the cavalry units in the game (excluding elephants), even outperforming Lithuanian Paladins with 4 Relics collected (11.85 vs 10.53). The Roman Cavalier is the fastest-trained one in the game, thanks to Comitatenses, which decreases their training time by a third and also grants them with a charge attack of 5. They are even faster to train than Frankish ones, while also having good damage potential. The Georgian Cavalier takes 20% less damage (compared to non-Georgian units) fighting at higher elevation, regenerates 14 hit points per minute, and takes 0.85 population space thanks to Aznauri Cavalry, making them very useful in certain terrains, enhancing their durability, and making them better at taking population space in the late game. The Varangian Cavalier has 10 more hit points than a regular Cavalier with Bloodlines due to the civilization bonus increasing the effect of said technology by 50%, deal trample damage with Vendel Legacy, and also have one bonus attack against infantry due to their team bonus.",
+  "The Sicilian Cavalier takes 40% less bonus damage, and can get higher conversion resistance and +1 melee / +1 pierce armor more than a Paladin (the same as the Savar), thanks to the First Crusade and Hauberk technologies, respectively, making it the best against the regular counters of cavalry (Monks, Halberdiers and Heavy Camel Riders) and much better against archers and in raiding. However, it has the advantage of only +1 melee armor in melee combat, which does not mean much. Hence, both Malian and Bulgarian Cavaliers perform similarly in melee combat to generic Paladins while being cheaper to upgrade and sharing the effect with other cavalry units as well, and Sicilian Cavaliers perform similar to generic Paladins against archers and in raiding.",
+  "Among Paladin civilizations, the Burgundians are a particular case, as they can research the Cavalier upgrade in the Castle Age and 50% cheaper. However, they lack Bloodlines, which can be a useful power-spike for early Castle Age, while also allowing an easy transition to the Paladin in the early Imperial Age. In the Castle Age, they are equal in strength to Lithuanian Knights with two Relics, having the advantage of guaranteed +2 attack by researching the Cavalier upgrade, the while Lithuanians need to invest in map control and Monks to get the benefit. However, the Relic bonus can scale up better in longer games, as with three Relics, Lithuanian Knights are stronger. The tradeoff is that Bloodlines functionally takes 0 seconds to research for Knights since it can be researched in the Feudal Age, or on the way to the Castle Age, but one must invest 80 seconds researching the Cavalier upgrade in the Castle Age. This means that for at least 80 seconds, the Burgundians have subpar Knights and one of their Stables is not producing any units."
+ ],
+ "historia": [
+  "There was a hierarchy among knights based on feudal rank and fighting prowess. A lowly knight might achieve great social standing through battlefield commendation, tournament victory, or marriage. Elite knights were made members of important orders, like the Order of the Garter or of the Golden Fleece. Such elite men were known as chevaliers or cavaliers. The first cavaliers were selected for their political power and fighting prowess. As the centuries passed, the orders became more of a social elite."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "The Cavalier upgrade takes 100 seconds to research.",
+    "Persians: Can upgrade their Cavaliers to Paladins."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgarians: Originally, Stirrups benefitted only the Konnik and Scout Cavalry lines, and the Bulgarians had access to the Paladin upgrade. With update 36906, all cavalry benefit from Stirrups, but the Bulgarians lose access to the Paladin upgrade.",
+    "Lithuanians: Initially, the Knight and Leitis lines gain +1 attack for each Relic garrisoned in a Monastery with a limit of +5. With update 34055, the limit was reduced to +4."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Sicilians: With update 51737, Hauberk replaces Scutage."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persians: The Savar upgrade is introduced, replacing the Paladin upgrade. It costs 1,000 food, 600 gold and takes 150 seconds to research.",
+    "With update 99311:",
+    "The Cavalier upgrade research time reduced to 80 seconds.",
+    "Persians: Researching the Savar upgrade takes 160 seconds."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Persians: With update 153015, the Savar upgrade costs 1,200 food, 600 gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "Before the Definitive Edition, the Knight line was one of only four units in the game without any attack bonus (the other being the Militia, the Boyar, and the Turtle Ship).",
+  "His icon shows him holding his sword in his left hand while he holds it in his right hand in-game.",
+  "In terms of attack (19), the Malian Cavalier outclasses generic Paladins and is the fifth highest attack of all cavalry units, being only surpassed by the Lithuanian Paladin with 4 Relics collected (20), Khmer Elite Battle Elephant (21), the Elite Leitis with 2+ Relics collected (20 to 22) and the Elite War Elephant (24).",
+  "The Bulgarian Cavalier has the fastest attack of all cavalry, as well of all melee units in the game, with a reload time of 1.35.",
+  "Historically, cavalier (or chevalier) was a generic Gallo-Romance term for all knights.",
+  "For historical accuracy's sake from the perspective of European knighthood, the in-game Knight may be termed \"Knight Bachelor\" (who fights under a higher-ranking noble's banner), while the in-game Cavalier may be termed, more appropriately, \"Knight Banneret\" (who fights under his own banner).",
+  "Ironically, the English term \"Cavalier\" is rarely used to describe the armored knight and the term is generally remembered to describe the Royalists in the English Civil War.",
+  "Although first available in the Imperial Age (except for the Burgundians), the Cavalier's shield resembles more the Castle Age's icon and the shield of the Castle Age's Long Swordsman.",
+  "Before the Definitive Edition, Cavaliers used to hold their sword with one hand when running (depending on the direction they are facing) but when during their idle or attacking animation, they held it with the other hand.",
+  "In the Definitive Edition, the Cavalier's and Paladin's mounts possess bushy legs, possibly influenced by modern heavy-weight horses; however, even the strongest Medieval warhorses, the \"destriers\", were drawn with short lower-leg-hair.",
+  "The Bulgarians and Malians cannot upgrade to Paladins, but with their unique technologies researched, their Cavaliers can still defeat Byzantine and Celtic Paladins. Before Dawn of the Dukes, a Lithuanian Cavalier with four Relics did not need the Paladin upgrade to defeat a Burgundian Paladin in one-on-one combat.",
+  "The base statistics of the Cavalier has never received changes since the game's release."
+ ]
+}

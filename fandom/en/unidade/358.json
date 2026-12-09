@@ -1,0 +1,140 @@
+{
+ "tipo": "unidade",
+ "titulo": "Pikeman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Pikeman_(Age_of_Empires_II)",
+ "visao": [
+  "The Pikeman is an infantry unit in Age of Empires II that can be upgraded from the Spearman at the Barracks once the Castle Age is reached. They can be trained at the Barracks and also at Donjons by the Sicilians. They are an excellent cavalry-counter, but are weak against anything outside the cavalry section, particularly archers, though they make up for it by being one of the cheapest military units in the game. Additionally, no gold is required to train them, making them trash units.",
+  "Pikemen are available to all civilizations except for the Gurjaras and the Turks.",
+  "The Pikeman performs outstandingly against cavalry, doing +22 bonus damage to Knights, +18 to Camel Riders, and +47 to War Elephants. This is more than a 45% increase in attack (Spearman deal +15/+12/+30, respectively), which, when combined with a solid +10 hit points, makes their upgrade from Spearmen extremely important to get. However, they still retain the Spearman's inability to force engagements against enemy cavalry (apart from elephants). Because of this, Camel Riders are preferable for the civilizations who have access to them against Knights.",
+  "Pikemen are useful when attacking players who are basing their army on cavalry units or when defending against cavalry raids. Due to their frailty, however, they should operate in groups. They make an excellent complement for siege weapons, as they can protect them against enemy melee cavalry. Though they might lack offensive power to defeat enemy units outside of the cavalry sector, they can serve as cannon fodder since they are as cheap as a military unit can be."
+ ],
+ "historia": [
+  "The success of spearmen against cavalry led to innovation in the equipment and tactics they used. Pikemen were an innovation of towns and communities that did not have the resources to field large armies of heavy cavalry. Pikes were cheap and could be quite effective in training. One important change was the lengthening of the weapon shaft. Where the spear had been 6 to 8 feet long, the pike had a shaft up to 18 feet long. The longer weapon meant that more spear points could be extended beyond the bodies of the men in the front rank. Pikemen combined with crossbowmen or hand cannoneers to make a useful combined arms unit. The pikemen prevented cavalry from overrunning the group, while the missile troops caused casualties to the enemy at range. Working together, this combination dominated battlefields at the end of the age. As firearms improved after the Middle Ages, the pikeman component became less necessary. The bayonet made the pike component obsolete and allowed the musketeer to defend himself against cavalry."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Pikemen deal no attack bonus against ships.",
+    "Pikemen receive standard anti-infantry bonus damage.",
+    "Goths: Pikemen are 15%/25% cheaper in the Castle/Imperial Age and have an extra +1 attack against Standard Buildings.",
+    "Vikings: Pikemen have +15%/+20% hit points in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Since camel units were moved to the ship armor class (from the cavalry armor class), Pikemen receive +11 attack bonus against this class. Hence, their attack bonus vs. camel units is reduced from +22 to +11, and attack bonus vs. ships is increased from 0 to +11.",
+    "Pikemen receive anti-Spearmen damage from defensive structures and archers.",
+    "All foot archers deal +2 attack bonus against them.",
+    "(Heavy) Cavalry Archers and (Elite) Mangudai deal +1 attack bonus against them.",
+    "Towers and Castles (main arrows only) deal +2 attack bonus against them.",
+    "With patch 1.0b, all Archery Range units deal additional +1 attack bonus against them.",
+    "With patch 1.0b, (Heavy) Cavalry Archers and (Elite) Mangudai with Parthian Tactics deal additional +4 and +2 attack bonus against them.",
+    "Heresy introduced.",
+    "Aztecs: Garland Wars introduced.",
+    "Goths: With patch 1.0b, Pikemen are 35% cheaper. Perfusion introduced."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Pikemen have +16 attack vs. ships."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Arson introduced.",
+    "Ethiopians: The Halberdier upgrade is free.",
+    "Vikings: With patch 4.8, Chieftains affects Pikemen. It gives Pikemen +2 attack vs. camel units."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.7:",
+    "Pikemen deal +18 damage vs. camel units.",
+    "Ethiopians: The Halberdier upgrade is no longer free.",
+    "Vikings: Chieftains gives Pikemen an extra +4 attack vs. camel units.",
+    "With patch 5.8, the Fishing Ship armor class is separated from the ship armor class. Pikemen have the same bonus against the new armor class as they do for the ship armor class."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Tracking removed; all infantry receive +2 Line of Sight from the Feudal Age instead.",
+    "Bulgarians: Initially, the team bonus gave the Blacksmith a 50% work rate boost. With update 42848, this was changed to a 80% work rate boost.",
+    "Additionally, with update 42848, Blacksmith technologies that benefit Pikemen cost -50% food.",
+    "Koreans: Pikemen cost -15% wood. With update 39284, they cost -20% wood.",
+    "Goths: With update 36202, cost bonus is 30%/35% in the Castle/Imperial Age and bonus damage vs. Standard Buildings is +2/+3 in the Castle/Imperial Age. Goths lose access to Arson.",
+    "Teutons: With update 35584, starting in the Castle Age, Barracks units gain +1 armor. With update 36906, they receive another +1 armor in the Imperial Age.",
+    "Lithuanians: Initially, Tower Shields granted +1 pierce armor. With update 36906, it grants +2 pierce armor.",
+    "Portuguese: With update 42848, technologies that benefit Pikemen are researched 30% faster as a civilization bonus."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Vikings: With update 56005, Pikemen have +20% hit points."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilians: With update 66692, Pikemen resist only 33% bonus damage.",
+    "Portuguese: With update 73855, technologies that benefit Pikemen are researched 25% faster as a team bonus.",
+    "With update 81058:",
+    "The Pikeman upgrade takes 35 seconds and costs 160 food, 90 gold.",
+    "Inca: Pikemen cost -25%/-30% food in the Castle/Imperial Age.",
+    "Malay: Infantry armor upgrades are free.",
+    "Sicilians: Donjons can now train Pikemen."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Chinese: With update 87863, technologies that benefit Pikemen are 5%/10%/15% cheaper in the Feudal/Castle/Imperial Age.",
+    "Koreans: With update 87863, Pikemen cost -50% wood."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Inca: With update 99311, Pikemen cost -20%/-25% food in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Goths: Pikemen are 25%/30% cheaper in the Castle/Imperial Age.",
+    "Slavs: Arson is free."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015:",
+    "Donjons can upgrade Pikemen to Halberdiers.",
+    "Pikeman bonus damage vs. Mameluke armor class reduced from 11 to 7.",
+    "Sicilians: Pikemen resist 40% bonus damage."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Fishing Ship armor class is made redundant and Pikemen no longer have any bonus against it."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Spearman line units are the second cheapest of all military units, tied with the Skirmisher line, costing only 60 resources and no gold, only behind the Karambit Warrior (which costs 40 resources but is not a trash unit).",
+  "The Spearman line units are the only trash units and also only common infantry units that do not have any base pierce armor.",
+  "Even though the Pikeman is a Castle Age unit, it loses outright to a Villager with Loom if it has no upgrades itself.",
+  "Even though their name is Pikeman, their weapon is actually a glaive-guisarme not a pike, as evident by the weapon's broad blade and hook. Actual pikes resemble spears but are significantly longer.",
+  "Pikemen deal bonus damage against the cheat unit Saboteur (since The Conquerors) because it is in the same armor class as ships.",
+  "Spearmen and Pikemen use the same attack animation as Villagers in the Iron Age in Age of Empires.",
+  "The fully upgraded Malian Pikeman can be defeated by the fully upgraded Turkish Spearman."
+ ]
+}

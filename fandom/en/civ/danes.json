@@ -1,0 +1,49 @@
+{
+ "tipo": "civ",
+ "titulo": "Danes (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Danes_(Age_of_Empires_II)",
+ "visao": [
+  "The Danes are a Northern European civilization introduced in Age of Empires II: Definitive Edition - The Viking Sagas. They are based on the medieval Kingdom of Denmark. They focus on infantry and siege weapons.",
+  "The Kingdom of Denmark-Norway is featured as the Danes in Age of Empires III: Definitive Edition - The Baltic Powers. The Danes also appear as a campaign-exclusive civilization in Age of Empires IV."
+ ],
+ "bonus": [
+  "#uu",
+  "Jomsviking: Durable infantry that hurls a torch when attacking enemy buildings and ships",
+  "#ut",
+  "Hamask: Infantry gains +1 attack for every 10% hit points lost.",
+  "Northmen's Fury: Mangonel line and Catapult Galleons +1 range; siege weapons and siege warships +40% attack vs. buildings.",
+  "#cb",
+  "Villagers and Fishing Ships drop off +5% food.",
+  "Units and buildings loot 25% of target's cost when destroying enemy buildings.",
+  "Barracks and Siege Workshop technologies cost -66% gold.",
+  "Varangian Guards and Longships move 10% faster.",
+  "#tb",
+  "Land siege units except Grenadiers +2 Line of Sight"
+ ],
+ "historia": [
+  "Evidence indicates that the Danes have inhabited modern-day Denmark since at least 3,000 BCE, migrating there after the Ice Age and living there through the Bronze and Iron Ages. By the time that the 793 CE raid on Lindisfarne inaugurated the Viking Age, the Danes had established themselves as a significant power in the Baltic and North Sea regions. Medieval archaeological finds demonstrate how far the Danes traveled and how exceptionally mobile they were. The Terslev hoard, for example, contained coins from Persia and the Arabic world. The Danes commonly traded animal furs and amber across Europe and beyond in exchange for luxury goods such as textiles, jewelry, and silver. However, the Danes were not just traders, but also raiders who plundered much of coastal Europe and occasionally established their own settlements as well. During the first half of the 9th century, Danish Vikings raided Ireland, England, and the continental European coast. Their first major military engagement outside of these raids came in 865 CE, when the Great Heathen Army — led by Halfdan Ragnarsson, Ivar the Boneless, and Ubbe Ragnarsson — landed in England. This horde tore through early medieval England and eventually established a realm known as the Danelaw. Despite periodic violent clashes between the Saxons and the Danes, such as the St. Brice’s Day massacre in 1002 CE, the territory endured under various rulers until the Norman conquest at the end of the 11th century. Strong rulers led the Danes to everlasting fame. One of these, Knut the Great (r. 1016-1035 CE) expanded Danish hegemony across modern-day Denmark, Norway, Sweden, and England. Knut’s son Harold Harefoot and his grandson Harthaknut also held the English throne until Harthaknut died in 1042 CE. Other notable Danish kings include Gorm the Old (r. 936-958 CE), who raised the Jelling runestones; his son Harald Bluetooth (r. 958–986 CE), who converted Denmark to Christianity; and Svein Forkbeard (r. 986–1014 CE), the father of Knut the Great, who briefly became king of England before his death. The Danes were skilled warriors who enjoyed longstanding success raiding and settling throughout the Baltic and North Sea regions. They were particularly known for their infantry, who wielded round shields and spears, and fought in disciplined shield walls to overpower their enemies. The Danes also used swords, axes, and bows and arrows in battle. In addition, the Danish king Harald Bluetooth established a legendary mercenary order in the 10th century CE: the Jomsvikings. The 13th century Icelandic Jómsvíkinga saga depicts the Jomsvikings as an exclusive, close-knit band of professional warriors between the ages of 18 and 50. They divided all their spoils evenly, swore each other to blood brotherhood, and avenged fallen comrades accordingly. Overall, the Danes were a medieval force to be reckoned with. As warriors, raiders, settlers, and rulers, they left a significant mark on the Viking world and beyond."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "At release, the civilization bonus did not award resources when destroying walls and gates, and foundations awarded the same amount of resources as completed buildings.",
+    "With update 188329, walls and gates award resources when destroyed, like other buildings, and foundations award 25% of the resources that their owner would not get back upon deleting them, rather than 25% of the total cost."
+   ]
+  }
+ ],
+ "trivia": [
+  "The user interface image displays a pendant of Mjölnir, the hammer of Thor.",
+  "The Danish Wonder is a mountain ash tree, representing Germanic sacred groves.",
+  "It is officially described to be Yggdrasil, the world-tree from Norse mythology, on the Age of Empires website, although this identification was contradicted by the artist.",
+  "The Danes are one of only four civilizations whose Wonder is not based on a real-life monument (the other being the Mongols, the Mapuche, and the Tupi).",
+  "The Danish Castle draws on elements from the Danevirke, Trelleborg, and Jomsborg fortifications.",
+  "The Danes, along with the Varangians, are the first civilization to get access to all Blacksmith technologies since the Berbers and Portuguese were introduced in The African Kingdoms. This makes them the first civilizations introduced in the Definitive Edition with this feature.",
+  "If one considers the Khitans double effect from melee attack technologies as negating their lack of Blast Furnace, they are the joint-second such civilizations in the Definitive Edition.",
+  "Along with the Saracens, they are the only civilization with access to Knights that cannot upgrade them to Cavaliers.",
+  "The Danes are the third civilization to lack both Faith and Heresy, after the Tatars and Jurchens.",
+  "They are also the second civilzation after the Mongols that lack all Imperial Age economy technologies.",
+  "The Danes' in-game theme contains a motif from the The Viking Sagas menu theme.",
+  "The unique Danish waypoint flag is the Dannebrog, attested since the 14th century and believed to have been introduced in the Battle of Lindanise of 1219."
+ ]
+}

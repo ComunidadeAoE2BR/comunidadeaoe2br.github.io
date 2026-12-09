@@ -1,0 +1,28 @@
+{
+ "tipo": "unidade",
+ "titulo": "Legionary (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Legionary_(Age_of_Empires_II)",
+ "visao": [
+  "The Legionary is a unique infantry unit of the Romans in Age of Empires II: Definitive Edition - Return of Rome. It is a unique upgrade to the Long Swordsman that replaces the Two-Handed Swordsman and Champion in the Imperial Age. Unlike most unique units, they do not have an Elite upgrade."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Legionaries have 0.9 speed and cost 60 food, 20 gold.",
+    "Upon release, the Legionary did not have an attack bonus against Condottieri. With hotfix 85208, it receives +4 attack against Condottieri to match the attack against the Infantry armor class."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, Legionaries have 0.96 speed and cost 50 food, 20 gold. In addition, the Romans lose access to Arson."
+   ]
+  }
+ ],
+ "trivia": [
+  "The appearance of Legionaries is based on Late Roman weapons and armor, wearing a ridge helmet based on the Berkasovo II find, a dalmatic tunic, a scale mail, a paludamentum cape, braccae trousers, calceus shoes, ocreae greaves, a shield based on the style of the corniacenses, and a Celtic Iron Age sword instead of the spatha sword traditional of the later period.",
+  "The Legionary shield appears on the Roman and Byzantine Castles (the latter along with the Cataphract's shield)."
+ ]
+}

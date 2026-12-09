@@ -1,0 +1,102 @@
+{
+ "tipo": "civ",
+ "titulo": "Mongols (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Mongols_(Age_of_Empires_II)",
+ "visao": [
+  "The Mongols are an East Asian civilization in Age of Empires II based on the confederation of nomadic tribes in North Asia who would eventually form the Mongol Empire under the leadership of Genghis Khan, as well as on the Yuan dynasty of China. They focus on Cavalry Archers.",
+  "The Mongols also appear in Age of Empires IV with access to the a cavalry archer unit with the same name, although the depictions of the Mongols in Age of Empires IV incorporate civilization bonuses from other Age of Empires II civilizations (i.e. the Huns civilization bonus of starting at maximum population is incorporated in the Age of Empires IV Mongols). Because the Mongols were subjugated under Qing rule, they do not appear as a playable civilization in Age of Empires III. However, several Chinese units, such as the Steppe Rider and Keshik, represent the Mongols under the Qing dynasty (albeit the units themselves speak Chinese with a Mongolian accent). Moreover, Mongol religion and society are also represented by the Tengri Shrine, which offers some unique Mongolian improvements. The northwestern splinter state of the Mongol Empire, represented by the Tatars and Mongols in the game, appear in Age of Empires IV as the Golden Horde.",
+  "As a cavalry archer civilization, the Mongols have excellent mounted archers, arguably the best of all civilizations. This is due to their higher Rate of Fire which greatly improves the effective damage output of not only Cavalry Archers but also Mangudai, which in particular is arguably their best unit in the late game. The other key unit of the Mongol army, the Hussar, comes with great advantages, too, with greater Line of Sight which is extremely beneficial in the very early game for scouting, and higher hit points. The Steppe Lancer is also affected by the bonus and is exceptional at early-Castle-Age pressure. Put all together, these units form a very threatening and very mobile force. Complementing their fast mounted units are their excellent siege weapons which also receive a great speed boost thanks to Drill. Their economy is great early on, with their 40% faster hunters, giving them one of the best Feudal Age rushes, backed by their +2 Line of Sight Scout Cavalry.",
+  "Outside these areas of expertise, the Mongols fare rather poorly. The lack of Plate Barding Armor and Ring Archer Armor makes their mounted units less durable than they might initially appear during the late game. In particular, their foot soldiers lack key upgrades across the board, with Elite Skirmishers lacking Ring Archer Armor, and they lack the Halberdier upgrade. This leaves Arbalesters and Champions (without Gambesons) as their only reliable foot unit options. Additionally, their Cavaliers and their Heavy Camel Riders are fairly mediocre without Plate Barding Armor and no bonuses. Their navy is fair, but nothing spectacular. Their Monks are among the worst of all civilizations, and their defensive structures are not great either. As excellent as their early economy is, it drops off significantly during the mid-game.",
+  "Overall, the Mongols are a solid civilization with some strong, but limited, options."
+ ],
+ "bonus": [
+  "#uu",
+  "Mangudai: Mounted archer with an attack bonus against Siege Weapons.",
+  "#ut",
+  "Nomads: Makes Houses keep their population space if they are destroyed.",
+  "Drill: Increases the movement speed of Siege Workshop units by +50%.",
+  "#cb",
+  "Cavalry archers fire 25% faster.",
+  "Scout Cavalry-line and Steppe Lancers +20/30% hit points in the Castle/Imperial Age.",
+  "Hunters work 40% faster.",
+  "#tb",
+  "The Scout Cavalry line has +2 Line of Sight."
+ ],
+ "historia": [
+  "The Mongols were nomads from the steppes of Central Asia. They were fierce warriors who fought each other over pasturelands and raided developed civilizations to the east and south. At the beginning of the thirteenth century, the Mongol clans united and began a campaign of foreign conquest. Following in the hoofprints of the Huns, their predecessors by a thousand years, they carved out one of the largest empires the world has yet seen. The Mongols inhabited the plains south of Lake Baikal in modern Mongolia. At its maximum, their empire stretched from Korea, across Asia, and into European Russia to the Baltic Sea coast. They held most of Asia Minor, modern Iraq, modern Iran, Afghanistan, Pakistan, Tibet, parts of India, parts of Burma, all of China, and parts of Vietnam.",
+  "The Mongol clans were united by Temuchin, called Genghis Khan (\"mighty ruler\"), in the early thirteenth century. His ambition was to rule all lands between the oceans (Pacific and Atlantic) and he nearly did so. Beginning with only an estimated 25,000 warriors, he added strength by subjugating other nomads and attacked northern China in 1211. He took Beijing in 1215 after a campaign that may have cost 30 million Chinese lives. The Mongols then turned west, capturing the great trading city Bukhara on the Silk Road in 1220. The city was burned to the ground and the inhabitants murdered. Following Genghis Khan's death in 1227, his son Ogedei completed the conquest of northern China and advanced into Europe. He destroyed Kiev in 1240 and advanced into Hungary. When Ogedei died on campaign in 1241, the entire army fell back to settle the question of succession. Europe was spared as Mongol rulers concentrated their efforts against the Middle East and southern China. Hulagu, a grandson of Genghis, exterminated the Muslim \"Assassins\" and then took the Muslim capital of Baghdad in 1258. Most of the city's 100,000 inhabitants were murdered. In 1260 a Muslim army of Egyptian Mamelukes (warrior slaves of high status) defeated the Mongols in present-day Israel, ending the Mongol threat to Islam and its holy cities. Kublai Khan, another grandson of Genghis, completed the conquest of China in 1279, establishing the Yuan dynasty. Attempted invasions of Japan were thrown back with heavy loss in 1274 and 1281. In 1294 Kublai Khan died in China, and Mongol power began to decline in Asia and elsewhere. In 1368 the Yuan dynasty in China was overthrown in favor of the Ming. In the 1370's a Turkish-Mongol warrior claiming descent from Genghis Khan fought his way to leadership of the Mongol states of Central Asia and set out to restore the Mongol Empire. His name was Timur Leng (Timur, \"the Lame\", or Tamerlane to Europeans and the Prince of Destruction to Asians). With another army of 100,000 or so horsemen, he swept into Russia and Persia, fighting mainly other Muslims. In 1398 he sacked Delhi, murdering 100,000 inhabitants. He rushed west defeating an Egyptian Mameluke army in Syria. In 1402 he defeated a large Ottoman Turk army near modern Ankara. On the verge of destroying the Ottoman Empire, he turned again suddenly. He died in 1405 while marching for China. He preferred capturing wealth and engaged in wholesale slaughter, without pausing to install stable governments in his wake. Because of this, the huge realm inherited by his sons fell apart quickly after his death."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Drill introduced.",
+    "(Elite) Mangudai received several changes:",
+    "They gain a +1 attack bonus against Spearmen.",
+    "Rate of Fire increased (2.0 → 2.1).",
+    "Base accuracy lowered (100% → 95%).",
+    "Movement speed increased (1.43 → 1.45).",
+    "Training time increased (21 → 26 seconds)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Elite Cannon Galleon removed from the technology tree.",
+    "Nomads introduced.",
+    "(Elite) Mangudai attack bonus against siege weapons reduced (+3 (+5) → +1).",
+    "(Elite) Mangudai receive an attack bonus against Rams of +3 (+5).",
+    "Non-Elite Mangudai frame delay reduced (10 → 5)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "With patch 4.8:",
+    "Arrowslits was removed from the technology tree.",
+    "Elite Mangudai frame delay increased (0 → 5).",
+    "(Elite) Mangudai get back their original attack bonus of +3 (+5) against siege weapons. Their attack bonus against rams is removed."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Destroyed house foundations no longer provide population space with the Nomads technology.",
+    "With update 35584:",
+    "Steppe Lancer and Elite Steppe Lancer added to their technology tree, which benefit from +30% HP bonus.",
+    "Hunters work rate bonus decreased (50% → 40% faster).",
+    "With update 37650, Supplies was removed from their technology tree."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 47820, Mangudai movement speed reduced (1.45 → 1.4)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 111772, the Light Cavalry, Hussars, Steppe Lancers +30% hit points civilization bonus changed to Scout Cavalry line and Steppe Lancers +20/30% hit points in the Castle/Imperial Age."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Mongols' civilization icon is based on the soyombo symbol which can also be found in the current Mongolian national flag.",
+  "The Mongols and French (represented by the Franks in Age of Empires II) are the only two civilizations that have the same icon across all appearances in the series.",
+  "The user interface image in the Definitive Edition displays a tug banner.",
+  "Curiously enough, the user interface in The Age of Kings depicts a seal with Arabic calligraphy.",
+  "The Mongols' original jingle appears to be Tibetan Buddhist chanting, a reference to the practice of Vajrayana Buddhism and Tibetan influence on Mongolian culture. In the Definitive Edition, this was replaced by traditional Mongolian throat singing, accompanied by musical instruments such as the morin khuur and khel khuur (xomus).",
+  "The change is possibly due to the wish to avoid anachronisms: most of Mongolia did not convert to Buddhism until the end of the 16th century, i.e. at the very end of the time window covered by Age of Empires II.",
+  "The Mongols are believed to have acquired gunpowder during their conquests of China and used it in several forms such as Fire Lances and \"naphtha-shooters\" through their invasions of Khwarezmia, Eastern Europe (where they even were credited with introducing it) and Japan. However, and much like the Chinese, the Mongols only get access to the Cannon Galleon and Petards, due to balance reasons, as they have very good cavalry archers and siege weapons boosted by Drill.",
+  "The Mongols are also famous for their heavy cavalry. In the game, they lack both the Paladin and Plate Barding Armor. This is also done for balance reasons, or is already represented by their additional hit points for their Scout Cavalry and Steppe Lancer lines.",
+  "The following heroes available in the Scenario Editor are themed on the Mongols: Genghis Khan, Kushluk, Subotai, Tokhtamysh Khan, and Urus Khan. Tamerlane could also be considered among these names before the Definitive Edition separated the Timurids from the Mongols and into the Tatars.",
+  "The Mongols are the only Steppe Lancer civilization to have access to Arbalesters and one of the two East Asian civilizations to have access to Camel Riders (the other being the Khitans).",
+  "They are also one of the two civilizations that lack all Imperial economy technologies (the other being the Danes).",
+  "The Mongols were the only civilization in the original game whose Wonder lacks a real-life monumental counterpart. Instead, the Mongol Wonder is loosely based on an artistic depiction of Genghis Khan's ascension to the throne in his tent by an Ilkhanate historian, Rashid al-Din Hamadani.",
+  "They were later joined in this distinction by the Mapuche, Tupi, and Danes in the Definitive Edition, whose Wonders are not based on specific real-life manmade monuments. However, in the case of the former two, they take inspiration from real types of vernacular architecture and natural monuments.",
+  "The Mongols are a very effective civilization for competitive players at high level, mostly due to their hunting bonus (which was considered too effective on maps with a great amount of huntables, thus being reduced a bit) allowing them to reach Feudal Age very quickly and make Scout rushes earlier. Their unique unit, the Mangudai, is recognized by most players as among the strongest and most effective in the game, to the point that in Post-Imperial Age games, it is one of the hardest to counter properly, especially if paired with their sturdier Hussars.",
+  "The Mongols appear in the most expansions of the game, appearing at least once in the campaign scenarios of each expansion except in The African Kingdoms, The Three Kingdoms, The Last Chieftains and The Viking Sagas where they are absent.",
+  "The unique Mongolian waypoint flag as of update 141935, like the civilization icon, features the soyombo symbol."
+ ]
+}

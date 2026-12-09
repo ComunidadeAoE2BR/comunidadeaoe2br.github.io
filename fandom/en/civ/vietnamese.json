@@ -1,0 +1,116 @@
+{
+ "tipo": "civ",
+ "titulo": "Vietnamese",
+ "url": "https://ageofempires.fandom.com/wiki/Vietnamese",
+ "visao": [
+  "The Vietnamese are a Southeast Asian civilization introduced in Age of Empires II HD: Rise of the Rajas. They use the East Asian architecture set, and are based on the Đại Việt empire. They focus on archers.",
+  "The Vietnamese appear in Age of Empires (Return of Rome) as the Lac Viet.",
+  "The Vietnamese are an archer civilization. Their foot archers are excellent soldiers, getting additional hit points as well as every upgrade there is. Additionally, their unique unit and team bonus are both foot archers, making the Vietnamese able to pick from a wide variety of different units there, though the units overlap in their strengths. They lack Parthian Tactics, but their hit point bonus applies to their Heavy Cavalry Archer and they have access to Bloodlines and all other important upgrades, making their Cavalry Archers a viable late-game unit option. Their Battle Elephants get additional hit points from Chatras and therefore have incredible bulk. Their navy is fair, but the Fast Fire Ship and Shipwright are missing. Their Monks rank average as well, though the lack of Redemption is a notable blow. The defensive structures are overall solid in spite of the lack of Masonry and Architecture. Their economy is decent, saving a lot of wood early on, and Paper Money functioning as a potentially powerful late-game option.",
+  "While the Vietnamese are a strong archer civilization, they are not without weaknesses. Their infantry and cavalry both lack Blast Furnace, and the former lack Gambesons, while the latter are especially shallow, with other upgrades such as Paladin and Hussar missing. Their siege units are generally lacking, with fully upgraded Bombard Cannons being their only viable option. Additionally, they are not a civilization that has a lot of presence, due to the fact their main army composition consists of elephants and archers with very limited mobile unit options, except for their tanky Heavy Cavalry Archers.",
+  "Overall, the Vietnamese have a lot of decent unit options with a strong late-game army of tanky elephants and archers. They are best suited for closed maps such as Arena and Black Forest and team games, as it allows the Vietnamese to play to many of their strengths easily. However, they can be a decent option in open maps such as Arabia due to their strong archer rush potential with a decent economy to back their archer rushes."
+ ],
+ "bonus": [
+  "#uu",
+  "Rattan Archer: Foot archer with high pierce armor.",
+  "Imperial Skirmisher: Upgrade of the Elite Skirmisher, provides additional hit points and attack.",
+  "#ut",
+  "Chatras: Gives Battle Elephants +100 hit points.",
+  "Paper Money: Lumberjacks generate gold when working.",
+  "#cb",
+  "Foot archers and Skirmishers +20% hit points.",
+  "Reveal enemy initial Town Centers location at the start of the game.",
+  "Conscription is free.",
+  "Economic technologies (except Coinage and Banking) cost no wood and are researched 100% faster.",
+  "#tb",
+  "Imperial Skirmisher upgrade is available at the Archery Range (requires the Imperial Age and Elite Skirmisher)."
+ ],
+ "historia": [
+  "According to a fifteenth-century legend, the first Vietnamese state was founded in 2879 BC when king Hung Vuong united the tribes of the fertile Red River delta in Northern Vietnam. Thanks to the natural boundaries of mountains in the north and sea to the south, successive states were able to defend their independence for several centuries. In the first century BC, however, the Han dynasty of China invaded the Red River delta in order to secure their trade interests. For over a millennium, the Vietnamese would live under Chinese rule.",
+  "Even though Chinese rulers persistently tried to force their culture and traditions on the region, their efforts were only partially successful. The Vietnamese people retained a sense of pre-Chinese identity, which resulted in several rebellions against the central government. When the Chinese Tang dynasty collapsed in the early tenth century AD, local leaders used the opportunity to gradually reclaim independence. In 938, general Ngo Quyen repelled the last Chinese invasion and proclaimed himself king of the Vietnamese kingdom, known as Dai Viet. For the next centuries, successive Vietnamese dynasties would not only resist new Chinese invasions, but also expand the empire southward against the Cham. Three powerful dynasties were especially important during the Middle Ages: In 1009 Ly Cong Uan, a former temple orphan and commander of the palace guard, founded the Ly dynasty when he was elected as the new emperor. The Ly dynasty (1009-1225) laid the foundations for a powerful Dai Viet through the development of an organized central administration. Adopting the Chinese model to their own needs, the Ly emperors established the Imperial Academy where all nobles and bureaucrats were educated in Confucianism. Officials were recruited based on their scores in an examination. In addition, the Ly dynasty promoted Buddhism as the state religion and enhanced the irrigation network. The Ly emperors were succeeded by the Tran dynasty (1225-1400). In this period, the Vietnamese culture witnessed a golden age: theatre and literature in the Vietnamese language developed. Many innovations, such as paper money and new medicines, were introduced. Nevertheless, the Tran are most famous for their military skills. In 1257, 1284, and 1287 they successfully repelled the Mongol armies of Kublai Khan through clever use of terrain and guerrilla tactics. In the fourteenth century, spurred by economic and demographic expansion, the Vietnamese campaigned against the Champa kingdom to enlarge their empire, but ultimately failed to conquer the whole kingdom. The Tran upheld a specialized army of infantry and archers, but reduced its cost by rotating troops in training during peacetime. By 1390, the Vietnamese had also adopted the use of gunpowder from China. After the Ho dynasty (1400-1407) had overthrown the Tran emperors, Ming China launched an invasion under the guise of restoring the Tran dynasty. Two decades of harsh rule followed until Le Loi, son of a local village leader, started a rebellion in 1418. After ten years, Le Loi restored the independence of Dai Viet by defeating the Ming rulers. During the Le dynasty (1428-1788), the state converted to Confucianism as the main religion and the law system was remodeled according to Chinese fashion. Under the emperor Le Thanh Tong (1460-1497), Dai Viet witnessed another golden age: he restored agricultural production, revised the tax system, and reorganized administration. In 1471, the emperor succeeded where the Tran did not: he defeated the Champa Kindgom. After Le Thanh Tong, the Le dynasty held the throne through much of the pre-modern period and became the longest ruling dynasty in Vietnamese history."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.3, (Elite) Rattan Archers deal no bonus damage to infantry (previously had a +1 bonus).",
+    "With patch 5.7, Chatras's (Elite) Battle Elephant hit point bonus increased (+30 → +50).",
+    "With patch 5.8:",
+    "(Elite) Rattan Archer's gain +5 hit points (35 (40) → 40 (45))",
+    "Archery Range unit hit point bonus normalized (+10% (Feudal)/+15% (Castle)/+20% (Imperial) → +20% (All))."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Husbandry added to the technology tree.",
+    "The +20% hit point bonus on Archery Range units is extended to the Mercenary Kipchak even though it is not an Archery Range unit.",
+    "Paper Money's cost decreased (800 food, 200 gold → 500 food, 300 wood) and research time increased (40 → 60 seconds).",
+    "Architecture style changed (Southeast Asian → East Asian).",
+    "With update 35584, they gain a new civilization bonus: economic upgrades no longer cost wood."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 54480, Chatras's (Elite) Battle Elephant hit point bonus increased (+50 → +100)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Paper Money's cost increased (500 food, 300 wood → 600 wood, 350 gold).",
+    "Paper Money's effect is changed from +500 gold to all allies to giving all controlled Lumberjacks the ability to generate gold.",
+    "With update 81058, Paper Money's cost decreased (600 wood, 350 gold → 550 food, 200 wood)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863:",
+    "New civilization bonus: economic technologies are researched 100% faster.",
+    "The Imperial Skirmisher upgrade cost reduced (300 wood, 450 gold → 300 wood, 300 gold)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, the Fire Lancer is introduced. The +20% hit point bonus on Archery Range units is extended to Fire Lancers."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872:",
+    "Archery Range units and Fire Lancers +20% hit points civilization bonus changed to foot archers (hence includes Rattan Archers) and Skirmishers +20% hit points.",
+    "The Vietnamese gain access to Masonry.",
+    "(Elite) Rattan Archer base hit points reduced from 40 to 35, Elite 45 to 40; hence changed from 40 to 42, Elite 45 to 48 considering the bonus.",
+    "Elite Rattan upgrade reduced from 1,000 food, 750 gold to 800 food, 750 gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Vietnamese civilization icon seems to be a circled version of the Nguyễn dynasty flag during the reign of Gia Long. However, its existence and actual use are subject to debate.",
+  "It could also be a rattan shield adorned with the Vietnamese sun symbol. The Vietnamese unique unit, the Rattan Archer, carries a small rattan shield.",
+  "The user interface image in the Definitive Edition shows a Hoan Kiem turtle. The user interface in the HD Edition features two flanking women with swords, likely referencing the Trưng Sisters, and the middle shows a dragon in Lê dynasty style.",
+  "The Vietnamese being a foot archer civilization reflects many linguists' conjectures on the Austroasiatic origin of Chinese word for crossbow (弩).",
+  "When debuting in Rise of the Rajas, the Vietnamese used Indianized Southeast Asian architecture, which was changed to Sinicized East Asian in the Definitive Edition. Real-life Vietnamese architecture strongly resembles Chinese architecture, due to China's strong cultural influence in Vietnam throughout history.",
+  "According to developers, the use of Southeast Asian architecture in Rise of the Rajas was a reference to the Champa Kingdom in southern Vietnam. However, the Le Loi campaign takes place during the Fourth Chinese domination of Vietnam (1407-1427), when Dai Viet did not include most Champa territories; Lê Lợi's grandson Tư Thành conquered two Champa principalities and reduced the third to vassalage. After the conquest, Vietnamese colonizers built towns with the same architecture as northern Vietnam.",
+  "Since the Definitive Edition, the Vietnamese are the only East Asian civilization with any kind of elephant units (previously East Asian civilizations had none).",
+  "Similarly, in Age of Empires: Return of Rome, the Lac Viet, who are the ancestors of the Vietnamese, are also the only East Asian civilization to have elephant units.",
+  "Contrary to what is suggested in the History section, the name Đại Việt is not attested during Ngô Quyền's time:",
+  "In the official chronicle Đại Việt sử ký toàn thư, the country was known as Đại Cồ Việt during the Dinh dynasty and the early period of the Ly dynasty; in 1054, Lý Thánh Tông shortened the name to Đại Việt.",
+  "However, archaeologists found the state's name Đại Việt Quốc (大越國) on brick inscriptions found in Hoa Lư (the capital from 968 - 1009), suggesting that the name had been used since the Dinh dynasty or Ly dynasty's early period.",
+  "Việt Nam (越南) itself was introduced by Gia Long in the 19th century; a less anachronistic name for the civilization would be just \"Viets\" (越), \"Kinhs\" (京), \"Giao Chi\" (交趾), and \"Annamese\" (安南).",
+  "In the Vietnamese version, the Vietnamese are \"Dai Viet/Đại Việt\" (大越).",
+  "The following heroes available in the Scenario Editor are themed on the Vietnamese: Bui Bi, Dinh Le, Le Loi, Le Trien, Luu Nhan Chu, and Le Lai.",
+  "Despite part of their identity as an archery civilization in the game, the Vietnamese did not receive Hand Cannoneers, even though they quickly adopted Chinese Fire Lances during Le Loi's uprising and improved them to the point that the Ming themselves imported the Vietnamese design after the war. In later times the Vietnamese used arquebuses and muskets introduced by Europeans. With the introduction of the Fire Lancer unit, they received it, while extending their Archery Range bonus to them.",
+  "Originally, the Vietnamese were not going to have the Champion upgrade or Bloodlines to put more emphasis on their archer units and Battle Elephants, but testing revealed they lacked cost-effective answers to the late-game Goths.",
+  "The Vietnamese still have one of the lowest win-rates against the Goths, lacking Blast Furnace make them less effective when using Champions and Cavaliers to fight against infantry rushes.",
+  "Vietnamese were also going to have Fishing Ships that collected food from Fish Traps without needing to drop it at Docks.",
+  "The Vietnamese were the last civilization that could fully upgrade their Arbalesters until Dynasties of India.",
+  "Prior to The Three Kingdoms, they were the last civilization released with a focus on foot archers.",
+  "Elite Kipchaks gained from Cuman Mercenaries gain +20% hit points too. This does not apply to Kipchaks not obtained from Cuman Mercenaries (via triggers/mods).",
+  "The Vietnamese (along with the Franks, Koreans, Jurchens, Chinese and Portuguese) were one of the six civilizations that had a direct bonus to their Cavalry Archers, but lacked access to Parthian Tactics (for the Vietnamese, their Archery Range hit point bonus applied to their Cavalry Archers in addition to access to Bloodlines). The Vietnamese had one the best Cavalry Archers of the six, as they have access to every other important technology for them (i.e. Blacksmith armor technologies, Bracer, Thumb Ring, Husbandry, and Bloodlines). Since update 185872, their hit point bonus no longer applies to Cavalry Archers.",
+  "The Vietnamese's pre-nerfed hit points bonus applying to Cavalry Archers may be considered historically accurate, as the Lý dynasty adopted mounted archery in Vietnam and played a crucial role to many of their wars with their nearby neighbors (i.e. Song–Đại Việt war)."
+ ]
+}

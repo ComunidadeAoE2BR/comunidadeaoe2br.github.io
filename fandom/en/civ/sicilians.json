@@ -1,0 +1,123 @@
+{
+ "tipo": "civ",
+ "titulo": "Sicilians",
+ "url": "https://ageofempires.fandom.com/wiki/Sicilians",
+ "visao": [
+  "The Sicilians are a Mediterranean civilization introduced in Age of Empires II: Definitive Edition - Lords of the West. They represent the Siculo-Normans, descendants of the Normans (who themselves are descended from the Vikings) who established their own state on the islands of Sicily in southern Italy and Malta. The influence of French, Byzantines, Western Latins, and Arabs would shape their culture for years to come, despite maintaining Norman culture and traditions. The Sicilians flourished as the Kingdom of Sicily (under the capital Palermo). They focus on infantry and cavalry.",
+  "The Sicilians are an infantry and cavalry civilization. Their distinctive civilization bonus is their land military units receiving -40% bonus damage, which means they can stay alive a little longer when facing counters, making them an ideal civilization for rush strategies. However, the Sicilians can opt for both turtle and boom strategies thanks to their solid economy and unique defensive playstyle. The Sicilians do not have access to the generic Watch Tower line, but can instead build their own unique tower, the Donjon, which can train their unique unit, the Serjeant, and the Spearman line, allowing versatility for both rush and turtle strategies. On top of that, they can construct Castles 50% faster, which allows them to either set up their mid-game defenses, or go for a Castle drop strategy. Their infantry can be fully upgraded, and their infantry unique unit, the Serjeant, can build Donjons, which can in turn train further Serjeants. While their Stable lacks Hussars and Paladins, their cavalry are more resistant to counter units, and their two unique technologies, First Crusade and Hauberk, give their Knight-line more conversion resistance and armor, respectively (with the former compensating them for lacking Heresy). Their economy is also solid, as their Farms are not only more wood-efficient thanks to their upgrades providing additional food, but they can construct their Town Centers 100% faster, with Two-Man Saw being the only economic technology they lack. Their siege weapons are also strong, with Bombard Cannon being the only siege weapon missing in their tech tree. Their navy is also excellent, lacking only Elite Cannon Galleons.",
+  "The Sicilians also have several noticeable weaknesses. They lack Thumb Ring, Ring Archer Armor, Hand Cannoneers, and Parthian Tactics, making their archers weaker compared to many civilizations despite having Arbalesters and taking less bonus damage from enemy Skirmishers, though their Mounted Crossbowmen are otherwise fully upgraded. Their Monks are weak due to missing almost half of the technologies at the Monastery, making them almost unusable. While they have very solid defenses due to the Donjon, and can build Castles faster than most civilizations, the lack of Architecture and Fortified Wall means their Castles and walls will not be as strong in the late-game (although the Sicilians still have Hoardings, which the Donjon also benefit from). While the Sicilians are a very strong rushing civilization and have very resilient Cavaliers in the early Imperial Age, their late-game is their weakness due to the lack of strong \"power\" unit such as the Paladin, Hand Cannoneer, Heavy Cavalry Archer, and Bombard Cannon, with the generic fully-upgraded Siege Onager being their only reliable late-game unit to support their infantry and cavalry. They have a solid economy overall, but it does not perform well in the early game.",
+  "Overall, the Sicilians are very unique among the civilizations due to their unique defenses with the Donjon and their unique unit, the Serjeant, that can be trained from both Donjons and Castles and can construct additional Donjons. They are unique among many Mediterranean civilizations, as they lack gunpowder units and important technologies for their Monks, but put more focus on infantry and cavalry. The Sicilians are relatively flexible in different maps, as they can be a solid pick in open maps like Arabia due to their units taking less bonus damage and their Donjon-rush strategies, while also being a solid pick for closed maps such as Black Forest and Arena due to their defensive playstyle and a very solid economy."
+ ],
+ "bonus": [
+  "#uu",
+  "Serjeant: Heavily-armored infantry unit that can also build Donjons. It is available starting in the Feudal Age, and is upgraded for free upon reaching the Castle Age.",
+  "#ut",
+  "First Crusade: Each Town Center (up to 5) spawns a one-time group of 5 Serjeants; also increases resistance against conversion (+4/+4 min/max conversion intervals, effect identical to Faith).",
+  "Hauberk: Knight line +1/+2 armor.",
+  "#cb",
+  "Start with +100 stone.",
+  "Fortifications built 50%, Town Centers built 100% faster.",
+  "Land military units (except siege weapons) receive 40% less bonus damage.",
+  "Farm upgrades provide additional +125% food.",
+  "#tb",
+  "Transport Ships have +5 Line of Sight and cost -50%."
+ ],
+ "historia": [
+  "As the Western Roman Empire succumbed to internal instability and the pressure of external threats in the 5th century AD, even its core was overrun; Italy and Sicily fell successively to the Vandals and then the Ostrogoths. Shortly thereafter, Emperor Justinian (482-565) of the Byzantine Empire launched a series of campaigns, led primarily by his generals Belisarius and Narses, to reconquer the lost territory. The resulting conflict, known as the Gothic War (535-554), ended in a Byzantine victory, but irreparably devastated most of Italy. Shortly after Justinian's death, the Lombards flooded into Italy, seizing most of the peninsula, although the Byzantines retained Sicily and the southern portion of Italy. These regions would remain in Byzantine hands throughout the next few centuries, but were constantly threatened by invasions and pirate raids from the south as the Islamic caliphates expanded their spheres of influence across North Africa and the Mediterranean. Full-fledged conquest occurred during the 9th century, more permanently in Sicily than in Italy. In Apulia, the Emirate of Bari was retaken by Carolingian and Byzantine forces in 871, although several bays throughout the region still bear the name Covo dei Saracini, \"Cove of the Saracens\", a testament to their legacy and that of continued pirate activity. By 965, Sicily was entirely in the hands of Islamic emirs. Economic reforms and stable, peaceful administration under Islamic rule led to a period of prosperity, but Byzantine expansionism during the early 11th century led to renewed conflict with the Lombards in Italy and the Islamic emirs in Sicily. The resulting power vacuum attracted a new invader: the Normans. Originally recruited into the region as mercenaries, these intrepid adventurers and fearsome warriors saw in Italy an opportunity to build themselves a more promising and profitable future than they might find as minor nobles or landless knights in Normandy. Two Norman families in particular, the Drengots and the Hautevilles, emigrated and established themselves in Italy over time. One such man, Robert de Hauteville (1015-1085), known as Guiscard \"the Fox\" by his contemporaries, arrived in Italy at the head of a small band of followers around 1047. By 1059, he ruled much of Apulia and Calabria as duke, and shortly thereafter he and his brother Roger Bosso began their campaign to conquer Sicily. Whereas Robert was a cunning warrior, Roger was an equally shrewd statesman capable of navigating the intricate political and administrative climates with which he was faced. Soon, Roger was conquering Sicily while Guiscard saw to further campaigns against the Byzantines in Italy and Greece, seizing Bari in 1071 and, along with his wife Sikelgaita and son Bohemond of Taranto, smashing a Byzantine army near Dyrrhachium in 1081. As droves of European knights and their retinues flooded eastwards in the wake of Pope Urban II's call for Crusade, Bohemond and his nephew Tancred took the cross and joined the crusading force. After successfully orchestrating the capture and subsequent defense of Antioch from the Seljuk Turks, Bohemond established himself as the ruler of the city, while Tancred continued on to Jerusalem. While most Crusaders were notoriously violent and brutal, Tancred earned a reputation as a crafty yet noble warrior who strove to prevent the slaughter of innocent civilians and other non-combatants during the swift Crusader conquest of Jerusalem, Palestine, and parts of Syria. The Italo-Normans, as the conquerors and rulers in Norman Italy and Sicily are now known, were successful on the battlefield because of their fierce disposition, vigorous military tradition, keen affinity for tactics and the use of cunning, and sheer torrid speed. In these, they most closely resembled their Viking and Frankish forebears, but as they settled in Italy and Sicily they embraced local cultural customs and norms of governance. This syncretism, combined with an increasingly tolerant treatment of local populations and religious groups, created a unique and vibrant culture and laid the foundations for a successful state. The Italo-Normans were also impressive builders: they secured their lands with formidable donjons (keeps) while constructing lavish palaces and towering cathedrals. No ruler exemplified this complex of qualities and backgrounds better than Roger II of Sicily (1095-1154), who braved internal rebellions and external invasions to unite all of Norman Italy and Sicily under a single crown and transform his kingdom into an economic powerhouse. Through the appointments of courtiers and functionaries of diverse backgrounds and the patronage of Continental, Greek, and Arabic art and culture, Roger created a truly cosmopolitan state. His successors, however, were less competent, and their mismanagement of the kingdom allowed it to subsequently fall into German, Frankish, Spanish, and Byzantine spheres of influence, under which it swiftly declined and was eventually consumed."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Castles are built 100% faster.",
+    "Sicilian have -50% bonus damage resistance for land military units.",
+    "Donjon Serjeants are created in 20 seconds.",
+    "Serjeants cost 60 food, 35 gold.",
+    "Team bonus: Transport Ships have +5 carry capacity and +10 Ships armor.",
+    "Initially, all Town centers were built 100% faster. Hotfix 45185 removed the construction speed bonus for the first Town Center on Nomad-style maps.",
+    "Initially, the bonus damage resistance applied to all land military units. With hotfix 45185, the bonus damage resistance does not apply to siege units.",
+    "First Crusade: Initially, each of the up to 5 Town Centers used to spawn 10 Serjeants. With hotfix 45185, they only spawn 7 Serjeants.",
+    "Initially, they cannot research Siege Onager. With update 47820, it was added to the tech tree.",
+    "Donjons cannot be built in the Dark Age."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 51737, the Imperial Age unique technology Scutage (each team member receives gold per military units owned) was replaced with Hauberk (Knight-line +1/+2 armor; costs 500 food, 400 gold).",
+    "With update 51737, the team bonus was replaced with the first Transport Ship being free and created instantly.",
+    "With update 51737, Sicilians start with +100 stone.",
+    "With update 54480, the team bonus was changed to Transport Ships gaining +5 Line of Sight and costing -50%."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, Donjon Serjeants train in 16 seconds in the Feudal Age. Starting in the Castle Age, Donjon (Elite) Serjeants train in 12 seconds, matching the train time of (Elite) Serjeants trained in Castles.",
+    "With update 61321, Hauberk costs 700 food, 600 gold.",
+    "With update 66692, Sicilian have -33% bonus damage resistance for land military units.",
+    "With update 66692, they lose access to Treadmill Crane.",
+    "With update 81058, Castles are built 50% faster, the Farm upgrade bonus food is 125%, Donjons are affected by Hoardings, can train the Spearman line, and satisfies as a prerequisite for Archery Ranges and Stables, First Crusade costs 400 food, 300 gold and spawns 5 Serjeants per Town Center, Serjeants have 50 hit points in the Feudal Age, 65 in the Castle Age, their Elite upgrade costs 800 food, 675 gold, and they build/repair 25% slower in the Feudal Age. Sicilians receive Gambesons, and the 100 stone stone bonus is received after completion of the first Town Center.",
+    "With update 93001, Serjeants cost 50 food, 35 gold."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 111772,",
+    "Castles built 50%, Town Centers built 100% faster civilization bonus changed to fortifications built 50%, Town Centers built 100% faster.",
+    "Donjon base construction time increased from 90 seconds to 125 seconds (83 seconds after civilization bonus).",
+    "Donjon cost decreased from 75 wood, 175 stone to 50 wood, 175 stone."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Donjons can be built in the Dark Age.",
+    "(Elite) Serjeant movement speed increased from 0.9 → 0.95.",
+    "Serjeant armor increased from 2/2 in the Feudal Age, 3/3 in the Castle Age → 2/1 in the Feudal Age, 4/2 in the Castle Age.",
+    "Elite Serjeant armor increased from 4/4 → 6/3."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015:",
+    "Soldiers receive less bonus damage civilization bonus increased from 33% → 40%",
+    "(Elite) Serjeant: Cost reduced from 60 food, 25 gold → 55 food, 25 gold.",
+    "Donjon:",
+    "Can now research the Elite Serjeant upgrade.",
+    "Can now research the Pikeman and Halberdier upgrade."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, the Sicilians gain access to (Heavy) Mounted Crossbowmen and Cranequins, and lose access to Cavalry Archers."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Sicilians' civilization icon is a kite shield with the arms of the Norman Hauteville family, which unified southern Italy and Sicily through the 11th and 12th centuries. The same shield is borne by the Sicilian unique unit, the Serjeant.",
+  "The user interface image is the mosaic artwork from Sicilian King Roger II's Hall in the Palazzo dei Normanni (12th century) in Palermo.",
+  "The Sicilians are the only civilization that do not have the conventional tower-line (no Watch Towers, Guard Towers, Keep) nor Bombard Towers. The tower replacement they have, the Donjon, instead improves its stats while advancing through the Ages. This mechanic is similar to the Korean free tower upgrade bonus.",
+  "Both the Sicilians' unique Castle design and special Donjon building have decorative shields bearing the Maltese cross, a symbol associated with Crusade orders and the island of Malta, located near Sicily.",
+  "When initially announced, the Sicilian land military units absorbed only 33% of incoming bonus damage (which eventually was restored from 50% in update 66692), Farm upgrades only granted +1 carry capacity to farmers and the Castle Age unique technology, First Crusade, only spawned groups of 7 Serjeants, which eventually was the nerf made in hotfix 45185 being reduced from 10.",
+  "In the announcement trailer of the expansion, some Bombard Cannons and Hand Cannoneers are seen fighting in the Sicilian army, which may indicate that they had both before release. They were most likely removed from their tech tree for gameplay balance purposes.",
+  "The following heroes available in the Scenario Editor are themed on the Sicilians: Bohemond, Robert Guiscard, and Roger Bosso.",
+  "At release, the effect of First Crusade of spawned Serjeant groups of 10 and the incoming bonus damage reduced applied to siege weapons were hugely criticized due to their very big effect being too rewarding for the player. Despite that, the Sicilians are viewed as a very weak civilization, especially in the Imperial Age, due to their very limited tech tree. They gained access to the Siege Onager for that reason, as well a new permanent effect of First Crusade, the Serjeant's stats were improved a bit, and Donjons cost less stone from update 47820. But their win–rate is still below average and their improvement of their winning position is not very significant. The main reason is that they have no edge in the Dark Age, and their bonus needs a very long period to be effective. Thus, they are very vulnerable until mid–Feudal Age. With Dawn of the Dukes, they start with additional stone, which will support their Feudal Age while having viable choices between the Donjon rush and new Town Center (since they can build a Donjon and a Town Center without collecting stone). The replacement of Scutage with Hauberk also gives them a new strength in one-on-one matches with highly durable Cavaliers. Some players criticized it as an unbalanced technology, as they soon get 8 pierce armor, making common units harder to counter in the early Imperial Age. The Sicilians' bonus damage resistance was eventually brought back to its pre-release value of 33%, making Sicilians unpopular to be used again.",
+  "Due to the large amount complex mechanics that can go into hard games playing against Sicilians with certain civilizations (First Crusade, bonus damage resistance, the 100% faster built Castles and Town Centers, the team bonus which was changed twice - in one of these changes it was a free instant Transport Ship, which was considered unfair on water maps), the Sicilians are now known to be the hardest civilization to design and balance properly. This also explains why in update 81058, Farm upgrades now give 125% more food instead of 100%, the 100% faster building bonus was reduced to 50% for Castles, First Crusade Serjeants were reduced to 5 while being cheaper to research, Serjeants getting their hit points improved as well as the Elite upgrade being cheaper, Donjons now being able to train Spearmen, being affected by Hoardings, and also being a prerequisite for Stables and Archery Ranges, as well as getting Gambesons. Sicilians now play more in the direction of an infantry civilization.",
+  "This also makes Sicilians, alongside the Inca, one of the only two civilizations to have their team bonus changed twice.",
+  "Even after many adjustments for Serjeants and Donjons, while also slightly restoring some of the resistance to bonus attack, the Sicilians are still one of the least picked civilization in tournaments, as they lack clear identify military direction. The Serjeants and Donjon rush tactic is not as effective as in the low-rank game.",
+  "Despite lacking Heresy, the Sicilians have the strongest resistance against conversion, thanks to their unique technology, First Crusade, which gives them the same effect as Faith. In addition, they have access to Faith. This can be stronger if they ally with the Teutons.",
+  "The bonus which increases the construction speed of fortifications which was added in update 111772 previously belonged to the Koreans, who received it in The Forgotten and lost it in the Definitive Edition.",
+  "The Maltese, a civilization based on southern Italy introduced in Age of Empires III: Definitive Edition - Knights of the Mediterranean, share many similarities with the Sicilians:",
+  "They emphasize a unique defensive playstyle with Fixed Guns, Depots, and Commanderies, that is different from many European civilizations in Age of Empires III.",
+  "They emphasize durable infantry units, much like the Sicilian infantry units (not only are two of their unique infantry units more durable than their European counterparts, but one of their unique units, the Sentinel, can build Outposts similar to how the Serjeants can build Donjons).",
+  "Two of the their Home City Cards, De Redin Towers and Sicilian Supply, are similar to the functionality of the Donjon and their Farm bonus, respectively, as the former allows them to train their infantry units in Outposts, while the latter boosts the efficiency of their Mills.",
+  "In terms of their theme, both the Sicilians and Maltese are depicted as a multiethnic and multicultural civilization based around southern Italy.",
+  "The unique Sicilian waypoint flag as of update 141935 is the Kingdom of Sicily flag.",
+  "It is a Senyera, like the Spanish flag."
+ ]
+}

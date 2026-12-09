@@ -1,0 +1,100 @@
+{
+ "tipo": "unidade",
+ "titulo": "Kamayuk",
+ "url": "https://ageofempires.fandom.com/wiki/Kamayuk",
+ "visao": [
+  "The Kamayuk is the first unique unit of the Inca in Age of Empires II HD: The Forgotten, the other being the Slinger. It is an anti-Cavalry infantry unit that carries a very long spear.",
+  "Kamayuks can be upgraded to Elite Kamayuks in the Imperial Age.",
+  "Kamayuks are most effective in large groups, as they have a range of one, enabling them to attack from behind one another. Due to this, they can engage melee units effectively, as they do not have to run around each other to attack. Their range allows them to attack through walls, making them good at defending or attacking in walled areas. This also means they can be a great defense against enemy rams.",
+  "Their fast training speed and cheaper Castles for Incas means they are easy to mass.",
+  "They have a good attack bonus against mounted units. Much like Pikemen, Kamayuks get an additional attack bonus against elephant type units such as the Battle Elephant. Unlike Pikemen, Kamayuks trade decently against other infantry in large enough groups due to their higher Rate of Fire and considerably higher base attack. Additionally, their 1 range means that in large numbers they can inflict surprising casualties on enemy infantry. Still, they should be used with Slingers, which can deal with specialized infantry like the Jaguar Warrior or Teutonic Knight, while Kamayuks can mow down hordes of cavalry while still being reasonably good against generic infantry such as Champions. Champi Warriors (or Eagle Warriors in pre-The Last Chieftains matches) can also be included to protect the Kamayuks from archers and siege weapons, which can deal heavy damage to them despite their pierce armor from Fabric Shields. Hand Cannoneers will decimate Kamayuks and can also deal with the Incas' Champi Warriors/Eagle Warriors as well. Siege units such as the Siege Onager and Heavy Scorpion will also prove highly effective against Kamayuks due to their tendency to cluster together. Lastly, Cataphracts will dominate Kamayuks due to their resistance to anti-cavalry attacks, their bonus damage against infantry, and their trample damage.",
+  "A common dilemma for Inca players is whether to use Halberdiers or Kamayuks, this will depend on resource availability. If there is gold to spend, the Kamayuk should always be the cavalry counter unit of choice; if there is not enough gold, the player can mix in some Halberdiers that are cheaper than the more expensive and effective Kamayuk.",
+  "Despite the official description stating that the unit is weak to archers, it has +1p armor and +10 hit points over Champions, and slightly more speed, which makes foot archers much less of a threat. For comparison, Elite Kamayuks with Fabric Shields have the same survivability as Obuchs (which are considered foot archer resistant) but move 11.1% faster, with all other upgrades being equal. Nonetheless, mounted archers still work against Kamayuks, despite the latter having an attack bonus against the former."
+ ],
+ "historia": [
+  "In an Inca army, a kamayuq was an officer in charge of lesser soldiers such as slingers or archers. Lesser Kamayuks blew conch shell trumpets or beat drums, and had designations before their titles, such as Choru or Pachac. The highest-ranking Kamayuks were simply called Kamayuks."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Kamayuks have a movement speed of 0.95 and 0 pierce armor.",
+    "Kamayuks cost 60 food, 30 gold.",
+    "Couriers gives +10% movement speed to Kamayuks.",
+    "The Elite Kamayuk upgrade costs 1,000 food, 600 gold.",
+    "Non-Elite Kamayuks have 60 hit points and 0 melee armor.",
+    "Elite Kamayuks have +1 bonus attack vs. the Mameluke armor class (by extrapolation)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Couriers now grants +1 melee / +2 pierce armor instead of +10% movement speed.",
+    "Kamayuks reskinned.",
+    "The Elite Kamayuk upgrade costs 900 food, 500 gold.",
+    "Arson introduced.",
+    "(Elite) Kamayuks have +4 (+6) attack vs. Camel Units.",
+    "With patch 4.8, Kamayuks have a movement speed of 1.",
+    "With patch 4.8, Kamayuks have +20 bonus attack vs. Elephant Units."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.7, (Elite) Kamayuks now have +6 (+10) attack against camel units."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Tracking removed; all infantry now receive +2 Line of Sight from the Feudal Age instead.",
+    "Couriers renamed Fabric Shields."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005, Non-Elite Kamayuks have 70 hit points and 1 melee armor."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058:",
+    "Kamayuks have a base cost of 65 food, 30 gold.",
+    "Kamayuks cost -25%/-30% food in the Castle/Imperial Age as a civilization bonus."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311:",
+    "Kamayuks have a base cost of 60 food, 30 gold.",
+    "Kamayuks cost -20%/-25% food in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, Elite Kamayuks lost their +1 attack bonus against the Mameluke armor class."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123:",
+    "Elite Kamayuk have 1 pierce armor.",
+    "Kamayuks cost -15%/-20% food in the Castle/Imperial Age.",
+    "Fabric Shields grants +1 melee / +1 pierce armor.",
+    "With update 177723:",
+    "Kamayuk have a base cost of 70 food, 30 gold.",
+    "Kamayuks cost -25%/-30% food in the Castle/Imperial Age."
+   ]
+  }
+ ],
+ "trivia": [
+  "Kamayuks are one of only five infantry units that don't get an attack bonus against Eagle Warriors, the other being the Condottiero, the Militia, the Dismounted Konnik, and other Eagles.",
+  "The Kamayuk, Gbeto, Throwing Axeman and Chakram Thrower are the only infantry units who deal melee damage at range. However, unlike the others, the Kamayuk does not use any projectiles.",
+  "The pre-updated design of the Kamayuk is based on an illustration by Johnny Shumate which itself is a reinterpretation of a depiction from the book The Conquistadores (Osprey)."
+ ]
+}

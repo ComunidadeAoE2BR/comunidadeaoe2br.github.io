@@ -1,0 +1,44 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Lancer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Lancer_(Age_of_Empires_II)",
+ "visao": [
+  "The Fire Lancer is an infantry unit in Age of Empires II: Definitive Edition, added with update 141935. It can be trained at the Barracks once the Castle Age is reached. It is a regional unit, available to the Chinese, Jurchens, Khitans, Koreans, and Vietnamese. It can be upgraded to the Elite Fire Lancer in the Imperial Age.",
+  "Fire Lancers serve a similar capacity as Pikemen in the anti-cavalry role, but with a charged ranged attack at the start of combat. However, they do not take bonus damage from archers and gain additional pierce armor from Gambesons, so they are more resilient than Pikemen, but archers and especially Hand Cannoneers still counter them in most cases. They are also classified as shock infantry, so Long Swordsmen and various unique infantry units counter them as well. Likewise, they take bonus damage from anti-gunpowder attacks, making them especially weak against Condottieri and Konas, although they still beat Winged Hussars at equal resources.",
+  "In addition to their anti-cavalry role, their decent melee attack and hit points, as well as their charged ranged attack, helps their raiding potential. However, since they cost gold, they are not nearly as disposable as Pikemen. Additionally, they take 10 seconds longer to train, making them less convenient to mass in a defensive situation. On the other hand, as many of the Fire Lancer civilizations focus on archers (Chinese, Koreans, and Vietnamese) or siege (Jurchens), their economies should already be focused on wood and gold, thus allowing them to produce Fire Lancers as an answer to enemy cavalry and Skirmishers without needing to reconfigure their economy towards food production. Notably, they also beat the Spearman line at equal resources, making them a good all-around trash unit counter.",
+  "As their ranged attack is fairly long to reload, it generally serves to get in one strong hit against an enemy force before entering into melee combat, giving a slight edge particularly against enemies with high armor, such as heavy cavalry. Combined with their anti-cavalry damage and solid all-around stats, this can make them more effective against the Knight line than Pikemen, particularly where population efficiency is concerned, though Pikemen remain more cost-efficient when gold is scarce."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Elite upgrade costs 650 food, 400 gold.",
+    "Fire Lancers train in 32 seconds.",
+    "Originally, the Fire Lancer had 8 attack and cost 40 wood, 50 gold. With update 147949, it has 9 attack and costs 40 wood, 45 gold.",
+    "Vietnamese: Fire Lancers (along with Kipchaks and Archery Range units) have +20% hit points."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123:",
+    "Fire Lancers cost 45 wood, 45 gold.",
+    "Elite Fire Lancer upgrade cost increased to 750 food, 400 gold.",
+    "Fire Lancers train in 35 seconds."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Vietnamese: With update 185872, the +20% hit points bonus no longer applies to Fire Lancers."
+   ]
+  }
+ ],
+ "trivia": [
+  "This is the only Barracks unit line to not cost food.",
+  "Along with the Hearth Troop, it is the only infantry unit line to do so.",
+  "None of the civilizations with access to the Fire Lancer line have access to Redemption.",
+  "The ability to fire a charged shot before attacking is similar to the Ethiopian Oromo Warrior and the Royal Musketeer from Age of Empires III: Definitive Edition, both of which launch an initial charged ranged attack before engaging in melee combat."
+ ]
+}

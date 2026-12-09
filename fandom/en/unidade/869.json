@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Magyar Huszar",
+ "url": "https://ageofempires.fandom.com/wiki/Magyar_Huszar",
+ "visao": [
+  "The Magyar Huszar is the unique unit of the Magyars in Age of Empires II HD: The Forgotten. It is a light cavalry unit with an attack bonus against siege weapons.",
+  "As their 45 gold cost can be converted to food by researching the Corvinian Army technology, Magyar Huszars are considered trash units.",
+  "Magyar Huszars can be upgraded to Elite Magyar Huszars in the Imperial Age.",
+  "Magyar Huszars are comparatively cheap. Despite this, they have a considerable amount of attack, are fast, and have an attack bonus against siege weapons, making them an ideal counter to siege units. Also, they attack quickly, striking once every 1.8 seconds. In the cavalry branch, that value is only matched by Knights and Cataphracts. They also train fast, though it is still easier to produce Hussars from multiple Stables than it is to produce Magyar Huszars from Castles.",
+  "Magyar Huszars are an excellent complement for Cavalry Archers. They can easily deal with enemy siege weapons and Elite Skirmishers, which are major weaknesses of Cavalry Archers, making way for the Cavalry Archers to deal with everything else. Camel Riders, however, can be a threat. Pikemen naturally deal huge bonus damage against both the Cavalry Archer and the Magyar Huszar, but can usually do no more than scare them off due to their low speed and zero range.",
+  "In combat against melee units, however, the Magyar Huszar's lackluster attack and armor makes it almost impossible to defeat anything in one-to-one combat. But considering their low cost, they still remain relatively cost effective against most of them nevertheless.",
+  "Their low cost, high speed, and decent attack make them ideal for raiding. The Hussar gives a competition here because of the latter's massive Line of Sight, ease of creation at Stables, and cheaper cost. Magyar Huszars are also not nearly as effective against Monks as regular Hussars, lacking their conversion resistance and bonus damage against Monks. Due to the difference in gather rate between gold and food, Magyar Huszars are a more effective raiding unit in the Castle Age than Light Cavalry. They also kill a Villager with Loom in 4 attacks, while the Light Cavalry requires 5 hits. In the Imperial Age, Elite Magyar Huszars are better than regular Hussars at raiding, killing a Villager with Loom in 3 strikes instead of the Hussar's 4, and likely having the benefit of Corvinian Army by that time."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "(Elite) Magyar Huszars have 70 (85) hit points and 9 (10) attack.",
+    "Magyar Huszars are trained in 16 seconds and cost 80 food, 10 gold.",
+    "Mercenaries eliminates the gold cost of Magyar Huszars."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Mercenaries renamed to Corvinian Army."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 95810:",
+    "Magyar Huszars are trained in 14 seconds and cost 35 food, 45 gold.",
+    "Non-Elite Magyar Huszars have 75 hit points.",
+    "Corvinian Army effect changed from Magyar Huszars costing no gold to Magyar Huszar gold cost being replaced by additional food cost (net result of 80 food is unchanged)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015:",
+    "(Elite) Magyar Huszars have 80 (90) hit points and 10 (11) attack.",
+    "Magyar Huszars are trained in 12 seconds."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, Magyar Huszar train time increased to 18 seconds (Elite unchanged)."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Magyar Huszar's shield closely resembles the Magyar civilization icon.",
+  "In the beta, they had 1 more attack than they did at release. This was reverted in update 153015.",
+  "With a speed of 1.65 when Husbandry is researched, the Magyar Huszar is the second fastest unique land unit, only behind the Shrivamsha Rider.",
+  "With 15 attack and Corvinian Army researched, the Elite Magyar Huszar is the second highest attack among all trash units, only behind the Malay Two-Handed Swordsman with Forced Levy (with 16 attack).",
+  "The Magyar Huszar has a bow (possibly a Recurve Bow) on its side which is just for show (it does not use the Ratha mechanic of changing its attack weapon).",
+  "The very first model of the Magyar Huszar probably inspired Pyrrhus's in Return of Rome."
+ ]
+}

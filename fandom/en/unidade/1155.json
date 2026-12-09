@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Imperial Skirmisher",
+ "url": "https://ageofempires.fandom.com/wiki/Imperial_Skirmisher",
+ "visao": [
+  "The Imperial Skirmisher is an anti-archer foot archer unit in Age of Empires II HD: Rise of the Rajas. It can be upgraded uniquely by the Vietnamese and their allies from the Elite Skirmisher at the Archery Range once the Imperial Age is reached.",
+  "The Imperial Skirmisher is a shared unique unit, i.e. it is available to any player allied with the Vietnamese (except for the Turks, who cannot train Elite Skirmishers) as their team bonus.",
+  "Skirmishers are very weak to everything except archers, some gunpowder units like Hand Cannoneers and Conquistadors, and Pikemen (to a degree). With a weak and slow attack, as well as a minimum range, they deal almost no damage to infantry and cavalry. Nevertheless, their attack bonus against archers can make them valuable against any archer-using opponent, especially if the player's civilization bonuses benefit Skirmishers.",
+  "Compared to its predecessor, Imperial Skirmishers have +1 attack, +1 pierce armor, +1 bonus damage against archers, and +1 bonus damage against cavalry archers. This is a notable increase against Arbalesters, where they take half the damage and deal out ~28.5% more damage. As Imperial Skirmishers cost no gold, they are trash units, and as such they become especially important in the late game when gold becomes scarce. The Imperial Skirmisher also have a +4 attack bonus against Pikemen, allowing groups of them to quickly take out approaching Pikemen, but their minimum range and low melee armor make them somewhat vulnerable.",
+  "As the team bonus for the Vietnamese, Imperial Skirmishers can only be trained if the player has a Vietnamese ally (in the same fashion Condottieri and Genitours are shared with allies) or is playing as the Vietnamese. However, unlike the other shared units, it must be researched for each allied player at the Archery Range. It is also a trash unit, making it less useful in a team-game environment than a 1v1 environment. As the Imperial Skirmisher counts as a generic unit, it is unaffected by the Samurai's attack bonus.",
+  "Unfortunately, the Turks cannot use the Imperial Skirmisher because it is an upgrade of the Elite Skirmisher, to which the Turks have no access. In contrast, other civilizations can put these units to great use, especially the Aztecs, Britons, Byzantines, Dravidians, Inca, Koreans, Lithuanians, and Maya; the first in particular, having somewhat lackluster Arbalesters, whereas Atlatl-boosted Imperial Skirmishers are superior to most domains, including cost efficiency, training time, and bonuses."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "In games where the Post-Imperial Age is set as the starting Age, Imperial Skirmisher is researched for the Turks, since the condition of research of Elite Skirmisher is skipped.",
+    "Imperial Skirmishers do not have a special attack bonus against Spearmen and Mameluke"
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Turks: Imperial Skirmisher is disabled in the technology tree, which prevents it to be researched entirely.",
+    "Lithuanians: With update 36906, Tower Shields grants +2 pierce armor instead of +1."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: With update 44725, Hul'che Javelineers is introduced to replace Obsidian Arrows; Hul'che Javelineers improves Imperial Skirmishers by making them throw a second projectile."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Inca:",
+    "With update 61321, the new team bonus gives Imperial Skirmishers +2 Line of Sight.",
+    "With update 81058, the team bonus is replaced.",
+    "With update 81058, Imperial Skirmishers receive a new Skirmishers armor class."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 95810, Imperial Skirmisher bonus attack vs. Spearmen increased from 3 to 4."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, Imperial Skirmisher bonus damage vs. Mameluke armor class increased from 0 to +3."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Lithuanian Imperial Skirmisher has the highest pierce armor of any non-siege unit in the game, with a total of 11.",
+  "Skirmishers are the third cheapest of all military units, tied with the Spearman line, costing only 60 resources and no gold, only behind the Flemish Militia and the Karambit Warrior (which cost 55 and 40 resources, respectively, but are not trash units).",
+  "With update 44725, all Native American civilizations have a Castle Age unique technology that benefits the combat strength of Skirmishers."
+ ]
+}

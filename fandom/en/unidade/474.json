@@ -1,0 +1,122 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Cavalry Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Cavalry_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "The Heavy Cavalry Archer is a mounted archer unit in Age of Empires II that can be upgraded from the Cavalry Archer at the Archery Range once the Imperial Age is reached.",
+  "For the Khitans, the upgrade is available in the Castle Age.",
+  "Many European civilizations have the Heavy Mounted Crossbowman as an alternative and a replacement.",
+  "Using Heavy Cavalry Archers is expensive, as they are strong in large numbers, not in solitude. They can hit-and-run units thanks to their movement speed, and they have high durability when engaged in combat as well. However, Elite Skirmishers and Onagers are devastating against mounted archers. Heavy Camel Riders are also great against mounted archers, given that they are faster and deal bonus damage against all mounted units, provided they are not microed down. Halberdiers in theory can deal with Heavy Cavalry Archers, though in practice they usually will be killed before they can attack, even without micro.",
+  "Compared to its predecessor, the Heavy Cavalry Archer has +10 hit points, +1 attack, +2 anti-Spearmen attack, +1 melee armor, +30% accuracy, and -7 seconds of training time (+26% faster training). This makes it an important upgrade when facing enemy Spearmen-line units. The increase in base accuracy particularly matters for civilizations without Thumb Ring (which raises their accuracy to 100%) or if Heavy Cavalry Archers are used prior to researching Thumb Ring. The Georgians and Khmer are the biggest beneficiaries, since the former has other prominent bonuses, and the latter has otherwise fully upgradeable Cavalry Archers.",
+  "Their armor gets upgraded through the archer line but in terms of bonus damage received they count as both archers and cavalry. Additionally, they are also counted in a special \"cavalry archer\" class against which Elite Skirmishers and Camel Archers deal additional bonus damage.",
+  "The most popular pairing involving Heavy Cavalry Archers is with Hussars, which is the preferred combination for several civilizations. Since the Heavy Cavalry Archers cost wood and gold, the food can be invested in Hussars which can make melee support for the Heavy Cavalry Archer army to create a mobile yet devastating force. As a substitute for the Hussar, heavy cavalry units can be used if enough gold is available. That is uncommon, however, since both units have sizable gold costs."
+ ],
+ "historia": [
+  "Cavalry archers could be a devastating force when skilled and properly used, but they were as susceptible to archery fire as their enemies. One innovation intended to make them less vulnerable was to equip them with helmets and chest armor. This created the heavy cavalry archer, which was less nimble than its unarmored counterparts but able to engage in combat while taking fewer casualties. The Byzantines made extensive use of heavy cavalry archers in the engagements with horsemen from Persia and great plains to their north."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Heavy Cavalry Archers cost 40 wood, 70 gold.",
+    "Heavy Cavalry Archers move at a speed of 1.43.",
+    "Heavy Cavalry Archers train in 34 seconds.",
+    "Heavy Cavalry Archers have 50% base accuracy.",
+    "Heavy Cavalry Archers receive standard anti-Archers attack bonus from Elite Skirmishers.",
+    "It is available to the Britons, Celts, Chinese, and Franks.",
+    "Saracens: Heavy Cavalry Archers have +4 attack bonus vs. standard buildings."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Heavy Cavalry Archers move at a speed of 1.4.",
+    "Heavy Cavalry Archers train in 27 seconds.",
+    "Heavy Cavalry Archers deal an anti-Spearmen attack bonus of +1 vs. Spearmen. With patch 1.0b, it is increased to +2.",
+    "Cavalry Archers receive anti-Cavalry Archers attack bonus (+2) from Elite Skirmishers.",
+    "Parthian Tactics introduced. With patch 1.0b, it also gives Heavy Cavalry Archers +4 attack bonus vs Spearmen.",
+    "Huns: Heavy Cavalry Archers are 30% cheaper.",
+    "Spanish: They can train Heavy Cavalry Archers."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Heavy Cavalry Archers cost 40 wood, 65 gold.",
+    "Huns: Heavy Cavalry Archers are 25% cheaper."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Heavy Cavalry Archers cost 40 wood, 60 gold.",
+    "Huns: Heavy Cavalry Archers are 20% cheaper."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamese: Initially, Heavy Cavalry Archers have +15%/+20% hit points in the Castle/Imperial Age. With patch 5.8, they have +20% hit points."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Saracens: Heavy Cavalry Archers have +3 attack bonus vs. standard buildings."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 44725, the attack animation duration of Heavy Cavalry Archers has been reduced from 1.3 to 1.15, reducing the attack delay by 13%. With update 50292, the attack animation duration of Heavy Cavalry Archers has been increased from 1.15 to 1.17, increasing the attack delay by 1.7%.",
+    "Saracens: With update 44725, Heavy Cavalry Archers no longer gain bonus attack vs. standard buildings."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Poles: They can train Heavy Cavalry Archers."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 73855, the attack bonus of Heavy Cavalry Archers against Spearmen was increased to +4 and the effect of Parthian Tactics against them was reduced to +2."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Magyars (new team bonus): With update 87863, Heavy Cavalry Archers are created 25% faster.",
+    "With update 93001, Heavy Cavalry Archers have 80% base accuracy."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Japanese: With update 95810, they received a new bonus: Heavy Cavalry Archers have +2 attack vs. archers. Since update 99311, this bonus excludes Skirmishers.",
+    "Persians: With update 95810, killing military units with a Heavy Cavalry Archer provides 5 gold per unit. With update 99311, this bonus is removed."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, Heavy Cavalry Archers train in 30 seconds."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "It is removed from the technology trees of the Britons, Celts, Franks, Poles, and Spanish, replaced by the Heavy Mounted Crossbowman.",
+    "Chinese: It is removed from the technology tree.",
+    "Vietnamese: Heavy Cavalry Archers no longer have increased hit points."
+   ]
+  }
+ ],
+ "trivia": [
+  "All of the new civilizations introduced in The Last Khans have access to Heavy Cavalry Archers.",
+  "Neither of the two civilizations introduced in Lords of the West have access to the Heavy Cavalry Archer.",
+  "The Tatar Heavy Cavalry Archer is tied with the Elite Ratha and the Gurjara Elite Elephant Archer for the second highest melee armor of all archer units in the game, with a total of 6.",
+  "All civilizations with the African, Middle Eastern, and Central Asian architecture sets have access to the Heavy Cavalry Archer."
+ ]
+}

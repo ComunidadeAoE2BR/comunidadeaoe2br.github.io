@@ -1,0 +1,117 @@
+{
+ "tipo": "civ",
+ "titulo": "Aztecs (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Aztecs_(Age_of_Empires_II)",
+ "visao": [
+  "The Aztecs are a Native American civilization introduced in Age of Empires II: The Conquerors based on the empire of the same name in modern day Mexico. They focus on infantry and Monks.",
+  "The greatest strength of the Aztecs is their ability to produce military units faster than their opponents. This is partially thanks to their faster production rate for all military buildings, but also thanks to their economy. The Aztec economy is one of the strongest in the game, and was especially so on release. Their Villagers carry +3 resources, which gives them an all-around solid boost to their collection rate, especially when farming. The 33% faster Relic gold production is a great bonus for the late game. The extra 50 gold at the start makes them one of the strongest civilizations for Militia rushes. Both their economy and military production boost makes them an aggressive civilization that has strong rushing capacity.",
+  "Aztecs possess some of the strongest infantry options in the game. In addition to their access to Eagle Warriors, Garland Wars gives all Aztec infantry +4 attack, which gives them an edge in melee fights. The unique unit Jaguar Warrior is a very potent infantry counter, thanks to its bonus attack. Atlatl gives their Skirmishers an extra +1 attack and +1 range, albeit lacking the last armor upgrade. The Aztecs are strong in the siege weapon department with Siege Rams, Siege Onagers, and Siege Engineers. Their Monks are the best in the game with access to all religious technologies and a stacking +5 hit points with every one researched, eventually gaining a monstrous 100 hit points when fully upgraded, though some of the technologies are very pricey (notably, Faith and Heresy).",
+  "Being a Native American civilization, they lack any access to the Stable (as well as every Stable unit apart from the Xolotl Warrior), Cavalry Archers (and its alternatives), and gunpowder units. The lack of the Halberdiers means that they are reliant on their Monks against enemy heavy cavalry. While their foot archers benefit from the Aztecs' economy, the lack of Thumb Ring and Ring Archer Armor hurts it overall. Their navy is weak, lacking the Galleon. Prior to The Last Chieftains, the lack of Cannon Galleons left their navy without the ability to harass enemy fortifications, though this is now mitigated by the presence of Catapult Galleons. Their defensive structures are below average, lacking all building hit point technologies and Keeps.",
+  "Overall, the Aztecs are great both on open and closed maps, thanks to a combination of strong military production and powerful options."
+ ],
+ "bonus": [
+  "#uu",
+  "Jaguar Warrior: Anti-infantry infantry",
+  "#ut",
+  "Atlatl: Skirmishers +1 attack and range.",
+  "Garland Wars: Infantry +4 attack.",
+  "#cb",
+  "Start the game with an Eagle Scout.",
+  "Villagers carry +3 extra resources.",
+  "All military units are created 15% faster.",
+  "Monks gain 5 HP for every researched Monastery technology.",
+  "Start with +50 gold.",
+  "#tb",
+  "Relics generate +33% gold."
+ ],
+ "historia": [
+  "Political control of the populous and agriculturally rich central valley of Mexico fell into confusion after 1100. Gradually assuming ever-greater power were the Aztecs, probably a northern tribe that had migrated to the valley and occupied a minor town on the shore of the great central lake. They were a society that valued the skills of warriors above all others, and this emphasis gave them an advantage against rival tribes in the region. By the end of the 15th century, the Aztecs controlled all of central Mexico as a military empire that collected tribute from rivals.",
+  "The Aztec culture drew upon the experience of those that came before it and invented little that was new. They had an advanced agriculture that supported a very large population. They built immense buildings of grand design and flourished in many arts. They were adept metal workers, but had no iron. Lacking any suitable draft animal, they made no motive use of the wheel. One of the distinctive features of the Aztec culture was its penchant for sacrifice. Aztec myths dictated that human blood be fed to the Sun to give it the strength to rise each day. Human sacrifices were conducted on a grand scale; several thousand in a single day were not uncommon. Victims were often decapitated or flayed, and hearts were cut from living victims. Sacrifices were conducted at the top of tall pyramids to be close to the sun and blood flowed down the steps. Although the Aztec economy was based primarily on corn (or maize), the people believed that crops depended on the regular provision of sacrificial blood. The incessant demand for sacrificial victims meant that the Aztecs tolerated loose control over satellite cities because frequent revolts offered opportunities for capturing new victims. During times of peace, \"garland wars\" were arranged strictly as contests of courage and warrior skill, and for the purpose of capturing victims. They fought with wooden clubs to maim and stun, rather than kill. When fighting to kill, the clubs were studded with obsidian blades. Despite their great agriculture and arts, the Aztecs appear in retrospect to have been a waning society. They passed on no significant technology or ideas of religion or political theory. Their civilization was brought to an abrupt end by the arrival of the Spanish in the early 16th century. Already devastated by European disease passed by early traders, they fell to a small Spanish army armed with steel weapons, firearms, and riding a few horses. The cruelty of the Aztecs contributed to their downfall by making it easy for the Spanish to enlist allies among the non-Aztecs in Mexico."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Standard Jaguar Warriors have 50 hit points.",
+    "(Elite) Jaguar Warriors have 10 (12) attack, a +10 anti-infantry bonus, and 0 base pierce armor.",
+    "With patch 1.0b, they gain a new civilization bonus: Loom is free."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Free Loom removed, start with +50 gold from the start instead.",
+    "Now start with an Eagle Scout instead of an Eagle Warrior.",
+    "Jaguar Warriors have more base pierce armor (0 → 1).",
+    "Elite Jaguar Warriors anti-infantry bonus increased (+10 → +11).",
+    "(Elite) Jaguar Warriors have more base pierce armor (0 → 1)"
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "With patch 4.8, the Demolition Raft and Demolition Ship were added to the technology tree.",
+    "With patch 4.8, the faster creation bonus no longer applies to Monks, and correctly benefits Genitours."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "With update 37650, military unit creation speed bonus decreased (18% → 11%).",
+    "With update 42848:",
+    "Villagers carry extra resource carry capacity decreased (+5 → +3).",
+    "Jaguar Warriors train faster (20 → 12 seconds)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005, Standard Jaguar Warriors have more hit points (50 → 65)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058:",
+    "(Elite) Jaguar Warriors have more base pierce armor (1 → 2).",
+    "Their 50 extra starting gold is received only after completing the first Town Center."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311, Devotion was introduced, which also increases Monk hit points (95 → 100)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283, Military units created faster civilization bonus increased from 11% to 15%."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "(Elite) Jaguar Warriors have 15 (19) attack and a +5 (+6) anti-infantry bonus.",
+    "The Jaguar Warrior gains an ability whereby its attack increases by 1 for every unit killed up to 4 units."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Aztecs gain access to Catapult Galleons."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Aztecs also appear as a playable civilization in Age of Empires III: The WarChiefs and as the Aztec pantheon in Age of Mythology: Retold - Obsidian Mirror.",
+  "The Aztec civilization's icon is modeled on an Aztec shield design depicted several times in the Codex Mendoza (1541), which was the Jaguar Warrior's shield design before the Definitive Edition.",
+  "The user interface image in the Definitive Edition displays the Aztec sun stone. The earlier artwork also depicts the same artifact, zooming in on the head.",
+  "Jaguar Warriors wear a different shield in the Definitive Edition, having a design similar to the Eagle Warrior's but with the background in the player's color instead of the foreground. These two designs also appear in the Codex Mendoza.",
+  "The Jaguar Warrior's original shield design is worn by the Xolotl Warrior and the hero Itzcoatl.",
+  "The presence of siege weaponry is anachronistic, but was intentionally left in due to the designers' limited time and other resources.",
+  "For years, the Aztecs were one of the strongest civilizations on both Arabia and Arena, as well as many other land maps because of their significant early-game bonuses which allowed them to be very flexible in the early game with a large military lead, which also lead them to be highly picked in most tournaments in the competitive scene or banned in the draft stage. This possibly explains the nerfs of their faster creation of military units, free Loom changed to +50 gold (thus removing their extra Villager lead), and the additional resources carried by Villagers. However, their unique unit, the Jaguar Warrior, was among the least used unique units, which also explains the big training time reduction introduced in update 42848, and the hit points for non-elite Jaguar Warriors and pierce armor increased in later updates.",
+  "The following heroes available in the Scenario Editor are themed on the Aztecs: Cuauhtemoc and Itzcoatl."
+ ]
+}

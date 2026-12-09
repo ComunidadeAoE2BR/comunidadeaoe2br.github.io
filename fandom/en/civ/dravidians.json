@@ -1,0 +1,77 @@
+{
+ "tipo": "civ",
+ "titulo": "Dravidians",
+ "url": "https://ageofempires.fandom.com/wiki/Dravidians",
+ "visao": [
+  "The Dravidians are a South Asian/Indian civilization introduced in Age of Empires II: Definitive Edition - Dynasties of India, representing various South Indian kingdoms and empires, including the Chola Empire, the Rashtrakutas, the Pandya dynasty, the Vijayanagara Empire, and the kingdoms of Sri Lanka. In the game, they focus on infantry and naval units.",
+  "The Dravidians have very strong infantry, with Barracks technologies at half price giving them an advantage in unit creation. Later in the game, Wootz Steel grants them an edge in their attack, and their Urumi Swordsman has great offensive capabilities. In addition to this, they have strong ranged units with fully upgraded Arbalesters and Hand Cannoneers, and faster-attacking Skirmishers and Elephant Archers. Their siege weapons have a significant wood discount and they are tied with the Ethiopians for the widest variety of siege units. Their defenses are strong, lacking only Architecture and Treadmill Crane. In terms of economy, they have a strong early game bonus thanks to their additional gather capacity for Fishermen and Fishing Ships. Their team bonus granting +5 population space per Dock allows them to start creating Fishing Ships earlier on maps like Nomad. They also receive wood upon advancing, which helps them in a variety of ways, be it building military buildings, producing archers or ships, or simply booming with multiple Town Centers.",
+  "The Dravidians have several big weaknesses, however. Their Stable units are lacking, with Light Cavalry and (non-Elite) Battle Elephants as their only Stable units, and neither Bloodlines nor Plate Barding Armor available. Although Medical Corps and Wootz Steel slightly compensate for their limited Stable, the former is too slow in its regeneration rate, while the latter does not compensate for the decreased durability, is expensive, and only obtainable late in the game. Their Monks are also underwhelming, as they lack Redemption, Illumination, and Fervor.",
+  "Overall, the Dravidians are solid on both water and land maps thanks to their early game bonuses, strong foot archers and infantry units, and strong rushing and booming capabilities. Their lack of good mobile units limits their raiding abilities."
+ ],
+ "bonus": [
+  "#uu",
+  "Urumi Swordsman: Infantry that can charge its attack to inflict additional damage with Area of Effect.",
+  "Thirisadai: Powerful warship that fires multiple projectiles.",
+  "#ut",
+  "Medical Corps: Elephant units regenerate 30 hit points per minute.",
+  "Wootz Steel: Infantry and cavalry attacks ignore armor.",
+  "#cb",
+  "Receive 200 wood when advancing to the next Age.",
+  "Fishermen, Oyster gatherers, and Fishing Ships carry +15.",
+  "Barracks technologies cost -50%.",
+  "Siege units cost -33% wood.",
+  "Skirmishers and Elephant Archers attack 25% faster.",
+  "#tb",
+  "Docks provide +5 population space."
+ ],
+ "historia": [
+  "While the Guptas ruled in the north, the southern half of the Indian subcontinent was ruled by a separate series of dynasties. One, the Chalukyas (6th-8th centuries AD) expanded south from the Deccan plateau and formed a large but far-flung and volatile dominion. As time wore on, a new power came into being: the Rashtrakuta dynasty (8th-10th centuries), which formed a considerably more powerful state. For generations, the Rashtrakutas vied with the Bengali Palas and the Gurjara Pratiharas for supremacy in the so-called Kannauj Triangle.Alongside the Rashtrakutas rose another entity, the Pandyas (6th-10th centuries) of south India. Under able rulers such as Kadungon and Srimara, the Pandyas ruled much of the coast along the Bay of Bengal, engaging at times – not always by choice – in the Kannauj Triangle rivalry. The region that they ruled was a prominent node along a healthy trade network spanning the Indian subcontinent and its surrounding oceans. However, both realms nearly faced ruin and narrowly avoided catastrophe when the Pala Emperor Devapala launched an ambitious campaign to the far south to expand his already vast realm. The power vacuum and instability created by this and other events directly enabled the rise to supremacy of another great power, the Chola Empire (9th-13th centuries). Although based primarily in southern India and Sri Lanka, the Cholas, led by intrepid rulers such as Rajaraja and Rajendra, expanded their sphere of influence northeast to coastal Bengal as well as to Southeast Asia. In one notable conflict, Rajendra Chola allied himself with Suryavarman I of the Khmer Empire to crush Srivijaya, a maritime empire based primarily in Sumatra and Malaysia. The Chola fleet was among the most powerful of its time, being meticulously organized and well equipped. Comprising a wide array of vessel types, it could crush enemy navies in small-scale engagements or swarm and overwhelm them with sheer numbers. Southern India was also remarkably technologically advanced. One of its more famous products was wootz, a predecessor of modern steel. Dravidian weapons fashioned of this substance were stronger, deadlier, and more durable than their counterparts elsewhere. This technology eventually spread along trade routes to the Middle East, where it became known as Damascus steel, and finally into Europe. Weaponry from this region was also innovative in nature: one prominent example is the urumi, a flexible blade that was wielded like a whip. Urumis had an uncanny ability to circumvent defenses and inflict dreadful lacerations. As the Chola Empire declined, a second wave of Pandya dominance replaced it. However, at this time further adversities emerged: scions of the Delhi Sultanate now made regular incursions south in an attempt to conquer the remainder of the Indian subcontinent. Nevertheless, a new power rose in response to these threats: the Vijayanagara Empire (14th-17th centuries). This formidable state harnessed the strengths of its predecessors, but would also import gunpowder weaponry from European merchants who frequented the region. Though successful for a while, Vijayanagara was eventually overwhelmed by the steady pressure of invasions from the north."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Upon release, the Dravidians inherit the older variation of the Indian team fishing bonus present since the HD Edition until update 36906 of the Definitive Edition: Fishermen and Fishing Ships carry +15 food. Their Castle and Wonder architecture is also inherited from the Indians.",
+    "The Dravidians lack access to Husbandry.",
+    "Upon release, they did not have access to the Bombard Cannon. With update 66692, it was added to their technology tree.",
+    "Upon release, there were several mismatches between given commands and the lines spoken by Villagers. With update 66692, this was fixed (the patch notes omit this).",
+    "Upon release, Medical Corps gave elephant units 20 hit point regeneration per minute and cost 350 food, 250 gold. With update 81058, Medical Corps gives elephant units 30 hit point regeneration per minute and costs 300 food, 200 gold.",
+    "With update 81058, Gambesons is added to their technology tree, and their siege weapons cost -33% wood."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 111772, Wootz Steel cost decreased from 750 food, 600 gold → 650 food, 550 gold.",
+    "With update 125283, Thirisadai base range increased from 6 → 7."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "(Elite) Urumi Swordsman attack increased from 8 (10) → 9 (11).",
+    "Urumi Swordsman movement speed increased from 1.05 → 1.1.",
+    "Husbandry added to the technology tree."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Dravidian civilization icon is very likely based on the maduvu, a traditional Tamil defensive weapon, but without the horns. The shield of one of the Dravidian unique units, the Urumi Swordsman, resembles the civilization's icon.",
+  "The Dravidian emblem in the user interface shows Nataraja, a depiction of the Hindu God Shiva as the divine cosmic dancer. The symbolism has been interpreted in classical Indian texts such as Unmai Vilakkam, Mummani Kovai, Tirukuttu Darshana, and Tiruvatavurar Puranam, dating from the 12th century CE (in the Chola Empire) and later.",
+  "In Dynasties of India, the Dravidians keep the Castle and Wonder models given to the Indians in Age of Empires II HD: Rise of the Rajas, along with their fisherman bonus. The Castle is based on the Golconda Fort in Hyderabad with some influences from fortresses in Karnataka, and the Wonder is the Brihadishvara Temple in Thanjavur, Tamil Nadu.",
+  "The Dravidians have the least diverse Stable after the three Native American civilizations (who cannot build Stables of their own). They are the only civilization that can create Battle Elephants but is unable to upgrade them to Elite, and they lack any Imperial Age Stable units. Finally, like the Vikings, they lack Bloodlines and Plate Barding Armor; Husbandry was initially unavailable too, but was later added to their tech tree with update 141935.",
+  "Historically, the Dravidians, especially the Tamils, had one of the most powerful elephant armies, helped by their access to the Sri Lankan subspecies of elephant which is the largest of Asian elephants. In comparison, in-game Dravidians have the weakest Battle Elephant, as they cannot upgrade to Elite and lack both Bloodlines and Plate Barding Armor, which hinders their Elephant units' durability.",
+  "The Dravidians are the first civilization introduced in the Definitive Edition with fully upgraded Arbalesters.",
+  "The Dravidians are the first civilization with a unique naval unit to have a complete Dock.",
+  "The Dravidians are the only civilization to lack both Castle Age Mining Camp technologies.",
+  "The Dravidians are very similar to the Vikings, as both combine powerful navy and infantry with a very weak Stable (with Battle Elephants in the Dravidians' case and Knights for the Vikings). They also have weak Monks, and both their naval unique units fire multiple projectiles. However, unlike Vikings, the Dravidians are good in trash wars.",
+  "Due to receiving extra wood every Age, having more efficient Fishing Ships and fishermen with a complete technology tree, possessing a team bonus that provides additional population from Dock, and getting Thirisadai as their unique ships, the Dravidians are one of the most powerful civilizations on water maps. However, they have much lower win rates in land maps because of their abysmal cavalry units, which make them extremely vulnerable against cavalry raiding. Nevertheless, because they receive a wood bonus whenever they reach new Age, the Dravidians get a significant economic advantage in the early game.",
+  "The Dravidians have the fewest horse-mounted units outside of Native American civilizations, only their Scout Cavalry line uses a horse.",
+  "The Dravidians are the only civilization that can never access the ram line outside of the Scenario Editor, as they are the only Indian civilization that lacks Redemption, which is required to convert siege units.",
+  "The Dravidians, along with the Saracens and Japanese, are one of the three civilizations that have access to both fully upgradable Champions and Arbalesters.",
+  "The following heroes available in the Scenario Editor are themed on the Dravidians: Amoghavarsha, General Araiyan, and Rajendra Chola.",
+  "The Dravidians' naval unique unit (Thirisadai) and a unique technology (Medical Corps) were based on fraudulent information on two Wikipedia pages, the Chola navy and Chola military, respectively. The claims about them have been removed from Wikipedia following an investigation.",
+  "The Dravidian fisherman bonus allows them to harvest food from fish at rates equivalent to a Dark Age farmer (accounting for time spent collecting wood for the Farm) at a range of approximately 15 tiles."
+ ]
+}

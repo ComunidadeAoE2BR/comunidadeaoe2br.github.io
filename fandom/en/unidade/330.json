@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Camel Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Camel_Rider",
+ "visao": [
+  "The Heavy Camel Rider (called Heavy Camel before the Definitive Edition) is a cavalry unit in Age of Empires II that can be upgraded from the Camel Rider at the Stable once the Imperial Age is reached. It excels at battling other cavalry, but is rather ineffective otherwise. Every civilization that has access to Camel Riders except for the Cumans can upgrade them to Heavy Camel Riders, but the upgrade to the Imperial Camel Rider is unique to the Hindustanis.",
+  "Gurjara Heavy Camel Riders are considered scout units, thus having a special toggle-able Auto Scout ability, and also being unable to attack timid huntables like Deer, which before an update[When?] was a restriction only on the starting Camel Scout. These do not apply to Heavy Camel Riders of other civilizations.",
+  "Heavy Camel Riders are a great counter to enemy cavalry. They perform better in combat than Halberdier, as they deal similar amounts of damage but are much more durable. Additionally, unlike Halberdiers, they can force engagements against enemy cavalry. They also fare well against enemy mounted archers due to their bonus damage, something the Halberdier line is unable to do. Camel units are the second fastest land unit type in the game, only superseded by light cavalry. However, the Spearman line has an additional attack bonus against elephants (about +100%), while also having a lower penalty against camels (-20% for the Spearman line, whereas the Camel Rider line has -50%). As such, the Spearman line is better against non-horse cavalry units. Against mounted archers, the Spearman line is prone to hit-and-run tactics (except by Elite Elephant Archers), and as such Camel Riders should be used against those. However, most of the time, the decision of which unit to use is made by the civilization's technology tree, since most Camel Rider civilizations either do not have Halberdiers (with the Gurjaras and Turks not even having the Pikeman) or their Halberdiers lack key technologies.",
+  "Since they have very low armor and base attack, they are not effective against anything else than mounted units, so it is wise not to send them against foot archers or infantry. Camel Riders are also ineffective against buildings and take extra damage from defensive structures (especially before The African Kingdoms). They also have a decently expensive cost of 55 food, 60 gold, especially when compared to the cheap Halberdier.",
+  "Compared to its predecessor, the Heavy Camel Rider has +20 hit points, +1 attack, and +9 anti-cavalry bonus damage. The latter in particular makes this upgrade paramount against enemy cavalry, and the inexpensive cost makes it worth picking up before other technologies.",
+  "A direct comparison is not useful since the units are too different. As such, this section helps which unit is better against the different unit types."
+ ],
+ "historia": [
+  "The heavy camel was an especially experienced warrior and camel rider who wore some armor. They were used by desert civilizations of the Middle East who fought against archers from the Byzantine Empire and horse archers raiding down from the steppes of Asia."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "The unit is named Heavy Camel.",
+    "Heavy Camels take 29 seconds to train.",
+    "Heavy Camels have a movement speed of 1.4.",
+    "Heavy Camels are in the cavalry armor class, thus taking bonus damage from anti-cavalry attacks.",
+    "Heavy Camels have 4 Line of Sight.",
+    "The upgrade from the Camel needs 125 seconds.",
+    "Chinese: The Chinese have access to the Camel Rider line."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Heavy Camels train in 22 seconds.",
+    "Heavy Camels have a movement speed of 1.45.",
+    "Heavy Camels are removed from the cavalry armor class, and put in the ship armor class (henceforth called the ship and camel armor class). Hence, they take new anti-ship (bonus damage from ships and defensive structures) and anti-camel attacks, the latter of which is almost half of anti-cavalry attacks. Heavy Camels also gain an attack bonus of +9 against this class.",
+    "Saracens: Zealotry introduced in the Imperial Age. It gives Heavy Camels +30 hit points."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "The upgrade from the Camel needs 105 seconds.",
+    "Upgrade cost to Imperial Camel is 1,200 food, 600 gold."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "The ship armor class is split in ship armor class and camel units armor class to make ships and defensive structures selectively good against ships only, but not against camels. Consequently, these attack bonuses against camels were reduced to 0 and +1 respectively."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.8, the Fishing Ship armor class is separated from the ship armor class. Heavy Camels have the same bonus against the new armor class as they do for the ship armor class."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "The unit is renamed to Heavy Camel Rider."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, Line of Sight is increased to 5.",
+    "With update 61321, the cost of Imperial Camel Rider research was reduced to 1,000 food, 500 gold.",
+    "Gurjaras: Only the Heavy Camel Rider upgraded from the starting Camel Scout has the Auto Scout ability."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjaras: With update 111772, all Heavy Camel Riders have the Auto Scout ability."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chinese: With update 141935, the Chinese lose access to the Camel Rider line."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Fishing Ship armor class is made redundant and Heavy Camel Riders no longer have any bonus against it."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Camel Rider is one of the few units whose availability among civilizations corresponds very well with real-world history. Camels were used by different armies between the Mediterranean Sea and India from antiquity to modern day. While it is not known if the Mongols, and Chinese used camels for combat, they certainly used camels for transporting ammunition, and for food, respectively. Cumans have no access to the Heavy Camel Riders in-game, possibly for balancing reasons.",
+  "The Far Eastern civilizations of the Mongols, Chinese, Cumans, and Tatars (the two latter originated from East Asia) would have been as likely to domesticate the lesser known of the two species of camel, the two-humped Bactrian Camel, native to the steppes of Central Asia, as the familiar Arabian one-humped dromedary; both would have been introduced by Silk Road traders.",
+  "While the Chinese lost the Camel Rider line, another Far Eastern civilization, the Khitans, have access to it. Although the Liao Empire was not suitable for camel breeding, the Kara Khitai who migrated to Central Asia may have utilized camels, albeit not mainly for military use. The Tanguts (another Sinosphere civilization that was incorporated with the Khitans), however, had historically utilized camels in warfare, including the use of catapults mounted on camels.",
+  "The Camel Rider line is one of three military units that do not make the usual military sound when created, the other being Trebuchets and Flaming Camels.",
+  "The Heavy Camel Rider makes the same sound effects as the Camel Rider from Age of Empires.",
+  "Even though they have \"heavy\" in their name, Heavy Camel Riders have no armor.",
+  "The Heavy Camel Rider's beta model was modified and reused for the Imperial Camel Rider in the Forgotten Empires mod until patch 3.5.",
+  "This beta sprite has the camel wearing a caparison. Although this is not the case in the final sprites, the icon for the Heavy Camel Rider upgrade still shows a camel with a caparison, and the icon for the Imperial Camel Rider upgrade shows the camel with caparison and armor.",
+  "The Camel Rider line units are the only common cavalry units that do not have any base pierce armor.",
+  "Despite lacking Blast Furnace, Gurjara Heavy Camel Riders might be the strongest Heavy Camel Riders in the game, as they deal 40% more bonus damage (which means they perform as good as Malian Heavy Camel Riders with Farimba, killing Paladins in 7 hits), cost the same amount of food as Byzantine Heavy Camel Riders after researching the Castle Age unique technology Kshatriyas, while having access to Bloodlines, extra melee armor with the Imperial Age unique technology Frontier Guards, and also training 25% faster thanks to the team bonus. However, it is necessary to invest a large amount of resources to upgrade the Camel Riders.",
+  "None of the civilizations introduced in The Conquerors and The Forgotten (the latter since Dynasties of India) have access to (Heavy) Camel Riders. Lack of Camel Riders in further expansions is not notable since they are region based, rather than generic.",
+  "All civilizations with access to Heavy Camel Riders have access to Husbandry as well."
+ ]
+}

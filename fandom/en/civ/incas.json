@@ -1,0 +1,158 @@
+{
+ "tipo": "civ",
+ "titulo": "Inca (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Inca_(Age_of_Empires_II)",
+ "visao": [
+  "The Inca (Incas before update 141935) are a Native American civilization introduced in Age of Empires II HD: The Forgotten based on the civilizations around the Andes in South America. They focus on infantry.",
+  "The Inca also appear as a minor civilization in Age of Empires III and a playable civilization in the Definitive Edition (where the minor civilization is renamed Quechua).",
+  "The Inca received a rework with the release of The Last Chieftains, to bring them in line with the new South American civilizations introduced in the expansion.",
+  "The Inca are an infantry civilization, which is boosted by their military food discount. While they lack Gambesons, the latter is mitigated by their access to Champi Warriors with Fabric Shields. The Kamayuk is a very versatile unit that is strong against most melee units (especially cavalry with a bonus against them) while being resistant against archers after their Fabric Shields technology. They also have all technologies for their foot archers and have access to the Slinger at the Archery Range, which is arguably better at countering infantry than the Hand Cannoneer and available in the Castle Age.",
+  "In the siege department, they are also very solid, only missing out on Siege Onagers and, logically, Bombard Cannons. Their Monks are solid, only lacking Fervor and Atonement. Their defenses are very good, as while they miss Architecture and Bombard Tower, the stone discount they get on all buildings makes up for this, and their Villagers are harder to raid as well. Their economy is very good, with a free Llama at the start giving them more food to collect before they have to farm and their House bonus means they save a lot of wood over the game.",
+  "However, while the Incan technology tree is very solid, the complete lack of cavalry is a major setback that they will have to be conscious about. They have fully-upgraded Galleons, and since The Last Chieftains, the presence of the Catapult Galleon makes up for lacking the Cannon Galleon line, allowing the Inca to compete on water maps.",
+  "All in all, the Inca are a very versatile civilization. Their wide array of offensive and defensive options, combined with a consistently strong economy, makes them unpredictable to play against."
+ ],
+ "bonus": [
+  "#uu",
+  "Kamayuk: Infantry wielding a long spear that allows attacking at range and attack bonus against cavalry.",
+  "#ut",
+  "Andean Sling: Slingers +1 attack and removes the minimum range from Slingers and Skirmishers.",
+  "Fabric Shields: Gives Champi Warriors, Kamayuks, and Slingers +1/+1 armor.",
+  "#cb",
+  "Military units cost -15%/-20%/-25%/-30% food in Dark/Feudal/Castle/Imperial Ages",
+  "Villagers benefit from Blacksmith infantry technologies starting in the Castle Age.",
+  "Houses and Settlements support 10 population.",
+  "Buildings cost -15% stone.",
+  "#tb",
+  "Start with a free Llama."
+ ],
+ "historia": [
+  "The Inca were the rulers of the last great Amerindian empire of South America, and the creators of the largest Pre-Columbian state of the Americas. Originally a small tribe from the Cuzco region of Peru, the Inca formed a kingdom that by the early 15th century became a major power in the central Andes. In 1438, their power was challenged by the Kingdom of the Chanca, whose leader disliked their growing cultural supremacy. The Inca repelled the Chanca invasion and, in response, went on a massive uninterrupted period of expansion that lasted for nearly a century.",
+  "In 1438, the Inca Empire was established by Pachacuti Inca in the aftermath of the failed Chanca invasion. Pachacuti was the youngest son of King Viracocha, ruler of the Inca since 1410. When Viracocha and his appointed successor, Inca Urqu, abandoned Cuzco amidst the invasion, Pachacuti and a few remaining troops defended the city. In the following years, the Inca emperor worked closely with his son, Topa Inca Yupanqui, teaching him the ways of war but neglecting his understanding of imperial administration. In turn, Topa Yupanqui became an even more efficient military leader, greatly expanding the size of the empire, but risking over-expansion. The Inca economy and society depended heavily on a pyramidal structure of power, whereby the elite redistributed the wealth of the empire to those who promised them allegiance. Those at the lowest end of the social pyramid were given enough to survive and protection from attacks as long as they did not break the three basic rules of 'Ama Suwa, Ama Llulla, Ama Qella' (Do not steal, do not lie, and do not be lazy). Moreover, the Inca Empire sat atop one of the world's largest reserves of gold and silver, making them one of the wealthiest civilizations of the world (if not the wealthiest) at the time. Rather than relying on brute strength or innovative technology, the Inca military outshone its enemies through effective military tactics, particularly rapid coordinated attacks, and by adapting their troops to the different terrains of western South America. Against the Huanca, the Inca used fast military attacks to catch them by surprise and prevent a long and difficult conflict. Against the Chimor Empire, a state which distinguished itself as holding the best metalworkers of Pre-Columbian America (and possibly the best armored troops in the New World prior to European arrival), the Inca used the desert terrain of the region to their advantage, cutting off rivers which fed water to the mighty Chimor capital of Chan-Chan and forcing its surrender. The Inca army was made up of the different civilizations that they conquered in their expansion, each bringing to battle their own weapons and skills. Thus, it was not uncommon to see the Inca imperial army outfitted with Amazon bowmen, Andean slingers, Chimor macemen, Cañari spearmen, and Aymara swordsmen, all led by the Inca elite as top officers. The Inca navy did not exist in a military aspect, though legends tell of the capability of their vessels to sail far into the Pacific Ocean, and archaeological evidence indicates that Andean civilizations relied heavily on the sea for survival. Recent research further reveals that the northernmost provinces of the Inca Empire traded with Mesoamerica. In 1527, the Pax Incaica, a long period of relative peace and prosperity maintained by Emperor Huayna Capac, ended with Huayna's unexpected death at the hands of smallpox, a disease unknown to the Inca. Smallpox and other European diseases ravaged the Inca Empire, killing most of its inhabitants. In 1529, a practically leaderless empire fell into civil war as the sons of Huayna Capac, prince Huascar and his half-brother Atahualpa, fought for control of the state. Amidst this chaos, Francisco Pizarro and a group of conquerors from Spain arrived at the coasts of Peru with the intention of acquiring the legendary wealth of the Inca. The Inca Empire ceased to exist in 1533, when victorious Atahualpa was captured by Pizarro and executed despite fulfilling his ransom of two large rooms filled with gold and silver. The Spaniards used treacherous diplomacy to ally themselves with the conquered peoples of the Inca Empire (particularly the Huanca), who in turn provided them with the number of forces that they needed to overcome the Inca. Yet, the Inca civilization continued until 1572, taking advantage of ongoing internal disputes between the Spanish conquerors. Although later attempts were made to recreate the fallen Inca Empire, never again would an Amerindian-led Andean civilization rise to regain the ancient glory of the Inca."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "The civilization is introduced as Incas.",
+    "They use the Mesoamerican architecture set and have access to the Eagle Scout and Militia lines. Additionally, they have access to the Mill, Mining Camp, and Lumber Camp.",
+    "Their unique units are the Kamayuk and the Slinger.",
+    "Couriers gives +10% movement speed to the Kamayuk, Slinger, and Eagle Scout lines."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Keep, Guilds, Block Printing, and Thumb Ring are added to the technology tree.",
+    "Couriers gives +1/+2 armor instead of +10% movement speed.",
+    "Slingers no longer require a Castle.",
+    "The upgrade to the Elite Kamayuk costs less (1,000 food, 600 gold → 900 food, 500 gold).",
+    "(Elite) Kamayuks have +4 (non-Elite)/+6 (Elite) attack against Camel Units.",
+    "With patch 4.8:",
+    "Kamayuks move faster (0.95 → 1).",
+    "Kamayuks gain +20 attack against Elephant Units."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.7, (Elite) Kamayuks now have more anti-camel bonus damage (+4 (non-Elite)/+6 (Elite) → +6/+10).",
+    "With patch 5.8, Couriers' cost increased (400 food, 200 gold → 600 food, 600 gold)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Slingers' attack decreased (5 → 4).",
+    "Xolotl Warriors and Supplies added.",
+    "Couriers renamed to Fabric Shields."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 47820, Villagers are only affected by Blacksmith technologies starting in the Castle Age."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005, Non-Elite Kamayuks have more hit points (60 → 70) and melee armor (0 → 1)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, their team bonus is replaced with Spearmen and Skirmishers +2 LOS (from Farms being built 100% faster).",
+    "With update 81058:",
+    "New civilization bonus: Military units cost -15%/-20%/-25%/-30% food in the Dark/Feudal/Castle/Imperial Ages.",
+    "Slingers:",
+    "Base food cost increased (30 food → 40 food), in practice causing them to cost 28 food in the Imperial Age while leaving them the same in the Castle Age.",
+    "Andean Sling now additionally provides +1 attack to Slingers.",
+    "Fixed an issue where Slingers incorrectly gained attack speed from Thumb Ring.",
+    "The fire version of the Slinger's projectile which is used after Chemistry is researched was added.",
+    "Supplies removed from the Incan technology tree.",
+    "(Elite) Kamayuk base food cost increased (60 food → 65 food), though the new bonus means they are still cheaper (60 food (all Ages) → 49 food (Castle Age)/46 food (Imperial Age)).",
+    "\"Spearmen and Skirmishers +2 Line of Sight\" team bonus removed.",
+    "\"Start with a free Llama\" civilization bonus converted to the team bonus.",
+    "Their stone discount does not apply to their starting Town Center."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311:",
+    "Military unit food discount reduced to 10%/15%/20%/25% in the Dark/Feudal/Castle/Imperial Ages. However, this change was not reflected in the technology tree UI until update 153015.",
+    "(Elite) Kamayuk base food cost decreased from 65 food to 60 food. Due to the military units food discount, they cost 48 food in the Castle Age and 45 food in the Imperial Age."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 107882, fixed a bug where the food discount was not resulting in correct cost values for Eagle Warriors and the Skirmisher line (new food costs: 21/20/19 food in the Feudal/Castle/Imperial Age)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "The civilization is renamed to Inca."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123:",
+    "The Inca use the South American architecture set.",
+    "They lose access to the Eagle Scout and Militia lines, but gain access to the Champi Scout line and Catapult Galleon.",
+    "They lose access to the Mill, Mining Camp, and Lumber Camp, but gain access to the Settlement.",
+    "The Slinger is now a regional unit available to all South American civilizations.",
+    "The military unit food discount is reduced to 5%/10%/15%/20% in the Dark/Feudal/Castle/Imperial Ages.",
+    "Fabric Shields provides +1/+1 armor to the Kamayuk, Slinger, and Champi Scout lines.",
+    "The Inca Monk uses a new set of sprites and the female Villager's dialogue lines.",
+    "With update 170934, the Inca Monk now uses its own set of dialogue lines.",
+    "With update 177723:",
+    "The military unit food discount is reverted to 15%/20%/25%/30% in the Dark/Feudal/Castle/Imperial Ages.",
+    "(Elite) Kamayuks have a base cost of 70 food, 30 gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Incan civilization icon is based on a hualcanca (Incan shield). The same type of shield is borne by the Slinger, the Elite Champi Warrior, and the Guecha Warrior.",
+  "The user interface image displays Viracocha, the great creator god in Incan mythology.",
+  "When playing on Nomad mode, the free Llama is spawned at the first Town Center built.",
+  "The following heroes available in the Scenario Editor are themed on the Inca: Huayna Capac, Pachacuti, Cusi Yupanqui, and Topa Yupanqui.",
+  "The Inca were considered for inclusion in The Conquerors, but dropped during development because of challenges in developing a unique architecture separate from the Aztecs and Maya, and difficulties in making a third distinctive civilization with no cavalry.",
+  "Inca were considered as a playable civilization in Age of Empires III: The WarChiefs, but were scrapped due to time and art constraints. Later, the Inca were announced as one of two new civilizations in Age of Empires III: Definitive Edition.",
+  "The Inca male Villager voices were spoken by Bert \"Cysion\" Beeckman, the founder of Forgotten Empires.",
+  "During the beta, Inca buildings cost -20% stone, and their units' voice was mostly different from now. They started with a Turkey instead of a Llama.",
+  "Thanks to the Blacksmith infantry technologies affecting Villagers and the stone discount of towers, some players adopted the \"Inca Noboru rush\" (named after its creator), which involved tower rushing the opponent with armored Villagers in the Feudal Age. This was viewed as one of the most annoying strategies to counter because the Inca Villagers could tank up to 40 Villager hits, which put them at a significant advantage to both rushing and defending themselves. This led to moving the bonus effect to the Castle Age in update 47820.",
+  "The Inca and Sicilians are the only civilizations to have their team bonus changed twice.",
+  "One of the Inca AI player names, Huayna Capac, appears as the AI personality of the Inca in Age of Empires III: Definitive Edition.",
+  "Before update 81058, the Inca were the only civilization that had access to all Barracks units and technologies. However, with the introduction of the new civilization bonus where military units cost less food per age, the Inca lost access to Supplies, and thus also could not get access to the new technology Gambesons. Due to this, Inca no longer have this title. Even after the removal of Supplies, the Inca did not receive Gambesons.",
+  "Since The Last Chieftains, the Inca are the only South American civilization which:",
+  "Has only one unique unit",
+  "Has all non-cavalry Blacksmith technologies",
+  "Can upgrade their Stone Walls into Fortified Walls",
+  "Excluding European colonies, the Inca were the first civilization portrayed in Age of Empires II that ruled territories in the southern hemisphere. They were joined later by the Malay, Tupi, and Mapuche.",
+  "The Mesoamerican building set in the Feudal Age, originally used by the Inca, resembles real-life Inca architecture even though the Inca were added after The Conquerors."
+ ]
+}

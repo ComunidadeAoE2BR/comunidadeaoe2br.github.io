@@ -1,0 +1,103 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Warrior (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Warrior_(Age_of_Empires_II)",
+ "visao": [
+  "The Eagle Warrior is an infantry scout unit in Age of Empires II: The Conquerors that can be upgraded from the Eagle Scout at the Barracks once the Castle Age is reached. It is a regional unit, available only to the Aztecs and Maya.",
+  "Eagle Warriors replace the cavalry for the Native American civilizations. Consequently, the Aztecs and Maya start the game in The Conquerors with an Eagle Warrior as a scout. Since The Forgotten, they have to be upgraded from their newly introduced predecessor, the Eagle Scout. As a consequence, the Eagle Scout replaces the Eagle Warrior as the starting scouting unit for the Native Americans. All Eagle Warriors have a special toggle-able Auto Scout ability. Eagle Warriors also cannot attack timid huntables like Deer, which before an update[When?] was a restriction only on the starting Eagle Scout.",
+  "Eagle Warriors move quickly and have a long Line of Sight, increased conversion resistance, and an attack bonus against Monks. They also have an attack bonus against siege weapons and a small anti-cavalry bonus. However, almost every other infantry unit deals bonus damage against Eagle Warriors. Essentially, they help compensate for the Aztecs' and Maya's lack of cavalry.",
+  "Compared to the Eagle Scout, the Eagle Warrior has +1 pierce armor and slightly higher hit points, for a reasonable price, making it a useful but not crucial upgrade.",
+  "In the Castle Age, of the two civilizations with access to them, the Aztecs have a 15% faster creation, whereas the Mayan Eagle Warrior is generic. However, both civilizations will use them to a decent extent, though the Mayan Plumed Archers give them competition for a raiding unit."
+ ],
+ "historia": [
+  "The Aztecs prized fighting skills, and soldiers earned increased status in society through distinction in combat and promotion in rank. One of the higher ranks was that of Eagle Warrior. These fighters wore great colorful headdresses made of eagle feathers and costumes that enhanced their military bearing. Because they were lightly armored and unencumbered, they were able to move quickly. They were the fast, light troops of the Aztec armies, quickly pouncing on enemies. However, they proved to be at a great disadvantage in combat against Europeans wearing steel armor and using steel weapons. The best of the Eagle warriors were promoted to Elite status. These were the champions of the Eagle Warrior formations and led the attempts to disable and capture enemies."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "The Eagle Warrior is the starting scouting unit for the Native American civilizations and costs 20 food, 50 gold.",
+    "Eagle Warriors have 4 melee attack before the Castle Age, and 7 melee attack since the Castle Age, 50 hit points, 2 pierce armor, take 35 seconds to train, move at a speed of 1.1, and have an attack bonus of +2 vs. cavalry upon reaching the Castle Age.",
+    "Eagle Warriors have a conversion resistance level of 8 (which reduces the chances of conversion reduced from standard 25% to 3%)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "The Eagle Warrior receives a predecessor, the Eagle Scout, and hence loses its status as starting scouting unit.",
+    "Since Eagle Warriors become available in the Castle Age, they always have 7 melee attack.",
+    "Eagle Warriors have 55 hit points, 3 pierce armor, train in 32 seconds, and have an attack bonus of +3 vs. cavalry always, and also +1 vs. camel units and ships.",
+    "The upgrade to the Eagle Warrior costs 300 food, 200 gold.",
+    "Eagle Warriors reskinned.",
+    "Inca:",
+    "The Eagle Warrior is available.",
+    "Couriers gives Eagle Warriors +10% movement speed."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "The upgrade to the Eagle Warrior costs 200 food, 200 gold.",
+    "Eagle Warrior speed changed from 1.1 to 1.2.",
+    "Inca: Couriers gives +1 melee / +2 pierce armor instead of +10% movement speed."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.7:",
+    "Eagle Warriors move at a speed of 1.15.",
+    "Eagle Warriors training time reverted to 35 seconds.",
+    "Eagle Warriors have +2 attack vs. camel units.",
+    "With patch 5.8, the Fishing Ship armor class is separated from the ship armor class. Eagle Warriors have the same bonus against the new armor class as they do for the ship armor class."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Inca: Couriers renamed Fabric Shields."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005, Eagle Warriors have the standard conversion resistance (level 0), but take +4 minimum seconds to convert."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058, Eagle Warriors cost 25 food, 50 gold."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311:",
+    "The Eagle Warrior conversion time modifier changed to +3 min/+1 max in-line with other conversion-time related changes, ensuring that they retain the 8 to 10 seconds conversion-time range.",
+    "Eagle Warriors gain a conversion resistance level of 2 (which reduces the chances of conversion reduced from standard 38% to 19%)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "With update 162286, Eagle Warrior cost 20 food, 50 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123:",
+    "Inca: They lose access to the Eagle Warrior.",
+    "The Fishing Ship armor class is made redundant and Eagle Warriors no longer have any bonus against it."
+   ]
+  }
+ ],
+ "trivia": [
+  "In a current bug, the Eagle Warrior is unavailable in the original game data set in Age of Empires II: HD Edition. It is replaced with the Eagle Scout from the expansions, despite the unit not existing in the original game. It can be upgraded straight to the Elite Eagle Warrior in the Imperial Age.",
+  "This is because during the development of the Age of Empires II: Forgotten Empires, the Eagle line was Eagle Warrior → Heavy Eagle Warrior (new) → Elite Eagle Warrior. The nomenclature was changed to Eagle Scout → Eagle Warrior → Elite Eagle Warrior, causing confusion regarding the name Eagle Warrior, even happening in the original game data set of the HD Edition.",
+  "The unit's shield, as well for its Elite upgrade, is modeled on an Aztec shield design depicted several times in the Codex Mendoza (1541).",
+  "The historical Eagle Warriors were unique to Aztec civilization and ranked equal to the Jaguar Warriors, both known collectively as cuāuhocēlōtl, from cuāuh- \"eagle\" and ocēlō- \"jaguar\". Eagle Warriors and Jaguar Warriors differed only in their attire and religious functions; their military functions were exactly the same. The Eagle Warriors in-game counterparts were \"demoted\" to scouts and grunts trainable from all Native American Barracks (Mesoamerican Barracks since The Last Chieftains), likely in order to give those civilizations access to generic substitutions for cavalry.",
+  "However, on the Gate of the Sun of the Tiwanaku civilization (whom the Incas are heirs of), the god Wiracocha is shown with two \"bird-men\": one is the Chasqui \"messengers\" while the other represented the conquering \"Condor Warrior\". Since The Last Chieftains, the Incas no longer have access to the Eagle Warrior."
+ ]
+}

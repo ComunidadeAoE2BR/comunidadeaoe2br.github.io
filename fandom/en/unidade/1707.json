@@ -1,0 +1,45 @@
+{
+ "tipo": "unidade",
+ "titulo": "Winged Hussar (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Winged_Hussar_(Age_of_Empires_II)",
+ "visao": [
+  "The Winged Hussar is a light cavalry unit in Age of Empires II: Definitive Edition - Dawn of the Dukes that is upgraded from the Light Cavalry for the Lithuanians and the Poles once the Imperial Age is reached. It is a unique upgrade to the Light Cavalry which replaces the Hussar upgrade.",
+  "Like all other unique upgrades, the Winged Hussar does not have an Elite version.",
+  "The Winged Hussar may seem like a regional unit, but they are officially described as a unique unit available to two civilizations, the Poles and the Lithuanians, which together represent the historical Polish-Lithuanian Commonwealth.",
+  "The Winged Hussar has the same advantages as the normal Hussar (i.e., high speed, decent pierce armor, high Line of Sight, innate resistance to conversion, and an attack bonus against Monks), but with a bit better versatility. The upgrade also improves the other non-listed stats the Light Cavalry line has. It has an attack bonus of 14 against Monks, 4 more than Light Cavalry's and 2 more than the Hussar's. In addition, the Winged Hussar also has a +4 attack bonus vs. Gunpowder Units which none of the other Scout Cavalry line units have. Secondly, Winged Hussars and normal Hussars also have a slightly higher attack speed, attacking once every 1.9 seconds, compared to the Light Cavalry attacking once every 2 seconds. Due to their faster and better attack, a Winged Hussar without Bloodlines can defeat a Light Cavalry with Bloodlines without problem. Winged Hussars also retain the increased conversion resistance of the Light Cavalry line against Monks. They need a minimum of 8 conversion cycles to convert, while other units need 4. Compared to their predecessor (the Light Cavalry) and their alternative (the Hussar), Winged Hussars have:",
+  "At first glance, it is easy to dismiss the Scout Cavalry line's usefulness as combat units, but the Winged Hussar's main advantages are its speed and affordability. Winged Hussars can be used to skirmish small towns and small armies before they can become a real threat, they can defend against small attacks from siege weapons, and are adept at destroying small armies of archers, since they move fast and have decent pierce armor. Winged Hussars are also the cavalry mainstays of the Poles and Lithuanians when gold is scarce. As trash units, they become especially important in the late game when players must rely on their wood and food economy. They form a classic tactical rock-paper-scissors with other trash units by countering Elite Skirmishers and being countered by Halberdiers. The Winged Hussar is great when facing gunpowder units due to its small, but useful, attack bonus.",
+  "Since this unit is only available to the Lithuanians and Poles, there are certain differences that may make its use slightly different. First of all, Polish Winged Hussars have +1 attack vs. archers due to their team bonus. However, the lack of Plate Barding Armor makes them more vulnerable against arrow-fire. They also benefit from their unique technology Lechitic Legacy which gives them blast damage, making their Winged Hussars highly effective in mass battles. Polish Winged Hussars also have access to Blast Furnace, which makes them shine in hand-to-hand battles. For the Lithuanians, despite lacking Blast Furnace, their Winged Hussars have Plate Barding Armor and Heresy, making them more resilient in general, especially against archers, and better against Monks. The Lithuanian Winged Hussars are much closer to generic Hussars than the Polish or even Mongol Hussars are.",
+  "Despite the Lithuanians not being a specialized Cavalry Archer civilization, they can still employ a Winged Hussar-Cavalry Archer strategy, since Cavalry Archers cost wood and gold, while Winged Hussars need just food. However, this strategy will be slightly suboptimal, as the Lithuanians lack Parthian Tactics, which will not matter much when the Winged Hussars are used properly as meatshields. This is even weaker for the Poles, since they lack both Cranequins and Ring Archer Armor for their Mounted Crossbowmen, and Plate Barding Armor for their cavalry. For the Poles, Arbalesters can be mixed in with their Winged Hussars to pick off enemy Halberdiers, while for the Lithuanians, Hand Cannoneers can be mixed to fill in the same role, albeit at the cost of food. These are suboptimal compositions, since both these units will slow down the army."
+ ],
+ "historia": [
+  "The Polish Hussars, or Winged Hussars, were one of the main types of Polish cavalry in Poland and in the Polish–Lithuanian Commonwealth between the 16th and 18th centuries.",
+  "Modeled on the Hungarian Hussars, Poland's early Hussars were light cavalry units of exiled Balkan warriors who came to Poland as mercenaries in 1503. Following the military reforms of the Polish king and Grand Duke of Lithuania Stephen Báthory (r. 1576–1586), the Polish military adopted the Hussar unit and transformed it into a heavily-armored shock cavalry. The husaria banners and units participated in the largest cavalry-charge in history at the Battle of Vienna in 1683 and ranked as the elite of Polish cavalry until their disbandment in the 1770s."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Lithuanians: Winged Hussars replaced Hussars as the upgrade to the Light Cavalry.",
+    "Initially, Winged Hussars have a conversion resistance level of 8 (which reduces the chances of conversion from the standard 25% to 3%). With update 56005, Hussars have the standard conversion resistance (level 0), but take +4 minimum seconds to convert."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311:",
+    "The Winged Hussar conversion time modifier changed to +3 min/+1 max in-line with other conversion-time related changes, ensuring that they retain the 8 to 10 seconds conversion-time range.",
+    "Winged Hussars gain a conversion resistance level of 2 (which reduces the chances of conversion reduced from standard 38% to 19%)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Despite being independently available to more than one civilization, viz. the Lithuanians and the Poles, the Winged Hussar is described as a unique unit in their technology trees and the civilization selection screen, rather than regional units. Winged Hussars are also available only for these two civilizations in full tech tree mode, unlike regional units which become unlocked for all civilizations.",
+  "As unique upgrades, Winged Hussars also do not have the Unique Units armor class, so they do not take additional damage from Samurai.",
+  "Neither the Poles nor the Lithuanians can fully upgrade their Winged Hussars. The Poles lack Plate Barding Armor, while the Lithuanians lack Blast Furnace since update 51737.",
+  "This was a design choice, incorporating the need for Lithuanians losing Blast Furnace due to their Relic bonus for heavy cavalry. Hence, the Winged Hussars without Blast Furnace have the same attack as Hussars with Blast Furnace.",
+  "The Polish Winged Hussar is tied with the Burmese Halberdier for the fourth highest attack of all trash units (with 13 attack), being beaten by the Elite Magyar Huszar with Corvinian Army, the Malian Light Cavalry with Farimba (both with 14 attack), and the Malay Two-Handed Swordsman with Forced Levy (with 16 attack).",
+  "Internally, the game treats the Winged Hussar as an upgrade to the Hussar, just like how Hussars are also an upgrade to Scout Cavalry. Researching Winged Hussar upgrades all Hussars to Winged Hussars, but not vice versa. Since neither civilization has access to the Hussar, it is more of a Scenario Editor thing. All Hussar bonuses (like Turk +1 pierce armor and Mongol +30% hit points) affect Winged Hussars, too.",
+  "All in-game \"hussar\" units have ornamental wings.",
+  "The Winged Hussar's attack bonus vs. gunpowder units is a nod to the victory of the Polish-Lithuanian Commonwealth against the Ottoman Empire in the Battle of Vienna, in which the former charged a contingent of Winged Hussars against the gunpowder Ottoman Empire."
+ ]
+}

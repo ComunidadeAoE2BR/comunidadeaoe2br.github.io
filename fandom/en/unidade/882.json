@@ -1,0 +1,84 @@
+{
+ "tipo": "unidade",
+ "titulo": "Condottiero (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Condottiero_(Age_of_Empires_II)",
+ "visao": [
+  "The Condottiero (plural Condottieri) is the second unique unit of the Italians and their allies in Age of Empires II HD: The Forgotten. A quick infantry unit which counters gunpowder units, it can be trained at the Barracks upon reaching the Imperial Age. In The Forgotten, a Castle was also required in order to train Condottieri. This requirement was removed in The African Kingdoms. Unlike most unique units, they do not have an Elite upgrade.",
+  "The Condottiero has a large attack bonus against gunpowder units, and bonus armor which negates 10 anti-infantry attack from gunpowder units (viz. attack bonuses of Hand Cannoneers, Organ Guns, and Grenadiers). Thus, Condottieri are an effective counter for armies of Janissaries, Grenadiers, or Hand Cannoneers when matched up close. In addition, Condottieri trade effectively against Halberdiers and Heavy Camel Riders, which are common auxiliary forces to protect gunpowder units and take down cavalry.",
+  "Condottieri move fast and have good hit points for an infantry unit. They are also created quite quickly and do not need to be upgraded, which makes them very easy to mass when needed. Their comparatively high gold cost, however, makes them an expensive unit to field and sustain in the long run. Elite Skirmishers are much more efficient at dealing with foot or mounted gunpowder units on a cost basis, though they will struggle against gunpowder siege units. Siege units excel in general combat against ranged units, which again limits the Condottiero's use to an emergency counter to gunpowder.",
+  "Condottieri can be used as an expensive substitute for Champions. This can occur in situations where the player does not have the Champion upgrade at the ready or if the player's civilization does not have access to them (Bulgarians, Ethiopians, Huns, Khmer, Malay, Maya, Tatars, and especially Persians and Jurchens; the former lack the Two-Handed Swordsman upgrade, while the latter do not even get the Long Swordsman upgrade). On the other hand, Condottieri can be a huge power spike during early Imperial Age, though as already mentioned, they are less and less cost efficient as time goes on. In some cases, the Condottieri can be used as an expensive substitute for the Hussar owing to its fast speed and decent hit points for civilizations with poor cavalry, like Koreans, Malay, and Vikings, where it can be used to counter siege units and Elite Skirmishers, and occasionally for raiding.",
+  "Condottieri can be used against Elite Eagle Warriors simply because of their ability to force engagements and win cost-effectively despite the lack of attack bonuses. The fact that they come fully upgraded helps their cause further, unlike the Swordsman or Scout Cavalry lines.",
+  "Even for civilizations that have access to great Champions or Two-Handed Swordsmen (Malay and Bulgarians), substituting or supplementing them when enemies use many gunpowder units should be considered. For example, an interesting play would be to couple Malian Condottieri with Gbetos, both possessing great mobility to raid enemy positions and supplement each other's weaknesses; Gbetos add firepower, whereas Malian Condottieri are tasked with shielding Gbetos against enemy ranged units. Although in more general situations, Elite Skirmishers would be more cost-effective, since they effectively counter all gunpowder units (except siege) as well as the Arbalester, to which the Condottiero has little defense with no base pierce armor.",
+  "A practical, general example would be a scenario where the player has previously built several Barracks to train Halberdiers against a cavalry civilization, and in this case, the opponent has chosen Hand Cannoneers as a counter. In this instance, if the player can afford the gold cost but is unable to train Skirmishers right away, training some Condottieri in order to diversify and gain a slight edge in battle is recommended, taking advantage of the Condottiero's beefier stats. But as the player's gold starts draining out, Condottieri might be a dangerous choice for the player's economy, especially when the opponent can easily switch to other ranged units.",
+  "Condottieri are extremely good for landings on water maps. They require no unit upgrades, unlike Champions, which is especially relevant, as players are less likely to have them for land units when the navy is the main focus. They have a reasonably fast movement speed, and are created at the Barracks, with its relatively cheap cost and fast construction time. They have no real counters the defending player has access to, and they have a fast training time. They can easily kill Villagers with Loom, needing only 5 hits even without technologies, and 4 with Forging, which only costs 150 food, and can chase Villagers down with their relatively fast movement speed. They can even easily kill off defending troops, as they will almost certainly have no unit upgrades, making the Condottiero trade efficiently with them, even with defender's advantage. Their fast training time also means they can easily outnumber the defending troops for even more efficient trades.",
+  "For the strategy of landing, the Italians have access to all of the Blacksmith technologies and are only lacking Gambesons as a technology for Champions at the Barracks. This is important, as the Feudal and Castle Age technologies are often extremely cheap for the Imperial Age, especially Forging and Scale Mail Armor. These can be used to create an arms race against the player defending from the landing, while not significantly slowing down the Italians getting important technologies like Chemistry (which unlocks Cannon Galleons), Elite Cannon Galleon, Galleon, and Shipwright to make a late game navy. A landing with Condottieri threatens to win the game by itself and even if it fails in that, it is likely to make the defending player invest much more in defense than the cost of the landing, and it takes away attention away from micro on the water.",
+  "Finally, their ability to be trained without upgrades upon reaching the Imperial Age makes them a suitable counter to the Fast Imperial Age into gunpowder units strategy, especially on closed maps like Arena, where it is common that battles initially happen between small groups of powerful units. Here, training just a few Condottieri to take down enemy Bombard Cannons can inflict tremendous damage on the opponent. In other cases, the mere presence of an Italian player can be a strong deterrent against the creation of gunpowder units, in order to prevent a disastrous scenario.",
+  "Condottieri are basically a lighter version of the Swordsman line, and as such are more susceptible in direct combat. Heavy cavalry (like Boyars) and heavy infantry (like Serjeants) can devastate them. Since they are also a unique unit, Samurai are extra threatening as well."
+ ],
+ "historia": [
+  "The term Condottiero meant \"contractor\" in Renaissance Italian and was synonymous with the modern English title of \"mercenary captain\".",
+  "Historically, the Italian Condottieri were the leaders (or warlords) of the professional, military free companies (or mercenaries) contracted by the Italian city-states and the Papacy, from the late Middle Ages and throughout the Renaissance. Although in-game Condottieri fight on foot, historical Condottieri fought mainly on horseback, as the troops they commanded consisted mainly of heavily-armored, mounted men-at-arms."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Condottieri require a Castle in order to be trained.",
+    "Condottieri have 9 attack and 1 speed.",
+    "Condottieri have 1 pierce armor.",
+    "Condottieri train in 11 seconds.",
+    "Condottieri resist all anti-infantry attacks by 10.",
+    "Italians: Pavise affects foot archers only."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Condottieri no longer require a Castle.",
+    "Condottieri have 10 attack and 1.2 speed.",
+    "With patch 4.8, Condottieri train in 13 seconds.",
+    "Arson introduced.",
+    "Malians: On release, Condottieri incorrectly do not benefit from the civilization bonus and do not get any bonus pierce armor due to a bug. With patch 4.8, this was corrected, with Condottieri benefiting from the civilization bonus and obtaining +3 pierce armor."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.7, Condottieri have 9 attack, 0 pierce armor, and train in 18 seconds.",
+    "With patch 5.7, Condottieri are given their own Condottieri armor class that essentially causes the Condottiero to resist bonus damage only from gunpowder units (+10 armor), but not from other anti-infantry attacks."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Tracking removed; all infantry instantly receive +2 Line of Sight upon reaching the Feudal Age.",
+    "With update 39284, Condottieri have 10 attack.",
+    "Italians: With update 39284, Pavise also affects Condottieri."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Byzantines: With update 73855, an issue where Standard Cataphracts with Logistica were dealing less than intended damage to Condottieri was fixed."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, the implementation of the Condottiero armor class and Condottieri's infantry armor class were changed. Now, the unit does not have +10 armor against anti-infantry attacks, but gunpowder units with anti-infantry attack bonus have an equal negative attack against the Condottiero armor class."
+   ]
+  }
+ ],
+ "trivia": [
+  "Condottieri are one of only four non-shock infantry units that do not get an attack bonus against shock infantry, the other being the Kamayuk, the Militia, and the Dismounted Konnik.",
+  "The Japanese Condottiero is tied with the Samurai and the Bulgarian Hussar with Stirrups as the melee unit with the second fastest attacking rate, attacking once every 1.43 seconds, being only beaten by the Bulgarian Cavalier with Stirrups, that attacks once every 1.35 seconds.",
+  "With update 141935, the Celtic Condottiero is the fastest infantry unit the game at 1.44 tiles/s, barely ahead of the Elite Eagle Warrior with Squires at 1.43 tiles/s.",
+  "With 110 hit points, the Armenian Condottiero is tied with the Elite Teutonic Knight as the foot soldier with the second highest hit points, only behind the Warrior Priest.",
+  "Before patch 5.7, the Gothic Condottiero was the third fastest training unit in Age of Empires II, after the Elite Shotel Warrior and the Karambit Warrior.",
+  "The Condottiero is the first non-unique upgrade unique unit that is trained at the Barracks unconditionally (ignoring Age conditions). It is joined by the Flemish Militia and the Jian Swordsman. Among all unique units, it is the second, preceded by the Huskarl after researching Anarchy, and followed by the Flemish Militia after researching Flemish Revolution (from update 81058 to update 141935), the Legionary, the Flemish Militia unconditionally (since update 141935), and the Jian Swordsman.",
+  "The Condottiero is one of just three unique units that are a team bonus (the others being the Genitour and the Imperial Skirmisher). All three civilizations that provide these units are supposed to be great support civilizations.",
+  "The Malian Condottiero is often nicknamed \"Condoskarl\" due to the extra pierce armor, being able to counter foot archers while also excelling against gunpowder units and raiding.",
+  "Before update 56005, Viking Condottieri have 97 hit points. This is because of the rounding happening after every calculation of the original Viking infantry hit point bonus which was stacked. This is corrected in update 56005 when the bonus was made a flat +20%.",
+  "Though the historical Condottieri were commanders of mercenary companies in medieval Italy, the actual in-game unit may be based on the sword-and-buckler-equipped \"rodelero\" (Italian: rotellieri) troops that were first developed in Italy as a means to break apart pike formations."
+ ]
+}

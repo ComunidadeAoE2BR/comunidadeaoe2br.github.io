@@ -1,0 +1,45 @@
+{
+ "tipo": "civ",
+ "titulo": "Saxons",
+ "url": "https://ageofempires.fandom.com/wiki/Saxons",
+ "visao": [
+  "The Saxons are a Western European civilization introduced in Age of Empires II: Definitive Edition - The Viking Sagas. They are based on Anglo-Saxon England, specifically on the descendants of the Saxons in Britain, who founded the kingdoms of Wessex, Essex, Sussex, and Middlesex. They focus on infantry and defense.",
+  "Their post-Norman descendants are also represented as the Britons in Age of Empires II, as the British in Age of Empires III, and as the English in Age of Empires IV."
+ ],
+ "bonus": [
+  "#uu",
+  "Hearth Troop: Heavy melee infantry that hurls a javelin before engaging in melee combat",
+  "#ut",
+  "Clerical Recruitment: Monks +1 conversion range; train 33% faster.",
+  "Shield Wall: Infantry gain additional armor when massed (+1/+1 for every 15 nearby units, up to +3/+3).",
+  "#cb",
+  "Mills, Lumber Camps, and Mining Camps provide 35 food, 10 stone when built.",
+  "Foot soldiers cost -5% per Town Center or Castle controlled (maximum -20%).",
+  "Towers and Castles fire +100% base arrows starting in Castle Age.",
+  "Longships and Catapult Galleons have +20% hit points.",
+  "#tb",
+  "Repairers work 25% faster."
+ ],
+ "historia": [
+  "The Saxons were a cultural group that first sailed from modern-day Germany to England in the 5th century. According to the Anglo-Saxon Chronicle, the legendary Saxon leaders Horsa and Hengist led a group of Saxon mercenaries across the sea to help the British king Vortigern fight the Picts in 449 CE. The Saxon warriors quickly realized that the British Isles were weak and ripe for conquest; they sent word back to their relatives and friends in continental Europe, and soon large groups of Saxons migrated to England, along with two other major groups: the Angles and the Jutes. The Saxons established a strong foothold in England, and over the next century founded many powerful kingdoms: Wessex, Essex, Sussex, and Middlesex. These major kingdoms were ruled by various legendary warrior kings, such as King Cerdic of Wessex and King Aelle of Essex. The various kingdoms made up a large portion of the Heptarchy, a term used to describe the seven major medieval English kingdoms before the country was unified under King Alfred the Great in 886 CE. King Alfred was the king of the West Saxons, and his legacy is primarily defined by his ability to bring together all the English kingdoms to fight the Viking threat, in addition to his significant educational and religious reforms. At the end of the 8th century, Viking raiders started sailing to England and looting the rich monasteries they found along the coastline. The first of these raids occurred in 793 CE at Lindisfarne, which is traditionally marked as the beginning of the Viking Age. The Saxons who had conquered and settled the land three centuries earlier were forced to adapt to this new threat. To protect their land, people, and wealth, the Saxons became experts at defensive fortification. In the 9th century, the burh system was established: burhs or burgs were fortified defensive sites that eventually evolved into towns. Burhs had deep trenches dug around their perimeters and then stone, wood, or earth walls on the inside of the trenches. Large gates were used to control who had access to the towns. All the major burhs from the Saxon period were listed in a document called the Burghal Hidage. Although the Saxons relied on their defensive structures, as the Viking period wore on, they became more adept at warfare as well. They adopted Viking techniques, such as shield walls, and created unique weapons to help them compete against the vicious Viking threat. Perhaps the most iconic Saxon weapon is the seax, a short sword that was used in both everyday life and warfare. Saxons also commonly used spears, longer swords, and bows and arrows in battle. Throughout the Viking Age, the Saxons had been in a push-and-pull battle over the control of English territory. From 1016 to 1042 CE, Danish invaders held the English throne, with rulers like Knut the Great and Harthaknut holding power over old Saxon territory. In 1042 CE, Edward the Confessor reclaimed the English throne after the death of Harthaknut, and firmly placed England under Saxon rule once again. However, Edward’s line of succession was unclear, leading to multiple contenders for the throne. After his death, Harold Godwinson – an Englishman – seized the throne. However, King Harald Hardrada of Norway and Duke William of Normandy both had royal aspirations as well. In 1066 CE, the Saxon army was forced to march north to defend their land against another Viking threat – Harald Hardrada’s army – at the Battle of Stamford Bridge. They won the battle. However, Duke William was preparing an attack further south. Forced to turn on their heels and march back, already weary from the first battle, the Saxon army was eventually defeated at the Battle of Hastings by William’s army on October 14th, 1066 CE. William became William the Conqueror and was crowned King of England, bringing the period of Saxon rule to a close."
+ ],
+ "changelog": [],
+ "trivia": [
+  "The Saxons' civilization icon is based on a modern recreation of the flag of Wessex and Anglo-Saxon cross jewelry.",
+  "The choice to depict the dragon in white is probably a reference to the white dragon, a symbol that became associated with Anglo-Saxon monarchs, although historical sources only describe the golden dragon as a royal symbol.",
+  "The user interface image displays an image from the Sutton Hoo purse-lid, showing a possibly one-eyed figure, which may be Wōden, surrounded by two wolves (possibly Geri and Freki).",
+  "The Saxon Wonder is based on Anglo-Saxon turriform churches, specifically the All Saints' Church in Earls Barton, Northamptonshire.",
+  "The Saxon Castle is based on the citadels of Saxon burhs depicted in the Bayeux Tapestry.",
+  "More specifically, the Castle is modeled on the depiction of Bayeux in scene 22, as seen in the concept art. This ironically makes it a depiction of a Norman fortification, rather than a Saxon one, although the tapestry itself is thought to have been made by Anglo-Saxon artists.",
+  "Despite the Anglo-Saxons often being subject to Viking raids during the medieval era, the Saxons have access to regional units associated with the Vikings (the Varangian Guard and Longship).",
+  "Their access to Longships may be a reference to archaeological findings of the Sutton Hoo ship.",
+  "The Saxons' access to the Varangian Guard may be a historical reference to the mass exodus of Anglo Saxons to the Byzantine Empire after the Norman conquest of England, where they formed the bulk of the Varangian Guard after the Battle of Manzikert, thereafter referred to as the Englinovarangoi by the Byzantines.",
+  "The Saxons are the only non-Scandinavian civilization with access to the Longship and one of two non-Scandinavian civilizations with access to the Varangian Guard (the other being the Byzantines).",
+  "The Saxons are the first Western European civilization to have access to Bloodlines and Thumb Ring, as well as the first to have Hussars, but not Paladins.",
+  "The Saxons are the first civilization to have access to Hussars with Bloodlines, but lack both Imperial Age Blacksmith technologies for them.",
+  "The Saxons are the only civilization to lack access to Clinker Construction.",
+  "The Saxons appear as a campaign-only civilization, Anglo-Saxon England, in the Conquest chapter of the The Normans campaign in Age of Empires IV.",
+  "The drop-site bonus providing resources affects Folwarks and Settlements, but not Mule Carts.",
+  "The extra arrow bonus works by addition, and not multiplication. As such, it also affects the Bombard Tower. Since the generic Bombard Tower has 0 projectiles and fires a projectile due a minimum projectile rule, it helps Saxon Bombard Towers fire extra projectiles when garrisoned with Hand Cannoneers, similar to Teuton Bombard Towers. The bonus impacts Kreposts exactly like it impacts Castles. Since the Saxons cannot build either, this does not have any gameplay impact."
+ ]
+}

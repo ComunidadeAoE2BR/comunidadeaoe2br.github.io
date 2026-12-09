@@ -1,0 +1,63 @@
+{
+ "tipo": "unidade",
+ "titulo": "Konnik",
+ "url": "https://ageofempires.fandom.com/wiki/Konnik",
+ "visao": [
+  "The Konnik is the unique unit of the Bulgarians in Age of Empires II: Definitive Edition. It is a cavalry that turns into a Dismounted Konnik, an infantry, when killed. It can be created at both the Castle and the Krepost, the unique Bulgarian building.",
+  "(Dismounted) Konniks can be upgraded to Elite (Dismounted) Konniks in the Imperial Age through a common upgrade.",
+  "The Konnik is an unusual unique unit, as it has two lives: the first one mounted, the second dismounted. This quirk makes the unit not only durable, but also versatile, as they can hold their own against the usual anti-cavalry counters, making them counterintuitive to deal with. While the mounted version is weak against Camel Riders and the Spearman line, the Dismounted version is not; and vice versa, as the typical counters for infantry do not affect the mounted version. Neither version is particularly strong against archers; however, with both forms included, Konniks are still better than the Knight line against ranged attacks. Opponents must therefore either combine two types of counter-units against a mass of Konniks, or else rely on the few units that can be effective against both forms (see below).",
+  "Konniks are also high-value units like the Knight, which makes them one of the topmost priorities for conversion. When facing Monks, players without Heresy researched may want to manually delete the mounted Konniks, thereby turning them into their Dismounted forms. This will force enemy Monks to restart their conversion attempts, which can provide an opportunity, if properly timed, for the Dismounted Konniks to catch up to and kill them before they are successful.",
+  "The Castle Age unique technology Stirrups gives them an attack speed boost of 33%, which drops the mounted version's Rate of Fire from 2.4 (the slowest melee attack for cavalry) to 1.8, which is the same as that of Knights and Cavaliers, their standard counterparts, and better than that of a Paladin (1.9). Stirrups does not affect the Dismounted version, which makes it the slowest-attacking infantry unit outside of the trash Spearman line (3). With Stirrups, a mounted non-Elite Konnik is comparable to a Knight without Stirrups, while a fully-upgraded mounted Elite Konnik is better than a Cavalier without Stirrups. This makes the Konnik a powerful shock troop, able to raid and soak damage. In addition, they turn into infantry when killed, so should be prefered over the Knight line in most situations.",
+  "It takes 3 seconds for a Dismounted Konnik to get back into the fight after being dismounted. The unit cannot be interacted with during this animation, as technically the Dismounted Konnik is spawned only after the death animation of the mounted Konnik has been completed. As an infantry unit, Dismounted Konnik is affected by infantry-related technologies (Blacksmith technologies, Arson, Squires) and receives a +4 attack vs. standard buildings. The infantry non-Elite version is a little weaker than a Long Swordsman, with the exception of its attack. The Elite Dismounted version can be seen as a frail Two-Handed Swordsman with a slightly higher attack per hit, but lower attack speed.",
+  "Konniks have a 5 tile Line of Sight, which is better than Knights (4) and Cavaliers (4), and the same as Paladins (5), which are its equivalents in the mounted form. The Dismounted Konnik also has 5, which is less than Long Swordsmen (6), Two-Handed Swordsmen (7), and Champions (7), which are its equivalent in dismounted form. They have the same speed as all their equivalents.",
+  "Despite the quirk the Konnik has, there are several units in the game that represent a threat for both versions of the unit. Units with high overall stats, such as War Elephants, Battle Elephants, Boyars, Teutonic Knights, and veteran Jaguar Warriors, can overpower both forms of the unit without having to rely on attack bonuses. Likewise, Leiciai, Composite Bowmen, Bolas Riders, and Liao Daos can make use of their abilities and solid damage outputs against both mounted and Dismounted Konniks. Conversely, Samurai have an attack bonus against all unique units, while also benefiting from a much higher attack speed than either mounted or Dismounted forms. Genoese Crossbowmen and Mamelukes can make use of their anti-cavalry attack against the mounted form, thereafter relying on their range and solid damage output to deal with the Dismounted form. Flemish Militia are a similar case, dealing anti-cavalry damage against mounted Konniks, while overpowering Dismounted Konniks with their raw stats.",
+  "Notably, Dismounted Konniks are one of the few generalist infantry units to lack an attack bonus against shock infantry, meaning that units such as Varangian Guards and Temple Guards, which do well against cavalry, but often struggle against unique infantry units, will be more effective against them. This is particularly true for Varangian and Viking Varangian Guards, thanks to their unique technologies giving them an additional edge against infantry and cavalry, respectively. Aside from the abovementioned cases, players can also rely on any composition that would normally counter cavalry and infantry, including the classic combinations of Pikemen, Swordsmen, and archers, or infantry and siege, particularly as Bulgarian players are liable to rely on their infantry and cavalry regardless of whether they chose to go all in on their unique unit. Likewise, units such as the Georgian Monaspa, Inca Kamayuk, Viking Berserk with Chieftains, Dravidian Urumi Swordsman with Wootz Steel, and Saxon infantry with Shield Wall have the potential to overpower most compositions when sufficiently massed."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Initially, (Dismounted) Konniks have 1.9 (2) Rate of Fire. With update 34055, they have 2.4 Rate of Fire.",
+    "Initially, (Elite) Konniks have 110 (130) hit points. With update 34055, they have 100 (120) hit points.",
+    "(Elite Konniks have a base armor of 2/1 (2/2) armor.",
+    "(Elite) Dismounted Konniks have a base armor of 0/0 (0/1).",
+    "With update 42848, Dismounted Konniks now benefit from unit upgrades.",
+    "Konniks get trained in 19 seconds."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "(Elite) Dismounted Konniks have a base armor of 2/1 (2/2)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 111772, Konniks get trained in 16 seconds."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, (Elite) Konniks and Dismounted Konniks have a base armor of 2/2."
+   ]
+  }
+ ],
+ "trivia": [
+  "Konnik (конник) simply means \"horseman\" in Bulgarian, Russian, and some other Slavic languages.",
+  "The Konnik's design is somewhat inspired from the Madara Rider rock relief.",
+  "With 2.4 Rate of Fire, the Konnik is the slowest attacking cavalry in the game, and the second slowest infantry unit in the game (behind non-Japanese Spearman line units).",
+  "However, before the update 34055, Konniks had a base reload time of 1.9 (same as the Paladin) and with the Stirrups upgrade, the reload time was decreased to 1.42 (as fast as Samurai), making them the cavalry unit with the highest damage output by attack. This, combined with their higher base hit points (with all technologies, the Elite version reached 150 hit points) as well as the better reload time of the dismounted one and lack of bonus damage taken from the Samurai, made them one of the most powerful unique units in the game at that time.",
+  "Even after the nerf and the change to Stirrups to also affect the Knight line, Konniks are still used more frequently than Knights, since the Bulgarians have the Krepost to solve the issue of massing up unique units. Combined with their cheaper and faster Blacksmith technologies, it is easier for the Bulgarians to fully upgrade Konniks, which share the roles of both Knights and the Milita line, while also being 5 gold cheaper than Knights. After a patch that improved the armor of the Dismounted Konnik, the Konnik is now more effective against most anti-cavalry units, and in update 111772, their training time was further reduced.",
+  "The Konnik, the Serjeant, and the Temple Guard are the only unique units which can be created in two different buildings without the need of a unique technology.",
+  "The Dismounted Konnik are one of only four non-shock infantry units that do not get an attack bonus against shock infantry, the other being the Kamayuk, the Militia, the Condottiero.",
+  "Konniks previously had the normal attack sound, shared with most cavalry and infantry units. This was changed at some point, presumably when the retail version of the Definitive Edition was released. Since release, their attacks portray the flail's impact sounds.",
+  "The Konnik and the Ratha are the only unique units whose attack speed is improved with Castle Age unique technologies (however, Stirrups does not affect the Dismounted Konnik, while Paiks affects both melee and ranged Rathas).",
+  "The player can lose the game in between a Konnik dying and a Dismounted Konnik getting up if they have 0 units and buildings in between.",
+  "Both the mounted and Dismounted version of the Konnik each add to the Units Lost (for the Konnik player) and Units Killed (for the enemy) post-game statistic separately when slain, giving two total Units Killed/Lost, one for the horse and another for the rider.",
+  "The Konnik's ability to spawn another unit after being killed is similar to the Atlantean Promethean of Age of Mythology: The Titans.",
+  "A converted Konnik retains the original player's bonuses and technologies, like other converted units. Unlike other converted units which have multiple unit forms (like Villagers and Rathas), they retain their original attributes even if the converted Konnik dies and a dismounted Konnik is created."
+ ]
+}

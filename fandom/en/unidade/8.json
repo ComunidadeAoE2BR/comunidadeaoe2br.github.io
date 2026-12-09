@@ -1,0 +1,48 @@
+{
+ "tipo": "unidade",
+ "titulo": "Longbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Longbowman_(Age_of_Empires_II)",
+ "visao": [
+  "The Longbowman is the unique unit of the Britons in Age of Empires II. It is a foot archer with extra attack.",
+  "Longbowmen can be upgraded to Elite Longbowmen in the Imperial Age.",
+  "Longbowmen and Briton Arbalesters function very similarly. As such, the tactics apply to both of them unless stated otherwise.",
+  "Like all archer units, Longbowmen work best in a group. While a single Longbowman does not present much of a threat, a group can be a deadly force as they can mow down opposing forces from long range before they can even attack. Longbowmen firing from behind walls can prove valuable for base defense.",
+  "With the protection of infantry or cavalry, Briton foot archers can hold their ground against most units, taking a fearful toll of enemy troops while supporting the frontliners. A group of them can also perform hit-and-run techniques, killing the closest enemy while backing up constantly. Of course, they cannot do that as effectively as Cavalry Archers, and will struggle especially against cavalry.",
+  "Since the Britons lack Thumb Ring, they fire slower than other civilizations' archers and lack the 100% accuracy, which can be a considerable disadvantage. On the other hand, when focus-firing individual targets as a group, lacking Thumb Ring can prevent overkilling a target. Most arrows will strike their target, while stray arrows may damage nearby enemies. This inaccuracy can grant Briton foot archers a weak Area of Effect-like attack.",
+  "When facing massed heavy siege weapons like Siege Onagers or Heavy Scorpions, archers' long range can be used to destroy one siege weapon at a time, instead of letting them fire at will. Otherwise, once the siege engines come into firing range, they will quickly flatten the archers with a few shots.",
+  "A group of Briton foot archers can be used as a siege option if the player is teamed with a Saracen, as the archers get additional attack bonus against Standard Buildings and can take them down more quickly while also outranging them. Teutonic Castles, Korean Keeps, and Turkish Bombard Towers are the only defensive structures capable of returning fire. Still, Trebuchets should always be brought to sieges, especially since Warwolf was introduced in The Forgotten.",
+  "Regular Longbowmen have the same range as Crossbowmen, but their Elite counterpart comes with +1 attack, range, and pierce armor in comparison to the Arbalester. Furthering their range with Blacksmith technologies, Yeomen, and the Briton civilization bonus (+1 range in the Castle Age and another +1 in the Imperial Age for +2 in total), Elite Longbowmen can get as much as 12 range, an unprecedented value among archer units. It enables them to outrange Castles, towers, Onagers, Galleons, as well as all other archer units. The extra attack and range advantage is nice to have, but due to needing Castles and the Britons having faster-working Archery Ranges, the Longbowmen are harder to mass and are used only in the very late game, when the players have sufficient Castles."
+ ],
+ "historia": [
+  "The longbow was very tall, 5 or 6 feet long, and crafted from a single piece of wood, commonly yew. It fired 3-foot-long arrows at a great range and, in the hands of an expert, could be extremely accurate. Edward I (Longshanks) of England grasped the value of this weapon and the English thereafter employed large contingents of longbowmen in their Middle Age armies. All sports other than archery were banned on Sundays in Britain to ensure that archers practiced. The long bow was used effectively in long-range barrages against massed troops, firing thin pointed arrows called bodkins that could pierce armor. Arrows were fired simultaneously by thousands of archers and aimed at a distant area rather than a specific target. Enemy troops within the area were forced to receive the barrage with no cover but their armor and shields. The barrage caused casualties and reduced enemy morale. The most famous examples of this tactic were the great English victories at Crécy, Poitiers, and Agincourt during the Hundred Years War. French knights recalled with horror the awful sound of thousands of arrows in flight and the sky turning dark from their shafts."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Longbowmen train in 19 seconds."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Longbowmen gain an attack bonus of +2 against Spearmen.",
+    "Yeomen introduced. It is available in the Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Longbowmen train in 18 seconds.",
+    "Yeomen moved to the Castle Age."
+   ]
+  }
+ ],
+ "trivia": [
+  "Medieval English longbows took a lot of strength to draw due to their very high draw weights: ranging from 100-200 lbs, with the average bow between 120-160 lbs. These draw weights accounted for the longbow's incredible power in battle.",
+  "The Longbowmen in Age of Empires II are erroneously depicted wearing quivers on their backs, when in fact historical English Longbowmen placed their arrow bags behind their waists or simply stuffed arrows in their belts (but never wore them on their backs).",
+  "The Longbowman was the only unique archer whose civilization did not have access to Thumb Ring until the introduction of the Composite Bowman in The Mountain Royals.",
+  "Longbowmen were the archers of England and Wales, boasting powerful damage and a very long range. These soldiers were often instrumental for their victories.",
+  "In real life, the English longbow did not have a range beyond that of the Asian composite bow. Longbowmen have such a long range for sake of gameplay."
+ ]
+}

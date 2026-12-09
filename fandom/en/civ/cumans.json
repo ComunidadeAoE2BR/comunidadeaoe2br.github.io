@@ -1,0 +1,114 @@
+{
+ "tipo": "civ",
+ "titulo": "Cumans",
+ "url": "https://ageofempires.fandom.com/wiki/Cumans",
+ "visao": [
+  "The Cumans are a Central Asian civilization introduced in Age of Empires II: Definitive Edition based on the confederation with the Kipchaks, Khazars, Pechenegs, and Kazakhs. They focus on cavalry.",
+  "In-game, the Cumans are a rush-oriented cavalry civilization that can apply early game pressure in a similar vein to the Huns. One of their unique traits is that they can produce Battering Rams in the Feudal Age and Capped Rams in the Castle Age, giving them a head-start on base pressure. Their Archery Ranges and Stables are also discounted, giving them a head-start on aggression. Despite their strong rushing potential, the Cumans can also opt for a boom strategy thanks to their ability to build a second Town Center in the Feudal Age. Hence, the Cumans have the rare case of a double economy bonus, which acts mutually exclusive since players can either rush or boom in the Feudal Age. This is aided by a +33% hit point boost to their Palisade Walls, allowing them to protect themselves better against early aggression, which helps with their lack of Stone Walls. The early Siege Workshop counts towards fulfilling the two buildings requirement for advancing to both the Castle Age and the Imperial Age, so the player can build a Blacksmith and a Siege Workshop to advance to the Castle Age, then either a Monastery or University to advance to the Imperial Age.",
+  "The Cumans have access to the Steppe Lancer, while also having having fully upgraded Hussars and Paladins. Their Steppe Husbandry unique technology further aids in the production speed of light cavalry units by 100%. Furthermore, their mounted units move 5%/10%/15% faster in the Feudal/Castle/Imperial Age. Curiously enough, they are the only Camel Rider civilization that lacks access to the Heavy Camel Rider. The Kipchak is an inexpensive mounted archer that has a good damage output, especially against units with very low pierce armor. Their infantry is decent - all of the upgrades for infantry except Supplies and Gambesons are available.",
+  "However, the Cumans have several major weaknesses. They lack all gunpowder units. As great as their economy is, it can be vulnerable to early game pressure if the player goes for a straight boom on open maps. Their foot archers are rather weak in the late-game, due to the lack of Bracer and Arbalester, on top of missing Hand Cannoneer. Their ships are among the worst in the game, since they do not have access to Heavy Demolition Ships, Bracer, Dry Dock, or Shipwright. Prior to The Last Chieftains, the lack of Cannon Galleons also left their navy without the ability to harass enemy fortifications, though this is now mitigated by the presence of Catapult Galleons. While their defenses in early game are good, without key defensive technologies like Stone Walls, Guard Towers, and Architecture, the Cumans fall off hard starting in the Castle Age. Their Monks are weak, lacking Redemption, Block Printing, Illumination, and Theocracy. Their siege is rather ineffective in the late game, having Siege Onager and Siege Ram, but not Siege Engineers, Bombard Cannons, and Heavy Scorpions.",
+  "Overall, the Cumans are relatively flexible in both open and closed maps, but due to the unorthodox nature of the civilization, the Cumans are designed for moderately experienced players who can adopt their Feudal Age build orders with the second Town Center. They have a lot of offensive, economic, and defensive options early on, but their technology tree can let them down later on."
+ ],
+ "bonus": [
+  "#uu",
+  "Kipchak: Cheap multi-shot mounted archer.",
+  "#ut",
+  "Steppe Husbandry: Scout Cavalry line, Steppe Lancers, and Cavalry Archers are trained 100% faster.",
+  "Cuman Mercenaries: Team members can create 5 free Elite Kipchaks per each Castle.",
+  "#cb",
+  "A second Town Center can be built in the Feudal Age.",
+  "Archery Ranges and Stables cost -75 wood.",
+  "Siege Workshop and Battering Ram available in Feudal Age; Capped Ram upgrade available in Castle Age.",
+  "Mounted units move 5%/10%/15% faster in the Feudal/Castle/Imperial Age.",
+  "#tb",
+  "Palisade Walls have +33% hit points."
+ ],
+ "historia": [
+  "The Cumans are Turkic nomads whose origins can be traced to the east of the Yellow River. After being pushed out of their homeland by the warring Khitan tribes, they migrated westwards during the tenth century. The Cumans eventually reached the Kazakh steppes, where they allied themselves with another Turkic tribe, the Kipchaks. The two groups quickly merged into one and together they came to dominate the vast territory between present-day Bulgaria and Kazakhstan in the twelfth and thirteenth centuries. Rather than an empire with a strong central government, the Cuman-Kipchak confederacy was a loose union of independent tribes that exerted power based on kinship and military strength. The latter mainly consisted of light cavalry archers and heavily armored lancers, but mangonels and ballistas were also regularly employed. The Cumans launched several campaigns into Kievan Russia, the Balkans, and the Khwarazmian Empire. Most famously, chieftain Boniak (r. c. 1091-1107) aided the Byzantine emperor in repelling a Pecheneg invasion at Levounion, raided several monasteries near Kiev, and defeated the Hungarian king Coloman, all within a few years. However, the Cumans also used more diplomatic tactics, such as marriage and military service, to expand their influence in the surrounding states. Chieftain Seyhan, for example, married his daughter Elizabeth to king Stephen V of Hungary. In Bulgaria, the assistance of Cuman cavalry was essential to the success of the revolt against the Byzantines in 1185. Consequently, some Cuman leaders were ennobled when the Second Bulgarian Empire (1186-1396) was established. Although the Cumans assimilated elements from the many civilizations that they encountered, the Cuman-Kipchak culture remained true to its nomadic lifestyle for a long time. Their economy was based on animal husbandry and trade. Only a minority engaged in semi-sedentary activities such as blacksmithing or leatherworking. Society was structured around the family. Together with related families, they lived and moved as a clan. The Cumans worshipped their ancestral spirits through stone or wooden anthropomorphic statues, called Balbals. As practitioners of shamanism, they also believed in animal spirits. The dog and wolf in particular were seen as sacred. Chieftain Boniak, for instance, determined that the conditions were favorable to fight the Hungarian king by howling with the wolves the night before the battle. In the early thirteenth century, Mongolian and Tatar armies conquered the Cuman-Kipchak confederacy. Khan Kotyan tried to muster resistance by allying with the Rus', but suffered a major defeat at the Kalka River in 1223. Many Cumans subsequently fled to the neighbouring states, where they gradually assimilated into the local populations. Others were, however, captured and sold as slaves. The Sultan of Egypt, al-Sahil Ayyubi (r. 1240-1249), bought many Cuman-Kipchaks and enrolled them as Mamluks, highly trained slave warriors. By 1250, the Mamluks had used their military strength to seize power in Egypt, thus establishing the Mamluk Sultanate (1250-1517). For over a century, the sultan of this powerful empire would be of Cuman-Kipchak origins."
+ ],
+ "changelog": [
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "With update 34055:",
+    "Husbandry was removed from their technology tree and their cavalry speed bonus was staggered (+10% (all) → 5% (Feudal)/10% Castle/15% Imperial Age).",
+    "(Elite) Kipchaks' hit points decreased (45 (non-Elite)/50 (Elite) → 40/45) and Rate of Fire increased (1.8 → 2.2).",
+    "Elite Kipchaks' number of secondary arrows decreased (3 → 2).",
+    "The time to construct a Feudal Age Town Center is increased (225 → 270 seconds).",
+    "With update 36202:",
+    "Redemption removed from their technology tree.",
+    "Civilization bonus giving early access to Battering Ram/Siege Workshop now also makes Capped Ram available in the Castle Age",
+    "(Elite) Kipchaks fire +1 extra arrow (1 (non-Elite)/2 (Elite) → 2/3 secondary arrows)",
+    "Steppe Husbandry also applies to Steppe Lancers",
+    "Steppe Husbandry's effect was reduced (400% → 100% faster production).",
+    "With update 37650, Supplies was removed from their technology tree.",
+    "With update 42848, (Elite) Kipchaks fire delay increased (0.0 → 0.5 seconds)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 47820, Palisade Walls' extra hit points decreased (+50% → +33%)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "As a new civilization bonus, Stables and Archery Ranges cost -100 wood.",
+    "With update 56005, the discount on Stables and Archery ranges is reduced (-100 wood → -75 wood)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Cuman Mercenaries now revamped: it enables 5 free Elite Kipchaks per allied Castle. The Mercenary Kipchaks no longer require the Imperial Age to become available for allies, and Mercenary Kipchak train time is now 12 seconds."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, Cuman AI players now use their correct leader names."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Cumans gain access to Catapult Galleons."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Cumans' civilization icon is based on masks worn by Cuman-Kipchak warriors (however, this popular modern association does not have particularly sound historical basis).",
+  "The mask design was fairly widespread; similarly designed masks were also worn by Sassanian, Seleucid, Classical and Late Roman, 15th century Persian cavalrymen, and Mongols who also introduced them into Tibet.",
+  "Elite Steppe Lancers also wear a similar mask.",
+  "User interface image is a picture of a Cuman kurgan stelae.",
+  "The Cumans are the only civilization with access to Camel Riders who cannot upgrade them into Heavy Camel Riders.",
+  "The Cumans are one of the only civilizations in the franchise that can build an additional Town Center one age earlier. The others are the Atlanteans of Age of Mythology: The Titans and the Portuguese of Age of Empires III.",
+  "Even before the Definitive Edition, the Cumans appeared in The Forgotten, as Mangudais renamed \"Cuman Mercenary\" in Dracula's campaign.",
+  "The Cumans, along with the Goths, are the only civilizations who cannot build Stone Walls.",
+  "The Cumans, along with the Dravidians and Malians, are the only civilizations that have access to Siege Onagers, but lack Siege Engineers.",
+  "Islamic historians mentioned a people named Qun, who were forced out of their East Asian homeland by the Mongolic-speaking Qay, who in turn had been expelled by their Khitan cousins. The Qun were possibly precursors to the Cumans (as Magyars recorded the Cumans' ethnonym as Kun).",
+  "The Cumans' Wonder (Sarkel Fortress) was historically built by the Khazars, another Turkic people. As the Wonder appears ruined in-game, just like the Huns' wonder (the ruined Arc of Constantine), this signifies that in-game Cumans merely capture Persianate Central Asian buildings to dwell, just as the Huns dwell in captured Central European buildings. The Cuman tents which are placed in front of the Wonder also exist separately as Yurts.",
+  "Indeed, Cuman-Kipchaks historically reached Khwarazm, a region rich in Turco-Persian cultural tradition.",
+  "Cuman AI players include Khazar and Pecheneg rulers, possibly showing that the Cumans represent not only the Cuman-Kipchak confederation/Cumania, but also other Turkic people who historically occupied the Pontic-Caspian steppe.",
+  "Prior to update 141935, due to sharing the same architecture set as the Tatars, the Cumans' Monastery was a mosque. Early in their history, Khazars, Pechenegs, and Cumans-Kipchaks were not Muslims, but pagans worshipping Tengri. Only in a later period were these peoples converted to Abrahamic religions. As a result, Khazar, Pecheneg, and Cuman-Kipchak societies were religiously pluralistic. Later on, Cumans were completely assimilated into other ethnicities (Magyars, Bulgarians, Slavs, Kipchaks, Tatars, Arabs, etc.); thus, the Cumans' descendants practice Christianity as well as Islam. The ruling elite of the Khazars adopted Judaism.",
+  "This was a quirk they shared with the Byzantines (formerly) and the Ethiopians, who were Christians with mosques for their Monasteries due to sharing their architecture style with Muslim civilizations. The Byzantines' architecture style was changed in the Definitive Edition to the Mediterranean style to better reflect their historical religion, and the Ethiopians received a unique Monastery in update 141935.",
+  "In early beta versions, Cumans were able to build more than one Town Center in the Feudal Age and there was not increased construction time, which meant that were built much faster. In addition, the cavalry speed bonus applied since the start of the game, their Castle Age unique technology, Steppe Husbandry, only affected the Scout Cavalry line, they lacked Camel Riders entirely, and they had Cannon Galleons, Stone Walls, and Fortified Walls, as well access to Siege Engineers.",
+  "Together with the Aztecs, their Imperial Age Siege Workshop unit line starts with the letter \"S\" (Siege Onager, Siege Ram, Scorpion, Siege Tower).",
+  "The Cumans' strong focus on cavalry units and weak defenses can be compared to the Lakota in Age of Empires III: The WarChiefs and also the Huns. The Cumans and the Huns are both cavalry-focused civilizations that encourage early game rushing and aggression while having lackluster defenses. Both civilizations also have economic bonuses that are considered to be double-edged swords and are only utilized to encourage a rush strategy (in the case of the Cumans, their ability to build a second Town Center in the Feudal Age was originally designed to help with their military unit production for their rushes, which was further emphasized with a new civilization bonus of cheaper Stables and Archery Ranges when Dawn of the Dukes was released). Both civilizations lack gunpowder units and have a terrible late-game navy.",
+  "The Magyars, the Huns, and the Cumans are reasonably similar Steppe civilizations with focus on light cavalry, heavy cavalry, and ranged cavalry, with all three civilizations having fully upgraded Hussars and Paladins. All three civilizations have a unique unit in one of light cavalry, heavy cavalry, and ranged cavalry respectively.",
+  "The following heroes available in the Scenario Editor are themed on the Cumans: Cuman Chief, Girgen Khan, and Kotyan Khan. Further, Shaybani Khan appears as the Cumans in the campaigns, due to the lack of any other civilization to represent the Uzbeks.",
+  "Cumans, like most nomadic tribes, were filled with light cavalry. In the game, they have access to Paladins. A possible reason is that when they migrated to various eastern European countries (such as Hungary, Wallachia, Serbia, Bulgaria, Kievan Rus), and the Kingdom of Georgia, they integrated into the culture they settled in, which many of those kingdoms utilized heavy cavalry. In addition, Georgia is mentioned to be a homeland for the Cumans in a hint in Tamar's first scenario.",
+  "In a converse nod, the in-game civilizations which the Cumans integrated most into have at least one bonus for their Mercenary Kipchak.",
+  "Since The Mountain Royals, the Cumans are the only Asian civilization with access to the Paladin.",
+  "Like the Burmese on release, the Cumans were also the most powerful civilization in land maps when they were released. Their Steppe Lancer moved faster with their civilization bonus, and they also got Husbandry, making it easier to chase enemies. Their unique unit also fired faster and had better hitpoints, and building a new Town Center was faster. The Feudal Age rams also had trample damage as a bug. This, combined with the much stronger Steppe Lancer at release, made them a very criticized civilization in terms of balance and widely avoided in most match ups. Ironically, the Cumans are now the one of the civilizations with the lowest win–rates. Possibly lacking any defense for the double Town Center, thus would bear a lot from Fast Castle tactic, but still being a top pick for closed maps due to their booming capabilities. In order to have protection for the double Town Center tactic, they were given cheaper Archery Ranges and Stables in an update, which will serve to save wood for the new Town Center while creating military units to defend this expansion. The accompanying buff to the Steppe Lancer in the update have made them more appealing for Cumans.",
+  "The bonus movement speed for lightly armored cavalry is more appropriate for the Mongols. Modern historians remark that the 13th century Mongol army traveled up to 100 miles a day, outperforming any contemporary army, including the Cuman-Kipchak confederations.",
+  "One could however see the bonus movement speed as justifiable in light of the Cuman campaign, which involves them successfully escaping the Mongols.",
+  "The Cumans have both the worst defensive structures and worst navy, forcing them to be aggressive, and they should not be picked in water maps.",
+  "For Sudden Death mode on the Nomad map, the Cumans can build a second Town Center from the Feudal Age onwards, bypassing the restriction on additional Town Centers.",
+  "The Cumans, Burgundians, Bohemians, Armenians, and Khitans are the only civilizations which have access to a generic unit earlier than any other civilization (Battering/Capped Ram, Cavalier, Hand Cannoneer, generic infantry units except for the Man-at-Arms, and Heavy Cavalry Archer, respectively).",
+  "Their military unit voice dialogue is used for the Tatar Archer native unit in Age of Empires III: Definitive Edition, possibly because the language the Tatar people used in the Age of Empires III timeframe derived from the Kipchak languages, as opposed to the extinct Chagatai language.",
+  "The unique Cuman waypoint flag as of update 141935 is a tug banner.",
+  "The Huns' flag and the Mongols' user interface image are also tug banners."
+ ]
+}

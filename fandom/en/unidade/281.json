@@ -1,0 +1,83 @@
+{
+ "tipo": "unidade",
+ "titulo": "Throwing Axeman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Throwing_Axeman_(Age_of_Empires_II)",
+ "visao": [
+  "The Throwing Axeman is the unique unit of the Franks in Age of Empires II: The Age of Kings. It is an infantry unit with a ranged melee attack.",
+  "Throwing Axemen can be upgraded to Elite Throwing Axemen in the Imperial Age.",
+  "The Throwing Axeman deals melee damage at range. This means that while it functions similarly to a standard infantry in terms of counters, they can perform a back-line role similar to archers. This is especially useful for the Franks with their pitiful Crossbowmen. Compared to the Hand Cannoneer, they are significantly less expensive while performing similarly well in combat. The fact they deal melee damage is beneficial, as fewer units have especially high melee armor compared to pierce armor.",
+  "They deal high damage for a ranged unit, particularly against buildings, and can take more hits than the average archer. However, their inferior range means that Throwing Axemen are vulnerable against other ranged units. Throwing Axemen can kill siege weapons easily due to their melee damage as long as they can avoid being hit and can close the gap. Heavy cavalry units such as Paladins are also quite effective against them.",
+  "Since the Franks are reliant on their Paladins, using Throwing Axemen against cavalry counters such as Camel Riders and Halberdiers is a promising tactic, since both units have low melee armor. Combined with Paladins, they can cover each other's weaknesses.",
+  "It is not advisable to try to kite melee units using Throwing Axemen as they have a long attack delay."
+ ],
+ "historia": [
+  "The Franks took their name from the axe that was their preferred weapon in ancient times. They continued to use the axe into the Dark Ages and their warriors were especially noted for their ability to throw this axe in battle. The axe was well balanced and could be hurled a good distance by a strong man. Franks carried several axes into battle, holding on to one for hand-to-hand combat. As they advanced they could pick up axes thrown previously to replenish their supply of missiles. Throwing axemen were especially good against light troops wearing little armor. Carrying axes was also useful for dismantling fortifications."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Throwing Axemen have 50 (60 for Elite) hit points.",
+    "Throwing Axemen move at a speed of 0.9.",
+    "(Elite) Throwing Axemen have 3 (4) range.",
+    "Throwing Axemen are trained in 17 seconds.",
+    "Non-Elite Throwing Axemen have an attack delay of 1.23.",
+    "Elite Throwing Axeman upgrade costs 1,000 food, 850 gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Heresy introduced.",
+    "Bearded Axe introduced. It is an Imperial Age unique technology, costs 400 food, 400 gold, and grants +1 range."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Non-Elite Throwing Axemen have an attack delay of 1.",
+    "Elite Throwing Axeman upgrade costs 1,000 food, 750 gold."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Throwing Axemen move at a speed of 1.",
+    "Arson introduced.",
+    "With patch 4.8, Throwing Axemen have 60 (70 for Elite) HP."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Tracking removed; all infantry now receive +2 Line of Sight from the Feudal Age instead."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 47820, Bearded Axe is a Castle Age unique technology and costs 300 food, 300 gold."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015:",
+    "Throwing Axemen are trained in 13 seconds.",
+    "Elite Throwing Axeman upgrade costs 850 food, 550 gold.",
+    "Bearded Axe gives +2 range."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Bearded Axe is removed and (Elite) Throwing Axemen have 5 (6) range."
+   ]
+  }
+ ],
+ "trivia": [
+  "The throwing axe was no longer used by the Franks by the time of Saladin, Barbarossa, Grand Dukes, and Joan of Arc.",
+  "In reality, the francisca was so named because it was used by the Franks (whose name means \"spear,\" cognate with Church Slavonic prǫžь, \"pole\"), not the other way around.",
+  "In real life, the francisca had only one blade and was much smaller and lighter; its average length was 17 inches (~43 cm) and weighed about 1.3 lb (~0.6 kg). Each Frankish warrior carried only one, along with a sword and a shield."
+ ]
+}

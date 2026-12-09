@@ -1,0 +1,50 @@
+{
+ "tipo": "civ",
+ "titulo": "Tupi (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Tupi_(Age_of_Empires_II)",
+ "visao": [
+  "The Tupi are a South American civilization introduced with Age of Empires II: Definitive Edition - The Last Chieftains. They are based on the Tupi peoples of South America, a large grouping of pre-Columbian tribes based mainly in the Amazon rainforest and on the Atlantic coast of Brazil. They focus on archers, or more specifically foot archers, and infantry.",
+  "They also appear in Age of Empires III as a minor civilization."
+ ],
+ "bonus": [
+  "#uu",
+  "Blackwood Archer: Inexpensive ranged soldier that trains in pairs and costs 0.5 population each",
+  "Ibirapema Warrior: Heavy infantryman who deals area damage in front of it",
+  "#ut",
+  "Caciques: Champi Scout line and Slingers attack 25% faster.",
+  "Curare: Foot archers and fortifications deal poison damage.",
+  "#cb",
+  "Start with +25 of each resource once the first Town Center is built.",
+  "Villagers can garrison in Settlements (max 5).",
+  "Fallen units, except ships and siege weapons, return 15% of their cost.",
+  "Archery Range and Barracks technologies cost -50% food.",
+  "#tb",
+  "The Watch Tower line, Bombard Towers, Kreposts, Donjons, and Castles provide +10 population space."
+ ],
+ "historia": [
+  "“Tupi” is an umbrella term for a number of indigenous tribes that inhabited the Brazilian coastline. The various tribes formed two major groups after French and Portuguese colonists made contact with them: the Temiminó (which included the Maracajás tribe, who were led by the famous Araribóia); and the Tamoio (which included the Tupinambás tribe, who were led by the rather infamous Cunhambebe). One of the major sources we have on the Tupi people comes from Hans Staden, a German explorer who was captured and held hostage by Cunhambebe from 1552 CE to 1555 CE. After finally escaping and returning to Europe, he wrote about his experience living with the Tupi. Published in 1557, his book featured dozens of woodcuts illustrating his experience. This text, alongside other primary sources from Portuguese missionaries and explorers, provide valuable insights into Tupi culture. The Tupi were exceptionally fierce warriors – Portuguese settlers commented that two or more of their men would have trouble facing one Tupi soldier. The Tupi utilized two major weapons: the bow and arrow, and the ibirapema, a unique wooden club. Tupi bows were usually made with blackwood and were larger than traditional European bows. They sometimes made flaming arrows by tying cotton to an arrowhead, dipping it in wax, and then igniting it. They also created poison arrows by using stingray spines as arrowheads. While Tupi bows were multifaceted weapons, used in warfare as well as hunting and fishing, the ibirapema was imbued with ceremonial significance. It was decorated with feathers and colorful paint, and used in ritual killings of enemies. The Tupi also deployed ibirapemas in close combat situations. Because of their proximity to the ocean, the Tupi relied on marine life for food: they fished and hunted manatees in canoes, and gathered crabs, shrimp, and other shellfish in mangrove forests. Additionally, they practiced slash-and-burn agriculture and farmed maize, beans, and squash. While not as well known for their artwork, one artistic object that the Tupi highly valued were their ritual feather capes, which were created from scarlet ibis feathers. When the European colonists arrived, they were primarily interested in brazilwood as an export, which was used to dye fabrics. Both the French and the Portuguese attempted to establish a foothold in the Guanabara Bay, near modern day Rio de Janeiro, in the late 16th century. The European colonists capitalized on longstanding rivalries between the Tupi tribes, each persuading some to fight on their behalf. The Temiminó tribes fought with the Portuguese, while the Tamoio fought with the French. Several battles ensued between the two groups, including the Battle of Fort Coligny (1560 CE) and the Battle of the Canoes (1566 CE). This conflict culminated in the Battle for Rio de Janeiro in 1567 CE, which the Portuguese and Temiminó won, largely thanks to the heroic leadership of the Temiminó chief Araribóia. The Portuguese then established the city of Rio de Janeiro and allocated Araribóia and the Temiminó people a large portion of land because of the role they played in the conflict."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Non-Elite Blackwood Archer are trained in 14 seconds.",
+    "Initially, each Blackwood Archer returns 15% of its cost in resources when killed, resulting in a 30% refund when two Blackwood Archers are killed. With update 170934, each Blackwood Archer returns 7.5% of its cost, resulting in a 15% refund when two are killed.",
+    "With update 177723, Non-Elite Blackwood Archer are trained in 18 seconds."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Tupi civilization icon resembles Guarani artistic motifs of face painting.",
+  "The user interface image displays a pair of ibirapema clubs, the weapon wielded by the Ibirapema Warrior.",
+  "The Tupi Castle appears to be based on an illustration of a typical 16th-century Tupi village by Theodor de Bry.",
+  "The Tupi Wonder appears to be based on Iguazu Falls, a famous set of large waterfalls on the Paraguay-Argentina-Brazil border, and considered to be one of the Seven Natural Wonders of the World.",
+  "This would make it the first Wonder in the game primarily based on a natural landmark instead of a building.",
+  "The structure on top might be an oca or maloca.",
+  "The stairway might be based on Pico da Tijuca, which is not part of or located near Iguazu.",
+  "The Tupi are one of only four civilizations whose Wonder is not based on a real-life monument (the other being the Mongols, the Mapuche, and the Danes).",
+  "The Tupi Wonder is also the first Wonder in Age of Empires II to have an animated sprite besides its destruction animation. The Aztec Wonder features animated flames in the Definitive Edition, but those are realized as particle effects, with the Wonder sprite itself being non-animated.",
+  "Several of the AI player names for the Tupi refer to tribes or people groups, rather than individuals. Additionally, one of the player names is Cabelo de Velha, who lived in the 17th century, outside of the timeframe established by the Age of Empires II campaigns.",
+  "The unique Tupi waypoint flag might be inspired by enduape (a type of feather skirt). It also looks similar to a parasol."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Slinger (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Slinger_(Age_of_Empires_II)",
+ "visao": [
+  "The Slinger is a foot archer unit in Age of Empires II HD: The Forgotten. It can be trained at the Archery Range once the Castle Age is reached. It is a regional unit for the South American civilizations, namely the Inca, Mapuche, Muisca, and Tupi. Slingers cannot be upgraded.",
+  "Before The Last Chieftains, it was the second unique unit of the Inca, the first being the Kamayuk.",
+  "Slingers are foot archers with low base attack and non-zero minimum range. They are anti-infantry and anti-Monk units. They are not as strong in the former role as Hand Cannoneers, nor as strong in the latter role as Light Cavalry. However, the Slinger is the only counter for these unit types for the South American civilizations, though the Tupi archers can be really good against all units.",
+  "Additionally, Slingers have attack bonus against siege units, though ranged siege units are a counter to foot archers themselves. Hence, the matchup is micro-dependent. One thing for sure, they are a good counter to non-ranged siege units, viz the Battering Ram, Armored Elephant, and Siege Tower lines, due to the siege units' inability to deal much damage, and Trebuchets due to their lack of accuracy against units. Organ Guns are a particular threat to them, since they deal bonus damage to the skirmisher armor class.",
+  "The Slingers being trash units also helps their cause in the late game, but can become a bottleneck in the early Castle Age.",
+  "Like Skirmishers, they have a minimum range, which means they are easily exploitable by cavalry and even speedy infantry. The Inca can mitigate this problem by researching Andean Sling at the Castle. Their projectiles move slower than the Hand Cannoneer's and most archers. This makes them harder to micro intensively and more vulnerable to archers used by a skilled opponent. However, unlike the Hand Cannoneer's projectiles, projectiles of Slingers are affected by Ballistics.",
+  "The Slingers are also the only counter to shock infantry the South American civilizations have. However, shock infantry, being fast units, can easily close the distance and fight back. While the Champi Scout line has decent base attack and good speed for infantry, it receives a meager +1 attack bonus against shock infantry, which is easily offset by its lower melee armor compared to the Long Swordsman and above. Nonetheless, a decent combination of Champi Warriors and Slingers should be good against shock infantry, due to the former's strength in tanking damage and the latter's strength in dealing damage.",
+  "Each civilization that has access to them has specialties that benefit them, which makes their use different:",
+  "Slingers cost 25%/30% less food in the Castle/Imperial Ages, costing just 38/35 food respectively, which makes them easy to afford earlier. They also receive major advantages from both of their unique technologies: Andean Sling removes their minimum range and grants +1 attack, and Fabric Shields gives +1/+1 armor. As a result, Inca Slingers perform better against units at close range, do more damage against other units, and take less damage. Inca Slingers might be the best and most well-rounded among the South American civilizations, as they have cost efficiency with good upgrades for any situation, being key to protecting Kamayuks and Champi Warriors against other infantry and siege weapons.",
+  "Mapuche Slingers receive 10/15 extra hit points in the Castle/Imperial Ages, being the most resistant of all, and can also deal pass-through damage with Malon. This makes Mapuche Slingers the best when dealing with groups of infantry, while being more durable. However, the lack of Bracer reduces their damage output and limits their range, being outranged by Onagers for instance, which makes them the weakest at dealing with siege weapons. Despite this, Slingers are arguably the best anti-infantry unit that the Mapuche have, and helps to protect their mounted units and infantry.",
+  "Muisca Slingers gain +2/+3 melee armor in the Castle/Imperial Ages, allowing them to take less damage from melee units overall. In the Imperial Age, however, due to the lack of Ring Archer Armor, Muisca Slingers end up lacking +2 pierce armor and only have +1 melee armor over Inca Slingers, making Muisca Slingers far weaker against most ranged attacks. On the other hand, they can regenerate hit points at nearby Settlements, and after researching Huaracas, gain +1 range and train 50% faster. With the extra range, Muisca Slingers have the same range as Onagers with Siege Engineers, and outrange Heavy Scorpions with Siege Engineers, being the best Slingers to deal with siege weapons.",
+  "Tupi Slingers return 15% of their cost when die, essentially giving them a discount, and fire 25% faster with Caciques, being the best at dealing damage overall, especially against infantry, Monks, and siege weapons. However, the role of Slingers against infantry is far less prominent than for the other civilizations, as Tupi foot archers are very good against infantry, especially their unique Blackwood Archers."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Slingers are a unique unit of the Inca, and as such have the unique unit armor class.",
+    "Slingers have 40 hit points, an attack of 5, and cost 30 food, 40 gold.",
+    "Slingers do not benefit from Thumb Ring.",
+    "Slingers have +10, +3, and +1 attack bonuses vs. infantry, rams, and Spearmen, and no attack bonuses vs. siege weapons and Monks.",
+    "Slingers have 0 base conversion resistance.",
+    "Inca: Slingers require a Castle to be available at the Archery Range.",
+    "Inca: Couriers gives Slingers +10% movement speed."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Slingers reskinned.",
+    "Inca: Slingers no longer require a Castle.",
+    "Inca: Couriers gives Slingers +1 melee / +2 pierce armor instead of +10% movement speed."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Slingers have an attack of 4.",
+    "Inca: Couriers renamed Fabric Shields."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 73855, the internal implementation of Thumb Ring is made cleaner and simpler. As a side effect, heroes and Slingers benefit from it. This change was not mentioned in the patch notes. With update 81058, this was reverted and classified as a bug fix.",
+    "With update 81058, Slingers cost 40 food, 40 gold to offset the Inca food discount bonus.",
+    "Inca: With update 81058, Andean Sling additionally provides +1 attack to Slingers."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Slingers overhauled with update 169123:",
+    "Slingers are a regional unit of the South American civilizations, and as such lose the unique unit armor class. Instead, they gain the skirmisher armor class.",
+    "Slingers have 35 hit points and cost 70 food, 10 wood.",
+    "Slingers have +4, +4, +3, and +1 attack bonuses vs. infantry, Monks, siege weapons, and Spearmen, and no attack bonus vs. rams.",
+    "Inca: Fabric Shields provides only +1 melee / +1 pierce.",
+    "With update 177723, Slingers cost 50 food, 25 wood and their minimum and maximum conversion time is increased by 2."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Slinger is the second unique unit to be reworked into a regional unit, the first being the (Elite) Elephant Archer.",
+  "The Slinger's design might have been partially inspired by Guamán Poma's depiction of Pachacuti as such.",
+  "Historically, Slingers were generic skirmishers fielded by not only Incas but also Aztecs and Maya, among other various Mesoamerican civilizations; in contrast, Eagle Warriors were exclusive to the Aztecs. Still, developers sometimes favored gameplay considerations over historical accuracy, resulting in the Slingers' in-game uniqueness and the Eagle Warrior's in-game genericity. With The Last Chieftains, the Slinger is available to the Mapuche, Muisca, and Tupi in addition to the Inca.",
+  "The Slinger's shield, called hualcanca, resembles the Inca civilization icon.",
+  "With update 81058, Slingers gain a fire projectile after researching Chemistry."
+ ]
+}

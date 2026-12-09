@@ -1,0 +1,67 @@
+{
+ "tipo": "unidade",
+ "titulo": "Conquistador (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Conquistador_(Age_of_Empires_II)",
+ "visao": [
+  "The Conquistador (literally \"Conqueror\") is the Castle unique unit of the Spanish in Age of Empires II: The Conquerors. It is a mounted gunpowder unit with high armor.",
+  "Conquistadors can be upgraded to Elite Conquistadors in the Imperial Age.",
+  "Conquistadors are ranged cavalry with a high attack strength and are essentially mounted Hand Cannoneers. Conquistadors have the advantage in mobility and durability over Hand Cannoneers, but lose the anti-infantry attack. Similar to Hand Cannoneers, the Conquistador is a ready-to-use unit, due to having fewer technologies affecting it. An early rush with Conquistadors is difficult to stop if the enemy is not prepared. Although they are the shortest ranged gunpowder unit and unlike Cavalry Archers do not benefit from range increases, their increased mobility makes them far more formidable and very heavy hitting. While ideally all technologies must be researched, Husbandry alone is enough to make them a great force at raiding and against non-ranged units.",
+  "Conquistadors shine when using hit-and-run tactics, their short range and relative mobility often force them into this position when being chased down by infantry or cavalry. In groups, they can release a devastating volley that will severely damage enemy formations. While Elite Skirmishers are effective against them, they are not nearly as effective as against Cavalry Archers, because the Conquistador's attack overpowers the Skirmisher's pierce armor. Moreover, siege weapons can be handled easily if the Conquistador player can micromanage their units. Monks are one of the biggest foes of Conquistadors; one might think that the Conquistadors being ranged can deal with Monks, but the Monks can get in enough conversions before dying to make this a bad trade, especially since Conquistadors are expensive. As such, they should be paired with Light Cavalry which can handle these units. Conquistadors in turn provide great damage output to deal with other types of units. However, Camel Riders and Mamelukes are a large threat to both units. Other units that can defeat Conquistadors by a good margin include Bolas Riders, Condottieri, Konas, Shrivamsha Riders, and Winged Hussars.",
+  "Other than the aforementioned units, Halberdiers can also hurt Conquistadors badly, provided they can catch them. While only the Skirmisher is mentioned, all archers with available technologies researched can deal with Conquistadors cost-effectively. With the Imperial Age technologies researched, archers can win even population-efficiently with good micromanagement."
+ ],
+ "historia": [
+  "Spanish adventurers who set off to conquer the New World became known as Conquistadors. These men were an assortment of disposed sons of the nobility and soldiers of fortune looking for adventure and loot. Most were soldiers without employment. They arrived in the New World with a great technical advantage in weapons over the natives who could not stand up to steel swords, firearms, and mounted lancers. The horse was particularly terrifying to the first natives who encountered it. Mounted men were thought to be some sort of new creature, half man and half four-legged beast. Thanks to the spread of European diseases before them and advantageous use of native allies on occasion, ridiculously small armies of Conquistadors conquered with relative ease the two great American civilizations, the Aztecs and the Incas. Within the ranks of the European adventurers who invaded the New World there were soldiers of superior ability and determination who became the Elite Conquistadors. These were the men who lead the charges against seemingly insurmountable odds and triumphed due to their superior weapons and grim resolve."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "(Elite) Conquistadors are trained in 24 seconds.",
+    "(Elite) Conquistadors do not receive damage from anti-Cavalry Archer attacks.",
+    "(Elite) Conquistadors have a projectile speed of 5.5.",
+    "Non-Elite Conquistadors have 2 pierce armor.",
+    "Elite Conquistadors have 18 attack.",
+    "The Elite upgrade costs 1,200 food, 900 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "(Elite) Conquistadors receive damage from anti-Cavalry Archer attacks."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 51737, (Elite) Conquistadors have a projectile speed of 7.5."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058, non-Elite Conquistadors have 1 pierce armor."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, Conquistador cost changed from 60 food, 70 gold to 70 food, 60 gold."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "With update 162286, Elite Conquistadors have 19 attack and the Elite upgrade costs 900 food, 600 gold."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872:",
+    "(Elite) Conquistador cost increased from 70 food, 60 gold to 75 food, 60 gold.",
+    "Conquistador train time increased from 24 to 26 seconds (Elite unchanged)."
+   ]
+  }
+ ],
+ "trivia": []
+}

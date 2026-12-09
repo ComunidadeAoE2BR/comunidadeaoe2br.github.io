@@ -1,0 +1,98 @@
+{
+ "tipo": "unidade",
+ "titulo": "Two-Handed Swordsman",
+ "url": "https://ageofempires.fandom.com/wiki/Two-Handed_Swordsman",
+ "visao": [
+  "The Two-Handed Swordsman is an infantry unit in Age of Empires II that can be upgraded from the Long Swordsman at the Barracks once the Imperial Age is reached. It is the fourth tier upgrade of the Militia line.",
+  "As an upgrade, the Two-Handed Swordsman is decent with +3 attack, especially for its cost. However, Two-Handed Swordsmen are not seen very often because the Champion upgrade becomes available the moment the Two-Handed Swordsman upgrade is researched. However, it is seen in the early Imperial Age to counter Halberdier-ram pushes or all-in Eagle Warriors (though the Cavalier with Bloodlines is sometimes preferred for the latter), when the Champion upgrade is unnecessary. It can be used en masse by the Malay and Bulgarians.",
+  "The Malay case is particularly interesting, as their Imperial Age unique technology Forced Levy changes the gold cost of the Militia line to food cost, including the Two-Handed Swordsman, making a swarm of these units a viable tactic in late game \"trash wars\" where they easily defeat other trash units (Halberdiers, Hussars, and Elite Skirmishers). Explicitly, it modifies the cost of the Militia line by +20 food, -20 gold.",
+  "Bulgarians also have quite effective Two-Handed Swordsmen, as they get all Militia-line upgrades for free and receive an additional +5 melee armor if Bagains is researched, giving them an advantage in both early and late Imperial Age."
+ ],
+ "historia": [
+  "As armor improved, so did weapons. The two-handed sword was an innovation that allowed a man to swing with the power of both arms, not just one. This was a long and heavy sword, and it required a strong and well-trained man. The two-handed swordsman was a formidable adversary in hand-to-hand combat. Two-handed swordsmen used no shield and relied on the power of their attack to overcome an opponent's shield and armor. Although he struck fewer times, each swing had the potential of being a mortal blow, regardless of the armor and weapons of the defender."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Two-Handed Swordsmen have 11 attack, 0/0 armor, and 0.9 speed, and cost 60 food, 20 gold.",
+    "Two-Handed Swordsmen have +3 attack against Standard Buildings.",
+    "Two-Handed Swordsmen upgrade research time is 75 seconds."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Two-Handed Swordsmen have +6 attack vs. shock infantry.",
+    "Two-Handed Swordsmen have 0/1 armor."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Two-Handed Swordsmen have 12 attack.",
+    "Two-Handed Swordsmen have +4 attack vs. standard buildings.",
+    "Two-Handed Swordsmen have +8 attack vs. shock infantry.",
+    "Inca: The Two-Handed Swordsman is available."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Malay: Forced Levy removes Two-Handed Swordsmen's gold cost."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Supplies introduced.",
+    "Bulgarians: Initially, Bagains gives +3 armor to Two-Handed Swordsmen. With update 34055, it gives +5 armor.",
+    "Malay: Forced Levy changes Two-Handed Swordsmen's gold cost to additional food cost."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 54480, Two-Handed Swordsmen have 1/1 armor."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058:",
+    "Two-Handed Swordsmen research time is reduced to 60 seconds.",
+    "Gambesons is introduced. It requires Supplies to be researched first."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Supplies is removed.",
+    "Gambesons does not have any pre-requisite.",
+    "Two-Handed Swordsmen have 65 hit points, 0.96 speed and cost 50 food, 20 gold.",
+    "Upgrading to Champion takes 70 seconds and costs 650 food, 350 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inca: With update 169123, they lose access to the Two-Handed Swordsman."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, Two-Handed Swordsmen have +9 attack vs. shock infantry."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Militia line is the only unit line in the game with more than three stages.",
+  "The Malay are the only civilization to have the Militia line (except the Champion) as trash units once Forced Levy is researched.",
+  "A fully upgraded Malay Two-Handed Swordsman with Forced Levy gets 16 attack, the highest of all trash units.",
+  "All units of the Militia line have protective gloves except the Two-Handed Swordsman.",
+  "The Two-Handed Swordsman upgrade is the only upgrade not improving upon the defensive statistics of the unit. The only improvement of the upgrade is the increased attack, both base melee and attack bonuses.",
+  "A fully upgraded Bulgarian Two-Handed Swordsman gets 9 melee armor, having the second highest melee armor of all infantry units and the fourth of all land units, being only beaten by the Wei (Heavy) Hei Guang Cavalry with Ming Guang Armor (10 melee armor), Elite Boyar (11 melee armor), and the Elite Teutonic Knight (13 melee armor)."
+ ]
+}

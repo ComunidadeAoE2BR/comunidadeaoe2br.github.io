@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "The Fire Archer is the first unique unit of the Wu in Age of Empires II: Definitive Edition - The Three Kingdoms. It is an anti-building anti-ship foot archer unit that can be trained at the Castle once the Castle Age is reached. When attacking ships and buildings, it has a very long range. Against units, its range is shorter, but it shoots multiple arrows which also deal Area of Effect damage, but not friendly fire.",
+  "Fire Archers can be upgraded to Elite Fire Archers in the Imperial Age.",
+  "Fire Archers are the only Castle Age unit capable of out-ranging even upgraded Castles and towers. Combined with their attack bonus against buildings and their unique technology Red Cliffs Tactics, this presents Wu with the unique possibility to siege down fortifications in the Castle Age from relative safety. They remain able to do this in the Imperial Age, but due to the presence of Trebuchets and the like, this is generally less impactful.",
+  "To balance this, they suffer from reduced efficiency in regular combat, and will perform substantially worse than an even number of Crossbowmen or Arbalesters in most engagements."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "(Elite) Fire Archers have 4 (5) pierce attack.",
+    "They deal +3 (+4) damage vs. Fishing Ships."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123:",
+    "(Elite) Fire Archers have 5 (6) pierce attack.",
+    "Lose attack bonus vs. Fishing Ships."
+   ]
+  }
+ ],
+ "trivia": [
+  "It uses its anti-building attack against all animals.",
+  "While both Fire Archers and Lou Chuans have multiple attack types, Fire Archers use their anti-building attack vs. ships and anti-unit attack vs. all siege units, whereas Lou Chuans use their anti-unit attack vs. ships and anti-building attack vs. mechanical siege weapons."
+ ]
+}

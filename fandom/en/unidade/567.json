@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champion",
+ "url": "https://ageofempires.fandom.com/wiki/Champion",
+ "visao": [
+  "The Champion is an infantry unit in Age of Empires II that can be upgraded from the Two-Handed Swordsman at the Barracks in the Imperial Age. It is the final tier in the Militia line."
+ ],
+ "historia": [
+  "Among the best swordsmen there were a few who, through their renown on the battlefield and in tournaments, achieved the status of champion. Such men became war leaders and rose in social standing thanks to abilities so highly regarded at the time. Lords kept champions on retainer for status and because staged fights between elite warriors were used on occasion to resolve disputes. Having a great champion in your pay or as a vassal was the Middle Age equivalent to having a good lawyer. Champions were professional warriors who might also be members of the nobility. A successful champion might gain a noble title through tournament victory, battle honors, or marriage. A minor knight in England named John Marshal was so successful in tournaments that he rose to become a high-ranking noble of great wealth thanks to prizes and successive marriages to admiring women of means."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Champions have +3 attack vs. standard buildings.",
+    "Champions have 0 pierce armor, 13 attack, and 0.9 speed, and cost 60 food, 20 gold.",
+    "Champions upgrade research time is 100 seconds."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Champions have +6 attack vs. shock infantry.",
+    "Champions have 1 pierce armor."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Champions have +4 attack vs. standard buildings.",
+    "Champions have +8 attack vs. shock infantry.",
+    "Inca: The Champion is available."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Supplies introduced."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058:",
+    "The Champion research time is 85 seconds.",
+    "Gambesons is introduced. It requires Supplies to be researched first."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Supplies is removed.",
+    "Gambesons does not have any pre-requisite.",
+    "Champions have 14 attack, 0.96 speed, and cost 50 food, 20 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inca: With update 169123, they lose access to the Champion."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, Champions have +9 attack vs. shock infantry."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Militia line is the only unit line in the game with more than three concurrent stages.",
+  "Due to a minor graphical bug, the Champion may appear to be wielding two swords at once depending on the angle of unit rotation before the Definitive Edition.",
+  "In the alpha, the Champion is in a separate line to the Man-at-Arms.",
+  "Japanese Champions have the second fastest attack of all infantry units with a reload time of 1.5, being behind Samurai and Japanese Condottieri with a reload time of 1.425.",
+  "During the beta, the Malay had access to Champions but lacked Plate Mail Armor, and the Vietnamese lacked them.",
+  "All of the civilizations with the Western European and Mediterranean architecture sets have access to Champions (or a similar equivalent in the case of the Romans, where they can upgrade their Long Swordsmen to Legionaries instead).",
+  "Malian Champions are often referred as \"Champskarls\" due to their civilization bonus giving their Militia unit line relatively high pierce armor.",
+  "According to Sandy Petersen, during development they were waiting for the art department to produce the Champion art and felt the artists were putting it off, so they had a coder put a floating \"H\" over the unit. When the artists saw it, they stayed at the studio late to get it fixed."
+ ]
+}

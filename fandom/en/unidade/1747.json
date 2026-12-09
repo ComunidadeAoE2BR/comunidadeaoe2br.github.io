@@ -1,0 +1,41 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ghulam (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Ghulam_(Age_of_Empires_II)",
+ "visao": [
+  "The Ghulam is a unique unit of the Hindustanis in Age of Empires II: Definitive Edition - Dynasties of India, trained from the Castle. It is a fast infantry with high pierce armor, used as an anti-archer and a raiding unit.",
+  "Ghulams can be upgraded to Elite Ghulams in the Imperial Age.",
+  "The Ghulam is a peculiar infantry unit. Most infantry are weak against archers, due to their low movement speed and low pierce armor. Ghulams have high pierce armor, fast movement speed, an attack bonus vs archers, and its attack deals damage to the unit behind its target. Ghulams excel at taking down armies of archers, especially if the archers are in clumped groups.",
+  "In its anti-archer infantry role, Ghulams can be compared in some ways with Eagle Warriors and Goths' Huskarls. Huskarls have slower movement, but higher attack bonus vs archers and buildings, and better pierce armor. Compared to Eagle Warriors, both units have fast movement speed (Elite Eagle Warriors still move faster than Elite Ghulams), good pierce armor (Ghulam base pierce armor is better than the base pierce armor of the Eagle Warrior), but in this case, Eagle Warriors lack any anti-archer bonus attack, and take bonus damage from Militia-line infantry. The thrusting attack of the Ghulam can be compared in a way with the ranged attack of a Kamayuk. However, the Ghulam attack effect only applies if two enemy units are aligned in a row, since they don't have range. Their fast speed also enhances their ability to kite siege weapons, which does not help Hindustanis much, since they already have good units for that role anyways. This advantage is still viable during the Castle Age, as the Hindustanis lack Knights that could be trained from the Stable to counter them. The Ghluams have only one less attack than Knights and are slightly slower, but cheaper in price and upgrades, have smaller collision size and train faster, and can largely compensate for this disadvantage. As the Hindustanis have decent economy advantages, building a Castle to mass Ghulams is not a big problem for them.",
+  "Ghulams fill an important role in Hindustani armies, covering a natural weakness Hand Cannoneers and Camel Riders have against archers, since these two units are specialized in countering infantry and cavalry, respectively. Since Ghulams are highly vulnerable against melee attacks, they should be paired with either Camel Riders or Hand Cannoneers.",
+  "An advantage that is easily neglected for Ghulams is their fast fully-upgraded process. Unlike Eagle Warriors, which need both Plate Mail and the Elite upgrade, the Hindustanis only need their Elite upgrades to have fully upgraded armor, saving time that could allow them to catch up to an enemy's archer rush, while the Elite Ghulam upgrade costs less than the combination of Plate Mail Armor and Elite Eagle Warrior. For Huskarls, Ghulams still cost much less food with only a little more gold, and the former are not as smooth as Ghulams when facing archers."
+ ],
+ "historia": [
+  "Ghilman (غِلْمَان) (singular Ghulam (غُلَام), lit. servants or slaves) were slave-soldiers and/or mercenaries in the armies throughout the Islamic world. Ghilman were slave-soldiers taken as prisoners of war from conquered regions or frontier zones, especially from among the Turkic people of Central Asia and the Caucasian peoples. They fought in bands, and demanded high pay for their services.",
+  "The Delhi Sultanate also made extensive use of Turkish cavalry ghilman as their core shock troops. After Central Asia fell to the Mongols, they switched to capturing Hindu boys to convert into Islamic slave soldiers."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Upon release, (Elite) Ghulams had 65 (75) hit points. With update 66692, they have 55 (65).",
+    "(Elite) Ghulam have 8 (10) attack."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, (Elite) Ghulam have 9 (11) attack and 60 (70) hit points."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Ghulam, the three Shock Infantry lines, and Warrior Priests are the only infantry units to cost more gold than food or wood.",
+  "The Ghulam is the third unique unit to represent a Muslim elite slave soldier, after the Mameluke and Janissary from the base game. Each belongs to one of the three main divisions of human units: infantry, cavalry, and archers.",
+  "The Ghulam is the only infantry unique unit that increase its base speed when the elite upgrade has been researched.",
+  "Historically, ghilman (plural for \"ghulam\") were an elite strike force in Islamic caliphates that was used to weaken the enemy with a series of swift attacks before the main force would engage. The in-game Ghulam's role as a quick raiding unit is therefore somewhat historically correct, as is the use of a long spear and a round shield. However, real-life ghilman usually fought on horseback instead of foot.",
+  "Despite the Hindustanis also mainly representing the Mughals, the Ghulams were rarely used during the Mughal era in real life.",
+  "It is the only infantry unit in the game that wields a spear, but does not have an attack bonus against cavalry.",
+  "The Ghulam's shield resembles the Hindustani civilization icon."
+ ]
+}

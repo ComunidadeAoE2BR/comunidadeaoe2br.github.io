@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Teutonic Knight (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Teutonic_Knight_(Age_of_Empires_II)",
+ "visao": [
+  "The Teutonic Knight is the unique unit of the Teutons in Age of Empires II: The Age of Kings. It is a slow, heavily armored infantry unit with a powerful attack and high melee armor.",
+  "Teutonic Knights can be upgraded to Elite Teutonic Knights in the Imperial Age.",
+  "The Teutonic Knight is the most powerful infantry unit in the game. Fully upgraded, they have 110 hit points, 21 attack, 13 melee armor, and 6 pierce armor. They can defeat fully upgraded Paladins more effectively than fully upgraded Halberdiers, but the latter are still much more cost-effective against cavalry.",
+  "Teutonic Knights are tough enough to beat almost every unranged unit in a one-on-one fight, but even with their high melee armor, high hit points, and powerful attack, they prove to be vulnerable to units such as the War Elephant and the Cataphract, as well as double-teaming from infantry who have bonuses against them, such as Samurai or Jaguar Warriors, both of which can defeat the Teutonic Knight in mass battles. The Leitis deserves a separate mention here since its attack ignores melee armor, which essentially puts the Teutonic Knight helpless and prone against them. The Obuch is also a major threat to them, as every Obuch's attack removes armor, so Obuchs can easily reduce the Teutonic Knights' major advantage and leave them prone to the attacks of other units, but Teutonic Knights will beat Obuchs on their own. The Urumi Swordsman, with the charge attack, and the attack that can ignore armor with Wootz Steel which affects all Dravidian melee units, is another trouble to Teutonic Knights. And finally, the Liao Dao is another major threat, with bleeding damage that ignores armor and damage reflection with Lamellar Armor, essentially making their high melee armor worthless.",
+  "Their biggest disadvantage, however, is their slow speed. They are slower than nearly every other non-Monk/siege unit in the game. This puts them at a disadvantage against ranged units, as all of them can hit-and-run them, though Elite Skirmishers are ineffective against them due to their low damage. Their slow speed also makes them unable to force engagements, except against units that can kill them before they can get within range (except for rams/Armored Elephants, which are easily countered by most melee units). This makes them a poor offensive unit for basing army compositions around, especially when combined with their lack of raiding potential. They are also some of the most expensive infantry units in the game.",
+  "Against Monks, Teutonic Knights may have some conversion resistance due to the Teutons' team bonus, but their slow speed still makes it likely that they will be converted. This is further compounded by the Teutons lacking Light Cavalry and having poor archers, though Heresy is available if needed. To address this, Teutonic Knights' inherent conversion resistance was increased from 0 to 3 with update 141935, on top of their already existing team bonus and making Monks a less effective counter. As a result, no conversions can occur before the 11th conversion interval, with conversion guaranteed by the 13th interval.",
+  "The best partner for the Teutonic Knight are siege weapons. With their increased melee armor due to Ironclad, they can support Teutonic Knights against almost any kind of threat. Scorpions and Mangonels tackle archers and Bombard Cannons work well against siege. Unfortunately, they compete with the less expensive Halberdier for this role. The biggest threat to this combination are siege weapons on the other side, especially other Bombard Cannons and long-ranged Onagers, because they hit the entire army very hard and can also hit approaching Teutonic Knights before being reached due to their slow speed."
+ ],
+ "historia": [
+  "At the height of the Christian Crusades into the Holy Land, German crusaders formed an order of warrior monks called the Teutonic Knights. This order gave up crusading in the Eastern Mediterranean and turned its attention to Eastern Europe. Through conquest they brought Christianity to the Baltic region and forests of what became Prussia. They built castles from which they could control the surrounding countryside. The Teutonic Knights were committed warriors who carved out an empire that lasted into the twentieth century."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "(Elite) Teutonic Knights cost 85 food, 40 gold, have 70 (100) hit points, have 0.65 move speed, and are trained in 19 seconds.",
+    "Non-Elite Teutonic Knights' have 12 melee attack and 5 melee armor.",
+    "Elite Teutonic Knights have 10 melee armor.",
+    "The Elite Teutonic Knight upgrade costs 1,200 food, 600 gold.",
+    "(Elite) Teutonic Knights have a base conversion resistance level of 0, which is increased to 2 with their team bonus.",
+    "They switch between their idle and attack animation after every attack cycle (like all other units), sheathing and unsheathing their swords after every attack."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "(Elite) Teutonic Knights are trained in 12 seconds."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Non-Elite Teutonic Knights hit points increased to 80."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "With patch 4.8, (Elite) Teutonic Knights move speed increased to 0.7."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "With update 36906, (Elite) Teutonic Knights move speed increased to 0.8."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005:",
+    "Non-Elite Teutonic Knights' attack and melee armor increased to 14 and 7, respectively.",
+    "The Elite Teutonic Knight upgrade costs 950 food, 500 gold."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058, (Elite) Teutonic Knights costs 85 food, 30 gold."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311, their team bonus increases minimum conversion time by 3 and maximum by 1 instead of increasing conversion resistance level."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "(Elite) Teutonic Knights have 90 (110) hit points.",
+    "Conversion resistance is increased from 0 → 3.",
+    "A new transitional animation is used between attacks."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872:",
+    "Teutonic Knights benefit from the Teuton civilization bonus granting +1/0 armor in the Castle Age and +2/0 armor in the Imperial Age.",
+    "Elite Teutonic Knight melee armor is reduced to 8, hence unchanged with civilization bonus."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Teutonic Knights are based on the real life knights of the Teutonic Order. However, the game depicts the unit fighting on foot while, historically, Teutonic knights almost always fought on horseback. This was probably done for gameplay considerations and because it would otherwise heavily resemble the Paladin.",
+  "They have a horseback version in the Scenario Editor unit called the Crusader Knight, which has less speed and hit points than a Paladin, but high attack and armor (though less melee armor than a Teutonic Knight), and the unique trait of being immune to conversion.",
+  "The Teutonic Knight appears to be wearing a mail hauberk (under a surcoat and a cloak). Chain mail was very good at deflecting blows from bladed weapons, like the curved swords used by Middle Eastern soldiers, but could be pierced by arrows, stabbing weapons, and eventually firearms when these became available.",
+  "With 110 hit points, the Elite Teutonic Knight is tied with the Armenian Condottiero with Fereters as the second tankiest infantry unit in the game, with the Warrior Priest being the tankiest. Before update 141935, it was tied with the Mayan Elite Eagle Warrior with Holcans and the Armenian Champion with Fereters, all three of which had 100 hit points.",
+  "With 13 melee armor, the Elite Teutonic Knight has the highest melee armor of all units in the game.",
+  "With 21 attack, the Elite Teutonic Knight has the third highest attack of all infantry units, only behind the Elite Shotel Warrior and Elite Jaguar Warrior.",
+  "Since the cost of the Gothic Huskarl was reduced in update 141935 and until the release of The Viking Sagas, the Teutonic Knight held the distinction of being the non-hero infantry unit with the highest base cost in the game, at 85 food, 30 gold. Since The Viking Sagas, it shares this distinction with the Saxon Hearth Troop (80 wood, 35 gold). However, the latter's cost is always reduced by at least 5%, making the Teutonic Knight the most expensive non-hero infantry unit in practice.",
+  "The Teutonic Knight can be compared to the Hoplite line from Age of Empires; both move slowly, have high amount of hit points, very high attack and melee armor, and even a fair amount of pierce armor, but only the Macedonian one has resistance against conversion and higher pierce armor due to their civilization bonuses.",
+  "The Elite Teutonic Knight wears a horned helmet inspired by the Pranckh great helm, medieval German heraldry, and artwork of the Knights, as well as other popular media. He also wears a fur mantlet with a chain link, gauntlets, and rerebraces (arm guards), and his cape features a silver cross instead of the black one of the regular unit.",
+  "Despite having appealing stats, the Teutonic Knight was one of the least used unique units, due to the relatively slow speed, which makes it vulnerable against ranged units (especially since Teutons do not have particularly good Elite Skirmishers). Its speed was improved in later patches, along with other stats.",
+  "Since update 56005, the \"put on your capes\" cheat code turns all the player's infantry units into Elite Teutonic Knights."
+ ]
+}

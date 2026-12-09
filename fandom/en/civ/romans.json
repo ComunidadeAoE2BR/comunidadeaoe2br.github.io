@@ -1,0 +1,90 @@
+{
+ "tipo": "civ",
+ "titulo": "Romans (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Romans_(Age_of_Empires_II)",
+ "visao": [
+  "The Romans are a Mediterranean European civilization in Age of Empires II: Definitive Edition - Return of Rome, based on the Western Roman Empire centered at Rome and Ravenna.",
+  "The Romans first featured as a playable civilization in Age of Empires: The Rise of Rome. The eastern continuation of their empire and culture is represented in Age of Empires II as the Byzantines. They are also one of the ancestors of the Italians.",
+  "The Romans are classified as an infantry civilization, and in addition have very powerful Scorpions, and potent navy and heavy cavalry. Their infantry receive double the effect of the Blacksmith armor upgrades, which is offset by the lack of Plate Mail Armor (giving their infantry +1/0 armor in late game compared to generic infantry). Instead of having access to Two-Handed Swordsman and Champion upgrades, the Romans have access to their final unique upgrade for their Long Swordsman, the Legionary, which can be seen as a sturdier version of the Champion that is much cheaper to fully upgrade. Their cavalry have all of the upgrades they need for their Light Cavalry and Cavalier, with access to their unique unit, the Centurion, that boosts the combat effectiveness of nearby Militia-line units.",
+  "Much like the Romans in Age of Empires: The Rise of Rome, they have very potent siege weapons, only missing out in Siege Onager and Bombard Cannon. In particular, their Heavy Scorpions are much cheaper in terms of gold and can fire faster with Ballistas (which also benefit their Galley line), which greatly help compensate for their disastrous Archery Range. In terms of their navy, they have almost all of the upgrades they needed, and their Galley-line not only have an additional attack with Ballistas, but are tankier than most civilizations'. Their monks are average, as while they have Redemption to answer to enemy Bombard Cannon, the lack of Sanctity means they can easily die from enemy siege, and the lack of Theocracy leaves their Monks very limited uses in the Imperial Age. Their economy is solid, as their villagers work 5% faster, and only miss out in Stone Shaft Mining and Two-Man Saw.",
+  "The Romans do have noticeable weaknesses. Much like their Age of Empires: The Rise of Rome counterpart, their Archery Range is terrible, lacking Bracer, Thumb Ring, Arbalester, and Parthian Tactics. The lack of Bracer also hurts their Galley-line, which they are also less mobile since they lack Dry Dock. Their Militia-line have improved durability thanks to the infantry receiving double the effect of armor upgrades. Hence, they focus on quality units over quantity units, very unlike their real-life opponents the Goths. Their cavalry are also less than perfect without any of the final unit upgrades or any regional unit. Their Castle unique unit fills in the role of the Paladin, with the added advantage of the aura effect and the disadvantage of cost. Their Imperial Age unique technology Comitatenses is pretty interesting since it makes their heavy units (Swordsmen, Knight and Centurion lines) train 50% faster, and gives them an extra punch with +5 charge attack over 20 seconds, reinforcing the theme of quality over quantity again. On top of that, the Romans lack Heresy, making their relatively expensive army composition vulnerable to conversion. Their defenses are somewhat spotty, as while they have Keeps, Architecture, and Fortified Walls, they lack Arrowslits, Hoardings, Heated Shot and the Bombard Tower."
+ ],
+ "bonus": [
+  "#uu",
+  "Legionary: Sturdy infantry unit. Replaces the Two-Handed Swordsman and Champion upgrades.",
+  "Centurion: Heavy cavalry unit that increases the attack and movement speeds of nearby Militia-line units.",
+  "#ut",
+  "Ballistas: Scorpions fire 33% faster, the Galley-line has +2 attack.",
+  "Comitatenses: Militia-line, Knight-line, and Centurions train 50% faster and receive +5 charge attack over 20 seconds.",
+  "#cb",
+  "Villagers gather, build, and repair 5% faster.",
+  "Galley-line and Dromon +1/+1 armor.",
+  "Infantry receives double the effect from Blacksmith armor upgrades.",
+  "Scorpions cost -50% gold.",
+  "#tb",
+  "The Scorpion-line's minimum range is reduced to 1."
+ ],
+ "historia": [
+  "Upon the death of Emperor Theodosius I in 395 CE, the Roman Empire was divided in two for the last time. Untold troubles and changes faced Rome and Europe as a whole during this time. Decades of internal instability and civil war had gutted the Empire from the inside, while the Hunnic migrations from the east started a chain reaction that caused wave after wave of Germanic and Alanic migrants to pour towards the Roman frontiers on the Rhine and Danube.By 395, despite being accustomed to centuries of military supremacy, Rome was ill-equipped to face these threats. The once-formidable border fortifications were in disrepair, the once-numerous legions were underpaid and understaffed, and the once-prosperous imperial land was ravaged and in dire need of reform. The Roman military was forced to change its defense strategy: whereas it was formerly capable of defending everything all of the time, its new strategy was to hold the frontiers with a token force while relying on an elite mobile reserve to swiftly respond to any threat that bypassed the border. Compounding the problem, many of Rome's northern neighbors had already forced their way across the border and established themselves within Roman territory by the early 400s, whether as hostile raiders or as allied federates – mercenaries that the Empire furnished with land and money in exchange for military service. These federates, though useful in a pinch, began to pose a long-term problem. Often unwilling to assimilate to Roman culture and law, they were functionally independent polities whose allegiances switched on a whim and were a massive drain on Rome's finances. Disgruntled federates could go rogue; the Visigoths, for example, even went so far as to sack Rome in 410 and seize much of Gaul (modern France). As the 5th century progressed, Rome faced a new threat: the Hunnic Empire – a massive confederation of Germanic, Alanic, and Hunnic people-groups – had established itself in Pannonia and Germania and began consistently raiding Roman borders. This rival reached its apogee under Attila, who pillaged much of both Eastern and Western Empires before marching on northern Italy and nearly sacking Rome. Contemporary sources credit the sitting Pope, Leo I, with intervening and convincing Attila to turn away – although famine and plague in his armies as the campaign wore on were likely more stirring factors than the threat of divine retribution. After Attila's death in 453 CE, the Hunnic Empire fragmented, shattering the balance of power between the Hunnic confederation and Rome and its few Germanic allies. Ineffectual rulers, a collapsing economy, and dwindling military manpower made the less defensible and poorer Western Roman Empire unable to prevent invading groups from tearing away Imperial territory. While the Vandals seized the Empire's breadbasket in North Africa, ambitious barbarian generals flexed their muscles on the imperial court. Finally, a Germanic chieftain, Odoacer, deposed the last Western Roman Emperor in 476, ending the era of Roman rule in the West."
+ ],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Romans are the only civilization whose Scorpions benefit from Ballistics.",
+    "They have access to Arson.",
+    "They lack the entire Demolition Raft line.",
+    "With update 87863:",
+    "Romans are enabled for Ranked play.",
+    "Galley-line +1 attack civilization bonus removed.",
+    "War Galleys +1/+1 armor, Galleons and Dromons +2/+2 armor civilization bonus changed to Galley-line and Dromons +1/+1 armor.",
+    "Ballistas' effect on Galley-line changed from +33% attack speed to +2 attack; effect on Scorpions unchanged.",
+    "Centurion formation position moved behind infantry units instead of in front of them.",
+    "With update 93001, Centurion (non-Elite only) hit points reduced from 120 to 110."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Centurion aura effect for faster attacking Militia-line reduced from 25% (33%) to 20%."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283, all Scorpions benefit from Ballistics. As such, the bonus was reworded."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, they lose access to Arson."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, Scorpions cost less gold civilization bonus reduced from -60% to -50%."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Demolition Raft and Demolition Ship were added to their technology tree."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Roman civilization icon (Aquila-engraved shield) is based on shield insignias used by the Palatini royal guard (which replaced the Praetorians) of the late Western Roman Empire, notably by the Jovians and Herculeans.",
+  "The user interface image portrays the full-length marble statue of the first Roman Emperor, Augustus Caesar, dated to 1st Century AD.",
+  "While they were made available to content creators in ranked play with the content creator preview, upon release, the Romans were initially playable only in singleplayer and unranked multiplayer games. On May 26, 2023, it was announced that they would be made available in ranked as well in June 2023. On June 28, 2023, accompanying update 87863, the Romans were made available on the ranked ladder.",
+  "Before this update, it was also impossible to get them via the random civilization option on unranked multiplayer.",
+  "This civilization is the third Roman civilization in the franchise, after the Romans of the original Age of Empires, and the Byzantines in Age of Empires II.",
+  "The Romans in Age of Empires II share many strengths and weaknesses with their counterpart from the first game, as both have relatively strong infantry, navy, and siege with decent cavalry. Much like their Age of Empires counterpart, the Romans in Age of Empires II also have relatively weak Archery Range unit options.",
+  "In addition, the Romans in Age of Empires II use the same civilization music theme as their counterparts of the first game.",
+  "The model of the Wonder is reused from the Amphitheatre, whereas a distinct building called the Colosseum also exists in the game.",
+  "The model of the Castle resembles a pair of Gatehouses of Castra connected by ramparts, with one gatehouse having a pair of towers with rounded walls on the outside, and the other gatehouse having a pair of rectangular towers. Such Castles can be found all across Europe, especially at distant frontiers of the Empire, such as in Britannia (England) along Hadrian's Wall, in Hispania (Spain), in Germania (Germany), etc.",
+  "The music theme features a Graeco-Roman bagpipe-like instrument in the beginning called an Aulos/tibia. It shares this theme with the Romans from Age of Empires, as both themes were introduced simultaneously.",
+  "Pope Leo I is the only hero available in the Scenario Editor who is themed on the (western) Romans."
+ ]
+}

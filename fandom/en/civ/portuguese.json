@@ -1,0 +1,156 @@
+{
+ "tipo": "civ",
+ "titulo": "Portuguese (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Portuguese_(Age_of_Empires_II)",
+ "visao": [
+  "The Portuguese are a Mediterranean civilization introduced in Age of Empires II HD: The African Kingdoms based on the kingdom of the same name in the western Iberian Peninsula neighboring the Spanish. They focus on navy and gunpowder units.",
+  "The Portuguese also appear in Age of Empires III, which shares the characteristic of their Age of Empires II counterpart of having strong ranged units and navy with a solid economy.",
+  "As a naval civilization, the Portuguese have one of the best navies. Their ships are more durable due to their +10% hit points civilization bonus and Circumnavigation's +33% creation speed boost. Additionally, their ships are more cost-effective, with a -20% gold that extends to the rest of their units. The Portuguese also have access to the Caravel, which can be a powerful asset in large naval engagements as it is capable of damaging multiple ships simultaneously.",
+  "On the land, the Portuguese excel in diversity, fielding a versatile army. They have all Blacksmith and almost all University technologies. Their foot archers have access to every technology, their infantry only miss out on Squires, and their cavalry have every technology (except the final upgrades). Their flexibility is tied together by their -20% gold discount on every military unit. The gunpowder units deserve a special mention for the Portuguese as they can all be fully upgraded and receive a comrade-in-arms with the Organ Gun and an important accuracy boost with Arquebus. Their Monks are very good, lacking only Illumination. Again, the gold discount comes in handy here as these units are all very gold-intensive.",
+  "The Portuguese economy is strong in both the early and late games. In the early game, their foragers generate 0.33 wood per food, giving them a boost to their early wood supplies. Later on, they have the Feitoria, which gives a continuous trickle of resources. It is a very useful building with a variety of use cases in any game mode, especially in maps with limited resources. Additionally, the Portuguese and their allies' technologies are researched 25% faster, enabling them to maintain a technological lead against other civilizations.",
+  "However, the Portuguese do have some weaknesses. Their infantry sorely miss Squires, as it means they miss out on an important speed bonus. In addition, the Portuguese lack the final upgrades of all their mounted and land siege units, viz. lacking the Hussar, Paladin, Heavy Mounted Crossbowman, Siege Ram, Siege Onager, and Heavy Scorpion. They even lack Parthian Tactics. However, the lack of Heavy Scorpion does not bother them much as their Castle unique unit fills a similar role. In addition, Onagers with Siege Engineers and fully upgraded Cavaliers are serviceable as always, with the Portuguese even having a discount for them. Lastly, lacking Hoardings and Arrowslits limits the potential of the Castle and Keeps respectively.",
+  "Overall, the Portuguese is a very flexible civilization with a wide variety of strong units. Their naval strength is exceptional, while their land forces have a lot of versatility. The gameplan on land should be to capitalise on this versatility."
+ ],
+ "bonus": [
+  "#uu",
+  "Organ Gun: Gunpowder siege unit filling a similar purpose as the Scorpion.",
+  "Caravel: Warship that causes pass-through damage, like the Scorpion.",
+  "#ut",
+  "Circumnavigation: Sets the entire map to explored, Ships train +33% faster.",
+  "Arquebus: Gunpowder units can track moving targets.",
+  "#cb",
+  "All units cost –20% gold.",
+  "All ships have +10% hit points.",
+  "Foragers generate wood in addition to food (0.33 wood per food).",
+  "#tb",
+  "All technologies (excluding Age ups) are researched 25% faster."
+ ],
+ "historia": [
+  "Similar to that of Spain, the Medieval history of Portugal can be divided into three principal chapters: the expansion of the Visigoth kingdom after the disintegration of the Roman Empire, the emergence of Islamic Iberia, and the reconquest by the Christian kingdoms in Iberia. Most noticeably during the third chapter, Portuguese and Spanish history diverged from each other, resulting in two distinctive cultures.",
+  "The Reconquista of the Iberian Peninsula was initiated by Pelagius, a Visigoth nobleman, who successfully rebelled against the Muslim conquerors around AD 722. With this act, he was the first to re-establish a Christian foothold, namely the kingdom of Asturias. Over the next two centuries, Pelagius' successors would expand their rule over the north-western part of the peninsula. Most notably, in AD 868, Vimara Peres conquered the city of Portucale (present-day Porto) and the surrounding area. As a token of gratitude, King Alfonso III named him Count of Portugal. Geographically isolated and, as a frontier region, far away from the royal court, the County of Portugal enjoyed a relatively high degree of political autonomy. Culturally, the development of the Portuguese language revealed a difference with Leon, the successor state of Asturias, of which the County was a vassal. As a result, the sense of their unique identity spurred the desire of the Portuguese to gain de facto independence from Leon. This was eventually achieved between AD 1128 and AD 1143, when Afonso Henriques revolted against his mother, the countess of Portugal, and the king of Leon. During the next century, the Portuguese expanded their territory further south. Afonso Henriques capitalized on the collapse of the Umayyad Caliphate of al-Andalus to make major territorial gains. With the help of a passing Crusader army, he managed to take the city of Lisbon in AD 1147. Algarve, the southernmost region, was eventually conquered by AD 1250, allowing Portugal to consolidate its natural borders. Ever since, the country's boundaries have been relatively stable. The Portuguese economy traditionally focused on fishing and agriculture. In addition, the kingdom possessed one of the richest sources of copper and tin in Medieval Europe. With the incorporation of the Algarve region, wine and salt could be exported to England and Flanders. From the fourteenth century onwards, trade, especially maritime trade, became even more important. King Afonso IV (AD 1291 – 1357) and Prince Infante Henrique (AD 1394 – 1460) both invested heavily in the Portuguese navy and exploratory missions. For that reason, Infante Henrique is widely viewed as the main initiator of the Age of Discovery. Not only did he oversee the development of the caravel, a light and fast ship, but he also sponsored many expeditions to the African continent himself, laying the foundations of the Portuguese Empire. The immense trading network created by the exploration missions ushered in the golden age of Portugal. Between the fifteenth and sixteenth century, the Portuguese army would be one of the most technologically advanced armies in the world, making extensive use of gunpowder weaponry. However, the wealth acquired through trading was also used to sponsor advancements in the arts and sciences. Scholars and artists were attracted to Portugal from all over Europe and initiated a unique Portuguese Renaissance. For most of the Early Modern Period, Portugal would remain a major economic, political, and cultural power."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "They have access to the Demolition Raft line.",
+    "With patch 4.8:",
+    "Arrowslits is removed from the technology tree.",
+    "Feitorias' wood cost was replaced with stone cost (250 wood → 250 stone)",
+    "Feitoria food and wood trickles increased (0.7 food, 0.7 wood → 0.8 food, 0.8 wood per second); stone trickle decreased (0.45 stone → 0.25 stone per second).",
+    "Organ Guns' minimum range increased (0 (None) → 1) and their anti-infantry attack bonus of +1 was removed."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Arquebus has a smaller effect on gunpowder units, the speed modifier is reduced by 75%.",
+    "With patch 5.2, Arquebus's speed modifier for Bombard Cannons and Bombard Towers is removed (from +0.5).",
+    "With patch 5.7:",
+    "Arquebus's speed modifier for Bombard Cannons and Bombard Towers is +0.2.",
+    "Organ Guns' secondary projectiles damage increased (1 → 2) on hit.",
+    "Cartography was effectively removed from the game (now automatically researched after the construction of a Market). Before this update, the Portuguese acquired it for free from the Dark Age. However, the Portuguese team bonus still shares the LOS of all allies from the beginning of team games, while all other civilizations have to build a Market to share their LOS."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "With update 35584, Feitorias' resource trickle is increased (0.8 food, 0.8 wood, 0.45 gold, 0.25 stone → 1.6 food, 1.0 wood, 0.7 gold, 0.3 stone per second).",
+    "With update 39284, their unit gold discount increased (-15% gold → -20% gold).",
+    "The Caravel cost was adjusted to retain a 34 gold cost after the discount.",
+    "With update 42848, new civilization bonus: all technologies are researched 30% faster."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 47820, Organ Gun's missed secondary projectiles deal 100% damage as well."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 51737, Organ Guns' have a projectile speed increased (5.5 → 7.5).",
+    "With update 54480, Feitorias' hit points decreased (5,200 → 2,700)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321:",
+    "Feitorias' wood trickle decreased (1.0 wood → 0.7 wood per second); gold trickle increased (0.7 gold → 1.0 gold per second).",
+    "Organ Guns are now resistant to armor-ignoring attacks, similarly to buildings.",
+    "With update 73855:",
+    "Since all teams in team games start with shared vision by default, their civilization bonus of faster research is made their team bonus, being reduced in the process (30% → 25% faster).",
+    "New civilization bonus: Foragers generate 0.33 wood per food gathered.",
+    "With update 81058:",
+    "Organ Guns overhauled:",
+    "Primary projectiles deal 16 (non-Elite)/20 (Elite → 7/9) damage. Secondary projectiles deal the same as the main projectile (from 2).",
+    "It fires more projectiles (5 (both) → 6 (non-Elite)/7 (Elite)), accuracy reduced (50% → 0%), and dispersion reduced (0.75 → 0.25).",
+    "+1 bonus attack against Infantry added for Elite only, +1 bonus attack against All Buildings added for both.",
+    "The Elite Caravel upgrade was modified (750 food, 475 gold → 700 food, 525 gold).",
+    "With hotfix 82587, Organ guns receive numerous fixes:",
+    "Secondary projectiles of Organ Guns were removed, making all projectiles primary. This ensured that all projectiles would receive hill bonuses/penalties and that converted Elite Organ Guns would deal intended damage instead of the damage of unupgraded Organ Guns.",
+    "Missed projectiles deal 100%.",
+    "They fire less projectiles (6 (non-Elite)/7 (Elite) → 5/6) additional (but primary) projectiles, and dispersion is 0.6.",
+    "Receive +1 attack against Skirmishers.",
+    "Fixed issues that prevented their projectiles from dispersing properly and caused their projectiles to pass between units without hitting them."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, Feitoria cost increased (250 gold, 250 stone → 350 gold, 300 stone)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311, (Elite) Organ Gun damage decreased from 7 (9) to 6 (8). (Elite) Organ Gun bonus damage vs infantry and skirmishers increased from 1 to 2."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283,",
+    "(Elite) Caravel train time reduced from 36 seconds to 25 seconds.",
+    "Organ Gun train time increased from 21 seconds to 25 seconds."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, non-Elite Organ Gun hit points reduced from 60 → 50."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123:",
+    "Carrack, replaced with Circumnavigation.",
+    "They lose access to the Demolition Raft line."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "They lose access to Cavalry Archers, and gain access to Mounted Crossbowmen.",
+    "They lose access to Redemption."
+   ]
+  }
+ ],
+ "trivia": [
+  "Their user interface image in the Definitive Edition is a Caravel, their unique ship.",
+  "Before the Definitive Edition, the bottom left and right of the navigation bar in the user interface feature blue tiles known as Azulejo, a form of Spanish and Portuguese painted tin-glazed ceramic tile-work. The middle of the navigation bar showed the traditional royal Portuguese coat of arms.",
+  "The HD Edition coat of arms is also used as the civilization icon of the Portuguese in the Definitive Edition.",
+  "Vasco da Gama is the only hero available in the Scenario Editor who is themed on the Portuguese.",
+  "The Portuguese were the first civilization in Age of Empires II to have a unique building: Feitoria.",
+  "Alongside the Bohemians, the Portuguese are the only civilization whose unique Castle unit cannot be healed by a Monk, and also cannot be converted by monks that do not have Redemption researched.",
+  "Before the release of Dynasties of India, the Portuguese were the only civilization with a unique ship that have access to both Fire Ships and Demolition Ships, after which the Dravidians also possess the same trait.",
+  "Before the debut of the Bohemians, the Portuguese were the last civilization introduced with a focus on gunpowder units.",
+  "With a Bulgarian (providing 80% faster working Blacksmiths), a Lithuanian (providing 20% faster working Monasteries), and a Malian (providing 80% faster working Universities) allies, the Portuguese can research almost all technologies much faster than any other civilization in the game.",
+  "The Portuguese warships are affected by all of their civilization's military bonuses and unique technologies, as all cost -20% gold, have +10% hit points, can be upgraded 25% faster, train +33% faster with Circumnavigation, and for the Cannon Galleon, they get better projectiles through Arquebus. Their Foraging bonus also aids their naval units, as it makes it easier to collect wood early on.",
+  "The Portuguese are the only civilization with access to both a unique ship and a unique building.",
+  "The Portuguese, along with the Franks, Koreans, Jurchens, and Vietnamese, are one of the five civilizations that have a direct bonus to their Cavalry Archers without access to Parthian Tactics (in their case, their Cavalry Archers cost less gold). While the Portuguese Cavalry Archers are serviceable in the Castle Age, they also lack Heavy Cavalry Archer, making them situational units at best."
+ ]
+}

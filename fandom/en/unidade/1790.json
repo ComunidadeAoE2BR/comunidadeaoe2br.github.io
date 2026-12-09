@@ -1,0 +1,48 @@
+{
+ "tipo": "unidade",
+ "titulo": "Centurion (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Centurion_(Age_of_Empires_II)",
+ "visao": [
+  "The Centurion is the Castle unique unit of the Romans in Age of Empires II: Definitive Edition - Return of Rome. It is a heavy cavalry unit with an ability to buff nearby Militia line units.",
+  "Centurions can be upgraded to Elite Centurions in the Imperial Age.",
+  "Centurions can be seen as a significantly stronger alternative to Knights, but their high cost, long training time, and Castle requirement makes them hard to mass. Against Crossbowmen, Centurions can take significantly more hits than Knights thanks to their higher pierce armor, and their higher attack means they can kill a Crossbowman in three hits, whereas a Knight requires four if the Crossbowmen have armor technologies. In melee combat, Centurions surpass Knights in every aspect. Despite their higher stats, they are still cost-effectively countered by Pikemen and Camel Riders, as well as any other anti-cavalry unique units such as Genoese Crossbowmen. Monks are also a deadly counter to Centurions due to the Romans lacking Heresy, despite that a Centurion with Iron Casting can kill a Monk with Sanctity in three hits. They also cannot handle Teutonic Knights or Boyars due to their high melee armor, while Battle Elephants will beat them with raw power.",
+  "In the Imperial Age, the Elite Centurion can be seen as a potent alternative to Paladins (which the Romans lack), especially if Comitatenses is researched, which grants the Centurion a +5 charge attack and greatly shortens their training time. That said, they still have the same counters: Halberdiers, Heavy Camel Riders, and Monks will all handle them effectively, as will anti-cavalry unique units such as Mamelukes. Leiciai and Dravidian infantry with Wootz Steel deal with them very effectively, Obuch's attacks also removes their high armor to let them prone to other unit's attacks. as well being unique units means they are easily countered by Samurai. While the overall better stats they have means they are more population-efficient against Paladins (they win in equal numbers, except against Lithuanian Paladins with 4 Relics), Centurions are worse in cost-effectiveness (Paladins can win against them in equal resources), as they are the most expensive cavalry unique unit in the game after the War Elephant. Their high cost (especially gold) and slow training time before Comitatenses gives them a huge drawback as a mainline unit, so they are preferred as a support unit to boost nearby Legionaries."
+ ],
+ "historia": [
+  "The Centurion was a rank in the Roman army, being the commander of a Centuria, or Century (literally and originally 100 men, although the standard size was 80 men for most of the Roman Empire).",
+  "It continued in the Medieval Byzantine Army as Kentarches."
+ ],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, (Elite) Centurion formation position is moved behind infantry units instead of in front of them.",
+    "With update 93001, non-Elite Centurion hit points are decreased from 120 to 110."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 95810, (Elite) Centurion aura effect for faster attacking Militia-line reduced from 25% (33%) to 20%."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Centurion depicted in the game is historically inaccurate for a few reasons:",
+  "Whilst not necessarily inaccurate, as a late Roman centurion (also called an 'ordinarius' in several sources) would have commanded both infantry and cavalry legionaries post-Constantine, the nomenclature of 'centurion' would be considered somewhat outdated by the period and may feel disingenuous given the popular association of the term with an infantry officer.",
+  "If a more appropriate name were required, a better alternative would be either 'ordinarius' (as a late period equivalent of 'centurion') or perhaps 'tribune' (a regimental commander by the late 4th/early 5th centuries and onward) should the developers have wished to emphasise the unit's role as an officer rather than simply an elite fighter.",
+  "The unit wears an Imperial Gallic helmet like those worn by the Centurions in the early empire. However, this helmet was not used by the late Roman army. A more appropriate version for a late Roman officer unit would be a Berkasovo-style helmet with a nasal guard and possibly a feathered crest. There is little evidence Romans used horse hair for crests, instead preferring feathers.",
+  "The unit is equipped with stirrups, which did not appear in Europe until the 6th century.",
+  "Whilst also not necessarily inaccurate, the shield sported by the unit displays a \"chi-rho\" symbol (an early Christogram - formed by superimposing the first two (capital) letters—chi and rho (ΧΡ)—of the Greek word ΧΡΙΣΤΟΣ (Christos)), which was rarely used by Roman military units in reality. Supposedly painted on the shields of Constantine's legions prior to the Battle of the Milvian Bridge (AD 312) following a vision from God, the symbol is then notably absent from the majority of shield designs listed in the Notitia Dignitatum (a roster of offices and commands of the late Roman empire that depicts the shield insignia of every army regiment) and instead appears predominantly in commemorative sculpture, which is often considered unreliable evidence.",
+  "An officer of centurion rank would almost certainly have sported his regiment's insignia, the better to be identified, and even up to tribune (regiment commander) the shields would have been uniform, displaying a design seen in the Notitia.",
+  "The Centurion ability to boost the movement and attack speeds of nearby Militia line units is similar to the abilities of some Age of Empires III units, such as the Spanish Missionaries with the Unction card, the Lakota War Chief, the Japanese Daimyos, and the Indian Mansabdar units. It is also similar to the ability of the Chinese General in Age of Mythology: Tale of the Dragon, and of the Ottoman Mehter in Age of Empires IV.",
+  "The Centurion rank continued in the Medieval Byzantines under the Greek name Kentarches.",
+  "Along with the Mameluke and War Elephant, the Centurion is the Castle unique unit with the highest gold cost.",
+  "When both non-Elite and Elite Centurions are boosting a unit, their effects stack additively. Hence, the Rate of Fire drops to 1.333 (2 - 0.333 - 0.333) and the speed increases by 25% (10% + 15% = 25%). This can be achieved in standard games using Monks:",
+  "The player converts a non-Elite Centurion first, and when the Roman enemy researches the Elite Centurion upgrade, they convert an Elite Centurion too.",
+  "A Roman player converts back one of their non-Elite Centurions and researches the Elite Centurion upgrade themselves.",
+  "A Roman player converts an enemy Roman player's non-Elite Centurion and creates Elite Centurions themselves, or vice versa.",
+  "A Japanese player using this strategy can make their Militia line attack once per second, which is 100% faster than generic Champions.",
+  "A Celt player using this strategy can make their Militia line move at 1.3 tiles/s, which is 44% faster than Champions without Squires, and the same speed as Elite Eagle Warriors without Squires."
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "tipo": "unidade",
+ "titulo": "Scout Cavalry (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Scout_Cavalry_(Age_of_Empires_II)",
+ "visao": [
+  "The Scout Cavalry is a light cavalry unit in Age of Empires II that can be trained at the Stable. In a standard game playing with a non-American civilization, but not Gurjaras, the player starts off with a Scout Cavalry.",
+  "It has a weak attack, but is quick and effective against enemy Villagers and Archers from the Feudal Age on. They have an innate resistance against conversion and a +6 attack bonus against Monks. The starting Scout Cavalry starts in the Stand Ground unit stance. All Scout Cavalry have a special toggle-able Auto Scout ability. The Scout Cavalry also cannot attack timid huntables like Deer, which before an update[When?] was a restriction only to the starting Scout Cavalry.",
+  "In the Dark Age, Scout Cavalry are primarily used as scouting units, as they do not have an attack powerful enough to be an effective battle unit. This also includes the collection of Sheep and other herdables, and locating resources like nearby Berry Bushes, forests, huntables, Gold Mines, and Stone Mines. They should also be used to identify good place to build a Dock on water maps. Later they should explore other part of the map to find enemy location, enemy resources, and Relics.",
+  "However, upon researching the Feudal Age, Scout Cavalry are automatically upgraded and gain +2 attack, +2 Line of Sight, and +0.35 movement speed. Then, they are often used for harassing enemy Villagers. Civilizations like the Lithuanians (extra food), Magyars (cheaper cost and free attack upgrades), and Mongols (faster-gathering hunters, extra vision and extra hit points for their Scout Cavalry line) excel at performing a Scout rush. It might still be useful even until a bit after Castle Age hits due to its mobility, but the coming of Pikemen and the ever-increasing amount of Archers (who are also able to take them down easily in large enough numbers), soon to be upgraded into Crossbowmen, cause Scouts to be more and more underwhelming.",
+  "In the Castle Age, Stables are often used to train Knights instead, which are much stronger units with the same training time. However, in high ranked games, Scout Cavalry are often used in the early Castle Age, due to their ability to counter Monks. On Arena and similar closed maps where it is safe for the enemy to age up quickly, Monk-Siege pushes are common, which is only countered effectively by Scout Cavalry line and Eagle Scout line. The upgrade to Light Cavalry is available to all non-American civilizations (bar the Teutons) and well worth obtaining for performing the above roles, as well as the fact that Light Cavalry are more useful as trash units than Scout Cavalry in the late game."
+ ],
+ "historia": [
+  "The importance of fast horse units for scouting had been learned in ancient times and carried forward into the Middle Ages. Even Middle Age armies built around heavy knights maintained a force of lightly armored scout cavalry to act as the eyes of an army on the march. Scout cavalry employed horses bred for stamina and speed. They would range far in advance and to the flanks of an army to gather information about enemy movements. Scout cavalry were less useful in battle because the men wore little armor and light weapons. They were very useful, however, once an enemy was defeated and routing. Then scout cavalry were effective in running down fleeing survivors and capturing equipment, wagons, and prisoners."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Scout Cavalry have a conversion resistance level of 3 (which reduces the chances of conversion from the standard 25% to 8%).",
+    "Scout Cavalry always have 3 attack."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Scout Cavalry have a conversion resistance level of 8 (which reduces the chances of conversion from the standard 25% to 3%).",
+    "Scout Cavalry receive an attack bonus of +6 against Monks.",
+    "With patch 1.0b, Scout Cavalry gain +2 attack automatically upon reaching the Feudal Age.",
+    "Heresy introduced.",
+    "Bloodlines introduced.",
+    "Franks: Scout Cavalry are generic."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Franks: Chivalry introduced.",
+    "Magyars: Scout Cavalry are 10% cheaper.",
+    "Indians: Scout Cavalry are generic."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Berbers: Initially, Scout Cavalry were 20% cheaper from the Castle Age on. With patch 4.8, the bonus was staggered to 15%/20% in the Castle/Imperial Age.",
+    "Franks: Scout Cavalry benefit from the civilization bonus and have +20% HP."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Burmese: Initially, Manipur Cavalry gives Scout Cavalry +6 attack against All Buildings. With patch 5.3, the bonus is spread over the two building classes (building and Standard Buildings) equally.",
+    "Magyars: With patch 5.5, Scout Cavalry are 15% cheaper."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgarians: With update 42848, Blacksmith technologies that benefit Scout Cavalry cost -50% food.",
+    "Initially, the team bonus is Blacksmiths work 50% faster. With update 42848, Blacksmiths work 80% faster.",
+    "Burmese: With update 37650, Manipur Cavalry gives Scout Cavalry +6 attack against Standard Buildings and no damage against All Buildings.",
+    "Cumans: Initially, Scout Cavalry move 10% faster. With update 34055, the bonus was staggered to 5%/10%/15% in the Feudal/Castle/Imperial Age and Cumans lost access to Husbandry.",
+    "Franks: Cavalry +20% HP bonus only available from the Feudal Age, so the Scout Cavalry get normal HP in the Dark Age.",
+    "With update 35584, Auto Scout ability was introduced and made available only to the starting scout unit.",
+    "Indians: With update 42848, Scout Cavalry have +1/+2 pierce armor in the Castle/Imperial Age. Indians lose access to Plate Barding Armor.",
+    "Lithuanians: Initially, Scout Cavalry gained +1 attack for each garrisoned Relic, up to +5. With update 34055, this bonus no longer affects Scout Cavalry.",
+    "Portuguese: With update 42848, technologies that benefit Scout Cavalry research 30% faster as a civilization bonus.",
+    "Teutons: With update 36906, Stable units get +1/+2 melee armor in the Castle/Imperial Age.",
+    "Turks: With update 42848, Scout Cavalry have +1 pierce armor."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilians: Scout Cavalry resist 50% bonus damage."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005, Scout Cavalry have the standard conversion resistance (level 0), but take +4 minimum seconds to convert.",
+    "Burmese: With update 56005, Manipur Cavalry gives Scout Cavalry +5 attack against Archers, while losing their attack bonus vs. Standard Buildings."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjaras: Initially, mounted units had +50% bonus damage, so their Scout Cavalry had additional +3 attack vs. Monks. With update 66692, the bonus was reduced to +40%, so their Scout Cavalry have additional +2 attack vs. Monks. With update 73855, the bonus was reduced to +20%/+30% in the Feudal/Castle Age, so the additional bonus in the Feudal Age is reduced to +1 attack vs. Monks.",
+    "Sicilians: With update 66692, Scout Cavalry resist 33% bonus damage.",
+    "Portuguese: With update 73855, technologies that benefit Scout Cavalry research 25% faster as a team bonus.",
+    "Bengalis: With update 81058, Scout Cavalry get +2 attack against Skirmishers."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persians: With update 95810, Scout Cavalry get 5 gold for each military unit killed. With update 99311, this bonus is removed.",
+    "With update 99311:",
+    "The Scout Cavalry conversion time modifier changed to +3 min/+1 max in-line with other conversion-time related changes, ensuring that they retain the 8 to 10 seconds conversion-time range.",
+    "Scout Cavalry gain a conversion resistance level of 2 (which reduces the chances of conversion reduced from standard 38% to 19%)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Poles: With update 125283, Scout Cavalry line upgrades cost -50% food."
+   ]
+  }
+ ],
+ "trivia": [
+  "Once the Feudal Age is reached, the Scout Cavalry gains +0.35 speed, making it the second fastest land unit in the game, even faster than its successors, the Light Cavalry and the Hussar. The only land unit which is faster is the Shrivamsha Rider.",
+  "The Cuman Scout Cavalry in the Imperial Age is the fastest land unit in the game at 1.7825 speed.",
+  "His icon shows him holding his sword in his left hand, while he holds it in his right hand in-game.",
+  "The fully upgraded Teutonic Scout Cavalry in the Imperial Age is tied with Teutonic Halberdier with the highest melee armor of all trash units with 5 melee armor.",
+  "In the The Age of Kings manual, the upgrades list says that the Scout Cavalry is affected by Metallurgy. However, there is no such technology in Age of Empires II. Either it was a cut technology from alpha or beta, or the developers were careless while writing the manual, confusing it with the technology of the same name in Age of Empires.",
+  "Before update 34055, Lithuanian Scout Cavalry gained +1 attack for each garrisoned Relic, up to +5.",
+  "Their attack sounds are the same as the Villager's.",
+  "The Sicilian Scout Cavalry line with the Faith and First Crusade technologies researched and with a Teuton ally is the hardest unit to be converted."
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Scorpion (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Scorpion_(Age_of_Empires_II)",
+ "visao": [
+  "The Heavy Scorpion is a light siege weapon in Age of Empires II that can be upgraded from the Scorpion at the Siege Workshop once the Imperial Age is reached. The Heavy Scorpion fires large arrow-like bolts. It is effective against groups of enemy units as the bolts cause damage to multiple units in a straight line. Unlike the Mangonel line, they do not damage friendly units. This can make all the difference in a pitched close quarters battle.",
+  "Heavy Scorpions move slowly, have a slow fire rate, and a minimum range of 2. Because of this, they are effective against slower units such as infantry, archers, and Monks, where its slower-moving bolts have maximum efficiency. Heavy Scorpions perform poorly against Woad Raiders, Elite Eagle Warriors, Huskarls, and cavalry, which can dodge its missiles and close the gap quickly. Heavy Scorpions, like most siege units, should be well protected, as their slow speed makes them very vulnerable to attack. They are often paired with Halberdiers to deal with enemy cavalry. This combination is especially prominent with the Bulgarians, Celts, Chinese, Ethiopians, Khmer, Slavs, and Teutons, as all have either a civilization bonus or unique technology that benefit the strength of both.",
+  "The Heavy Scorpion upgrade grants +20 hit points, +4 attack, and +1 melee and pierce armor. The upgrade's economical cost and large effect makes it a mandatory pick-up when Scorpions are used in a significant number.",
+  "When used in high numbers, Heavy Scorpions can be quite devastating. A medium-sized group of Heavy Scorpions can destroy whole armies of infantry and archers in the blink of an eye, and even hold out well against cavalry in sufficient numbers. However, Heavy Scorpions are always vulnerable to longer-ranged attacks such as that from Bombard Cannons. When maneuvered properly, Cavalry Archers, especially Mangudai, can deal with Heavy Scorpions efficiently. Onagers are also very effective against Heavy Scorpions.",
+  "Since fully upgraded Heavy Scorpions have the same range as fully upgraded Arbalesters, it is usually prudent to go for the cheaper and easier-to-mass Archery Range unit. However, civilizations that lack Bracer or Arbalesters (like the Celts, Franks, Slavs, and Teutons) may get greater benefits from the Heavy Scorpion."
+ ],
+ "historia": [
+  "The heavy scorpion was an improved version of the Scorpion. The heavy scorpion consisted of a heavier bow and frame, and could fire larger missiles."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Heavy Scorpions have 50 hit points, 5 range, 7 Line of Sight, a minimum range of 1, 0 melee armor, 7 pierce armor, and an attack delay of 0.",
+    "Heavy Scorpions have a base pierce attack of 16, +8 bonus damage vs. elephants, +4 vs. buildings, and no bonus damage vs. infantry.",
+    "Heavy Scorpions benefit from Fletching, Bodkin Arrow, and Bracer, gaining overall +3 attack, range, and Line of Sight of all three technologies.",
+    "Chemistry gives Heavy Scorpions +2 attack.",
+    "Heavy Scorpions do not benefit from Ballistics.",
+    "Britons: Cannot build Heavy Scorpions."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Heavy Scorpions have 7 range, 9 Line of Sight, a minimum range of 2, and an attack delay of 0.21 seconds.",
+    "Heavy Scorpions do not benefit from Fletching, Bodkin Arrow, or Bracer.",
+    "Heavy Scorpions deal 0 melee attack in addition to their pierce attack.",
+    "Chemistry gives Heavy Scorpions +1 attack."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Britons: Heavy Scorpion added to the technology tree."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Heavy Scorpion projectile size increased: 0.025 → 0.1 tile (fixes their lack of pass-through damage)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Ethiopians: With update 36906, Torsion Engines' Heavy Scorpion projectile collision size was increased from 0.3 to 0.5 tiles. With update 42848, it was decreased to 0.4 tiles."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, Heavy Scorpions have 8 pierce armor.",
+    "With update 61321, Heavy Scorpions are resistant to armor-ignoring attacks similarly to buildings."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Romans: Heavy Scorpions benefit from Ballistics.",
+    "With update 87863, Heavy Scorpions have 55 hit points."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 111772, Heavy Scorpions have 60 hit points and 1 melee armor.",
+    "With update 125283, all Heavy Scorpions benefit from Ballistics."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, Heavy Scorpions have a base pierce attack of 14, +10 bonus damage vs. elephants, +2 bonus damage vs. infantry, and +6 bonus damage vs. buildings."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Heavy Scorpion in The Age of Kings makes a 'whoosh' sound when it fires its projectile, which it also shares with the Galleon. In The Conquerors and after, the sound no longer occurs, and it makes the same sound as the regular Scorpion due to the file being missing in The Conquerors' files.",
+  "In The Age of Kings, the Japanese, Mongols, and Vikings had the longest-ranged Heavy Scorpions due to having both Bracer and Siege Engineers.",
+  "They were tied with the Britons and Saracens for the longest-ranged Scorpions.",
+  "The Heavy Scorpion was said to be effective against massed cavalry and fortifications in the Age of Empires II manual, though during gameplay it performs in the exact opposite way, as Scorpions are too slow to deal significant damage to mounted troops, and buildings take very little damage from them, even when fielded in sizable groups.",
+  "Interestingly enough, Heavy Scorpions have a 0 melee damage value, meaning that Rams and Siege Towers take extra damage from them due to having -3 and -2 melee armor, respectively. On top of that, Heavy Scorpions also have an attack bonus against Rams.",
+  "The Heavy Scorpion is based on the real-world manuballista (also known as a cheiroballista) which was an improvement to the existing scorpio, being more portable and less resource-heavy, often cart-mounted for more maneuverability as a carroballista.",
+  "If the projectile lands after the Heavy Scorpion is destroyed, it may cut down trees due to a bug.",
+  "For most of the Middle Ages, the Scorpio was actually only used by the Byzantines. However, the Europeans used the similar Springald, the only torsion-powered artillery device that was still widely used in the Middle Ages. Springalds appear as a unit in Age of Empires IV, with a similar role to Age of Empires II's Scorpions.",
+  "The Byzantines, despite being the only civilization that actually used the Scorpio during the majority of the Middle Ages (until the Crusades where it had a comeback), do not have access to the Heavy Scorpion."
+ ]
+}

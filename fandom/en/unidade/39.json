@@ -1,0 +1,134 @@
+{
+ "tipo": "unidade",
+ "titulo": "Cavalry Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Cavalry_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "The Cavalry Archer is a mounted archer unit in Age of Empires II that can be trained at the Archery Range once the Castle Age is reached. Its high speed and ranged attack make it an excellent harasser, hit-and-runner, and a good counter for infantry units. With enough micromanagement, a small force of Cavalry Archers can take out whole contingents of foot-soldiers. However, they are hindered somewhat by their high attack delay. Their armor gets upgraded through the archer line but in terms of attack bonus against them they count as Cavalry Archers, Archers, and Cavalry.",
+  "Cavalry Archers are one of the best harassers in the game. When attacking with Cavalry Archers the player must always micromanage them properly to maintain distance from the enemy targets. Tactics that employ these units require a lot of resources since these units work way better if used in large numbers. Cavalry Archers are an excellent way to deal with slow-moving melee units like most infantry. They also possess very solid stats all-around, so they fare well even when caught in battle.",
+  "However, Cavalry Archers require many technologies to be researched to make them effective, meaning it is difficult to get a group of them out in a reasonable timeframe without them being weak. Additionally, they are countered very cost-effectively by Elite Skirmishers, which Cavalry Archers generally cannot outrange, as these can soak up the damage from Cavalry Archers, and deal drastic bonus damage to them. Mangonels and Scorpions can also be devastating to a group of Cavalry Archers if they don't avoid their projectiles, while rams or Armored Elephants can be used as a very effective damage sponge against them.",
+  "Various unique units are strong against Cavalry Archers, whether through dealing bonus damage to them (i.e. Camel Archers) and/or having too much pierce armor for the Cavalry Archers to handle (e.g. War Wagons). Huskarls, Ghulams, and Eagle Warriors are very deadly to Cavalry Archers due to their high pierce armor, bonus damage, and having enough speed to catch them (or at least enough so the Cavalry Archers cannot effectively kite them). Shrivamsha Riders are also a very effective counter for the Gurjaras; despite not dealing bonus damage or having high pierce armor, the Shrivamsha Riders' unrivaled movement speed and projectile-dodging mechanic make them a menacing foe to Cavalry Archers."
+ ],
+ "historia": [
+  "Archers mounted on horses originated in ancient times on the great plains of Asia and continued to make up the bulk of the armies from this region throughout the Middle Ages. The Mongol armies that conquered most of Asia, the Middle East, and much of Europe were predominately cavalry archers. For the time they were a unique combination of firepower and speed. They could cross almost any kind of terrain quickly, strike unexpectedly, and withdraw if necessary before heavy cavalry or infantry units could react. The Mongols especially mastered the tactics of hitting, running, and ambushing, avoiding hand-to-hand fighting until the enemy was completely demoralized. Cavalry archers were most effective on open ground with plenty of maneuvering room. They were least effective against fortified positions that could not be starved out and required a hand-to-hand assault."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Cavalry Archers cost 40 wood, 70 gold.",
+    "Cavalry Archers move at a speed of 1.43.",
+    "Cavalry Archers have a range of 3.",
+    "Cavalry Archers receive standard anti-Archers attack bonus from Elite Skirmishers.",
+    "Saracens: Cavalry Archers have +4 attack bonus vs. standard buildings.",
+    "It is available to the Britons, Celts, Franks, Teutons, and Vikings."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Cavalry Archers move at a speed of 1.4.",
+    "Cavalry Archers deal an attack bonus of +1 vs. Spearmen. With patch 1.0b, it is increased to +2.",
+    "Cavalry Archers receive an extra anti-Cavalry Archers attack (+2) from Elite Skirmishers.",
+    "Bloodlines introduced.",
+    "Thumb Ring introduced.",
+    "Heresy introduced.",
+    "Parthian Tactics introduced. With patch 1.0b, it also gives Cavalry Archers +4 attack bonus vs. Spearmen.",
+    "Huns: Cavalry Archers are 25%/30% cheaper in the Castle/Imperial Age.",
+    "Spanish: They can train Cavalry Archers.",
+    "With patch 1.0b, Cavalry Archers have a range of 4."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Cavalry Archers cost 40 wood, 65 gold.",
+    "Huns: Cavalry Archers are 15%/25% cheaper in the Castle/Imperial Age.",
+    "Italians: They can train Cavalry Archers.",
+    "Magyars: Recurve Bow introduced. It gives +1 range to Cavalry Archers.",
+    "Turks: Sipahi introduced."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Cavalry Archers cost 40 wood, 60 gold.",
+    "Franks: Cavalry Archers have +20% hit points.",
+    "Huns: Cavalry Archers are 10%/20% cheaper in the Castle/Imperial Age.",
+    "Portuguese: They can train Cavalry Archers. Cavalry Archers cost -15% gold."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Magyars: With patch 5.5, Recurve Bow gives +1 range and attack to Cavalry Archers.",
+    "Vietnamese: Initially, Cavalry Archers have +15%/+20% hit points in the Castle/Imperial Age. With patch 5.8, they have +20% HP."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgarians: Initially, the team bonus gave the Blacksmith a 50% work rate boost. With update 42848, this was changed to a 80% work rate boost.",
+    "Additionally, with update 42848, Blacksmith technologies that benefit Cavalry Archers cost -50% food.",
+    "Cumans: Initially, Cavalry Archers move 10% faster. With update 34055, the bonus was staggered to 10%/15% in the Castle/Imperial Age and Cumans lost access to Husbandry.",
+    "Koreans: Cavalry Archers cost -15% wood. With update 39284, they cost -20% wood.",
+    "Additionally, with update 42848, Archer armor technologies are free.",
+    "Portuguese: With update 39284, Cavalry Archers cost -20% gold. With update 42848, technologies that benefit Cavalry Archers are researched 30% faster as a civilization bonus.",
+    "Saracens: Initially, Cavalry Archers have +3 attack bonus vs. standard buildings. With update 34055, Cavalry Archers have +2/+3 attack bonus vs. standard buildings in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Burgundians: They can train Cavalry Archers.",
+    "Sicilians: They can train Cavalry Archers.",
+    "With update 44725, the attack animation duration of Cavalry Archers has been reduced from 1.3 to 1.15, reducing the overall attack delay by 11.5%.",
+    "With update 50292, the attack animation duration of Cavalry Archers has been increased from 1.15 to 1.17.",
+    "Saracens: With update 44725, Cavalry Archers no longer gain bonus attack vs. standard buildings."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Poles: They can train Cavalry Archers."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 73855:",
+    "The bonus damage against Spearmen of Parthian Tactics for Cavalry Archers was reduced to +2.",
+    "Portuguese: Technologies that benefit Cavalry Archers are researched 25% faster as a team bonus."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863:",
+    "The Magyar team bonus was changed from foot archers +2 Line of Sight to Cavalry Archers trained 25% faster.",
+    "Chinese: Technologies that benefit Cavalry Archers are 5%/10%/15% cheaper in the Feudal/Castle/Imperial Age.",
+    "Koreans: Cavalry Archers cost -50% wood."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Japanese: With update 95810, they received a new bonus: Cavalry Archers have +2 attack vs. archers. Since update 99311, this bonus excludes Skirmishers.",
+    "Persians: With update 95810, killing military units with a Cavalry Archer provides 5 gold per unit. With update 99311, this bonus is removed."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, Cavalry Archer train time increased from 34 seconds to 37 seconds."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "It is removed from technology tree of the Britons, Burgundians, Celts, Franks, Italians, Poles, Portuguese, Sicilians, Spanish, Teutons, and Vikings, replaced by the Mounted Crossbowman.",
+    "Vietnamese: Their Cavalry Archers no longer have increased hit points."
+   ]
+  }
+ ],
+ "trivia": []
+}

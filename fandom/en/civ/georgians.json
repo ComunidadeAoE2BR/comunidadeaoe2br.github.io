@@ -1,0 +1,81 @@
+{
+ "tipo": "civ",
+ "titulo": "Georgians",
+ "url": "https://ageofempires.fandom.com/wiki/Georgians",
+ "visao": [
+  "The Georgians are a Mediterranean civilization introduced in Age of Empires II: Definitive Edition - The Mountain Royals. They are based on the Kingdom of Georgia under the Bagrationi dynasty, located in the Caucasus Mountains of Eastern Europe and West Asia.",
+  "The Georgians are classified as a defensive and cavalry civilization, and many of their bonuses are more defensive in nature, including their civilization bonus of mounted units slowly regenerating hit points. Their units and buildings receive -20% damage (-40% instead of -25%) when fighting from higher elevation. On top of that, they start with a Mule Cart, giving the Georgians a bit of a head start on their economy. The Mule Cart satisfies one of the two Dark Age buildings requirement for the Feudal Age. Their mid-game economy can be further boosted with Fortified Churches providing Villagers +10% work rate within the 21-tile square. As noted, their cavalry are solid, with access to fully upgradable Cavaliers and Hussars, and their unique unit, the Monaspa, growing stronger the more Monaspa or Knight-line unit are around them. On top of that, their mounted units take up less population space with their Imperial Age technology, allowing them to outnumber the enemy. Their defenses are solid, having all defensive technologies available except Heated Shot and Bombard Tower, and their Castle Age unique technology not only increases the attack for their Castles and towers, but allow their towers to deal pass-through damage akin to the Scorpion line. Additionally, it takes less resources for the Georgians to repair buildings thanks to their team bonus. Their siege is strong, having all of the important siege upgrades except Bombard Cannon, and their infantry have all of the upgrades they need. Their Monks are also a solid option for them, with Atonement and Illumination they only technologies they miss out on.",
+  "Despite their strengths, the Georgians have noticeable weaknesses. Their Archery Range is mediocre, lacking Arbalesters, Thumb Ring, and Ring Archer Armor, which leaves their Hand Cannoneers and sub-optimal Heavy Cavalry Archers with Parthian Tactics their only reliable ranged units. Additionally, their navy is flat out terrible, missing several key technologies across the board.",
+  "Overall, while the Georgians require a high skill-level due to their unusual start, they are a consistent civilization in all stages of the game (including a strong late-game deathball with their Elite Monaspa, Cavalier, siege weapons, and Keeps with Svan Towers) and are flexible in different map types from open maps like Arabia, to closed maps like Black Forest and Arena. They can opt for a Scout and Knight rush strategy thanks to their cavalry regenerating hit points, or go for a turtle and boom strategy, thanks to their Fortified Churches and starting with a free Mule Cart."
+ ],
+ "bonus": [
+  "#uu",
+  "Monaspa: Cavalry that becomes stronger when other Monaspas or Knight-line units are nearby.",
+  "#ut",
+  "Svan Towers: Defensive structures receive +2 attack. Towers deal pass-through damage.",
+  "Aznauri Cavalry: Mounted units take 20% less population space.",
+  "#cb",
+  "Start with a Mule Cart. Mule Carts replace Lumber Camps and Mining Camps.",
+  "Fortified Churches replace Monasteries, and provide +10% work rate to Villagers in a 21-tile square.",
+  "Units and buildings receive -20% damage (-40% instead of -25%) when fighting from higher elevation.",
+  "Mounted units regenerate 2/8/14 hit points per minute in the Feudal/Castle/Imperial Age.",
+  "#tb",
+  "Repairing buildings costs -25% resources."
+ ],
+ "historia": [
+  "During the early medieval period, the regions south of the Caucasus Mountains were divided among numerous petty kingdoms that eluded foreign dominance largely through geographical isolation. Although the Byzantine Empire occasionally attempted to extend its influence into these polities, no significant lasting gains were made. However, the constant threat of foreign invasion catalyzed a gradual shift towards unity. In the early 11th century, Bagrat III finally succeeded in gathering these formerly squabbling states into the Kingdom of Georgia.Despite prior tensions, the young Georgian kingdom and the Byzantine Empire made common cause when the Seljuk Turks poured into the regions south of the Caucasus, threatening both realms. Although the Byzantines suffered a catastrophic defeat at Manzikert in 1071 and abandoned many of their eastern possessions, the Georgian kingdom endured – albeit while suffering severe damage from the constant pillaging of its infrastructure. One particularly notable Georgian player in these conflicts was Gregorios Pakourianos, an officer who entered Byzantine service and became a high-ranking commander, eventually being placed in charge of most of the Empire's Balkan provinces. Georgia experienced a resurgence during the early 12th century under David IV the Builder, who – as his cognomen suggests – reformed Georgia's infrastructure and restored much of its political stability while increasing its military might. This trend was continued by Georgia's first ruling queen, Tamar (1160-1213), who elevated the kingdom's power to new heights. Tamar's power and aptitude was such that by the latter years of her reign she had transformed her realm from a minor kingdom threatened by its neighbors to a kingmaker on the verge of participating in future Crusades. Medieval Georgia flourished largely due to the ingenuity and resilience of its people. Adaptation to the mountainous landscape permitted the Georgian people to build a thriving and defensible economy that sat on one of the many crossroads between empires. Formidable fortifications – from mountain castles to the towers of Svaneti – protected the realm against hostile incursions, while Georgian armies used the terrain to their advantage in parrying enemy attacks and striking back shrewdly. The Georgian armies were led by the Monaspa, an elite cavalry force that directly served the ruling king or queen. Heavily armored, meticulously organized, and well trained, they were known to annihilate an enemy front line with a devastating shock charge. Georgia's golden age ended abruptly in the 13th century when successive waves of Mongols cascaded into the regions surrounding the Caucasus Mountains. Unable to hold off the invaders, the Georgians were unwillingly reduced to vassals of the Mongol khanates. Although the realm briefly recovered from this servitude under George V the Brilliant (1286-1346), further misfortune ensued as the Bubonic Plague swept through most of Europe and Asia, claiming millions of lives. Some decades later, the armies of Tamerlane flooded through Georgia on several occasions, carrying out despicable campaigns of destruction and slaughter. Limping into the 15th century, the Kingdom of Georgia finally collapsed in the face of Turkoman invasions."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mounted units regenerate 5/10/15 hit points per minute in the Feudal/Castle/Imperial Age.",
+    "Fortified Churches boost the work rate of Villagers within a distance of 8 tiles.",
+    "Aznauri Cavalry: Costs 750 food, 250 gold and decreases the population cost of mounted units by 15%.",
+    "Upon release, their team bonus means repairing buildings costs -50% resources. With update 99311, it costs -25% resources."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 107882:",
+    "No longer start the game with a -50 food penalty.",
+    "Regeneration bonus changed to 15% hit points per minute, starting in the Feudal Age.",
+    "(Elite) Monaspa train time increased from 11 seconds to 14 seconds.",
+    "(Elite) Monaspa nearby unit requirement for additional attack increased from 5 units to 7 units.",
+    "With update 111772, regeneration bonus of 15% hit points per minute starting in the Feudal Age reverted to 5/10/15 hit points per minute in the Feudal/Castle/Imperial Age.",
+    "With update 125283, (Elite) Monaspa hit points reduced from 75 (90) to 70 (80)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, mounted units regenerate 2/8/14 hit points per minute in the Feudal/Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "With update 162286:",
+    "Aznauri Cavalry: Costs 550 food, 250 gold and decreases the population cost of mounted units by 20%.",
+    "Fortified Churches boost the work rate of Villagers within a distance of 9 tiles."
+   ]
+  }
+ ],
+ "trivia": [
+  "The civilization icon is based on the Cross of Jerusalem, which can be found in the modern Flag of Georgia. The Cross of Jerusalem also appears in the shield borne by the Georgian unique unit, the Monaspa.",
+  "The user interface image depicts Saint Mamas riding a lion, as per his legend.",
+  "The Georgian Castle is based on Akhaltsikhe Castle. The civilization icon is also shown on banners on the Castle.",
+  "The Georgian Wonder is the Svetitskhoveli Cathedral, located in Mtskheta, Georgia, which was completed in 1029 AD.",
+  "According to the composer Vitalis Eirich, the Georgian folk song Shavlego inspired him to compose the Georgian theme song.",
+  "The Georgians are the third civilization, after the Malay and Bengalis, to have units which take up a population space other than 1.",
+  "Tamar is the only hero available in the Scenario Editor who is themed on the Georgians.",
+  "The Georgians have technically had a part of their culture in the game since The Age of Kings, since the Central European Monastery is modeled after the Gelati Monastery, a Georgian monastery built by David the Builder, a famous king who fought at the Battle of Didgori. Queen Tamar, the focus of the Georgian campaign, was also crowned at Gelati.",
+  "The Georgians use the Mediterranean architecture set, despite medieval Georgian architecture being distinct.",
+  "Despite the Bactrian Camel being native to the Northern Caucasus, the Georgians do not have access to the Camel Rider.",
+  "While the Georgians historically had a reputation for the use of heavy cavalry, they do not have access to the Paladin upgrade. This is done to balance their Imperial Age technology and their civilization bonus of hit point regeneration for their cavalry. In addition, their unique unit is supposed to represent their heavy cavalry.",
+  "The Georgians are the only Mediterranean civilization with access to Parthian Tactics. They are also the only Mediterranean civilization who lack both Dry Dock and Shipwright for their navy.",
+  "Despite the Byzantine Empire's strong influence on Georgian culture during medieval times, the Georgians have access to the Cannon Galleon instead of the Dromon.",
+  "The Georgians share a lot of similarities with the Burgundians and Lithuanians, as all have strong focus on cavalry units with cavalry unique units specialized in doing high damage in their own way (Monaspas doing high damage with higher numbers, Coustiliers doing high damage using their charge attacks, and Leiciai with their high attack that ignores armor) and costing less gold than Knights, and also good economy boosts to get their boom going (the Georgians with their Fortified Church bonus, Burgundians with earlier access to economic technologies with cheaper food cost, and Lithuanians with their extra food gained by each Town Center). They also have other powerful options to complement their cavalry (the Georgians with their defensive bonuses, Burgundians with their better gunpowder units and secondary unique unit, and Lithuanians with their Monks, Spearmen and Skirmishers), with the difference being that the Georgians have better siege weapons and defenses, while the Burgundians have more economic help (with Burgundian Vineyards and team bonus) and the Lithuanians have the better \"trash units\" (especially with Winged Hussars), all having a notorious hole for at least one of their Archery Range units."
+ ]
+}

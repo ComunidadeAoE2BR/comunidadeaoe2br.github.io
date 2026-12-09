@@ -1,0 +1,117 @@
+{
+ "tipo": "civ",
+ "titulo": "Teutons",
+ "url": "https://ageofempires.fandom.com/wiki/Teutons",
+ "visao": [
+  "The Teutons are a Central European civilization in Age of Empires II. They are based on Medieval Germany and the Holy Roman Empire, as well as on medieval Christian military orders, such as the Teutonic Knights and Livonian Order. They focus on infantry, with support from cavalry, siege units, and fortifications.",
+  "The Teutons also appear in Age of Empires III and Age of Empires IV as Germans and the Holy Roman Empire, respectively. In both installments, they share the same characteristic of the Teutons of being an infantry-focused civilization with a strong economy and defensive capacity.",
+  "The Teutons are built around a slow but powerful force. The most indicative part of this is their unique unit, the Teutonic Knight, a unit that has poor movement speed but has extremely high melee armor as well as high attack and high health. Outside of this, their infantry and mounted units receive an extra +1/+2 melee armor in the Castle and Imperial ages, and they possess all of the infantry upgrades available. Their siege weapons are also great, as they are missing only the Siege Ram and have Ironclad, which helps patch up their main weakness: melee attacks. Teutonic Monks are excellent, with every upgrade and doubled healing range. Defensively, they have additional garrison capacity in their Town Centers and Towers, giving them an increased ability to protect their Villagers from raiding. Crenellations is another big edge to their defensive capabilities, as it allows their Castles to fire back at Bombard Cannons, normally a major threat. Lastly, their economy is very powerful during the mid-game with their 40% cheaper farms, as it greatly reduces the amount of wood production required to sustain a farming economy, freeing resources to be used elsewhere.",
+  "However, the Teutons have several notable weaknesses. Their cavalry are limited to the Knight line, as their Scout Cavalry lack the Light Cavalry upgrade. This means they lose out on an important raiding unit and anti-Monk unit. Additionally, they lack Husbandry, so their Knights can struggle to force fights and use their melee armor. Their archers are very weak, missing improvements all over the board, leaving Hand Cannoneers as their only viable Archery Range unit. The Teutonic navy is very underwhelming without Dry Dock and Bracer, which is an unfortunate combination as both the Fire Ship and Galleon are greatly hindered by their absence. They have no early game economy bonus, which means that they are very vulnerable to early pressure even with their defensive bonuses. Lastly, the combination of poor Skirmishers and poor Scout Cavalry means that they have few good options when running low on gold.",
+  "Overall, the Teutons are a slow but formidable civilization with a variety of strong options, as long as gold is not in short supply. They are particularly strong on closed maps like Arena where they can get to their strongest options without having to worry about their early game."
+ ],
+ "bonus": [
+  "#uu",
+  "Teutonic Knight: Slow but strong infantry.",
+  "#ut",
+  "Ironclad: Gives siege weapons +4 melee armor.",
+  "Crenellations: Gives Castles +3 range and makes garrisoned infantry shoot arrows.",
+  "#cb",
+  "Monks have double healing range.",
+  "Towers garrison twice as many units.",
+  "Murder Holes and Herbal Medicine are free.",
+  "Farms are 40% cheaper.",
+  "Town Centers can garrison +10 units.",
+  "Infantry and mounted units receive +1/+2 melee armor in the Castle/Imperial Age.",
+  "#tb",
+  "Units and buildings resist conversion (+3/+1 min/max conversion intervals)."
+ ],
+ "historia": [
+  "The origin of Germany traces back to the crowning of Charlemagne as Holy Roman Emperor in 800. Upon his death the empire was split into three parts that gradually coalesced into two: the western Frankish kingdom that became France and the eastern kingdom that became Germany. The title of Holy Roman Emperor remained in Charlemagne's family until the tenth century when they died out. In 919 Henry, Duke of Saxony, was elected king of Germany by his fellow dukes. His son Otto became emperor in 962.",
+  "The Holy Roman Empire that Otto I controlled extended over the German plain north to the Baltic, eastward into parts of modern Poland, and southward through modern Switzerland, modern Austria, and northern Italy. From the outset, the emperors had a difficult problem keeping control of two disparate regions-Germany and Italy-that were separated by the Alps. The Holy Roman Empire was successful at first because it benefited the principal members, Germany and Italy. The Germans were not far removed from the barbarian condition. They had been conquered by Charlemagne only a century earlier. They benefited greatly from Italian culture, technology, and trade. The Italians welcomed the relative peace and stability the empire ensured. Italy had been invaded time and again for the previous 500 years. The protection of the empire defended the papacy and allowed the city-states of Italy to begin their growth. The imperial armies were manned partially by tenants of church lands who owed service to the emperor. A second important contingent were the ministriales, a corps of serfs who received the best training and equipment as knights but who were not free men. These armies were used to put down revolts or interference by local nobles and peasants or to defend against raids by Vikings from the north and Magyars from the east. Because Germany remained a collection of independent principalities in competition, German warriors became very skilled. The most renowned German soldiers were the Teutonic Knights, a religious order of warriors inspired by the Crusades. The Teutonic Knights spread Christianity into the Baltic region by conquest but were eventually halted by Alexander Nevsky at the battle on frozen Lake Peipus. A confrontation between the emperors and the church over investiture of bishops weakened the emperors in both Germany and Italy. During periods of temporary excommunication of the emperor and outright war against Rome, imperial authority lapsed. The local German princes solidified their holdings or fought off the Vikings with no interference or help from the emperor. In Italy, the rising city-states combined to form the Lombard League and refused to recognize the emperor. Political power in both Germany and Italy shifted from the emperor to the local princes and cities. The ministriales rebelled, taking control of the cities and castles they garrisoned and declaring themselves free. During desperate attempts to regain Italy, more concessions were given to the local princes in Germany. By the middle of the thirteenth century, the Holy Roman Empire existed in name only. The throne remained empty for 20 years. The German princes cared only about their own holdings. The Italian city-states did not want a German ruler and were strong enough to defend themselves. Future emperors in the Middle Ages were elected by the German princes but they ruled in name only, controlling little more than their own family estates. Germany remained a minor power in Europe for centuries to come.",
+  "The historical Teutons were first mentioned by Republican Roman authors as being from Scandinavia and allies with the Cimbri against Rome. The in-game \"Teutons\" actually represent many migration period's West Germanic-speaking peoples, East Francia, the Holy Roman Empire, Crusader states, and three famous crusading orders: the Knights Hospitaller, Knights Templar, and the Teutonic Knights."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Town Centers no longer have +5 range, though they still have +5 Line of Sight (backported to patch 2.0a).",
+    "Crenellations introduced.",
+    "Teutonic Knights train faster (19 → 12 seconds)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Monks now automatically heal from 2x range. Previously they automatically healed from normal ranged (though their range when tasked to heal was correctly doubled).",
+    "Town Centers can garrison 25 units instead of having +2 attack and +5 Line of Sight.",
+    "Ironclad introduced.",
+    "Non-Elite Teutonic Knights have more hit points (70 → 80)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Ironclad wood cost reduced (500 wood → 400 wood).",
+    "With patch 4.8, Teutonic Knights move faster (0.65 → 0.7)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Receive Herbal Medicine, which is available to them for free.",
+    "With update 35584:",
+    "New civilization bonus: Barracks units receive +1 melee armor in the Castle Age.",
+    "Farms discount increased (33% → 40% cheaper).",
+    "With update 36906:",
+    "Barracks units melee armor bonus now affects Stable units and increases to +2 in the Imperial Age (from +1).",
+    "Teutonic Knights move faster (0.7 → 0.8)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005:",
+    "Non-Elite Teutonic Knights have more attack (12 → 14) and melee armor (5 → 7).",
+    "Elite Teutonic Knight upgrade cost decreased (1,200 food, 600 gold → 950 food, 500 gold)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 66692, Treadmill Crane removed from the Teutonic technology tree.",
+    "With update 81058, Teutonic Knights gold cost decreased (40 gold → 30 gold)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, (Elite) Teutonic Knights have 90 (110) hit points and their base conversion resistance is increased from 0 → 3."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872:",
+    "Stable and Barracks units +1/+2 melee armor in Castle/Imperial Age civilization bonus changed to infantry and mounted units +1/+2 melee armor in Castle/Imperial Age.",
+    "Elite Teutonic Knight melee armor reduced from 10 to 8 (unchanged with civilization bonus).",
+    "The Teutons gain access to (Heavy) Mounted Crossbowmen and lose access to Cavalry Archers."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Teutons' civilization icon is based on the Reichsadler of Henry VII and Louis IV in the 12th century.",
+  "The user interface image in the Definitive Edition displays a globus cruciger, the Imperial Orb of the Holy Roman Empire called Reichsapfel, part of the Imperial Regalia. Before the Definitive Edition, the artwork is a modern stylised depiction of a tree that is typically used to denote Yggdrasil.",
+  "The word \"Teuton\" originally referred to an ancient Northern European tribe described by Roman authors in the second century BC, but was later reused by medieval Latin writers as a translation for \"German\" (Deutsch), being applied to the Kingdom of Germany (Regnum Teutonicorum) of the Holy Roman Empire and later to the Teutonic Order.",
+  "Their unique unit, the Teutonic Knight, was a group of soldiers of the Teutonic Order, who participated in the Northern Crusades against many pagan nations of the Baltic Sea, especially the Lithuanians. They later fought other Christian nations as well, particularly Poland.",
+  "Except for Native American civilizations, the Teutons are the only civilization in Age of Empires II that do not have access to Light Cavalry.",
+  "Ever since The Age of Kings, the Teutons get all three of the rarest upgrades (the Siege Onager, Paladin, and Bombard Tower).",
+  "In the Definitive Edition, the Teutons have the largest number of civilization bonuses, with 6.",
+  "The Teutons and the Goths are the first civilizations with the same dialogue lines.",
+  "The Byzantines and the Teutons are the only \"defensive\" civilizations in The Age Of Kings.",
+  "The Teutons' playstyle focuses around slow but armored units with high resistance against conversion, which closely resembles the Macedonians from Age of Empires: The Rise of Rome which play similarly.",
+  "The Teutons, Franks, and Lithuanians are the only civilizations that have access to Paladins, but not Hussars, signifying that they focus on heavy cavalry. In the case of the Lithuanians, they have a unique equivalent in the Winged Hussar upgrade.",
+  "The following heroes available in the Scenario Editor are themed on the Teutons: Emperor in a Barrel, Frederick Barbarossa, Henry the Lion, Emperor Sigismund, and Ulrich von Jungingen. Further, the Scenario Editor unit, Crusader Knight, is a unit often associated with the Teutons in many of the official scenarios and campaigns.",
+  "The Teutons are mostly antagonists for the Dawn of the Dukes campaigns.",
+  "Before the buffs introduced in updates 35584 and 36906, the Teutons were one of the most underplayed civilizations, mostly on open maps like Arabia, due to their very limited military options. Their cavalry lacks mobility due to the absence of Husbandry and the Teutonic Knight is also slow. The extra melee armor for both Barracks and Stable units allowed them to gain a strong identity as the slow civilization with focus on melee combat, thus giving more reasons to be picked on open maps, while also setting them as among the strongest for closed maps like Arena and Black Forest."
+ ]
+}

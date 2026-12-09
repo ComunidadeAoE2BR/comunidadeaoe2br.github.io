@@ -1,0 +1,166 @@
+{
+ "tipo": "civ",
+ "titulo": "Koreans",
+ "url": "https://ageofempires.fandom.com/wiki/Koreans",
+ "visao": [
+  "The Koreans are an East Asian civilization introduced in Age of Empires II: The Conquerors based on various medieval kingdoms in the Korean peninsula (i.e. United Silla, Goryeo, and Joseon). They focus on towers and navy.",
+  "The Koreans are compared to their predecessor civilization, the Choson, from Age of Empires, as they both have bonuses for their towers. The only significant difference is that the Choson civilization bonuses put more emphasis on their infantry units, while the Koreans put more emphasis on their ranged units.",
+  "The Koreans, alongside the Chinese, were reworked in update 141935, making them the third and fourth civilizations to receive a remake. Much like the Chinese, the Koreans were reworked to reflect their own development of gunpowder during the Joseon from the chemist Choi Mu-seon (including the development of Hwacha and the rework of the functionality of the Turtle Ship).",
+  "The Koreans focus on ships and towers. As such, their navy is very good with a 20% wood discount and full upgrades on their Galleons and Fast Fire Ships. The Turtle Ship can also be useful, as it has a lot of power and durability, comparable to three Galleons. Their foot archers are great, as they get all possible upgrades with Archer Armor upgrades being free, along with receiving a 50% wood discount. This discount also applies to their Halberdiers, making them especially useful for acting as a buffer. Their unique unit, the War Wagon, is very powerful and bulky unit. They also get Siege Onagers and Bombard Cannons, the former of which receives +1 range with Shinkichon.",
+  "The defensive structures are a selling point for the Koreans despite the missing Hoardings. The towers get all technologies, upgrade themselves for free (though Bombard Tower still requires Chemistry), and the unique technology Eupseong gives the standard tower-line +2 range, bringing the range to a total of 13 - enough to retaliate against Bombard Cannons (bar Turkish ones). The Koreans are notable to be the only civilization to have access to all University technologies (and they even get tower upgrades for free). In addition, as previously mentioned, their Skirmishers and Halberdiers have a 50% wood discount, making them both better at defending, especially as the former also receives free armor upgrades.",
+  "However, as strong as the Koreans' ranged units are, their non-ranged units are not very prominent. The lack of Blast Furnace hinders infantry and cavalry alike, and while the former can still function well as a buffer, the latter is further limited in its capabilities by the lack of Bloodlines and Plate Barding Armor and should generally be ignored. This is especially notable without Siege Ram. Furthermore, despite their great ranged prowess, the lack of Parthian Tactics and Bloodlines hinders their cavalry archers significantly.",
+  "On water, the Koreans lack Demolition Ships completely which is a big hindrance when facing against a navy that is of a greater size (especially those that consist of Fire Ships). Their Monks are below average, and the combination of a lack of Heresy and weak Light Cavalry can make enemy Monks a threat. Lastly, their economy is slow, with their only bonus being a +20% stone gather rate, and the Koreans will usually have to rely of their defenses or discounted ranged units to compensate.",
+  "Altogether, the Koreans are a great civilization in closed maps such as Arena and Black Forest and water maps due to their formidable late-game army composition and great offensive bonuses. However, their lack of economic bonuses and a limited technology tree can hurt them when they are forced to play aggressively."
+ ],
+ "bonus": [
+  "#uu",
+  "War Wagon: Heavily armored cavalry archer.",
+  "Turtle Ship: Heavily armored ship that fires cannonballs.",
+  "#ut",
+  "Eupseong: Watch Tower line has +2 range.",
+  "Shinkichon: Rocket Carts and Turtle Ships have +1 range and fire additional rockets.",
+  "#cb",
+  "Stone Miners work 20% faster.",
+  "Padded Archer Armor-line technologies, Watch Tower line upgrades, and the Bombard Tower technology are free (Bombard Tower requires Chemistry).",
+  "Archer and infantry units cost -50% wood.",
+  "Warships cost -20% wood.",
+  "#tb",
+  "Villagers have +3 Line of Sight."
+ ],
+ "historia": [
+  "When Europe fell into its Dark Age, Korea had been divided into three competing kingdoms: Koguryo to the north, Paekche to the southwest, and Shilla to the southeast. In alliance with China, Shilla conquered the other two kingdoms in the 7th century and then expelled their erstwhile Chinese ally. The central authority of Shilla disintegrated in the 8th-9th centuries, however, under pressure from local lords. Korea was unified once again as Koryo in the 10th century and after that, recovered territory reaching up to the Amnok River border with China in 993. The civilian nobility was thrown out of power by a military coup in 1170 and military rule then lasted for sixty years.",
+  "The Mongols invaded in 1231, initiating a 30-year struggle. The Mongols were often distracted by their wars in China and elsewhere but eventually brought enough power to bear that Koryo made peace with the invaders in 1258. Under the Mongols the Koryo maintained their distinct culture and were inspired to demonstrate their superiority to their conquerors through a burst of artistic accomplishment. Land reform, the rise of a new bureaucracy, the diminishment of Buddhism, and the rise of Confucianism around 1400 were part of the creation of a new kingdom, the Choson, that would rule Korea until the 20th century. China heavily influenced the Choson politically and culturally. Korea became an important center of learning, aided by the invention of movable type and the woodblock technique of publishing around 1234. The greatest test of the Choson dynasty was invasion by samurai armies from Japan in 1592 that ostensibly planned to conquer China. Although seven years of fighting left much of the Korean peninsula devastated, the Japanese were forced to withdraw because their fleets could not keep open sea lines of supply and reinforcement back to Japan. The great Korean admiral Yi Sun-Shin defeated the Japanese at sea. One key to the Korean naval victories was their innovative turtle ships, the first cannon-bearing armored ships in history. The Japanese had no answer for these slow but powerful weapons."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Shinkichon costs 800 wood, 500 gold. It gives +2 range to the Mangonel line.",
+    "With patch 1.0b:",
+    "Shinkichon extra range decreased (+2 → +1).",
+    "The War Wagons wood cost increased (80 wood → 120 wood).",
+    "(Elite) War Wagons have -1 range (5 (non-Elite)/6 (Elite) → 4/5).",
+    "Villagers' extra Line of Sight increased (+2 → +3).",
+    "Turtle Ship graphics updated."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "New civilization bonus: Fortifications are built 33% faster.",
+    "Panokseon introduced.",
+    "Turtle Ships cost decreased (200 wood, 200 gold → 180 wood, 180 gold).",
+    "War Wagons train time reduced (25 → 21 seconds).",
+    "War Wagons wood cost decreased (120 wood → 110 wood).",
+    "Team bonus: The Mangonel line has the minimum range reduced by 1, instead of +1 range."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Panokseon cost decreased (400 food, 400 wood → 300 food, 300 wood).",
+    "Turtle Ships no longer require a Castle.",
+    "Cavalry Archers armor class added to War Wagons.",
+    "With patch 4.8, the faster-built fortification bonus properly affects Fortified Walls."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.8, towers are built 5% faster instead of 33% faster (all other fortifications unchanged)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "The \"Fortifications built faster\" bonus is replaced with a new bonus giving all non-siege military units a 15% wood discount.",
+    "As a result, War Wagon and Turtle Ship wood costs decreased (110 wood (War Wagon)/180 wood (Turtle Ship) → 94 wood/153 wood)",
+    "Team Bonus minimum range reduction increased (1 → 2).",
+    "With update 39284, military unit cost reduction increased (–15% wood → –20% wood). War Wagon and Turtle Ship cost adjusted to become 92 wood and 152 wood, respectively, after the discount.",
+    "With update 42848:",
+    "Panokseon is removed from tech tree and replaced by Eupseong.",
+    "Towers no longer have +1/+2 range in the Castle/Imperial Age.",
+    "Elite Turtle Ship's speed is increased (0.9 → 1.035).",
+    "New civilization bonus: Archer Armor upgrades are free."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 44725, Elite Cannon Galleon is added to their technology tree."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, War Wagons' wood cost increased (92 wood → 100 wood) (125 wood without the civilization bonus).",
+    "With update 66692, War Wagons Cavalry Archers armor decreased (0 → -1).",
+    "With update 81058:",
+    "Elite Turtle Ship range increased (6 → 7).",
+    "Gambesons introduced."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863:",
+    "Military units (except siege) cost -20% wood civilization bonus changed to Archers and Infantry cost -50% wood, Warships cost -20% wood",
+    "War Wagon base wood cost adjusted to 200 wood (remains at 100 after the wood discount)",
+    "Turtle Ships affected by Siege Engineers."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283,",
+    "Elite Turtle Ship upgrade cost reduced from 1,000 food, 800 gold → 650 food, 500 gold.",
+    "(Elite) Turtle Ship base movement speed increased from 0.9 (1.035) → 1.05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Gain access to Fire Lancers.",
+    "Mangonel line replaced with Rocket Cart.",
+    "(Elite) War Wagon's bonus damage vs. buildings is reduced from 5 → 2.",
+    "The Turtle Ship's attack has been overhauled:",
+    "It now fires two volleys of rockets in-between its cannon shots.",
+    "The projectile speed of its cannons is reduced from 7.8 → 6.",
+    "They are no longer affected by Ballistics.",
+    "(Elite) Turtle Ship's pierce armor increased from 5 (6) → 7 (8).",
+    "Elite Turtle Ship's Ships armor decreased from +11 → +10, and its Heavy Warships armor decreased from +1 → 0.",
+    "Shinkichon costs 1,100 food, 800 gold. It grants Rocket Carts and Turtle Ships +1 range and the ability to fire additional rockets.",
+    "Mangonels reduced minimum range team bonus removed.",
+    "Villagers having +3 Line of Sight: Changed from civilization bonus to team bonus."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872:",
+    "The Koreans lose access to Gambesons.",
+    "Turtle Ship hit points reduced from 275 to 260."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Koreans' civilization icon is based on Taegeuk, the Korean version of the yin-yang (Eoom-Yang) symbol. It is also used by the Choson civilization of Return of Rome.",
+  "The user interface images in both the Definitive Edition and prior to it are tigers drawn in the Korean folk art style called Minhwa, specifically the Jakhodo genre which features a tiger and a magpie.",
+  "Before the Definitive Edition, the Koreans were the only East Asian civilization to get Bombard Cannons. Currently, the Jurchens and Vietnamese can also train Bombard Cannons.",
+  "Before the Definitive Edition, the Koreans were the only East Asian civilization to have two unique units.",
+  "Since patch 4.8 (where Arrowslits was removed from the Portuguese tech tree), Koreans are the only civilization with access to all University technologies.",
+  "While not identified as a gunpowder civilization, the Koreans have a potent and also the most diverse tech tree regarding gunpowder:",
+  "The Koreans are the only civilization with access to every non-unique gunpowder unit since update 141935, and they can also build Bombard Towers.",
+  "One of the Koreans' unique units, the Turtle Ship, is a gunpowder unit.",
+  "All of these gunpowder units and towers are fully-upgradable except the Fire Lancer line (lacking Blast Furnace and Gambesons).",
+  "The Korean Imperial Age unique technology, Shinkichon, further improves their Rocket Carts and Turtle Ships, both being gunpowder units.",
+  "Admiral Yi Sun-Shin is the only hero available in the Scenario Editor who is themed on the Koreans.",
+  "The tower range bonus of the Eupseong technology is a callback to the Koreans' predecessor, the Choson.",
+  "The Koreans' name are different in the Chinese translation, such as 高丽/高麗 (Goryeo/Koryo, Gaoli), 韩国/韓國 (Hanguk, Hanguo) and 朝鲜/朝鮮 (Joseon/Choson, Chaoxian).",
+  "As of The Three Kingdoms, the Koreans are the civilization with the fewest appearances in the game's Campaigns and Historical Battles. Not including their playable appearance in one of the The Art of War challenges, they only appear in Noryang Point, both as the player's civilization and that of one of the player's allies in that scenario, and in Shimazu as an enemy.",
+  "The banners at the Korean Wonder read \"세종\" (sejong), referring to King Sejong, who was born several hundred years after the construction of the edifice. Also, being written in the Korean alphabet, Hangeul, they are somewhat ahistorical because Hanja (Chinese characters) was the official writing system during the Joseon dynasty.",
+  "The Koreans and the Jurchens are one of the two civilizations that have a direct bonus that affects their Cavalry Archers without access to Parthian Tactics (in their case, their Cavalry Archers cost less wood). They have the worst Heavy Cavalry Archers of the two, since they also lack Bloodlines, and their Cavalry Archers are outclassed by their own unique unit.",
+  "The Koreans' below-average Cavalry Archers may be seen as a historical inaccuracy, since Koreans not only had a tradition of mounted archery, but the kingdom of Silla even deployed the Hwarang (화랑), an elite noble youth group who had a reputation of mounted archery during medieval times."
+ ]
+}

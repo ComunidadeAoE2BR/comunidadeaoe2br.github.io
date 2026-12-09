@@ -1,0 +1,112 @@
+{
+ "tipo": "civ",
+ "titulo": "Burmese",
+ "url": "https://ageofempires.fandom.com/wiki/Burmese",
+ "visao": [
+  "The Burmese are a Southeast Asian civilization in Age of Empires II HD: Rise of the Rajas. They focus on Monks and Battle Elephants.",
+  "The Burmese are based on the Pagan Kingdom and the later Toungoo Empire, the latter of which was the largest empire in Southeast Asia. They also encompass the Meitei people of the Kingdom of Manipur (India), who were their historical rivals, through their Manipur Cavalry unique technology and Arambai unique unit.",
+  "The Burmese have very solid cavalry, with full Blacksmith and Stable technologies, except the Paladin, and have the unique technology Manipur Cavalry, which gives them +4 attack against archers. Their Battle Elephants in particular are very powerful, with not only everything previously mentioned but also +1/+1 armor, which further increases by another +1/+1 with Howdah. Their Monks are also very potent, with access to every Monk technology (except Heresy), with a 50% discount on every one. Their infantry is also great with full upgrades and +1 attack per Age starting in the Feudal Age. The Arambai can be best described as \"short-ranged\" (due to not benefiting from range upgrades) with a very high attack and low accuracy, but stray shots deal full damage that hit other units. This makes the Arambai very threatening when massed against clumped units close together. The Burmese navy and siege weapons are average with a few missing technologies that do not do too much harm overall. Their economy is strong, with free Lumber Camp technologies.",
+  "On the other hand, their archer units are the worst in the game, as they not only lack several key technologies, but they are the only civilization to lack Leather Archer Armor. Compounded by their lack of Arbalester, their foot archers are useless. Their Skirmishers in particular are infamously bad, to the point where the civilization is vulnerable to Crossbowmen rushes unless they invest into Manipur Cavalry quickly.",
+  "Overall, with their bonuses for both Monks and cavalry, they are very flexible in both open and closed maps, as the former have a solid early game economic and military bonuses that can allow the Burmese to push for an infantry rush and transition to their main strength with cavalry; while the latter can allow the Burmese to take full advantage of their late-game army composition Monks, Battle Elephants, and Arambai due to the closed and defensive nature of the map allowing them to effectively boom up."
+ ],
+ "bonus": [
+  "#uu",
+  "Arambai: Ranged cavalry with powerful but inaccurate attack.",
+  "#ut",
+  "Manipur Cavalry: Gives cavalry units +4 attack against Archers.",
+  "Howdah: Gives Battle Elephants +1/+1 armor.",
+  "#cb",
+  "Lumber Camp technologies are free.",
+  "Battle Elephants have +1/+1 armor.",
+  "Infantry units have +1/+2/+3 attack in the Feudal/Castle/Imperial Age.",
+  "Monastery technologies are 50% cheaper.",
+  "#tb",
+  "Relics are visible on the map from the game start."
+ ],
+ "historia": [
+  "Since prehistoric times, the fertile plains, navigable rivers, and the protection of surrounding mountains have attracted many ethnic groups to settle in the area of present-day Myanmar (Burma). Between the end of the first millennium BC and the ninth century AD, a multitude of city-states emerged as a result of intensified rice cultivation and growing Indo-Chinese trade. Similar to other early Southeast Asian polities, culture became influenced by the interaction with India. Most of the urban civilizations of Myanmar gradually converted to Buddhism and built many temples. These tall cylindrical temples, called stupas, became the prototype for later religious architecture. For example, the famous 11th century Shwezigon Pagoda was based on this design.",
+  "During the Middle Ages, two states succeeded in uniting the different polities of Myanmar into one powerful empire. In 1044, Anawrahta Minsaw (1044-1077) ascended the throne of the small Pagan kingdom in Upper Myanmar. After consolidating the state's economic power through the building of extensive irrigation networks, Anawrahta conquered most of Upper and Lower Myanmar. Around 1200, the Pagan empire (1044-1297) reached its zenith: the Burmese language became the lingua franca, laws were codified, and the territory reached its largest extent. The Pagan empire had only a limited standing army in their capital, called the brave ones, but additional troops were conscripted during times of war. The main body of the army consisted of infantry. A number of war elephants, the elite unit of the army and a symbol of power, were allotted to each force. The elephants were often equipped with a Howdah, a sort of carriage, from which multiple archers could shoot. In addition, the Burmese deployed a sizable cavalry force. Soldiers fought with a variety of weapons, including swords, spears, bows, and darts. Despite its many victories in the eleventh and twelfth centuries, the Pagan army was eventually defeated by the Mongols in 1285. Without powerful leadership, the empire soon disintegrated into rivaling states. By the fourteenth century, four states had filled the void of the Pagan Empire though their rule was highly contested and vassals often rebelled. While these four states waged war among each other, the small kingdom of Toungoo profited by welcoming refugees, expanding its own territory, and raiding neighboring cities. In 1510, King Mingyinyo (1485-1530) declared independence. Under his successors, King Tabinshwehti (1530-1550) and especially King Bayinnaung (1550-1581), Toungoo expanded from a regional kingdom into the largest empire of Southeast Asia, encompassing much of present-day Myanmar, Thailand, and Laos. Extensive use of firearms and the recruitment of Portuguese artillery gave the Burmese a technological advantage in battle. This explosive growth, however, left the Toungoo Empire ungovernable. Shortly after the death of Bayinnaung, different states rebelled. Instead of consolidating the kingdom's core region, Bayinnaung's son, King Nanda (1581-1599), desperately tried to hold on to the large empire. The failure of multiple campaigns against the Thai kingdom of Ayutthaya weakened Toungoo's military strength. Failed harvests due to climatic cooling weakened the imperial economy. In 1599, Toungoo's capital was besieged and burned to the ground, marking the end of the second Burmese Empire."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "The Burmese are described as an Elephant and Monk civilization.",
+    "With patch 5.3, Manipur Cavalry's +6 anti-building bonus damage adjusted (+6 (All Buildings)/+0 (Standard Buildings) → +3/+3), so Architecture does not cancel the effect completely anymore.",
+    "With patch 5.7:",
+    "Howdah food cost increased (200 food → 400 food) and extra pierce armor decreased (+2 → +1).",
+    "(Elite) Arambai attack decreased (18 (non-Elite)/20 (Elite) → 17/19) movement speed decreased (1.35 → 1.3).",
+    "Elite Arambai Cavalry Archers armor decreased (+2 → +0).",
+    "With Patch 5.8, (Elite) Arambai wood cost increased (50 wood → 80 wood)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Burmese Relic team bonus now properly gives Line of Sight to only Relics. Previously it permanently revealed the Relics' starting locations, which did not update when the Relics were moved.",
+    "With update 34699, Arambai wood cost decreased (80 wood → 75 wood).",
+    "With update 37650, Manipur Cavalry's anti-building bonus adjusted (+3 (Standard Buildings)/+3 (All Buildings) → +6/+0), so it does not get partially negated by Masonry.",
+    "With update 42848, the (Elite) Arambai Rate of Fire increased (2.0 → 2.2).",
+    "With hotfix 43210, the Elite Arambai has a Rate of Fire decreased (2.2 → 2.0)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 44725:",
+    "(Elite) Arambai damage decreased (17 (non-Elite)/19 (Elite) → 12/15). However, stray shots deal full damage to the unit they hit (instead of half).",
+    "Arambai Rate of Fire decreased (2.2 → 2)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 51737, Howdah extra pierce armor reverted (+1 → +2).",
+    "With update 56005, Manipur Cavalry reworked: it no longer affects Arambai, and provides +5 attack against Archers instead of +6 attack against buildings."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321:",
+    "Burmese Battle Elephants get +1/+1 armor as a new civilization bonus.",
+    "Howdah extra pierce armor un-reverted (+2 → +1).",
+    "Manipur Cavalry food cost decreased (650 food → 400 food).",
+    "(Elite) Arambai train time decreased (21 → 18 seconds).",
+    "With update 73855, Arambai benefit from Parthian Tactics.",
+    "With update 81058:",
+    "Elite Arambai upgrade food cost decreased (1,100 food → 1,000 food); gold cost increased (675 gold → 750 gold).",
+    "Gambesons introduced."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, (Elite) Arambai are affected by Chemistry. Elite Arambai attack reduced (15 → 14).",
+    "With update 81058:",
+    "Manipur Cavalry cost reduced (400 food, 400 gold → 300 food, 300 gold) and effect reduced (+5 → +4).",
+    "Manipur Cavalry moved to Castle Age and Howdah moves to Imperial Age."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, the Burmese are described as an Infantry and Cavalry civilization."
+   ]
+  }
+ ],
+ "trivia": [
+  "Before the Definitive Edition the middle of the navigation bar showed a green peafowl, which is the royal symbol of Burmese kingdoms since the 11th century, and notably used as the coat of arms of the Konbaung dynasty in the 18th century. This symbol is also used as the civilization icon of the Burmese in the Definitive Edition.",
+  "The Burmese user interface image in the Definitive Edition is a sample of the temples and pagodas in Bagan, which between the 11th to 13th centuries hosted more than 10,000 temples, pagodas, and monasteries, out of which 2,200 still exist.",
+  "The Burmese are the only civilization that lacks Leather Archer Armor at the Blacksmith.",
+  "The following heroes available in the Scenario Editor are themed on the Burmese: Bayinnaung and Tabinshwehti.",
+  "While they primarily represent the Pagan Kingdom and the Taungoo/Toungoo dynasty, they also draw influence from modern northeastern India, namely the state of Manipur, reflected in their use of the Arambai and the Manipur Cavalry unique technology. This is slightly ironic, as the Kingdom of Manipur often fought against the Burmese Empire. In the 18th century, Manipur horsemen often fought in Burmese armies and constituted important portions of the Burmese cavalry, although this is far after the end of the game's time period. Ironically, the Burmese technology Manipur Cavalry (when its effect was granting bonus damage against buildings) could have potentially come from the deadly raids the Manipuris made into Burmese lands in the 18th century when they ravaged much of the countryside, destroying villages and pagodas.",
+  "The civilization name is based on Burmese ဗမာ Bama, colloquial form of the ethnic name မြန်မာ Mranma, of unknown origin; French linguist Michel Ferlus included this ethnonym in the South-East Asia word-family *-ra:ŋ \"human being\". However, the term later referred to all ethnic groups within the boundaries of British Burma, including those ruled by the Shan, Mon, and Rakhine kingdoms.",
+  "Unused data (under technology 633) suggests that Burmese infantry would have had an additional +1 attack starting in the Dark Age (stacking with their current bonus for a total +4 in the Imperial Age).",
+  "The Burmese Castle model combines elements from several buildings:",
+  "The crenellations and the parapet is based on Outer Walls of Inwa or Mandalay Palace Wall.",
+  "The overall body is likely based on the Wingaba Monastery or Mingun Pahtodawgyi.",
+  "The stupa is based on the Hsinbyume White Pagoda.",
+  "The tower is likely based on Nanmyin Watchtower."
+ ]
+}

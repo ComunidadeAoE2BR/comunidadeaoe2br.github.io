@@ -1,0 +1,96 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Eagle Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Eagle_Warrior",
+ "visao": [
+  "The Elite Eagle Warrior is an infantry unit in Age of Empires II: The Conquerors that can be upgraded from the Eagle Warrior at the Barracks once the Imperial Age is reached. The Elite Eagle Warrior is the final tier in the Eagle line. It is a regional unit, available only to the Aztecs and Maya.",
+  "The Eagle line replaces the cavalry for their civilizations. All Elite Eagle Warriors have a special toggle-able Auto Scout ability. Elite Eagle Warriors also cannot attack timid huntables like Deer, which before an update[When?] was a restriction only on the starting Eagle Scout.",
+  "Elite Eagle Warriors move quickly and have a long Line of Sight, conversion resistance, and attack bonuses against Monks, siege weapons, and mounted units. However, almost every other infantry unit deals bonus damage against Elite Eagle Warriors. Essentially, they help compensate for the Aztecs' and Maya's lack of cavalry. If the Elite Eagle Warrior is compared to the Champion, they end up with the same attack against cavalry due to the former's attack bonus. As such, they are better against cavalry than they might first appear looking at their base stats, but are not a counter to heavy cavalry. On the other hand, using them against light cavalry is viable.",
+  "Compared to the Eagle Warrior, the Elite upgrade gives +2 attack, +2 extra damage against Monks and siege, +5 hit points, -15 seconds of creation time, +1 pierce armor, and +0.15 movement speed. The upgrade is moderately expensive, but the extra attack is very important given how low the Eagle Warrior's is, and both civilizations will use the units to the point where they will all want to research it.",
+  "Both Mesoamerican civilizations have a distinctive buff for Eagle Warriors that comes from one of their unique technologies. Because of this, both civilizations can use Elite Eagle Warriors differently.",
+  "The Aztec Garland Wars technology provides +4 attack, making them better raiders, striking down an enemy Villager with just three hits. Due to their weakness against other infantry, they are sometimes paired with the Aztecs' infantry destroyer, the Jaguar Warrior, or Arbalesters if Crossbowmen were used in the Castle Age. The Aztec Eagle Warriors (and other infantry) are specialized against other melee units.",
+  "The Mayan unique technology Holcans provides +40 hit points to the Eagle Scout line exclusively, making them more durable and therefore valuable in pitched battles. Pairing them with Plumed Archers works well since the Plumed Archer is a counter for infantry units that can put the Eagle Warrior in danger. Also, the Plumed Archer sits in a similar speed tier, meaning the two units work very well together. The Mayans have the most well-rounded Elite Eagle Warriors and are generally considered to be the best."
+ ],
+ "historia": [
+  "The Aztecs prized fighting skills, and soldiers earned increased status in society through distinction in combat and promotion in rank. One of the higher ranks was that of Eagle Warrior. These fighters wore great colorful headdresses made of eagle feathers and costumes that enhanced their military bearing. Because they were lightly armored and unencumbered, they were able to move quickly. They were the fast, light troops of the Aztec armies, quickly pouncing on enemies. However, they proved to be at a great disadvantage in combat against Europeans wearing steel armor and using steel weapons. The best of the Eagle warriors were promoted to Elite status. These were the champions of the Eagle Warrior formations and led the attempts to disable and capture enemies."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Elite Eagle Warriors cost 20 food, 50 gold.",
+    "Elite Eagle Warriors have a conversion resistance level of 8 (which reduces the chances of conversion reduced from standard 25% to 3%).",
+    "Elite Eagle Warriors have +2 attack vs. ships."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Elite Eagle Warriors reskinned.",
+    "Elite Eagle Warriors have +2 attack vs. camel units.",
+    "Inca:",
+    "The Elite Eagle Warrior is available.",
+    "Couriers gives Elite Eagle Warriors +10% movement speed."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Inca: Couriers gives +1/+2 armor instead of +10% movement speed."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.7, Elite Eagle Warriors have +3 attack vs. camel units.",
+    "With patch 5.8, the Fishing Ship armor class is separated from the ship armor class. Elite Eagle Warriors have the same bonus against the new armor class as they do for the ship armor class."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Inca: Couriers renamed Fabric Shields."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005, Elite Eagle Warriors have the standard conversion resistance (level 0), but take +4 minimum seconds to convert."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058, Elite Eagle Warriors cost 25 food, 50 gold."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311:",
+    "The Elite Eagle Warrior conversion time modifier changed to +3 min/+1 max in-line with other conversion-time related changes, ensuring that they retain the 8 to 10 seconds conversion-time range.",
+    "Elite Eagle Warriors gain a conversion resistance level of 2 (which reduces the chances of conversion reduced from standard 38% to 19%)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "With update 162286, Elite Eagle Warriors cost 20 food, 50 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123:",
+    "Inca: They lose access to the Elite Eagle Warrior.",
+    "The Fishing Ship armor class is made redundant and Elite Eagle Warriors no longer have any bonus against it."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Eagle Scout line exclusively shared their namesake Eagle Warrior armor class before update 141935 (when they were joined by the Fire Lancer line and later the Jian Swordsman, and the armor class was renamed Shock Infantry).",
+  "With 1.3 speed (1.43 with Squires), Elite Eagle Warriors are the fastest moving infantry in the game.",
+  "In The Forgotten, Couriers gave Eagle units +10% speed, so fully upgraded Incan Elite Eagle Warriors had a speed of 1.573, being faster than most cavalry units.",
+  "The unit's shield, as well for its Elite upgrade, is modeled on an Aztec shield design depicted several times in the Codex Mendoza (1541)."
+ ]
+}

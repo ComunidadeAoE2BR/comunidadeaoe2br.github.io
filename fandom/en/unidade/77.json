@@ -1,0 +1,114 @@
+{
+ "tipo": "unidade",
+ "titulo": "Long Swordsman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Long_Swordsman_(Age_of_Empires_II)",
+ "visao": [
+  "The Long Swordsman is an infantry unit in Age of Empires II that can be upgraded from the Man-at-Arms at the Barracks once the Castle Age is reached. It is the third tier upgrade of the Militia line and is available to all civilizations which have the Man-at-Arms except the Jurchens. Hence, it is unavailable to the South American civilizations as well, viz the Inca, Mapuche, Muisca, and Tupi, who instead have the Champi Warrior."
+ ],
+ "historia": [
+  "The weapon of choice for noble warriors was the long sword. Being skilled with a sword was a social distinction because good swords were expensive and difficult to make. Men-at-arms of lower classes trained with shorter and less expensive weapons. Long swords were reserved for the nobility. The ceremony of becoming a knight involved being dubbed with a long sword by the new knight's lord."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Long Swordsmen have 55 hit points, 0 melee / 0 pierce armor, and 0.9 speed, and cost 60 food, 20 gold.",
+    "Long Swordsmen have +2 attack vs. standard buildings.",
+    "The Two-Handed Swordsman upgrade takes 75 seconds to research and costs 300 food, 100 gold.",
+    "Celts: Long Swordsmen move 15% faster.",
+    "Goths: Long Swordsmen are 15%/25% cheaper in the Castle/Imperial Age and have an extra +1 attack against Standard Buildings.",
+    "Vikings: Long Swordsmen have +15%/+20% hit points in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Long Swordsmen have +4 attack vs. shock infantry.",
+    "Long Swordsmen have 0 melee / 1 pierce armor.",
+    "Heresy technology introduced.",
+    "Aztecs: Garland Wars introduced.",
+    "Goths: With patch 1.0b, Long Swordsmen are 35% cheaper. Perfusion technology introduced."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Long Swordsmen have 60 hit points.",
+    "Long Swordsmen have +3 attack vs. standard buildings.",
+    "Long Swordsmen have +6 attack vs. shock infantry.",
+    "Inca: The Long Swordsman is available."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Tracking is free.",
+    "Supplies introduced.",
+    "Goths: With update 36202, cost bonus is 30%/35% in the Castle/Imperial Age, and bonus damage against Standard Buildings is +2/+3 in the Castle/Imperial Age. Goths lose access to Arson.",
+    "Teutons: With update 35584, Long Swordsmen have +1 melee armor in the Castle Age. With update 36906, Long Swordsmen receive another +1 melee armor in the Imperial Age."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilians: Long Swordsmen resist 50% bonus damage."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 54480, Long Swordsmen have 1 melee / 1 pierce armor.",
+    "Vikings: With update 56005, Long Swordsmen have +20% HP."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilians: With update 66692, Long Swordsmen resist only 33% bonus damage.",
+    "With update 81058, the Two-Handed Swordsman upgrade takes 60 seconds to research, and Gambesons is introduced.",
+    "Inca: With update 81058, Long Swordsmen cost -25%/-30% food in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Inca: With update 99311, Long Swordsmen cost -20%/-25% food in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Supplies is removed.",
+    "Long Swordsmen have 0.96 speed and cost 50 food, 20 gold.",
+    "Upgrading to Two-Handed Swordsman takes 45 seconds and costs 200 food, 100 gold.",
+    "Celts: Long Swordsmen move 15%/20% faster in the Castle/Imperial Age.",
+    "Goths: Long Swordsmen are 25%/30% cheaper in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilians: With update 153015, Long Swordsmen resist 40% bonus damage."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inca: With update 169123, they lose access to the Long Swordsman."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, Long Swordsmen have +8 attack vs. shock infantry."
+   ]
+  }
+ ],
+ "trivia": [
+  "Until the release of The Three Kingdoms, the Long Swordsman was one of only four upgraded forms of military units (the other three being the Man-at-Arms, Capped Ram, and the War Galley) to be available to all civilizations which have the precursor unit. The expansion introduced the Jurchens, which are the only civilization that cannot research this upgrade.",
+  "The Militia line is the only unit line in the game with more than two (non-unique) upgrades.",
+  "The Malay is the only civilization to have the Militia line (except the Champion) as trash units once Forced Levy is researched.",
+  "Despite being called \"Long Swordsman\", the Long Swordsman does not use a Longsword, as a Longsword in reality is a two-handed sword, not one handed (the type of sword the Two-Handed Swordsman and Champion use in game). The type of sword the \"Long Swordsman\" actually appears to be using is an Arming Sword, which was the typical one-handed, double-edged, medieval sword."
+ ]
+}

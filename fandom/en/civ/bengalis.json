@@ -1,0 +1,82 @@
+{
+ "tipo": "civ",
+ "titulo": "Bengalis",
+ "url": "https://ageofempires.fandom.com/wiki/Bengalis",
+ "visao": [
+  "The Bengalis are a South Asian/Indian civilization introduced in Age of Empires II: Definitive Edition - Dynasties of India, representing the various empires that developed in the Bengal region, comprising the territory of modern-day Bangladesh and the Indian state of West Bengal. This includes the Pala Empire, the Sena dynasty, the Gauda Kingdom, and the Bengal Sultanate, as well as the people settling in the Bengal coastal regions, such as the Arakanese. In the game, they focus on elephant and naval units.",
+  "The Bengalis are an elephant and naval civilization. Their elephant corps are very formidable, having all non-unique elephant units with all technologies, except Thumb Ring and Parthian Tactics for the Elephant Archer. In addition, their elephants take -25% bonus damage as well as resist conversion, with the latter compensating for the lack of Heresy. These elephants can be boosted further with Paiks giving them faster attacking speed. Their Monks are great due to having all technologies, plus having great survivability on account of the bonus +3 armor against both ranged and melee attacks. The other land units, however, are average, as lacking Thumb Ring hinders their Arbalesters, while they also lack the Hand Cannoneer. Other than their excellent Battle Elephants, their Stable units are limited to Light Cavalry. Their infantry is mediocre, lacking Plate Mail Armor, but is perfectly serviceable in the Castle Age. Their siege is good, lacking only Siege Onagers and Bombard Cannons, but having excellent Armored Elephants. Their unique unit, the Ratha, can compensate for lacking Knights and Cavalry Archers, since it can switch its attack mode. Their navy can regenerate, which is a modest boost. They get additional Villagers from Town Centers every Age advanced, which has no benefit in the Dark Age, but starts to shine upon advancing ages and constructing more Town Centers in the Castle Age. Their Imperial Age unique technology Mahayana also increases the population-efficiency of Villagers and Monks. So in the late game, they have good economy, monks, navy, and elephant units.",
+  "To conclude, although they seem to have lackluster mobile military choices, the Bengalis in fact have versatile tactics, as they have a decent economy to bring up many choices such as archer, elephant, and even Monk rush, and can outperform other civilizations on maps which favor Booming such as Arena. Also worth noting that unique unit rush is a viable plan, since it can change attack forms while being cheap and fast."
+ ],
+ "bonus": [
+  "#uu",
+  "/ Ratha: Mounted archer that can switch between melee and ranged attacks.",
+  "#ut",
+  "Paiks: Rathas and elephant units attack 20% faster.",
+  "Mahayana: Villagers and Monks take up -10% population space.",
+  "#cb",
+  "Elephant units receive 25% less bonus damage and are more resistant to conversion.",
+  "All Town Centers spawn 2 Villagers when the next Age is reached.",
+  "Cavalry units +2 attack vs Skirmishers.",
+  "Ships regenerate 15 HP per minute.",
+  "Monks +3/+3 armor.",
+  "#tb",
+  "Trade units yield 10% food in addition to gold."
+ ],
+ "historia": [
+  "During the 6th century AD, the Gupta Empire was struggling to remain unified in the face of internal volatility and external invasions. Seizing the opportunity, Shashanka, a chieftain in modern-day Bengal, broke away and founded his own kingdom in Gauda. While he laid the foundations for future Bengali states and even implemented a new calendar, Shashanka would not be long outlived by his kingdom, which was consumed by his rivals soon after his death.Roughly a century later, Bengal remained in turmoil, with no central ruling power. However, around the mid-8th century, the Bengali people – according to legend – elected Gopala the king of the region. This consensual vesting of power was crucial, as it allowed Gopala to form a new centralized state, the Pala Empire (8th-12th centuries). Under Gopala's successors Dharmapala and Devapala, the Pala Empire became a major player on the Indian subcontinent, contending with the rival Rashtrakutas and Pratiharas for supremacy in the Kannauj Triangle. Devapala raised Pala power to new heights, but nearly squandered his statebuilding achievements when a disastrous pyrrhic expedition to the far south withered his army and destabilized his state. Recognizing his mistake, he made a spectacular recovery during the later years of his reign and passed on a formidable realm to his successors. Under Pala rule, Bengal and the surrounding regions reached unprecedented levels of economic, political, and military strength. The trade routes along the Ganges and the Bay of Bengal exploded with activity, and Bengali agricultural and material wealth was matched by none; indeed, the economy of Bengal alone outstripped all of Europe at the time. Pala emperors commanded vast armies of elephants, infantry, and notably rathas – battle chariots that had fallen out of use in much of the Indian subcontinent. Mahayana Buddhism also flourished in the Pala lands, and the emperors patronized several monasteries, universities, and other public works projects to educate and supply their subjects. As the Pala Empire declined during the 12th century, the vast array of realms that it controlled began to assert their independence. During this time, the neighboring Sena dynasty took the opportunity to wrest control of several of these away from the Palas and, gradually, assume control over Bengal and most of the former Pala possessions. Sena hegemony ended nearly as quickly as it rose, however: by the early 13th century, the rising Delhi Sultanate had thrust east towards Bengal and quickly seized much of the region. This marked a considerable religious watershed moment as well, as Islam – which would eventually become a majority religion in Bengal – was first introduced in significant volume to Bengali lands during this time. During the 14th century, Ilyas Shah emerged victorious among a group of squabbling generals and warlords, establishing the Bengal Sultanate. It was this period that saw Bengal match and surpass the prosperity of the Pala Empire, becoming famed across continents for its wealth and cultural vibrance. One particularly famous product was jamdani, also known as muslin after its iteration in the Middle East, a cloth prized as a luxury item. The Bengali Sultanate retained this exalted status until the 16th century, when it was absorbed into the rising Mughal Empire."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 66692, Monks receive +3/+3 armor. Additionally, bonus damage resistance calculation changed.",
+    "With update 81058, melee cavalry gain +2 bonus damage vs Skirmishers.",
+    "With update 81058, Mahayana also affects Monks.",
+    "With update 81058, receive Supplies. Gambesons introduced."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Originally, elephant units' conversion resistance worked by increasing the minimum conversion interval by +1, maximum conversion interval by +2, and conversion resistance level by +2. With update 99311, it increases the minimum conversion interval by +3 and maximum conversion interval by +1.",
+    "With update 99311, Ratha's Cavalry Archers armor increased from 0 to 1, and their melee version gets 20% Area of Effect in 0.5 tiles radius."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 111772, the Bengalis lose Parthian Tactics. (Elite) Ratha armor increased from 2/1 → 3/2 (3/3). (Elite) Ratha now deals +1 (+2) bonus damage vs. the Spearman armor class."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, non-Elite Ratha hit points reduced from 105 → 100, and training time increased from 18 seconds → 20 seconds. Elite Ratha training time remains unchanged."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, the Bengalis lose access to Treadmill Crane."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Bengali civilization icon is a form of the Bengali Swastika.",
+  "Their user interface is an elephant, which is one of the symbols of Buddhism. In the game's timeline, the Bengalis were the last Indian state whose official religion was Buddhism.",
+  "It is the only Dynasties of India civilization to have only one unique unit.",
+  "Before update 111772, the Bengalis were the only civilization that has access to Parthian Tactics, but lack the Cavalry Archer. This technology benefited Rathas and Elephant Archers. They were also the first civilization in expansions of the Definitive Edition that had access to this technology. Now, no civilization with Elephant Archers can research Parthian Tactics.",
+  "The Bengalis are similar to the Khmer, as they are civilizations that have powerful Elephant units with attack advantage while other units are average. Infantry for both are mediocre due to lacking Plate Mail Armor, and both their Archery Ranges lack Thumb Ring, but get access to other essential units (the Khmer have Heavy Cavalry Archers and Hand Cannonners, and Bengalis have access to Elephant Archers). Both civilizations lack Bombard Cannons and Siege Onagers. Both unique units have average attack and hit points, but low speed (the Ratha is slower than most mounted units). The major difference between them is that the Khmer have weaker navy, while the Bengalis have less versatility in land maps, due to lacking Knights.",
+  "The Bengalis are also similar to the Burmese, as their Battle Elephants have additional defense and bonuses which aid Monks. The Burmese, however, have stronger infantry due to having Plate Mail Armor and extra attack, while their Archery Range is terrible due to lacking Leather Archer Armor and the Arbalester, in addition to lacking Thumb Ring.",
+  "The Bengalis are the second civilization (after the Malay) to have any units that take up a population space other than 1. After researching Mahayana, their Imperial Age unique technology, their Villagers and Monks occupy 0.9 population space.",
+  "Similar to the Bohemians, the Bengalis have a noticeably higher win rate in closed maps, while they have a significantly lower win rate in open maps. This may be because of the following factors: no economy bonus in Dark Age, lack of mobility (at least before getting a Castle), not enough time to get elephants going, and in general closed maps being more suitable for their army composition (Monks and elephants) to shine.",
+  "Even in closed maps, their win rates are considered to be average when compared to other civilizations. This may be because of the differences in high-level matches when compared to lower-level matches. While the Bengali post-Imperial Age army is very difficult to deal with for most lower-level players, more experienced players can exploit several of their noticeable weaknesses in closed maps (i.e. their siege is considered average in closed maps, and their economic bonuses do not apply until the later stages of the game compared to other civilizations' economic bonuses in closed maps). Because of their poor performance on most maps while also being under-average in closed maps, in update 66692 the Elephant Archer was improved with cheaper food cost and lesser bonus damage from Skirmishers. Bengali Elephant Archers are now the hardest to counter properly with Skirmishers because of their resistance to bonus damage. Monks get +3/+3 armor as a civilization bonus, making them better on closed maps for a Monk rush.",
+  "The former Bengali musical theme is performed with a shehnai, a flute generally used during Hindu and Muslim weddings in India. This choice was questioned by part of the community, judging the use of such an instrument out of place. This was fixed in update 81058 with a more conventional use of a flute.",
+  "Before release, the Bengali elephant units took 33% less bonus damage instead of 25%.",
+  "There is no Bengali-themed hero.",
+  "As of update 66692, the Bengalis are the only Dynasties of India civilization which do not have access to the Bombard Cannon. This is because the Bengalis are primarily based on the Pala Empire, though the Bengal Sultanate during the 15th-16th century used artillery. This also makes the Bengalis the only South Asian civilization to not have the Bombard Cannon, Hand Cannoneer, and Bombard Tower.",
+  "Update 66692 gave their Monks +3/+3 armor, which is the same effect as the Slavs' removed unique technology Orthodoxy.",
+  "Update 81058 gave them a new civilization bonus where melee cavalry deal bonus damage against Skirmishers, as Rathas' cavalry archer armor classification made them very easy to counter despite being heavy cavalry.",
+  "The Bengalis are the only civilization that has access to Champion and Gambesons, but not Plate Mail Armor."
+ ]
+}

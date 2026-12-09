@@ -1,0 +1,124 @@
+{
+ "tipo": "civ",
+ "titulo": "Byzantines (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Byzantines_(Age_of_Empires_II)",
+ "visao": [
+  "The Byzantines are a Mediterranean European civilization in Age of Empires II (Middle Eastern before the Definitive Edition) based on the empire of the namesake around modern day Greece and Turkey. They are classified as a defensive civilization.",
+  "Despite Greece falling into the hands of the Ottoman Empire, the Byzantine civilization is represented in Age of Empires III: Definitive Edition - Knights of the Mediterranean by the Royal House of Phanar, based on the Phanariotes (who were direct descendants of Byzantine imperial and aristocratic families, as well as the families of wealthy Greek merchants in the Phanar District of Constantinople). The Phanariot Byzantine Legacy technology also offers an improvement to building hit points, similar to the Age of Empires II Byzantines' own inherent building hit point bonus.",
+  "The Byzantines also appear as a playable civilization in Age of Empires IV: The Sultans Ascend.",
+  "The greatest perk of the Byzantines are their defenses. Not only do they have additional hit points on all of their buildings (though the lack of Masonry and Architecture does mean that the difference is not as significant outside of walls), but they also have discounts on their Camel Rider, Skirmisher, and Spearman lines. This gives them a great ability to hold a position, and their fully upgraded Arbalesters and very strong unique Cataphracts allow them to push as well. They are even stronger on water, thanks to their full tech tree and their faster-firing Fire Ships. Their cheaper Imperial Age should also not be forgotten, as it gives them a strong power spike. They have a wide technology tree with respect to Barracks, Archery Range, Monastery, and economy.",
+  "The Byzantines are versatile but have a few weaknesses. First, the lack of a strong early-game bonus can lead to a slow start, and means they often have to rely on their defenses a lot in order to catch up. They also have poor Cavalry Archers due to lacking Parthian Tactics and more importantly Bloodlines. Their Stables are still usable, as despite their lack of Bloodlines and Blast Furnace (which the latter also weaken their infantry offensive power), they still have access to Hussars, Paladins, and Heavy Camel Riders, and their camels are cheaper. Lastly, they lack Siege Engineers, Siege Onagers, and Heavy Scorpions, making their siege department fairly poor, which makes these two unit lines unusable, and hindering the utility of other siege units (which are still usable, as they still have access to Siege Rams and Bombard Cannons).",
+  "Altogether, due to their wide technology tree and wide array of bonuses, the Byzantines are hard to predict in multiplayer games. Their strong defenses work well at securing map control, and their cheap Skirmishers, Camel Riders, and Spearmen, as well as their powerful Cataphracts give them the ability to counter most civilizations' armies. Their Fire Ships and Dromons make them a great pick on both water and mixed maps, making them a solid civilization overall. The Byzantines are a versatile civilization that relies on a wide variety of units of all categories for both offense and defense strategies, making the civilization appealing for new players."
+ ],
+ "bonus": [
+  "#uu",
+  "Cataphract: Heavy cavalry that excels at combat against infantry and Camel Riders.",
+  "#ut",
+  "Greek Fire: Gives Fire Ships +1 range; Dromons +0.2 blast radius; Bombard Towers +0.5 blast radius [25% effect without friendly fire damage]",
+  "Logistica: Cataphracts and Varangian Guards gain trample damage in 0.5 tiles radius (pure 5 damage).",
+  "#cb",
+  "Buildings, Walls/Gates, and Farms have +10%/+20%/+30%/+40% hit points in the Dark/Feudal/Castle/Imperial Age.",
+  "Camel Rider, Skirmisher, and Spearman lines are 25% cheaper.",
+  "Fire Ships and Dromons fire 25% faster.",
+  "Advancing to the Imperial Age is 33% cheaper.",
+  "Town Watch and Town Patrol are free.",
+  "#tb",
+  "Monastery units heal 100% faster."
+ ],
+ "historia": [
+  "The Byzantines took their name from Byzantium, an ancient city on the Bosphorus, the strategic waterway linking the Black Sea to the Aegean Sea. The Roman Emperor Constantine had renamed this city Constantinople in the fourth century and made it a sister capital of his empire. This eastern partition of the Roman Empire outlived its western counterpart by a thousand years, defending Europe against invasions from the east by Persians, Arabs, and Turks. The Byzantines persevered because Constantinople was well defended by walls and the city could be supplied by sea. At their zenith in the sixth century, the Byzantines covered much of the territories of the original Roman Empire, lacking only the Iberian Peninsula (modern Spain and Portugal), Gaul (modern France), and Britain. The Byzantines also held Syria, Egypt, and Palestine, but by the middle of the seventh century they had lost them to the Arabs. From then on their empire consisted mainly of the Balkans and modern Turkey.",
+  "The first great Byzantine emperor was Justinian I (482 to 565). His ambition was to restore the old Roman Empire and he nearly succeeded. His instrument was the greatest general of the age, Belisarius, who crisscrossed the empire defeating Persians to the East, Vandals in North Africa, Ostrogoths in Italy, and Bulgars and Slavs in the Balkans. In addition to military campaigns, Justinian laid the foundation for the future by establishing a strong legal and administrative system and by defending the Christian Church. The Byzantine economy was the richest in Europe for many centuries because Constantinople was ideally sited on trade routes between Asia, Europe, the Black Sea, and the Aegean Sea. It was an important destination point for the Silk Road from China. The nomisma, the principal Byzantine gold coin, was the standard for money throughout the Mediterranean for 800 years. Constantinople's strategic position eventually attracted the envy and animosity of the Italian city-states. A key strength of the Byzantine Empire was its generally superior army that drew on the best elements of the Roman, Greek, Gothic, and Middle Eastern experience in war. The core of the army was a shock force of heavy cavalry supported by both light infantry (archers) and heavy infantry (armored swordsmen). The army was organized into units and drilled in tactics and maneuvers. Officers received an education in military history and theory. Although outnumbered usually by masses of untrained warriors, it prevailed thanks to intelligent tactics and good discipline. The army was backed by a network of spies and secret agents that provided information about enemy plans and could be used to bribe or otherwise deflect aggressors. The Byzantine navy kept the sea-lanes open for trade and kept supply lines free so the city could not be starved into submission when besieged. In the eighth century, a land and sea attack by Arabs was defeated largely by a secret weapon, Greek fire. This chemical weapon, its composition now unknown, was a sort of liquid napalm that could be sprayed from a hose. The Arab navy was devastated at sea by Greek fire. In the seventh and eighth centuries, the Arabs overran Egypt, the Middle East, North Africa, and Spain, removing these areas permanently from Byzantine control. A Turkish victory at Manzikert in 1071 led to the devastation of Asia Minor, the empire's most important source of grain, cattle, horses, and soldiers. In 1204 Crusaders led by the Doge of Venice used treachery to sack and occupy Constantinople. In the fourteenth century, the Turks invaded Europe, capturing Adrianople and bypassing Constantinople. They settled the Balkans in large numbers and defeated a large crusader army at Nicopolis in 1396. In May 1453, Turkish sultan Mehmet II captured a weakly defended Constantinople with the aid of heavy cannon. The fall of the city brought the Byzantine Empire to an end."
+ ],
+ "changelog": [
+  {
+   "dlc": "Age of Empires II",
+   "itens": [
+    "Initially, the Fire Ship attack rate bonus was +20%. In an update,[When?] it was increased to 25%.",
+    "They use the Middle Eastern architecture set.",
+    "Their units speak Medieval Latin."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Team bonus: Monks heal rate bonus decreased (200% → 50% faster).",
+    "Cataphracts train faster (23 → 20 seconds).",
+    "Cataphracts have a faster Rate of Fire (2.0 → 1.8 (standard)/1.7 (Elite)).",
+    "Cataphracts Cavalry increased (0 → +12 (standard)/+16 (Elite)) bonus defense against.",
+    "With patch 1.0b, the Byzantines receive a new civilization bonus: Town Watch is free and researched instantly."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "With patch 4.8, Greek Fire's gold cost decreased(450 gold → 300 gold)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "They use the Mediterranean architecture set.",
+    "With update 39284, the Elite Cataphract upgrade and Logistica had their food costs decreased:",
+    "Elite Cataphract: 1,600 food → 1,200 food.",
+    "Logistica: 1,000 food → 800 food."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 51737, Town Patrol is free and researched instantly.",
+    "Team bonus: with update 56005, Monks heal rate bonus increased(50% → 100% faster)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 66692, Byzantines receive access to Treadmill Crane.",
+    "With update 81058, Greek Fire now additionally provides +5 blast damage to Bombard Towers."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Dromon added to the technology tree.",
+    "The Fire Ship 25% attack speed bonus is extended to the Dromon.",
+    "(Elite) Cannon Galleon removed from the technology tree.",
+    "With update 87863, Greek Fire now also adds splash damage to Dromons."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283, the Fire Ship line and Dromons attack faster civilization bonus reduced from 25% to 20%."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Fire Ship line and Dromons attack faster civilization bonus increased from 20% to 25%."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "They gain access to the Varangian Guard line.",
+    "(Elite) Cataphtacts attack vs. infantry changed from +9 (+12) to +13 (+18).",
+    "Logistica benefits the Varangian Guard line also and the +6 anti-infantry attack bonus was removed.",
+    "Their units now speak Medieval Greek."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Byzantine civilization icon in the Definitive Edition is a kite shield like the one used by the Cataphract. It bears the tetragrammic cross, which was used as emblem by the Palaiologos dynasty from the mid-13th century.",
+  "The user interface image in the Definitive Edition displays a Byzantine double-headed eagle. Before the Definitive Edition, the artwork depicted a fisherman and a fish, which were early Christian symbols in the Roman Empire and survived the Iconoclasm in the Byzantine Empire.",
+  "After changing to the Mediterranean architecture set in the Definitive Edition, the Byzantines are the only civilization with European architecture that can train Camel Riders.",
+  "The Byzantines are the only civilization with the Varangian Guard line that also has access to gunpowder units.",
+  "The Byzantines and the Teutons were the only \"defensive\" civilizations in The Age Of Kings.",
+  "Belisarius and Tsar Konstantin are the only heroes available in the Scenario Editor which are themed on the Byzantines.",
+  "The Byzantines' -33% Imperial Age discount is ~3 gold more than what it should be (2/3rds of 800 gold is ~533 gold, the actual cost is 536 gold).",
+  "The Byzantines are one of the four civilizations that have access to Paladins, but not Bloodlines (the other being Burgundians, Celts, and Franks, although the latter have a civilization bonus that gives their cavalry units +20% HP), and one of the three civilizations that have access to Camel Riders without Bloodlines (the other two being the Ethiopians and Khitans, although the latter's Imperial Age unique technology allows their Camel Riders to regenerate during combat).",
+  "Despite being a continuation of the Roman Empire, and using Scorpions and Onagers despite their disuse in former Western Roman territories, they do not gain access to Siege Onagers or Heavy Scorpions.",
+  "Despite the Byzantines having lackluster Cavalry Archers, they historically were known to utilize mounted archery to fight off Arab tribes and nomads, and cataphracts were often trained in both melee and ranged combat. The Byzantines even formed their own mounted archery regiment called turcopole during the Crusades.",
+  "Although primarily Greek-speaking in real life, the Byzantines did not have Greek voicelines in-game until The Viking Sagas. Historically, when Rome conquered the East, it chose to govern through the existing local administrative habits rather than forcing Latin upon the populace. In the 7th century, Emperor Heraclius officially made Greek the administrative language of the empire, replacing the older Latin framework that had become obsolete for the eastern populace. From this point forward, Greek functioned as the sole language of government, law, and culture, cementing the identity of the medieval Eastern Roman Empire."
+ ]
+}

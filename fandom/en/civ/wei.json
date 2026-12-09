@@ -1,0 +1,62 @@
+{
+ "tipo": "civ",
+ "titulo": "Wei",
+ "url": "https://ageofempires.fandom.com/wiki/Wei",
+ "visao": [
+  "Wei is an East Asian civilization introduced in Age of Empires II: Definitive Edition - The Three Kingdoms, based on the Cao Wei kingdom during the Three Kingdoms period and the Xianbei Tuoba Wei of the Northern and Southern dynasties."
+ ],
+ "bonus": [
+  "#uu",
+  "Tiger Cavalry: Heavy cavalry which gains hit points and attack as it defeats enemy units",
+  "Xianbei Raider: Mounted archer who shoots multiple arrows periodically",
+  "Cao Cao (hero): Cavalry hero with a build limit of 1 who increases attack speed of nearby units",
+  "#ut",
+  "Tuntian: Soldiers passively produce food.",
+  "Ming Guang Armor: Mounted units +4 melee armor.",
+  "#cb",
+  "Receive one free Villager for each economic technology researched",
+  "Hei Guang Cavalry and Xianbei Raider +20%/30% hit points in Castle/Imperial Age",
+  "Traction Trebuchets and Lou Chuans cost -25%",
+  "#tb",
+  "Cavalry units +2 attack vs. siege weapons"
+ ],
+ "historia": [
+  "Although he wasn’t the official first emperor of the Wei, the warlord Cao Cao is generally accepted as the founder of the Wei Kingdom. He gained a name for himself during the Yellow Turban rebellion in 184 CE and fought against Dong Zhuo in 190 CE alongside figures like Liu Bei, Yuan Shao, and Sun Jian. After Dong Zhuo’s death, Cao Cao’s cutthroat ambition became more evident to his old allies: he launched a vicious attack against Tao Qian and the Xu Province under the pretext of Tao Qian’s alleged involvement in the death of Cao Cao’s father. This campaign resulted in the death of thousands of civilians. In 196 CE, he seized the puppet emperor and named himself the Prime Minister of the Han, effectively taking control of the Han empire. After subjugating various other warlords, Cao Cao then began expanding his territory north against his former ally Yuan Shao. He defeated him at the battle of Guan Du on the banks of the Yellow River. After Yuan Shao’s defeat, his squabbling sons were unable to unite against Cao Cao’s threat: Cao Cao was able to seize all of the northern territories controlled by the Yuan family in roughly seven years, unifying Northern China. Cao Cao’s conquest of the north gave him access to a powerful cavalry: one of his most famous units was his prized Tiger Cavalry, a heavy cavalry unit that served as his personal guard. His subjugation of the northern tribes also allowed him to absorb soldiers from the armies he conquered, like raiders from the Xianbei tribe, whom he conquered at the battle at White Wolf Mountain in 207 CE. With his bolstered army, Cao Cao then turned south and clashed against Liu Bei and Sun Quan at Chi Bi (The Battle of Red Cliffs) in 208 CE, where he was defeated due to his weaker navy and an illness in his camp. He never managed to conquer anything south of the Yangtze river, but he was named King of Wei by Emperor Xian in 216 CE. Cao Cao was not only famous for his military prowess: he was also a skilled poet and built the famous Bronze Bird Terrace in 210 CE in the city of Ye. The terrace was used as a space to recite poetry and to honor Cao Cao’s accomplishments. His sons and successors continued the tradition of high poetic prowess. After Cao Cao’s death in 220 CE, the Wei Empire was officially founded by Cao Cao’s son and successor Cao Pi after Emperor Xian ‘ceded’ the throne to him. Cao Pi only reigned as emperor for six years before his death in 226 CE — he was succeeded by his son Cao Rui, who ruled until 239 CE. His adopted son Cao Fang was named successor; however, he was only seven years old, so he was appointed two regents: Cao Shuang and Sima Yi. Sima Yi had long worked under the Cao family and he was popular with the army and military alike. In 249 CE, he seized Cao Fang and murdered Cao Shuang. This action effectively ended the Wei dynasty: there were a series of puppet emperors controlled by Sima Yi and his descendants until 266 CE, when Sima Yan, the grandson of Sima Yi, forced Cao Huan to abdicate the throne. Sima Yan then established the Jin Dynasty, which lasted until 420 CE."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "At release, they receive one free Villager for each Mill, Lumber Camp, and Mining Camp technology researched. With update 153015, they receive one free Villager for each economic technology researched.",
+    "Wei do not have access to Gold Shaft Mining.",
+    "With update 147949:",
+    "Xianbei Raider attack increased from 4 → 5. The charge attack now also shoots the main projectile with 5 damage, in addition to the existing 5 projectiles with 1 damage each, and the charge attack is now properly affected by Parthian Tactics.",
+    "Tuntian food generation per soldier increased from 1.2 food/minute → 1.8 food/minute, and cost adjusted from 250 food, 300 gold → 250 food, 300 wood.",
+    "Gain access to Gold Shaft Mining.",
+    "At release, the Xianbei Raider and (Heavy) Hei Guang Cavalry had +15% hit points in the Castle Age. With update 153015, it was increased to +20%. In addition, the Imperial Age bonus for the Xianbei Raider was increased from +30% to +31.75% to ensure that the Imperial Age hit points did not decrease from 40 to 39 due to the Castle Age change.",
+    "Xianbei Raiders cost 60 wood, 25 gold and are trained in 26 seconds.",
+    "(Elite) Tiger Cavalry have 115 (130) hit points and are trained in 15 seconds."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, Xianbei Raiders cost 65 wood, 25 gold and are trained in 29 seconds.",
+    "With update 177723, (Elite) Tiger Cavalry have 110 (125) hit points and are trained in 18 seconds."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, Xianbei Raiders cost 65 wood, 35 gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "The civilization icon/crest of Wei features the blue color, which is the common association for the Wei faction in the Dynasty Warriors franchise.",
+  "The user interface emblem of the Wei depicts a Chinese Phoenix (fenghuang), which can be often seen in Chinese traditional roof beam patterns.",
+  "The Wei Castle is based on a modern reconstruction of the Bronze Bird Terrace in Yecheng.",
+  "The Wei Wonder is anachronistic to the Three Kingdoms period, as the Songyue Pagoda was built around 523 AD under the Northern Wei dynasty, which was ruled by the Xianbei nomadic people, rather than the Han Chinese-led Cao Wei kingdom.",
+  "The Wei are the third civilization in Age of Empires II to have a Wonder that is anachronistic for the time period they are based on (the others being the Slavs and Indians before the Gol Gumbaz was replaced)."
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jarl (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Jarl_(Age_of_Empires_II)",
+ "visao": [
+  "The Jarl is the unique unit of the Varangians in Age of Empires II: Definitive Edition - The Viking Sagas. It is a cavalry unit with a ranged melee attack that hurls axes at enemy units and is good against infantry.",
+  "Jarls can be upgraded to Elite Jarls in the Imperial Age.",
+  "Jarls are used in a similar manner to Mamelukes, being a ranged cavalry that does melee damage, but has bonus damage against infantry instead of cavalry. As such, with hit-and-run tactics, infantry generally are not a threat to them, though Pikemen are still a threat if the Jarls stand their ground. Their melee attack also lets them do considerable damage to siege weapons, though attacking an Onager or a group of Scorpions is still risky. Jarls, in essence, do better in almost any situation than Varangian Mounted Crossbowmen, but Varangian Mounted Crossbowmen still remain a better choice to mass and use earlier due to their wood cost and being trained at the Archery Range.",
+  "Against other units, Jarls are not as impressive due to their average attack and below-average pierce armor for a cavalry unit. Foot archers and mounted archers are effective against them due to their superior range, and heavy cavalry can generally take the punishment and catch up to them. In large groups, however, Jarls start to become a notable threat to both, as most ranged and cavalry units have low melee armor, while Jarls have the advantage of mobility to force fights and retreat from unfavorable engagements, and their decent range helps to do damage from a safe distance. For instance, 16 Elite Jarls can kill an ordinary Cavalier in one shot, while 20 can do the same for a generic Paladin, which is considerably lower than what Cavalry Archers (or Bolas Riders) need. Against Arbalesters, Elite Jarls need only four hits.",
+  "Camel Riders are a serious threat, thanks to bonus damage and high speed, as are various unique units, such as Mamelukes and Genoese Crossbowmen (due to bonus damage), with the Boyar being another notable counter, thanks to their high melee armor. However, Jarls can still kite Boyars in most cases due to their greater speed. Monaspas are one of their major counters, not only due to their melee armor, but also because of the high damage they can attain when massed, as well as their regeneration and movement speed. Monks are also a major threat to Jarls, which require at least 4 shots to kill a Monk with Sanctity, meaning that they are at risk of being converted before they can take these out.",
+  "Jarls can be used in a similar way to Cavalry Archers as a potent raiding unit due to their ranged melee damage, with Villagers being killed in 4 hits (3 for Elite), and the Varangians' increased benefit from Bloodlines, but their lower pierce armor becomes an issue when under fire from enemy defensive structures. Massing Jarls can be difficult due to their high food cost (especially in the Castle Age), Castle requirement, and long training time for a unique unit. However, compared to the Mameluke, the lower gold cost makes Jarls far easier to produce and sustain in the Imperial Age.",
+  "Jarls can be supported by the Varangians' powerful Stable units, which also get increased benefit from Bloodlines, with Cavaliers being a strong option with the trample damage gained from Vendel Legacy."
+ ],
+ "historia": [
+  "Jarls were charismatic chieftains whose power often rivaled that of local kings. Paragons of Scandinavian warrior culture, they led by example on the battlefield, their deeds inspiring their warbands and demoralizing their opponents. The skeggox (\"bearded axe\") was a versatile weapon that could be swung or hurled, and was specifically designed to hamper opponents by hooking their shields, weapons, or limbs."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Upon release, (Elite) Jarls had the hero armor class. With update 188329, it was removed."
+   ]
+  }
+ ],
+ "trivia": [
+  "Despite not being a hero, the Jarl initially had the hero armor class. This was because it was based on the pre-existing Jarl hero unit, renamed to Norse Chieftain with the release of The Viking Sagas.",
+  "This had no gameplay impact in standard games, as no trainable unit has a bonus against this class.",
+  "When left idle, the Elite version will sometimes flip and catch its axe.",
+  "The Elite Jarl wears a Vendel helmet, steppe nomad-style lamellar armor, and a skjöld shield closely resembling the Varangian civilization icon."
+ ]
+}

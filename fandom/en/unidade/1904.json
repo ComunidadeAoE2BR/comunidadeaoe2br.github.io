@@ -1,0 +1,35 @@
+{
+ "tipo": "unidade",
+ "titulo": "Rocket Cart",
+ "url": "https://ageofempires.fandom.com/wiki/Rocket_Cart",
+ "visao": [
+  "The Rocket Cart is a gunpowder siege weapon introduced in update 141935 of the Age of Empires II: Definitive Edition. It can be trained at the Siege Workshop starting in the Castle Age, and replaces and functions as the Mangonel for the civilizations which have it. It shoots several primary projectiles like the Dromon (and unlike the Chu Ko Nu) in the targeted area, dealing Area of Effect damage. It can be upgraded to the Heavy Rocket Cart in the Imperial Age.",
+  "It is a regional unit available to the Chinese, Jurchens, Khitans, and Koreans.",
+  "The Rocket Cart serves a similar role to the Mangonel, being well suited for fighting groups of units at a range and also being moderately anti-building. Compared to the Mangonel, Rocket Carts deal notably better damage against groups of armored units, due to their attacks bypassing armor, and fire slightly faster. However, this same reliance on many weaker attacks also makes the Rocket Cart less effective against buildings with Masonry, since Masonry effectively negates bonus damage against buildings once per projectile and the armor-ignoring effect does not work on buildings. As such, comparing the damage output of the unit is very much dependent on unit armor, with the entire calculation becoming more complicated due to the Rocket Cart reloading faster.",
+  "Damage output aside, the Rocket has an overall more expensive upgrade cost (but more wood-reliant than food-reliant), -5 hit points, +15% creation speed, -0.5 tiles (-16.6%) minimum range, and the gunpowder armor class compared to the Mangonel. The gunpowder armor class makes Condottieri and Winged Hussars major threats to watch out for.",
+  "Unlike the Heavy Rocket Cart in the Imperial Age, the only notable civilization-specific difference for Castle Age Rocket Carts is for the Jurchens, who have earlier access to Siege Engineers and improved Line of Sight. This +1 range in the Castle Age is potentially significant in that it allows the Rocket Cart to out-range all generic archers with Bodkin Arrow and siege units in the Castle Age. Only the Khmer-allied Scorpions, Briton foot archers, and Aztec and Briton Skirmishers can match the range."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Rocket Carts cost 130 wood, 155 gold.",
+    "Heavy Rocket Cart upgrade costs 800 wood, 750 gold.",
+    "With update 153015, the Heavy Rocket Cart upgrade's cost was reduced to 800 wood, 600 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, Rocket Carts cost 135 wood, 155 gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "As a gunpowder unit, the Rocket Cart does not benefit from Chemistry, despite using explosive projectiles.",
+  "The Rocket Cart is based on the historical \"nest of bees\" (Chinese: 一窝蜂 / 一窩蜂; Yīwōfēng), a type of early Chinese multiple rocket launcher. Its name refers to the clustered volley of fire arrows used to overwhelm enemy formations. Likewise, the Koreans used a similar weapon called the hwacha.",
+  "The Nest of Bees also appears in Age of Empires IV.",
+  "As the Jurchens and Khitans do not have any playable appearances in the campaigns, the Rocket Cart and its upgrade are only available in three Historical Battles, two for the Chinese and one for the Koreans."
+ ]
+}

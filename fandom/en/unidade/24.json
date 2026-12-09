@@ -1,0 +1,109 @@
+{
+ "tipo": "unidade",
+ "titulo": "Crossbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Crossbowman_(Age_of_Empires_II)",
+ "visao": [
+  "The Crossbowman is a foot archer unit in Age of Empires II that can be upgraded from the Archer at the Archery Range once the Castle Age is reached. It is good against infantry and Villagers, but struggles against cavalry, Skirmishers, and siege weapons.",
+  "Crossbowmen are available to all civilizations except for the Bulgarians and Spanish.",
+  "Upgrading to Crossbowman increases the Archer's range and attack by 1 each and reduces their training time from 35 seconds to 27 seconds, making this a critical upgrade if the chosen strategy is/involves massing Archers. Archers get stronger in larger numbers by gaining the capability of killing enemy melee units before they can close the gap and attack. For this reason, Crossbowmen are one of the two traditional power units of the Castle Age, along with the Knight. They work especially well with infantry in this regard. On the offense, it is better to put Crossbowmen in a group of melee infantry, as ranged attacks are weak against buildings. Pikemen are an excellent deterrent for cavalry, while friendly cavalry can counter siege units and Elite Skirmishers.",
+  "If the player has already invested in a Feudal Age Archer rush, upgrading to Crossbowman should be a top priority. In the Castle Age, the Mangonel becomes available, as well as the Knight line. Knights have high pierce armor, high Hit points, and fast speed, allowing them to decimate Crossbowmen if both are in small numbers. When the Crossbowmen reach a critical mass however (and preferably are entrenched in a tight space), they can kill Knights in one volley, evening the odds or even overcoming them. Mixing in a few Pikemen can also help fend off Knights. Mangonels are an effective counter to Crossbowmen. They have a high Area of Effect attack, allowing them to mow down large groups of Crossbowmen quickly and cost-effectively. A fight between Crossbowmen and Mangonels comes down to which player has better micromanagement. A good supplement to Crossbowmen against Mangonels is Light Cavalry, which also happens to deter Monks and cost different types of resources than the archer units. Knights can also be used but they are taxing on the gold economy, have worse speed and Line of Sight, and are prime targets for Monks.",
+  "Elite Skirmishers are another counter to Crossbowmen, thanks to their high pierce armor and decent damage, but their drawback is that their only use is against Crossbowmen and Pikemen, as they are woefully ineffective at fighting other units, and they are also poor raiding units.",
+  "Persian Crossbowmen are a special case, as they cannot be upgraded to Arbalesters, but their unique technology Kamandaran replaces their gold cost with more wood cost, making the Crossbowman a trash unit. This turns the Crossbowman into a very affordable unit, and they can be easily massed if the player has a wood surplus. Considering its cost, it can be paired more efficiently with the Savar or the War Elephant, both of which cost food and gold and provide a meatshield for the Crossbowmen."
+ ],
+ "historia": [
+  "The crossbow was a missile weapon consisting of a bow on its side attached to the end of a wood stock. The stock was held against the shoulder like a modern rifle and a trigger fired the weapon. The crossbow had been invented in ancient China but was not used widely in Europe until the Middle Ages. It fired short quarrels, stones, or metal balls rather than arrows. It was a powerful weapon but limited to a shorter range than the best bows. It was simple to use, relatively cheap to make, and deadly. A peasant with only a few hours of crossbow practice could easily kill an elite knight encased in armor worth a fortune who had trained for war throughout his life. The knights in Europe at one point attempted to get the Church to ban the weapon. Richard the Lionhearted, King of England, died from a crossbow quarrel wound received during a siege."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Crossbowmen do not have a special attack bonus against Spearmen.",
+    "Arbalest upgrade costs 350 food, 300 gold.",
+    "Saracens (team bonus): Crossbowmen have +2 attack against Standard Buildings."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Crossbowmen receive an attack bonus of +2 against Spearmen. With patch 1.0b, it was increased to +3.",
+    "Heresy introduced.",
+    "Thumb Ring introduced.",
+    "Britons: Yeomen introduced. It is only available in the Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Britons: Yeomen moved to the Castle Age.",
+    "Maya: Obsidian Arrows introduced. It gives Crossbowmen +4 attack against Standard Buildings."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italians: Pavise affects Crossbowmen.",
+    "Maya: Obsidian Arrows gives Crossbowmen +6 attack against Standard Buildings. With patch 4.8, Crossbowmen also gain +6 attack against Stone Defense."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamese: Initially, Crossbowmen had +15%/+20% HP in the Castle/Imperial Age. With patch 5.8, they have +20% HP."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgarians: Initially, the Team Bonus gave the Blacksmith a 50% work rate boost. With update 42848, this was changed to a 80% work rate boost.",
+    "Persians: Kamandaran technology introduced in replacement for Boiling Oil.",
+    "Koreans: Initially Crossbowmen cost -15% wood. With update 39284, they cost -20% wood.",
+    "Additionally, with update 42848, archer armor upgrades are free.",
+    "Portuguese: With update 42848, technologies that benefit Crossbowmen are researched 30% faster.",
+    "Saracens: Initially, Crossbowmen have +3 attack bonus against Standard Buildings. With update 34055, Crossbowmen have +2/+3 attack bonus against standard buildings in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: Obsidian Arrows removed.",
+    "Saracens: With update 44725, Crossbowmen no longer deal bonus damage against Standard Buildings as civilization bonus. Their team bonus increases from +2 to +3."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 66692, the Arbalester upgrade costs +100 food, +100 gold.",
+    "Portuguese: With update 73855, technologies that benefit Crossbowmen are researched 25% faster as a team bonus."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863:",
+    "Chinese: Technologies that benefit Crossbowmen are 5%/10%/15% cheaper in the Feudal/Castle/Imperial Age.",
+    "Koreans: Crossbowmen cost -50% wood.",
+    "Magyars: Lose foot archers +2 Line of Sight team bonus."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283, the Arbalester upgrade costs -50 gold."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "With update 162286, Kamandaran makes Crossbowmen cost 50 wood."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Crossbowman is called Fantassin à arc in French, although he wields a crossbow (arbalète) and not a bow (arc) like the Archer. The term Arbalétrier (crossbowman) is already used for Arbalesters, though, and is also the name of a French unique unit in Age of Empires IV.",
+  "In terms of wood, the units from the Archer line are the cheapest archers in the game (except for the Persians with Kamandaran).",
+  "The Archer line units are the only common archer units that have neither any base melee armor nor pierce armor.",
+  "The Bulgarians and the Spanish are the only civilization not to have access to the Crossbowman upgrade. The Crossbowman's absence is made for gameplay consideration; historically, the Castilian and Aragonese armies did deploy crossbowmen. Somewhat inconsistently, the Age of Empires III equivalent of this unit is available to the Spanish.",
+  "In pre-release versions of Age of Empires II, Archers and Crossbowmen were two separate lines. Archers were trash units that were cheap, fast firing, inaccurate, and weak, and consisted of the Archer itself, and the Composite Archer. Crossbowmen were expensive, cost wood and gold, slower firing, more accurate, and gave a high damage output. This concept returned in Age of Empires IV.",
+  "In real life, an archer's training consumes more time and resources than a crossbowman's."
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "tipo": "unidade",
+ "titulo": "Sun Jian",
+ "url": "https://ageofempires.fandom.com/wiki/Sun_Jian",
+ "visao": [
+  "Sun Jian is a hero cavalry unique unit in Age of Empires II: Definitive Edition - The Three Kingdoms. He is available at the Castle to the Wu once the Imperial Age is reached. He is a powerful unit, only one of which can be owned at a time, and cannot be converted. He has a unique appearance and uses unique voice lines."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originally, Sun Jian did not have the unique unit armor class. With update 144358, it was fixed."
+   ]
+  }
+ ],
+ "trivia": [
+  "This is the only hero which can be fully upgraded in his own civilization.",
+  "His special attack never deals full damage. 46 seems seems to be a cap probably due to collision size."
+ ]
+}

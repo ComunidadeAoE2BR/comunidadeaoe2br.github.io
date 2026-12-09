@@ -1,0 +1,46 @@
+{
+ "tipo": "unidade",
+ "titulo": "Kipchak",
+ "url": "https://ageofempires.fandom.com/wiki/Kipchak",
+ "visao": [
+  "The Kipchak is the unique unit of the Cumans in Age of Empires II: Definitive Edition. It is a mounted archer that fires multiple arrows in a single volley.",
+  "Only the first arrow does the advertised attack and is affected by attack technologies, though. All the other arrows fired deal 3 pierce attack and 0 melee attack (the latter is very helpful when battling rams). A regular Kipchak fires three arrows per burst, and an Elite Kipchak fires four.",
+  "Kipchaks can be upgraded to Elite Kipchaks in the Imperial Age.",
+  "Kipchaks are used exactly like Cavalry Archers. Both are great harassers, especially when massed. They perform exceptionally well against slow-moving units. While Kipchaks attack slightly slower, they gain some additional advantages due to their secondary arrows, which are the same arrows used by Chu Ko Nu. In addition, Kipchaks have half the attack delay of Cavalry Archers, which helps greatly in micromanagement.",
+  "Since each projectile deals at least one damage, the minimum damage dealt by Kipchaks is three (four when Elite), as opposed to one of most other archers. Archer-resistant targets include buildings, Siege Elephants, Hussite Wagons, Imperial Skirmishers, Rattan Archers, Huskarls, Hearth Troops, Elite Eagle Warriors, and Elite Champi Warriors (especially those of the Inca). The secondary projectiles have their own non-zero attacks as well, which sometimes deal more than the minimum damage. This is most significant against non-Ironclad Battering Rams, Capped Rams, and non-Bengali Monks, which receive 3 melee damage, 2 melee damage, and 3 pierce damage respectively.",
+  "They should still try to avoid counter units in general. They are weak against camels, especially the Camel Archer. While anti-cavalry units such as Kamayuks and Halberdiers pose threat up close, they can hit-and-run them if properly microed.",
+  "Cuman players should prefer the Kipchak over the regular Cavalry Archer in most circumstances, unless the player does not have enough Castles to produce a sizable army of them. Not only do they have a better damage against high-pierce armor units, but Kipchaks also cost less gold than regular Cavalry Archers. However, Cavalry Archers have more hit points and attack 9% faster than Kipchaks, and may be used in circumstances in which the player need to soak damage instead of harassing the opponent, like against archers. Also, they are affected by Steppe Husbandry which boosts their creation speed, while the Kipchaks are not affected.",
+  "Like all mounted archers, Kipchaks work well if they are paired with Light Cavalry (which only cost food, so the wood and gold can be spent on Kipchaks, and Light Cavalry can be used as \"cannon fodder\" for the front lines, as well as being affected by Steppe Husbandry) or Steppe Lancers."
+ ],
+ "historia": [
+  "The Kipchaks were a people group that lived on the Eurasian Steppe. While they were scattered much of the time, they settled down in places like Georgia and Siberia. While they began as part of the Turkic Khaganate, they later formed a confederacy with the Cumans. The Kipchaks were horse archers like the Mongols, who they and the Cumans were eventually conquered by."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Initially, (Elite) Kipchaks have 45 (50) hit points and 1.8 reload time. With update 34055, they have 40 (45) hit points and 2.2 reload time.",
+    "Initially, non-Elite and Elite Kipchaks fire two and four arrows at once respectively. With update 34055, Elite ones fire three arrows at once. With update 36202, they fire three and four arrows at once.",
+    "Initially, Kipchaks have an attack delay of 0. With update 42848, it was increased to 0.5."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 50292, Kipchaks now add the correct amount of extra projectiles to fortifications when garrisoned inside them."
+   ]
+  }
+ ],
+ "trivia": [
+  "This is the first unique unit in Age of Empires II that is based on a unique unit from a mod for the same game: the Cuman Auxiliary from Age of Chivalry: Hegemony. It is a horse archer unit, weak but fast and capable of firing a volley of arrows but, unlike the Kipchak, the Cuman Auxiliary is actually a heavily modified version of the Chu Ko Nu. In Age Of Chivalry: Hegemony, this unit is available to the Austrians (modded from the Mongols) who receive the Cuman Auxiliary after researching the unique technology \"Hausmacht\".",
+  "Along with the Plumed Archer and Ratha, the Kipchak is the only Castle unique unit whose Elite upgrade costs no gold.",
+  "The relationship between Kipchaks and Cumans is unclear. Cumans and Kipchaks might have been two originally distinct peoples who would later join forces and form the Cuman-Kipchak confederation:",
+  "William of Rubruck asserted that some Cumans were Kipchaks, yet elsewhere he treated them as distinct, \"a Commanis et Capchat\";",
+  "Another division of the confederation was the Qanglı (Latin Cangle; possibly Chinese 康曷利 Kānghélì): According to Kashgari Qanglı was the surname of a Kipchak chief; and according to Rubruck, Qanglı were related to Cumans or some Cumans had been known as Qanglı.",
+  "Kipchaks are definitely mentioned, as Khipshakh, in Persian ethnographer ibn Khordadbeh's \"Book of the Routes and Kingdoms\" (written around 840s CE).",
+  "Though uncertain, Kipchaks might have been named in the 8th-century Moyun Chur inscription as Türk-[Kib]čak, being part, for 50 years, of the Göktürk khaganate, which appears in the Bukhara scenario of Battles of the Forgotten.",
+  "The Kipchak's robe is inspired by an illustration of a Cuman mercenary from the book Byzantine Armies AD 1118–1461. It closely resembles a deel, traditional clothing worn by the Mongols and other nomadic tribes in Central Asia. The Kipchak's hairstyle is a type of line-and-ponytail hairstyle (shaved and braided hairstyles of the Eurasian steppe Turkic and Mongolic peoples) which was typically found among Kazakhs, and was adopted later by the Cossacks.",
+  "At release, the Kipchak was subject to criticism and controversy due to their rate of fire, hit points and attack delay, also having 10% faster movement speed and access to Husbandry, which made them extremely smooth for hit-and-run tactics. They also received very little damage from fast melee cavalry and Camel Riders, being able to outrun them all, and dealing a high amount of damage due to the extra arrows.",
+  "The Kipchak is the only unique archer unit that belongs to a civilization that cannot research Bracer."
+ ]
+}

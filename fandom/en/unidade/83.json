@@ -1,0 +1,170 @@
+{
+ "tipo": "unidade",
+ "titulo": "Villager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Villager_(Age_of_Empires_II)",
+ "visao": [
+  "The Villager is an economic unit in Age of Empires II that can be trained at the Town Center. Villagers are the backbone of every civilizations' economy, performing key tasks such as resource gathering and building construction.",
+  "The only economic unit to be either male or female, a newly created Villager is randomly assigned gender at the Town Center. All civilizations, except for the Chinese and Maya (who start with six and four Villagers, respectively), begin a standard game with three Villagers.",
+  "Since Villagers are the backbone of the economy, it is commonly recommended to create Villagers until the Villager count reaches 50% of the population limit (100 under standard rules), though going as high as 65% (130 under standard rules) is commonly seen during boom strategies.",
+  "As the backbone of the economy, saving Villagers is important. When being attacked by melee units, players can quickly build foundations around Villagers to avoid getting hit. Retreating or garrisoning in a nearby building is recommended when Villagers are being attacked by ranged units. Town Centers also have a Town Bell function that causes all Villagers within 23 tiles to garrison in the nearest shelter. Pressing the Town Bell again returns the Villagers from that building back to work. Pressing the All Back to Work command sends garrisoned Villagers from that building as well as nearby buildings back to work.",
+  "Villagers have two unique commands, Drop Off and Seek Shelter. Drop Off tasks the Villager to drop off its carried resources at the nearest valid drop-off location and then immediately return to work. This streamlines the early game, especially if the build order requires force-dropping resources. Seek Shelter behaves like the Town Bell, but only for the selected Villagers.",
+  "While they perform ineffectively in combat conditions and cease their tasks when attacked, a few can be useful when positioned in the rear of an army, enabling them to repair damaged mechanical siege weapons and ships, or construct military buildings to reinforce an army. Spanish Villagers with Supremacy receive a strong boost to their combat stats, making them viable for combat in the early Imperial Age.",
+  "Villagers have a garrison firepower of 2.5, which means that each Villager will add 2.5 points of attack to the building they garrison into. Crossing every multiple of the building's firepower adds another arrow. For example, the Watch Tower has a firepower of 2.5 (5 pierce attack attacking every 2 seconds) too, which means that every Villager garrisoned in it will add one arrow. A Keep has a firepower of 4 (8 pierce attack attacking every 2 seconds), which means that adding one, two, three, four, and five Villagers can add 0.625, 1.25, 1.875, 2.5, and 3.125 number of arrows, which are then rounded down to get the actual number of arrows added, which are 0, 1, 1, 2, and 3.",
+  "Since update 141935, researching technologies which increase the attack of all buildings also increases the garrison firepower of Villagers by the same amount, ensuring that garrisoning Villagers does not provide disproporationate returns. This is specifically helpful when garrisoning Villagers in Town Centers and Fortified Churches, which are not only the prime garrison place for Villagers, but also have the same firepower as the Villager's garrison firepower, ensuring one extra arrow for every Villager."
+ ],
+ "historia": [
+  "The great percentage of people in the Middle Ages were peasants, serfs, and lowly villagers who gathered the food and did most of the work. They supported a relatively small class of religious leaders and nobleman who controlled the wealth and power of the community. The life of the peasant and serf was hard but improved as feudalism gave way to social systems that allowed the workers to retain more of their produce. Many peasants moved into the middle class of the growing cities. Those who remained on the farms saw their production and wealth increase thanks to specialization and many technological improvements in agriculture."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Villagers have +3 attack against Stone Defense.",
+    "Mongols: Hunters work 50% faster.",
+    "Turks: Gold Miners work 15% faster.",
+    "Goths: Villagers have +6 attack against Siege Weapons. Villagers have +5 vs. Wild Boars, Elephants, and Rhinoceroses.",
+    "Villagers add 2.5 points of damage to buildings when garrisoned. This value cannot be increased."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Villagers have +6 attack against stone defense.",
+    "Heresy introduced.",
+    "Aztecs: Villagers carry +5 resources.",
+    "Goths: Villagers lose attack bonus against Siege Weapons.",
+    "Koreans: Initially, Villagers have +2 Line of Sight. With patch 1.0b, Villagers have +3 Line of Sight.",
+    "Maya: Natural resources last 20% longer."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Villagers can be garrisoned in rams.",
+    "Franks: Foragers work 25% faster.",
+    "Inca: Villagers are affected by Blacksmith technologies.",
+    "Indians: Villagers are 5%/10%/15%/20% cheaper in the Dark/Feudal/Castle/Imperial Age. Fishermen work 15% faster and carry +15 food.",
+    "Koreans: Villagers build fortifications 33% faster.",
+    "Maya: Natural resources last 15% longer.",
+    "Slavs: Farmers work 15% faster."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Indians: Villagers are 10%/15%/20%/25% cheaper in the Dark/Feudal/Castle/Imperial Age.",
+    "Turks: Gold Miners work 20% faster."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Koreans: With patch 5.8, towers are built 5% faster."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Koreans: Villagers no longer build fortifications faster.",
+    "Persians: Upon release, Villagers in the Dark Age are created 5% faster, and Loom in the Dark Age is researched 5% faster. With update 36906, both changes are reverted.",
+    "Slavs: Farmers work 10% faster.",
+    "Khmer: With update 34699, Farmers no longer need to drop off their food, it automatically adds to the player's stockpile. This bonus also applies in Full Tech Tree games. With update 35584, the bonus no longer applies in Full Tech Tree games. With update 36906, farmers work 3% slower. With update 42848, farmers work 5% slower.",
+    "Vietnamese: With update 35584, technologies that benefit Villager working speed and carry capacity cost no wood.",
+    "Mongols: With update 35584, Hunters work 40% faster.",
+    "With update 36906, Fishermen can drop their food at Docks.",
+    "Indians: With update 36906, Fishermen work 10% faster instead of 15% and no longer carry +15 food.",
+    "With update 37650, male and female Villagers have the same length of attack animation of 1.275 seconds (tweaked from 1.05 and 1.5 seconds, respectively).",
+    "Aztecs: With update 42848, Villagers carry +3 resources.",
+    "Portuguese: With update 42848, technologies that benefit Villagers research 30% faster as a civilization bonus."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Franks: Foragers work 15% faster.",
+    "Burgundians: Initially, economic technologies cost the regular resources. With update 47820, they cost -50% food.",
+    "Inca: With update 47820, Villagers are only affected by Blacksmith technologies starting in the Castle Age."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Poles: Stone Miners generate a trickle of 0.5 gold per stone."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Burgundians: With update 66692, economic technologies cost -40% food. With update 78174, economic technologies cost -33% food.",
+    "Poles: With update 73855, Stone Miners generate a trickle of 0.33 gold per stone.",
+    "Portuguese: With update 73855, Foragers generate a trickle of 0.33 wood per food. As a team bonus, technologies that benefit Villagers research 25% faster, replacing the corresponding civilization bonus.",
+    "Hindustanis: Originally, Villagers cost -10/15/20/25% in the Dark/Feudal/Castle/Imperial Age. With update 78174, Villagers cost -5/10/15/20% in the Dark/Feudal/Castle/Imperial Age.",
+    "Berbers: With update 81058, Villager movement speed bonus adjusted to 5% in Dark Age and 10% in Feudal Age onwards.",
+    "With update 81058, Sappers research now also adds +3 bonus damage against Rams.",
+    "Malians: With update 81058, the 30% longer lasting Gold Mines bonus is changed to Villagers dropping off 15% more gold."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Malians: With update 87863, Gold Miners drop off more gold bonus reduced from 15% to 10%.",
+    "With update 93001, Villagers gain +6 attack against the Heavy Siege armor class."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Slavs: With update 95810, Farmers work 15% faster.",
+    "Persians: With update 95810, Villagers are created 5% faster in the Dark Age and Loom is researched 5% faster in the Dark Age.",
+    "Hindustanis: With update 99311, Villagers cost -8%/-13%/-18%/-23% in the Dark/Feudal/Castle/Imperial Age.",
+    "With update 99311, Devotion is introduced."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "The Drop Off and Seek Shelter commands introduced and added to the Villager's command panel."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "A Villager gathering from Oysters is called an Oyster Gatherer.",
+    "With update 128442, the Antiquity Mode checkbox is available. If this is enabled, Oysters might spawn on random maps. Oysters can be harvested by Villagers and dropped off at either Docks or Mining Camps.",
+    "With update 141935, Villagers add 2.5 points of damage to buildings when garrisoned. This value is increased by researching the Fletching line of technologies, Chemistry, and Svan Towers.",
+    "Koreans: With update 141935, the extra Line of Sight civilization bonus was converted into the team bonus."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Goths: With update 153015, Villagers no longer have +5 attack vs. Wild Boars, Elephants, and Rhinoceroses."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Turks: With update 162286, Gold miners work faster civilization bonus increased from 20% to 25%.",
+    "Shu: With update 162286, Lumberjacks generate food in addition to wood civilization bonus reduced from 9% to 7%."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "A Villager gathering from Oysters is called a Pearler."
+   ]
+  }
+ ],
+ "trivia": [
+  "The default state of the Villager is when their name is just Villager, which is only seen when a Villager is first produced (without setting a rally point to a task) and while attacking an enemy or a non-huntable animal. Since Villagers do not collect resources while attacking and will swap to a different state if tasked to do anything else, this state is usually irrelevant. This state shows a work rate of 60, which is explained in the section above.",
+  "Villagers tasked to foxes will also be named just Villager. They attack the foxes with their melee attack and not with their bow and arrow like hunted animals, but then switch to the bow and arrow model while gathering gold from the fox, which is used when gathering from hunted animals, while still being named Villager.",
+  "The builder's work rate represents how many construction seconds elapse while the Villager is working. By default, the rate is 1 (60 per minute). Technologies like Treadmill Crane will change this to 1.2 (72 per minute). For the Spanish, the rate is 1.3 (78 per minute).",
+  "Villagers were the only unit in the game to be either male or female. With the release of Lords of the West, however, this exclusive trait was shared with the Flemish Militia.",
+  "The Villager is one of only four trainable land units to have two or more different designs, the others being the Monk, the Trade Cart, and the Flemish Militia.",
+  "Male and female Villagers use different weapons when they fight or gather. Male Villagers use a poniard while female Villagers use a knife. Male Villagers use a makhaira sword in the Definitive Edition.",
+  "The female Villager is one of only four regular female units in the game, the other being the Gbeto, the female Flemish Militia, and the South American Monk.",
+  "With just 25 base hit points, the Villager is the weakest of all units.",
+  "Since update 81058, a new option is added to the settings under the Game tab, where the player can enable \"Idle Pointers\" which changes the sprites of idle Villagers by adding a glaring exclamation mark on top. This can be toggled on or off in active games. Similar graphical changes were available prior to this only as user-made mods.",
+  "Since update 107882, the \"grab your pitchforks\" cheat code turns all of the player's Villagers into Flemish Militia, while the \"flemish reformation\" cheat code turns all of the player's Villagers into Monks."
+ ]
+}

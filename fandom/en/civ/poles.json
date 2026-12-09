@@ -1,0 +1,100 @@
+{
+ "tipo": "civ",
+ "titulo": "Poles (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Poles_(Age_of_Empires_II)",
+ "visao": [
+  "The Poles are an Eastern European civilization introduced in Age of Empires II: Definitive Edition - Dawn of the Dukes based on the medieval Poland, which would later form the Polish–Lithuanian Commonwealth with Lithuanians. They focus on cavalry.",
+  "The Poles appear as a playable civilization in Age of Empires III: Definitive Edition - The Baltic Powers, where they represent the Polish-Lithuanian alliance. Additionally, they appear as a European Royal House in Age of Empires III: Definitive Edition - Knights of the Mediterranean: the House of Vasa. The Kingdom of Poland appears as a commanderie ally of the Knights Templar in Age of Empires IV: Knights of Cross and Rose.",
+  "The Poles are a versatile civilization with access to wide variety of units, similar to the Malians and Chinese. Their heavy cavalry has a massive 60% gold discount thanks to Szlachta Privileges. Their Light Cavalry line is strong thanks to an attack boost against archers, a discount to Bloodlines and the unit line upgrades, and later having access to the Winged Hussar and Lechitic Legacy. Their archer units are solid, having access to all important technologies and units except for Ring Archer Armor, Parthian Tactics, and Hand Cannoneers. Their unique unit, the Obuch, is an infantry unit with strong durability and an armor-shredding ability. Their siege is solid, as they have access to Bombard Cannons, Siege Rams, and Siege Engineers. Their Monks are solid, missing only Atonement and Illumination. Their economy is strong since their stone miners generate gold, their Villagers regenerate health, and they have access to a unique building, Folwark, which helps food generation by immediately collecting food from nearby Farms built. Their defenses are solid, missing only Architecture and Heated Shot, and their villagers have an extra layer of protection from enemy raids by slowly regenerating health.",
+  "The Poles lack Plate Barding Armor, which makes their cavalry much more vulnerable to archers than normal. Combined with their lack of Ring Archer Armor, they are very reliant on Siege Rams to counter archers. Additionally, they lack Halberdier, and as a result have no strong anti-cavalry units. Their navy is below average, as they miss out a few important technologies, notably Shipwright and Dry Dock."
+ ],
+ "bonus": [
+  "#uu",
+  "Obuch: Infantry whose attack reduces the target unit's armor.",
+  "Winged Hussar: Unique upgrade of the Light Cavalry replacing the Hussar (shared with the Lithuanians).",
+  "#ut",
+  "Szlachta Privileges: Knight line costs -60% gold.",
+  "Lechitic Legacy: Scout Cavalry line deals 33% trample damage in 0.5 tiles radius.",
+  "#cb",
+  "Villagers regenerate 10/15/20 hit points per minute in the Feudal/Castle/Imperial Age.",
+  "Stone miners generate 33% gold in addition to stone.",
+  "Bloodlines and Scout Cavalry-line upgrades cost -50% food.",
+  "#tb",
+  "The Scout Cavalry line has +1 attack vs. Archers."
+ ],
+ "historia": [
+  "Archaeological evidence and codified remnants of oral tradition indicate that the regions comprising modern-day Poland were inhabited by Germanic-speaking peoples during much of the Migration Period (4th-6th centuries CE). By the 6th century, however, these groups had migrated to the west and south and new arrivals began to populate the region. Small groups of Baltic-speaking peoples settled in the northeast, while the remainder of the area became home primarily to speakers of the Lechitic branch of West Slavic languages. Non-archaeological evidence narrating the events of the following centuries is scant, but the material culture indicates the gradual growth of settlements, centers of trade and craftsmanship, and gords – fortified communities that suggest tense competition over territory and point to the consolidation of political power. These became increasingly prevalent during the 8th and 9th centuries, a time when the region was often threatened by Avar and Moravian invaders. Around the turn of the 10th century, the Magyars poured into Central Europe, toppling the existing balance of power and several states along with it. By this point, Christianity had begun to spread into the region from the west and south, as the Carolingians and Byzantines competed for influence among the local inhabitants. Due in part to the Magyars disrupting communication between Byzantium and Central Europe, Latin Catholicism gained greater traction and established a tenuous bond between the new converts and their western neighbors. In the ensuing decades, the Piast dynasty of dukes gradually consolidated power, forming an early Polish state. Under Mieszko I (c. 930-992), the state underwent a Christianization process spurred by Mieszko's wife Dobrawa, expanded its borders, and established firmer contacts with neighboring powers, particularly Bohemia and the Holy Roman Empire to the west. In 1025, Mieszko's son, Boleslaw the Brave (967-1025)–known for successful campaigns against the Holy Roman Empire and the Kievan Rus'–was elevated to kingship just prior to his death. Poland's period of growth and expansion continued for roughly a century under Boleslaw's successors. During this time, in emulation of its western neighbors, the kingdom developed a feudal social structure founded primarily on serfdom agriculture, which was facilitated by the exceedingly fertile nature of the region. This epoch of success and consolidation, however, was abruptly halted when Boleslaw III Wrymouth divided the kingdom among his sons in 1138, spurring a tendency towards increased localism and division that would plague Poland for decades. In the early 13th century, two occurrences unfolded that would prove disastrous for the struggling kingdom. First, a local duke enlisted the Teutonic Order in a war against the pagan Prussians, establishing its presence in the Baltic region. Second, the Mongol hordes thrust into Central Europe from 1240-41, devastating much of the local infrastructure and killing thousands. It was not until the beginning of the 14th century that Polish kings reclaimed sovereignty over the territories that their ancestors had ruled. However, they had a new and formidable rival in the Teutonic Order, which sought to expand its domains into Pomerania. Conflict seethed on multiple levels, for the Order not only coveted the neighboring territories but also disapproved of the Polish monarchy's policy of religious toleration: in comparison to its western neighbors, Poland was extremely progressive in establishing and upholding the rights and privileges of its religious minorities, especially Jews. Poland was also notable for being relatively unaffected by the bubonic plague pandemic of 1346-1353, mainly due to the strict but successful quarantine measures imposed by Kazimierz III the Great (1310-1370), a king known also for his skill as an administrator, a promoter of education, and a military leader. In 1384, Poland's first queen, Jadwiga (1373-1399), inherited the throne. Despite her young age, she proved herself an elite political strategist and local administrator, winning the hearts of the common people and masterminding a political union through marriage with the powerful Lithuanian pagan duke Jogaila–and, by extension, his cousin Vytautas. After Jadwiga's untimely death, Jogaila–baptized as Wladyslaw II Jagiello–would rule successfully for over three more decades, most famously breaking the power of the Teutonic Order at Grunwald in 1410. The realms that Jadwiga brought together would eventually comprise the Polish-Lithuanian Commonwealth, a powerful joint state that dominated much of Central and Eastern Europe over the following centuries. Several factors contributed to unprecedented growth in late-medieval Poland. Improved agricultural techniques bolstered productivity and exports, causing a massive influx of wealth. This led to an increase in the power of the nobility, strengthening the state locally and centrally. Finally, a strengthened policy of religious toleration promoted internal stability at a time when the remainder of Europe was wracked by religious conflict. As a result, Poland-Lithuania became a major player in Central-East Europe and often stood alongside Hungary in the struggle to resist Ottoman expansion into Europe during the late-medieval and early-modern periods."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Initially, (Elite) Obuch train in 9 seconds. With update 56005, (Elite) Obuch train in 12 seconds.",
+    "Initially cannot research Siege Engineers. With update 56005, it was added to their tech tree.",
+    "Villagers regenerate 5 hit points per minute in the Dark Age.",
+    "Stone Miners generate 50 gold for every 100 stone collected.",
+    "Folwark instant food conversion is 10% and only new Farms count."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 73855, Stone Miners generate 33 gold for every 100 stone collected.",
+    "With update 78174, Folwark instant food conversion is 8%.",
+    "With update 81058, Villager regeneration bonus now starts in Feudal Age."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 95810, lose access to Guilds."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283, Bloodlines and Scout Cavalry-line upgrades cost -50% food."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, Folwark instant food conversion is 10%.",
+    "Due to a bug since update 153015, only male Villagers generated gold while gathering stone; female Villagers did not benefit from this bonus. This was fixed with update 155976."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, 10% of the food added to existing Farms from Farm upgrades is immediately collected by Folwarks if within range."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, they gained access to the (Heavy) Mounted Crossbowman while losing access to the (Heavy) Cavalry Archer."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Poles' civilization icon is based on the Kingdom of Poland's coat of arms in the 14th century.",
+  "The user interface image is a combination of a zischägge helm (worn by the Winged Hussar) and two nadziaki (the weapon wielded by the Obuch).",
+  "The Poles are the first civilization who have access to a unique building in the Dark Age.",
+  "The Poles are the only Eastern European civilization to not have access to the Halberdier.",
+  "The following heroes available in the Scenario Editor are themed around the Poles: Zawisza the Black, Jadwiga, and Young Jadwiga. Jogaila, who is originally Lithuanian, is also thematically related to the Poles by way of being the king of unison of those two states, and being playable as such in the Polish campaign.",
+  "The Poles are considered to be similar to the Malians and Chinese for being \"jack of all trades\" civilizations, with the ability to go for any of the main 3 military unit types (archers, infantry, and cavalry). The Chinese have better cavalry, along with variety (Camels) whereas the Poles have much better siege. Additionally:",
+  "The Poles and Malians have an economic bonus that improves the gold generation for their miners (the Poles' stone miners generating gold is comparable to Malians' extra gold drop off), as well as having an infantry unique unit with access to at least one unique technology that improves their cavalry.",
+  "The Chinese and Poles have civilization bonuses that directly benefit their Farms (in the case with the Poles, their Folwark is comparable to the Chinese Farm team bonus, which also benefit Poles in team games) and bonuses that involve their Villagers. Both Poles and Chinese are also designed for more experienced players than for beginners.",
+  "The Poles are also to a degree similar to Mongols. Their Blacksmith technology tree is the same, and they have buffs to their Light Cavalry units (While the Mongols have more hit points and access to Steppe Lancers, the Poles have the Winged Hussar, which has higher attack and trample damage, and an attack bonus to archers and gunpowder units). Both have exactly the same Arbalesters, which gets overshadowed by Mangudai and even regular Cavalry Archers in case of Mongols. Both have the exact same Barracks, except for missing Supplies for Mongols, which does not affect combat in equal numbers. Lack of Halberdiers restricts them from having a cost-effective way to counter heavy cavalry; in the case of Mongols, they have Camel Riders without Plate Barding Armor, while Poles need to use a combination of Obuchs, Monks, ranged units, cheaper Cavaliers, and some of the best light cavalry in melee combat. They also lack such counters against elephant units (despite the Poles having average Monks, while Mongol ones are awful). Both have a good economy for their food and are weak in wood collection. The biggest difference is the Mongols are more focused on mounted archers and siege weapons, while the Poles focus on infantry and the cheaper Knight line.",
+  "The Poles' civilization bonus of generating gold from stone mines is similar to one of the Inca civilization bonus in Rise of Nations, where the latter also produces gold as well as metal from mountains.",
+  "Similar to the Bohemians, the Poles have very high win rates in closed maps, but slightly below average on open maps. This is probably due to the Folwark, which gives the Poles a great but risky economy advantage in open maps, while the stone miners generating gold makes them a good civilization in closed maps with a good Castle drop strategy.",
+  "The Poles are an accidental Arena civilization. When the expansion was being developed, the Bohemians were designed as an Arena civilization. However, the Folwark and the gold-generation from mining stone behind the safety of walls enabled the Poles to develop their economy and prepare defenses, making them one of the best civilizations on Arena.",
+  "Much like the Chinese, the Poles have a significantly lower win rate in lower Elo while having slightly higher win rates in higher Elo, probably because newer players may not able to take full advantage of the Folwark.",
+  "With The Viking Sagas, the Poles' Cavalry Archer is replaced with the Mounted Crossbowman. While the access to Mounted Crossbowmen primarily reflects how medieval Polish armies fought during the 12th and 13th centuries, prior to the Mongol invasions, the Poles would eventually abandon the use of mounted crossbowmen in favor of mounted archery by incorporating Lipka Tatars into their army and adopting mounted archery themselves. This was due to the former being ineffective against steppe nomads who would utilize feigned retreat tactics when fighting in the open fields of Poland.",
+  "Their Age of Empires III counterpart having access to Cavalry Archers reflects the many military reforms made within the Polish-Lithuanian Commonwealth to combat steppe nomad tribes.",
+  "The Poles are one of the two Eastern European civilizations to have access to Mounted Crossbowmen instead of Cavalry Archers, the other being the Bohemians, which like the Poles, are in reality of Central European origin.",
+  "The Poles are the only civilization whose theme has lyrics.",
+  "The choir recites the lyrics of Gregorian chant piece In paradisum, but in a truncated version. This chant is still sung to this day during Catholic Requiem in the older form - the Tridentine or Traditional Latin Mass. The lyrics that can be heard in game are in bold:",
+  "Several elements of the Polish civilization are incorporated in Age of Empires III. One of the Germans' Home City Cards can ship 6 of their iconic Winged Hussars with the \"Polish Winged Hussar\" card (reflecting Prussia and Austria's partitioning of the Polish-Lithuanian state at the end of the 18th century), which also appear as a unit from the Swedish-Polish House of Vasa, in Age of Empires III: Definitive Edition - Knights of the Mediterranean, using the same military voice lines from Age of Empires II. The Uhlan, an unique unit of the Germans, has a Polish origin. The \"Pulaski's Legion\" Home City Card available to the United States references a cavalry and infantry regiment under the command of Polish-born General Casimir Pulaski and Hungarian nobleman Michael Kovats de Fabriczy. Additionally, the Polish people's historical legacy and their unique Folwarks are provided by the Polish House of Jagiellon."
+ ]
+}

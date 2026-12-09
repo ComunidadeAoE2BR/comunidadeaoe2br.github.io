@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Onager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Onager_(Age_of_Empires_II)",
+ "visao": [
+  "The Onager is a ranged siege unit in Age of Empires II that can be upgraded from the Mangonel at the Siege Workshop once the Imperial Age is reached. It is primarily used against large groups of enemies. Its high attack and splash damage make it a powerful unit, especially against archers and slow-moving units. As a ranged unit with blast attack, it also causes friendly fire. Its main offsets are its projectile speed, minimum range, and tendency to harm friendly units caught in its blast.",
+  "Onagers are devastating against archers and slow-moving units, but cannot defend themselves against most melee units. Therefore, they need to be guarded in most situations. Archers are often used because the player's melee units can be damaged by their own Onagers if they are not careful. But archers do not cover the Onager's main weakness adequately, which is cavalry. Therefore, Onagers are also often paired with Halberdiers or Monks.",
+  "While the Onager upgrade is fairly expensive at 800 food, 500 gold, it provides +15 attack, +10 anti-building attack, +1 range, +2 pierce armor, +0.25 blast radius, and +10 hit points. Since The Forgotten, Onagers are able to cut down trees, making them valuable in maps with large areas of forests like Black Forest by enabling the player to attack from behind a forest. It is visually distinguishable by a thicker more reinforced appearance. Overall, it is a worthwhile upgrade when multiple Mangonels are being deployed."
+ ],
+ "historia": [
+  "The onager was an improvement of the mangonel; it was larger, more powerful, and hurled a heavier payload for greater distance.",
+  "In reality, the Onager was invented long before the Mangonel, by the Ancient Romans. The Onager is credited as being the first Torsion Spring or Petraria Arcatinus-type catapult, as all catapults before that are called Ballistae and/or Scorpions.",
+  "The word Onager derives from the Greek onagros, meaning \"wild ass\". It was named after the famously untameable Onager or Asian wild ass (Equus hemionus), because it was said that the engine threw rocks as hard as the animal kicked."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Onagers have 50 melee attack, 7 pierce armor, and move at a speed of 0.5.",
+    "Projectiles move at 2.9 tiles/s. Secondary projectiles without Chemistry move at 3.0.",
+    "Primary and secondary projectiles have an arc of 0.6 and 0.4 respectively.",
+    "Onagers do not deal attack bonus against siege weapons.",
+    "Onagers cannot cut down trees.",
+    "Secondary projectiles deal the minimum damage when attacking directly, such that no damage is inflicted by them when using attack ground."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Onagers move at a speed of 0.6.",
+    "Onagers deal +12 bonus damage against siege weapons.",
+    "Projectiles without and with Chemistry move at 3.5 and 2.9 tiles/s respectively.",
+    "All projectiles have an arc of 0.4 respectively.",
+    "Onagers do not auto-attack if it may harm friendly units.",
+    "Koreans: Shinkichon initially gives Onagers +2 range. With patch 1.0b, the effect was reduced to +1.",
+    "Koreans (team bonus): Onagers have +1 range."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Onagers can cut down trees.",
+    "All projectiles move at 3.5 tiles/s.",
+    "Koreans (team bonus): Onagers minimum range reduced by 1 (reduced to 2)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Koreans (team bonus): Onagers minimum range reduced by 2 (reduced to 1)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Saracens: Counterweights introduced."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chinese and Koreans: With update 141935, they lose access to the Mangonel line."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, the secondary projectiles deal minimum damage individually even when using attack ground, just like the normal attack mode."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, Onagers have 55 melee attack and 8 pierce armor."
+   ]
+  }
+ ],
+ "trivia": []
+}

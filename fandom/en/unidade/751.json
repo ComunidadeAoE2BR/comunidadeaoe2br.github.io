@@ -1,0 +1,108 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Scout (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Scout_(Age_of_Empires_II)",
+ "visao": [
+  "The Eagle Scout is an infantry scout unit in Age of Empires II HD: The Forgotten that can be trained at the Barracks once the Feudal Age is reached. It is a regional unit, available only to the Aztecs and Maya.",
+  "When it was introduced, it took the old design of the Eagle Warrior, while the Eagle Warrior itself and its Elite counterpart got a new design.",
+  "The Eagle line replaces the cavalry for the Native American civilizations. Therefore, the Eagle Scout (Eagle Warrior in The Conquerors) is the scouting unit for them. The starting Eagle Scout starts in the Stand Ground unit stance. All Eagle Scouts have a special toggle-able Auto Scout ability. Eagle Scouts also cannot attack timid huntables like Deer, which before an update[When?] was a restriction only on the starting Eagle Scout.",
+  "Eagle Scouts move quickly, have a long Line of Sight, conversion resistance, and an attack bonus against Monks. They also have an attack bonus against Siege Weapons and a small anti-cavalry bonus (in the Castle Age), however, almost every other infantry unit deals bonus damage against Eagle Scouts. Essentially, they help compensate for the Aztecs' and Maya's lack of cavalry.",
+  "Upon its introduction in The Forgotten, the Eagle Scout was only available in the Castle Age. That was changed in The African Kingdoms to give the Native American civilizations a substitute for the Scout Cavalry in the Feudal Age.",
+  "In the Dark Age, Eagle Scouts move slightly slower but have more vision than (non-Mongol-allied) Scout Cavalry and Camel Scouts. Combining both, Eagle Scouts are the best scouts in the Dark Age. They also have very good combat stats, beating the other two scouts and Villagers, if need be. This is one of the reasons why the Native American civilizations are considered great in the Dark and early Feudal Ages.",
+  "In the Feudal Age, the Eagle Scout does not gain combat advantage, unlike the Scout Cavalry, but receives +3 Line of Sight in total. They are significantly slower than the Scout Cavalry, but it is much harder to counter them, since they do not have a cheap or easy-to-produce counter unit. To curb this, Eagle Scouts train very slowly. Consequently, in order to perform an Eagle rush, the player will need at least two Barracks. This sounds like a lot, but it costs the same as one Barracks and one Stable, which a player performing Scout rush will build anyway (except for Khmer and Cumans).",
+  "Since Native American civilizations have Eagle Scouts instead of a Scout Cavalry, exploring the map becomes different for those civilizations, as Eagle Scouts are slower, but have an extensive Line of Sight. As with all other infantry units, researching Squires is important, and Tracking is researched for free in the Feudal Age, making scouting even better.",
+  "The upgrade to the Eagle Warrior, while cheap, only offers little improvement (+5 HP, +1 pierce armor, +0.05 speed, and +1 attack vs. all mounted units). Therefore, it should be postponed in favor of training troops and researching technologies with wider use, such as Squires or Chain Mail Armor.",
+  "In The Forgotten, Eagle Scouts could only be trained starting in the Castle Age, so it was important to be careful when scouting or engaging in a combat to avoid losing it.",
+  "Because of the lack of counters in the Feudal Age, the Eagle Scout takes 50 seconds to train. Once the Castle Age is reached, the training time is decreased to 35 seconds. The Eagle Scout also receives a +3 base attack buff, as well as +2 attack bonus against Cavalry and +1 attack bonus against Camel Units and Ships."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Eagle Scouts become available in the Castle Age where they take 32 seconds to train.",
+    "The upgrade to the Eagle Warrior costs 300 food, 200 gold.",
+    "Eagle Scouts cost 20 food, 50 gold.",
+    "Eagle Scouts have a conversion resistance level of 8 (which reduces the chances of conversion reduced from standard 25% to 3%).",
+    "Eagle Scouts gain +1 attack vs. ships when reaching the Castle Age.",
+    "Inca:",
+    "The Eagle Scout is available.",
+    "Couriers gives Eagle Scouts +10% movement speed."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Eagle Scouts become available in the Feudal Age where they train in 60 seconds (in the Castle Age, they still train in 32 seconds).",
+    "The upgrade to the Eagle Warrior costs 200 food, 200 gold.",
+    "Inca: Couriers gives +1 melee / +2 pierce armor instead of +10% movement speed."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.8:",
+    "Eagle Scouts take 35 seconds to train from the Castle Age on.",
+    "The Fishing Ship armor class is separated from the ship armor class. Eagle Scouts have the same bonus against the new armor class as they do for the ship armor class."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Eagle Scouts have -1 Line of Sight and search radius in the Dark Age only."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005, Eagle Scouts have the standard conversion resistance (level 0), but take +4 minimum seconds to convert."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058, Eagle Scouts cost 25 food, 50 gold."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311:",
+    "The Eagle Scout conversion time modifier changed to +3 min/+1 max in-line with other conversion-time related changes, ensuring that they retain the 8 to 10 seconds conversion-time range.",
+    "Eagle Scouts gain a conversion resistance level of 2 (which reduces the chances of conversion reduced from standard 38% to 19%)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, Eagle Scouts train in 50 seconds in the Feudal Age."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "With update 162286, Eagle Scouts cost 20 food, 50 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123:",
+    "Inca: They lose access to the Eagle Scout.",
+    "The Fishing Ship armor class is made redundant and Eagle Scouts no longer have any bonus against it."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, Eagle Scout train time in the Feudal Age was reduced from 50 seconds to 46 seconds."
+   ]
+  }
+ ],
+ "trivia": [
+  "Despite being introduced in The Forgotten, the Eagle Scout is shown with a The Conquerors icon in the Scenario Editor.",
+  "This is because it is the original Eagle Warrior in The Conquerors. It was renamed, and the The Forgotten Eagle Warrior and Elite Eagle Warrior were made using new unit entries.",
+  "Eagle Scouts do not gain the increased attack in the Castle Age when playing with the Full Tech Tree option or if the player is playing with a non-Native American civilization (via the Scenario Editor).",
+  "In Aztec society, Eagle Warriors were high-ranking soldiers, not scouts. Those actually used for reconnaissance missions were called quimichtin (\"mice\")."
+ ]
+}

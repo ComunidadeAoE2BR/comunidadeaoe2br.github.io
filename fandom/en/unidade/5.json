@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hand Cannoneer",
+ "url": "https://ageofempires.fandom.com/wiki/Hand_Cannoneer",
+ "visao": [
+  "The Hand Cannoneer is a gunpowder unit in Age of Empires II that can be trained at the Archery Range once the Imperial Age is reached and Chemistry is researched. It has a powerful attack, but low hit points and low accuracy at range.",
+  "Hand Cannoneers have a powerful attack, but have a slow firing rate, and their shots fly off in random directions (within radial proximity to the vector leading to their target), so their accuracy at long range is poor. They do +10 bonus damage against infantry (except the Condottiero) and another +1 against Spearmen, and their accuracy is less of a problem against the larger cavalry, making them deadly at close range. If maneuvered properly, Hand Cannoneers may also take down siege weapons with great efficiency, but Onagers can still pose a threat to them due to their range.",
+  "Hand Cannoneers are considered archers (even though they use firearms) for purposes of attack bonuses, so Elite Skirmishers, Ghulams, and Huskarls have attack bonuses against them, and Huskarls also have a high defensive bonus against their pierce damage. They are, of course, also gunpowder units, giving Condottieri and Winged Hussars attack bonuses against them as well. Being foot units with low hit points, they are also vulnerable to Mangonels and Scorpions, and they perform poorly against towers and Castles. The food cost of Hand Cannoneers also makes them odd to work with, so special situations or builds are needed in order to use them appropriately, like a Fast Imperial strategy (on closed maps).",
+  "In general, when compared to Arbalesters, Hand Cannoneers are better against targets with high pierce armor, while Arbalesters are better against targets with lower pierce armor."
+ ],
+ "historia": [
+  "Following the development of cannons, small hand-operated gunpowder weapons began appearing in Europe in the fourteenth century. These early firearms were small iron tubes mounted on a wooden stock. They were inaccurate and slow to load. In the early fifteenth century the hand cannon was made smaller, the stock was redesigned so it could be held against the chest, and a mechanism was added for inserting the slow-burning match into the chamber. This weapon was effective only in volleys at close range. In the middle of the fifteenth century the first recognizably modern firearm, the arquebus, was developed. This employed a wheel lock to bring the slow match in contact with a powder pan connected by a tube to the chamber. Lead and cast iron balls fired from the arquebus were lethal. Firearms of the Middle Ages had an inferior range and rate of fire in comparison to the best bows and crossbows. Firearms improved gradually, however, and became more and more popular, despite their high cost. They became status symbols. Important lords engaged in an arms race, attempting to field more firearms of more modern design than their competitors."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Hand Cannon needs to be researched in order to train Hand Cannoneers.",
+    "Hand Cannoneers have an accuracy of 55%.",
+    "Hand Cannoneers have an attack bonus of +8 vs. infantry.",
+    "Hand Cannoneers have 35 HP and projectile speed of 5.5.",
+    "Turks: Hand Cannoneers have +50% hit points."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Hand Cannon was removed from the game, and Hand Cannoneers become available as soon as Chemistry is researched.",
+    "Hand Cannoneers have an accuracy of 65%.",
+    "Hand Cannoneers have an attack bonus of +10 vs. infantry.",
+    "With patch 1.0b, Hand Cannoneers receive an attack bonus of +1 vs. Spearmen.",
+    "Heresy introduced.",
+    "Turks: Hand Cannoneers have +25% hit points."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Shatagni gives +1 range to Hand Cannoneers.",
+    "Italians: Hand Cannoneers are 15% cheaper."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italians: With patch 4.8, Hand Cannoneers are 20% cheaper.",
+    "Portuguese: Hand Cannoneers cost -15% gold."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgarians: Initially, the Team Bonus gave the Blacksmith a 50% work rate boost. With update 42848, this was changed to a 80% work rate boost.",
+    "Koreans: With update 42848, Archer armor technologies are free.",
+    "Portuguese: With update 39284, Hand Cannoneers cost -20% gold.",
+    "Additionally, with update 42848, all technologies are researched 30% faster as a civilization bonus."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 50292, Hand Cannoneers have an accuracy of 75% and an attack dispersion of 0.5 (from 0.75)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 51737, Hand Cannoneers have 40 HP and projectile speed of 7.5."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Shatagni gives +2 range to Hand Cannoneers.",
+    "Portuguese: With update 73855, all technologies are researched 25% faster as a team bonus."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Italians: With update 141935, Pirotechnia was added, which gives 90% accuracy and 15% pass-through damage to Hand Cannoneers."
+   ]
+  }
+ ],
+ "trivia": [
+  "Despite the fact that the Chinese were the first civilization to invent the hand cannon, they do not have access to Hand Cannoneers. This is most likely for balance purposes. Their Rocketry technology and, since The Three Kingdoms, access to regional gunpowder units like the Fire Lancer and Rocket Cart, gives the flavor of early gunpowder.",
+  "In the Into China scenario, the Jin AI was scripted to train Hand Cannoneers, indicating that the Chinese had access to them during development. In addition, the Ming in the Definitive Edition version of the The Final Fortress scenario have access to the Hand Cannoneer through triggers.",
+  "The Goths have access to Hand Cannoneers, despite their civilization being on the decline by the 8th century AD and having waned long before gunpowder weapons were invented in China. This is most likely for balance purposes.",
+  "Alternatively, this is arguably justified by the existence of Crimean Goths, who were only conquered by the Ottoman Empire in the 15th century. However, the connection between the Crimean Goths and the Goths of the European Dark Ages is debated.",
+  "Before The Forgotten, and also between patch 4.8 of The African Kingdoms and the release of Lords of the West, the Franks were the only civilization to not have fully-upgraded Hand Cannoneers, lacking Ring Archer Armor. In The Forgotten, the Indians also missed Ring Archer Armor, although their Hand Cannoneers got +1 range from Shatagni, and before patch 4.8, the Berbers also lacked Ring Archer Armor. With the release of Lords of the West, the Burgundians also lack Ring Archer Armor, but their Hand Cannoneers have more attack due to their civilization bonus. With the release of Dynasties of India the Gurjaras are the third Hand Cannoneer civilization lacking Ring Archer Armor, but have Kshatriyas to reduce their food cost. And with the release of The Mountain Royals the Georgians are the fourth lacking Ring Archer Armor, but their Hand Cannoneers take less damage when fighting at hills due to their civilization bonus.",
+  "During the beta, Bulgarians had access to Hand Cannoneers. Hand Cannoneers are also seen in the Sicilian army in the announcement trailer of the Lords of the West expansion, indicating that they had them at some point before release.",
+  "The Middle Eastern architecture set (used by Saracens, Persians, Berbers, and Turks) is the only one to have Hand Cannoneers for all civilizations.",
+  "Hand Cannoneers were originally an unpopular unit because they were both frailer and more expensive than the Arbalester, while having accuracy too low for them take advantage of their higher damage. The unit was considerably improved in later updates (with the hit points, accuracy, and projectile speed all boosted).",
+  "None of the The Three Kingdoms civilizations have access to the Hand Cannoneer, despite two of them having access to other gunpowder units.",
+  "The Last Chieftains and The Viking Sagas likewise did not introduce any new Hand Cannoneer civilizations. However, in those cases, the new civilizations do not have access to gunpowder units of any kind (although the Mapuche do have access to the Bombard Tower, which has the gunpowder units armor class)."
+ ]
+}

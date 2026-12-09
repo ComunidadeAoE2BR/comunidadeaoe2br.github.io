@@ -1,0 +1,107 @@
+{
+ "tipo": "civ",
+ "titulo": "Britons",
+ "url": "https://ageofempires.fandom.com/wiki/Britons",
+ "visao": [
+  "The Britons are a Western European civilization in Age of Empires II that represents the English, the Welsh, and the Anglo-Normans during the High to Late Middle Ages, with a focus on long-ranged foot archers.",
+  "Their descendants are the modern English and Welsh nations. Alongside the Scottish and Irish nations (descendants of the Celts), they created a united kingdom which is featured in Age of Empires III as the British civilization. They also appear as the English in Age of Empires IV. The early medieval ancestors of the English also appear in Age of Empires II as the Saxons since the The Viking Sagas expansion.",
+  "The Britons' main advantages are their ranged units, as they arguably have the best foot archers. Not only are they trained faster, but they have additional range, which allows them to attack their counter units like Skirmishers and Mangonels much more safely than normal, especially with good micromanagement. Later, the extra range on their archers (including their unique unit, the Longbowman) makes their late-game archer units infamously hard to approach, even though they lack Thumb Ring. Greatly aiding their archers are their Warwolf Trebuchets, which are dangerous due to their 100% accuracy and blast damage. Their infantry are fully upgradeable and can help in protecting their archers from cavalry. Their navy is solid, with a full tech tree, apart from Elite Cannon Galleons. Their defensive structures are good, and their economy is solid, thanks to their shepherd bonus early on and cheaper Town Centers later. Lastly, the Briton Monastery is average, though three technologies are lacking, including Redemption.",
+  "The Britons do have some shortcomings. Their mounted units are very underwhelming, without Bloodlines or any late-game upgrades. This hurts the potential of their Mounted Crossbowmen, which also suffer from lacking Thumb Ring despite training a little faster thanks to their team bonus. While their Trebuchets are great, their Siege Workshop units are unspectacular, on account of lacking Bombard Cannons, Siege Rams, and Siege Onagers. Due to these shortcomings, their counters to enemy Skirmishers and siege, other than their longer-ranged archers, are limited to Trebuchets or infantry, both of which have speed issues.",
+  "Altogether, the Britons have a strong and straightforward game plan, making them a great pick at lower levels."
+ ],
+ "bonus": [
+  "#uu",
+  "Longbowman: Long-ranged foot archer.",
+  "#ut",
+  "Yeomen: Foot archers have +1 range and towers have +2 attack.",
+  "Warwolf: Trebuchets gain blast damage and 100% accuracy against units.",
+  "#cb",
+  "Town Centers cost -50% wood starting in the Castle Age.",
+  "Foot archers (except Skirmishers) have +1/+2 range in the Castle/Imperial Age.",
+  "Shepherds work 25% faster.",
+  "#tb",
+  "Archery Ranges work 10% faster."
+ ],
+ "historia": [
+  "Following the withdrawal of the Roman legions to Gaul (modern France) around 400, the British Isles fell into a very dark period of several centuries from which almost no written records survive. The Romano-British culture that had existed under 400 years of Roman rule disappeared under relentless invasion and migration by barbarians. Celts came over from Ireland (a tribe called the Scotti gave their name to the northern part of the main island, Scotland). Saxons and Angles came from Germany, Frisians from modern Holland, and Jutes from modern Denmark. By 600, the Angles and Saxons controlled most of modern England. By 800, only modern Wales, Scotland, and West Cornwall remained in largely Celtic hands.",
+  "The new inhabitants were called Anglo-Saxons (from the Angles and Saxons). The Angles gave their name to the new culture (England from Angle-land), and the Germanic language they brought with them, English, replaced the native Celtic and previously imported Latin. Despite further invasions and even a complete military conquest at a later date, the southern and eastern parts of the largest British Isle have been called England (and its people and language English) ever since. In 865 the relative peace of England was shattered by a new invasion. Danish Vikings who had been raiding France and Germany formed a great army and turned their attention on the English. Within 10 years, most of the Anglo-Saxon kingdoms had fallen or surrendered. Only the West Saxons (modern Wessex) held out under Alfred, the only English ruler to be called \"the Great.\" England was divided among the Vikings, the West Saxons, and a few other English kingdoms for nearly 200 years. The Viking half was called the Danelaw (\"under Danish law\"). The Vikings collected a large payment, called the Danegeld (\"the Dane's gold\"), to be peaceful. The Danes became Christians and gradually became more settled. In time the English turned on the Danes, and in 954 the last Viking king of York was killed. England was united for the first time under an English king from Wessex. In 1066 the Witan (\"king's council\") offered the crown to Harold, son of the Earl of Wessex. Two others claimed the throne: Harald Hardrada (meaning \"the hard ruler\"), King of Norway, and Duke William of Normandy. The Norwegian landed first, near York, but was defeated by Harold at the battle of Stamford Bridge. Immediately after the victory, Harold force-marched his army south to meet William at Hastings. The battle seesawed back and forth all day, but near dusk Harold was mortally wounded by an arrow in the eye. Over the next two years, William, now \"the Conqueror,\" solidified his conquest of England. During the remainder of the Middle Ages, the successors of William largely exhausted themselves and their country in a series of confrontations and wars attempting to expand or defend land holdings in France. The Hundred Years War between England and France was an on-and-off conflict that stretched from 1337 to 1453. It was triggered by an English king's claim to the throne of France, thanks to family intermarriages. The war was also fought over control of the lucrative wool trade and French support for Scotland's independence. The early part of the war featured a string of improbable, yet complete, English victories, thanks usually to English longbowmen mowing down hordes of ornately armored French knights from long range. The English could not bring the war to closure, however, and the French rallied. Inspired by Joan of Arc, a peasant girl who professed divine guidance, the French fought back, ending the war with the capture of Bordeaux in 1453. The English were left holding only Calais on the mainland (and not for long)."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "(Elite) Longbowmen are trained in 19 seconds.",
+    "Team bonus: Archery Ranges work 20% faster."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "(Elite) Longbowmen have an attack bonus of +2 vs. Spearmen.",
+    "Yeomen is introduced, is available in the Imperial Age, and affects only the primary arrow of towers."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Cannon Galleon added to their technology tree.",
+    "Heavy Scorpion added to their technology tree.",
+    "Yeomen is available in the Castle Age.",
+    "Warwolf is introduced.",
+    "(Elite) Longbowmen are trained in 18 seconds."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "With patch 4.8, Yeomen also affects the secondary arrows of towers."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Warwolf cost increased (500 wood, 250 gold → 800 wood, 400 gold).",
+    "The Wonder is changed from Aachen Cathedral to Chichester Cathedral."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 66692, the Britons receive access to Treadmill Crane.",
+    "With update 81058:",
+    "Team bonus: Archery Ranges work 10% faster.",
+    "Fixed an issue where the Town Center cost discount was not reducing the cost of repairing."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, the Britons gain access to Gambesons."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, they gain access to (Heavy) Mounted Crossbowmen and Cranequins, and lose access to (Heavy) Cavalry Archers."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Britons' civilization icon in the Definitive Edition is based on the coat of arms of the Angevin dynasty, which eventually became the Royal arms of England.",
+  "The user interface image in the Definitive Edition displays the Red Rose of Lancaster.",
+  "The usage of the expressions \"Britons\" and \"British\" is historically incorrect, as no British nation existed back in the Medieval period. Since Scotland is represented by the Celts in the game, the proper term would be \"English\".",
+  "Historically, \"Britons\" referred to the Cornish and Welsh cultural groups native to Britain, identified by their Celtic languages.",
+  "In the Definitive Edition, the misnomers were partly fixed: the adjective \"British\" for campaign faction names was changed to \"English\", but the civilization itself is still called \"Britons\".",
+  "In The Conquerors, the Britons are the only civilization to not have access to any non-unique unit/technology that 9 or fewer civilizations have access to.",
+  "The appearance of the Briton Wonder before the Definitive Edition is actually based on the Aachen Cathedral, a landmark located in modern Germany, for unknown reasons.",
+  "The Briton Castle (formerly Western European) resembles Bodiam Castle in Sussex, England.",
+  "The following heroes available in the Scenario Editor are themed on the Britons (English): Bad Neighbor, Friar Tuck, God's Own Sling, Richard the Lionheart, Robin Hood, Sheriff of Nottingham, Sir John Fastolf, The Black Prince, Henry V, Henry II, Little John, Richard de Clare, Edward Longshanks, Gilbert de Clare, and the Warwolf Trebuchet.",
+  "The Britons historically were known to have master horse-breeding which played a crucial role in their wars in Scotland and Ireland, but lack access to Paladin and Bloodlines. They are also the only Western European civilization that lacks both Hussars and Paladins.",
+  "This is possibly for gameplay balance purposes, to create a clear weakness to their strong archer civilization bonuses, their unique unit, and fully-upgradeable Barracks units.",
+  "A more historically-rooted explanation could be that the in-game Britons represent specifically the English armies during the Hundred Years' War: said armies often deployed little or no cavalry, mainly consisting in a large share of longbowmen protected by a smaller number of heavy infantrymen (i.e. dismounted men-at-arms), which is consistent with what the Britons will typically field in-game.",
+  "Other than the sixth Barbarossa scenario, and some Edward Longshanks scenarios where the Britons appear as allies, the Briton factions in other campaigns are nearly always antagonists.",
+  "Even in the Grand Dukes campaign, they are never an ally initially.",
+  "The Britons are one of the most popular civilizations for team games as the flank, mostly because their team bonus is extremely strong with another prominent archer civilization. For this reason, the team bonus was eventually made less overbearing in update 81058.",
+  "The Britons are often picked by newer players to learn archer rushes because of their straightforward civilization bonuses, strong early game economic bonuses, and longer-ranged archers which are easier to micro. The characteristic of a ranged focused and easy to play civilization with a strong economy is shared with their counterparts in Age of Empires III and Age of Empires IV, the British and English, respectively."
+ ]
+}

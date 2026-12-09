@@ -1,0 +1,149 @@
+{
+ "tipo": "civ",
+ "titulo": "Vikings (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Vikings_(Age_of_Empires_II)",
+ "visao": [
+  "The Vikings are a Northern European civilization in Age of Empires II. They are based on Scandinavia in the Viking Age, primarily medieval Norway and Iceland. They focus on infantry and navy.",
+  "The Viking Sagas adds two new civilizations based on medieval Scandinavia: the Danes (based on Denmark in the Middle Ages) and the Varangians (based on Vikings predominately from Sweden who traded and settled in Slavic lands), without replacing the existing Viking civilization. As a result, the Vikings no longer represent medieval Scandinavia as a whole.",
+  "The Danes represent the Kingdom of Denmark and Norway in Age of Empires III: Definitive Edition - The Baltic Powers and are the successors to the Vikings in Age of Empires II. The Vikings also appear in Age of Mythology as the Norse, and under the same name in Age of Empires IV: Raiders of the North.",
+  "The Vikings are a naval and infantry civilization. Their ships are indeed excellent, thanks to a discount which offsets the lack of Shipwright and gives them the ability to outproduce every other civilization, and the excellent Longship. Despite lacking the Halberdier upgrade, their infantry are also remarkable, with all upgrades, additional hit points, and an excellent unique technology that improves their performance when engaging cavalry units and while raiding. Their Castle unique unit, the Berserk, is a valuable all-purpose foot soldier that heals itself and has decent stats all around. Their economy is arguably the best in the game from the mid-Feudal Age to the early-Imperial Age due to free Wheelbarrow and Hand Cart, which give a 5 Villager advantage, a boost to Villager collection, and save a sizable amount of resources (475 food, 250 wood). They also have decent foot archers, as even though they lack Thumb Ring, they have Bogsveigar in the Imperial Age and are still decent during the Castle Age thanks to their economy. Viking siege weapons and defensive structures are both somewhat solid, with the Siege Ram in particular mixing well with the Vikings' infantry.",
+  "With all of these strengths come a few notable weaknesses. Viking cavalry are very weak, as they lack upgrades across the board (Plate Barding Armor, Husbandry, and Bloodlines, as well as all final tier upgrades), making it hard to justify their use outside of early-game raiding. A similar story applies for their Cavalry Archers, which lack Thumb Ring, Parthian Tactics, and the Heavy Cavalry Archer upgrade, as well as the previous cavalry deficits. Their Monks are below average without technologies like Redemption, Sanctity, and Theocracy. Lastly, they lack any viable counters to enemy siege without Redemption, Bombard Cannon, or viable cavalry.",
+  "Overall, the Vikings are a powerful civilization with their top-notch economy and great infantry and navy. Their economy gives them a lot of flexibility in the mid-game, with their biggest problem being their vulnerability to siege."
+ ],
+ "bonus": [
+  "#uu",
+  "Berserk: Infantry that can regenerate.",
+  "#ut",
+  "Chieftains: Infantry have +5 attack vs. cavalry and +4 attack vs. camel units",
+  "Bogsveigar: Archer and Longship lines have +1 attack.",
+  "#cb",
+  "Wheelbarrow and Hand Cart free.",
+  "Warships cost -10%/-15%/-20% in the Feudal/Castle/Imperial Age.",
+  "Infantry have +20% hit points starting from the Feudal Age.",
+  "#tb",
+  "Docks are 15% cheaper."
+ ],
+ "historia": [
+  "The Vikings (meaning \"northmen\") were the last of the barbarian tribes called Germans by the Romans to terrorize Europe. Spreading out from their homelands in Scandinavia, they struck suddenly across the seas from their dragon boats (called such because of the dragon heads carved on the bow and stern). They began by raiding, pillaging, and withdrawing before any serious armed resistance could be mounted, but they gradually grew more bold. Eventually they occupied and settled significant parts of Europe. Being pagan, they did not hesitate to kill churchmen and loot church holdings, and they were feared for their ruthlessness and ferocity. At the same time, they were remarkable craftsmen, sailors, explorers, and traders.",
+  "The Viking homelands were Norway, Sweden, and Denmark. They and their descendants controlled, at least temporarily, most of the Baltic Coast, much of inland Russia, Normandy in France, England, Sicily, southern Italy, and parts of Palestine. They discovered Iceland in 825 (Irish monks were there already) and settled there in 875. They colonized Greenland in 985. Some people think that the Vikings reached Newfoundland and explored part of North America 500 years before the voyage of Columbus. Vikings began raiding and then settling along the eastern Baltic Sea in the sixth and seventh centuries. At the end of the eighth century, they were making long raids down the rivers of modern Russia and setting up forts along the way for defense. In the ninth century, they were ruling Kiev and in 907 a force of 2000 ships and 80,000 men attacked Constantinople. They were bought off by the emperor of Byzantium with very favorable terms of trade. Vikings struck first in the West in the late eighth century. Danes attacked and looted the famous island monastery at Lindisfarne on the northeast coast of England, beginning a trend. The size and frequency of raids against England, France, Ireland and Germany increased to the point of becoming invasions. Settlements were established as bases for further raids. Viking settlements in northwestern France came to be known as Normandy (\"from the northmen\"), and the residents were called Normans. In 865 a large Danish army invaded England, and they went on to hold much of England for the next two centuries. One of the last kings of all England before 1066 was Canute, who ruled Denmark and Norway simultaneously. In 871 another large fleet sailed up the Seine River to attack Paris. They besieged the city for two years before being bought off with a large cash payment and permission to loot part of western France unimpeded. In 911 the French king made the Viking chief of Normandy a duke in return for converting to Christianity and ceasing to raid. From the Duchy of Normandy came a remarkable series of warriors, including William I, who conquered England in 1066, Robert Guiscard and his family, who took Sicily from the Arabs between 1060 and 1091, and Baldwin I, king of the crusader kingdom of Jerusalem. Viking raids stopped at the end of the tenth century. Denmark, Sweden, and Norway had become kingdoms, and much of their king's energy was devoted to running their lands. The spread of Christianity weakened the old pagan warrior values, which died out. The Norse were also absorbed by the cultures into which they had intruded. The occupiers and conquerors of England became English, the Normans became French, and the Rus became Russians."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "The Longboat is the secondary unique unit of the Vikings.",
+    "They have access to the Cavalry Archer and (Elite) Cannon Galleon.",
+    "They use the Central European architecture set."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Berserkergang introduced.",
+    "Berserk movement speed increased (0.9 → 1.05).",
+    "Berserk pierce armor increased (0 → 1)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Warship discount staggered (20% (all ages) → 10% (Feudal)/15% (Castle)/20% (Imperial)).",
+    "Treadmill Crane added to the technology tree.",
+    "Berserkergang food cost increased (500 food → 850 food)",
+    "Berserkergang gold cost decreased (850 gold → 400 gold).",
+    "Chieftains introduced. It gives Berserks +4 bonus attack vs. cavalry.",
+    "Team bonus: Dock discount decreased (25% → 15%).",
+    "Berserk hit points increased (48 (non-Elite)/60 (Elite) → 54/62)",
+    "Berserk training time reduced (16 → 14 seconds)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Chieftains cost reduced (700 food, 400 gold → 400 food, 300 gold)",
+    "Chieftains now increases anti-cavalry attack by +5 (from +4).",
+    "With patch 4.8, Chieftains affects all infantry units, instead of just Berserks.",
+    "With patch 4.8b, Chieftains gives infantry +2 attack vs. camel units."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.5, warship discount increased in Feudal Age (10% → 15%).",
+    "With patch 5.7, Chieftains' anti-camel damage increased (+2 → +4)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "With update 42848, Chieftains' cost increased (400 food, 300 gold → 700 food, 500 gold)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005:",
+    "Vikings can no longer research Thumb Ring technology.",
+    "Infantry hit point bonus is now consistent (10% (Feudal)/15% (Castle)/20% (Imperial) → 20% (all)).",
+    "Non-Elite Berserks have more attack (9 → 12) and melee armor (0 → 1).",
+    "Elite Berserks train faster in (14 → 12) seconds.",
+    "The Elite Berserk upgrade cost was reduced (1,300 food, 550 gold → 1,075 food, 475 gold)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Receive Gambesons.",
+    "With update 73855, the warship discount bonus no longer applies to Transport Ships.",
+    "With update 81058:",
+    "Berserkergang removed. Replaced with Bogsveigar.",
+    "Chieftains cost reduced (700 food, 500 gold → 600 food, 450 gold)",
+    "Chieftains has a new effect: Infantry generate 5 gold when killing a Villager, and 20 gold per Monk and Trade Cart.",
+    "(Elite) Berserk healing rate increased (20 → 40 hit points per minute)"
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, (Elite) Berserk cost decreased from 65 food, 25 gold → 65 food, 20 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123:",
+    "They gain access to the Fire Galley and Fire Ship.",
+    "Warships cost less civilization bonus reduced from -15/15/20% to -10/15/20% in the Feudal/Castle/Imperial Age.",
+    "They lose access to Demolition Ships."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "They lose access to Gambesons, the Cavalry Archer, and the (Elite) Cannon Galleon.",
+    "They gain access to the Mounted Crossbowman, Catapult Galleon, and (Elite) Varangian Guard.",
+    "Chieftains: No longer grants gold upon killing civilians and religious units.",
+    "The Longboat is renamed to Longship and is now a regional unit available to the Vikings, Danes, Saxons, and Varangians.",
+    "They use the Northern European architecture set."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Vikings' civilization icon is based on the raven banner.",
+  "This is the only civilization to change its user interface image three times:",
+  "Before the Definitive Edition, it resembles Triton, a creature from Greek mythology.",
+  "In the Definitive Edition and before The Viking Sagas, it displays a vegvísir, an Icelandic magical stave intended to help the bearer find their way through rough weather.",
+  "Since The Viking Sagas, it displays a longship prow, carved in the shape of a dragon's head (often called dreki).",
+  "The King has a lost voice clip (Move 4).",
+  "The Wonder of the Vikings is a church. In reality, though, the Vikings of the Viking Age were predominantly polytheistic pagans. Mass Christianization of the Scandinavian peninsula took place in the early 12th century, by which point the Viking Age was long over.",
+  "The following heroes available in the Scenario Editor are themed on the Vikings: Erik the Red, Hrolf the Ganger, Siegfried, Harald Hardrada (and his older removed version Harold Haardraade), Norse Chieftain, and Leif Erikson. Also, The Middlebrook is an entirely modern reference, but does use a Longship model.",
+  "For years, the Vikings have been one of the most banned civilizations in several tournaments due to their extremely effective economy in the early game, thanks to their free Wheelbarrow and Hand Cart technologies, which also translates into a solid and consistent Villager and military production in the Imperial Age, despite having very limited military options on land maps (mostly to archers and, particularly, their powerful infantry). In addition, the Vikings are tied with the Italians as the strongest and most effective civilization on water maps thanks to their discount on warships and Docks, as well as having a strong unique warship.",
+  "In many tournaments, the Vikings were normally played as an archer civilization: they used to have access to fully upgradable Arbalesters, and their solid economy allows them to commit to an archer rush strategy with the option of an early Imperial Age push with Arbalesters and Siege Rams. This may explain why update 56005 removed Thumb Ring in exchange for their infantry health bonus being buffed, as the Vikings were originally designed to be an infantry rush civilization rather than an archer rush civilization. After the loss of Thumb Ring, the Vikings were not as powerful as before in land maps even with their infantry buffed. Despite still having high win rates, they were one of the least picked civilizations in high-level tournaments. They regained their strength in Arbalesters with their new unique technology, which was comparable in strength to Thumb Ring. This ensured that their great economy was not abused with Archer-play in the mid-game.",
+  "However, being an infantry civilization with a great economy, the Vikings benefited greatly from buffs to infantry in later updates, resulting in them regaining their place as a civilization with one of the highest win rates.",
+  "The Vikings are the first civilization to have two unique units.",
+  "With the Dravidians gaining access to Husbandry in update 141935, the Vikings are now the only civilization capable of building Stables that lack both Stable technologies.",
+  "The Warship discount bonus applied to Transport Ships ever since release until update 73855, despite them not being a military unit. This ambiguity was more pronounced with the new Korean bonus, whose discount military units which did not include Transport Ships.",
+  "The Vikings' fully upgradable Castles could be a reference to their historical ring fortresses, although their design was remarkably different from a typical in-game Castle.",
+  "Until the release of The Three Kingdoms, the Vikings were the last civilization alphabetically for the entirety of Age of Empires II's existence."
+ ]
+}

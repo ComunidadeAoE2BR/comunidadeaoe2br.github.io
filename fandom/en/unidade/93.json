@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Spearman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Spearman_(Age_of_Empires_II)",
+ "visao": [
+  "The Spearman is an infantry unit in Age of Empires II that can be trained at the Barracks (and also Donjons for the Sicilians) once the Feudal Age is reached. They are a good early cavalry-counter, but are weak against virtually everything else. If not upgraded, a Spearman is one of only two military units (the other one being the Skirmisher) to lose outright to a Villager with Loom. Since no gold is required to train them, Spearmen are considered trash units.",
+  "Spearmen are very cheap and massed easily, allowing them to overwhelm enemy cavalry. They are useful in preventing early Scout Cavalry charges, but struggle against Castle Age cavalry such as Knights or Camel Riders. Players generally use this unit to defend their base against cavalry raids. As their stats are lackluster and they suffer the unfortunate combination of low movement speed and no range, they should not be used for raiding."
+ ],
+ "historia": [
+  "The medium infantry of medieval armies were often spearmen wearing half-armor, usually a helmet and armor on the upper body. As the Middle Ages advanced, the role of the spearman became more important. Armies learned to employ large formations of spearmen as a counter to heavy cavalry attacks because horses would not charge home against a bristling wall of spear points. Spearmen were most effective when emulating the ancient Greek phalanx, a dense box of men that could extend several spear points in a chosen direction. As towns grew in importance toward the end of the period, they fielded large contingents of trained spearmen. These were very effective in battle for the cost of their equipment and training. Spearmen were originally deployed in a defensive posture, but the best of the spearman armies, such as the Swiss, Scots, and Flemish, learned to maneuver and take the offensive."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Spearmen deal no bonus damage vs. ships.",
+    "Spearmen receive standard anti-infantry bonus damage.",
+    "The Pikeman upgrade takes 45 seconds and costs 215 food, 90 gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Since camel units were moved to the ship armor class (from the cavalry armor class), Spearmen receive +7 attack bonus against this class. Hence, their attack bonus vs. camels is reduced from +15 to +7, and attack bonus vs. ships is increased from 0 to +7.",
+    "Spearmen receive anti-Spearmen attack from defensive structures and archers.",
+    "All foot archers deal +2 attack bonus against them.",
+    "(Heavy) Cavalry Archers and (Elite) Mangudai deal +1 attack bonus against them.",
+    "Towers and Castles (main arrows only) deal +2 attack bonus against them.",
+    "With patch 1.0b, all Archery Range units deal additional +1 attack bonus against them.",
+    "With patch 1.0b, (Heavy) Cavalry Archers and (Elite) Mangudai with Parthian Tactics deal additional +4 and +2 attack bonus against them."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Spearmen have +9 attack vs. camels and ships."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.7, Spearmen deal +12 damage vs. camel units.",
+    "With patch 5.8, the Fishing Ship armor class is separated from the ship armor class. Spearmen have the same bonus against the new armor class as they do for the ship armor class."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Lithuanians: Initially, Tower Shields granted +1 pierce armor. With update 36906, it grants +2 pierce armor."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilians: With update 81058, Donjons can also train Spearmen.",
+    "With update 81058, the Pikeman upgrade costs 160 food, 90 gold and takes 35 seconds to research."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilians: With update 153015, Donjons can upgrade Spearmen to Pikemen."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Fishing Ship armor class is made redundant and Spearmen no longer have any bonus against it."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Spearman line units are the second cheapest of all military units, tied with the Skirmisher line, costing only 60 resources and no gold, only behind the Karambit Warrior (which costs 40 resources but is not a trash unit).",
+  "The Spearman line units are the only trash units, and also only common infantry units, that do not have any base pierce armor.",
+  "Spearmen deal bonus damage against the cheat unit Saboteur (since The Conquerors) because it is in the same armor class as ships.",
+  "Spearmen and Pikemen use the same attack animation as Hoplites, Phalangites, Centurions, and Bronze Age onward Villagers in Age of Empires.",
+  "Though the Turks cannot upgrade Spearmen to Pikemen, their fully upgraded Spearmen can defeat Malian Pikemen."
+ ]
+}

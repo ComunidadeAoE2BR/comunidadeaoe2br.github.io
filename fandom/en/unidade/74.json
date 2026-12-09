@@ -1,0 +1,72 @@
+{
+ "tipo": "unidade",
+ "titulo": "Militia (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Militia_(Age_of_Empires_II)",
+ "visao": [
+  "The Militia is an infantry unit in Age of Empires II that can be trained at the Barracks. It is the first trainable military unit and the only one available to create in the Dark Age. It is available to all civilizations except the South American civilizations (Inca, Mapuche, Muisca, and Tupi), who instead have the Champi Scout.",
+  "The Militia's main and basically only use is in a Dark Age rush (Drush), which involves quickly training and sending a small band of Militia into the enemy base to harass, disrupt their economic activities, and often prevent early walling. Killing Villagers is not a priority. The player's scout is used to block fleeing low HP Villagers for the Militia to try to kill them. Given the extremely poor town defensive capabilities of the Dark Age, this tactic is very viable if the player can get the drop on their opponents. Enemy Villagers may still attack, though without Loom they will still be felled very quickly by the player's Militia. However, caution is still advisable, as enemy Villagers with Loom may be able to defeat their aggressors if they manage to land the first strike or by garrisoning in the Town Center.",
+  "Usually, the aim of a drush is to disrupt enemy walling and/or add extra time for the player to wall. In the first case, players follow their drush up with fast Feudal Age and grab the Man-at-Arms upgrade, which helps kill Villagers, scouts, and walls faster. For infantry-focused civilizations like the Celts, Dravidians, Japanese, or Malians, a Man-at-Arms rush is a potent strategy, since their infantry bonuses kick in. Bulgarians also perform a Man-at-Arms rush, but unintentionally, since their Militia are upgraded for free. Usually, a Man-at-Arms rush is followed up by Archers, since Men-at-Arms counter a scout rush and also prevent walling. The second case is a bit of a passive approach where the drush is followed up by walling and fast Castle Age for power or unique units. This strategy is common with Aztecs, Bulgarians, Goths, or Portuguese.",
+  "With that said, Militia, despite being infantry, are extremely ineffective against buildings and upgraded units. Massing Militia without proper planning is generally a waste of valuable resources that are better spent focusing on building up the economy and advancing to the Feudal Age. All in all, Militia are weak and die very easily, but do provide early offense."
+ ],
+ "historia": [
+  "Local peasants and works called up for military duty in times of emergency made up the militia. These temporary soldiers were usually equipped with second-rate weapons and armor. They returned to their normal occupations when the emergency had passed. Levies of militia were often used as second-line troops when great lords assembled their vassals for a campaign. The militia was available for less demanding fighting and other tasks in support of the main army. England's Harold Godwinson stood his ground in 1066 at Hastings with only his vassals. If he had fallen back and called up the Anglo-Saxon militia, known as the furd, some historians believe that he would have not lost his kingdom to William the Conqueror. For much of the Dark Ages there were only small professional armies in the west. Militia led by strong leaders and their few retainers carried on much of the Dark Age fighting."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Militia have 0 pierce armor and cost 60 food, 20 gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Militia have 1 pierce armor."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Inca: The Militia is available."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Malay: Forced Levy removes the gold cost from Militia."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Supplies introduced.",
+    "Malay: Forced Levy changes Militia's gold cost to additional food cost."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With Update 81058, Gambesons is introduced."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, Supplies is removed, and Militia cost 50 food, 20 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inca: With update 169123, they lose access to the Militia."
+   ]
+  }
+ ],
+ "trivia": [
+  "Although Militia belong to the swordsman-line, they clearly carry some sort of club, making their appearance very similar to the Clubman from Age of Empires. However, the Clubman uses a wooden club with bones embedded in it and visually does not have armor. The Militia uses an iron club and visually has leather armor.",
+  "Before the Definitive Edition, the Militia is one of four military units without any innate attack bonus against anything (the others being the Boyar, the Turtle Ship, and the Knight-line).",
+  "The Chronicles equivalent of the unit is the Levy.",
+  "The Militia line is the only unit line in the game with more than three stages.",
+  "The Militia is the only military unit, and one of only two land units (next to the Villager), available in the Dark Age."
+ ]
+}

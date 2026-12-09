@@ -1,0 +1,29 @@
+{
+ "tipo": "unidade",
+ "titulo": "Guecha Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Guecha_Warrior",
+ "visao": [
+  "The Guecha Warrior is the Castle unique unit of the Muisca in Age of Empires II: Definitive Edition - The Last Chieftains. It is a foot archer with high pierce armor that throws javelins at short range and is effective against archers, similar to a Skirmisher.",
+  "It can be upgraded to the Elite Guecha Warrior in the Imperial Age.",
+  "The Guecha Warrior can be seen as a versatile, but expensive, Skirmisher, that sacrifices range and pierce armor for increased hit points and much higher attack against any other unit, while still keeping their role as an anti-archer, with the higher movement speed being key to micromanagement and choosing which fights to take. The ability to heal other Guechas when dying makes a large group of them a durable army in most situations.",
+  "To offset these advantages, Guecha Warriors have less range than Elite Skirmishers, which means that in the Castle Age, they are not as good at dealing with Crossbowmen, but the higher movement speed can make up for that, and also allows them to dodge Mangonel shots better than other ranged units.",
+  "Guecha Warriors suffer the same weaknesses as any other ranged unit against Skirmishers, Huskarls, Ghulams, and other anti-archer units, while also being weak to even Bengali melee mounted units due to the additional bonus damage against skirmishers. When massed, Guecha Warriors perform better against other infantry than even Crossbowmen due to their higher base attack. Against cavalry, Guecha Warriors are disadvantaged by their slow attack speed, low melee armor and minimum range. Nonetheless, a group of 36 Elite Guecha Warriors can kill a Paladin in one volley, which is just over half the number of Arbalesters needed to do the same, at 60. Nonethelss, they are still countered effectively by heavy cavalry, with Savars and Tiger Cavalry being notable threats.",
+  "Guecha Warriors are useful when used in a role similar to mounted archers, taking advantage of their speed to hit-and-run slow infantry and raid Villagers, despite their slow Rate of Fire. Unlike cavalry archers, they do not take anti-cavalry bonus damage, and their healing-on-death ability can improve the whole group's survivability."
+ ],
+ "historia": [
+  "Known for their toughness and combat skills, Guecha Warriors held a powerful, elite status within Muisca society. They enjoyed great esteem, wearing their hair very short and earning the right to wear jewelry made of gold, emeralds, and feathers. Because they were the civilization’s premier warriors among a populace of farmers and traders, these men were equipped with thick cotton armor, long shields, and various weapons like javelins, spears, or maces. These warriors relied on powerful knowledge of herbalism and strong religious practices when facing enemies, whether invaders or local rivals. Furthermore, the Muisca honored their dead, leading Guecha Warriors to frequently carry mummified ancestors into battle for inspiration or to intimidate foes."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Upon release, Guecha Warriors have 50 hit points. With update 177723, (Elite) Guecha Warriors have 55 (60) hit points."
+   ]
+  }
+ ],
+ "trivia": [
+  "It is the only skirmisher unique unit to be trained at the Castle, as well as the only one not to be available to allies as a team bonus.",
+  "Guecha Warriors, along with the Blackwood Archer and the Bolas Rider introduced in the same expansion, share the unused armor class 40 with Houses and Palisade Walls, but no unit has an attack bonus against this class.",
+  "The Guecha Warrior was cheaper before release, but the cost was raised during internal balance testing."
+ ]
+}

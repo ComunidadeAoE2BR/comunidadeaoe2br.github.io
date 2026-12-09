@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Bombard Cannon",
+ "url": "https://ageofempires.fandom.com/wiki/Bombard_Cannon",
+ "visao": [
+  "The Bombard Cannon is a long-ranged gunpowder siege weapon in Age of Empires II that can be trained at the Siege Workshop in the Imperial Age once Chemistry is researched.",
+  "The Bohemians have a unique upgrade for the unit, the Houfnice.",
+  "The Bombard Cannon is very powerful and very versatile. It outranges all generic ranged buildings, and while it is not the best anti-building siege in terms of raw damage, it still has the firepower to be effective in said role. Bombard Cannons are a powerful counter to siege units like Scorpions and Onagers, and can be effectively used against most units, provided they are far enough away to avoid any damage. They are also a great counter to Trebuchets, but should be moving while dealing with them in order not to be hit. Like Mangonels, Bombard Cannons have friendly splash damage and must be used with caution.",
+  "Their biggest downside is that they are incredibly expensive: 225 wood, 225 gold. Additionally, they are very slow and have lackluster durability, so they will quickly falter if attacked. They are also hard to mass, due to not only a high cost, but also a training time of 56 seconds. Fortunately, even in low numbers, they can be effective support for an army against buildings and siege.",
+  "The Bombard Cannon and Trebuchet are the longest ranged and are among the most expensive siege weapons in the game. The Bombard Cannon is more maneuverable than the Trebuchet, as it does not require the packing and unpacking that the Trebuchet does. However, Trebuchets are slightly cheaper, costing -25 wood, -25 gold than Bombard Cannons and are available to every civilization (except Shu, Wei, and Wu, who have Traction Trebuchets instead), unlike Bombard Cannons, which are only available to some civilizations and require Chemistry. Trebuchets are also more resilient, especially to ranged attackers, and can be used to destroy trees.",
+  "Comparing their attacks, Bombard Cannons are more accurate and deal splash damage against units, but have shorter range and can damage friendly units. They deal significantly less damage to their targets than Trebuchets, but fire faster and with much faster projectiles.",
+  "Overall, Bombard Cannons are superior to Trebuchets in terms of versatility, as they are effective against both buildings and units, but the Trebuchet's greater range and attack are unrivaled when it comes to taking down enemy buildings, especially during early Imperial Age, as Chemistry takes 100 seconds to research.",
+  "Note that several civilizations have bonuses for Bombard Cannons, which makes them better for this comparison. The Italians and Portuguese get a discount for them, the Turks get better durability, range, and free Chemistry, the Burgundians get extra attack, and the Bohemians get the Houfnice upgrade."
+ ],
+ "historia": [
+  "Gunpowder reached Europe from China by the thirteenth century and primitive cannons appeared first in the fourteenth century. Bombard cannons were large, ponderous, and dangerous to fire because the guns tended to break and because gunpowder was of uneven quality. They were used mainly in sieges where the time was available to set them up and fire them at a fixed target. By the fifteenth century, bombard cannons firing stone or iron shot were making castles obsolete. Cannons could bring down vertical stone walls quickly by firing shot at high velocity directly into the lower wall sections. Giant bombard cannons manned by European mercenaries were instrumental in the Turkish attack that finally captured Constantinople in 1453."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "The Bombard Cannon technology must be researched before Bombard Cannons can be trained.",
+    "Bombard Cannons have 50 hit points.",
+    "Bombard Cannons deal +120 and 0 attack bonus vs. All Buildings and siege weapons, respectively.",
+    "Bombard Cannons have 92% accuracy."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "The Bombard Cannon technology is removed from the game, and Bombard Cannons become available as soon as Chemistry is researched.",
+    "Bombard Cannons have 80 hit points.",
+    "Bombard Cannons deal +20 attack bonus vs. siege weapons.",
+    "With patch 1.0b, Bombard Cannons deal +200 attack bonus vs. All Buildings.",
+    "Bombard Cannons' projectiles are faster."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Portuguese: Arquebus increases the projectile speed of Bombard Cannons by +0.5."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Portuguese: Arquebus has a smaller effect on gunpowder units, the speed modifier is reduced by 75%. With patch 5.3, the speed modifier for Bombard Cannons is removed. With patch 5.7, the speed modifier for Bombard Cannons is +0.2 tiles per second.",
+    "With patch 5.8, the Fishing Ship armor class is separated from the ship armor class. Bombard Cannons have the same bonus against the new armor class as they do for the ship armor class."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bombard Cannons have 100% accuracy (meaning blast damage is always inflicted).",
+    "Khmer: With update 36906, the Bombard Cannon is no longer available."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Bohemians: The Houfnice is introduced as the unique upgrade for the Bombard Cannon. The upgrade costs 950 food, 750 gold."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Dravidians: Upon release, they did not have access to the Bombard Cannon. With update 66692, they get access to the unit.",
+    "With update 81058, Bombard Cannons cost -33% wood.",
+    "Bohemians: With update 78174, the Houfnice upgrade costs 1,100 food, 800 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Fishing Ship armor class is made redundant and the Bombard Cannon no longer has any bonus against it."
+   ]
+  }
+ ],
+ "trivia": [
+  "Although the Chinese invented the cannon in real life, their in-game civilization does not have access to it for balance purposes.",
+  "In the scenario Into China, the Mongols can capture Bombard Cannons from the Chinese Engineers, and the AI script for the Jin instructs them to build cannons despite being Chinese, implying that the civilization had access to them during development.",
+  "The history described in the game manual is incorrect. The earliest metal cannon artifact discovered so far was found in China, dating back to 1298.",
+  "In terms of gold and wood, the Bombard Cannon is the second most expensive unit in the game, after the Lou Chuan (250 wood, 225 gold).",
+  "It was also the second most expensive unit in The African Kingdoms when the Siege Tower was the most expensive. The Siege Tower was made cheaper in Rise of the Rajas.",
+  "Before The African Kingdoms was released, the Bombard Cannon was the only siege weapon that was created at the Siege Workshop that had no upgrade. In The African Kingdoms, the Siege Tower was added.",
+  "At release, all new civilizations introduced in The African Kingdoms and Rise of the Rajas had access to the Bombard Cannon. However, the Khmer lost access to the Bombard Cannon in update 36906, making them the only civilization that lost access to the Bombard Cannon.",
+  "Both civilizations introduced in Dawn of the Dukes have access to the Bombard Cannon.",
+  "Neither of the Central Asian civilizations have access to Bombard Cannon.",
+  "Neither of the two civilizations introduced in The Mountain Royals have access to Bombard Cannon.",
+  "The Bombard Cannon is one of only two land siege units (along with the Traction Trebuchet) which is a mobile, ranged anti-building unit. The mobile and ranged aspect also makes it anti-siege, a role they perform better than Onagers due to having more range. These three traits can also be accomplished by massed Siege Onagers with civilizations like the Celts, Mongols, and Saracens, and by massed Heavy Rocket Carts with the Koreans.",
+  "With the exception of Ironclad and Furor Celtica (the latter since update 153015), unique technologies and most civilization bonuses either affect Battering Rams-Mangonels-Scorpions, Trebuchets, or Bombard Cannons (and other gunpowder siege weapons). Ironclad and Furor Celtica are the only unique technologies which affect all siege weapons.",
+  "Theoretically, Bombard Cannons are affected by Drill, Slavic siege discount, etc. (none of which affect Trebuchets).",
+  "Torsion Engines affects Rams-Mangonels-Scorpions as well as Bombard Cannons, but not Trebuchets.",
+  "The Celts' faster-firing bonus affects all types of siege weapons too, but Celts do not have Bombard Cannons. This makes it the only siege-specific civilization bonus to affect Battering Rams-Mangonels-Scorpions and Trebuchets both.",
+  "The Danish technology Northmen's Fury likewise affects all siege weapons, although the Danes do not have access to the Bombard Cannon."
+ ]
+}

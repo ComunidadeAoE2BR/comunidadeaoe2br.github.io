@@ -1,0 +1,92 @@
+{
+ "tipo": "civ",
+ "titulo": "Malians (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Malians_(Age_of_Empires_II)",
+ "visao": [
+  "The Malians are an African civilization introduced in Age of Empires II HD: The African Kingdoms based on the Mali Empire. Due to the lack of alternative West African civilizations, the Malians also encompass various other West African kingdoms such as the Ghana, Sosso, and Songhai Empires. In the game, they focus on infantry.",
+  "The Malians also appear as a playable civilization in Age of Empires IV.",
+  "The Malians are an infantry civilization with a versatile tech tree until the Castle Age. Their infantry are great, despite lacking Gambesons, due to the pierce armor bonus for their Barracks units. Their unique unit, the Gbeto, is a highly mobile ranged infantry unit that can be utilized for hit-and-run tactics. Their cavalry is also excellent because of Farimba that gives them a massive attack boost for all of their melee cavalry, particularly their Heavy Camel Riders, offsetting the lack of Blast Furnace. The archers are also solid early on, thanks to their economy. They have a great economy throughout the game, with their buildings (except Farms) costing less wood, and their Villagers dropping off +10% gold. The siege weapons are average at best, as they lack Siege Rams and Siege Engineers, but have access to Bombard Cannons and Siege Onagers. The Monks are great, with only Illumination missing. Their defensive structures are good despite lacking Bombard Tower, as Tigui gives their Town Centers extra fire power.",
+  "While the Malians are versatile, they are not without weaknesses. Their infantry lack the Halberdier and Blast Furnace, which means it can fall behind when engaged in battle. The lack of Bracer is a massive blow for their late-game archers, navy, and defenses. Their navy is very underwhelming without Galleons and Elite Cannon Galleons."
+ ],
+ "bonus": [
+  "#uu",
+  "Gbeto: Fast light infantry with a powerful ranged attack.",
+  "#ut",
+  "Tigui: Town Centers fire +8 arrows always.",
+  "Farimba: Cavalry units +5 attack.",
+  "#cb",
+  "Buildings cost -15% wood (except Farms and starting Town Center).",
+  "Barracks units have +1/+2/+3 pierce armor in the Feudal/Castle/Imperial Age.",
+  "Villagers drop off +10% gold.",
+  "#tb",
+  "Universities work +80% faster."
+ ],
+ "historia": [
+  "Throughout the Middle Ages, many city-states and kingdoms emerged in West Africa as a result of the lively trans-Saharan trade of salt and gold. The constant struggle to dominate commerce in this part of the world went hand in glove with the rise and fall of great empires that were able to conquer and unite the scattered kingdoms into one state.",
+  "Between the 4th and 11th centuries AD, the Soninke people were the first to monopolize the gold trade and expand their rule over a vast area. At its largest extent, the Empire of Ghana covered present-day western Mali and southeastern Mauritania. However, by the end of the 11th century, the Berber Almoravid Empire had assumed control of the gold trade. Whether or not this was achieved through an invasion led by Amir Abu-Bakr Ibn Umar is still unclear. In any case, the loss of a major resource, combined with overgrazing and periodic droughts, led to the disintegration of the Empire of Ghana. In AD 1203, the Sosso people, former vassals of Ghana, conquered the capital city, Kumbi. In the following decades, the Sosso people continued their military campaign. According to oral tradition, king Sumanguru Kante conquered several small Mandinka chiefdoms. However, an exiled prince, Sundjata, united the different kingdoms, spurred a rebellion, and eventually defeated the Sosso army at the battle of Kirina in AD 1235. Five years later, Sundjata annexed Ghana and its important gold mines and trade routes, thus founding the Mali Empire. Further expansions led by successive Mansas (kings) extended the boundaries of the empire to Gao in the east and the Atlantic Ocean in the west. Especially under Mansa Sakura (AD 1285-1300), a freed slave, territorial conquest was significant. In order to defend and control this vast region, the Mali Empire maintained a full-time army, consisting of up to 100,000 soldiers of which the majority was infantry. Each tribe was expected to supply a certain number of freemen with their own weapons to serve. Only from the 14th century onwards, when the empire came increasingly under pressure, did the Mansa also rely on slaves to fight. Under the reign of Mansa Musa (AD 1312-1337), the Mali Empire reached its zenith. Due to his remarkable pilgrimage to Mecca he was and is probably the best-known Mandinka ruler: with an entourage of 500 slaves and 100 camels carrying 30,000 pounds of gold, Musa attracted attention everywhere he went. After his return, the king ordered the construction of two madaris (universities) in Timbuktu, namely the famous Sankore and Djinguereber mosque. For two centuries, these remained international centers of learning, housing books and scholars from all over the world. Although the different Mandinka tribes initially had their own animistic beliefs, Islam slowly spread throughout the empire due to Muslim involvement in the trans-Saharan trade. By the 14th century, the Mansas had converted to Islam, but never forced their subjects to do the same. Consequently, the Mali Empire was home to many religions, often mixed with local rituals and traditions. Starting in the late 14th century, the power of the Mandinkas began to decline. Internally, the governing lineage was plagued by intrigue and weak rulers, while the state was threatened externally by invasions and rebellions. Most importantly, Berber invasions and the rise of the Songhai Empire (AD 1464-1591) resulted in the loss of the northern and eastern regions, including Timbuktu, and control over the Sub-Saharan trade. In response, the Mali Empire shifted its attention to the southwestern provinces, where Portuguese explorers had arrived in 1455. However, the tide could not be turned, and by 1600 the Mali Empire gradually disintegrated completely back into several chiefdoms."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "With patch 4.8:",
+    "Their wood discount no longer affects Farms.",
+    "Halberdiers and Arrowslits are removed from their technology tree",
+    "Elite Gbetos's attack decreased (14 → 13)",
+    "The pierce armor bonus correctly applies to Condottieri (previously did not)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.7, Gold Shaft Mining is no longer free."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Malians get access to Fast Fire Ships, but lose access to Galleons.",
+    "With update 42848, Gbeto (both standard and Elite) fire delay decreased (1.2 → 1.0)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 51737, Gold Mining is no longer free. Instead, Gold Mines last 30% longer.",
+    "With update 56005, standard Gbetos gain + 5 hit points (from 30 to 35)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058:",
+    "The 30% longer-lasting Gold Mines bonus is changed to Villagers dropping off +15% gold.",
+    "(Elite) Gbeto gain +5 hit points (35 (standard)/45 (Elite) → 40/50).",
+    "Tigui gives more additional arrows (5 → 8).",
+    "Their wood discount no longer applies for their starting Town Center."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, Villager gold drop off bonus decreased (+15% gold → +10% gold)."
+   ]
+  }
+ ],
+ "trivia": [
+  "The civilization icon is also the icon for The African Kingdoms, where the Malians were added. It resembles traditional west African bird-faced masks such as those from Ghana and Benin.",
+  "The user interface image in the Definitive Edition displays an image of Mansa Musa, a ruler of the Malian Empire, from the Catalan Atlas. The artwork before the Definitive Edition depicted a folio from the Timbuktu Manuscripts, depicting an astrological map.",
+  "The African architecture set shared by the Malians and Ethiopians is based on the Sudano-Sahelian architecture, with elements of Aksumite architecture in the Imperial Age.",
+  "The design for the Malian wonder is anachronistic by necessity. It is based on the current appearance of the Great Mosque of Djenne, but the mosque had been rebuilt in the early 20th century.",
+  "The original mosque would likely have looked different; as the architect for the original mosque was from Egypt, it is possible that the mosque would have been similar to medieval Egyptian mosques in appearance. Indeed, 19th-century French explorer René Caillié described the then-abandoned mosque as \"built of earth, surmounted by two massive but not high towers; [...] rudely constructed, though very large\".",
+  "Sundjata is the only hero available in the Scenario Editor that is themed on the Malians. The Sosso Guard and the Sosso king Sumanguru are also represented by the Malians in the campaign, as they lack their own distinct civilization in the game.",
+  "The Malians are the only civilization that lacks the final attack upgrades for both melee and ranged units at the Blacksmith (namely Blast Furnace and Bracer).",
+  "Along with the Cumans and Dravidians, they are the only civilizations that have access to Siege Onagers, but not Siege Engineers.",
+  "Along with the Khitans, they are the only civilizations that lack access to the Galleon, but have access to the Cannon Galleon.",
+  "They are also the only civilization that has access to Arbalesters, but lacks Bracer.",
+  "There is a rumor that Malians had access to the Paladin in one of the betas but the Farimba technology only granted +3 attack, because they had Blast Furnace.",
+  "Before update 81058, the Malians were the only civilization that had access to every single generic unit (along with Camel Riders) and technology available in the Castle Age. However, since then, the Malians lack access to Gambesons theoretically. They lack the technology specifically because of their civilization bonus, which more than compensates.",
+  "With a Viking ally (providing 15% cheaper Docks), the Malians get the cheapest Docks in the game, costing only 105 wood. They can further their savings with a Dravidian ally, which saves them a House, saving another 30-ish wood (considering the building time of the House as well).",
+  "Despite not being closely related, some elements of the Malians civilization (like infantry and cavalry bonuses, and the University bonus, as well as being influenced by the the traditions of Songhai) are present in the Hausa civilization of Age of Empires III: Definitive Edition - The African Royals."
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "The Camel Archer is the first unique unit of the Berbers in Age of Empires II HD: The African Kingdoms. It is a mounted archer with an attack bonus against Cavalry Archers.",
+  "Camel Archers can be upgraded to Elite Camel Archers in the Imperial Age.",
+  "The Camel Archer fits nicely in the cavalry based army of the Berbers. Due to their high attack and speed, they can support the cavalry against all kinds of ranged units and are also a good choice if enemy Halberdiers overwhelm the army, since they can perform hit-and-run tactics against them. As far as utility is concerned, they are a versatile unit, as apart from being a hard counter against other mounted archers, they can also serve as a solid anti-infantry unit, and even directly engage against most foot archers on account of having 1 base pierce armor.",
+  "Camel Archers are quite tough for a cavalry archer, boasting good hit points, regeneration (with Maghrebi Camels), and more endurance against common vulnerabilities of cavalry, because they do not take damage from anti-Cavalry attacks but do from anti-Camel Units attacks, which is lower (except from defensive structures). E.g., Camel Riders deal much less bonus damage (5 instead of 9) and Mamelukes deal no bonus damage at all, making them struggle against massed Camel Archers. On the other hand, counters of Archers and Cavalry Archers, such as Genitours and Elite Skirmishers, still remain highly cost-effective against them. The attack bonus which most defensive structures have against Camel Units is 1, which is also the pierce armor advantage of Camel Archers over Cavalry Archers. Hence they have equal or better survivability than Cavalry Archers.",
+  "It should also be noted that thanks to Kasbah, Camel Archers train in only 20 seconds, much faster than a generic Heavy Cavalry Archer (30 seconds). They are a better alternative to Cavalry Archers in almost any way, save for wood cost, attack vs Spearmen and difficulty of having enough Castles.",
+  "Since the Berbers lack Parthian Tactics, it makes their mounted archers slightly less resilient against most attacks, while also causing less damage against Spearmen than fully upgraded Heavy Cavalry Archers. However, they generally fare better against units with high anti-Cavalry attack bonuses, like the Heavy Camel Rider, thanks to being in the Camel Units and having slightly higher hit points. They also have a lower attack delay, making them more effective in hit-and-run tactics.",
+  "Like all mounted archers, Camel Archers work well if they are paired with Light Cavalry (which only cost food, so the wood and gold can be spent on Camel Archers, and Light Cavalry can be used as \"cannon fodder\" for the front lines).",
+  "If gold is scarce or the enemy heavily relies on foot archers, the Camel Archer should be replaced by the Genitour.",
+  "Camel Archers can be countered with Elite Skirmishers and, when massed, with Mangonels and Scorpions. Cavalry units like the Camel Rider, Light Cavalry, and Shrivamsha Rider can also work decently well against Camel Archers.",
+  "Genitours receive bonus damage from Camel Archers and lose in one-on-one combat, but are still cost effective when used against them. In fact, they are a good choice, because they can retreat if melee cavalry arrives to support the Camel Archers (as opposed to Skirmishers).",
+  "Eagle Warriors are also a decent choice against Camel Archers, as they have good pierce armor and more speed than Huskarls and Halberdiers, coupled with a reliable attack and an attack bonus against Camel Units."
+ ],
+ "historia": [
+  "Historically, the Berbers were well known for raiding deserts. They rode camels because they were ideal for moving quickly in the sand. Using bows while riding camels would immensely help with raiding."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Camel Archers have a +1 attack bonus against Infantry and a +2 attack bonus against Rams.",
+    "(Elite) Camel Archers have 60 (65) HP, +2 Camel Units armor, and +2 Cavalry Archers armor.",
+    "Camel Archers train in 21 seconds."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.3, Camel Archers no longer have an attack bonus against infantry.",
+    "With patch 5.7, (Elite) Camel Archers have 55 (60) HP, and they lose their bonus armor against anti-camel and anti-cavalry archer attacks. Also, they lose their attack bonus against rams.",
+    "With patch 5.8, Camel Archers train in 25 seconds."
+   ]
+  }
+ ],
+ "trivia": [
+  "With a total cost of 7,075 resources (3,100 food, 1,550 wood, 2,425 gold), Camel Archers are the most expensive unit to fully upgrade in Age of Empires II (based on all technologies listed above except Faith and Heresy).",
+  "The Camel Archer is the only Castle unique unit that does not make the usual military unit sound when created. Instead, it makes the camel sound, like Camel Riders trained at the Stable.",
+  "It is the only camel unit that deals pierce damage.",
+  "Camel Archers are the only mounted archers without the Cavalry. Instead, they have the Camel Units armor class.",
+  "Camel Archers have the most benefits in creation speed as a unique unit: Conscription, Kasbah, and the Magyar and Gurjara team bonuses.",
+  "The Camel Archer has a sword on its side which is just for show (it does not use the Ratha mechanic of changing its attack weapon).",
+  "The Camel Archer, alongside with the Korean War Wagon, are one of the two unique cavalry archer units without Parthian Tactics."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Houfnice",
+ "url": "https://ageofempires.fandom.com/wiki/Houfnice",
+ "visao": [
+  "The Houfnice is the second unique unit of the Bohemians in Age of Empires II: Definitive Edition - Dawn of the Dukes. It can be trained at the Siege Workshop in the Imperial Age once Chemistry is researched. As an upgrade to the Bombard Cannon, it is a long-ranged gunpowder siege weapon.",
+  "Unlike most unique units, the Houfnice do not have an Elite version, as they are already a final unique upgrade.",
+  "Compared to a regular Bombard Cannon, the Houfnice has +10 hit points, +1 pierce armor, +10 melee damage, +0.2 tiles of blast radius (0.7), +10 bonus damage vs. Ships, Stone Defense, and Heavy Siege, and +50 bonus damage vs. All Buildings. The upgrade does cost a sizable 1,100 food, 800 gold, but it pays for itself quicker than it would seem, as Bombard Cannons are already costly.",
+  "The Houfnice can take up to 23 fully upgraded Arbalester bolts, compared to 16 for a Bombard Cannon. It also has a 40% larger blast radius, making it more effective against mass infantry and foot archers. It flips the trade against Siege Onagers, which kills the Houfnice in two shots (one shot if 4–5 extra Siege Onager projectiles hit the Houfnice with an attack order (not attack ground), depending on Chemistry) but only needs one Houfnice shot to be killed (guaranteed on attack ground). It is the other way around for ordinary Bombard Cannons.",
+  "Its higher pierce armor also means it takes 1 damage from fully upgraded Elite Skirmishers, rather than 2 damage like a Bombard Cannon would."
+ ],
+ "historia": [
+  "The Czech word houfnice is the origin of the German and English word howitzer. It derives in turn from the word houf, meaning crowd.",
+  "In the Hussite Wars of the 1420s and 1430s, the Czechs used short-barreled houfnice cannons to fire at short distances into crowds of infantry, or into charging heavy cavalry, to make horses shy away."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Houfnices cost 950 food, 750 gold to upgrade, have 55 melee attack and attack bonuses vs Ships and Heavy siege, and 0.85 blast radius."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, Houfnices have 50 melee attack and attack bonuses vs Ships and Heavy siege, and 0.80 blast radius.",
+    "With update 78174, Houfnices cost 1,100 food, 800 gold to upgrade and had their blast radius reduced to 0.7."
+   ]
+  }
+ ],
+ "trivia": [
+  "In conjunction with stronger Halberdiers against cavalry and overall being better than the Bombard Cannon, the Houfnice is often subject of criticism because of how strong it is on closed maps on choke points due to the high attack and blast radius. This is the reason for the unit having several stats reduced over time.",
+  "The English word \"howitzer\" is derived from Houfnice.",
+  "Although not possible to see in normal gameplay, the Houfnice is affected by the unique technology Artillery.",
+  "The medieval Houfnice was used as an anti-personnel weapon, not for sieging or damaging buildings."
+ ]
+}

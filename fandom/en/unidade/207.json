@@ -1,0 +1,71 @@
+{
+ "tipo": "unidade",
+ "titulo": "Imperial Camel Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Imperial_Camel_Rider",
+ "visao": [
+  "The Imperial Camel Rider (called Imperial Camel before the Definitive Edition) was the second unique unit of the Indians in Age of Empires II HD: The Forgotten, and is now the second unique unit of the Hindustanis in Dynasties of India. It can be upgraded from the Heavy Camel Rider at the Stable. It is an anti-Cavalry cavalry unit.",
+  "Unlike most unique units, Imperial Camel Riders do not have an Elite version, as they are already a final unique upgrade.",
+  "Imperial Camel Riders are one of the most versatile and powerful cavalry units in the game due to their variety of uses on the battlefield. Besides having an attack bonus against other mounted units, they have high hit points, fast speed, and are cheaper than Knights. They have no base armor and subpar attack stat, however, which are huge drawbacks. Overall, the Imperial Camel Rider functions similarly to its predecessors, being very strong against enemy cavalry but fairing less well against foot units. Thanks to the Hindustanis' civilization and team bonuses, granting increased attack speed and damage against buildings, respectively, Imperial Camel Riders become fairly effective at putting pressure on enemy towns. This can help to mitigate the lack of Cavaliers and Paladins to a certain degree, though Imperial Camel Riders remain less effective against those units in most respects.",
+  "Compared to the Heavy Camel Rider, the Imperial Camel Rider has +20 hit points, +1 attack, and trains 10% faster. While the upgrade has a substantial cost, it is generally worth it given how well it works with the Hindustani army composition.",
+  "As the Hindustanis lack the entire Knight line, Camel Riders are a vital part of their armies for a fast, yet resilient unit. They can be used as a shield for weaker units, while still being able to slaughter mounted units. They can easily kill most cavalry in one-on-one combat."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "The unit is named Imperial Camel and is available to the Indians.",
+    "Imperial Camels have 9 attack, +9 vs. ships, and 4 Line of Sight.",
+    "Imperial Camels are in an ship armor class along with ships, and take bonus damage from anti-ship and anti-camel attacks.",
+    "The Indian civilization bonus gives Imperial Camels +1/+1 armor.",
+    "The Indian team bonus gives Imperial Camels +6 attack vs. All Buildings."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "The ship armor class is split in ship armor class and camel units armor class to make ships and defensive structures selectively good against ships only, but not against camels. Consequently, these attack bonuses against camels were reduced to 0 and +1 respectively."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.8:",
+    "The Indian civilization bonus removes +1 melee armor bonus.",
+    "The Fishing Ship armor class is separated from the ship armor class. Imperial Camels have the same bonus against the new armor class as they do for the ship armor class."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "The unit is renamed to Imperial Camel Rider.",
+    "With update 37650, the Indian team bonus gives Imperial Camel Riders +6 attack vs. Standard Buildings instead, so that it is no longer negated by Masonry or Architecture. With update 42848, the bonus is reduced to +4.",
+    "With update 42848, the Indian civilization bonus gives Imperial Camel Riders +2 pierce armor. Indians lose access to Plate Barding Armor."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Hindustanis receive the Imperial Camel Rider with 8 attack, 5 Line of Sight, regain access to Plate Barding Armor.",
+    "Originally, Imperial Camel Riders attacked 25% faster. With update 73855, they attack 20% faster."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Fishing Ship armor class is made redundant and Imperial Camel Riders no longer have any bonus against it."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Camel Rider line is one of three military units that do not make the usual military sound when created, the other being Trebuchets and Flaming Camels.",
+  "The Imperial Camel Rider makes the same sound effects as the Camel Rider from Age of Empires.",
+  "They used the same icon as the Heavy Camel Rider until patch 3.5.",
+  "The original unit design for the Imperial Camel Rider (up until patch 3.5) was based on the beta The Age of Kings design for the Heavy Camel Rider.",
+  "In Age of Empires II: The Forgotten Empires and Age of Empires II HD: The Forgotten, up to patch 3.5, the Imperial Camel Rider was a redesigned regular Heavy Camel Rider with a longer fabric covering and an attack animation somewhat similar to a Mameluke. The design was brought up to speed with the other expansion units in patch 3.6.",
+  "The Imperial Camel Rider is one of only three unique units that are initially trained at the Stable, the other ones being the Camel Scout and the Shrivamsha Rider. They are joined by the Tarkan when Marauders is researched.",
+  "Gurjara Imperial Camel Riders placed at start of the game have the option of auto-scout.",
+  "The Heavy Camel Rider loses its cloak upon being upgraded to the Imperial Camel Rider.",
+  "The button icon for the Imperial Camel Rider upgrade shows a camel with caparison and armor, even though the unit wears neither."
+ ]
+}

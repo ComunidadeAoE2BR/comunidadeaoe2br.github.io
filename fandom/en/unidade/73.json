@@ -1,0 +1,70 @@
+{
+ "tipo": "unidade",
+ "titulo": "Chu Ko Nu (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Chu_Ko_Nu_(Age_of_Empires_II)",
+ "visao": [
+  "The Chu Ko Nu is a unique unit of the Chinese in Age of Empires II. It is a foot archer that fires multiple arrows in quick succession.",
+  "Only the first arrow does full damage, however. All the other arrows fired deal 3 pierce damage and 0 melee damage; this is not the same as dealing no melee damage. This results is them doing additional damage to rams, which have negative melee armor. A regular Chu Ko Nu fires three arrows per volley, and an Elite Chu Ko Nu fires five.",
+  "Chu Ko Nu can be upgraded to Elite Chu Ko Nu in the Imperial Age.",
+  "Chu Ko Nu cost more wood than Arbalesters, but less gold. They are usually used in combination with Halberdiers and Light Cavalry as front-line support and with Siege Rams against buildings. They are decent against non-defensive buildings and great against most units. Units without any pierce armor (such as Monks) or with negative melee armor (such as rams) are especially vulnerable to the additional projectiles.",
+  "The Chu Ko Nu, in a similar fashion to Kipchaks, has the distinction of still faring fairly well against archer-resistant units. This is because, even though archer-resistant units (such as Elite Skirmishers) can survive archer fire due to their pierce armor, the high number of arrows fired by the Chu Ko Nu (especially Elite) still deals a considerable amount of damage. They should, however, still try to avoid anti-archer units if they can, and they match particularly poorly against Huskarls and Ghulams. Most other archers have one more range than Chu Ko Nu and can hit-and-run them. Meanwhile, Chu Ko Nu are not good at hit-and-run due to how their multiple shots work in terms of reloading, and due to their long attack delay.",
+  "Chu Ko Nu are best countered with longer ranged archers, Huskarls, Ghulams, or siege weapons that deal splash damage."
+ ],
+ "historia": [
+  "The crossbow was invented in China in ancient times and the chu ko nu was an improved crossbow invented there during European Middle Ages. The chu ko nu was something like a semi-automatic crossbow. It was fitted with a magazine of bolts. When the operator pulled back the bowstring, a new bolt was automatically loaded. When the bowstring reached its limit, the weapon fired automatically. The operator pulled back as quickly as he could to maintain a rapid fire. The weaknesses of the weapon were a short range and weaker power compared to larger single-shot crossbows."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Non-Elite Chu Ko Nu train in 19 seconds.",
+    "Elite Chu Ko Nu have a base pierce attack of 8.",
+    "The Elite Chu Ko Nu upgrade has a base cost of 950 food, 950 gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Chu Ko Nu gain a +2 attack bonus against Spearmen.",
+    "Main and secondary projectiles additionally deal 0 melee damage (i.e., +3 damage vs rams with –3 melee armor).",
+    "Thumb Ring introduced.",
+    "Rocketry introduced."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Non-Elite Chu Ko Nu train in 16 seconds."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 50292, Chu Ko Nu add the correct amount of extra projectiles to fortifications when garrisoned inside them."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Elite Chu Ko Nu have a base pierce attack of 10.",
+    "The Elite Chu Ko Nu upgrade has a base cost of 1,300 food, 1,300 gold.",
+    "No longer benefit from Rocketry."
+   ]
+  }
+ ],
+ "trivia": [
+  "The name Chu Ko Nu (諸葛弩), also romanized as Zhūgě Nǔ, literally means \"crossbow of Zhuge\". Zhuge Liang was a famous strategist-tactician who lived and died during China's Three Kingdoms era. However, the Chinese more commonly refer to it as the Lian Nu (連弩), literally translating to \"repeating crossbow\".",
+  "\"The Zhuge Nu is a handy little weapon that even the Confucian scholar or palace women can use in self-defence... It fires weakly so you have to tip the darts with poison. Once the darts are tipped with \"tiger-killing poison\", you can shoot it at a horse or a man and as long as you draw blood, your adversary will die immediately. The draw-back to the weapon is its very limited range.\" - from the Gujin Tushu Jicheng, the Imperial Encyclopedia (Qing Dynasty).",
+  "The earliest metal crossbow-locks and crossbow bolts are indeed found in Shandong, China and dated to around 650 BCE; however, linguistic evidence possibly indicates that crossbows might have been invented by ancient Austroasiatic-speakers.",
+  "Despite its name, the Chu Ko Nu was not invented by Zhuge, being in use some two hundred years before his birth. However, it is likely that he improved its design to make it a more effective weapon of war.",
+  "The actual Chu Ko Nu had a firing rate of around two arrows per three seconds, making it the most rapid-firing weapon in existence until the invention of the Gatling gun 1800 years later.",
+  "Due to a quirk in the engine in regards to duplicate projectiles and the design of the arrow projectile, Chu Ko Nu's arrows do 0 melee damage along with the extras dealing 3 pierce damage. Normally this makes no difference, but because Rams have -3 melee armor, each arrow actually deals 3, not 1 damage to Rams. This makes Chu Ko Nu one of the best anti-Ram units in the game as an Elite Chu Ko Nu can deal 15 damage per volley at a distance to rams.",
+  "Historically, Chinese military writers considered repeating crossbows to be too weak for battle, but rather was a weapon for home defense against wildlife. Nevertheless, there have been reports of repeating crossbows being used as late as the First Sino-Japanese War in 1894.",
+  "Before Return of Rome, the Elite upgrade has the second highest gold cost among unique units (base value), costing 950. Only the Elite War Elephant upgrade costs more gold with 1,200. The Chinese civilization bonus, however, reduces the cost to 760.",
+  "Since The Mountain Royals, the Elite upgrade of Chu Ko Nu becomes the most expensive in terms of gold at base value. Their civilization bonus now reduces the gold cost to 807, which is the third most expensive of all unique unit upgrades in terms of gold.",
+  "Even if the target stands right in front of a Chu Ko Nu, the latter can still fail to hit with every arrow in the volley.",
+  "With 14 attack, a fully upgraded Elite Chu Ko Nu has the highest attack of all foot archers as well as the second highest attack of all ranged units outside of the siege and gunpowder section (only behind the Elite Arambai, with 15 attack).",
+  "The Chu Ko Nu is the unit that benefits the most from Thumb Ring in firing rate improvement, at 25%."
+ ]
+}

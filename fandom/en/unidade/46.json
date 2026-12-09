@@ -1,0 +1,78 @@
+{
+ "tipo": "unidade",
+ "titulo": "Janissary (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Janissary_(Age_of_Empires_II)",
+ "visao": [
+  "The Janissary is the unique unit of the Turks in Age of Empires II: The Age of Kings. It is a gunpowder unit with great range and good melee armor.",
+  "Janissaries can be upgraded to Elite Janissaries in the Imperial Age.",
+  "A related unit, the Royal Janissary, is only available in the Scenario Editor. It has exactly the same stats as the Elite Janissary, apart from the hit points.",
+  "Elite Janissaries play similarly to Hand Cannoneers, but with superior statistics, and the Castle Age Janissaries are a good precursor to that concept. They are fragile but have a devastating attack. In groups they can send out a volley that will kill or severely injure enemy units that are too close. They are especially strong against infantry, but Hand Cannoneers are superior against infantry, as they have a +10 attack bonus against infantry in addition to what the Janissaries possess. They have some weaknesses against archers and cavalry due to the former's ranged attack and the latter's speed. In great numbers, however, Janissaries can kill them before they do too much damage.",
+  "Janissaries in the Castle Age can be potent with their high attack. They can destroy a Tower Center in sufficient numbers if given enough time. That said, they cannot outrange Castles or towers, and using them aggressively can leave them vulnerable to overextending and getting caught out of position by Elite Skirmishers or Knights. Also a Mangonel shot from one will deal devastating damage to Janissaries if it connects. As gunpowder units, they are good vs buildings, because their pierce attack is enough to offset buildings' pierce armor.",
+  "On Arena, Castle drop into Janissaries is a very popular strategy. Even without the support of a Castle, Janissaries can be very painful to stop because they counter Castle Age siege weapons very easily, while opposing foot archers can be countered by the support of two or three Mangonels, which is one of the strongest composition in the Castle Age.",
+  "Up close, Janissaries can be killed easily due to their low hit points, but any unit attacking a dense formation of Janissaries up close is also vulnerable. Imperial Age siege weapons like Onagers and Heavy Scorpions (the latter only with Siege Engineers) are a threat to them with their splash damage. However, care needs to be taken, since the Turks can counter siege weapons with their Bombard Cannons, which are unlocked immediately upon reaching the Imperial Age. Archers and mounted archers are also an issue, because they can take advantage of the Janissary's low accuracy, low pierce armor, and high reload time, but said weaknesses can be covered by the Turk Light Cavalry, that not only gets free upgrades, but also gain extra pierce armor. Since Janissaries have low hit points and take bonus damage like Archers, Elite Skirmishers counter them cost-effectively. Huskarls can easily overwhelm Janissaries in numbers and utilize their attack bonus, but Janissaries can do better due to their higher attack. Ghulams, Condottieri, Konas, and Winged Hussars are also threats due to their attack bonus and fast movement speed, and in some cases also utilizing their splash damage. Shrivamsha Riders are a notorious threat due to their shields that can absorb projectiles, and the attack speed of Janissaries is low enough to allow their shields to recharge."
+ ],
+ "historia": [
+  "Some of the best units in the Turkish armies were the janissaries. These men were slaves captured as children and raised under Islam to be fanatical warriors. They wore distinctive white headgear and marched into battle accompanied by music. They fought on foot with a variety of weapons, including early firearms when these weapons reached the Middle East. The military was their entire life and they took great pride in their ability. They led the successful assault into Constantinople and the unsuccessful Turkish attacks against Malta and Vienna."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "(Elite) Janissaries have 15 (18) attack.",
+    "(Elite) Janissaries have a range of 8.",
+    "Non-Elite Janissaries have an attack bonus of +4 against Infantry, and Elite Janissaries have +8 attack against infantry as well as +3 attack against All Buildings.",
+    "(Elite) Janissaries have an accuracy of 55%.",
+    "Civilization bonus: Gunpowder units have +50% hit points.",
+    "As a bug, Elite Janissaries are not affected by the Turks' team bonus.",
+    "(Elite) Janissaries have a projectile speed of 5.5."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "(Elite) Janissaries have 17 attack (22).",
+    "(Elite) Janissaries lose their attack bonuses against infantry and buildings.",
+    "(Elite) Janissaries have an accuracy of 50%.",
+    "Civilization bonus: Gunpowder units have +25% hit points."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Elite Janissaries are affected by the team bonus."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "With update 42848, Elite Janissaries have an accuracy of 65%."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 51737, (Elite) Janissaries have a projectile speed of 7.5."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, non-Elite Janissaries have a range of 7."
+   ]
+  }
+ ],
+ "trivia": [
+  "Janissaries originally were meant to be heavy foot archers rather than unique Hand Cannoneers. This would have been more in line with the historical Turks in the Age of Empires II medieval time period. Janissaries also could be upgraded into unique Hand Cannoneers; this was later changed due to a unique archer unit already existing.",
+  "Janissaries were historically exclusive to the Ottoman Turks, whereas the in-game Turks represent the Seljuk Turks as well.",
+  "The Janissary was originally planned to have the design used by the royal variant with a hat. However, this was changed; the reason for the change was because \"testers and Ensemble Studios employees would comment that the Janissary looked like a 'Ku Klux Klan' member\".",
+  "The remnants of this can be seen in its description which mentions a \"distinctive white headgear\", as well as its icon in the The Age of Kings manual and the tutorial cinematic which was played at the start of William Wallace campaign before the Definitive Edition, which shows the unit with a hat.",
+  "The more historically accurate attire of a Janissary of higher rank and later era was finally implemented in update 141935 for the Elite Janissary, replete with a new hat.",
+  "Before patch 4.8, the Elite Janissary was one of three unique units with zero frame delay, the others being the Elite Mangudai and Elite Mameluke. With patch 4.8, only the Elite Janissary retains this zero frame delay.",
+  "If ten Elite Janissaries enter the Teutonic Bombard Tower, it will fire three cannonballs instead of one.",
+  "The Janissary Corps is believed to be the first modern standing army in Europe.",
+  "Janissaries formed the core of Ottoman military music bands (the Mehters), which are the oldest in the world. Their practice inspired Western military marching bands, as well as composers of the Classical period of music, like Mozart and Beethoven.",
+  "The in-game Janissary is bearded, which is anachronistic. Not until the late 16th century, beyond the Age of Empires II timeline and into Age of Empires III timeline, were Janissaries allowed to grow beards; early Janissaries during the late Middle Ages were forbidden to grow beards.",
+  "While the description correctly states that Janissaries are Hand Cannoneers with no minimum range, no Hand Cannoneer unit (foot or mounted) has a minimum range. Hand Cannoneers in the alpha versions of the Age of Kings had minimum range. The description is odd because all descriptions were rewritten for the Definitive Edition, and this part was not in the original description.",
+  "The description was modified in an update in the Definitive Edition, removing reference to any minimum range."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jian Swordsman",
+ "url": "https://ageofempires.fandom.com/wiki/Jian_Swordsman",
+ "visao": [
+  "The Jian Swordsman is the second unique unit of the Wu in Age of Empires II: Definitive Edition - The Three Kingdoms. It is a shock infantry unit that can be trained at the Barracks once the Castle Age is reached. It does not have an Elite upgrade.",
+  "Due to their high pierce armor and bonus armor against archers, Jian Swordsmen can be seen as enhanced Eagle Warriors, rivaling Huskarls as anti-archer options for Wu, and can arguably outperform Huskarls thanks to their regeneration.",
+  "However, unlike Huskarls, they have the shock infantry armor class, making them extremely weak against Long Swordsmen and Champions, as well as against many infantry unique units. Samurai and Jaguar Warriors, in particular, are the worst matchups for Jian Swordsmen, since both deal bonus damage to shock infantry, and the first also deals bonus damage to unique units, while the latter also deals bonus damage against infantry in general.",
+  "The same logic applies to the ranged infantry, as they can gain the first attack against them, while all of them have an attack bonus against shock infantry with relatively fast speed and can kite them. Also, despite their high pierce armor, Jian Swordsmen are bad against Hand Cannoneers, which overpower their armor and can kill them in four shots, while Slingers and Grenadiers are extremely effective at countering them for the same reasons.",
+  "Nonetheless, their base pierce armor being second-highest among infantry units (behind the Ghulam and Huskarl), needs only Scale Mail Armor to reach 6 pierce armor, meaning Crossbowmen will do just 1 damage per shot, and with Chain Mail Armor, the same becomes true of Cavalry Archers. This makes an early Castle Age raid with Jian Swordsmen on enemy towns extremely devastating, although their long training time makes massing them quickly difficult at this stage. However, such high pierce armor is useless against Composite Bowmen (which ignore pierce armor) and has less impact against Tupi foot archers with Curare (which deal lingering damage).",
+  "Jian Swordsmen are not particularly effective against melee cavalry, and they tend to lose fights at equal resources. Fortunately, Wu can pair them with their own Pikemen (which also regenerate) to form an army that can be hard to stop while also being easy to get into.[What?] If Sun Jian is nearby, their speed is boosted by 15%, further enhancing their already powerful performance against archers."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originally, the Jian Swordsman did not have the unique unit armor class. With update 144358, it was fixed.",
+    "Jian Swordsmen are trained in 27 seconds.",
+    "With update 153015:",
+    "Melee armor (shielded) reduced from 3 → 2.",
+    "Shock Infantry armor reduced from 1 → 0."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "With update 162286, Jian Swordsmen are trained in 35 seconds."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, Jian Swordsman (shielded) melee armor reduced from 2 to 0."
+   ]
+  }
+ ],
+ "trivia": [
+  "The two forms of the unit are named \"shielded\" and \"unshielded\" in the graphic files. These terms are not seen in-game.",
+  "While there is no formal Elite upgrade for the unit, it gains +2 attack and +15 HP/min regeneration upon reaching the Imperial Age, both of which are due to its civilization's bonuses.",
+  "The \"key-value-strings-utf8\" file indicates that the Jian Swordsman was planned to be a Wu unique upgrade from the Man-at Arms."
+ ]
+}

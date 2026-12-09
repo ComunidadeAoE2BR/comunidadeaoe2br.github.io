@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Rider (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Rider_(Age_of_Empires_II)",
+ "visao": [
+  "The Camel Rider (called Camel before the Definitive Edition) is a cavalry unit in Age of Empires II that can be trained at the Stable once the Castle Age is reached. It is good against cavalry. Every civilization that has access to Camel Riders (except for the Cumans) can upgrade them to Heavy Camel Riders.",
+  "For Gurjaras, the Camel Scout is upgraded to the Camel Rider for free upon reaching the Castle Age, but they are still considered scout units, thus having a special toggle-able Auto Scout ability, and also being unable to attack timid huntables like Deer, which before an update[When?] was a restriction only on the starting Camel Scout. These do not apply to Camel Riders of other civilizations.",
+  "The Camel Rider has an attack of 15 against cavalry (before armor), which is notably high for a Castle Age unit. Camel units are the third fastest land unit type in Age of Empires II, only superseded by light cavalry and Shrivamsha Riders. Cavalry can more easily escape from Pikemen than they can from Camel Riders because of their speed, meaning that whilst Pikemen can often just scare cavalry away, Camel Riders can pursue them and finish them off. Using Camel Riders against civilizations that revolve around mounted units, such as Berbers, Franks, Mongols, Persians, and Saracens often lands great results. Upgrading to Heavy Camel Rider in the Imperial Age helps them keep pace.",
+  "Camel Riders are best used only against melee cavalry or to ambush groups of mounted archers. Although Pikemen and Elite Skirmishers can deal heavy damage to mounted archers, only Camel Riders can force a fight with them. Due to the Camel Riders' weak armor and base attack, they are at a disadvantage against infantry and foot archers. They also lose their bonus against the resilient Cataphract, which has a special defense against anti-cavalry attack bonuses.",
+  "It should be noted that although Pikemen cost-effectively defeat melee cavalry, Camel Riders can successfully duel most melee cavalry, winning a battle of equal numbers. Camel Riders tend to fare better than Pikemen against cavalry by landing more attacks due to superior attack speed and hit points. However, if gold is scarce, Pikemen should be used instead."
+ ],
+ "historia": [
+  "The Camel was a useful mount for warriors in desert regions of the world because it could move quickly across sand and could go long periods without water. In addition, horses shied away from the presence of camels. The Saracens made good use of camels during the Crusades; camel riders appeared out of the desert to raid Crusader outposts and caravans and then escaped back into terrain that horses could not cross."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "The unit is named Camel.",
+    "Camels have a base attack of 5.",
+    "Camels have an attack bonus vs. cavalry of +10.",
+    "Camels need 29 seconds to train.",
+    "Camels have a movement speed of 1.4.",
+    "Camels have 4 Line of Sight.",
+    "Camels are in the cavalry, thus taking bonus damage from anti-cavalry attacks.",
+    "The upgrade to the Heavy Camel Rider needs 125 seconds.",
+    "Chinese: The Chinese have access to the Camel Rider line."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Camels train in 22 seconds.",
+    "Camels have a movement speed of 1.45.",
+    "Camels are removed from the cavalry armor class and put in the ship armor class (henceforth called the ship and camel armor class). Hence, they take new anti-ship (bonus damage from ships and defensive structures) and anti-camel attacks, the latter of which is almost half of anti-cavalry attacks. Camels also gain an attack bonus of +5 against this class."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Camels have a base attack of 6.",
+    "Camels have an attack bonus vs. cavalry of +9.",
+    "The upgrade to the Heavy Camel needs 105 seconds."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "The ship armor is split into ship armor class and camel units armor to make ships and defensive structures selectively good against ships only, but not against camels. Consequently, these attack bonuses against camels were reduced to 0 and +1, respectively."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.8, the Fishing Ship armor class is separated from the ship armor class. Camels have the same bonus against the new armor class as they do for the ship armor class."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "The unit is renamed to Camel Rider."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, Line of Sight is increased to 5.",
+    "Gurjaras: Only the Camel Rider upgraded from the starting Camel Scout has the Auto Scout ability."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjaras: With update 111772, all Camel Riders have the Auto Scout ability."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chinese: With update 141935, the Chinese lose access to the Camel Rider line."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Fishing Ship armor class is made redundant and Camel Riders no longer have any bonus against it."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Camel Rider is one of the few units whose availability is strictly geography-based. Camels were used by different armies between the Mediterranean Sea and India from antiquity to modern day. While it is not known if the Mongols and Chinese used camels for combat, they certainly used them for transport, trade, and food.",
+  "While the Chinese lost the Camel Rider line, another Far Eastern civilization, the Khitans, have access to it. Although the lands of the Liao Empire were not suitable for camel breeding, the Kara-Khitai who migrated to Central Asia may have utilized camels, albeit not mainly for warfare. The Tanguts (another Sinosphere civilization that was incorporated with the Khitans), however, had historically utilized camels in warfare, including the use of catapults mounted on camels.",
+  "From Rise of the Rajas until the release of Dynasties of India, the Camel Rider was available to all civilizations with the Middle Eastern, African, and Central Asian building styles. The East Asian building style was the only to feature both Camel Rider (Mongols, Chinese), and non-Camel Rider civilizations (Koreans, Japanese, Vietnamese).",
+  "In Age of Empires II: Definitive Edition, the Byzantines are changed to the Mediterranean building style, making them the only Camel Rider civilization with this style (or any European building style, for that matter).",
+  "In Dynasties of India, the Camel Rider is also partially available to the South Asian building style: the Hindustanis and Gurjaras have access, while the Bengalis and the Dravidians do not.",
+  "None of the civilizations introduced in The Conquerors and The Forgotten (the latter since Dynasties of India) have access to (Heavy) Camel Riders. Lack of Camel Riders in further expansions is not notable, since they are region based.",
+  "The Mongols and Chinese imported domesticated Bactrian camels, native to the steppes of Central Asia, as the more common one-humped dromedary is originally from Arabia. Both would have been ridden by Silk Road traders.",
+  "Despite the Bactrian Camel being native in the northern Caucasus region and utilized by both Georgians and Armenians for domestic and military purposes, neither civilization have access to the Camel Rider.",
+  "In-game, Saracen Mamelukes are depicted riding Bactrian camels, despite this being historically inaccurate, as most Mamelukes rode horses, and the Camel-riding minority rode dromedaries. This inaccurate depiction possibly resulted from developers' needs to distinguish Arab Mamelukes from generic Camel Riders.",
+  "Camel Riders are one of three military land units that do not make the usual military sound when created, the others being Trebuchets and Flaming Camels.",
+  "The Camel Rider makes the same sound effects as the Camel Rider from Age of Empires.",
+  "The Camel Rider line units are the only common cavalry units that do not have any base pierce armor.",
+  "The Cumans are the only civilization that has access to the Camel Rider, but lacks the Heavy Camel Rider.",
+  "The Cumans are the only civilization which has Camel Riders but technically lacks Husbandry. However, the Cuman civilization bonus exactly offsets the lack of Husbandry in the Castle Age, and more than offsets in the Imperial Age. As such, all Camel Rider civilizations practically have access to Husbandry.",
+  "The sound effect for when Camels are killed is the same one used for when Imps are killed in Doom."
+ ]
+}

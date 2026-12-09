@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Elephant Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Elephant_Archer",
+ "visao": [
+  "The Elite Elephant Archer is a heavy mounted archer in Age of Empires II HD: The Forgotten. It has low speed but very high hit points, and is available at the Archery Range in the Imperial Age. It is the upgrade of the Elephant Archer.",
+  "Originally, (Elite) Elephant Archers were the Castle unique unit of the Indians. In Dynasties of India, they lose that status to now become a regional unit for the Bengalis, Dravidians, and Gurjaras (but not for the Hindustanis).",
+  "Slow and durable, the Elite Elephant Archer is the toughest archer unit in the game. This durability comes at a cost, however: it is the most expensive archer unit in the game considering civilization bonuses. It does not come with an increased offensive capability in exchange for this cost, with the same attack and basic rate of fire as the Heavy Cavalry Archer. An army of Elite Elephant Archers will have dramatically more hit points, but a fraction the offensive power of an equal-cost army of standard archer units. However, the strength of this unit relies on its population-efficiency rather than on cost effectiveness.",
+  "Compared to its predecessor, the Elite Elephant Archer has +50 (+21.7%) hit points, +1 attack, and +15% accuracy, all of which make it a very important upgrade.",
+  "Like the other elephant units, Elite Elephant Archers are highly vulnerable to Halberdiers and Monks. Being also a mounted archer, they are highly vulnerable against Elite Skirmishers. Furthermore, Flaming Camels deal bonus damage, for a total of 200 damage against elephant units, and are thus simply lethal for packed groups of Elite Elephant Archers.",
+  "While vulnerable to said counter units, they survive against other units much better than do other archer units. While most foot and mounted archers die to the Onager in one and two shots, respectively, Elite Elephant Archers can take five and still barely survive. Their huge size also means that Onagers are hitting only a few units at once. While the example of the Onager is an extreme case, their resilience to attacks is nonetheless far greater than most archers. In addition to their hit points, they have 2 pierce armor naturally, which makes them stronger against archers. Compared to melee elephants, whose biggest counters are Monks, the Elite Elephant Archer at least has a fighting chance, unlike melee elephants which get converted before reaching the Monks.",
+  "The Elite Elephant Archer's high hit points dictate that it should be used as a damage sponge, like the War Elephant. However, being ranged means that they will be at the back of formations most times. This can be circumvented by using units with even more range. While Crossbowmen fulfill that criteria, it is impractical to use two units fulfilling the same role. Good examples include Monks and ranged siege weapons. This was a design issue for the Indians, as they had three units fulfilling the ranged support role, i.e. Elite Elephant Archers, Heavy Cavalry Archers, and Hand Cannoneers, any combination of which could not achieve much more than they would on their own.",
+  "Each civilization that has access to the Elite Elephant Archer has bonuses and unique technologies that may make their use a bit different. However, since none of these civilizations have Parthian Tactics, it will be ignored.",
+  "Bengali Elite Elephant Archers specialize in defense, receiving -25% bonus damage and conversion resistance, as well as all relevant Blacksmith and Stable technologies. This makes them a highly efficient option, as it enables them to resist Halberdiers and Monks (in some cases even defeating them, if those counter-units are deployed in similar numbers).",
+  "Their unique technology Paiks increases their fire rate by 20%, more than offsetting the fire rate boost of Thumb Ring, which they lack. They are still limited to 85% accuracy, which is manageable. While they can still serve a defensive role, and can be reasonably effective when massed in the late game, they are still vulnerable to Elite Skirmishers due to the huge bonus damage they take, which can limit all-in use.",
+  "Dravidian Elite Elephant Archers are the most offensively powerful of the three. They do not get access to Bloodlines, rendering them comparatively vulnerable when facing melee damage. However, they fare better against ranged attacks than the Gurjaras, which do not have Ring Archer Armor.",
+  "With all attack technologies, plus their civilization bonus that makes Elite Elephant Archers fire 25% faster, they are the fastest-firing archers in the game, slightly outclassing even Mongol mounted archers. This makes them the most reasonable choice as the bulk of an army, rather than as a damage sponge, even being more cost-efficient than Arbalesters against some high-armor units. Even better, they regenerate 30 hit points per minute after Medical Corps is researched, which roughly compensates for the lack of Bloodlines, and can make them an extremely efficient option in the long term, if protected.",
+  "Gurjara Elite Elephant Archers are the easiest to deploy of all three as they start with +25% faster creation speed due to their team bonus, and can cost -25% food with their Kshatriyas technology.",
+  "However, their improvement options in the Imperial Age make them significantly different to the other two civilizations' Elite Elephant Archers. Firstly, they lack Ring Archer Armor, but have the Frontier Guards technology, the latter of which increases their Elephant Archers' (and Heavy Camel Riders') melee armor by +4 for a total of +3 over other Elite Elephant Archers and is much more expensive. Hence, they are relatively weaker against archers but more resilient against melee units, especially Hussars. Next, they have access to Heresy but not Faith.",
+  "While Gurjara Elite Elephant Archers have several potent bonuses, their broadly poor late game, high technology investment, and the presence of the Elite Shrivamsha Rider unit (which broadly fills the same anti-archer role) makes this a particularly niche unit to justify.",
+  "Pierce attack - 7+4",
+  "Range - 4+3",
+  "Attack bonus - none",
+  "Speed - 0.99"
+ ],
+ "historia": [
+  "People from the Pre-Indic Indus civilization were the first to tame elephants, roughly around 4,000 years ago in Indus valley for agricultural purpose. Later on, Indic-speaking newcomers from the steppes introduced horses and familiarized themselves with tame elephants. The first military application of elephants dates from around 1100 BC and is mentioned in several Sanskrit hymns. War elephants were used either to charge and trample enemy troops directly, or to carry archers and spear throwers who can attack from the top. Elephant's sheer height and mass offered considerable protection for their riders."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "The Elite Elephant Archer is the unique unit of the Indians, which do not have access to Ring Archer Armor.",
+    "Elite Elephant Archers cost 110 food, 80 gold.",
+    "The upgrade to Elite Elephant Archer costs 1,200 food, 800 gold and takes 60 seconds.",
+    "Elite Elephant Archers have 350 hit points, 4 pierce armor, -2 Archers and 0 Cavalry Archers armor, a reload time of 2.5, a movement speed of 0.8, 100% accuracy, and a training time of 25 seconds."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Indians get access to Ring Archer Armor.",
+    "Elite Elephant Archers cost 100 food, 80 gold.",
+    "The upgrade to Elite Elephant Archer costs 1,000 food, 800 gold.",
+    "Elite Elephant Archers have 330 hit points, 3 pierce armor."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.8, Elite Elephant Archers have 0 Archers and -2 Cavalry Archers armor."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "With update 37650, Elite Elephant Archers cost 100 food, 70 gold and their reload time is reduced to 2.0."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Elite Elephant Archers are no longer a unique unit, and are now available at the Archery Range for the Bengalis, Dravidians, and Gurjaras (but not for the Hindustanis).",
+    "Elite Elephant Archers cost 90 food, 70 gold, have 280 hit points, 2 pierce armor, 85% accuracy, a movement speed of 0.9, a training time of 34 seconds, -7 Cavalry Archers armor, no attack bonuses, and researching Elite Elephant Archer takes 80 seconds.",
+    "With update 66692, Elite Elephants Archers have -4 Cavalry Archers armor and cost 80 food, 70 gold.",
+    "With update 81058, Elite Elephant Archers train in 32 seconds."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, Elite Elephant Archers cost 60 food, 80 gold."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 188329:",
+    "Elite Elephant Archer cost increased to 70 food, 80 gold.",
+    "Elite Elephant Archer hit points reduced to 270."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Elephant Archer is the first unit in Age of Empires II to lose its unique unit status, the second being the Slinger.",
+  "In the mod version Forgotten Empires and the retail version The Forgotten, up to patch 3.4, the Elephant Archer was represented by an Age of Empires Composite Bowman mounted atop a War Elephant. The Elephant Archer got redesigned in patch 3.5. Further redesigns were made in patch 3.6.",
+  "Since patch 3.6, Elephant Archers have a wheel-like symbol at their sides. The symbol is known as Dharmachakra (lit: \"wheel of law\") and symbolizes the spiritual change in Buddhism.",
+  "After update 37650 of the Definitive Edition, elephant heads will appear peeking out of Transport Ships loaded with 10 Elite Elephant Archers or other elephant units.",
+  "Every time the Elephant Archer attacks, the arrows will launch from the elephant's head instead from the rider's bow.",
+  "The Elephant Archer was often seen by players as one of the worst unique units in the game. This was mostly because of their highly situational uses, fairly high cost, and the amount of weaknesses that they had due of the great amount of armor classes. Changes in Dynasties of India were aimed at making it more viable since it is created at Archery Ranges, moves slightly faster and costs less food. The unit has been nerfed accordingly, but it is now easier to use.",
+  "Additionally, the Elite Elephant Archer received additional -5 Cavalry Archers armor, meaning they receive an extra +7 bonus attack from Skirmishers, Genitours, and Camel Archers. This extra bonus damage was reduced in update 66692 to +4.",
+  "Before Dynasties of India, non-elite Skirmishers did not receive the intended +2 attack bonus against Elite Elephant Archers as a bug due to not having the corresponding armor class of attack.",
+  "The usage of an archer on top of a war elephant can be traced back to the Carthaginian era as a countermeasures against cavalry, therefore a war elephant is still able to attack enemy at close range. The lack of a melee attack of the Elite Elephant Archer is due to limitations of the game engine.",
+  "In the beta, Elephant Archers had the same pierce armor as currently, and Parthian Tactics did not affect their attack against Pikemen.",
+  "No civilization with access to Elite Elephant Archers can fully upgrade them, as all three civilizations lack Parthian Tactics and at least one other technology. The Gurjaras lack Ring Archer Armor, the Dravidians lack Bloodlines, and Bengalis lack Thumb Ring. However, the Bengali Elite Elephant Archer can be regarded as the closest to a fully upgraded one thanks to Paiks, which compensates for lacking Thumb Ring's fire rate."
+ ]
+}

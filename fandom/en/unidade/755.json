@@ -1,0 +1,65 @@
+{
+ "tipo": "unidade",
+ "titulo": "Tarkan",
+ "url": "https://ageofempires.fandom.com/wiki/Tarkan",
+ "visao": [
+  "The Tarkan is the unique unit of the Huns in Age of Empires II: The Conquerors. It is a cavalry unit with high pierce armor and an attack bonus against buildings.",
+  "Tarkans can be upgraded to Elite Tarkans in the Imperial Age.",
+  "In combat, Tarkans are best categorized as medium cavalry, something of a middle-ground between Light Cavalry and Knights, considering their cost, hit points, armor, and attack. The Tarkan's real specialty is destroying buildings, more of a mobile town destroyer rather than melee combat specialist like the Champion, Halberdier, or Paladin. As such, Tarkans are effective against most ranged units, Light Cavalry, and buildings due to their high pierce armor and hit points. Tarkans come up short against infantry, heavy cavalry, and Camel Riders.",
+  "Tarkans should be used for quick raids and hit-and-runs on buildings/towns/forward camps. They are able to knock down defensive buildings with relative ease and are capable of dealing with archers in a counter-attack. Tarkans are also useful in home defense scenarios in which the opponent sends siege weapons en masse. Tarkans should therefore be utilized as raiders both offensively and defensively due to their penchant for hit-and-run attacks.",
+  "Since the Huns have Paladins, Tarkans should be used to fulfill their main role, which is to destroy buildings. However, due to having 1 more pierce armor with only 10 hit points less than the Paladin, they can be used against archer civilizations as well, though they do not kill archers as quickly as Paladins do. Genoese Crossbowmen, however, will tear Tarkans apart due to their bonus damage against cavalry."
+ ],
+ "historia": [
+  "The use of the stirrup by the Huns gave them a technological advantage against other armies when they advanced toward the west in the 3rd century. They could set themselves in their stirrups and charge into a target with a lance. The impact of the lance point transferred the force of the combined moving man and horse, thanks to the stirrup. With rare exceptions (notably Alexander's Companion cavalry) horsemen prior to this had rarely been effective with a lance or spear. The appearance of thousands of barbarian cavalry using spears so effectively forced dramatic change in warfare at the end of antiquity. The Roman legions were forced to put more emphasis on cavalry in support of their legions and eventually hire barbarian horsemen as mercenaries. Heroes of Hunnic, and later Mongolian, armies were known as Tarkans. The best of the Hunnic light horsemen were Elite Tarkan warriors. They rode hard, hit with surprise, and could withdraw as quickly if the situation was not advantageous. The mobility of the Elite Tarkan warriors made them devastating raiders, but their light cavalry status put them at a disadvantage against heavily armored horsemen in close combat.",
+  "Despite what the official history section claims, there is no evidence, whether literary, pictorial, or archaeological, of the Huns using stirrups."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Non-Elite Tarkans have 90 HP and 7 attack.",
+    "Tarkans have 2 pierce armor (3 for Elite).",
+    "Tarkans have a Rate of Fire of 2.1.",
+    "Tarkans have 1.35 speed."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Non-Elite Tarkans have 100 HP and 8 attack.",
+    "Marauders technology introduced. It costs 500 food, 200 gold."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Marauders cost 300 wood, 200 gold.",
+    "With patch 4.8, Tarkans have 3 pierce armor (4 for Elite)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311, Tarkans have 1.4 speed."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, Tarkans have a Rate of Fire of 1.9."
+   ]
+  }
+ ],
+ "trivia": [
+  "With a Rate of Fire of 2.1, the Tarkan was the slowest-attacking melee cavalry in the game before update 34055. Currently Konniks are slower, with a RoF of 2.4 (which can be improved by researching Stirrups).",
+  "Tarkan comes from Turkic tarqān \"craftsman, smith < tax-exempt person\" (cf. Mongolic darqan). It is similar to another word Tarkhan/Darqan which was used as a title among Turkic, Mongolic, and even Iranian steppe nomads.",
+  "Possibly from Sogdian tarxant, cf. Ossetian tærxon \"argument, trial\" < Proto-Indo-European telkʷ- \"to speak\".",
+  "Alexander Vovin instead links tarxa:n to Old Chinese *dar-ɦwa 單于 (> Mandarin. chányú), interpreted as a Yeniseian title meaning \"northern ruler\" (cf. Ket tɨl \"Yenisei river's lower reach, north\" and qɨj \"head, prince\"; the latter element Vovin also links to khan).",
+  "Historically, this title is not attested among European Huns. Chinese sources mentioned 悒達太汗 Yida Taihan, Tarkhan(s) of the Hephthalites, whom Procopius referred to as \"White Huns\".",
+  "The title was also used by the Gokturks and Bulgarian Khanate. In all the sources the title \"tarkan\" was preceded by another morpheme, like \"boila-tarkan\" (Gr. βουλίας ταρκάνος) or \"bori-tarkan\" (Gr. Βοριτα(ρ)κάνωι).",
+  "Prior to the Definitive Edition, Tarkans trained at the Castle and Stable were not selected together; that is, double-clicking either did not select the units trained at the other building. In the Definitive Edition, all Tarkans can be selected together via double-clicking.",
+  "Prior to the Definitive Edition, attacking Tarkans produced a sound popularly known as a \"thump\", which was made much quieter in the remaster. The attack sound was updated with a new, louder \"thump\" in update 153015.",
+  "Before the Definitive Edition, in the scenario The Boiling Lake in the Montezuma campaign, captured Spanish Horses could be transformed into Tarkans for the Aztecs, to represent those Aztecs who captured and learned to ride horses. This role has since been deferred from the Tarkan to the more appropriate new unit, the Xolotl Warrior.",
+  "The model of the Elite Tarkan uses a helmet with feather plumes on each side, which was a feature in the attire of Transoxanian Turks like the Göktürks, although books like The Khazars (Osprey) and Warriors of Eurasia (Montvert) depict the same attire being used by Huns as well. The particular in-game model seems to be a combination of depictions from Attila and the Nomad Hordes and The Armies of Islam 7th–11th Centuries."
+ ]
+}

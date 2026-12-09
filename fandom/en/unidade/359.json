@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Halberdier (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Halberdier_(Age_of_Empires_II)",
+ "visao": [
+  "The Halberdier is an infantry unit in Age of Empires II: The Conquerors that can be upgraded from the Pikeman at the Barracks, Donjon (which is available to the Sicilians only) and Settlement (the latter Mapuche only) upon reaching the Imperial Age.",
+  "Halberdiers are weak against all units except cavalry, but make up for it by being one of the cheapest military units in the game per population. Additionally, no gold is required to train them, making them trash units.",
+  "Like their predecessors, the Pikemen, the main purpose of Halberdiers is countering cavalry units. The upgrade gives them +10 vs. Cavalry, +8 vs. Camel Units, and a total of +13 additional bonus damage against elephant units. This makes the upgrade almost always worth it, though the high cost of the upgrade can make it hard to justify depending on the amount of cavalry the enemy is using. Their attack bonus against cavalry of 32 is so huge that two Halberdiers can bring down even a Paladin. However, they still maintain their predecessors' inability to force a fight, so they are only suited for defending other units that would otherwise falter against cavalry. They can be paired with siege units and protect them from melee cavalry attacks. They become a lot more valuable in the late Imperial Age, since at that time gold is usually running very low, often resulting in trash wars. There, Halberdiers hold an advantage against Hussars.",
+  "Halberdiers need to be massed to be effective, but they are cost-effective against all cavalry units, even Cataphracts. Ranged cavalry like Cavalry Archers can handle them, though, when micromanaged properly. Halberdiers fare poorly against all other infantry, thanks to their very low base damage and lack of bonus damage against infantry. Archers, particularly when massed, make short work of them, due to not only their low pierce armor and hit points, but also the fact that they receive anti-Spearmen damage from archers."
+ ],
+ "historia": [
+  "The Halberd was a pike weapon invented in the Middle Ages for use against armored men, especially on horseback. It consisted of a six-foot shaft with an axe head at the front, a spear point at the top, and thin point at the rear. The spear was used to ward off cavalry. The thin rear point could be chopped down on an armored man to penetrate the strongest armor. The axe head brought down with both hands could chop through armor, arms, and helmets. Wielding the Halberd left the soldier exposed momentarily, so it was best used in formation with other men at hand for protection."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Halberdier introduced as an upgrade to the Pikeman.",
+    "Halberdiers have a +16 attack bonus vs. ships.",
+    "With patch 1.0b, all Archery Range units deal additional +1 attack bonus vs. Spearmen.",
+    "Originally, Parthian Tactics only increased the armor of mounted archers. With patch 1.0b, (Heavy) Cavalry Archers and (Elite) Mangudai with Parthian Tactics deal additional +4 and +2 attack bonus against Halberdiers respectively.",
+    "Franks: Initially, cannot train Halberdiers. With patch 1.0b, it is added to their technology tree.",
+    "Saracens: Halberdiers have +21 attack against Mamelukes on account of the former's +32 attack against Cavalry and the latter having +11 cavalry armor. This is in addition to the bonus damage against ships and camel units."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Halberdiers have a +17 attack bonus vs. ships."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Malians: Initially, can train Halberdiers. With patch 4.8, it is removed from their technology tree."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.7, Halberdiers have a +26 attack bonus vs. camel units.",
+    "With patch 5.8:",
+    "The Fishing Ship armor class is separated from the ship armor class. Halberdiers have the same bonus against the new armor class as they do for the ship armor class.",
+    "Saracens: The attack bonus vs. Cavalry was reduced to +16 by replacing Mamelukes' cavalry armor class with a Mamelukes armor class. This is in addition to the bonus damage against camel units."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Tracking removed; all infantry receive +2 Line of Sight upon reaching the Feudal Age.",
+    "Saracens: Halberdiers have a +11 attack bonus vs. Mamelukes.",
+    "Tatars: Initially, cannot train Halberdiers. With update 35584, it is added to their technology tree."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Hindustanis: Initially, can train Halberdiers. With update 66692, it is removed from their technology tree.",
+    "Sicilians: With update 81058, Donjons can now train Halberdiers."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Saracens: With update 153015, Halberdiers have a +7 attack bonus vs. Mamelukes."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Fishing Ship armor class is made redundant and Halberdiers no longer have any bonus against it."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Spearman line units are the second cheapest of all military units, tied with the Skirmisher line, costing only 60 resources and no gold, only behind the Karambit Warrior (which costs 40 resources but is not a trash unit).",
+  "The Spearman line units are the only trash units and also only common infantry units that do not have any base pierce armor.",
+  "The Halberdier in an alpha version of The Age of Kings costs gold and is known as the \"Halberdman\".",
+  "Halberdiers deal 129 (131 with Arson) total bonus damage against units with 0 base armor (such as Ornlu the Wolf).",
+  "The Burmese Halberdier is tied with the Polish Winged Hussar for the fourth highest attack of all trash units (with 13 attack), being beaten by the Malian Light Cavalry with Farimba (with 14 attack), the Elite Magyar Huszar with Corvinian Army (with 15 attack), and the Malay Two-Handed Swordsman with Forced Levy (with 16 attack).",
+  "Teuton Halberdiers, alongside Teutonic Scout Cavalry, have the highest melee armor among trash units, with 5 melee armor.",
+  "The Franks and Tatars are the only civilizations that have received access to the Halberdier in post-launch updates.",
+  "The Franks in patch 1.0 were the only Paladin civilization without Halberdiers. There has been no such civilization ever since.",
+  "Since update 35584, the Tatars have access to Halberdiers, making it available to all civilizations introduced in The Last Khans.",
+  "The Malians and Hindustanis are the only civilizations that have lost access to the Halberdier in later updates.",
+  "Most civilizations that have direct bonuses or unique technologies to their Heavy Camel Riders (i.e. Khitans, Malians, Saracens, Gurjaras, Berbers, and Hindustanis) do not have access to Halberdiers. The Byzantines and Ethiopians are the only exceptions, mainly because they are missing Bloodlines and another important Blacksmith technologies for their Heavy Camel Riders (Blast Furnace for the former and Plate Barding Armor for the latter).",
+  "Originally, the Malians used to also have access to both Halberdiers and Heavy Camel Riders with a bonus and unique technology that improved the combat strength. It was removed because Halberdiers with extra pierce armor made Skirmishers way less effective, while also being too strong at raiding and making the Malian Heavy Camel Rider with extra attack overshadowed, as well as other balance concerns such as early Imperial Age pushes with Halberdiers and Capped Rams and armies that lacked effective counters with Champions and Halberdiers. The Malians lost the Halberdier upgrade with patch 4.8.",
+  "The Indians, and later and originally the Hindustanis, were the only civilizations that had access to Halberdiers and strong Camel Riders, which brought some criticism regarding the civilization's balance, as they had two extremely effective anti-cavalry units. Eventually, with update 66692, the Hindustanis lost the Halberdier upgrade.",
+  "The Aztecs, Italians, Muisca, Poles, and Vikings are the only five civilizations with neither Halberdiers nor Heavy Camel Riders. Among them, the Poles are the only civilization that also lacks an anti-cavalry unique unit or a stronger-than-generic Pikeman, but the Obuch is strong enough to counter most cavalry thanks to its armor stripping and cheap cost.",
+  "The Aztec Imperial Age unique technology gives their infantry +4 attack. In addition, the Jaguar Warrior has high attack strong enough to engage stronger cavalry units cost-effectively.",
+  "One of the Italian unique units, the (Elite) Genoese Crossbowman, has +5 (+7) attack vs. cavalry.",
+  "One of the Muisca unique units, the (Elite) Temple Guard, has +5 (+8) attack vs. cavalry.",
+  "The Viking Castle Age unique technology gives their infantry an additional +5 attack vs. cavalry.",
+  "The Tatars have the worst Halberdiers due to lacking Chain Mail Armor and Plate Mail Armor. However, their Flaming Camels somewhat compensate for this, especially against elephants.",
+  "Since The Three Kingdoms, the Persians are the only civilization with both fully-upgraded Halberdiers and Heavy Camel Riders. Previously, the Chinese also had this distinction."
+ ]
+}

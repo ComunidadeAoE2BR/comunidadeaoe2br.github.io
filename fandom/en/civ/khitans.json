@@ -1,0 +1,69 @@
+{
+ "tipo": "civ",
+ "titulo": "Khitans",
+ "url": "https://ageofempires.fandom.com/wiki/Khitans",
+ "visao": [
+  "The Khitans are an East Asian civilization introduced in Age of Empires II: Definitive Edition - The Three Kingdoms. They are based on the Liao dynasty and Kara Khitai, ancestors of the Daur people, but also on the Tanguts (as seen in their Castle model, Mounted Trebuchet unique unit, and the Khitan civilization being used to represent the Tanguts in the Into China scenario)."
+ ],
+ "bonus": [
+  "#uu",
+  "Liao Dao: A heavy infantry which deals bleeding damage",
+  "Mounted Trebuchet: A cavalry siege unit whose attacks leave burning fire on the ground",
+  "#ut",
+  "Lamellar Armor: Infantry and skirmishers reflect 25% melee damage back to the attacker.",
+  "Ordo Cavalry: Melee cavalry regenerates 150% hit points per minute in combat.",
+  "#cb",
+  "The effects of Forging and Iron Casting are doubled.",
+  "Skirmishers, Genitours, and the Spearman and Scout Cavalry lines are trained and upgraded 15% faster.",
+  "Heavy Cavalry Archer upgrade available in the Castle Age and costs -50%",
+  "#tb",
+  "Infantry units +2 attack vs. archers"
+ ],
+ "historia": [
+  "The Khitans were a pastoral, nomadic people that lived on the eastern side of the Khingan Mountains between Mongolia and northeast China. Heavily dependent on herding cattle and horses, the Khitan economy was intrinsically tied to their pastoral lifestyle. The Khitans ability to effectively breed horses in the steppes would prove an essential aspect of their establishment of the Liao Dynasty (907-1125 CE), as their excellent cavalry gave them an advantage on the battlefield against their enemies. Their main armies were composed of ordo cavalry: heavily armored soldiers who fought with a lance, bow, sword, and mace. Each ordo soldier was provided a forager and an orderly, both of whom supported the elite ordo member and fought in battle. The Liao also slowly started to take advantage of gunpowder technology, which they adopted from the Chinese. The Liao dynasty was founded by Abaoji Yelü, a brilliant military leader who took advantage of the declining Chinese Tang dynasty to seize territory to the south, including modern-day Beijing. Instead of simply plundering these territories, Khagan ('Great Khan') Abaoji intended to rule them: he famously established a two-part government with two capitals to control both his southern Chinese territories and the northern Khitan lands. Notably, Abaoji synthesized traditional Khitan identity with Chinese institutions and practices. The Khitan people met this move with significant resistance, but it was overwhelmingly effective for controlling both the Khitans and their Chinese subjects. The Khitans also created a written script based on Chinese characters, which proved essential in the administration of an empire. Despite initially practicing a shamanistic religion, the Khitans also adopted Buddhism. They built many beautiful pagodas throughout their kingdom, many of which still stand today: one famous example is the Yingxian Pagoda, the oldest and tallest multi-story wooden structure in the world. Khitan society produced some exceptional women leaders. After Abaoji's death in 926 CE, custom dictated that his widow should be buried in the imperial tomb with him. The empress dowager, Yingtian, famously said: 'I am not unwilling to follow the deceased emperor underground. But my sons are young and the country has no ruler. I cannot go.' Instead, Yingtian cut off her hand, which was buried with Abaoji. She went on to rule as a successful regent for the next two decades before losing power to her grandson. After the rise of the Song dynasty in 960 CE, the Khitans maintained their hold on Chinese territories through military prowess, forcing the Chinese to sue for peace in 1004 CE. The Chinese paid for the peace in silk and silver, but they eventually grew tired of this relationship with the Liao dynasty. In the north, another group also rose up against the Liao: the Jurchens. Led by the defiant Wanyan Aguda, the Jurchen armies conquered Manchuria and formed an alliance with the Song dynasty around 1120 CE. Five years later, this pact bore fruit when the Liao dynasty finally fell. However, this was not the final end of the Liao: a small group of royals and their followers moved west to establish the Western Liao dynasty (Kara-Khitai), which lasted for nearly a century (1120-1218 CE)."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originally, the Skirmisher, Spearman, and Scout Cavalry lines train and upgrade 25% faster.",
+    "Pastures cost 100 wood and are built in 18 seconds. Pasture animals provide 105 food.",
+    "With update 147949:",
+    "Shepherds and Herders generate +10% additional food civilization bonus removed.",
+    "Herder walking distance on Pastures increased.",
+    "Herder gather rate adjusted, so the overall income is reduced from +12% → +7% compared to generic un-upgraded farmers."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "With update 162286, the Pasture received the following changes:",
+    "Cost increased to 110 wood.",
+    "Animal food increased to 115 food.",
+    "Construction time increased to 22 seconds."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123,",
+    "Herder gather rate reduced by 4%.",
+    "The Skirmisher, Spearman, and Scout Cavalry lines train and upgrade faster civilization bonus reduced from 25% → 15%."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Khitans' civilization icon seems to be based on the Vermilion Bird.",
+  "The user interface emblem is based on the Liao dragon crown.",
+  "The Khitans are the only Steppe Lancer civilization that lacks Bloodlines. They are also the second civilization to have access to Heavy Cavalry Archers and Parthian Tactics without Bloodlines (the first being the Japanese in The Conquerors) and the first civilization in the Definitive Edition to have this technology tree setup.",
+  "The Khitans are the only civilization whose Scout Cavalry bonuses do not translate to their Steppe Lancer or Cavalry Archer. In this case, the Khitan Scout Cavalry line is trained and upgraded +15% faster and their Heavy Cavalry Archer upgrade is available an Age earlier and at 50% discount, whereas the Steppe Lancer line does not have any bonuses. On the other hand, Ordo Cavalry affects the Scout Cavalry and Steppe Lancer lines, but not the Cavalry Archer line.",
+  "The Khitans practically have a full Blacksmith. They are the first civilization since the Berbers and Portuguese in The African Kingdoms to have this trait.",
+  "The Khitan civilization incorporates elements of the Tanguts, like their unique siege unit (based on the Boxi (泼喜, 潑喜) regiment, where soldiers utilized camels equipped with miniature catapults or long staff slings on their backs) and their Castle design (based on the fortifications of the Xi Xia city of Khara-Khoto). Additionally, the Khitans are used as the stand-in civilization for Tanguts in the Into China scenario. This has been met with controversy, since the Khitans and Tanguts have very distinctive languages and culture: the former are closely associated with the Mongols, while the latter are sometimes associated with Tibetans.",
+  "Historically, the Khitans and Tanguts were rivals for power in Central Asia, and often fought each other for regional influence and control. At the same time, the two peoples did form temporary alliances with each other when facing larger powers such as the Jurchen Jin dynasty and the Chinese Song dynasty.",
+  "Despite the Khitans representing the Tanguts in-game, the Tangut-ruled Xi Xia Dynasty remains represented by the Chinese in the Temujin and Into China scenarios, possibly to reflect the Sinicization of the Tangut people and adoption of a more sedentary lifestyle. By contrast, the Khitan civilization is used to represent the Tanguts in Into China, possibly to reflect their steppe nomadic roots.",
+  "Like the Mongol civilization theme music, the Khitan theme utilizes the khel khuur (xomus) alongside some vocalisation and shigshuur (Shaman's rattle).",
+  "They are the only civilization introduced in The Three Kingdoms which have access to camel units and the only one with access to Cannon Galleons instead of Lou Chuans.",
+  "The Khitans are one of five civilizations that have access to a generic unit earlier than other civilizations, the others being the Cumans, Burgundians, Armenians, and Bohemians (Battering/Capped Ram, Cavalier, generic infantry except for the Man-at-Arms, and Hand Cannoneer, respectively).",
+  "The Jurchens and Khitans share similarities in both gameplay and themes. Historically, both were equestrian peoples based in northern China that formed their own \"conquest dynasties\" with the Jin and Liao Dynasty respectively. These often fought against each other and the Song dynasty, and were eventually conquered by the Mongols. Both peoples were also seen as \"steppe nomad\" civilizations by the Chinese (although the Jurchens were more sedentary farmers). In-game, both civilizations have economic bonuses related to livestock (shepherds and herders generating 10% more food and Pastures for the Khitans, meat not decaying for the Jurchens), have bonuses and unique technologies that affect their Steppe Lancers, Cavalry Archers, and Light Cavalry (mounted units attacking 20% faster for the Jurchens; access to Heavy Cavalry Archer upgrade an Age early and Ordo Cavalry for Steppe Lancers and light cavalry for the Khitans), have very potent siege weapons (Mounted Trebuchet for the Khitans; Siege Engineers available in the Castle Age, siege technologies costing less wood, and units taking less friendly fire damage for the Jurchens) and have access to regional gunpowder units (i.e. the Fire Lancer and Rocket Cart) to reflect their adoption of gunpowder from the Chinese. Both have average-to-subpar Monks. The only significant difference is that the Jurchens have better defenses, but lackluster infantry, whereas the Khitans are the opposite."
+ ]
+}

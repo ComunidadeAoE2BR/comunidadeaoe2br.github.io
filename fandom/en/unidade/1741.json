@@ -1,0 +1,34 @@
+{
+ "tipo": "unidade",
+ "titulo": "Chakram Thrower (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Chakram_Thrower_(Age_of_Empires_II)",
+ "visao": [
+  "The Chakram Thrower is a unique unit of the Gurjaras in Age of Empires II: Definitive Edition - Dynasties of India, trained from the Castle. It is an infantry unit with ranged melee attack, and unleashes volleys of deadly metal discs. It is effective against groups of enemy units, as their chakrams cause damage to multiple units in a straight line, like the Scorpion. Of note is that when targeting a building, the unit does not do any pass-through damage.",
+  "Chakram Throwers can be upgraded to Elite Chakram Throwers in the Imperial Age.",
+  "With the Gurjaras' heavy focus on light cavalry and camel units, infantry, especially anti-cavalry infantry such as Halberdiers and Kamayuks, can become a problem for them to handle. Chakram Throwers are the Gurjaras' main answer to large groups of light infantry, able to hit multiple targets in a line, akin to a Scorpion. They also perform well against Elite Skirmishers. Whether Hussars, Huszars, and camel units counter them or are countered by them depends on the situation. They are a bit more difficult to handle and should be dealt with via the Gurjaras' very strong Camel Riders.",
+  "The Chakram Thrower's base attack is actually quite low (akin to rams). Due to lacking Blast Furnace, an Elite Chakram Thrower can only attain up to 6 attack, so their damage is heavily reduced by melee armor. However, the player must not be deceived by the low attack damage. A well-positioned group of Chakram Throwers can wreak massive havoc on enemy infantry even if they each only dealt 1 damage, as the chakram's pass-through properties mean that they can hit several enemies at once. In theory, a group of 30 Chakram Throwers will be able to demolish a similarly sized group of fully upgraded Elite Teutonic Knights (which have 110 hit points and 13 melee armor) in only four hits, provided that each chakram thrown is able to hit each Teutonic Knight.",
+  "The Chakram Thrower is one of the most micro-intensive units in the game, as effective use of the unit requires that the chakrams are able to travel through as many enemy units as possible. To accomplish this, a Gurjara player must position their Chakram Throwers accordingly and keep them huddled together rather than spread out, and target enemies in tight formations, before the enemy player realizes the threat and spreads them out in a staggered formation.",
+  "The low base damage does require that Chakram Throwers be massed in order to be effective; small numbers of them will not deter a large group of infantry. Due to their relatively longer creation time for a unique infantry unit, massing them can be difficult, especially if the Gurjaras lose any Castles.",
+  "Since they are infantry with no base pierce armor, Arbalesters, Hand Cannoneers, and Slingers will make short work of Chakram Throwers as long as they stay out of the Chakram Throwers' range. Additionally, due to Chakram Throwers only having up to 6 range (even though their projectile travels further than said range) and very few hit points, Onagers and Scorpions will easily slaughter them, though they take significant damage if the Chakram Throwers are able to hit them. Additionally, high hit point units such as Battle Elephants or Paladins will easily withstand the low damage that Chakram Throwers can put out. Even generic Cavaliers can handle them, as they take just one damage per shot. Since Shrivamsha Riders absorb all types of projectiles, they are also very good at dealing with Chakram Throwers. Fortunately, the exceptional Gurjara Camel Riders cover that weakness against cavalry, while Shrivamsha Riders cover their weakness against archers and siege weapons.",
+  "Another advantage for Chakram Throwers is their moderately good speed; they are as fast as Celts' Spear units. This is an apt comparison since both civilizations lack Squires. Units like Huskarls and Berserks with Squires and Eagle Warriors without Squires sit in the same speed tier. The Chakram Throwers' speed and melee damage means that they are also quite effective at dealing with vulnerable enemy siege weapons such as rams and Trebuchets.",
+  "Due to Chakram Throwers' low base attack and the fact that their projectiles do not cause pass-through damage when targeting structures, they are not particularly effective in an anti-building role, even if they benefit from Arson. Fortunately, the Gurjara Armored Elephant is exceptional against buildings and can make up for this."
+ ],
+ "historia": [
+  "The chakram is a throwing weapon from the Indian subcontinent. It is circular with a sharpened outer edge and a diameter of 12–30 centimetres (4.7–11.8 in).",
+  "... and they have some steel wheels, which they call chakarani, two fingers broad, sharp outside like knives, and without edge inside; and the surface of these is of the size of a small plate. And they carry seven or eight of these each, put on the left arm; and they take one and put it on the finger of the right hand, and make it spin round many times, and so they hurl it at their enemies, and if they hit anyone on the arm or leg or neck, it cuts through all. And with these they carry on much fighting, and are very dexterous with them."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Originally, Chakram Throwers had 50% pass-through damage like other units. With update 73855, it was changed to 100%.",
+    "Originally, (Elite) Chakram Throwers had 5 (6) attack. With update 73855, it was reduced to 3 (4).",
+    "With update 73855, Elite Chakram Throwers have +1 attack vs Infantry. With update 78174, they receive the intended +1 vs Condottieri."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Chakram Thrower lacks the most technologies as a unique unit in their own civilization, lacking Squires and Blast Furnace as an infantry.",
+  "The typical chakram weapon usually has an outer diameter of 12–30 cm, much smaller than the one depicted in-game and in the unit icon, which is enlarged for visual aid."
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Siege Onager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Siege_Onager_(Age_of_Empires_II)",
+ "visao": [
+  "The Siege Onager is a ranged siege weapon in Age of Empires II that can be upgraded from the Onager at the Siege Workshop in the Imperial Age. It is primarily used against large groups of enemies. Its high attack and splash damage make it a powerful unit, especially against dense groups of archers and slow-moving units. As a ranged unit with blast attack, it also causes friendly fire. Its main offsets are its low movement and projectile speed, minimum range, high cost, and tendency to harm friendly units caught in its blast.",
+  "Siege Onagers are arguably the most powerful siege weapon when it comes to killing other units. They are devastating against archers and slow-moving units, and they excel at crushing other siege weapons, but cannot defend themselves against most melee units. Therefore, they need to be guarded in most situations. Siege Onagers are often paired with Halberdiers, as they can be a buffer for melee units and deal significant damage to cavalry. That combination is especially prominent with the Bulgarians, Celts, Ethiopians, Slavs, and Teutons, as all have either a civilization bonus or unique technology that benefits the strength of both. Archers can also be used, because the player's own melee units are usually endangered by the Siege Onagers, but archers do not adequately cover cavalry, the Siege Onager's main weakness.",
+  "The Siege Onager upgrade comes with +10 hit points, +20 attack, +15 anti-building attack, and +0.25 blast radius. As Siege Onager is one of the most expensive upgrades in the game (but also one of the most powerful), the player has to carefully weigh whether it is worth it in a 1v1 game, but it can definitely turn the tide of a game with a few good shots in the right situation. Compared to the Onager, the Siege Onager has more health, damage, and pierce armor, but perhaps more importantly has a larger blast radius, making shots harder to dodge and able to hit more targets.",
+  "Upgrading to Siege Onager helps even out the playing field against one of the Mangonel-line's main weakness, the Bombard Cannon, to some extent. The reason for this is that the Siege Onager needs two attacks from a Bombard Cannon to be taken down, but can kill a Bombard Cannon in one full shot, while for the standard Onager it is the other way around. The large drawback of the much shorter range compared to the Bombard Cannon still remains however, so considering equal micromanagement skills and numbers, the Bombard Cannons should still come out on top. Another point to consider is invested resources: While the initial Siege Onager upgrade is very expensive, Bombard Cannons only require Chemistry (which is also useful for other ranged units), but Siege Onagers themselves are cheaper than Bombard Cannons, so in small numbers the Bombard Cannon is cheaper, but the higher the production numbers go, the more it evens out, until the cost of the Bombard Cannons actually surpasses the cost of Siege Onagers.",
+  "Siege Onagers are able to cut down trees, making them valuable in maps with large areas of forests like Black Forest by enabling to the player to attack from behind a forest.",
+  "Most civilizations with Siege Onagers have Siege Engineers, as well as some bonus for their Siege Onagers. The only exceptions for Siege Engineers are Malians, Cumans, and Dravidians. The Bulgarians do not have bonuses for their Siege Onagers either, but they research the Onager and Siege Onager upgrades for -50% food, which means that they have the fastest-appearing Siege Onagers in-game.",
+  "As for the other civilizations and their bonuses:"
+ ],
+ "historia": [
+  "The siege onager was the largest upgrade of the onager line of weapons. It had the longest range and did the most damage."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Siege Onagers move at a speed of 0.5.",
+    "Projectiles move at 2.9 tiles/s. Secondary projectiles without Chemistry move at 3.0.",
+    "Primary and secondary projectiles have an arc of 0.6 and 0.4 respectively.",
+    "Siege Onagers do not deal attack bonus against siege weapons.",
+    "Secondary projectiles deal the minimum damage when attacking directly, such that no damage is inflicted by them when using attack ground."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Siege Onagers move at a speed of 0.6.",
+    "Siege Onagers deal +12 bonus damage against siege weapons.",
+    "Projectiles without and with Chemistry move at 3.5 and 2.9 tiles/s respectively.",
+    "All projectiles have an arc of 0.4 respectively.",
+    "Siege Onagers do not auto-attack if it may harm friendly units.",
+    "Koreans:",
+    "Shinkichon initially gives Siege Onagers +2 range. With patch 1.0b, the effect was reduced to +1.",
+    "Team bonus: Siege Onagers have +1 range."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "All projectiles move at 3.5 tiles/s.",
+    "Koreans (team bonus): Siege Onagers minimum range reduced by 1 (reduced to 2)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Koreans (team bonus): Siege Onagers minimum range reduced by 2 (reduced to 1)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilians: Initially, cannot train Siege Onager. With update 47820, they get access to the Siege Onager."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Siege Onagers have +75 attack against the Heavy Siege armor class."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Saracens: Counterweights introduced."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Siege Onager anti-Heavy siege attack decreased to +50."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Koreans: With update 141935, they lose access to the Mangonel line."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, the secondary projectiles deal minimum damage individually even when using attack ground, just like the normal attack mode."
+   ]
+  }
+ ],
+ "trivia": [
+  "In the ancient Roman Empire, Onagers were designed to be used against lightly fortified towns and massive armies, and thus the upgrade of this, armed the Onager with metal plates, were built twice the size and could fire medium and even large boulders to weaken walls that rams were not able to access.",
+  "However, neither the Byzantines (Eastern Roman Empire) nor the Romans (Western Roman Empire) have access to the Siege Onager, despite being the Roman Empire's continuation.",
+  "In medieval times, Mangonels and Trebuchets were used in sieges, as they proved to be more useful against large fortified walls.",
+  "The total cost to upgrade Mangonels to Siege Onagers is 2,250 food, 1,500 gold, making Mangonels the most expensive units to upgrade.",
+  "Despite the description given in the manual for the Siege Onager, it does not have any additional range over the Onager.",
+  "Despite the description in-game before the Definitive Edition, viz. \"used to attack a small mass of units\", the unit gets better as the enemy army increases in numbers.",
+  "Before The African Kingdoms was released, the Siege Onager was the most exclusive unit in the game, i.e. no other unit was available to fewer different civilizations. With the introduction of The African Kingdoms, however, that title was lost to the Paladin. With the release of the Definitive Edition, however, the Siege Onager is tied with the Paladin as the most exclusive unit in the game. With update 36906, that title was won again by the Paladin. With Burgundians introduced, it is now tied again. With the Sicilians gaining access to the Siege Onager in update 47820, the Paladin has won the title again.",
+  "Coincidentally, the four civilizations that have access to the Siege Onager in The Age of Kings are playable in the campaigns.",
+  "None of the civilizations in Rise of the Rajas have access to the Siege Onager, meaning that none of the Southeast Asian civilizations have access to it. In addition, none of the civilizations introduced in Dawn of the Dukes or The Three Kingdoms have access.",
+  "At the release of Lords of the West, none of the two civilizations in Lords of the West had access to the Siege Onager, either. However, the Sicilians have access to it since update 47820.",
+  "Both African civilizations have access to Siege Onager.",
+  "During development, the Mangonel line could attack ground to destroy all resources, as remarked by Sandy Petersen. The feature was removed for most resources, but not for trees, to make Black Forest games \"less boring\".",
+  "It is uncertain when the Mangonel line was changed to be able to directly target trees instead of only attacking ground under them.",
+  "The Dravidians are the only Siege Onager civilization which has a bonus for them, but does not have Siege Engineers."
+ ]
+}

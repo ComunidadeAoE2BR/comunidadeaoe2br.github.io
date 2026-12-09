@@ -1,0 +1,82 @@
+{
+ "tipo": "civ",
+ "titulo": "Hindustanis",
+ "url": "https://ageofempires.fandom.com/wiki/Hindustanis",
+ "visao": [
+  "The Hindustanis are a South Asian/Indian civilization introduced in Age of Empires II: Definitive Edition - Dynasties of India as one of the splits of the Indians, based on the Persianized sultanates located in northern India, Afghanistan, and Pakistan such as the Mughal Empire, the Delhi Sultanate, Mamluk dynasty, Ghaznavid dynasty, and Ghurid dynasty that covered different ethnic groups including Punjabis and Pashtuns. They also have AI leader names from the Gupta and Vardhana dynasties which hail from the pre-Islamic period.",
+  "The Hindustanis appear as the Delhi Sultanate in Age of Empires IV. In Age of Empires III: The Asian Dynasties, they appear as the Indians who represent the Mughal Empire and the British Raj.",
+  "The Hindustanis are classified as a camel and gunpowder civilization. They have excellent Camel Riders with a unique upgrade, faster attack rate, an additional attack bonus against Standard Buildings, and all relevant technologies. They also have access to the Hussar which also shares the attack bonus against standard buildings. They do not have any other cavalry at the Stable, notably Knights, at their disposal. Their Archers and Cavalry Archers are usable and their Skirmishers are fully upgradeable. They have excellent Hand Cannoneers, getting all possible technologies and getting another +2 range from Shatagni, combined with additional armor, making them one of the most prominent units in Hindustani armies. Their Barracks units are lackluster, lacking Plate Mail Armor, Gambesons, and Halberdiers. The Ghulam is an excellent infantry unit, fulfilling roles very similar to the Eagle Warrior, as it is a mobile, high pierce armor infantry unit with the added advantage that it can thrust its attacks through multiple targets. The siege units are good, missing Heavy Scorpion and rare Siege Onager upgrades, but having extra armor on their Bombard Cannons, and fully upgradeable Siege Elephants. Their navy is not good, since the Fast Fire Ship, Heavy Demolition Ship, Dry Dock, and Shipwright are missing. Their Monks are fairly usable, but overshadowed by their main strengths, having all technologies except Atonement and Heresy.",
+  "Their defenses are weak, but their economy is great with cheaper Villagers, and faster gold income and lower-than-usual Market exchange fees due to Grand Trunk Road. In the Imperial Age, they can build Caravanserais, an economic building that they share with the Persians, which heals and speeds up nearby allied Trade Carts, improving their gold income further."
+ ],
+ "bonus": [
+  "#uu",
+  "Ghulam: Archer-resistant infantry unit that thrusts its spear through multiple targets.",
+  "Imperial Camel Rider: Unique upgrade of the Heavy Camel Rider, provides additional hit points and attack.",
+  "#ut",
+  "Grand Trunk Road: Increases the speed of all gold income by +10%. Trading fee reduced to 10%.",
+  "Shatagni: Gives Hand Cannoneers +2 range.",
+  "#cb",
+  "Villagers are 8/13/18/23% cheaper in the Dark/Feudal/Castle/Imperial Age.",
+  "Camel Riders attack 20% faster.",
+  "Gunpowder units have +1/+1 armor.",
+  "Can build Caravanserais in the Imperial Age.",
+  "#tb",
+  "Camel units and light cavalry units excluding Steppe Lancers have +2 attack against Standard Buildings."
+ ],
+ "historia": [
+  "As the medieval period dawned, the northern regions of modern-day India were ruled primarily by the Gupta Empire. At its zenith under Chandragupta II Vikramaditya, this short-lived state stretched from the Indus River to the Ganges Delta. While exceptionally advanced for its time in economic, political, military, intellectual, and social terms, the Gupta Empire was overextended and vulnerable to external invasions. Nomadic incursions from the northwest posed a constant problem, as did the extremes of the local climates; flooding in particular was a major issue. This state would not outlive the 6th century AD, but it left a significant imprint on the polities that succeeded it.After the Gupta Empire fell, its possessions passed to the control of countless major and minor entities. These never matched the power of the Guptas, but they inherited its strengths and advancements: a sophisticated division of labor system, significant scientific achievements, bustling trade networks, and powerful military technology, to name a few. Sanskrit epics tell of a powerful and magnanimous 7th century ruler, Harsha Vardhana, who forged some of these polities into a pseudo-empire, but his state, too, had relatively little longevity. The next couple of centuries saw the emergence of a new threat as waves of Muslim invasions cascaded into the Indian subcontinent. While Indian magnates such as Bappa Rawal (8th century) initially succeeded in stemming the onrushing tide, this threat gradually grew too much for the often fragmented Indian states to muster sustained resistances. Beyond the Hindu Kush, powerful Turco-Persian Muslim dynasties were rising: the Ghaznavids had formed a formidable state in modern Afghanistan, Pakistan, and Iran. One particularly infamous ruler, Mahmud Ghaznavi (10th-11th century), launched seventeen separate campaigns to pillage much of North and West India. Following the Ghaznavids were the Ghorids, another powerful dynasty that toppled the Ghaznavids and thrust further into India during the 12th and 13th centuries. Both factions were notable for their heavy use of Ghulams, former slaves who had been trained as professional soldiers, creating a warrior elite that dominated both battlefields and palaces. The Ghorid invasions were a watershed moment due to their permanent impact. Whereas their predecessors had merely lead campaigns of pillaging and destruction, the Ghorids, under the brothers Ghiyath and Muhammad, defeated Prithviraj Chauhan of Ajmer and established permanent control over much of northern India. Their successor, Qutb al-Din Aibak, created a new superpower: the Delhi Sultanate (13th-16th century), which essentially consisted of a Muslim warrior-elite ruling over a culturally and socially majority Indian population. Like many of history's conquerors, the Delhi sultans deemed it infinitely more prudent to perpetuate the existing systems in their new empire than to attempt to tear them down and impose their own. The following centuries were tumultuous ones. The Delhi Sultanate and its neighbors were rattled by successive Mongol invasions which, while achieving no significant lasting gains, gutted the region's infrastructure. Particularly brutal was Timur/Tamerlane's invasion of 1398, which tore through northern India and reduced the glorious city of Delhi to a charnel house. Over a century later, the Mughal conqueror Babur - yet another Persified warlord from Central Asia - would remark in his autobiographical Baburnama that he observed a land not yet healed from the ravages of the past centuries. Nevertheless, Babur was able to mold the weakened northern Indian polities that he conquered into a powerful state, the Mughal Empire, which would rule the region from 1526 well into the early-modern period."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "The entire technology tree was inherited from the Indians, except for the Battering Ram line, Parthian Tactics, Heavy Demolition Ship, Dry Dock, and Heated Shot. Instead, they get access to the Armored Elephant line. They also get access to Plate Barding Armor.",
+    "The Hindustanis do not inherit the Indian Elephant Archer, even as a regional unit.",
+    "The Hindustanis inherit the Indian bonus of Villagers costing -10/15/20/25% in Dark/Feudal/Castle/Imperial Age. With update 78174, they cost -5/10/15/20%.",
+    "The Hindustani team bonus is a variation of the Indian team bonus. Units affected changed from camel to camels and light cavalry types. Attack bonus changed from +4 to +2.",
+    "The Hindustanis also inherit both unique technologies from the Indians, although Sultans is renamed to Grand Trunk Road.",
+    "Shatagni provides +2 range to Hand Cannoneers.",
+    "Initially, they had access to Halberdiers. With update 66692, it was removed from their tech tree.",
+    "Initially, (Elite) Ghulams had 65 (75) hit points. With update 66692, (Elite) Ghulams have 55 (65) hit points.",
+    "Initially, Camel Riders attacked 25% faster. With update 73855, Camel Riders attack 20% faster."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, they lose access to Guilds.",
+    "With update 87863, Grand Trunk Road now also reduces the trading fee to 10%, and its cost is reduced from 400 food, 400 wood to 250 food, 200 wood.",
+    "With update 87863, (Elite) Ghulam attack increased from 8 (10) to 9 (11) and HP increased from 55 (65) to 60 (70)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311, Villagers cost -8%/-13%/-18%/-23%."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, (Elite) Steppe Lancers no longer benefit from the team bonus."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Hindustanis have been available to all owners of Age of Empires II: Definitive Edition in skirmishes and multiplayer; owning the Dynasties of India expansion was not required to access this civilization, even before update 128442.",
+  "The Hindustani civilization icon is a round shield with the Najmat-al-Quds or eight-pointed star of Jerusalem, an auspicious symbol in Islam derived from the Rub-el-Hizb symbol (shown on the Saracens icon). The shield of the Hindustani unique unit, the Ghulam, resembles the civilization's icon.",
+  "The user interface image displays a lion in front of a sun, based on the flag of the Mughal Empire. In Ain-i-Akbari, Hindustan is the official name of the Mughal Empire.",
+  "The Hindustanis are the only Indian civilization with access to Armored Elephants but not any other elephant unit, and whose Armored Elephants do not benefit from unique bonuses or technologies.",
+  "The Hindustanis are also the only civilization who have non-unique elephant units, but no unique technology or civilization bonus which affect them.",
+  "The Hindustanis are the only Indian civilization with Cavalry Archers.",
+  "Their access to Cavalry Archers instead of the other Indian civilizations' Elephant Archer is accurate, as north-western India is not suitable for elephant breeding. Additionally, the in-game Hindustanis mostly represents Persianized Turkic peoples such as Ghorids, Delhi Sultans, and the Mughal Empire, whose ancestors were the steppe-origin raiders in northern India that heavily utilized nomadic tactics such as horse archery.",
+  "The following heroes available in the Scenario Editor are themed on the Hindustanis: Babur (also as Tatar) and Ibrahim Lodi. Young Babur appears only as a Tatar in the campaign.",
+  "The Steam Achievement for winning a game as the Indians before Dynasties of India has been accordingly renamed from Indian Victory to Hindustani Victory, but ironically still retains the image of the Elephant Archer, which the Hindustanis cannot train.",
+  "Similarly, when in the Ranked Benchmark testing function in multiplayer games, the Hindustanis still have the Indians' Elephant Archers in the test and also use an AI name (Prithviraj Chauhan) which has since been transferred to the Gurjaras.",
+  "The Hindustanis are the first of only two gunpowder civilizations (along with the Jurchens) to not have access to the Bombard Tower.",
+  "Due to the Indians lacking proper units to counter ranged units and infantry, especially the Native Americans with Eagle Warriors (which erase the advantage of the Camel Riders), the Elephant Archer was replaced by the anti–archer anti-Eagle unit, the Ghulam.",
+  "In order to make them focus more on gunpowder units compared to the Indians, Shatagni has double the effect due to players finding the previous effect underwhelming, and their gunpowder units were given 1 more armor.",
+  "While other expansion civilizations have unique Castles based on specific structures, the Hindustani unique Castle design takes broad strokes inspiration from architectural elements of several forts in Delhi.",
+  "The unique Hindustani waypoint flag as of update 141935 may be based on the military standard of the Ghaznavid dynasty."
+ ]
+}

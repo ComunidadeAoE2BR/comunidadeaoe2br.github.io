@@ -33,8 +33,7 @@ def baixa(titulo):
         with urllib.request.urlopen(req, timeout=60) as r:
             j = json.load(r)
         _ultimo[0] = time.time()
-        if "error" in j: return None
-        with io.open(arq, "w", encoding="utf-8") as f: json.dump(j, f, ensure_ascii=False)
+        with io.open(arq, "w", encoding="utf-8") as f: json.dump(j, f, ensure_ascii=False)   # "não existe" também fica no cache
     if "error" in j: return None
     h = j["parse"]["text"]["*"]
     secs = {x["line"] for x in j["parse"].get("sections", [])}
@@ -44,7 +43,10 @@ def baixa(titulo):
 
 
 def acha(nome, salvo):
-    for t in ([salvo] if salvo else []) + [nome + " (Age of Empires II)", nome]:
+    tentar = [nome + " (Age of Empires II)", nome]
+    if nome.startswith("Elite "):            # a elite não tem página própria: usa a da unidade base
+        tentar += [nome[6:] + " (Age of Empires II)", nome[6:]]
+    for t in ([salvo] if salvo else []) + tentar:
         j = baixa(t)
         if j:
             real = j["parse"]["title"]

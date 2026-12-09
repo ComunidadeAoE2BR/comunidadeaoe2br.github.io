@@ -1,0 +1,73 @@
+{
+ "tipo": "unidade",
+ "titulo": "Steppe Lancer",
+ "url": "https://ageofempires.fandom.com/wiki/Steppe_Lancer",
+ "visao": [
+  "The Steppe Lancer is a cavalry unit in Age of Empires II: Definitive Edition that can be trained at the Stable once the Castle Age is reached. It is a light cavalry unit which carries a lance and can attack at range, albeit it is very short. It is considered a regional unit, as it is only available to the Cumans, Jurchens, Khitans, Mongols, and Tatars. All five civilizations can upgrade Steppe Lancers to Elite Steppe Lancers in the Imperial Age.",
+  "Steppe Lancers are most effective either in large groups, as their range enables larger masses to attack from behind the frontline, similar to the Inca Kamayuk, or in smaller packs for quick raids. Their speed and range allow them to hit-and-run like Cavalry Archers. Masses of Steppe Lancers work especially well in choke points and can work well in combination with other, more durable units, such as Knights, as they can attack over their backs while remaining safe.",
+  "The range allows them to tear through Palisade Walls and regular buildings much faster than most units, as more units can attack at once. This makes them great at opening up an opponent's walled-off base. This is helped by the fact that they have a lower cost than Knights, making them easier to afford.",
+  "Micromanagement is critically important when the player faces melee units. Thanks to its high movement speed, it can outrun every unit except for the Camel Rider and Light Cavalry lines. This makes it very hard to counter early on in the Castle Age, as Crossbowmen are too slow to force an engagement.",
+  "The best units to counter an army of Steppe Lancers are Knights, camel units, and Cavalry Archers. Against Pikemen, the Steppe Lancer's range means that they can hit-and-run depending on the situation, and hit-and-run on masses of cluttered units."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Initially, Steppe Lancers cost 70 food, 30 gold, have 10 attack, a Rate of Fire of 1.9, and move at a speed of 1.5. With update 34055, they now cost 70 food, 45 gold, have 8 attack, a Rate of Fire of 2.3, and move at a speed of 1.45.",
+    "Initially, Steppe Lancers have a small collision size, allowing multiple of them to be stacked tightly. With update 34055, their collision size is doubled.",
+    "Mongols: Initially cannot train Steppe Lancers. With update 35584, Steppe Lancers are added to their technology tree.",
+    "With update 36202:",
+    "Steppe Lancers have 9 attack.",
+    "Cumans: Steppe Lancers now benefit from Steppe Husbandry.",
+    "Tatars: Steppe Lancers now benefit from Silk Armor."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 47820, Steppe Lancers cost 70 food, 40 gold."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 51737, Steppe Lancers have a Rate of Fire of 2."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Steppe Lancers are affected by the Hindustanis' team bonus."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, Elite Steppe Lancer upgrade cost reduced from 900 food, 550 gold to 600 food, 550 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, Steppe Lancers no longer benefit from the Hindustani team bonus granting +2 attack vs. buildings."
+   ]
+  }
+ ],
+ "trivia": [
+  "Before update 34055, Steppe Lancers had much better attack, a small collision size, and moved at the same speed as the Light Cavalry, allowing Cuman and Tatar players to stack masses of Steppe Lancers in very small spaces (which in consequence allowed the stacked Steppe Lancers to deal high amounts of damage to an opponent but receiving low damage themselves), leading to the community viewing the Steppe Lancer as overpowered. This issue led to many players dropping out from ranked games when they encountered an opponent Cuman player (since in the release version, they were 10% faster and had Husbandry, making regular cavalry counters ineffective), as well as led to hosts kicking players who picked Cumans or even Tatars in non-ranked games.",
+  "Stacking Steppe Lancers in a small space can still be done, but it now requires heavy micromanagement and specific commands like patrolling a compact area in a compact formation.",
+  "After the first nerf, Steppe Lancer lines became the most unused units in competitive matches, as they are not only expensive, but also have low attack, slow ROF, and are prone to pierce attacks, making them an unwise choice for most cases, causing the small adjustment to their price and ROF to compensate their weaknesses.",
+  "The Elite Steppe Lancer upgrade cost was made cheaper in update 141935. In addition to improvements to pathfinding in update 153015, nerfs to the Archer line in prior updates, and the rising popularity of Fast Castle strategies, especially with fast-paced civilizations like the Mongols and Khitans, the Steppe Lancer has again returned to the forefront, becoming a widely used unit by both professional and casual ranked players.",
+  "Visually, Steppe-Lancer-line units wield lances just as long as those of lancer-wielding Leitis and Magyar Huszar; yet those two units' melee attacks do not gain the longer range advantage.",
+  "The Steppe Lancer line was originally exclusive to the new Central Asian civilizations introduced in the Definitive Edition (Cumans and Tatars). However, in update 35584, Mongols received Steppe Lancers, and the extra hit points of Light Cavalry affected them.",
+  "All five civilizations that have access to the Steppe Lancer (Cumans, Jurchens, Khitans, Mongols, and Tatars) lack Redemption in their tech trees.",
+  "The only case of a Steppe Lancer civilization with Redemption was before update 36202, when the Cumans still had access to the technology.",
+  "Despite the Huns, Bulgarians, Magyars, and Turks being nomadic civilizations that originated from the steppes of Central/North Asia, they do not have access to the Steppe Lancer.",
+  "Visually, the Elite Steppe Lancer's lance is shorter than that of the Steppe Lancer.",
+  "Originally, Steppe Lancers have a helmet covering the horse head. With update 34055, it was removed.",
+  "During the beta, the Steppe Lancer cost 10 more food.",
+  "While many of the civilizations with access to Steppe Lancers were historically nomadic, the Jurchens are an exception, as they were historically sedentary farmers who lived in villages and towns in the forests of Manchuria. Their access to Steppe Lancers is possibly to reflect the Chinese misconceptions of Jurchens being nomadic during medieval times, due to them sharing a similar horse culture and clan structure with the Mongols.",
+  "While most civilizations with Steppe Lancers have average-to-mediocre defenses and lack access to key important gunpowder units, but have good mounted archers, the Jurchens have access to a variety of gunpowder units and potent defenses, but below-average Cavalry Archers."
+ ]
+}

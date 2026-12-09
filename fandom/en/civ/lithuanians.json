@@ -1,0 +1,90 @@
+{
+ "tipo": "civ",
+ "titulo": "Lithuanians",
+ "url": "https://ageofempires.fandom.com/wiki/Lithuanians",
+ "visao": [
+  "The Lithuanians are an Eastern European civilization introduced in Age of Empires II: Definitive Edition. They focus on cavalry and Monks. Historically, the Lithuanians are made up of many Baltic tribes who eventually formed a united nation, the Grand Duchy of Lithuania, to withstand continued invasions from the Teutonic Order and Eastern Slavs before forming a union with Poland in the mid-16th century.",
+  "The Lithuanians appear as a playable civilization in Age of Empires III: Definitive Edition - The Baltic Powers as the Poles, which represent the Polish-Lithuanian alliance. Additionally, they appear as a European Royal House in Age of Empires III: Definitive Edition - Knights of the Mediterranean: the House of Jagiellon. One of the Jagiellonian units, the Lipka Tatar, uses the Lithuanian military voice lines from Age of Empires II. The namesake Grand Duchy of Lithuania also appears in Age of Empires IV as a minor opponent.",
+  "As a cavalry and Monk civilization, they have nearly all technologies (except Blast Furnace) and upgrades for Winged Hussars and Paladins for both of their strengths, and the Leitis, whose attack ignores melee armor and is very cheap for its melee prowess. Furthermore, their Knight line and Leiciai gain +1 attack from each garrisoned Relic (up to +4), making the Lithuanian cavalry a force to fear if the player manages to obtain Relics early. Their Monasteries also work 20% faster, which synergies with their excellent Monks with full upgrades.",
+  "Their defenses are excellent, as both their Spearmen and Skirmishers move 10% faster, which allows them to better chase down their targets, especially Skirmishers when against foot archers. Tower Shields is also helpful, as it grants additional pierce armor to both of these units. Their Archery Range is very solid overall, only lacking Arbalester and Parthian Tactics. In addition, they only lack Arrowslits and have access to Hill Forts, their Castle Age unique technology that provides their Town Centers +3 range. They also have a solid navy. Their early economy is great, as their starting +100 food gives them a lot of extra versatility and reliability, and later they also get +100 food for every new Town Center they make, and they only lack Gold Shaft Mining.",
+  "Apart from their previously mentioned strengths, the Lithuanians have several notable flaws. Their infantry lack Plate Mail Armor and Blast Furnace, which makes their Champions very poor. The lack of Blast Furnace also means the Lithuanians' Paladins are not as powerful as they may appear at first. Lithuanian siege units are mediocre, with Bombard Cannons without Siege Engineers as their only viable siege option.",
+  "Overall, the Lithuanians are a flexible civilization with a multitude of strong military options. They are especially powerful on mixed maps with their extra starting food, which allows them to create a Dock earlier than normal."
+ ],
+ "bonus": [
+  "#uu",
+  "Leitis: Cavalry whose attack ignores unit's armor.",
+  "Winged Hussar: Unique upgrade of the Light Cavalry replacing the Hussar (shared with the Poles).",
+  "#ut",
+  "Hill Forts: Town Centers +3 range.",
+  "Tower Shields: Spearman line and Skirmishers +2 pierce armor.",
+  "#cb",
+  "Each Town Center (including starting one) provides +100 food.",
+  "Spearman line and Skirmishers move 10% faster.",
+  "Each garrisoned Relic gives +1 attack to Knights and Leitis (maximum +4).",
+  "#tb",
+  "Monasteries (and Fortified Churches) work 20% faster."
+ ],
+ "historia": [
+  "The Lithuanians are considered one of the oldest European civilizations, as their Baltic ancestors inhabited the Baltic region dating back to the third millennium BC. By the Early Middle Ages, the Balts had differentiated into distinct groups, including the Lithuanians. Society was structured around chiefdoms, which prevented the emergence of large states. However, under the pressure of Rus' and Viking raids, local chieftains started to cooperate. This confederacy of Lithuanian clans paved the way for a more complex polity. During the following centuries, strong rulers did not only unite the clans, but also expanded their territory to form one of the largest European states: At the beginning of the thirteenth century, a young duke named Mindaugas (r. 1236-1263) was building his fame through military successes. At the same time, Pope Gregory IX called for a crusade against the pagan Lithuanians. The latter united under Mindaugas and decimated the Christian military order of the Livonian Brothers of the Sword. The Teutonic Order, however, continued the campaign. Unable to defeat them through force, Mindaugas converted to Christianity, effectively removing the reason for crusading. In 1253, the pope recognized him as a ruler and crowned him the first and only king in all of Lithuanian history. All subsequent rulers would bear the title of Grand Duke. His alliance with the Christians was, however, ill-received by the pagan population and Mindaugas was assassinated in 1263. After decades of turmoil, the foundations for a long-term state were created under Gediminas (r. 1316-1341). First, he used his diplomatic skills to secure Lithuania's position in international politics. He acquired the favor of European rulers and the pope despite not adopting Christianity. Furthermore, he founded a new capital at Vilnius, to which he invited Western artisans and intellectuals. Finally, he secured the borders with a network of hillforts defended by professional guards and the Leiciai, who were personal servants of the Grand Duke. Due to all of these achievements, Gediminas is considered to be the true founder of the Grand Duchy of Lithuania. His offspring, the Gediminid dynasty, would rule for over two centuries. The greatest expansion of the duchy was conducted by Algirdas (r. 1345-1377) who annexed Rus' territories after defeating the Tatars of the Golden Horde. The absorption of so many Rus' resulted in the assimilation of some cultural elements, most notably the script. However, this all changed under Jogaila (r. 1377-1381). As the last pagan state, Lithuania was trapped between Christian Europe and Orthodox Muscovy. To protect the duchy, Jogaila adopted Christianity as the state religion and married the Polish queen. This union caused Lithuanian culture to become Polonized. Under Vytautas the Great (r. 1392-1430), the duchy reached the height of its power. Vytautas is best known for commanding the Lithuanian troops in the battle of Grunwald (1410), one of the largest battles to occur in Medieval Europe. In this battle, a joint Lithuanian-Polish army defeated the Teutonic Order, bringing a halt to two centuries of German expansion in the Baltic region. The core of the Lithuanian army consisted of light cavalry with shields and javelins in accordance with the type of warfare conducted in Rus' and Tatar territories. The infantry, equipped with a variety of weapons and pavise shields, functioned primarily as support for the cavalry. As the Middle Ages came to a close, the survival of the duchy was threatened by Muscovite invasions. In response, the Lithuanians strengthened the already existing union with Poland and established the Polish-Lithuanian Commonwealth in 1569. Lithuania remained an independent state, but due to a lack of strong rulers it soon became the subordinate member of the union. By 1795, its territories were annexed by neighboring states."
+ ],
+ "changelog": [
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Start with +150 food.",
+    "Leiciai deal 12/14 damage (standard/elite).",
+    "Initially, the Lithuanian cavalry attack bonus has a limit of +5 and affects all cavalry. With update 34055, the limit was reduced to +4 and the bonus no longer affects the Scout Cavalry line.",
+    "Initially, Leiciai cost 50 food, 80 gold, and the training time was 23 seconds for standard and 20 for elite. With update 36906, they cost 70 food, 50 gold, and the training time is reduced to 20 seconds for standard and 18 for elite.",
+    "Initially, Tower Shields cost 800 food, 300 gold and only granted +1 pierce armor. With update 36906, the food cost was dropped to 500 food, 300 gold and the extra pierce armor increased to 2.",
+    "Initially could research Supplies. With update 37650, it was removed from their technology tree.",
+    "Initially, Leiciai (both standard and elite) have 2 pierce armor. With update 42848, they have 1 pierce armor."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 51737:",
+    "Lithuanians lose access to the Blast Furnace technology.",
+    "Leiciai deal 13/16 damage (standard/elite).",
+    "Lithuanians' Hussars are replaced with Winged Hussars."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058, Bonus for starting with 150 food changed to each Town Center providing +100 food."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Lithuanians' civilization icon is a tower shield with the Columns of Gediminas on it, who ruled Lithuania from the 14th to the 16th century.",
+  "Leiciai carry a tower shield that resembles the Lithuanian's civilization icon; however, they are not affected by the namesake Tower Shields technology.",
+  "User interface image displays Pahonia, the historical coat of arms of the Grand Duchy of Lithuania, one variation of which is the current coat of arms of Lithuania.",
+  "Before the Dawn of the Dukes expansion, the Lithuanians were the only civilization that were not playable in a single scenario.",
+  "Dawn of the Dukes gave the Lithuanians a total of 6 playable scenarios across 2 campaigns, and 20 additional non-playable appearances. This makes their representation in the campaigns fairly sizable, comparable to civilizations like the Celts (7 playable and 18 non-playable appearances). However, all appearances of the Lithuanians are limited to Dawn of the Dukes campaigns.",
+  "Historically, the Lithuanian cavalry mostly consisted of light cavalry. However, the access to the Paladin upgrade reflects their alliance with the Poles, who utilized heavy cavalry during medieval times.",
+  "When the Poles debuted, they lacked not only the Paladin, but also Plate Barding Armor, making their cavalry more lightly armored than the Lithuanians. This was done for balance reason to offset their already cheaper Knights.",
+  "In early beta versions, Lithuanians originally had Spearman and Skirmisher lines with wood cost removed. They also had access to Parthian Tactics and were unable to research Theocracy.",
+  "The Lithuanians are the only civilization introduced in The Last Khans that have access to the Bombard Cannon.",
+  "Before the Dawn of the Dukes expansion the Lithuanians were the only Eastern European civilization that had access to Bombard Cannons, Hand Cannoneers, and Bombard Towers. Now the Bohemians also share this trait.",
+  "The Lithuanians might have the weakest siege units, as they lack all final upgrades and Siege Engineers. They are also the only civilization introduced in The Last Khans that does not get access to Siege Rams.",
+  "The Lithuanians having a lackluster siege may have some historical merits, as while the Lithuanians had some knowledge on siege warfare, they were unable to break through the toughest fortifications such as the Kremlin and the extensive network of Castles in Prussia.",
+  "At release, the Lithuanians probably had the strongest trash units in the game, mostly due to their Relic bonus which was capped at five and included all cavalry, meaning that the Lithuanian Hussars could reach the strongest attack among trash units with 16 attack. At that point, they dominated most match-ups when gold was scarce, combined with their strong Halberdiers and Skirmishers. Their Paladins also had the potential to reach the second highest attack of land units, only behind the Elite War Elephant, and was able to kill Halberdiers in three hits, which was widely considered overpowered, especially in team games where collecting Relics is easier. The Leitis was also very controversial after the cost reduction, due to their deadly nature in melee fights, so one pierce armor was removed to not make them too good facing lots of ranged units and raiding.",
+  "In Dawn of the Dukes, the Lithuanians gained access to the Winged Hussar, replacing the Hussar upgrade, to reflect their commonwealth created with the Poles in the 15th and 16th centuries (also to give them an identity as a civilization with strong light cavalry, like they were historically), but losing the Blast Furnace technology to balance them. Leitis retain the option as the medium cavalry unit with high attack, which was in conflict with the Lithuanian Paladin, that had high attack with the Relic bonus.",
+  "Of the civilizations that have a bonus to improve the Paladin's strength (Burgundians, Cumans, Franks, Huns, Lithuanians, Persians, and Teutons), the Lithuanians are the only ones that have access to Bracer and prominent Skirmishers, but lack an economic bonus for the late game, possibly to balance that they can potentially have the strongest one in the game.",
+  "With update 44725, a new bug was introduced. If the player uses a Monk to collect a Relic and proceeds to repeatedly ungarrisoning and garrisoning it, their Knights and Leiciai can reach unlimited amount of attack. This was fixed in hotfix 44834.",
+  "Despite the Lithuanians' unique unit being able to counter the Teutonic Knight, which represents the greatest historical enemy of the Grand Duchy of Lithuania, Lithuanians have a relatively low win rate against Teutons, possibly because the latter have a stronger economic bonus, plus stronger Halberdiers and siege weapons, a combination that enables them to hold the line against the strong Lithuanian cavalry and \"trash units\". Also, apart from the Leitis, they do not have effective units to deal with Teutonic high melee armor units, since their Knights need to collect Relics to empower, while the Teutons will access the advantage once they are in the Castle Age. The Leitis itself is a Castle unit, which is harder to mass compared to the Knight.",
+  "This is somewhat justifiable on historical grounds, in that while Lithuania proved to be a hard nut for the Teutonic Order, the former was never able to expel the latter from Prussia.",
+  "The following heroes available in the Scenario Editor are themed on the Lithuanians: Vytautas the Great, Algirdas, Jogaila (along with Poles), and Kestutis.",
+  "While not culturally related, the Lithuanians are considered to be similar to the Spanish in terms of their technology tree and gameplay:",
+  "Both civilizations have strong Monks and have strong bonuses or unique technologies related to their Monks.",
+  "Both civilizations have all the upgrades and important technologies for their Knight and Scout Cavalry lines (although the Lithuanians have a direct bonus for their Paladins).",
+  "Both civilizations have below-average Archer line, Hand Cannoneers, Elite Skirmishers, and average Heavy Cavalry Archers as their noticeable Archery Range unit options (although the Lithuanians have access to the Crossbowman while the Spanish do not).",
+  "Both civilizations have average or below average siege, with Bombard Cannons as their only noticeable siege weapon (although the Spanish do have access to Siege Rams and have a civilization bonus that affects their Bombard Cannons).",
+  "Both civilizations have a diverse technology tree that puts emphasis on their gold-intensive late-game units (such as their unique units and Paladins) and have one of the strongest \"trash units\" in low-gold situations (in the case of the Lithuanians, they have a unique technology and a civilization bonus that benefit their Spearman and Skirmisher unit-line, and a slightly better version of the generic Hussar, while the Spanish have access to all the important upgrades for their trash units).",
+  "Another similar civilization is the Burgundians. Both have good cavalry units (Burgundians lack Bloodlines, but they have a faster and cheaper access to the Cavalier and Paladin). Both of their Castle unique units are cavalry, and they have good Monks. Their infantry lines are average and they also share mediocre archer lines. Other common factors are weak siege weapons and lacking navies.",
+  "Since the Winged Hussar upgrade replaces the generic Hussar upgrade, the Lithuanians are technically one of only three civilizations to have Paladins while lacking Hussars, the other two being the Franks and Teutons.",
+  "Due to their starting extra food, the Lithuanians might be the strongest civilization for hybrid maps like Four Lakes, as players can send their starting Villagers to wood so they get Fishing Ships earlier than other civilizations.",
+  "Since Dawn of the Dukes, the Lithuanians are the only civilization without access to any Imperial Age Blacksmith upgrades for their infantry."
+ ]
+}

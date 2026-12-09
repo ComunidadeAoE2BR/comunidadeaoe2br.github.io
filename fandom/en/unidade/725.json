@@ -1,0 +1,84 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jaguar Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Jaguar_Warrior",
+ "visao": [
+  "The Jaguar Warrior is the unique unit of the Aztecs in Age of Empires II: The Conquerors. It is an infantry unit with an anti-Infantry attack and gains more attack as it defeats enemy units.",
+  "Jaguar Warriors can be upgraded to Elite Jaguar Warriors in the Imperial Age.",
+  "Jaguar Warriors have a high anti-infantry attack bonus. That enables them to defeat any other infantry unit in one-on-one combat apart from Teutonic Knights and Samurai, which they are even against with Garland Wars. Their speed of 1.0 (base) is higher than the Champion's (0.96), making them further effective at countering them. However, they are not as cost-effective against other units. As with most infantry, they also struggle against heavy cavalry.",
+  "Unfortunately for the Jaguar Warrior, it faces strong competition from the Aztec Champion and Siege Onager, both of which are also strong against infantry while also being more well-rounded. Because of this, they are usually only worth using against civilizations that heavily rely on infantry, as the aforementioned options are better against other units while not being worse enough to make a significant difference.",
+  "The Eagle Warrior can cover the Jaguar Warrior's weaknesses against Monks, siege and foot archers, since it has an attack bonus against Monks and Siege Weapons, and is very effective against foot archers. The Jaguar Warrior covers the Eagle Warrior's main weakness which is infantry, so they make an excellent team and are very common amongst Aztec armies. Monk support for both units should not be disregarded. The biggest threat to the Aztec infantry combo is Hand Cannoneers and mounted archers, so Aztec players should consider using Onagers to counter them if they show up. Cataphracts can also decimate Aztec infantry, but Monks can convert them if needed.",
+  "When facing Elite Samurai, the Elite Jaguar Warrior with Garland Wars researched can defeat them in one-to-one combat, but the Samurai is actually cheaper than the Jaguar Warrior (75 resources against 90 resources), so the Samurai is in fact a cost-effective answer against the Jaguar Warrior. Against Obuchs, higher numbers are needed due to the armor reduction that Obuchs' attacks do. Against Urumi Swordsmen, the fights favor Jaguar Warriors, but when Wootz Steel is researched, Urumi Swordsmen ignore melee armor and start to win most of the time, even on equal resources. The Liao Dao is the only Infantry unique unit that can, reasonably, defeat Jaguar Warriors in most circumstances, due to the bleeding damage and damage reflection with Lamellar Armor. Fortunately, in these specific cases, Aztec Arbalesters can take advantage of the low pierce armor from the previously-mentioned units.",
+  "Upon release, Jaguar Warriors had 0 pierce armor. It was believed that heavy infantry (Swordsmen and equivalent) were good enough counters to cavalry. So the Jaguar Warrior could be an excellent counter to both cavalry and infantry. However, this assumption was not true. Their extra weakness to archers made them unusable. Even with the pierce armor buff in The Forgotten, Jaguar Warriors were considered a niche unit. With their HP increase, they started to see some play here and there. With update 81058, they received another buff to their pierce armor. This makes archers more of a soft counter at long range, and considering that they move faster than foot archers, they might not be countered by them. This change makes them very versatile since they have something going on for them against all three major military unit types. Currently, the hard counters to the Jaguar Warriors are Cataphracts, Scorpions, Hand Cannoneers, and Slingers.",
+  "A major overhaul for Jaguar Warriors was introduced with update 141935, where they got their base attack dramatically increased from 10 (12 elite) to 15 (19 elite), but the attack bonus against infantry reduced from +10 (+11 elite) to +5 (+7 elite); however, they got a new ability of gaining extra attack by each defeated military unit, up to +4 attack. This effectively keeps them the same against infantry units, but gaining a large strength against any other unit, enabling them to engage even strong cavalry such as Paladins, and doing very high damage against buildings as well. For instance, this attack is enough to kill fully upgraded Arbalesters in just 2 hits. Once getting the attack boost by defeating 4 military units, fully upgraded Elite Jaguar Warriors can reach 31 attack, being able to do more damage than even the Elite Leitis with 4 Relics, while the damage done against infantry is 37 damage."
+ ],
+ "historia": [
+  "Another rank of Aztec fighter was the Jaguar Warrior, who was more heavily armed and armored than the Eagle Warrior. Their role was probably to be the heavy infantry of the army and to engage the enemy main body. They likely had the advantage in combat against lighter troops that were caught off-guard or foolish enough to engage the heavier Jaguar Warrior. These warriors wore jaguar headpieces and clothing that represented jaguar fur. The jaguar was chosen as the totem for warriors because it was the fiercest predator in the Central American jungles. In combat, they used an obsidian-bladed sword known as a macana. Although it lacked the penetration power of steel weapons, the macana was able to keep a razor-sharp edge. The best of the Jaguar Warriors were promoted to Elite status. These were veterans of demonstrated skill who carried the best weapons and were the best fighting soldiers available."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Jaguar Warriors have 0 pierce armor.",
+    "Jaguar Warriors train in 20 seconds.",
+    "Jaguar Warriors have 50 hit points.",
+    "Aztec military units are created 18% faster.",
+    "Elite Jaguar Warriors have a +10 attack bonus against Infantry."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Jaguar Warriors have 1 pierce armor.",
+    "Elite Jaguar Warriors have a +11 attack bonus against infantry."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Tracking removed; all infantry receive +2 Line of Sight from the Feudal Age instead.",
+    "With update 42848, Jaguar Warriors train in 12 seconds.",
+    "With update 37650, Aztec military units are created 11% faster."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005, Jaguar Warriors have 65 hit points."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 81058, Jaguar Warrior have 2 pierce armor."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283, Aztec military units are created 15% faster."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "(Elite) Jaguar Warrior attack was increased from 10 (12) to 15 (19).",
+    "(Elite) Jaguar Warrior attack bonus vs. infantry was decreased from +10 (+11) to +5 (+6).",
+    "(Elite) Jaguar Warrior attack bonus vs. Condottiero was decreased from +10 to +5 (+6).",
+    "Gains an ability whereby its attack increases by 1 for every unit killed up to 4 units."
+   ]
+  }
+ ],
+ "trivia": [
+  "In the HD Edition, despite being introduced in The Conquerors, Jaguar Warriors are shown with a The Age of Kings icon in the Scenario Editor.",
+  "In the Aztec army, a Jaguar Warrior ōcēlōtl and an Eagle Warrior cuāutli ranked equally and was also known as cuāuhocēlōtl (from stem cuāuh- \"eagle\" and ocēlō \"jaguar\"). To become a cuāuhocēlōtl, a warrior must capture at least four captives. The distinction between the two meritocratic orders is that Jaguar Warriors were born either commoners (macehualtin) or nobles, while Eagle Warriors were only highborn (pipiltlin). In Medieval Europe, the closest analogy to an Aztec Jaguar Warrior is a knight who had been born a commoner, and the closest Medieval European anology to an Eagle warrior is a knight who belonged to a knightly or a noble family. However, even though medieval European knighthood might not be inherited, a noble-born or knightly-born youth would be eligible for knighthood after finishing at least 14 years of military training in other noble households; meanwhile, a common-born youth must procure whatever means necessary to train himself and might at most become a man-at-arms, unless his performances were so outstanding that a noble decided to dub him knight.",
+  "The four-tier system of ranks bestowed to Aztec warriors capturing enemies is referenced in the new ability of the Jaguar Warrior, which caps out at defeating four enemy units.",
+  "The new ability introduced for Jaguar Warriors with update 141935 is also the same as the ability introduced with update 14.43676 in Age of Empires III for the Jaguar Prowl Knight, the Hadjuk, the Northern Musketeer, and the French Halberdier and Musketeer after sending French Royal Army, embracing the concept of combat promotions. This ability for the Jaguar Warrior represents the real system of Aztec warriors rising in rank as they capture live prisoners for sacrifice.",
+  "Elite Jaguar Warriors with Garland Wars and with 4 military units defeated have the highest attack of any melee unit the game, at 31 attack.",
+  "Before update 42848, the Jaguar Warrior was one of the least used unique units. The Aztecs have concrete answers when facing with infantry rushes, such as fully upgraded Champions and siege weapons. Also, despite their civilization bonus, the production for them is still too slow. The non-Elite one is much weaker than the Elite, making the adjustment for the training time, and the improvement for the non-Elite one.",
+  "After update 141935, the Jaguar Warrior gains a new ability of gaining extra attack for each defeated military unit, up to +4, while also gaining a larger base attack, but having the attack bonus against infantry reduced, making them more generalist in melee combat.",
+  "Before the Definitive Edition, the Jaguar Warrior's shield had a different design which closely resembles the current Aztec civilization icon added in Definitive Edition, which also changed the pattern on the shield to another design which is also present in the shields of the (Elite) Eagle Warrior, and both can be found in the Codex Mendoza. The Aztec icon can be seen in the shields of the Xolotl Warrior and Itzcoatl.",
+  "Since update 141935, Elite Jaguar Warriors receive a unique model, complete with a full body suit (tlahuitzli) in the pattern of a jaguar (ocelototec) and a pamitl banner, and the pattern in their shield changed to be the same as the Aztec civilization crest."
+ ]
+}

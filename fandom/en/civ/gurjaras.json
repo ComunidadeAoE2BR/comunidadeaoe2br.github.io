@@ -1,0 +1,82 @@
+{
+ "tipo": "civ",
+ "titulo": "Gurjaras",
+ "url": "https://ageofempires.fandom.com/wiki/Gurjaras",
+ "visao": [
+  "The Gurjaras are a South Asian/Indian civilization introduced in Age of Empires II: Definitive Edition - Dynasties of India. They represent the Gurjar peoples of the medieval region of Gurjaradesha, dynasties like the Gurjara-Pratihara dynasty, Chahamanas, and medieval Rajputs. In the game, they focus on light cavalry and camels. The Gurjaras are one of the most mechanically complex civilizations.",
+  "The Gurjaras focus on mounted units, as both of their unique technologies, the team bonus, and one civilization bonus are geared to encourage training mounted units. They lack Blast Furnace, but their mounted units do more bonus damage due to their civilization bonus. They can train the Shrivamsha Rider at the stable which is a fast cavalry with the ability to dodge ranged attacks, which not only helps against archer and gunpowder units, but also siege units. The Castle Age unique technology is one of the best economic-military effects in the game, since it reduces the food cost of all military units by 25%, which in isolation means +33.3% food. The Imperial Age unique technology gives more durability to their Elephant Archers and Camel Riders, which are also created faster due to their team bonus. Their siege weapons are slightly above average, as their Siege Elephants are the fastest at tearing down buildings, and they also have access to Bombard Cannons. Though, lacking Siege Engineers limits the viability of Onagers and Heavy Scorpions. Their foot units are very lacking, as they have one of the weakest Barracks, with no Champions, Squires, and not even Pikemen. Their archers are average at best, lacking Ring Archer Armor and Arbalesters, making their archer units vulnerable against enemy ranged units. Therefore, they only have Hand Cannoneers and Chakram Throwers as viable foot soldiers in the late game. Their navy and Monks are reliable in the early game, but missing some essential technologies in the late game makes them mediocre. Their defenses are unremarkable as they lack Arrowslits and Bombard Towers. Their economy is overall good with proper management, especially in the early games, because of getting more Berry Bushes they can collect, and the ability to garrison herdables to generate food automatically. Their Fishing Ships will be relatively safer in case of an attack due to being able to garrison in their own Docks. However, their bonuses only focus on food, and have poor lack late-game economy due to lacking Two-man Saw and Guilds."
+ ],
+ "bonus": [
+  "#uu",
+  "Chakram Thrower: Light infantry with a ranged melee attack and pass-through damage.",
+  "Shrivamsha Rider: Light cavalry which can dodge projectile attacks.",
+  "Camel Scout: Unique precursor to the Camel Rider.",
+  "#ut",
+  "Kshatriyas: Military units cost -25% food.",
+  "Frontier Guards: Camel Riders and Elephant Archers +4 melee armor.",
+  "#cb",
+  "Start the game with a Camel Scout.",
+  "Starts with 2 Forage Bushes with 175 food each under the Town Center.",
+  "Can garrison Mills with herdable animals to produce food.",
+  "Mounted units deal +20%/+30%/+40% bonus damage in the Feudal/Castle/Imperial Age.",
+  "#tb",
+  "Camel and elephant units are created 25% faster."
+ ],
+ "historia": [
+  "After the collapse of the Gupta Empire in the 6th century AD, its former possessions fragmented into a patchwork of successor states ruled by various chieftains and dynasties. During the 8th century, a king named Nagabhata took command of the region, inaugurating the Pratihara dynasty – also known as Gurjara-Pratihara for the region that the Pratihara kings ruled. The Pratiharas participated prominently in the Kannauj Triangle rivalry, fighting the Rashtrakutas and Bengali Palas for control of Kannauj and the lands surrounding it.One especially noteworthy monarch, Mihira Bhoja, expanded the Pratihara realm throughout all of Gujarat and beyond. Various sources describe his prowess as a ruler and the vastness of his armies, making specific reference to a cavalry force riding Shrivamsha horses, a breed noted for their elite levels of speed, endurance, and agility. The Pratihara kings also had to contend with increasingly large Muslim invasions across the Hindu Kush. While initially successful in fending them off, the Pratihara realm suffered from a process of attrition brought on by these various conflicts and weakened considerably over time. The dynasty's death knell rang in the early 11th century when Mahmud Ghaznavi's armies sacked Kannauj, displacing the Pratihara ruling family. The Pratiharas were not the only noteworthy players in northwestern India at this time. Also figuring into the power struggle over this fruitful region were the Chandelas (9th-13th centuries), Paramaras (9th-14th centuries), Solankis (10th-13th centuries), and Soomros of Sindh (11th-14th centuries). These and several other states contributed to a vast amount of cultural, linguistic, and religious variety in this part of the world. Their differences at times bred rivalry, but more often this remarkable diversity was an emblem of cultural transfer and convergence, with conflicts being primarily politically motivated. During the 12th century, much of north and northwestern India came under the hegemony of Prithviraj Chauhan of Ajmer, a powerful ruler in Rajputana. Prithviraj, whose story survives principally in the epic Prithviraj Raso, put down a relative's revolt, subdued several neighboring states, and married Sanyogita, the daughter of his rival Jayachandra. This union had disastrous consequences, as a jealous advisor conspired with Jayachandra to overthrow Prithviraj by inviting the zealous armies of Muhammad Ghori to invade. Although Prithviraj initially held off the waves of Ghorid invaders, he was slain and his kingdom then succumbed to conquest. Muhammad Ghori's successor, Qutb al-Din Aibak, went on to found the Delhi Sultanate in 1206. The Delhi Sultanate overextended itself, leading several regions to splinter off during the 14th and 15th centuries. Three prominent powers during this time were the Gujarat and Malwa Sultanates, and the Sisodias of Mewar, all of which retained power until the rise of the Mughal Empire. While Gujarat and Malwa fell to the Mughals during the 16th century, Mewar survived somewhat longer thanks to the efforts of its valiant ruler, Maharana Pratap, who fought the Mughals to a stalemate. His successors took up the fight, but after further military impasses negotiated an agreement, retaining autonomy while recognizing Mughal supremacy."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "As a civilization bonus, Guarjara Docks can be garrisoned with up to 10 allied Fishing Ships. Garrisoned Docks do not fire arrows.",
+    "Originally, mounted units have +50% bonus damage. With update 66692, they have +40% bonus damage. With update 73855, mounted units deal +20%/+30%/+40% bonus damage in the Feudal/Castle/Imperial Age respectively. With update 78174, rounding errors on the attacks were resolved.",
+    "Upon release, (Elite) Shrivamsha Riders could dodge 5 (7) projectiles in 15 seconds. With update 66692, they can dodge 5 (7) projectiles in 20 seconds. As a bug fix, (Elite) Shrivamsha Riders can now dodge the nearby blast damage of projectiles.",
+    "Upon release, the Elite Shrivamsha Rider upgrade cost 800 food, 600 gold. With update 66692, it costs 850 food, 500 gold.",
+    "With update 66692, the food generation from garrisoned herdables utilize a logarithmic formula instead of a linear formula.",
+    "Originally, Chakram Throwers had 50% pass-through damage like other units. With update 73855, it was changed to 100%.",
+    "Originally, (Elite) Chakram Throwers had 5 (6) attack. With update 73855, it was reduced to 3 (4).",
+    "With update 73855, Elite Chakram Throwers have +1 attack vs Infantry. With update 78174, they receive the intended +1 vs Condottieri.",
+    "With update 73855, Shrivamsha Riders cannot block splash damage of nearby units anymore.",
+    "Originally, Kshatriyas cost 200 food, 400 gold. With update 81058, Kshatriyas costs 500 food, 450 gold.",
+    "Upon release, (Elite) Shrivamsha Riders cost 70 food, 20 gold. With update 81058, they cost 70 food, 30 gold.",
+    "Upon release, (Elite) Shrivamsha Riders have 1.75 reload time. With update 81058, they have 2 (1.9) reload time."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, food from Starting Forage Bush civilization bonus increased from 125 to 175 each."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, all civilizations can garrison Fishing Ships in Docks, adding arrows to the Dock, and Docks can be garrisoned with Fishing Ships civilization bonus reworded to Docks have +5 garrison capacity (total number unchanged). The additional Fishing Ships do not add additional arrows."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872, Docks +5 garrison capacity civilization bonus removed."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Gurjara civilization icon is an Indian dhal (shield) with the Hindu Dharma Wheel painted on the middle. Prior to release, the icon had an Om written in Devanagari script instead of the Dharma Wheel. Both symbols were part of the Indian civilization icon before Dynasties of India.",
+  "The Indian dhal (shield) is borne by of one of the Gurjara unique units, the Shrivamsha Rider.",
+  "The Gurjara user interface image is based on a 9th to early 10th century statue of the gods Shiva and Parvati from the Gurjara-Pratihara dynasty of Kannauj.",
+  "The Gurjara Wonder's model is based on the modern reconstructed Somnath temple. The original temple's model, which was destroyed by Mahmud Ghazni in the 11th century, is not fully known.",
+  "The Gurjaras are the only civilization to receive a campaign previously used by a different civilization.",
+  "The Gurjaras are the second civilization to not have any upgrades for their Spearman line (the first being the Turks). They are also the only civilization to have access to Hussars and Bloodlines, but lack Blast Furnace.",
+  "The Gurjaras seem to be designed for experienced players who are familiar with several gameplay features in both Star Wars Galactic Battlegrounds and Starcraft. Star Wars Galactic Battlegrounds was designed by Ensemble Studios and uses the same game engine as Age of Empires II.",
+  "The ability to garrison herdable animals in Mills for a trickle of infinite food is similar to the Animal Nursery building seen in Star Wars Galactic Battlegrounds.",
+  "The ability of the Shrivamsha Rider to \"dodge\" projectiles is similar to the \"shield\" mechanic of units in Star Wars Galactic Battlegrounds and Protoss units in Starcraft.",
+  "The Gurjaras are the only civilization that have access to Elephant Archers, but not Battle Elephants. The Gurjaras are also the second civilization to have access to both an elephant unit and Heresy, after the Malay.",
+  "The Gurjaras are the only civilization to have access to elephant units but not Faith.",
+  "The Gurjaras are the only civilization with access to three unique units (although only two are available simultaneously), the second with a unique unit available in the Feudal Age (after Sicilians), and the only to have a unique unit as the starting scout unit.",
+  "The Gurjaras are the only civilization with no fully upgraded units of any kind. This is compensated by their unique technologies and bonuses, and also by the fact that their unique units need fewer technologies to reach their maximum potential (as unique unit balance is separate from common units one: for example, when Lithuanians lost Blast Furnace, their Leiciai got extra attack, so it was a buff for the unit and a nerf for the Lithuanians' generic infantry and cavalry).",
+  "The Gurjaras' team bonus is the most confined in the number of civilizations: only 18 other civilizations have access to camel units, elephant units, or both.",
+  "The following heroes available in the Scenario Editor are themed on the Gurjaras: Chand Bardai, Prithvi, Prithviraj, Sanyogita, and Mihira Bhoja."
+ ]
+}

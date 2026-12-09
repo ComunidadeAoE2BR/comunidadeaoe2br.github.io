@@ -1,0 +1,77 @@
+{
+ "tipo": "unidade",
+ "titulo": "Arambai",
+ "url": "https://ageofempires.fandom.com/wiki/Arambai",
+ "visao": [
+  "The Arambai is the unique unit of the Burmese in Age of Empires II HD: Rise of the Rajas. It is a Conquistador-type ranged cavalry unit which throws darts at enemies.",
+  "Arambai can be upgraded to Elite Arambai in the Imperial Age.",
+  "The Arambai is a ranged cavalry that is stronger in groups. It throws darts that cause a lot of damage compared to other ranged units, though less than a Conquistador's shot. Their speed and Rate of Fire make them well-suited for hit-and-run tactics, but their accuracy and range are abysmal, it has the second worst accuracy in the game; only the Trebuchet when attacking units has worse accuracy. These characteristics make Arambai similar to mounted archers, but require different tactics.",
+  "The Arambai is comparatively more robust than the Burmese Cavalry Archer. Though the Burmese lack two archer armor technologies, Arambai can withstand attacks with their innate 1 (2 for Elite) pierce armor, supplemented by Parthian Tactics. It's still best not to get hit, as it is not suited for soaking damage like most mounted archers. At the Blacksmith, it only benefits from Padded Archer Armor. It is also affected by Ballistics and Chemistry.",
+  "Due to the accuracy and range of Arambai, or more correctly the lack thereof, hit-and-run tactics with a handful of troops is inappropriate for them. The lower the number of enemies, the worse it is. However, if their darts miss their original target and land on another enemy, it will cause full damage, unlike the halved damage most other projectiles would do in this case. This makes massed Arambai strong against units that are clumped up together.",
+  "Because of their high pierce attack, several archer-resistant units, most notably excluding rams, Armored Elephants, unpacked Trebuchets and Siege Towers, lose their advantage. Their high attack is not dampened much by mildly archer-resistant units like the Eagle Warrior, Ghulam, Champi Warrior, and Tarkan, and still does okay against the Huskarl, siege units, buildings, and ships.",
+  "In normal combat situations, Arambai can provide ranged support with their high damage. In this case, cavalry, especially Battle Elephants, should escort Arambai to soak damage, while the strong Burmese infantry and Monks can assist the Arambai by killing or converting counter-units respectively.",
+  "Arambai are heavily enhanced by micro. While they will do decent as a backline unit, with micro they can beat almost everything. They can kill groups of archers in seconds due to the archers' low hit points if the Arambai get close to reduce the detrimental effects of their low accuracy.",
+  "All in all, Arambai are powerful units capable of dealing high amounts of damage, but are also lost fairly easily because lots of units counter them well. Therefore, they should always be used with caution as losses can prove quite costly."
+ ],
+ "historia": [
+  "Arambai is the name of a dart-like weapon with a sharp point at the tip and feathered tail at the grip. It was the secret weapon of the Meiteis, the main community of Manipur in easternmost India. Arambai were carried in a quiver strapped near the horse saddle, and were tipped with poison in time of war. The arambai-carrying horsemen would gallop in, throw their arambai, and depart before the enemy could react. Today, the art of arambai is still practiced by local people of Manipur during the Kwak Jatra festival."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "The (Elite) Arambai has a Rate of Fire of 2.",
+    "Initially, Manipur Cavalry gives (Elite) Arambai +6 attack against All Buildings. With patch 5.3, the bonus is spread over the two building classes (building and Standard Buildings) equally.",
+    "Initially, (Elite) Arambai have 18 (20) attack and move at a speed of 1.35. With patch 5.7, they have 17 (19) attack and move at a speed of 1.3.",
+    "Initially, Elite Arambai have +2 armor against anti-Cavalry Archers attacks. With patch 5.7, that bonus armor was removed.",
+    "Initially, (Elite) Arambai cost 50 wood, 60 gold. With patch 5.8, they cost 80 wood, 60 gold.",
+    "Attack delay reduced from 0.7 to 0.6 seconds (unspecified in patch notes).",
+    "(Elite) Arambai train in 21 seconds.",
+    "(Elite) Arambai are unaffected by Parthian Tactics and Chemistry.",
+    "The Elite Arambai upgrade costs 1,100 food, 675 gold."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "With update 34699, (Elite) Arambai cost 75 wood, 60 gold.",
+    "With update 37650, Manipur Cavalry gives +6 attack against Standard Buildings and no attack against All Buildings.",
+    "With update 42848, the (Elite) Arambai has a Rate of Fire of 2.2. With hotfix 43210, the Elite Arambai has a Rate of Fire of 2."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 44725, (Elite) Arambai have 12 (15) attack, the non-Elite Arambai has a Rate of Fire of 2, and stray shots do full (instead of half) damage to the unit they hit."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "With update 56005, Manipur Cavalry no longer benefits Arambai."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, (Elite) Arambai train in 18 seconds.",
+    "With update 73855, Parthian Tactics also affects (Elite) Arambai.",
+    "With update 81058, the Elite Arambai upgrade costs 1,000 food, 750 gold."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, (Elite) Arambai now properly affected by Chemistry instead of only using a graphic change to the projectile. Elite Arambai attack reduced from 15 to 14."
+   ]
+  }
+ ],
+ "trivia": [
+  "They belong to the Meitei people (also known as Manipuris, after the state of Manipur on the Indian-Burmese border), who speak a Sino-Tibetan language related, among others, to Burmese and Mandarin as well as other Chinese varieties like Cantonese, Wu, Min, etc.",
+  "While they serve the Burmese civilization, the Kingdom of Manipur (also known as Kingdom of Kangleipak) was, in reality, often enemies with the Toungoo Empire, having had to stave off multiple Burmese invasions. It was not until much later, during the 17th-18th centuries long after Bayinnaung's death, that Manipur Cavalry served in the Burmese cavalry. Furthermore, the Burmese Manipuris fought primarily as lancers. However, the traditional primary arm for the Burmese cavalry was a short javelin that was used similarly to the Arambai.",
+  "Arambai are one of just three mounted units in the game to attack with a thrown weapon (next to the Mameluke and the Genitour).",
+  "Arambai are also unaffected by Thumb Ring. It does not matter in standard games, since the Burmese lack the technology.",
+  "Arambai are the only non-siege and non-gunpowder land military units that do not benefit from offensive Blacksmith technologies.",
+  "In a guide for learning the usability of the Blacksmith technologies, the Arambai was mentioned in conjunction with gunpowder units, but is not described as a gunpowder unit: \"Additionally, Arambai, which throw darts, are only affected by the armor upgrades.\""
+ ]
+}

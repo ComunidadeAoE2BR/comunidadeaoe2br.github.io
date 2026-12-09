@@ -1,0 +1,84 @@
+{
+ "tipo": "unidade",
+ "titulo": "Petard (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Petard_(Age_of_Empires_II)",
+ "visao": [
+  "The Petard is a siege unit in Age of Empires II: The Conquerors that can be trained at the Castle and Krepost. Petards are faster than most siege units and explode upon impact with their target, capable of dealing a devastating amount of damage against walls, structures, and siege weapons.",
+  "Petards are most effective at quickly taking down buildings, and sometimes enemy siege. Although Petards do deal blast damage as their primary means of attack suggests (that is, they explode), they do so in a very small area - the same area that a Cataphract with Logistica or War Elephant does. Ranged units are a danger to them, as they can easily kill Petards without receiving damage.",
+  "A good use for Petards is neutralizing key enemy buildings or siege units near the player's Castles in the Castle Age. They are also an excellent choice for quickly breaching walls, taking only two to destroy a piece of Stone Wall. However, they are not cost-effective against buildings, especially when compared to other siege units. They are sometimes used in the Sudden Death game mode to quickly take out the starting Town Center, or Regicide to destroy the garrison location of the King to expose him to units that can kill him.",
+  "When used (especially against Castles), it is important to line them in staggered formation. That way, they take less damage from the volleys of arrows since every volley only damages one Petard."
+ ],
+ "historia": [
+  "The primary use of gunpowder during the Middle Ages was as a propellant in firearms and cannon, but it eventually found use as an explosive also. Explosive charges, called petards, could be used to damage or blow down castle gates and other obstructions. The word petard comes from a French word for breaking wind. In very dangerous situations, an armored man would carry the petard to the point of attack and light the fuse. If the fuse malfunctioned or the charge went off prematurely for any reason, the bombardier was \"hoisted by his own petard,\" which explains a phrase still used today when a plan or operation backfires."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Petards cost 80 food, 20 gold.",
+    "Aztecs: Petards are created 18% faster."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Petards cost 65 food, 20 gold."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Portuguese: Petards cost -15% gold."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Aztecs: With update 37650, Petards are created 11% faster.",
+    "Portuguese: With update 39284, Petards cost -20% gold. With update 42848, technologies that benefit Petards are researched 30% faster."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilians: First Crusade introduced. With update 47820, First Crusade makes Petards more resistant to conversion."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Portuguese: With update 73855, technologies that benefit Petards are researched 25% faster as a team bonus.",
+    "Inca: With update 81058, Petards cost -25%/-30% food in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311, Siege Engineers increases Petard bonus damage against the Castles and Walls and Gates armor classes.",
+    "Inca: With update 99311, Petards cost -20%/-25% food in the Castle/Imperial Age."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Aztecs: With update 125283, Petards are created 15% faster."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Bulgarians: With update 162286, Petards can be trained at the Krepost as well."
+   ]
+  }
+ ],
+ "trivia": [
+  "Petards and Saboteurs do not use attacking voice clips.",
+  "The model of the Petard existed before its release in the form of the Saboteur's model.",
+  "The Petard is the only military unit without any armor class. Hence, it does not take bonus damage.",
+  "When a Petard is used to blow up a structure or unit, it does not count in the player stats as a unit lost.",
+  "The Petard is the highest-bonus-damage-dealing trainable unit.",
+  "The Petard is usually anachronistic: while suicide attacks are not utterly unheard of in medieval history, the use of gunpowder in suicide attacks postdates most of the timeframe covered by the game.",
+  "The anachronism is made more egregious in scenarios that occur before the advent of gunpowder, where Petards are routinely left available. Another gunpowder unit that often exists in such scenarios is the Cannon Galleon, due to it being the only long-ranged siege ship before Return of Rome. In the Definitive Edition, this unit has since been often replaced by the Dromon or Catapult Galleon where applicable.",
+  "Most religions (especially Christianity, and especially in the Middle Ages) strictly forbid suicide and deny those who commit it entry into heaven, and back then, it was universally taken seriously. Perhaps the church could make exceptions for acts of self-sacrifice in wartime, but the use of \"kamikaze\" in European countries would have been a rare occurrence. However, such a step was possible for sinners who, despite having no prospect of heaven anyway, dreamed of achieving earthly repentance through sacrifice."
+ ]
+}

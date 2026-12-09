@@ -1,0 +1,88 @@
+{
+ "tipo": "unidade",
+ "titulo": "Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Archer_(Age_of_Empires_II)",
+ "visao": [
+  "The Archer is a foot archer unit in Age of Empires II that can be trained at the Archery Range. Despite having low attack, hit points, and armor, it compensates for that by having a ranged attack, which can easily decimate most enemy infantry given equivalent upgrades.",
+  "Archers are extremely proficient raiding units in the Feudal Age due to their ranged attack. With it, they can easily pick off enemy infantry such as Men-at-Arms or Spearmen and disrupt the enemy's economy by harassing their Villagers. However, they are extremely ineffective against all buildings, Scout Cavalry, and Skirmishers. Archers often are the Feudal Age rush unit of choice, because they are the most effective Feudal Age unit against Villagers (thanks to their range, allowing for quick kills, and negating small quick-Walls) and they do not cost food, allowing the player to stockpile food for advancing to the Castle Age. However, because they require more investment and higher numbers than Men-at-Arms or Scout Cavalry, most civilizations will open with the latter units during the early stages of the Feudal Age.",
+  "The Feudal Age counters to Archers (Scouts and Skirmishers) are quite food intensive, delaying the defending player's Castle Age advance substantially, if they are not prepared for it. Mid-sized to large groups of Archers make extremely good early harassment soldiers due to the absence of Knights on both sides. It can still be effective mid-game, but its power rapidly diminishes with the introduction of not only Knights, but also Scorpions and Mangonels. Many early rush strategies like the tower rush can become more successful if supported with Archers as they can garrison in the attacking Towers and increase the number of arrows fired.",
+  "Their ranged attack can also prove helpful when defending from an early raid. When garrisoned inside Watch Towers or placed behind a Wall, they can be very effective."
+ ],
+ "historia": [
+  "The bow remained an important military weapon after the fall of Rome, although less so in areas of Europe covered by dense forests. Archers could fight from a distance, from behind walls or other cover, and from ambush. They were usually not decisive in battle on the attack because they could not physically take ground from the enemy like infantry could. They acted mainly as defensive troops and as light troops that disrupted enemy formations prior to the decisive moment when the armies clashed hand-to-hand. If barrages of arrows could cause casualties and drain the fighting spirit of the enemy prior to the clash, friendly troops had a better chance of breaking the will of the enemy and being victorious. Archers were also very useful when both defending and attacking a castle."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Archers train in 27 seconds.",
+    "The Crossbowman upgrade costs 125 food, 75 gold.",
+    "Archers do not have a special attack bonus against Spearmen."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Archers train in 35 seconds.",
+    "Archers receive an attack bonus of +2 against Spearmen. With patch 1.0b, it was increased to +3."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italians: Pavise does not affect Archers.",
+    "Maya: Obsidian Arrows introduced. It gives Archers +4 attack against Standard Buildings."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italians: Pavise affects Archers.",
+    "Maya: Obsidian Arrows gives Archers +6 attack against Standard Buildings. With patch 4.8, Archers also gain +6 attack against Stone Defense."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Persians: Kamandaran introduced, making Archers cost 50 wood. With update 34699, Kamandaran makes Archers cost 60 wood."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: Obsidian Arrows removed."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 66692, the Crossbowman upgrade costs 175 food, 125 gold."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283, the Crossbowman upgrade costs 175 food, 100 gold."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Italians: With update 141935, Pavise is removed, and its effect is now a civilization bonus."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "With update 162286, Kamandaran makes Archers cost 50 wood."
+   ]
+  }
+ ],
+ "trivia": [
+  "In terms of wood, the units from the Archer line are the cheapest archers in the game.",
+  "With 30, the Archer has the fewest hit points of all military units, tied with the Skirmisher and the Karambit Warrior; the Villager is the only trainable unit with less hit points (25 without Loom).",
+  "The Archer line units are the only common archer units that have no base melee armor or pierce armor.",
+  "In pre-release versions of Age of Empires II, Archers and Crossbowmen were two separate lines. Archers were trash units that were cheap, fast firing, inaccurate, and weak, and consisted of the Archer itself and the Composite Archer. Crossbowmen were expensive, cost wood and gold, slower firing, more accurate, and gave a high damage output.",
+  "In real life, an archer's training consumes more time and resources than a crossbowman's."
+ ]
+}

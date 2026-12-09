@@ -1,0 +1,124 @@
+{
+ "tipo": "unidade",
+ "titulo": "Light Cavalry (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Light_Cavalry_(Age_of_Empires_II)",
+ "visao": [
+  "The Light Cavalry is a light cavalry unit in Age of Empires II that can be upgraded from the Scout Cavalry at the Stable once the Castle Age is reached.",
+  "It is a fast unit with resistance to conversion that excels at taking down Monks and siege weapons, and is good vs archers. However, its combat abilities against other melee units such as heavy cavalry units, camels, or infantry is severely limited.",
+  "Light Cavalry cost only food to create, making them a viable alternative if the player is low on other resources. The entire Scout Cavalry line has the same Line of Sight. They all receive a +2 bonus to their Line of Sight upon every Age advance, for a total of 10 Line of Sight in the Imperial Age. All Light Cavalry have a special toggle-able Auto Scout ability. Light Cavalry also cannot attack timid huntables like Deer, which before an update[When?] was a restriction only on the starting Scout Cavalry.",
+  "The Light Cavalry has an exceptionally high Line of Sight and movement speed, and solid pierce durability, but poor combat skills. Against groups of siege weapons, Elite Skirmishers, or Monks, they have the speed and attack needed to run down and kill groups, though combat with melee units should be avoided.",
+  "As an upgrade, the Light Cavalry has +15 hit points, +2 attack, and +4 anti-Monk attack, which for its low cost makes it very valuable.",
+  "In the Castle Age, the Light Cavalry is generally outclassed by the Knight, thanks to the latter's much better stats. As gold becomes more valuable, however, the Light Cavalry becomes useful as a raiding unit due to its low cost."
+ ],
+ "historia": [
+  "As Middle Age armies grew larger and campaigned farther afield, the importance of scouting grew. Many civilizations developed light cavalry, an improvement on scout cavalry, for this role. Light cavalry were better trained and better equipped for fighting. In battle they could be used to harass or charge enemy infantry or support their own knights in a charge. Light cavalry wore only partial armor and a shield and fought most commonly with a spear. Civilizations that could not afford extensive armor for warriors, such as barbarian groups from the East, put large contingents of light cavalry into the field."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Light Cavalry are affected twice by Husbandry (1.1 ∗ 1.1 = 1.21 {\\displaystyle 1.1*1.1=1.21} movement speed multiplier) – directly as a unit and indirectly as a part of the Cavalry unit class. Scout Cavalry are a part of the Scout unit class and thus are only affected once by Husbandry (directly as a unit).",
+    "Light Cavalry have a conversion resistance level of 3 (which reduces the chances of conversion from the standard 25% to 8%)."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Light Cavalry have a conversion resistance level of 8 (which reduces the chances of conversion from the standard 25% to 3%).",
+    "Light Cavalry receive an attack bonus of +10 against Monks.",
+    "Husbandry affects Light Cavalry only once (1.1 movement speed multiplier).",
+    "Hussar upgrade introduced.",
+    "Bloodlines introduced.",
+    "Heresy introduced.",
+    "Franks: Light Cavalry are generic."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Franks: Chivalry introduced.",
+    "Magyars: Light Cavalry are 10% cheaper.",
+    "Indians: Light Cavalry are generic."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Berbers: Initially, Light Cavalry were 20% cheaper from the Castle Age on. With patch 4.8, the bonus was staggered to 15%/20% in the Castle/Imperial Age.",
+    "Franks: Light Cavalry benefit from the civilization bonus and have +20% HP."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Burmese: Initially, Manipur Cavalry gives Light Cavalry +6 attack against All Buildings. With patch 5.3, the bonus is spread over the two building classes (building and Standard Buildings) equally.",
+    "Magyars: With patch 5.5, Light Cavalry are 15% cheaper."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgarians: With update 42848, Blacksmith upgrades that benefit Light Cavalry cost -50% food.",
+    "Bulgarians (team bonus): Initially, Blacksmiths work 50% faster. With update 42848, Blacksmiths work 80% faster.",
+    "Burmese: With update 37650, Manipur Cavalry gives Light Cavalry +6 attack against Standard Buildings and no damage against All Buildings.",
+    "Cumans: Initially, Light Cavalry move 10% faster. With update 34055, the bonus was staggered to 10%/15% in the Castle/Imperial Age and Cumans lost access to Husbandry.",
+    "Indians: With update 42848, Light Cavalry have +1/+2 pierce armor in the Castle/Imperial Age. Indians lose access to Plate Barding Armor.",
+    "Lithuanians: Initially, Light Cavalry gained +1 attack for each garrisoned Relic, up to +5. With update 34055, this bonus no longer affects Light Cavalry. The Hussar upgrade is available.",
+    "Portuguese: With update 42848, technologies are researched 30% faster.",
+    "Tatars: Initially, researching Silk Armor gives Light Cavalry +0 melee / +1 pierce armor. With update 42848, researching Silk Armor gives Light Cavalry +1 melee / +1 pierce armor.",
+    "Turks: With update 42848, Light Cavalry have +1 pierce armor."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilians: Light Cavalry resist 50% bonus damage."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "The Winged Hussar upgrade is introduced.",
+    "Lithuanians: The Hussar upgrade is swapped for the more powerful Winged Hussar upgrade.",
+    "With update 56005, Light Cavalry have the standard conversion resistance (level 0), but take +4 minimum seconds to convert.",
+    "Burmese: With update 56005, Manipur Cavalry gives Light Cavalry +5 attack against Archers, while losing their attack bonus vs. Standard Buildings."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjaras: Initially, mounted units had +50% bonus damage, so their Light Cavalry had additional +5 attack vs. Monks. With update 66692, the bonus was reduced to +40%, so their Light Cavalry have additional +4 attack vs. Monks. With update 73855, the bonus was reduced to +30% in the Castle Age, so the additional bonus was reduced to +3 in that Age.",
+    "Sicilians: With update 66692, Light Cavalry resist 33% bonus damage.",
+    "Bengalis: With update 81058, Light Cavalry get +2 attack against Skirmishers."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persians: With update 95810, Light Cavalry get 5 gold for each military unit killed. With update 99311, this bonus is removed.",
+    "With Update 99311:",
+    "The Light Cavalry conversion time modifier changed to +3 min/+1 max in-line with other conversion-time related changes, ensuring that they retain the 8 to 10 seconds conversion-time range.",
+    "Light Cavalry gain a conversion resistance level of 2 (which reduces the chances of conversion reduced from standard 38% to 19%)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Poles: With update 125283, the Winged Hussar upgrade costs -50% food."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilians: With update 153015, Light Cavalry resist 40% bonus damage."
+   ]
+  }
+ ],
+ "trivia": [
+  "With 14 attack, the Malian Light Cavalry with Farimba is tied with the Elite Magyar Huszar with Corvinian Army for the second highest attack among all trash units, only behind the Malay Two-Handed Swordsman with Forced Levy (with 16 attack).",
+  "His icon shows him holding his sword in his left hand, while he holds it in his right hand in-game.",
+  "The Light Cavalry is the first of only four units to upgrade into two different units, via the Hussar or the Winged Hussar. The only other units that can upgrade into two different units are the Long Swordsman, the Cavalier, and the Fire Ship.",
+  "The Light Cavalry is the only unit that moves slower than its predecessor (1.5 vs the Scout Cavalry's 1.55).",
+  "During early development, the Scout Cavalry did not have an upgrade, but instead a standalone unit named Lance Cavalry could also be trained at the Stable. The unit was supposed to resemble Norman Knights as they were depicted in the Bayeux Tapestry. Its model was eventually given to the Light Cavalry in the alpha version, while the Lance Cavalry was cut, though it remains in the game files, albeit with the Camel Rider's sprite. The player starts with multiple Lance Cavalry in the E3 1998 scenario."
+ ]
+}

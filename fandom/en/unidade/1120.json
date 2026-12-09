@@ -1,0 +1,80 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ballista Elephant (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Ballista_Elephant_(Age_of_Empires_II)",
+ "visao": [
+  "The Ballista Elephant is the unique unit of the Khmer in Age of Empires II HD: Rise of the Rajas. It is a cavalry siege unit that fires bolts like a Scorpion. Ballista Elephants are one of only 5 unit types that can cut down trees, the others being the Villager, Trebuchet, the (Siege) Onager, and the Heavy Rocket Cart.",
+  "Ballista Elephants can be upgraded to Elite Ballista Elephants in the Imperial Age.",
+  "The Ballista Elephant's main advantage over the standard Scorpion is their higher degree of self-sufficiency. This is due to a combination of their much higher hit points and no minimum range. Their lack of minimum range also makes them better at micro than Scorpions. Mixing Hussars with the Ballista Elephant is the best way to aid them, as the Hussars give Ballista Elephants the speed and anti-siege support they need.",
+  "While they have the same pass-through damage as Scorpions, the Ballista Elephant's projectile works differently in that it only travels slightly beyond its target before hitting the ground, while the Scorpion's projectile always travels to its maximum range regardless of how far away its target is. This means that if the Ballista Elephant is firing at a close-range target, the projectile will hit the ground fairly early.",
+  "The main competition for the Ballista Elephant is a composition of Elite Battle Elephants and Heavy Scorpions. The Ballista Elephants' main advantage is their lower cost, both in terms of investment and per unit, making them better in 1v1 games. On the other hand, they lack the damage output of Heavy Scorpions, so Elite Battle Elephants and Heavy Scorpions are better in team games.",
+  "As the Ballista Elephant is internally classified as a cavalry unit, there are many differences they have from normal siege units. Monks can heal them and convert them without needing Redemption. They can also garrison in Castles and are affected by Stable technologies and the cavalry armor technologies.",
+  "The main counter to Ballista Elephants is the Onager, as it deals substantial bonus damage against them. Additionally, they take bonus damage from anti-elephant units like Halberdiers and Heavy Camel Riders. However, their lack of minimum range and ranged attack means they can fend off these units to a decent degree if protected. They are also very expensive and are usually not used until the Imperial Age. Rams and Siege Elephants are also very potent counters, as both have high enough pierce armor to nullify the damage done by Ballista Elephants to just 1 per shot, and both have bonus damage against siege weapons, so end up doing severe damage when close to them. Flaming Camels can be good against a large group of them as well due to their blast radius. However, their lack of any pierce armor means some can be destroyed before they reach the Ballista Elephants.",
+  "Unlike the Scorpion, the Ballista Elephant can cut down trees. This can be incredibly useful on maps with dense forests such as Black Forest or Arena, especially considering that they are the only unit available in the Castle Age that can do so. However, this is time-consuming, as only a single tree is cut with each shot."
+ ],
+ "historia": [
+  "The elephant is one of the most important military animals in the Khmer era. The Chinese writer Ma Duanlin claimed that Suryavarman II (1113-1150) had a force of no fewer than 200,000 elephants. Several surviving reliefs from 12th and early 13th centuries also show that the Khmer mounted ballistae or crossbows on elephants, at least experimentally."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Elite Ballista Elephants have 290 hit points.",
+    "(Elite) Ballista Elephants have 8 (9) attack.",
+    "Ballista Elephants' secondary bolts (with Double Crossbow) are not affected by Chemistry.",
+    "Ballista Elephants have -2 cavalry armor, -2 elephant armor, and -2 siege weapon armor.",
+    "Ballista Elephants have a +8 attack bonus vs. ships. With patch 5.8, the Fishing Ship armor class is separated from the ship armor class. Ballista Elephants have the same bonus against the new armor class as they do for the ship armor class."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Chemistry now properly affects Ballista Elephants' secondary bolts.",
+    "Fixed the issue with Ballista Elephant attack being inconsistent.",
+    "Upon release, Ballista Elephant armor technologies were bugged: the non-Elite version only got pierce armor from cavalry Blacksmith technologies, while the Elite version received only melee armor. If the game was started in Post-Imperial (e. g. Death Match), Ballista Elephants would only have their melee armor improved. This bug got fixed later but was not addressed by patch notes."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, (Elite) Ballista Elephants have 10 (11) attack.",
+    "Armor-ignoring attacks could be used against Ballista Elephants, unlike other siege units which were made immune in update 61321. With update 73855, Ballista Elephants are now resistant to armor-ignoring attacks, similarly to ships, other siege units, and buildings.",
+    "With update 81058, Ballista Elephants have 0 cavalry armor, 0 elephant armor, and 0 siege weapon armor. They also gain the heavy siege armor class, with +20 armor."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283, (Elite) Ballista Elephant projectiles are affected by Ballistics."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, (Elite) Ballista Elephants have 9 (10) attack."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, Heavy Siege armor have +10 heavy siege armor. Elite Ballista Elephants have 280 hit points."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, the Fishing Ship armor class is made redundant and Ballista Elephants no longer have any bonus against it."
+   ]
+  }
+ ],
+ "trivia": [
+  "Unlike most other non-suicide siege units, the Ballista Elephant is in the \"Cavalry\" unit class (instead of the \"Ballista\" or \"Siege Weapon\" classes). As consequences of this:",
+  "The Ballista Elephant can be healed by a Monk (instead of having to be repaired by a Villager) or garrisoned in a Castle or an ally's Krepost. It can also be converted without Redemption.",
+  "The Ballista Elephant benefits from Stable technologies and cavalry armor technologies. It does not benefit from melee attack technologies because, unlike other cavalry units, it has no melee attack.",
+  "Even though rams have a high attack bonus against Ballista Elephants, they do not attack them automatically, having to be manually commanded to do so.",
+  "The Ballista Elephant is the only military unit in the Castle Age capable of cutting down trees.",
+  "If a Ballista Elephant attacks its target at melee range, the missiles will not fly straight and cause pass-through damage as usual. Instead, the missiles will just drop onto the first target (similar to arrows from a tower with Murder Holes researched). This is because the projectile spawning area of the unit spawns directly above it, which makes the direction vector vertically downwards.",
+  "Because Ballista Elephant projectiles have an existing dead unit projectile animation (which probably spawns inside the object Ballista Elephant is attacking after the collision occurs), they deal additional +1 damage against buildings (does not affect units). No such \"dead unit\" animations for projectiles exists for other ballista-style units (Scorpions or Caravels).",
+  "Since update 37650 of the Definitive Edition, elephant heads appear peeking out of Transport Ships loaded with 10 Ballista Elephants or other elephant units."
+ ]
+}

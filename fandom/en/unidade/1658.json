@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Serjeant (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Serjeant_(Age_of_Empires_II)",
+ "visao": [
+  "The Serjeant is the unique unit of the Sicilians in Age of Empires II: Definitive Edition - Lords of the West, which is available at Donjons and Castles starting in the Feudal Age. It is an infantry unit with high armor with the ability to construct (and repair) the Donjon, a defensive building similar to the Krepost.",
+  "Serjeants receive free enhancements upon reaching the Castle Age, and can be upgraded to Elite Serjeants in the Imperial Age at both Castles and Donjons.",
+  "Serjeants are a very peculiar infantry, as they are able to build (and repair) Donjons and can be trained in the Feudal Age, unlike any other unique unit. They can be seen as a variant of the Militia line with this peculiar quirk. Indeed, compared to a Man-at-Arms, a Serjeant in the Feudal Age has more hit points, less attack and Line of Sight, and better melee and pierce armor. Still, Serjeants cost more than Men-at-Arms and need to be trained at a Donjon in the Feudal Age (which costs 50 wood, 175 stone each, so it is a substantial investment).",
+  "Their ability to build Donjons enables Sicilians to perform a very peculiar strategy called Donjon drop or Donjon rush, and it can be done in the Feudal Age if the player has gathered stone beforehand (at least another 50 stone for making a second Donjon). For performing this, the player must go with few Villagers near an opponent's settlement, create the first Donjon, and then start spawning Serjeants, which should also create more Donjons near the opponent, especially near their main Gold and Stone Mines and their main Lumber Camp. Feudal Age Serjeants construct Donjons 25% slower (take +33% time) than Villagers and Castle Age Serjeants. Also, Donjons can garrison 10 units, but the number of arrows remain the same until the Castle Age. With enough resources, a Donjon drop can snowball quickly, as it does not need the assistance of Villagers, unlike a Castle drop, except for the first Donjon, and although it will be faster if the player continues to use Villagers, it will also be riskier.",
+  "Once the player reaches the Castle Age, Serjeants automatically gain +25 hit points (for a total of 75 hit points), +3 attack (for a total of 8), +2 melee and +1 pierce armor (for a total 4/2 armor). Compared to a Long Swordsman, a Serjeant in the Castle Age is much more resilient against arrowfire and melee attacks, thanks to the extra armor. Still, its attack is a bit weaker than the Long Swordsman, and its attack bonuses are inferior to Long Swordsmen. However, its armor makes this unit more versatile than its Barracks counterpart, since it can be used to defend a location against different types of units (also, all Sicilian land military units have bonus damage resistance vs attack bonuses, so infantry counters are less effective). After the Castle Age, Serjeants must be the infantry of choice for Sicilians, unless the player has a shortage of stone for making Castles or Donjons. However, the Militia line of infantry is still a better counter against Eagle Warriors and buildings, so there are situations in which the player may focus more on the Militia line rather than Serjeants.",
+  "The Elite Serjeants in the Imperial Age continue the trend of being a better armored infantry with less attack than the Militia line. Elite Serjeants' armor and movement speed sits on the middle ground between a Huskarl (which is highly specialized against arrowfire) and a Teutonic Knight (which is highly specialized against melee attack).",
+  "The Sicilian unique technology First Crusade brings a muster of 5 Serjeants from each Town Center (maximum five Town Centers). This technology can still be researched even if the player has reached maximum population and is highly useful for an emergency if the player needs to defend but does not have enough troops. It can also be used to rapidly increase the player's army for a Serjeant raid against an opponent. First Crusade also makes Sicilian units more resistant to conversion, making Monks less effective as a counter to Serjeants.",
+  "Serjeants fare much better than most infantry against their counters, due to their high melee and pierce armor, as well as the reduced bonus damage taken, but there are some units that can deal with Serjeants pretty well without problem. High-melee armor units, such as Teutonic Knights and Boyars can counter Serjeants pretty well. Jaguar Warriors and Samurai can be devastating due to their attack bonuses. Leitis and Dravidians' infantry (Especially the Urumi Swordsman) with Wootz Steel can also counter Serjeants, since their melee armor is useless against them. The Obuchs are in a similar situation. Since their attack removes armor, they will easily erase the advantage of the Serjeants cost-effectively and leave them prone to the attacks of other units. The Liao Dao is another threat to the Serjeant, as the Serjeant armor is useless against the bleeding damage from the Liao Dao's attacks, especially after Lamellar Armor. Despite having their bonus damage reduced, Cataphracts can still effectively deal with an army of Serjeants, due to the trample damage, and their bonus damage is still enormously high for Serjeants, and finally, Battle Elephants and War Elephants destroy them due to their very high hit points, attack and trample damage."
+ ],
+ "historia": [
+  "In the English and French feudal system, a serjeant is someone who performs tenure in return of a duty other than knight service.",
+  "Serjeanty originated in the assignation of an estate in land on condition of the performance of a certain duty other than knight-service, usually the discharge of duties in the household of the king or a noble. It ranged from non-standard service in the king's army (distinguished only by equipment from that of the knight), to petty renders (for example the rendering of a quantity of basic food such as a goose) scarcely distinguishable from those of the rent-paying tenant or socager.",
+  "The word comes from the French noun sergent, itself from the Latin serviens, servientis, meaning \"serving\", the present participle of the verb serviō, \"to serve\", which is related to servō \"to keep, preserve, save, rescue\"."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Originally, Serjeants have 1/2 armor in the Feudal Age, and 3/3 armor and 60 hit points in the Castle Age.",
+    "Elite Serjeants have 4/4 armor and 75 hit points.",
+    "Donjon Serjeants train in 20 seconds.",
+    "(Elite) Serjeants receive -50% bonus damage.",
+    "(Elite) Serjeants have 0.9 movement speed.",
+    "(Elite) Serjeants cost 60 food, 35 gold.",
+    "With update 47820:",
+    "Serjeants have 2/2 armor in the Feudal Age and 65 hit points in the Castle Age.",
+    "Elite Serjeants have 85 hit points."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, Donjon Serjeants train in 16 seconds in the Feudal Age. Starting in the Castle Age, Donjon (Elite) Serjeants train in 12 seconds, matching the train time of (Elite) Serjeants trained in Castles.",
+    "With update 66692, (Elite) Serjeants receive -33% bonus damage.",
+    "With update 81058, Serjeants build/repair 25% slower in Feudal Age, have 50 HP in the Feudal Age, 75 HP in the Castle Age, and the elite upgrade costs 800 food, 675 gold."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 93001, (Elite) Serjeants cost 50 food, 35 gold."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935:",
+    "Serjeants have 2/1 armor in the Feudal Age, 4/2 armor in the Castle Age, and Elite Serjeants have 6/3 armor.",
+    "(Elite) Serjeants have 0.95 movement speed.",
+    "(Elite) Serjeants cost 60 food, 25 gold."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "With update 153015, (Elite) Serjeants cost 55 food, 25 gold. Donjons can now research the Elite Serjeant upgrade."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Serjeant's ability to build Donjons is similar to the building ability of Norse infantry units and Hersirs in Age of Mythology and several infantry units in Age of Empires III such as Janissaries and Sepoys after sending the Battlefield Construction card, as well as the Russian Rekruts after sending the \"Pjotr's Toy Soldiers\" card.",
+  "The Serjeant, Camel Scout, and Flemish Militia are the only unique units that can be trained in the Feudal Age.",
+  "In matches where the player starts with or gains a Castle before the Castle Age (Fortress and Regicide type maps and scenarios where the player starts with a Castle), they can train Serjeants at the Castle right from the Feudal Age.",
+  "Serjeants are not affected by Treadmill Crane.",
+  "Conscription also affects Donjons, whereas Kasbah does not.",
+  "Serjeants cannot assist in building, or repair non-Donjon buildings/units.",
+  "Serjeants converted by other civilizations cannot build Donjons.",
+  "The regular Serjeant's shield bears the Hauteville coat of arms, which is also the Sicilian civilization icon, while the Elite counterpart's has a dragon design also seen historically on Norman kite shields.",
+  "That last design is not present on the profile icon reward for winning 100 games with the Sicilians.",
+  "The Elite Serjeant helm is directly taken from Roger Bosso's.",
+  "Since armor was already widely traded in Europe in the early medieval period from which the Serjeant originates, its armor design resembles that of how the Huskarl, according to the Bayeux tapestry, should look like.",
+  "Apart from their unique technology First Crusade, Serjeants were one of the most underused unique units since Dawn of the Dukes, despite also being trained in the Donjon, which makes it easier to mass them. They are not only costly as an infantry, but also have low attack and slow speed compared to their Hauberk Cavaliers. Many improvement were made to them, such as being created faster since Dynasties of India, more hit points in the Feudal and Castle Age, cheaper upgrade cost, and their training cost was cheaper too."
+ ]
+}

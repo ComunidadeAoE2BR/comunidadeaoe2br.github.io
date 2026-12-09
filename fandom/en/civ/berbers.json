@@ -1,0 +1,94 @@
+{
+ "tipo": "civ",
+ "titulo": "Berbers (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Berbers_(Age_of_Empires_II)",
+ "visao": [
+  "The Berbers are a North African civilization (with Middle Eastern architecture) featured in Age of Empires II HD: The African Kingdoms. They are based on various Islamic states and dynasties that appeared in North Africa and the Iberian Peninsula after their conquests by Muslims, such as Al-Andalus, the Almoravid dynasty, Almohad Caliphate, and the Barbary Coast. They focus on navy and cavalry.",
+  "The Berbers appear as a minor native and an alliance option for the Hausa in Age of Empires III: Definitive Edition - The African Royals. In addition, the Barbary States appear as a revolution option for the Ottomans and Portuguese and the Moroccans (a Berber state in the Age of Empires III timeframe) appear in a Historical Battle and as another alliance option for the Hausa. Several units introduced in Age of Empires III: Definitive Edition reuse the same voice lines as the Berber units in Age of Empires II.",
+  "The Berbers are a mobility-oriented civilization with focus on mounted units and being a formidable opponent for other civilizations that specialize in mounted units, because of their cost-effective cavalry and their unique unit, the Camel Archer, a high damage mounted archer that deals bonus damage to mounted archers. In addition, their camels even regenerate health. The cavalry department only lacks the Paladin, hence is a viable option throughout the game, with their cheaper Hussars being very powerful in late game. Their infantry are average, as both Halberdier and Gambesons are missing. Their Archers are subpar as they lack Arbalesters. Their Cavalry Archers are also unpopular due to lacking Parthian Tactics, as well as due to the presence of two other mounted archer options in the form of the Camel Archer and the Genitour, the latter of which is their team bonus. The siege weapons are average with all the technologies except Siege Rams and Siege Onagers. The navy is another selling point for the Berbers with faster ships and a full tech tree. Their Monks and defensive structures are average. Their Villagers' +10% movement speed helps mostly with survival, and to an extent with farming. Their economy is slow during the early game, but becomes more capable of sustaining their cheaper mounted units once they reach the Castle Age."
+ ],
+ "bonus": [
+  "#uu",
+  "Camel Archer: Mounted archer with attack bonus against Cavalry Archers.",
+  "Genitour: Mounted Skirmisher.",
+  "#ut",
+  "Kasbah: Allied Castles work 25% faster.",
+  "Maghrebi Camels: Camel units regenerate 15 HP/min.",
+  "#cb",
+  "Villagers move 5% faster in Dark Age, 10% faster starting in Feudal Age.",
+  "Cavalry units are 15%/20% cheaper in the Castle/Imperial Age.",
+  "Ships move 10% faster.",
+  "#tb",
+  "Genitours are available at the Archery Range starting in the Castle Age."
+ ],
+ "historia": [
+  "Archaeological evidence indicates the emergence of distinctively Berber tribes in North Africa around 2000 BC, while historical sources and inscriptions first mention them around the 8th century BC. Early Berbers were mostly pastoral nomads, though a minority practiced sedentary agriculture. These tribes had close contact with Carthage and the Greek colonies in North Africa. The word \"Berber\" itself derives from a Greek term used in this case to describe the local inhabitants of North Africa west of Egypt.",
+  "In the 3rd and 2nd centuries BC, several Libyo-Berber groups formed the classical kingdoms of Numidia and Mauritania. These soon fell to the Romans, who left their own impressive legacy on North Africa. However, in the early 5th century AD, the Vandals invaded Roman North Africa and, allying with the Berbers, conquered it. The Byzantines launched several campaigns into North Africa in the 6th century, establishing tenuous control over the region. However, their persecution of the Arian and Donatist Christian sects throughout the next century drove a wedge between the Berbers and their Byzantine rulers, allowing the Muslim Arabs a relatively easy conquest of North Africa in the mid 7th century. The Arabs consolidated their conquests in North Africa by founding new cities (most notably Qayrawan in Tunisia), gradually spreading Islam, and allying with local Berber tribes. In 711, an army composed of Berbers and Arabs under Tariq ibn Ziyad and Musa ibn Nusayr crossed into Iberia, defeated the Visigoth king Roderic at the Battle of Guadalete, and quickly subdued the region. Medieval Berber armies were famed for their use of lightly armored but lightning-quick cavalry and camelry forces, particularly Genitours, cavalry wielding a spear overhead whose mobility and versatility made them lethal against a variety of troop types. The Berber horse is notorious for terrifying other horses with its aggressive personality, lending Berber horsemen a key advantage in combat. Despite some brief interruptions, the medieval Muslim Berber empires of North Africa and Iberia flourished as centers of culture and trade for centuries. Their architectural legacy is particularly rich, as they erected such impressive structures as the Alhambra in Granada, La Mezquita in Cordoba, the Koutoubia Mosque in Marrakesh, and the Hassan Tower in Rabat. The Berbers profited greatly from the commodities, especially gold, obtained through the lucrative Trans-Saharan trade routes, and were key players in the medieval Mediterranean economy. The maritime strength of the Berbers was impressive, and their fleets would remain as powerful commercial and military entities for centuries. In 909, a new power rose to dominate North Africa: the Fatimid Caliphate (909-1171). The Fatimid leader, Ubayd Allah, claimed to be the Imam, the Caliph, and the Mahdi (a messianic figure in Islam), beginning a precedent that would be followed by several subsequent political figures. However, overextension as the Fatimids pushed eastward cost them their possessions in the Maghrib, and a collapse in central authority in Muslim Spain led to its fragmentation into several Taifas, or city-states. Significant Arabization of the Maghrib was achieved through the Hilalian invasion of the 11th century, which greatly affected the agriculture and commerce of the region as well. The Almoravids (1040-1147), representing an elevated level of military, political, economic, and religious organization, rose to dominate the Maghrib and invaded Iberia, conquering the Taifas and halting the military advance of the Christian Spanish kingdoms. The Almohads (1121-1269) succeeded the Almoravids and decisively crushed the Castilians at the Battle of Alarcos in 1195, greatly expanding their political influence. Under the Almoravids and Almohads, the western medieval Muslim world reached its political and cultural zenith. The Spanish Christian kingdoms gradually conquered Muslim Iberia, a process that culminated with the fall of the Nasrid Emirate of Granada to a unified Castile-Aragon in 1492, and the Ottoman Turks conquered much of the Maghrib in the 16th century, leaving the Sa'adian (1549-1654) dynasty in the west as the predecessors of the modern Moroccan state."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Trade Cogs generate less gold per trip to offset the speed bonus and keep the gold generation in line with other civilizations.",
+    "(Elite) Camel Archers have 60 (65) HP, +2 Camel Units armor, +2 Cavalry Archers armor, as well as a +2 attack bonus against Rams and +1 attack bonus against Infantry.",
+    "Camel Archers train in 21 seconds.",
+    "Genitours cost 50 food, 35 wood.",
+    "Initially, Stable units are 20% cheaper starting from the Castle Age. With patch 4.8, Stable units are 15%/20% cheaper in the Castle/Imperial Age.",
+    "Initially, they cannot research Ring Archer Armor. With patch 4.8, it was added to their technology tree.",
+    "Initially, Kasbah increases not only the team Castles' working speed by 25%, but also the Castles of the researching player by another 25% (resulting in a total 56.25% bonus). With patch 4.8, Kasbah only affects the researching player's Castles once.",
+    "Initially, Non-Elite Genitours have 4 attack, 3 range, and 3 pierce armor. With patch 4.8, they have 3 attack and 4 range."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.3, Camel Archers no longer have an attack bonus against infantry.",
+    "With patch 5.7, (Elite) Camel Archers have 55 (60) HP, and they lose their bonus armor against anti-camel and anti-Cavalry Archer attacks. Also, they lose their attack bonus against rams.",
+    "With patch 5.8, Camel Archers train in 25 seconds."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Genitours receive a +2 attack bonus against Spearmen.",
+    "Trade Cogs no longer generate less gold per trip.",
+    "With update 35584, non-Elite Genitours have 4 pierce armor."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Genitours cost 40 food, 35 wood.",
+    "With update 81058, Villager movement speed bonus adjusted to 5% in Dark Age and 10% in Feudal Age onwards."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 111772, the Berbers can research Shipwright."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Berbers' civilization icon is an Adarga, an apple-shaped leather shield chiefly produced in Fes, Morocco that was used by light cavalry in Muslim Spain before it was adopted by the Christians (the same shield is used by the second Berber unique unit, the Genitour, and by the Spanish Lancer and the Zenata Rider in Age of Empires III). The Adarga's unusual shape was designed to deflect arrows and javelins more than stop them.",
+  "The painted symbol on the shield is a Yaz (ⵣ), which symbolizes the \"free man\" (Amazigh in Berber), and is in turn the name Berbers give to themselves in their own language.",
+  "The Yaz letter is also included in the modern ethnic Berber flag, first introduced in 1970.",
+  "The user interface image displays the coat of arms of Nasrid dynasty, the last Muslim dynasty in the Iberian Peninsula, ruling the Emirate of Granada from 1230 until 1492.",
+  "The Berbers are featured in El Cid campaign as one of the antagonistic factions in the late campaign, and were represented by Saracens and Turks. They also appear in the Tours scenario of the Battles of the Conquerors and were also represented by Turks.",
+  "Berbers or Moors had actually been considered to appear as one of the new civilizations in The Conquerors. However, the plan was dropped because there were already four civilizations with the Middle Eastern architecture set. Nonetheless, an element of their culture was added in The Conquerors in the form of the Spanish Wonder, which was initially built by the Berbers and modified by the Spanish.",
+  "Tariq ibn Ziyad is the only hero available in the Scenario Editor who is themed on the Berbers.",
+  "The in-game Berber language is primarily based on the language of the Kabyle people, whose ancestors, the Kutama, are represented in the scenario Ironside by the Ethiopians.",
+  "Their dialogue lines are reused for the Berber units in Age of Empires III: Definitive Edition - The African Royals.",
+  "The Berbers' strengths closely resemble the ones of the Yamato of Age of Empires (both having bonuses affecting their navy, cheaper cavalry units and extra speed for Villagers).",
+  "Of all four shared-unit civilizations, they are the only one that does not have any bonus or technology for their own shared unit.",
+  "The Berbers are considered one of the most jack–of-all-trade civilizations, as they have many units suitable to use, but many of them are not the best contrast to other civilizations.",
+  "In contrast to the Teutons, they are one of the few civilizations that lack all rarest units and buildings (namely Paladins, Siege Onagers, and Bombard Towers).",
+  "With the Byzantines switching to the Mediterranean architecture set in the Definitive Edition, the Berbers are the only Middle Eastern civilization without access to Parthian Tactics.",
+  "The lack of Parthian Tactics may be historically inaccurate, as the Berbers had a reputation of mounted archery. However, their unique unit reflects the Berber's expertise in mounted archery.",
+  "Because of their jack-of-all-trades tactics, they can be suited for most maps.",
+  "On a related note, the Berbers may sometimes be recommended over Franks when it comes to learning the \"Knight rush\" strategy for newer players. This is because while the Franks' civilization bonuses are better for this strategy, the Berbers have more Castle Age options to mix in with their Knight rush strategy.",
+  "When the Berbers were released, most players regarded this civilization as overpowered, since at that time, the Camel Armor bonus was not high, and Stable units cost 20% less once the Castle Age was reached. Most importantly, Camel Archers had better statistics, as they trained faster, had anti-armor, and 5 more hit points. This made Berbers more of a unique unit civilization, due to both unique technologies being beneficial for Camel Archers. Most of the Camel Archers' statistics were toned down, and the discount reduced in Rise of the Rajas. However, their shared unit, the Genitour, is underused, due to being extremely vulnerable against other trash units, with double the food cost, which is too much in the Castle Age. Overall, the Berbers still possess an above-average win rate, even though their picking rate is average at best.",
+  "Similar to the Indians, the Berbers were originally set to counter the Mongols and Huns, due to both unique units being a great counter against Cavalry Archers, and the Berbers have cheaper Camels to face their cavalry. Ironically, the Berbers have some of the lowest win-rates against Mongols, due to the Mongols having siege weapons that are very effective against Camel Archers.",
+  "Since update 111772, the Berbers became one of the three civilizations with access to all Dock technologies and the only one that can fully upgrade every ship."
+ ]
+}

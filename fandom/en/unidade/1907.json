@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Rocket Cart",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Rocket_Cart",
+ "visao": [
+  "The Heavy Rocket Cart is a gunpowder siege weapon introduced in update 141935 of the Age of Empires II: Definitive Edition. It can be upgraded from the Rocket Cart at the Siege Workshop in the Imperial Age, and replaces the Onager for the civilizations which have it. It shoots several primary projectiles like the Dromon (and unlike the Elite Chu Ko Nu) in the targeted area, dealing Area of Effect damage. Like the Onager, its attacks also destroy trees.",
+  "It is a regional unit available to the Chinese, Jurchens, Khitans, and Koreans.",
+  "The Heavy Rocket Cart serves a similar role to the Onager, being well suited for fighting groups of units at a range and also being moderately anti-building. Compared to the Onager, Heavy Rocket Carts deal notably better damage against groups of armored units, due to their attacks bypassing armor. However, this same reliance on many weaker attacks also makes the Heavy Rocket Cart less effective against buildings with Masonry and Architecture, since these technologies effectively negate bonus damage against buildings once per projectile and the armor-ignoring effect does not work on buildings. As such, comparing the damage output of the unit is very much dependent on unit armor, with the entire calculation becoming more complicated due to the Heavy Rocket Cart reloading faster.",
+  "Damage output aside, the Heavy Rocket Cart has +5 hit points, +15% creation speed, -0.5 tiles (-16.6%) minimum range, and the gunpowder armor class compared to the Onager. The gunpowder armor class makes Condottieri and Winged Hussars major threats to watch out for. Compared to the Siege Onager, they bridge the gap halfway with their hit points but none of their other statistics come even close. All three units have the same armor statistics.",
+  "Every civilization with Heavy Rocket Carts has a unique variation when fully upgraded, with all except the Khitans having access to an Imperial Age unique technology that affects them. Korean Heavy Rocket Carts with Shinkichon end up being the strongest, having 10 range and the most damage output. This makes them a solid counter to enemy Onagers."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Heavy Rocket Carts cost 130 wood, 155 gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "With update 169123, Heavy Rocket Carts cost 135 wood, 155 gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "As a gunpowder unit, the Rocket Cart does not benefit from Chemistry, despite using explosive projectiles.",
+  "The Rocket Cart is based on the historical \"nest of bees\" (Chinese: 一窝蜂 / 一窩蜂; Yīwōfēng), a type of early Chinese multiple rocket launcher. Its name refers to the clustered volley of fire arrows used to overwhelm enemy formations. Likewise, the Koreans used a similar weapon called the hwacha.",
+  "The Nest of Bees also appears in Age of Empires IV.",
+  "As the Jurchens and Khitans do not have any playable appearances in the campaigns, the Rocket Cart and its upgrade are only available in three Historical Battles, two for the Chinese and one for the Koreans."
+ ]
+}

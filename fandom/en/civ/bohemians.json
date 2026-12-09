@@ -1,0 +1,98 @@
+{
+ "tipo": "civ",
+ "titulo": "Bohemians",
+ "url": "https://ageofempires.fandom.com/wiki/Bohemians",
+ "visao": [
+  "The Bohemians are an Eastern European civilization introduced in Age of Empires II: Definitive Edition - Dawn of the Dukes, based on the medieval Kingdom of Bohemia and the Bohemian Crown Lands (Bohemia, Moravia, Silesia and Lusatia) in Central Europe. They focus on gunpowder units and Monks. Their unique units are the Hussite Wagon and the Houfnice, both of which are gunpowder siege units.",
+  "The Bohemians are a civilization focused on gunpowder units and Monks. As such, they have solid gunpowder advantages such as Chemistry and Hand Cannoneers available in the Castle Age. Their unique units are both gunpowder units as well, which also benefit from Wagenburg Tactics, which increases all gunpowder units' speed. For their Monks, all Monastery technologies are available, and Hussite Reforms will turn all the gold cost of all Monastery technologies and Monks into food, making them a potential trash unit. Their infantry is also fairly solid as they get all technologies available (except Gambesons) with more bonus attack for their Spearman line. Their archers are decent, with only Thumb Ring missing, which is compensated by the previously mentioned early Hand Cannoneers. The early Chemistry also gives them an edge in the Castle Age for their Crossbowmen and Skrimishers. Their Siege Weapons are potent, with Siege Engineers, Bombard Cannons (and its upgrade), Heavy Scorpions, as well as Hussite Wagons. Their defense is respectable, lacking only Hoardings and Heated Shot. Finally, the economy is solid, as cheaper Blacksmiths and Universities will save them wood, and they receive free Mining Camp technologies, with only Crop Rotation missing from their economic upgrades.",
+  "Their cavalry are some of the worst out there, lacking Bloodlines, Plate Barding Armor, and the final unit upgrades. Their navy is just as bad as their cavalry, as both Imperial Age Dock technologies, Heavy Demolition Ships, and Fast Fire Ships are missing. Lastly, the Bohemian economy can be too slow for open maps.",
+  "Overall, the Bohemians are very good at what they focus at: closed maps. They have a very wide and strong variety of long-ranged late-game units and the ability to protect them well with their infantry."
+ ],
+ "bonus": [
+  "#uu",
+  "Hussite Wagon: Siege weapon with high hit points that can protect units behind it from projectile attacks.",
+  "Houfnice: Upgrade of the Bombard Cannon, provides additional hit points, attack, and blast radius.",
+  "#ut",
+  "Wagenburg Tactics: Gunpowder units move 10% faster.",
+  "Hussite Reforms: Monks and Monastery technologies have their gold cost replaced by an equal food cost.",
+  "#cb",
+  "Blacksmiths and Universities cost -100 wood.",
+  "Chemistry and Hand Cannoneer available in Castle Age.",
+  "Spearman-line deals +25% bonus damage.",
+  "Fervor and Sanctity affect Villagers.",
+  "Mining Camp technologies are free.",
+  "#tb",
+  "Markets work 80% faster."
+ ],
+ "historia": [
+  "Bohemia's rich history is one of both rapid change and tenacious resilience. Early-imperial Roman authors coined the region's name after the local Boii, an ancient Celtic enemy of Rome. By the time that the Roman Empire began to fall into decay, Germanic-speaking confederations such as the Lombards and the Alemanni inhabited the region. As the Migration Period (4th-6th centuries AD) brought vast changes to Europe and its inhabitants, the Germanic groups moved on, leaving Bohemia open for a new wave of migrants. These new arrivals were speakers of the West Slavic language-branch, the ancestors of the region's modern inhabitants. Although these groups occasionally coalesced into small pseudo-states, such as that of Samo in the early 7th century, these were the exception rather than the rule. The most prevalent factors in this delayed process of state-building were probably issues posed by geographical features, continued migrations, and the threat posed by the Avar Khaganate, a confederation of predatory nomadic horsemen dwelling to the east in Pannonia. As larger settlements developed and trade increased, Bohemia's inhabitants interacted more frequently with their Frankish neighbors to the west. The resulting eastward spread of Christianity initially caused friction due to the pagan beliefs of many of the Slavic inhabitants of Bohemia, but as the new creed spread, a tenuous connection between the regions formed. This development soon bore fruit as, in the late 8th century, an alliance of Franks and Slavs thrust east and inflicted a catastrophic defeat on the Avars, driving them from the region. The resulting power vacuum was soon filled by the rising empire of Great Moravia. Striving for legitimacy, its early rulers opened relations with the Byzantine Empire, inviting Orthodox missionaries into their lands. This brief trend was reversed under Svatopluk I (c. 840-894), who ascended to power by allying himself with the Franks and deposing his uncle Rastislav. A shrewd politician and able commander, Svatopluk used his reign to expand his empire from Moravia and Bohemia into Poland and Pannonia, eventually dying as he lived–in war. Weakened by the squabbling of his successors and vulnerable to rebellion and invasion, Great Moravia did not long survive Svatopluk's death. Around the turn of the 10th century, the Magyars irrupted into Pannonia and Moravia, bringing the fragile state to its knees. Desperate to protect themselves, the Premyslids, dukes of a new Christian dynasty ruling the region around Prague, placed themselves under the protection of their German neighbors to the west. This was the first in a series of policy decisions that would see Bohemia incorporated into the Holy Roman Empire. Empowered by their western ally, the Premyslids undertook a series of campaigns to conquer Bohemia and build a new state. This ambition was set in rapid motion when Duke Boleslav I (c. 908-972) acquired Moravia after helping Otto the Great crush the Magyars at the Lechfeld in 955. For three centuries, the Premyslids ruled Bohemia, amassing vast amounts of wealth from bustling trade routes, bountiful mineral deposits that supported a strong currency, and successful warfare. Before long, the duchy grew to such strength that these magnates were gradually elevated to the status of kings. One especially ambitious king, Ottokar II (1233-1278), known as \"the Iron and Golden King\" for his military might and wealth, aspired to become Holy Roman Emperor. Seeing opportunity in the instability created by the recent Mongol invasions of Central and Eastern Europe, he launched campaigns in all directions, expanding his domain to the shores of the Adriatic Sea and even crusading against the pagan Baltic Prussians. Fearing his growing power, Ottokar's peers elected Rudolf of Habsburg Holy Roman Emperor instead and challenged the Bohemian behemoth. In a vicious showdown at the Marchfeld in 1278, Ottokar was defeated and slain. After the fall of the Premyslid dynasty in 1306, rulership of Bohemia passed to the illustrious House of Luxembourg. Although able kings who propelled Bohemia into a brief golden age, their tenure on the throne is best known for being plagued by religious warfare. In 1415, the Holy Roman Emperor Sigismund ordered the execution of Jan Hus, a university scholar preaching religious reforms, sparking the Hussite Wars, a precursor to the Protestant Reformation. Against all odds, the Hussites prevailed against the Imperial forces and won religious freedom due to the tactical brilliance of ingenious leaders such as Jan Zizka and Prokop the Great, who used gunpowder weaponry, geography, and fortified wagons equipped with artillery to deadly effect. The Hussite movement began another Bohemian thrust towards autonomy, but the region gradually fell under the sphere of influence of its Polish, Hungarian, and Austrian neighbors. Following the death of Louis II in battle against the Ottoman Turks at Mohacs in 1526, Bohemia passed into the dominion of the Habsburgs, who would rule it for nearly four more centuries."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Initially, (Elite) Hussite Wagons move at a speed of 0.85. With update 56005, (Elite) Hussite Wagons move at a speed of 0.8.",
+    "Monasteries have a 100 wood discount bonus.",
+    "Houfnices have 55 attack damage and attack bonus, and 0.85 blast radius. The Houfnice upgrade costs 950 food, 750 gold.",
+    "Hussite Reforms costs 800 food, 450 gold."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, Monasteries are no longer affected by the wood discount bonus.",
+    "With update 61321, Houfnices have 50 attack damage and attack bonus, and 0.80 blast radius.",
+    "With update 78174, the Houfnice upgrade costs 1100 food, 800 gold, and blast radius is 0.7.",
+    "With update 81058, Hussite Reforms costs 500 food, 450 gold."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, Hussite Wagon frame delay decreased from 30 to 20.",
+    "With update 93001, (Elite) Hussite Wagon:",
+    "Hit points reduced from 200 (250) to 180 (230).",
+    "Attack reduced from 17 (20) to 11 (13).",
+    "Number of secondary projectiles increased from 3 to 5.",
+    "Secondary projectile attack increased from always 2 (armor-ignoring) to 4 (6) pierce (affected by armor), with bonus of +3 vs buildings and +3 vs rams.",
+    "All projectiles fire at the same time."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 99311, Hussite Wagon hit points reduced from 180 to 160, attack reduced from 11 to 10, and training time increased from 21 seconds to 26 seconds."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "With update 125283, Hussite Wagon train time increased from 26 seconds to 30 seconds."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "With update 185872:",
+    "The Bohemians gain access to the Mounted Crossbowman and lose access to Treadmill Crane.",
+    "The effect of Wagenburg Tactics was reduced from 15% to 10% movement speed for gunpowder units."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Bohemian civilization icon is a combination of the royal coat of arms of Bohemia, whose background is all red, and the flag of Tábor, which is red and black, but has the chalice symbol of the Hussites in addition to the white lion. Tábor was founded by, and became the capital of the radical Hussites, who were henceforth known as Taborites.",
+  "The all-red Bohemian coat of arms is depicted above the main entrance of the Bohemian Castle.",
+  "The user interface image displays the Prague astronomical clock, a medieval astronomical clock attached to the Old Town Hall in Prague.",
+  "The bonus enabling Villagers to benefit from Sanctity and Fervor stems from the zeal and cause for the Hussite Revolution among the commoners, as indicated in a dialogue in the scenario The Iron Lords.",
+  "Prior to The Viking Sagas, the Bohemians were the only non-American civilization that did not have access to any form of mounted ranged unit. Since The Viking Sagas, they have access to Mounted Crossbowmen, meaning there is no Old World civilization that does not have access to a mounted ranged unit.",
+  "The Bohemians are one of the two Eastern European civilizations to have access to Mounted Crossbowmen instead of Cavalry Archers, the other being the Poles, which like the Bohemians, are in reality of Central European origin.",
+  "The Bohemians are the only Eastern European civilization to not have access to Bloodlines or an upgrade to their Light Cavalry.",
+  "The Bohemians are one of five civilizations that have access to a generic unit earlier than other civilizations, the other four being the Burgundians, Cumans, Armenians, and Khitans (Cavalier, Battering/Capped Ram, generic infantry except for the Man-at-Arms, and Heavy Cavalry Archer, respectively). In the case of the Bohemians, they have access to the Hand Cannoneer an Age earlier.",
+  "Despite Bohemians being located in Central Europe and having absorbed a lot of Germanic culture from the Holy Roman Empire, their architecture set is Eastern European.",
+  "This probably is due to the Imperial Age Eastern European architecture, resembling the Czech gothic buildings a lot, and thus matching their Castle and the Wonder. Also the developers likely wanted to differentiate the Bohemians from the Teutons in their campaign.",
+  "Both the Bohemian unique units are Siege units, the only such civilization with more than one unique unit. Both of them are also Gunpowder units.",
+  "Jan Zizka is the only hero available in the Scenario Editor who is themed on the Bohemians.",
+  "Before they had their own civilization, the Bohemians were initially represented by Teutons in Holy Roman Emperor and The Promise, then by Slavs in the Definitive Edition version of the former.",
+  "In an interview with Cysion, the Bohemians were designed specifically to excel in closed maps such as Arena and Black Forest. True to his statements, the Bohemian holds one of the highest win-rates in closed maps, due to various civilization bonuses that allow to Bohemians to execute a \"fast Imperial Age strategy\" (i.e. free Mining Camp upgrades, Blacksmith, Monastery, & University cost less wood, and access to several strong late-game units). Conversely, the Bohemians hold one of the lowest win-rates in open maps such as Arabia, possibly due to the lack of strong early game economic and military bonuses apart from free Mining Camp upgrades (which only helps their Feudal Age archer rushes) and early game rushes punish their fast Imperial Age strategy. Because of such power on closed maps, as of Dynasties of India, Bohemians no longer get Monasteries with a discount. In addition, the attack and blast radius of the Houfnice has been reduced. Also, in later updates, the Houfnice upgrade cost was increased and the blast radius further reduced. Hussite Wagons are also mostly being adjusted and nerfed in order to making them harder to mass, due to being overpowered when in massive battle. Even after these changes, the Bohemians still possess high win rate in closed maps, but are significantly weaker in open maps."
+ ]
+}

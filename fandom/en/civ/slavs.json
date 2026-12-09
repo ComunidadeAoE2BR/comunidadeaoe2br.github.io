@@ -1,0 +1,126 @@
+{
+ "tipo": "civ",
+ "titulo": "Slavs",
+ "url": "https://ageofempires.fandom.com/wiki/Slavs",
+ "visao": [
+  "The Slavs are an Eastern European civilization introduced in Age of Empires II HD: The Forgotten representing the East Slavs. They are based on various Rus principalities and city-states in western Russia, modern-day Ukraine, and Belarus. They focus on infantry and siege weapons, with a solid economy on their farms and great cavalry, but lack key upgrades for their defenses, navy, and archers.",
+  "The Slavs in-game roughly correspond to the Russian civilization from Age of Empires III and the Rus civilization in Age of Empires IV, although they largely represent a pre-gunpowder civilization. Other Slavic peoples, such as the South Slavic Bulgarians and the West Slavic Bohemians and Poles, were previously represented by the Slavs in Age of Empires II, before these were added as separate civilizations in later expansions.",
+  "As an infantry civilization, the Slavs have access to the full infantry technology tree and get Arson and Gambesons for free, giving them a strong advantage early on. Later, they gain access to Druzhina, making their infantry units highly useful in mass battles. Their cavalry is also good despite missing out on the Paladin upgrade, thanks to their unique unit which fills in the same role as the Paladin, while also having access to Hussars and a full technology tree. Both of these unit types are boosted by their 15% faster farmers, who give them a very strong food economy during the mid-game. Their team's military production buildings also grant +5 population space each, freeing up resources otherwise needed for housing. Backing up their infantry are their Siege Workshop units that get a 15% discount. The Slavic Monks are excellent offensively with every upgrade available (except Fervor) and a 20% faster movement speed. Lastly, Detinets allows them to create Castles and Guard Towers with a lower stone cost.",
+  "However, the Slavs have several substantial weaknesses. The archers are among the worst of all civilizations, lacking Thumb Ring, Bracer, and Arbalester. Their navy is also weak without Bracer or Shipwright. Their economic bonus also has poor synergy with water maps, where their farming bonus is mitigated by Fishing Ships. Their economy is also weak in the early game, as Farms are not created in large enough quantities to help them until mid-to-late Feudal Age. Their defensive structures lack a variety of upgrades, notably Bracer, Keep, and Bombard Towers."
+ ],
+ "bonus": [
+  "#uu",
+  "Boyar: Heavily armored cavalry, resistant to melee attack.",
+  "#ut",
+  "Detinets: Replaces 40% of Castles' and Towers' stone cost with wood.",
+  "Druzhina: Infantry units damage adjacent units in +0.5 tiles radius with 5 damage.",
+  "#cb",
+  "Farmers work 15% faster.",
+  "Arson and Gambesons are free.",
+  "Siege Workshop units are 15% cheaper.",
+  "Monks move 20% faster.",
+  "#tb",
+  "Barracks, Archery Ranges, Stables, and Siege Workshops provide +5 population."
+ ],
+ "historia": [
+  "Mass fifth century migrations caused by the Hunnic invasions left northeastern Europe an area open for settlement and, starting circa 500 AD, the Slavs became the region's dominant civilization. Although archaeological evidence indicates that the Slavs had already settled Europe in prior centuries, possibly in the areas of present-day Ukraine and Belarus, the historical record first makes mention of them through Byzantine writings describing the large numbers of Slavs massing near their borders. Upon settling down, the Slavs established several competing states throughout Eastern Europe, falling into either the Byzantine or Holy Roman spheres of influence.",
+  "The first great Slavic state, the Bulgarian Empire, formed in 681 AD. This nation was founded by the Bulgars, a Turkic people that settled in the Eastern Balkans (north of the Byzantine Empire). However, the Bulgarian Empire expanded into most of the Balkans, which was by then mainly Slavic, and by the tenth century the state was effectively Slavicized. The Bulgarian Empire played an important role in the consolidation of Slavic civilization, with its language becoming a lingua franca for the spread for Christianity and literacy in Eastern Europe. Another important medieval Slavic state, Great Moravia, formed in Central Europe after the union of the Principalities of Nitra and Moravia in 833. Although Great Moravia never achieved a dominant position, it played a crucial role in the balance of power between the Franks, Bulgarians, and Byzantines. When King Rastislav of Great Moravia asked the Byzantines for help in translating Christian texts into Slavic, the Byzantine missionaries entrusted with the task, Cyril and Methodius, successfully developed the first Slavic alphabet and wrote down the oldest text in Slavic literature (a translation of the Christian Gospel) in 863. Perhaps the last great medieval Slavic state was formed around Kiev, in present-day Ukraine, in 882 AD. This Kievan Rus' kingdom, although mostly populated by Slavs, was led by Scandinavians (called Rus') who took power in the area by defeating the ruling Turkic Khazars. The liberation of this and several other Slavic cities allowed them to focus more on internal development rather than on serving foreign lands. The region benefited economically from its geography, as it was located in the middle of the Europe-Asia trade route and close to the Byzantines and Persians. Under the reign of Yaroslav the Wise, the Kievan state not only became the largest of its time, but also achieved a high literacy rate, provided property rights to women, and punishments under law generally did not involve death sentences. However, the death of Yaroslav led to the gradual disintegration of the state, which finally fell to the Mongols by 1240 AD. During the Middle Ages, Slavic governments followed a feudal system, but in contradiction to other parts of Europe the power of the kings was constrained by that of high-ranking aristocrats called boyars. Boyars not only were powerful landowners with several serfs under their command, but they also were generally leaders of the military and government agencies. The alliance and competition among these aristocrats shaped the economic development of the Slavic states, improving the vitality of their domains but weakening the central governments. By the Late Middle Ages, the rise of absolute monarchs led to the downfall of the boyars."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "With patch 4.8:",
+    "Arrowslits was removed from the technology tree.",
+    "(Elite) Boyars movement speed increased by 0.05 (1.35 → 1.4)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "The Farm bonus now speeds up the production speed of Farms as well as farmers. Previously, they would end up with the same gather rates as generic civilizations after researching Wheelbarrow and Hand Cart, as Farms have a built-in limit to their efficiency.",
+    "With patch 5.8, the farm bonus's internal values were tweaked to more closely match the stated 15% faster rate (previously they were moderately higher)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Faith added to the technology tree.",
+    "Free Tracking bonus changed to free Supplies (as Tracking became free for all civilizations upon reaching the Feudal Age).",
+    "Farmers work rate bonus reduced (15% → 10% faster).",
+    "(Elite) Boyar training time reduced (23 (20) → 15 (15) seconds).",
+    "With update 36906, (Elite) Boyar base pierce armor increased (1 (1) → 2 (3)), and movement speed reduced (1.4 → 1.3)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "With update 44725, Treadmill Crane is removed from the technology tree.",
+    "With update 50292, Elite Boyars' base melee armor increased by 2 (6 → 8)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "With update 61321, Orthodoxy is removed from the game and replaced by Detinets.",
+    "With update 81058:",
+    "(Elite) Boyars food cost increased by 10 (50 food → 60 food) and gold cost decreased by 10 (80 gold → 70 gold).",
+    "Druzhina's food cost lowered by 300 (1,200 food → 900 food).",
+    "Gambesons is introduced, and is made free for the Slavs."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863:",
+    "New civilization bonus: Monks move 20% faster.",
+    "Fervor removed from the technology tree, though their new bonus's effect is greater."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 95810, their farmers now work at pre-Definitive Edition rates again (10 → 15%)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "With update 141935, Supplies is removed from the game and the bonus is changed to free Arson in the Feudal Age."
+   ]
+  }
+ ],
+ "trivia": [
+  "Note: This section is about the in-game Slavs, which are mostly based on pre-divisional Eastern Slavic identity of the Kievan Rus'.",
+  "The in-game Slavs represented the pre-divisional Eastern Slavic identity of the Kievan Rus'. As this TedEd video on the history of Russia explains, they were a people \"populated by Slavs, ruled by Vikings, taught by Greeks, and split by Mongols, would develop differences in society, culture, and language that remain to the present day\".",
+  "This is reflected in the fact that all of the AI player names, with the exception of Dracula, are connected specifically with the history of Rus', and not to other Slavic states or people groups.",
+  "Additionally, in the Vlad Dracula campaign, the Slavs are used to represent Wallachians and Moldavians (modern-day Romanians and Moldovans, respectively), despite these not being Slavic peoples.",
+  "Although Kievan Rus was ruled by Vikings (Varangians), the Slavs do not have access to the Varangian Guard line.",
+  "The Slavic civilization icon is based on the trident symbol from Yaroslav the Wise's era used by the Rurikids. This symbol is now used as the coat of arms of Ukraine.",
+  "Before the Definitive Edition, the user interface image displayed double-headed eagle used by Grand Duchy of Moscow. Since the Definitive Edition, the user interface is a Boyar helmet, also called Gnezdovo / Rus / teardrop helmet.",
+  "The Slavic team bonus is one of the worst worded bonuses in the game.",
+  "Despite being military buildings, walls, gates, and Outposts do not benefit from it.",
+  "However, a case could be made for other military buildings which have combat capabilities, like towers (including Donjons and Bombard Towers), but do not benefit from the bonus either.",
+  "Despite the fact that Castles and Kreposts are military buildings, they are also not affected by the Slavic military building population bonus. This is most likely due to the fact that they already provide population.",
+  "The following heroes available in the Scenario Editor are themed on the Slavs: Alexander Nevski, Dmitry of Moscow, Mikhail of Tver, and Yury. Also Vlad Dracula, who was historically Wallachian (now part of Romanian identity), is portrayed as Slavs due to lacking the suitable civilization.",
+  "Historically, eastern Slavic states and Rus principalities adopted mounted archery as means of fighting toe-to-toe against the Golden Horde and Mongols. Several Russian principalities, such as the Kyivan Rus, even incorporated Cuman (whom they called Polovtsy) and Tatar cavalry archers as mercenaries to supplement their armies. Despite this, the Slav Cavalry Archers are borderline unusable, missing several key technologies.",
+  "Their counterparts in future games, the Russians and Rus, depict them with prominent cavalry archers (the former having Home City Cards that boost the combat effectiveness of Cavalry Archers, while the latter have an exclusive unique mounted archer).",
+  "Other historical inaccuracies of the civilization include the architecture set, which is largely based on Central European Brick Gothic and features red baked bricks, whereas the Rus' largely transitioned from wooden architecture to a white-stone period (represented in some buildings in the Imperial Age), the language used in the voice lines being anachronistic for the time period, as well as the Boyar being a mishmash of elements from various cultures.",
+  "In the beta, the Slavs had access to Bracer, but lacked Plate Mail Armor. They could not train Heavy Cavalry Archers or build Fortified Walls. Elite Boyars had 16 attack.",
+  "In the beta, the Eastern European building style was unique to the Slavs (as the Magyars were Central European) and looked different to later versions.",
+  "Before the removal of Treadmill Crane, the Slavs had the most powerful start for any civilization in Deathmatches.",
+  "The Slavs are extremely similar to the Teutons in terms of gameplay. They have strong melee units such as powerful infantry and cavalry, and their unique units are both heavily armored units with slow speed compared to other units of their type, and they have very weak archers and navy. Both have good economy for farming and great siege weapons and Monks. The obvious difference is that the Slavs are much weaker in defense, while the Teutons are less mobile.",
+  "The Slavs are one of the three civilizations whose Wonders were considered anachronistic to the game's timeframe (the other being the Indians' Taj Mahal in the Forgotten Empires mod), as the Slavs' Wonder is the Kizhi Pogost. They are currently one of the two civilizations with an anachronistic Wonder (the other being the Wei).",
+  "Before the Definitive Edition, the Slavs, with their 15% faster working farmers, had the strongest farming economy of any civilization and thus regarded as one of the most problematic civilizations in 1 vs. 1 matches. Their boom was really quick, which made their Knight play extremely strong. This was due to food being more relevant in the Feudal and Castle Age, the Slavs had a massive advantage at producing such food-intensive units. This was despite having a much weaker bonus (free Tracking) and an impractical unique technology (Orthodoxy), as well as Boyars having weaker armor and longer training time. After reducing the farming bonus to 10%, and the introduction of stronger farming bonuses (Khmer farmers not needing dropsites, and the Poles' Folwark), the Slavs dramatically fell in usage on multiplayer matches, even though they received other buffs, such as free Supplies, the Boyar's armor and training time improvements, and the replacement of Orthodoxy with Detinets. With The Mountain Royals, they regained the 15% faster working farmers bonus.",
+  "Alongside the Persians and Burmese, the Slavs are the only civilization that recovered the original value of a civilization bonus that was either lowered or removed at a later time.",
+  "The Slavic Villagers were voiced by parents of Vitalis Eirich, the composer of the game's civilization themes.",
+  "The Slavs, Magyars, and Japanese are the only three civilizations with only one unique unit and no unique buildings, regional units, or regional buildings.",
+  "Note: This section is about all real-life Slavs.",
+  "Their unique unit, Boyar, which was an aristocratic social class, was historically not found among the West Slavs (Poles and Bohemians).",
+  "Some Slavic states like Kingdom of Bohemia, Grand Duchy of Moscow and Kingdom of Poland used gunpowder weapons quite often, starting at the late 14th century and early 15th century (with notorious examples at the Great Stand on the Ugra River where Ivan III deployed a good amount of cannons to defend against the last Tatar remnant of the Golden Horde, and the Hussite Wars where arquebuses were highly used). The Bohemians are already a gunpowder civilization and the only civilization whose two unique units which are both gunpowder units, and the Poles have more versatile gunpowder units than the (East) Slavs, since the former can access the Bombard Cannon and Bombard Tower.",
+  "Before The Forgotten was released, all of the Slav factions in the Genghis Khan and Barbarossa campaigns (Polish, Bohemians, and Ruthenians) are mostly represented by Goths and Teutons. However, as the Polish and Bohemians have become their own civilizations with Dawn of the Dukes, most of those Slavic factions have been replaced by the new civilizations in the previous campaigns.",
+  "In the game, all Slavic State civilizations have weak navies and have slightly good Monks and siege weapons, possibly because most of the Slavic States are either landlocked or have bad estuaries.",
+  "During the development of The Conquerors, the Slavs (along with the Huns, Swiss, Magyars, and Habsburgs) had been considered to appear as the new civilization representing Eastern Europe. However, the Ensemble Studios team eventually picked the Huns because they were impressed by Attila story and the medieval Russians did very little of invading other countries when compared to the Huns.",
+  "When the Forgotten Empires team was working on the Forgotten Empires mod (which eventually became The Forgotten), they initially planned to add the Scythians as one of the new civilizations. But eventually the plan was dropped because the Scythians were considered \"too out of place\" and they were replaced by Slavs."
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "tipo": "civ",
+ "titulo": "Magyars",
+ "url": "https://ageofempires.fandom.com/wiki/Magyars",
+ "visao": [
+  "The Magyars are an Eastern European civilization introduced in Age of Empires II HD: The Forgotten. They focus on cavalry. They are primarily based on Medieval Hungarian people.",
+  "Because the Magyars were conquered by the Ottomans and later fell under the control of the Habsburgs (which later form the Austro-Hungarian Empire), the Magyars are not featured as a playable civilization in Age of Empires III. However, Hungary is available as a revolution option for the Germans, Russians, Maltese, and Ottomans, where the player can gain access to the namesake Magyar Hussar (which is also accessible to the United States via a Home City Card). In addition, the player can also obtain Magyar Hussars from an ability via the House of Habsburg. The Kingdom of Hungary is a campaign-only civilization in Age of Empires IV.",
+  "The Magyars are a cavalry civilization. As such, they have outstanding mounted units at their disposal. They get the rare Paladin and all cavalry upgrades, as well as a 15% discount for the Scout Cavalry line. The Magyar Huszar is a unit with great damage for its low cost. Furthermore, their Cavalry Archers are trained 25% faster and have better damage output and high range thanks to Recurve Bow. Their foot archers are also good and get every upgrade except for Hand Cannoneer. Their navy is fairly decent, with a solid technology tree but no early game bonus.",
+  "Their infantry struggle a bit without Plate Mail Armor and Squires. Same goes for their siege weapons, which are average at best. The defensive structures are also rather lacking without Fortified Wall, Bombard Tower, Keep, or Arrowslits. Their Monks are serviceable, but the absence of Faith makes it easier for enemies to convert Magyar units and buildings, which is only compounded by the lack of Atonement and Redemption. Their economy is below average, as it lacks Stone Shaft Mining, Guilds, and any civilization bonus.",
+  "Overall, the Magyars have a lot of strong and inexpensive offensive options. Their lack of a strong economy means they can struggle in 1v1 games against civilizations with faster economies, but their cheaper Scout Cavalry and team bonus make them valuable in team games."
+ ],
+ "bonus": [
+  "#uu",
+  "Magyar Huszar: Light cavalry with an attack bonus against Siege Weapons.",
+  "#ut",
+  "Corvinian Army: Magyar Huszar gold cost is replaced by additional food cost.",
+  "Recurve Bow: Mounted archers +1 attack and range.",
+  "#cb",
+  "Forging, Iron Casting, and Blast Furnace are free.",
+  "Scout Cavalry line is 15% cheaper.",
+  "Villagers kill predators in one strike.",
+  "#tb",
+  "Mounted archers are trained 25% faster."
+ ],
+ "historia": [
+  "The origins of the Magyars can be traced back to at least 2000 BC when they lived as nomadic hunters in the area between the Volga River and the Ural Mountains. By 500 AD, they had started to migrate towards Central Europe. In the 8th century, they inhabited the region near the river Don, but moved on to modern-day Ukraine after a civil war broke out in the 9th century. Another war, the Bulgar-Byzantine war, forced the Magyars to migrate one more time around 896: under their leader Arpad, they conquered the few Slavs living in the Carpathian Basin. Here, they finally settled themselves and founded the Principality of Hungary.",
+  "The Principality of Hungary was in the beginning little more than a federation of tribes ruled by a descendant of Arpad, called the Grand Prince. In order to keep the tribes unified, the Magyars conducted raids all over Europe during the 9th and 10th centuries. Their forces consisted mostly of light cavalry equipped with an Asian recurve bow which was inherited from their eastern origin. The Magyars favored quick charges preceded by a volley of arrows. After the Magyar defeat in the Battle of Lechfeld (955), they started to abandon the tactic of raiding and adopted a Western European style of warfare: heavy and light cavalry mixed with infantry. The end of their raiding also resulted in a political challenge: the links between tribes were weakening. Here as well, Grand Princes sought a solution in Western European models. Prince Istvan I accomplished his father's plan by consolidating power, reforming the state, and introducing Christianity into Hungary. His coronation by the Pope in 1000 marked the foundation of the Kingdom of Hungary. During the 11th and 12th centuries, Hungary became more like a Western European society. However, in the 13th century, the kingdom suffered: the king lost power to his nobles while a Mongol invasion devastated the country in 1241. In addition, the last king of the Arpads died in 1301, which resulted in seven years of internal warfare. After these seven years, Charles Robert of Anjou was elected as Hungary's first foreign king. It was also the beginning of the golden era for the kingdom: royal power was restored and a policy of conquest made Hungary one of the largest realms in Europe. One of the key factors in this renewal of power were the goldmines of Hungary and the growing importance of monetary trade, on both of which the king had a monopoly. As a result of this and blooming agriculture, focused on cattle and wine, Hungary began to recover from the hardships of the previous century. During the same golden era, the Turkish Ottoman Empire was expanding rapidly. Since the coronation of Istvan I, the Kingdom of Hungary was the most eastern of Christian realms. With this act, the medieval culture of the Magyars had taken shape: the heritage from the Eurasian steppes was pushed into obscurity, while Christian and Western European elements were adopted. Hungary marked the boundary for Romanesque and Gothic architecture, sculpture, and painting. The city of Buda even became a Renaissance center in the 15th century. Hungary was thus a great Christian bastion against the Mongols and later the Russians in the east, and against the Byzantine Empire and later the Ottoman Empire in the south. In 1456, the general John Hunyadi won a decisive battle that stopped the expansion of the Ottomans into Europe for decades. In the 16th century, however, the Hungarian bastion finally fell: the northwest came under Habsburg rule, while the south fell into the hands of the Ottoman Empire."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Scout Cavalry are 10% cheaper.",
+    "Recurve Bow gives +1 range to Cavalry Archers.",
+    "Forging, Iron Casting, and Blast Furnace are free, but require a Blacksmith.",
+    "Cannot research Siege Engineers.",
+    "Mercenaries introduced and removes the gold cost of Magyar Huszars.",
+    "Magyar Huszars cost 80 food, 10 gold and train in 16 seconds.",
+    "Non-Elite Magyar Huszars have 70 hit points.",
+    "Team bonus: Foot archers (except Skirmishers) +2 Line of Sight."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Initially can research Arrowslits. With patch 4.8, it was removed from the technology tree."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "With patch 5.5:",
+    "Scout Cavalry are 15% cheaper.",
+    "Recurve Bow gives +1 attack and range to Cavalry Archers.",
+    "Forging, Iron Casting, and Blast Furnace no longer require a Blacksmith.",
+    "Siege Engineers is added to the technology tree."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Mercenaries renamed Corvinian Army."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "With update 87863, the team bonus is mounted archers trained 25% faster."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "With update 95810:",
+    "Magyar Huszars cost 35 food, 45 gold and train in 14 seconds.",
+    "Non-Elite Magyar Huszars have 75 hit points.",
+    "Corvinian Army effect changed to convert/replace Magyar Huszars' gold cost with additional food cost. However, the net result of 80 food cost is unchanged."
+   ]
+  }
+ ],
+ "trivia": [
+  "Before the Definitive Edition's release, the Teutons represented the Magyars in the Genghis Khan campaign. Historically, the Hungarians did consist of troops from the Holy Roman Empire.",
+  "The Magyars' civilization icon features Árpád stripes. These stripes are also present on the Magyar Huszar's shield.",
+  "The user interface image is the Holy Crown of St. Stephen, the hereditary crown of Hungarian monarchs.",
+  "Historically, the late medieval Magyar Black Army, organized by King Matthias Corvinus, did include gunpowder units namely arquebusiers who stabilized their guns with pavise shields. They also used heavier cannons.",
+  "In-game, Magyars only have access to Cannon Galleons, but no Hand Cannoneers and Bombard Cannons. This is most likely for balancing purposes, or because they represent the earlier Magyar culture.",
+  "The Magyars are the only Eastern European civilization to have access to Shipwright.",
+  "The Magyars having a decent-to-average navy is considered historically incorrect, as the Magyars were a landlocked civilization where they settled in the Hungarian plains. While the Hungarian geography does have notable rivers (i.e. Danube and Tisza), these rivers would not have been suitable for building naval warships due to the rivers being shallow in certain areas.",
+  "The Magyars are the only civilization introduced in the HD Edition expansions that has access to the Paladin. They are also one of the two civilizations with access to both Paladins and Arbalesters (the other being the Byzantines) and the only civilization that can fully upgrade both Paladins and Arbalesters.",
+  "The Magyars are also the only civilization that has fully upgraded Paladins and Heavy Cavalry Archers.",
+  "When Age of Empires II: Forgotten Empires was first released, the Magyars had a free Hunting Dogs bonus which increased the gathering speed of Hunters and Fishermen. In a later patch, the technology was removed, and thus the Magyars lost their sole resource-gathering bonus.",
+  "The following heroes available in the Scenario Editor are themed on the Magyars: Miklos Toldi and King Bela IV.",
+  "During the development of The Conquerors, the Magyars (along with the Huns, Swiss, Habsburgs, and Slavs) had been considered to appear as the new civilization representing Eastern Europe. However, the Ensemble Studios team eventually picked the Huns because they were impressed by Attila the Hun's story and the medieval Magyars are less famous than the Huns. Eventually, the Magyars made an appearance at the official titles after the Forgotten Empires team picked the Magyars as one of the new civilizations for their Forgotten Empires mod (which later became The Forgotten).",
+  "The Magyars are one of the two civilizations to get all seven technologies introduced in The Conquerors, the other being the Saracens.",
+  "During the beta, the Magyars building style was not Eastern European, but Central European. The Magyar Huszar's attack was 1 more than it is now.",
+  "If considering the beta version, the Magyars can be regarded as the first civilization that changed their building set.",
+  "They are the only Eastern European civilization that cannot research Redemption. They are also the only The Forgotten civilization without Redemption.",
+  "The Magyars and the Bulgarians are the only Eastern European civilizations that have access to Parthian Tactics.",
+  "Since the Dawn of the Dukes expansion, the Magyars are the last civilization introduced that has fully upgraded Paladins, though the Lithuanians can have comparable Paladins by collecting Relics.",
+  "The Magyars are the least changed civilization in terms of balance, as the only significant changes for them were in patch 5.5 and update 87863.",
+  "Magyars are the first of the four civilizations whose unique technology makes one of their unit a trash unit, as Corvinian Army eliminates the gold cost for Magyar Huszars. The other three such civilizations are the Malay (Forced Levy for the Militia line), Bohemians (Hussite Reforms for Monks), and Persians (Kamandaran for the Archer line).",
+  "Despite the Magyars' historic nomadic roots and steppe origins, they do not have access to Steppe Lancers, possibly for gameplay balance purposes.",
+  "Narrators in the game are unable to pronounce Hungarian words, for example the word \"magyar\" itself (whose correct pronunciation is \"mæɡjɑːr\", or \"MAG-yar\"). In the intro of Pax Mongolica in the Genghis Khan campaign, the river's name, Sajó, is pronounced as if it were a Spanish word (incorrect: \"saˈxo\", or \"saho\"), while correctly it is pronounced as \"ʃɒjoː\", or \"Sha-yo\".",
+  "The Magyars, Japanese, and Slavs are the only three civilizations with only one unique unit and no unique buildings, regional units, or regional buildings.",
+  "The unique Magyar waypoint flag as of update 141935 is the Cross of Anjou."
+ ]
+}
