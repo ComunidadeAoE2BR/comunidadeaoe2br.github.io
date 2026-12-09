@@ -634,3 +634,25 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
 .cu-bonus { display: flex; align-items: center; gap: 8px; margin-top: 10px; padding: 6px 9px; border-radius: 8px; background: var(--up-suave); color: var(--tx2); font-size: 12.5px; line-height: 1.35; }
 .cu-bonus img { width: 20px; height: 20px; flex: none; }
 .cu-bonus b { color: var(--up); font-weight: 750; }
+/* seletor de unidades: um quadro por prédio, juntos (colunas) */
+.calc-unid-grade { display: block; columns: 2 250px; column-gap: 12px; }
+.calc-unid-grade .cg { break-inside: avoid; display: inline-block; width: 100%; margin: 0 0 12px; padding: 10px 10px 11px; border-radius: 12px;
+  background: var(--campo); border: 1px solid var(--linha); box-shadow: inset 0 0 0 3px var(--campo), inset 0 0 0 4px var(--fio); }
+.calc-unid-grade .cg-t { margin: 0 0 8px; padding-bottom: 7px; border-bottom: 1px solid var(--linha); color: var(--ac); }
+.calc-unid-grade .cg-u { gap: 5px; }
+.calc-unid-grade .cu-add { padding: 3px 9px 3px 3px; gap: 6px; background: var(--sup); }
+.calc-unid-grade .cu-add .iu { width: 30px; height: 30px; border-radius: 6px; }
+/* produção maior */
+.calc { grid-template-columns: minmax(0, 1fr) 440px; }
+.calc-dir .calc-lista { max-height: 72vh; }
+.calc-dir .calc-unid { padding: 16px; }
+.calc-dir .calc-unid .cu-top .iu { width: 58px; height: 58px; }
+.calc-dir .cu-nome b { font-size: 17px; }
+.calc-dir .cu-rot { font-size: 11.5px; }
+.calc-dir .cu-vals { font-size: 14.5px; }
+.calc-dir .cu-val { padding: 5px 11px 5px 6px; }
+.calc-dir .cu-val .ri, .calc-dir .cu-val img { width: 22px; height: 22px; }
+.calc-dir .cu-ald { font-size: 15px; }
+.calc-dir .cu-ald b { font-size: 26px; }
+.calc-dir .iu-ald { width: 32px; height: 32px; }
+@media (max-width: 1100px) { .calc { grid-template-columns: minmax(0, 1fr) 400px; } }
