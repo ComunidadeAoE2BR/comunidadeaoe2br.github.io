@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Shrivamsha Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Shrivamsha_Rider",
+ "visao": [
+  "Der Shrivamsha-Reiter ist eine der drei Spezialeinheiten der Gurjara in Age of Empires II: Definitive Edition - Dynasties of India. Er kann im Stall ausgebildet werden, sobald die Ritterzeit erreicht ist. Er ist eine flinke Kavallerieeinheit, die gegnerischen Geschossen „ausweichen“ kann. Das wird durch eine zweite, sich regenerierende Lebensleiste dargestellt, die unter einen bestimmten Wert sinken muss, bevor die Einheit selbst Schaden nimmt. Die zweite Lebensleiste regeneriert sich auch im Kampf, schützt aber nur vor Geschossangriffen - Nahkampfangriffe umgehen sie vollständig. Er ist stark gegen Bogenschützen und schwach gegen Pikeniere und Kamelreiter.",
+  "Shrivamsha-Reiter können in der Imperialzeit zu Elite-Shrivamsha-Reitern aufgerüstet werden.",
+  "Der Ausweichmechanismus ist das wichtigste Verkaufsargument des Shrivamsha-Reiters. Jedes Geschoss, dem er ausweicht, verbraucht einen Teil seiner Schildleiste (20 % bei der normalen Version, etwa 14 % bei der Elite-Version). Reicht die Schildleiste des Shrivamsha-Reiters nicht mehr aus und er erleidet einen Fernkampftreffer, verursacht der Angriff Schaden. Andernfalls wird der Schaden, egal wie stark das Geschoss ist, vollständig aufgehoben. Das gilt für Geschossangriffe, die Durchschlags- oder Nahkampfschaden verursachen, aber nicht für Fernangriffe ohne Geschoss, etwa die von Kamayuks oder Steppenreitern. Gegen große Mengen an Fernkampfeinheiten kann der Ausweichmechanismus des Shrivamsha-Reiters durch schiere Geschossmengen überwältigt werden, doch eine große Gruppe von Reitern schlägt sich gegen die meisten Fernkampfeinheiten trotzdem sehr gut. Chu Ko Nu und Kiptschak, die mehrere Geschosse abfeuern, können den Ausweichmechanismus schnell überwältigen, besonders wenn diese Einheiten in Massen auftreten. Genueser Armbrustschützen und Schwarzholz-Bogenschützen mit Kurare sind extrem tödlich für sie, sobald der Ausweichmechanismus aufgebraucht ist.",
+  "Kann der Shrivamsha-Reiter seinen Ausweichmechanismus nicht nutzen, ist er jedoch wegen seiner für den Preis mittelmäßigen Werte enttäuschend. Kamelreiter sind sein schlimmster Feind, und Hellebardiere sind sehr kosteneffizient gegen ihn, daher sollte der Shrivamsha-Reiter diese Einheiten möglichst meiden. Er zählt außerdem als Spezialeinheit, sodass Samurai ihm Bonusschaden zufügen. Auch gegen Ritter verliert er kosteneffizient, doch die Kamele der Gurjara machen kurzen Prozess mit ihnen. Im Allgemeinen sollten Shrivamsha-Reiter wegen ihrer mittelmäßigen Werte und der fehlenden Basis-Nahkampfrüstung Nahkampfeinheiten meiden. Zum Glück können sie dank ihrer hohen Geschwindigkeit fast allem davonlaufen, womit sie nicht kämpfen wollen.",
+  "Dank des Ausweichmechanismus und des akzeptablen Schadens (obwohl der Schmelzofen fehlt) geben Shrivamsha-Reiter den Gurjara eine weitere gute Überfalleinheit. Verteidigungstürme müssen sie nicht allzu sehr fürchten, obwohl Dorfzentren und Burgen ihren Ausweichmechanismus wegen der mehreren Geschosse überwältigen können.",
+  "Der Shrivamsha-Reiter ist die zweitschnellste Landeinheit (nur der Berittene Späher der Kumanen in der Imperialzeit ist schneller). Das gibt ihm einen großen Vorteil, wenn er aus ungünstigen Kämpfen flieht, Überfälle unternimmt, fliehende Berittene Bogenschützen verfolgt und vor allem, wenn er Marktkarren einholen soll.",
+  "Gegen den Ansturm und den Verlangsamungsangriff der Bolasreiter neutralisiert der Schild des Shrivamsha nicht nur ihren Angriff, sondern auch den Verlangsamungseffekt und den Ansturmangriff."
+ ],
+ "historia": [
+  "Die besondere „Shrivamsha“-Pferderasse wurde von einem Gurjara-Häuptling dem Gurjara-Pratihara-König Mihira Bhoja geschenkt und soll angeblich mühelos Sandmeere durchqueren können."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Bei Veröffentlichung konnten (Elite-)Shrivamsha-Reiter 5 (7) Geschossen in 15 Sekunden ausweichen. Mit Update 66692 können sie 5 (7) Geschossen in 20 Sekunden ausweichen. Als Fehlerbehebung können (Elite-)Shrivamsha-Reiter nun auch dem Explosionsschaden in der Nähe von Geschossen ausweichen.",
+    "Bei Veröffentlichung kostete die Aufwertung zum Elite-Shrivamsha-Reiter 800 Nahrung, 600 Gold. Mit Update 66692 kostet sie 850 Nahrung, 500 Gold.",
+    "Mit Update 73855 können Shrivamsha-Reiter den Flächenschaden nahegelegener Einheiten nicht mehr blockieren.",
+    "Bei Veröffentlichung kosteten (Elite-)Shrivamsha-Reiter 70 Nahrung, 20 Gold. Mit Update 81058 kosten sie 70 Nahrung, 30 Gold.",
+    "Bei Veröffentlichung hatten (Elite-)Shrivamsha-Reiter 1,75 Nachladezeit. Mit Update 81058 haben sie 2 (1,9) Nachladezeit."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mit 1,76 Geschwindigkeit, wenn Pferdehaltung erforscht ist, ist der Shrivamsha-Reiter praktisch die schnellste (theoretisch die zweitschnellste) Landeinheit im Spiel.",
+  "Der „Ausweichmechanismus“ des Shrivamsha-Reiters ähnelt sehr dem „Schild“-Mechanismus der Protoss-Einheiten aus Starcraft und der Einheiten mit Schild in Star Wars Galactic Battlegrounds, bei denen die Einheit eingehenden Schaden mit einer separaten Lebensleiste absorbiert und erst dann echten Schaden nimmt, wenn die separate Lebensleiste aufgebraucht ist.",
+  "Die Waffe des Shrivamsha-Reiters ist ein Bhuj, ein indisches Axtmesser.",
+  "Der Schild des Shrivamsha-Reiters ist ein indischer Dhal (Schild), der im Symbol der Zivilisation der Gurjara zu sehen ist.",
+  "Ursprünglich wurde beim Zusammentreffen des Zivilisationsbonus der Gurjara von 50/40 % Angriffsbonus für berittene Einheiten und des Teamboni der Hindustani von +2 Angriffsbonus für Leichte Kavallerie und Kamele zuerst der Zivilisationsbonus angewendet, die Rechnung lautete also (0 ∗ 1,5) + 2 = 2 bzw. (0 ∗ 1,4) + 2 = 2 [nicht (0 + 2) ∗ 1,5 = 3 bzw. (0 + 2) ∗ 1,4 = 3 ].",
+  "Da der Bonus nun ab der Feudalzeit gestaffelt wird, wird zuerst der Teambonus angewendet, doch da der Angriffszuwachs pro Zeitalter unter 0,5 liegt, steigt der Angriff nie."
+ ]
+}

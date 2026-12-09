@@ -1,0 +1,29 @@
+{
+ "tipo": "unidade",
+ "titulo": "Guecha Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Guecha_Warrior",
+ "visao": [
+  "El Guerrero guecha es la unidad única del Castillo de los Muiscas en Age of Empires II: Definitive Edition - The Last Chieftains. Es un arquero a pie con mucha armadura perforante que lanza jabalinas a corta distancia y es eficaz contra los arqueros, de forma parecida a un Hostigador.",
+  "Se puede mejorar a Guerrero guecha de élite en la Edad Imperial.",
+  "El Guerrero guecha puede verse como un Hostigador versátil pero caro, que sacrifica alcance y armadura perforante a cambio de más puntos de vida y un ataque mucho mayor contra cualquier otra unidad, sin dejar de ser una unidad antiarqueros, y cuya mayor velocidad de movimiento es clave para la microgestión y para elegir qué combates librar. La capacidad de curar a otros Guechas al morir hace que un gran grupo de ellos sea un ejército resistente en la mayoría de las situaciones.",
+  "Para compensar estas ventajas, los Guerreros guecha tienen menos alcance que los Hostigadores de élite, lo que significa que en la Edad de los Castillos no son tan buenos para enfrentarse a los Ballesteros, pero la mayor velocidad de movimiento puede compensarlo, y además les permite esquivar mejor que otras unidades a distancia los disparos de las Manganas.",
+  "Los Guerreros guecha sufren las mismas debilidades que cualquier otra unidad a distancia frente a los Hostigadores, los Huscarles, los Ghulams y otras unidades antiarqueros, y además son débiles incluso ante las unidades montadas cuerpo a cuerpo bengalíes debido a la bonificación adicional de daño contra hostigadores. Cuando se producen en masa, los Guerreros guecha rinden mejor contra otra infantería que incluso los Ballesteros, gracias a su mayor ataque base. Contra la caballería, los Guerreros guecha se ven en desventaja por su lenta velocidad de ataque, su baja armadura cuerpo a cuerpo y su alcance mínimo. Aun así, un grupo de 36 Guerreros guecha de élite puede matar a un Paladín en una sola descarga, que es poco más de la mitad de los Arbalesteros necesarios para lograr lo mismo, que son 60. No obstante, la caballería pesada los contrarresta con eficacia, y los Savar y la Caballería tigresa son amenazas notables.",
+  "Los Guerreros guecha son útiles cuando se usan en un papel similar al de los arqueros montados, aprovechando su velocidad para atacar y retirarse contra la infantería lenta y hacer incursiones contra los Aldeanos, a pesar de su lenta cadencia de disparo. A diferencia de los arqueros a caballo, no reciben daño adicional anticaballería, y su capacidad de curar al morir puede mejorar la supervivencia de todo el grupo."
+ ],
+ "historia": [
+  "Conocidos por su dureza y sus habilidades de combate, los Guerreros guecha tenían un estatus poderoso y de élite en la sociedad muisca. Gozaban de gran estima, llevaban el pelo muy corto y se ganaban el derecho a lucir joyas de oro, esmeraldas y plumas. Como eran los guerreros principales de la civilización entre una población de agricultores y comerciantes, estos hombres se equipaban con gruesas armaduras de algodón, escudos largos y diversas armas como jabalinas, lanzas o mazas. Estos guerreros se apoyaban en un profundo conocimiento de la herbología y en fuertes prácticas religiosas al enfrentarse a los enemigos, ya fueran invasores o rivales locales. Además, los muiscas honraban a sus muertos, por lo que los Guerreros guecha solían llevar a la batalla antepasados momificados para inspirarse o para intimidar a sus adversarios."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "En el lanzamiento, los Guerreros guecha tienen 50 puntos de vida. Con la actualización 177723, los Guerreros guecha (de élite) tienen 55 (60) puntos de vida."
+   ]
+  }
+ ],
+ "trivia": [
+  "Es la única unidad única hostigadora que se entrena en el Castillo, así como la única que no está disponible para los aliados como bonificación de equipo.",
+  "Los Guerreros guecha, junto con el Arquero de los bosques y el Jinete con boleadoras introducidos en la misma expansión, comparten la clase de armadura 40, sin usar, con las Casas y las Empalizadas, pero ninguna unidad tiene una bonificación de ataque contra esta clase.",
+  "El Guerrero guecha era más barato antes del lanzamiento, pero el coste se aumentó durante las pruebas internas de equilibrio."
+ ]
+}

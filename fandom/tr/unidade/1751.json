@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Shrivamsha Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Shrivamsha_Rider",
+ "visao": [
+  "Shrivamsha Atlısı, Age of Empires II: Definitive Edition - Dynasties of India'da Gurjaralar'ın üç özel birliğinden biridir. Kale Çağı'na ulaşıldığında Ahır'da eğitilebilir. Düşman mermilerinden \"kaçabilen\" hızlı bir süvari birliğidir; bu özellik, birliğin kendisi hasar almadan önce belirli bir seviyenin altına düşürülmesi gereken, ikinci ve kendini yenileyen bir can çubuğuyla temsil edilir. İkinci can çubuğu çatışma sırasında bile yenilenir, ancak yalnızca mermi saldırılarına karşı koruma sağlar; yakın dövüş saldırıları onu tamamen aşar. Okçulara karşı güçlü, Mızraklı Asker ve Deve Binicisi birliklerine karşı zayıftır.",
+  "Shrivamsha Atlısı, İmparatorluk Çağı'nda Elit Shrivamsha Atlısı'na yükseltilebilir.",
+  "Shrivamsha Atlısı'nın kaçınma mekaniği onun en büyük artısıdır. Kaçındığı her mermi kalkan çubuğunun bir kısmını tüketir (Elit olmayanlarda %20, Elit'te yaklaşık %14); Shrivamsha Atlısı'nın kalkan çubuğunda yeterli miktar yoksa ve menzilli bir darbe alırsa saldırı Shrivamsha Atlısı'na hasar verir. Aksi halde mermi ne kadar güçlü olursa olsun hasar tamamen yok sayılır. Bu, delici hasar veya yakın dövüş hasarı veren mermi saldırıları için geçerlidir, ancak Kamayuk veya Bozkır Mızraklısı gibi mermi olmayan menzilli saldırılara karşı işlemez. Çok sayıda menzilli birlikle karşılaştığında Shrivamsha Atlısı'nın kaçınma mekaniği mermi yoğunluğuna yenik düşebilir, ama büyük bir atlı grubu yine de çoğu menzilli birliğe karşı çok iyi iş çıkarır. Birden fazla mermi atan Chu-Ko-Nu ve Kıpçak birlikleri, özellikle kitlesel olduklarında kaçınma mekaniğini çabucak bunaltabilir. Kaçınma mekaniği tükendikten sonra, Kürar'lı Karaodun Okçusu ve Cenevizli Kundaklı Yaycı bunlara karşı son derece ölümcüldür.",
+  "Ancak kaçınma mekaniğini kullanamazsa, Shrivamsha Atlısı maliyetine göre vasat istatistikleri yüzünden hayal kırıklığı yaratır. Deve Binicisi birlikleri onların en büyük düşmanıdır, Teberli Piyade ise onlara karşı çok maliyet etkindir; bu yüzden Shrivamsha Atlısı mümkün olduğunca bu birliklerle savaşmaktan kaçınmalıdır. Ayrıca özel birim sayıldıkları için Samuray onlara bonus hasar verir. Şövalye karşısında da maliyet açısından kaybederler, ancak Gurjaralar'ın Develeri onları kolayca halleder. Genel olarak, vasat istatistikleri ve temel yakın dövüş zırhı olmaması nedeniyle Shrivamsha Atlıları yakın dövüş birliklerinden uzak durmalıdır. Neyse ki yüksek hızları sayesinde savaşmak istemedikleri hemen her şeyden kolayca kaçabilirler.",
+  "Kaçınma mekaniği ve kabul edilebilir hasar çıkışı sayesinde (Maden Eritme Ocağı olmamasına rağmen) Shrivamsha Atlıları Gurjaralar'a başka bir iyi akın birliği kazandırır. Shrivamsha Atlıları savunma kuleleri konusunda pek endişelenmek zorunda kalmaz, ancak Şehir Merkezi ve Kale'ler birden fazla mermi attıkları için kaçınma mekaniğini bunaltabilir.",
+  "Shrivamsha Atlısı en hızlı ikinci kara birliğidir (yalnızca İmparatorluk Çağı'ndaki Kuman Gözcü Süvari'si ondan hızlıdır); bu da ona elverişsiz çatışmalardan kaçarken, akın yaparken, kaçan Okçu Süvari birliklerini kovalarken ve (en önemlisi) Ticaret Arabası'na yetişirken büyük bir üstünlük sağlar.",
+  "Bolas Binicisi'nin hücum ve yavaşlatma saldırısıyla karşılaşıldığında, Shrivamsha kalkanı yalnızca saldırıyı değil, yavaşlatma etkisini ve hücum saldırısını da etkisiz kılar."
+ ],
+ "historia": [
+  "Özel \"Shrivamsha\" at cinsi, bir Gurjara reisi tarafından Gurjara-Pratihara Kralı Mihira Bhoja'ya hediye edildi ve kum denizlerini kolayca aşabildiği anlatıldı."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Çıkış sürümünde (Elit) Shrivamsha Atlıları 15 saniyede 5 (7) mermiden kaçabiliyordu. 66692 güncellemesiyle 20 saniyede 5 (7) mermiden kaçabilirler. Bir hata düzeltmesi olarak, (Elit) Shrivamsha Atlıları artık mermilerin yakındaki patlama hasarından da kaçabiliyor.",
+    "Çıkış sürümünde Elit Shrivamsha Atlısı yükseltmesi 800 yiyecek, 600 altına mal oluyordu. 66692 güncellemesiyle 850 yiyecek, 500 altına mal oluyor.",
+    "73855 güncellemesiyle Shrivamsha Atlıları artık yakındaki birliklerin sıçrama hasarını engelleyemiyor.",
+    "Çıkış sürümünde (Elit) Shrivamsha Atlıları 70 yiyecek, 20 altına mal oluyordu. 81058 güncellemesiyle 70 yiyecek, 30 altına mal oluyorlar.",
+    "Çıkış sürümünde (Elit) Shrivamsha Atlılarının yeniden doldurma süresi 1,75 idi. 81058 güncellemesiyle 2 (1,9) oldu."
+   ]
+  }
+ ],
+ "trivia": [
+  "Hayvancılık araştırıldığında 1,76 hızıyla Shrivamsha Atlısı pratikte oyundaki en hızlı (teoride ikinci en hızlı) kara birliğidir.",
+  "Shrivamsha Atlısı'nın \"kaçınma\" mekaniği, Starcraft'taki Protoss birliklerinin ve Star Wars Galactic Battlegrounds'taki kalkanlı birliklerin \"kalkan\" mekaniğine çok benzer; burada birlik, ayrı can çubuğu tükenene kadar gelen hasarı bu çubukla emer ve çubuk tükendikten sonra gerçek hasar alır.",
+  "Shrivamsha Atlısı'nın silahı bir bhuj, yani Hint balta-bıçağıdır.",
+  "Shrivamsha Atlısı'nın kalkanı, Gurjara medeniyet simgesinde de görülebilen bir Hint dhal (kalkan) kalkanıdır.",
+  "Başlangıçta, Gurjara medeniyet bonusunun atlı birlikler için %50/40 saldırı bonusu ile Hindustani takım bonusunun Hafif Süvari ve Deve birliklerine +2 saldırı bonusu verdiği durumda, medeniyet bonusu önce uygulanıyordu; yani hesap (0 ∗ 1,5) + 2 = 2 veya (0 ∗ 1,4) + 2 = 2'dir [(0 + 2) ∗ 1,5 = 3 veya (0 + 2) ∗ 1,4 = 3 değil].",
+  "Şimdi bonus Feodal Çağ'dan başlayarak kademeli verildiği için önce takım bonusu uygulanıyor, ancak Çağ başına saldırı artışı 0,5'ten az olduğundan saldırı hiçbir zaman artmıyor."
+ ]
+}

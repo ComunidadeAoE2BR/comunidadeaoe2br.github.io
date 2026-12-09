@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Woad Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Woad_Raider",
+ "visao": [
+  "El Incursor azul es la unidad única de los Celtas en Age of Empires II. Es una unidad de infantería rápida con bonificación de ataque contra edificios estándar que se produce muy deprisa.",
+  "Los Incursores azules se pueden mejorar a Incursores azules de élite en la Edad Imperial.",
+  "El Incursor azul es la segunda unidad de infantería más rápida de todo el juego, solo superada por el Guerrero águila de élite con Escuderos. Por eso son muy eficaces como unidad de incursión. Dado que la principal debilidad de la infantería es su incapacidad para forzar combates, es una cualidad muy útil, sobre todo porque los Celtas tienen pocas otras opciones rápidas buenas. La variante estándar tiene estadísticas bastante parecidas a las del Soldado con espada larga; la variante de élite es más comparable al Campeón. Aparte de la velocidad, los Incursores azules cuestan más comida y algo más de oro, pero tienen más puntos de vida y más ataque en ambos casos.",
+  "Gracias a su alto ataque y sus puntos de vida pueden defenderse bien contra la mayor parte de la infantería, aunque no pueden competir con la caballería ni con las variantes más fuertes de infantería. También son eficaces contra las armas de asedio y sirven para destruir Lanzapiedras entrometidos.",
+  "Son algo frágiles frente a otras infanterías únicas, principalmente los Caballeros teutónicos, los Samurái, los Guerreros jaguar, los Martillos de guerra, los Espadachines urumi y los Legionarios. Como unidades de infantería, también sufren contra la caballería pesada y los arqueros en masa."
+ ],
+ "historia": [
+  "El glasto es una planta que se encuentra en las Islas Británicas y de la que se puede extraer un pigmento azul. Los guerreros celtas se pintaban con este pigmento antes de la batalla para parecer más temibles y desconcertar a sus enemigos. Los guerreros celtas llevaban asaltando las zonas más desarrolladas de Britania y Europa desde la Antigüedad. Los escoceses, por ejemplo, eran originalmente incursores irlandeses que arrebataron tierras a los pictos en el norte de Britania, que pasaron a ser Escocia. Cuando los ingleses intentaron conquistar a los celtas que habitaban Irlanda, Gales y Escocia durante la Edad Media, los celtas estaban en gran desventaja frente a los caballeros montados ingleses. Los celtas recurrían a menudo a tácticas de guerrilla: asaltaban los asentamientos ingleses y se retiraban antes de que llegaran los ejércitos ingleses. Los incursores pintados con glasto devastaron las tierras fronterizas. Un famoso incursor de glasto fue William Wallace de Escocia, que arrasó el norte de Inglaterra durante una década."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Incursores azules se entrenan en 16 segundos, se mueven a una velocidad base de 1,03 y tienen 0 de armadura perforante.",
+    "Los Incursores azules (de élite) tienen 65 (80) puntos de vida y 8 (13) de ataque base.",
+    "Los Incursores azules cuestan 65 de comida y 25 de oro.",
+    "Los Incursores azules se mueven un 15% más rápido."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Incursores azules se entrenan en 10 segundos y tienen 1 de armadura perforante.",
+    "Con el parche 1.0b, los Incursores azules se mueven a una velocidad base de 1,2.",
+    "Se introduce Herejía."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Se introduce Incendiarismo."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Se elimina Rastreo; ahora toda la infantería recibe +2 de campo visual desde la Edad Feudal."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005, los Incursores azules que no son de élite tienen 10 de ataque."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, los Incursores azules (de élite) tienen 70 (85) puntos de vida y 11 (14) de ataque base."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935:",
+    "El coste del Incursor azul aumenta a 70 de comida y 25 de oro.",
+    "La velocidad de movimiento base del Incursor azul se reduce (1,2 → 1,17).",
+    "El ataque base del Incursor azul de élite aumenta a 15.",
+    "Los Incursores azules se mueven un 15%/20% más rápido en la Edad de los Castillos/Edad Imperial."
+   ]
+  }
+ ],
+ "trivia": [
+  "Esta unidad es un anacronismo, ya que la práctica de usar glasto como pintura facial la llevaban a cabo los pictos unos 1000 años antes del período medieval. Que la sección de historia del manual llame a William Wallace un famoso incursor de glasto también es históricamente falso, y se basa en la representación del personaje en la película Braveheart, que se estrenó y se hizo popular antes del lanzamiento de Age of Empires II: The Age of Kings.",
+  "Unidades históricamente apropiadas podrían haber sido los kerns, infantería ligera irlandesa medieval; los gallowglasses, infantería pesada mercenaria nórdico-gaélica de la Alta Edad Media en Escocia e Irlanda; o la caballería ligera de los hobelars de la Baja Edad Media irlandesa (empleada como mercenaria por ambos bandos en las Guerras de Independencia de Escocia).",
+  "Age of Empires III: Definitive Edition incluye unidades escocesas similares como el Clansman y el Gallowglass, así como el Jinete irlandés.",
+  "En Age of Empires IV: Raiders of the North, los escoceses pueden entrenar al Cateran, que es similar a los Incursores azules pero más apropiado históricamente, así como al Gallowglass, como unidades únicas.",
+  "El Incursor azul (de élite) empata con el Condotiero celta como segunda unidad de infantería más rápida del juego, solo por detrás de un Guerrero águila de élite con Escuderos."
+ ]
+}

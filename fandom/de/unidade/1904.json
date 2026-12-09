@@ -1,0 +1,35 @@
+{
+ "tipo": "unidade",
+ "titulo": "Rocket Cart",
+ "url": "https://ageofempires.fandom.com/wiki/Rocket_Cart",
+ "visao": [
+  "Der Raketenkarren ist eine Belagerungswaffe mit Schießpulver, die mit Update 141935 von Age of Empires II: Definitive Edition eingeführt wurde. Er kann ab der Ritterzeit in der Waffenschmiede ausgebildet werden und ersetzt die Mange und erfüllt deren Funktion bei den Zivilisationen, die ihn haben. Er feuert wie der Dromone (und anders als der Chu Ko Nu) mehrere Hauptgeschosse in das Zielgebiet ab und verursacht Flächenschaden. In der Imperialzeit kann er zum Schweren Raketenkarren aufgerüstet werden.",
+  "Er ist eine regionale Einheit, die den Chinesen, Jurchen, Kitan und Koreanern zur Verfügung steht.",
+  "Der Raketenkarren erfüllt eine ähnliche Rolle wie die Mange: Er eignet sich gut, um Gruppen von Einheiten aus der Entfernung zu bekämpfen, und ist auch mäßig wirksam gegen Gebäude. Im Vergleich zur Mange richten Raketenkarren gegen Gruppen gepanzerter Einheiten deutlich mehr Schaden an, da ihre Angriffe Rüstung umgehen, und feuern etwas schneller. Dieselbe Abhängigkeit von vielen schwächeren Angriffen macht den Raketenkarren jedoch auch weniger wirksam gegen Gebäude mit Maurerhandwerk, da Maurerhandwerk den Bonusschaden gegen Gebäude pro Geschoss praktisch aufhebt und der rüstungsignorierende Effekt bei Gebäuden nicht funktioniert. Der Vergleich des Schadensausstoßes der Einheit hängt daher stark von der Rüstung der Einheiten ab, wobei die ganze Berechnung dadurch komplizierter wird, dass der Raketenkarren schneller nachlädt.",
+  "Vom Schadensausstoß abgesehen hat die Rakete insgesamt höhere Aufwertungskosten (die aber stärker auf Holz als auf Nahrung beruhen), -5 Trefferpunkte, +15 % Herstellungsgeschwindigkeit, -0,5 Felder (-16,6 %) Mindestreichweite und im Vergleich zur Mange die Rüstungsklasse Schießpulver. Die Rüstungsklasse Schießpulver macht Condottiere und Flügelhusaren zu großen Bedrohungen, auf die man achten muss.",
+  "Anders als beim Schweren Raketenkarren in der Imperialzeit gibt es für Raketenkarren der Ritterzeit nur bei den Jurchen einen nennenswerten zivilisationsspezifischen Unterschied: Sie haben früheren Zugriff auf Belagerungsingenieure und eine verbesserte Sichtweite. Diese +1 Reichweite in der Ritterzeit ist möglicherweise bedeutsam, da der Raketenkarren damit alle gewöhnlichen Bogenschützen mit Bodkinpfeil und Belagerungseinheiten in der Ritterzeit in der Reichweite übertrifft. Nur die mit den Khmer verbündeten Skorpione, die Bogenschützen der Briten zu Fuß sowie die Plänkler der Azteken und Briten können die Reichweite erreichen."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Raketenkarren kosten 130 Holz, 155 Gold.",
+    "Die Aufwertung zum Schweren Raketenkarren kostet 800 Holz, 750 Gold.",
+    "Mit Update 153015 wurden die Kosten der Aufwertung zum Schweren Raketenkarren auf 800 Holz, 600 Gold gesenkt."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 kosten Raketenkarren 135 Holz, 155 Gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "Als Schießpulvereinheit profitiert der Raketenkarren nicht von der Chemie, obwohl er explosive Geschosse verwendet.",
+  "Der Raketenkarren beruht auf dem historischen „Bienennest“ (chinesisch: 一窝蜂 / 一窩蜂; Yīwōfēng), einer Art frühem chinesischem Mehrfach-Raketenwerfer. Sein Name bezieht sich auf die gebündelte Salve von Brandpfeilen, mit der gegnerische Formationen überwältigt wurden. Ebenso verwendeten die Koreaner eine ähnliche Waffe namens Hwacha.",
+  "Das Bienennest erscheint auch in Age of Empires IV.",
+  "Da die Jurchen und Kitan in den Kampagnen keine spielbaren Auftritte haben, sind der Raketenkarren und seine Aufwertung nur in drei Historischen Schlachten verfügbar, zwei für die Chinesen und eine für die Koreaner."
+ ]
+}

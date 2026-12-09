@@ -1,0 +1,42 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Scout",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Scout",
+ "visao": [
+  "Der Kamelspäher ist eine der drei Spezialeinheiten der Gurjara in Age of Empires II: Definitive Edition - Dynasties of India. Er kann im Stall ausgebildet werden, sobald die Feudalzeit erreicht ist. Er ist der Späher der Gurjara als Spezialeinheit und ist stark gegen Berittene Späher (in der Feudalzeit) und schwach gegen Speerkämpfer.",
+  "Wie alle einzigartigen Aufwertungen haben Kamelspäher keine Elite-Version. Kamelspäher werden automatisch zu Kamelreitern aufgerüstet, sobald die Ritterzeit erreicht ist.",
+  "Der Kamelspäher, mit dem das Spiel beginnt, startet in der Haltung „Stellung halten“. Alle Kamelspäher haben eine besondere, ein- und ausschaltbare Fähigkeit zum automatischen Erkunden. Kamelspäher können außerdem keine scheuen Jagdtiere wie Rehe angreifen; vor einem Update[Wann?] galt diese Einschränkung nur für den Kamelspäher zu Spielbeginn.",
+  "In der Dunklen Zeit werden Kamelspäher hauptsächlich als Erkundungseinheiten eingesetzt, da ihr Angriff nicht stark genug ist, um sie zu effektiven Kampfeinheiten zu machen. Das umfasst auch das Einsammeln von Schafen und anderem Hütevieh sowie das Aufspüren von Ressourcen für den Gold- und Steinabbau. Zum Erkunden sind Kamelspäher so gut wie Berittene Späher (außer wenn Letztere mit den Mongolen verbündet sind). Sie haben dieselbe Bewegungsgeschwindigkeit und dieselbe Sichtweite wie ein Berittener Späher. Beim Angriff auf gegnerische Wildschweine werden beide mit der gleichen Zahl an Treffern getötet. Dorfzentren brauchen jedoch 12 Pfeile, um Kamelspäher zu töten, deutlich weniger als bei anderen Spähereinheiten. Außerdem haben sie in der Dunklen Zeit keine Angriffsboni und sind deshalb nutzlos, um gegnerisches Hütevieh zu töten (da sie den Basisschaden von 2 verursachen). Der einzige Pluspunkt des Kamelspähers gegenüber dem Berittenen Späher ist, dass Ersterer ein Duell auf gleichem Terrain immer gewinnt.",
+  "Mit der Erforschung der Feudalzeit werden Kamelspäher automatisch aufgerüstet und erhalten +2 Angriff, +1 Sichtweite, +0,25 Bewegungsgeschwindigkeit und einen gewaltigen Bonus von +5 Angriff gegen Kavallerie. Deshalb dienen Kamelspäher mehr als Einheit gegen Kavallerie denn als Späher, indem sie gegnerische Berittene Späher abwehren. In Teamspielen sind Kamelspäher in der frühen Feudalzeit sehr gut, da sie hintereinander zwei Berittene Späher töten können und somit ein großartiges Verteidigungsmittel für das ganze Team sind. Als Kamele sterben sie weiterhin durch Speerkämpfer und sind schwach gegen Bogenschützen, wenn auch nicht so schlimm wie in der Ritterzeit (weil der Armbrustschütze viel stärker ist als der Bogenschütze). Als schnelle Einheiten mit vielen Trefferpunkten sind sie ein guter Konter gegen den Plänkler. Kamelspäher in der Feudalzeit sind viel schwerer in Massen zu produzieren, da sie mehr Zeit zur Herstellung, eine gute Nahrungswirtschaft und eine gute Goldwirtschaft brauchen und damit alle Schwächen der Massenproduktion von Adlerspähern und Berittenen Spähern vereinen."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjara: Ursprünglich hatten Kamelspäher +50 % Bonusschaden. Mit Update 66692 wurde er auf +40 % gesenkt, was nichts änderte. Mit Update 73855 wurde er auf 20 % gesenkt, wodurch alle Angriffsboni um 1 sanken.",
+    "Nur der Kamelspäher zu Spielbeginn kann automatisch erkunden."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 111772 haben alle Kamelspäher die Fähigkeit zum automatischen Erkunden."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015 wurde die Basis-Ausbildungszeit des Kamelspähers von 48 Sekunden auf 22 Sekunden gesenkt. Der Angriff beim Erreichen der Feudalzeit wurde von 4 auf 5 erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Kamelspäher ist die einzige Spezialeinheit, die zu einer regulären Einheit aufgerüstet werden kann.",
+  "Der Serjeant, der Kamelspäher und der Flämische Milizsoldat sind die einzigen Spezialeinheiten, die in der Feudalzeit ausgebildet werden können.",
+  "Der Kamelspäher ist die einzige Spezialeinheit, die zugleich eine Späher-Einheit ist, da die Gurjara das Spiel mit einem solchen statt mit dem üblichen Berittenen Späher beginnen.",
+  "Wie der Imperiale Kamelreiter hat der Kamelspäher nicht die Rüstungsklasse der Spezialeinheiten und erhält keinen Bonusschaden von Samurai. Das liegt daran, dass sie keine reinen Spezialeinheiten, sondern einzigartige Aufwertungen sind.",
+  "Die Kamelreiter-Linie ist eine von drei Militäreinheiten, die bei ihrer Erschaffung nicht den üblichen Militärklang abspielen; die anderen sind Triboks und Brandkamele.",
+  "Der Kamelspäher gibt dieselben Geräusche von sich wie der Kamelreiter aus Age of Empires."
+ ]
+}

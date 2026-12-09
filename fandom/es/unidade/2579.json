@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "Blackwood Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Blackwood_Archer",
+ "visao": [
+  "El Arquero de los bosques es la primera unidad única de los Tupís en Age of Empires II: Definitive Edition - The Last Chieftains. Es un arquero a pie con poco daño y gran velocidad de ataque que se entrena en parejas en el Castillo, ocupando cada uno solo medio espacio de población.",
+  "Se puede mejorar a Arquero de los bosques de élite en la Edad Imperial.",
+  "Los Arqueros de los bosques son increíblemente débiles de forma individual, con los puntos de vida más bajos de cualquier unidad del juego (salvo ciertas unidades de trucos) y un ataque perforante débil, pero lo compensan con su número y su coste relativamente barato. Su rápida velocidad de ataque puede compensar su bajo daño, sobre todo contra unidades con mucha armadura perforante que de otro modo anularían el daño de otro arquero (como los Huscarles). Igual que con los Reclutas con karambit, no es recomendable enviarlos a cuentagotas a una pelea, ya que se les puede eliminar fácilmente en grupos pequeños; primero hay que reunir una gran cantidad antes de enviarlos a la batalla.",
+  "Son muy buenos contra los Piqueros y los Alabarderos gracias a su daño adicional, y su velocidad de movimiento razonablemente buena les permite hostigar a infantería más lenta, pero los Hostigadores de élite y los Escaramuzadores zenetes los masacran con facilidad. Contra otros arqueros, por lo general rinden bien por su superioridad numérica, por la probabilidad de que los arqueros enemigos los maten con exceso de daño y desperdicien disparos, y porque a los Tupís se les reembolsa parcialmente las unidades que pierden en combate. Sin embargo, contra los Arqueros de ratán, las Carretas de guerra y los Arqueros en elefante son muy ineficaces.",
+  "Perderán contra la caballería pesada por sus bajos puntos de vida y su débil daño, e incluso con microgestión no rinden bien contra los Caballeros. Hasta la Caballería ligera será razonablemente rentable contra ellos. También son terribles contra cualquier cosa que pueda infligirles daño en área, especialmente armas de asedio a distancia como las Manganas y los Escorpiones.",
+  "La mejora de élite del Arquero de los bosques es valiosa cuando se entrenan grandes cantidades, ya que añade 5 puntos de vida y aumenta ligeramente su precisión, además de reducir su tiempo de entrenamiento en 4 segundos, lo que facilita aún más producirlos en masa. Contra ciertos enemigos, los puntos de vida adicionales pueden no marcar la diferencia (como contra Manganas u Onagros), pero contra otros pueden permitir que los Arqueros de los bosques sobrevivan a un golpe más, como contra un Huscarle de élite, que puede matar de un golpe a un Arquero de los bosques sin mejorar, pero necesita dos golpes para un Arquero de los bosques de élite.",
+  "La tecnología Curare hace que el Arquero de los bosques sea mucho más letal contra unidades con mucha armadura perforante, ya que el daño del veneno ignora la armadura y se puede acumular si lo aplican varios arqueros. Incluso algunas de las unidades más fuertes con mucha armadura perforante (como los Paladines, los Arqueros de ratán, los Huscarles, los Ghulams y la Caballería tigresa) reciben más daño de los Arqueros de los bosques con Curare que de otras unidades de arquero, lo que les permite defenderse mejor contra sus contraataques tradicionales. Sin embargo, también puede provocar un exceso de daño si un objetivo ya está condenado, o puede no actuar lo bastante rápido contra algunos oponentes. El veneno tampoco afecta a las armas de asedio, los barcos ni los edificios.",
+  "Contar con un aliado Sarraceno puede hacer que los Arqueros de los bosques sean sorprendentemente letales contra edificios, ya que cada arquero infligirá daño adicional a las estructuras. Con su gran número y su rápida cadencia de disparo, pueden aprovechar esta bonificación para derribar los edificios más débiles. Aun así, deben evitar las estructuras defensivas como los Castillos y las Fortalezas."
+ ],
+ "historia": [
+  "Los guerreros tupíes, que vivían en las densas selvas de Brasil, eran célebres por su fuerza en número y su excepcional puntería con el arco, y confiaban en sus habilidades únicas y su profundo conocimiento del entorno. Vestidos con coloridos atuendos de plumas, eran famosos por usar grandes arcos hechos de madera negra, que les permitían disparar flechas envenenadas mortales con gran frecuencia. Las fuentes europeas destacan la guerra tupí como una de valentía excepcional y de tiro con arco a corta distancia, y establecen a los arqueros tupíes como fuerzas formidables en el Nuevo Mundo."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inicialmente, cada Arquero de los bosques devolvía el 15% de su coste en recursos al morir, lo que daba un reembolso del 30% cuando mueren dos Arqueros de los bosques. Con la actualización 170934, cada Arquero de los bosques devuelve el 7,5% de su coste, lo que da un reembolso del 15% cuando mueren dos.",
+    "Inicialmente, los Arqueros de los bosques (de élite) se entrenan en 14 segundos. Con la actualización 177723, el tiempo de entrenamiento del Arquero de los bosques aumenta a 18 segundos (el de élite no cambia).",
+    "Una pareja de Arqueros de los bosques (de élite) cuesta 35 de madera y 45 de oro."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, una pareja de Arqueros de los bosques (de élite) cuesta 40 de madera y 45 de oro."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Arquero de los bosques tupí es un guerrero nativo similar que aporta la civilización menor tupí en Age of Empires III. También está disponible para Brasil tras enviar la carta de ciudad natal «Tupi Blackwood Archers».",
+  "El Arquero de los bosques y el Recluta con karambit son las únicas unidades que ocupan medio espacio de población.",
+  "La capacidad de entrenar más de una unidad a la vez recuerda a cómo se entrenan las unidades militares en Age of Empires III, donde las unidades se entrenan en tandas, y a la mecánica Ovoo de los Mongoles en Age of Empires IV.",
+  "Los Arqueros de los bosques, junto con el Guerrero guecha y el Jinete con boleadoras introducidos en la misma expansión, comparten la clase de armadura 40, sin usar, con las Casas y las Empalizadas, pero ninguna unidad tiene una bonificación de ataque contra esta clase.",
+  "A pesar de que el Arquero de los bosques se entrena en parejas por 40 de madera y 45 de oro, cada uno cuenta por el coste completo a efectos de puntuación, pero no para la bonificación de reembolso de los Tupís.",
+  "Para la bonificación de reembolso, entrenar cuatro Arqueros de los bosques cuesta 40 de madera y 45 de oro × 2 = 80 de madera y 90 de oro. Antes de la actualización 170934, cuando morían las cuatro unidades, el jugador recuperaba 21 de madera y 27 de oro, que era el 30% de su inversión inicial (70 de madera y 90 de oro antes de la actualización 170934).",
+  "A efectos de puntuación, tanto para el jugador (valor de las unidades restantes mientras están vivas) como para los enemigos (valor de las unidades muertas), se obtiene el doble del valor del coste inicial. Por lo tanto, aunque el jugador pagó 90 recursos por dos unidades, obtuvo una puntuación equivalente a 90 recursos por cada unidad."
+ ]
+}

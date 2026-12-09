@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jian Swordsman",
+ "url": "https://ageofempires.fandom.com/wiki/Jian_Swordsman",
+ "visao": [
+  "Le Fantassin à jian est la deuxième unité unique des Wu dans Age of Empires II: Definitive Edition - The Three Kingdoms. C'est une unité d'infanterie de choc qui peut être entraînée aux Casernes dès l'Âge des châteaux. Elle n'a pas d'amélioration d'élite.",
+  "Grâce à leur forte armure perforante et à leur armure bonus contre les archers, les Fantassins à jian peuvent être vus comme des Guerriers aigle améliorés, rivalisant avec les Huskarls comme options anti-archers pour les Wu, et pouvant sans doute les surpasser grâce à leur régénération.",
+  "Cependant, contrairement aux Huskarls, ils ont la classe d'armure de l'infanterie de choc, ce qui les rend extrêmement faibles contre les Fantassins à épée longue et les Champions, ainsi que contre de nombreuses unités d'infanterie uniques. Les Samouraïs et les Guerriers jaguar, en particulier, sont les pires adversaires des Fantassins à jian, puisque les deux infligent des dégâts bonus à l'infanterie de choc, que les premiers infligent aussi des dégâts bonus aux unités uniques, et que les seconds infligent aussi des dégâts bonus à l'infanterie en général.",
+  "Le même raisonnement s'applique à l'infanterie à distance, car elle peut porter la première attaque contre eux, et toutes ces unités ont un bonus d'attaque contre l'infanterie de choc, avec une vitesse relativement rapide qui leur permet de les harceler à distance. De plus, malgré leur forte armure perforante, les Fantassins à jian sont mauvais contre les Canonniers à main, qui surpassent leur armure et peuvent les tuer en quatre tirs, tandis que les Frondeurs et les Grenadiers sont extrêmement efficaces pour les contrer pour les mêmes raisons.",
+  "Néanmoins, leur armure perforante de base, deuxième plus élevée parmi les unités d'infanterie (derrière le Ghulam et le Huskarl), n'a besoin que de la Cotte mailles écaillée pour atteindre 6 d'armure perforante, ce qui signifie que les Arbalétriers n'infligeront que 1 dégât par tir, et avec la Cotte mailles chaînée, il en va de même pour les Archers de cavalerie. Cela rend un raid précoce à l'Âge des châteaux avec des Fantassins à jian sur les villes ennemies extrêmement dévastateur, même si leur long temps d'entraînement rend difficile de les produire rapidement en masse à ce stade. Cependant, une telle armure perforante est inutile contre les Archers composites (qui ignorent l'armure perforante) et a moins d'impact contre les archers à pied Tupi avec le Curare (qui infligent des dégâts persistants).",
+  "Les Fantassins à jian ne sont pas particulièrement efficaces contre la cavalerie de mêlée, et ils ont tendance à perdre les combats à ressources égales. Heureusement, les Wu peuvent les associer à leurs propres Piquiers (qui se régénèrent aussi) pour former une armée difficile à arrêter tout en étant facile à mettre en place.[What?] Si Sun Jian est à proximité, leur vitesse est augmentée de 15 %, ce qui renforce encore leurs performances déjà puissantes contre les archers."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "À l'origine, le Fantassin à jian n'avait pas la classe d'armure des unités uniques. Avec la mise à jour 144358, cela a été corrigé.",
+    "Les Fantassins à jian sont entraînés en 27 secondes.",
+    "Avec la mise à jour 153015 :",
+    "Armure de mêlée (avec bouclier) réduite de 3 → 2.",
+    "Armure d'infanterie de choc réduite de 1 → 0."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286, les Fantassins à jian sont entraînés en 35 secondes."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, l'armure de mêlée du Fantassin à jian (avec bouclier) est réduite de 2 à 0."
+   ]
+  }
+ ],
+ "trivia": [
+  "Les deux formes de l'unité sont nommées « shielded » et « unshielded » dans les fichiers graphiques. Ces termes n'apparaissent pas en jeu.",
+  "Bien qu'il n'y ait pas d'amélioration d'élite formelle pour l'unité, elle gagne +2 d'attaque et +15 PV/min de régénération en atteignant l'Âge impérial, deux effets dus aux bonus de sa civilisation.",
+  "Le fichier « key-value-strings-utf8 » indique que le Fantassin à jian était prévu comme une amélioration unique des Wu à partir du Homme d'armes."
+ ]
+}

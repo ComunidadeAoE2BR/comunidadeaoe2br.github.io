@@ -1,0 +1,76 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ratha",
+ "url": "https://ageofempires.fandom.com/wiki/Ratha",
+ "visao": [
+  "Ratha, Age of Empires II: Definitive Edition - Dynasties of India'da Bengalliler'in özel birliğidir. Yakın dövüş saldırı moduna geçip tekrar geri dönebilen sağlam bir okçu süvaridir.",
+  "Ratha, İmparatorluk Çağı'nda Elit Ratha'ya yükseltilebilir.",
+  "Pratikte Ratha, bir düğmeye tıklayarak birbirine dönüşebilen (menzilli ve yakın dövüş) tek bir birlik değil, iki ayrı birliktir. Yükseltilmemiş Ratha'nın menzilli saldırısı Kundaklı Yaycı ile, yakın dövüş saldırısı ise Şövalye ile aynıdır. Bu nedenle, Bengalliler'in erişemediği Okçu Süvari ve Şövalye hatlarının yerine aynı anda hizmet ederler.",
+  "Şövalye'nin aksine Ratha, yakın dövüş modunda savaşırken bile Okçu ve Okçu Süvari zırh sınıflarına sahiptir; bu da onları okçu karşıtı birliklere (Elit Akıncı, Huskarl ve Ghulam gibi) ve Develi Okçu'ya karşı savunmasız kılar. Ayrıca çoğu atlı okçudan daha yavaştırlar ve Kale'lerde üretilmeleri gerektiği için kitlesel üretimi daha zordur. Buna ek olarak, Ratha'yı tam güce ulaştırmak için gereken çok sayıda teknoloji yüzünden, tam potansiyellerine ulaşmaları uzun zaman ve çok kaynak alır.",
+  "Bengalliler tüm Şövalye hattından yoksun olduğu için Ratha, %10 daha yavaş saldıran (Ratha, Paik Sistemi'nden sonra Şövalye'den %8 daha hızlı saldırır), %3,7 daha yavaş hareket eden, kitlesel üretimi zor ve okçu karşıtı birliklere, özellikle Akıncı'ya karşı savunmasız, odun maliyetli bir Şövalye gibi kullanılabilir. Filli Okçu sıradan Okçu Süvari'den daha dayanıklı olsa da %35,7 daha yavaştır ve çok yiyecek ister. Ratha Okçu Süvari rolünü daha iyi yerine getirir, çünkü Filli Okçu'dan hem daha ucuz hem daha hızlıdır. Ancak Elit yükseltmesi yalnızca +10 can puanı, biraz daha iyi isabet, +1 delici zırh, menzil modunda +1 delici saldırı ve yakın dövüş modunda +2 saldırı verir; ama Elit'e yükseltmenin altın maliyeti olmadığı için çok daha uygun fiyatlıdır.",
+  "Ratha'nın başlangıç zırhı standart formda 3/2, Elit formda 3/3'tür; bu da onu daha dayanıklı birliklerden biri yapar. Ayrıca yakın dövüş modunda çevresindeki birliklere ve binalara %20 Alan Etkili hasar verir; bu, eşdeğer Şövalye'ye kıyasla daha fazla hasar çıkışı sağlar, ancak Harp Fili'nin verdiği hasar kadar yüksek değildir. Çiğneme hasarı sayesinde yakın dövüşteki Ratha, kitlesel savaşlarda sıradan Paladin'i bile yenecek kadar güçlüdür. Ancak Deve Binicisi hâlâ onlar için büyük bir tehdittir.",
+  "Ratha'nın en büyük avantajı, mod değiştirmenin farklı birlik türleriyle başa çıkmada esneklik sağlamasıdır. Örneğin menzilli modda Ratha, Şampiyon veya Teberli Piyade gibi daha yavaş ve menzilsiz birliklere karşı vur-kaç yapabilir (oyuncu, mesafeyi kapatırlarsa Teberli Piyade'ye karşı dikkatli olmalıdır); yakın dövüş modunda ise minimum menzil nedeniyle kuşatma birliklerine ve Akıncı'ya daha iyi saldırabilir (yakın dövüş modunda Akıncı'ya karşı +2 bonus hasarları vardır). Saldırı modunu değiştirmek, Ratha'nın yakın dövüş zırhı iyi ama delici zırhı kötü olan birliklere ve tersine karşı daha iyi tepki vermesini de sağlar; örneğin yakın dövüş zırhı çok ama yavaş ve delici zırhı kötü olan Töton Şövalyesi'ne karşı Ratha'yı menzilli modda kullanmak daha uygundur; Huskarl durumunda ise yakın dövüş zırhı düşük ama delici zırhı çok daha yüksek olduğu için yakın dövüş moduna geçmek daha iyidir."
+ ],
+ "historia": [
+  "Savaş arabaları Hindistan'da yaklaşık M.Ö. 300'den itibaren gerilese de, yüksek kültürel ve dinî önemleri, savaşta atlı süvari ve filler kadar etkili olmamalarına rağmen terk edilmelerini engelledi ve onlarla birlikte kullanılmaya devam ettiler. Savaşta son olarak 8. yüzyıldaki Müslüman istilaları sırasında kullanıldılar."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Elit olmayan Ratha'nın 105 can puanı vardır ve 18 saniyede eğitilir.",
+    "Çıkış sürümünde yakın dövüşteki Ratha, Tatar takım bonusundan yararlanmıyordu. Bu, yama notlarında belirtilmeden 66692 güncellemesinde düzeltildi.",
+    "81058 güncellemesiyle yakın dövüşteki Ratha, Akıncı'ya karşı +2 bonus hasar kazanır."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle yakın dövüş modundaki Ratha %20 çiğneme hasarı verir ve Okçu Süvari zırhı 0'dan 1'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "111772 güncellemesiyle (Elit) Ratha zırhı 2/1 → 3/2 (3/3) oldu. (Elit) Ratha artık Mızraklı Adam zırh sınıfına karşı +1 (+2) bonus hasar veriyor. Bu değişiklik, Bengalliler'in Parthialı Taktikleri'ni kaybetmesini telafi etmek için yapıldı."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Elit olmayan Ratha'nın 100 can puanı vardır ve 20 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Elit olmayan Ratha'nın delici zırhı 2'den 1'e düşürüldü. (Elit) Ratha'nın Okçu Süvari zırh sınıfı zırhı 1'den 0'a düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Ratha'nın eğitim süresi 20 saniyeden 24 saniyeye çıkarıldı (Elit değişmedi)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Ratha, parmaklıklı tekerlekli bir savaş arabası veya araba için kullanılan Hint-İran kökenli bir sözcüktür.",
+  "Ratha, yakın dövüş ve menzilli saldırı arasında geçiş yapabilen oyundaki ilk birlik olsa da, bu özellik Age of Empires II: The Age of Kings'in geliştirilmesi sırasında farklı zamanlarda, bir ara Japonlar'ın (Samuray) ve Persler'in özel birliği için (geçici olarak \"Çok Amaçlı Süvari\" adıyla) düşünülmüştü.",
+  "Bu özellik, hepsinin menzilli ve yakın dövüş saldırıları arasında geçiş yapabildiği Age of Empires III'teki menzilli birliklerde ve Age of Mythology: Tale of the Dragon'daki Çin Ölümsüzü'nde yaygındır (ancak Ölümsüz saldırı modunu hedefe göre otomatik seçer ve elle ayarlanamaz).",
+  "Yakın dövüş modundayken Ratha bir Khanda kılıcıyla savaşır.",
+  "Menzilli Ratha, Zihgir'e erişimi olmayan tek atlı okçu özel birliğidir.",
+  "Ratha'nın hem yakın dövüş hem menzilli modu olduğu için, tamamen yükseltilmesi için oyundaki en çok yükseltmeye ihtiyaç duyan birliktir; bu açıdan Bulgar Konnik'i bile geride bırakır.",
+  "Yakın dövüşteki Ratha'nın Görüş Alanı, menzilli versiyonu gibi Tüyler yükseltme hattıyla artar.",
+  "Ratha, hem yakın dövüş saldırı türüne hem de okçu zırh sınıfına sahip tek birliktir. Dynasties of India'nın çıkışından önce ve The Conquerors'tan beri Memluk de aslen aynı özelliğe sahipti.",
+  "Tüylü Okçu ve Kıpçak ile birlikte Ratha, Elit yükseltmesi altın gerektirmeyen birkaç Kale özel birliğinden biridir.",
+  "Konnik ile birlikte Ratha, ateş hızı bir Kale Çağı özel teknolojisiyle geliştirilebilen iki özel birlikten biridir. Üzengiler atından inmiş Konnik'in saldırı hızını artırmaz, Paik Sistemi ise hem yakın dövüş hem menzilli Ratha'yı etkiler; bu da onu her iki formu da bir özel teknolojiden etkilenen tek özel birlik yapar.",
+  "99311 güncellemesinden beri yakın dövüşteki Ratha çiğneme hasarı verir. Bu, Age of Empires'daki ve yine çiğneme hasarı veren Tırpanlı Savaş Arabası'na benzer.",
+  "Ratha normalde mod değiştirebildiği için (tıpkı dönüştürülmüş bir Köylü'nün görev değiştirmesi gibi), sahibi olan oyuncuya sıfırlanır ve böylece yeni medeniyetin teknoloji ağacından yararlanabilir. Medeniyetin süvarilerine veya atlı okçularına bonusları varsa bu aşırı güçlü bir strateji olabilir.",
+  "Parthialı Taktikleri hem yakın dövüşteki hem menzilli Ratha'ya fayda sağlar, ancak Bengalliler 111772 güncellemesiyle Parthialı Taktikleri'ni kaybettiğinden beri standart oyunlarda bu görünmez. Tüm zırh teknolojileri mevcutsa zırhları çarpıcı biçimde 7/9'a çıkarılabilir.",
+  "Moğol Ratha yalnızca menzilli modunda daha hızlı saldırır, Kuman Ratha daha hızlı hareket eder ve Frank Ratha daha fazla can puanına sahiptir.",
+  "Ratha bir Tatar düşman tarafından dönüştürülürse zırh değeri 8/10'a ulaşabilir.",
+  "Macarlar menzilli modları için Eğimli Yay'a sahip olabilir ve Demirci'deki yakın dövüş saldırı teknolojileri her zaman araştırılmış durumdadır.",
+  "Sipahi'ye sahip Türk Ratha, hem yakın dövüş hem menzilli modunda daha fazla can puanına sahiptir."
+ ]
+}

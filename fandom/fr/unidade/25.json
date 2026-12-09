@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Teutonic Knight (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Teutonic_Knight_(Age_of_Empires_II)",
+ "visao": [
+  "Le Chevalier teutonique est l'unité unique des Teutons dans Age of Empires II: The Age of Kings. C'est une unité d'infanterie lente et lourdement blindée, dotée d'une attaque puissante et d'une forte armure de mêlée.",
+  "Les Chevaliers teutoniques peuvent être améliorés en Chevaliers teutoniques d'élite à l'Âge impérial.",
+  "Le Chevalier teutonique est l'unité d'infanterie la plus puissante du jeu. Entièrement améliorés, ils ont 110 points de vie, 21 d'attaque, 13 d'armure de mêlée et 6 d'armure perforante. Ils peuvent vaincre des Paladins entièrement améliorés plus efficacement que des Hallebardiers entièrement améliorés, mais ces derniers restent bien plus rentables contre la cavalerie.",
+  "Les Chevaliers teutoniques sont assez robustes pour battre presque toutes les unités non à distance en combat singulier, mais même avec leur forte armure de mêlée, leurs nombreux points de vie et leur attaque puissante, ils se révèlent vulnérables à des unités comme l'Éléphant de guerre et le Cataphractaire, ainsi qu'aux attaques à deux de l'infanterie qui a des bonus contre eux, comme les Samouraïs ou les Guerriers jaguar, qui peuvent tous deux vaincre le Chevalier teutonique dans des batailles de masse. Le Leitis mérite ici une mention à part, car son attaque ignore l'armure de mêlée, ce qui laisse essentiellement le Chevalier teutonique sans défense face à lui. L'Obuch est aussi une menace majeure, car chaque attaque d'Obuch retire de l'armure, de sorte que les Obuchs peuvent facilement réduire le principal avantage des Chevaliers teutoniques et les laisser exposés aux attaques des autres unités, mais les Chevaliers teutoniques battront seuls les Obuchs. L'Épéiste urumi, avec son attaque chargée et son attaque qui peut ignorer l'armure grâce à l'Acier wootz, qui affecte toutes les unités de mêlée dravidiennes, est un autre problème pour les Chevaliers teutoniques. Et enfin, le Liao dao est une autre menace majeure, avec ses dégâts de saignement qui ignorent l'armure et la réflexion des dégâts avec l'Armure lamellaire, rendant en pratique leur forte armure de mêlée sans valeur.",
+  "Leur plus gros désavantage, cependant, est leur faible vitesse. Ils sont plus lents que presque toutes les autres unités du jeu hors Moines et siège. Cela les désavantage face aux unités à distance, car toutes peuvent les harceler en tirant et reculant, même si les Tirailleurs d'élite sont inefficaces contre eux en raison de leurs faibles dégâts. Leur faible vitesse les empêche aussi de forcer les engagements, sauf contre les unités qui peuvent les tuer avant qu'ils ne se retrouvent à portée (hormis les béliers et les Éléphants blindés, qui sont facilement contrés par la plupart des unités de mêlée). Cela en fait une mauvaise unité offensive pour bâtir des compositions d'armée, d'autant que leur potentiel de raid est nul. Ils sont aussi parmi les unités d'infanterie les plus chères du jeu.",
+  "Face aux Moines, les Chevaliers teutoniques peuvent avoir une certaine résistance à la conversion grâce au bonus d'équipe des Teutons, mais leur faible vitesse rend tout de même probable qu'ils soient convertis. Cela est aggravé par le fait que les Teutons n'ont pas de Cavalerie légère et ont de mauvais archers, bien que l'Hérésie soit disponible si besoin. Pour y remédier, la résistance à la conversion inhérente des Chevaliers teutoniques est passée de 0 à 3 avec la mise à jour 141935, en plus de leur bonus d'équipe existant, ce qui fait des Moines un contre moins efficace. En conséquence, aucune conversion ne peut avoir lieu avant le 11e intervalle de conversion, la conversion étant garantie au 13e intervalle.",
+  "Le meilleur partenaire du Chevalier teutonique, ce sont les armes de siège. Grâce à l'armure de mêlée accrue due aux Cuirasses, ils peuvent soutenir les Chevaliers teutoniques contre presque tout type de menace. Les Scorpions et les Mangonneaux s'occupent des archers et les Canons à bombarde fonctionnent bien contre le siège. Malheureusement, ils sont en concurrence avec le Hallebardier, moins cher, pour ce rôle. La plus grande menace pour cette combinaison, ce sont les armes de siège de l'autre côté, surtout les autres Canons à bombarde et les Onagres à longue portée, car ils frappent très fort toute l'armée et peuvent aussi toucher les Chevaliers teutoniques qui approchent avant qu'ils ne soient atteints, à cause de leur faible vitesse."
+ ],
+ "historia": [
+  "À l'apogée des croisades chrétiennes vers la Terre sainte, des croisés allemands formèrent un ordre de moines guerriers appelé les Chevaliers teutoniques. Cet ordre abandonna les croisades en Méditerranée orientale et tourna son attention vers l'Europe de l'Est. Par la conquête, ils apportèrent le christianisme dans la région balte et les forêts de ce qui devint la Prusse. Ils bâtirent des châteaux depuis lesquels ils pouvaient contrôler la campagne environnante. Les Chevaliers teutoniques étaient des guerriers dévoués qui se taillèrent un empire qui dura jusqu'au XXe siècle."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Chevaliers teutoniques (d'élite) coûtent 85 nourriture, 40 or, ont 70 (100) points de vie, 0,65 de vitesse de déplacement et sont entraînés en 19 secondes.",
+    "Les Chevaliers teutoniques non d'élite ont 12 d'attaque de mêlée et 5 d'armure de mêlée.",
+    "Les Chevaliers teutoniques d'élite ont 10 d'armure de mêlée.",
+    "L'amélioration en Chevalier teutonique d'élite coûte 1 200 nourriture, 600 or.",
+    "Les Chevaliers teutoniques (d'élite) ont un niveau de résistance à la conversion de base de 0, porté à 2 par leur bonus d'équipe.",
+    "Ils alternent entre leur animation de repos et d'attaque après chaque cycle d'attaque (comme toutes les autres unités), rengainant et dégainant leurs épées après chaque attaque."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Chevaliers teutoniques (d'élite) sont entraînés en 12 secondes."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les points de vie des Chevaliers teutoniques non d'élite passent à 80."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Avec le patch 4.8, la vitesse de déplacement des Chevaliers teutoniques (d'élite) passe à 0,7."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Avec la mise à jour 36906, la vitesse de déplacement des Chevaliers teutoniques (d'élite) passe à 0,8."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005 :",
+    "L'attaque et l'armure de mêlée des Chevaliers teutoniques non d'élite passent respectivement à 14 et 7.",
+    "L'amélioration en Chevalier teutonique d'élite coûte 950 nourriture, 500 or."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, les Chevaliers teutoniques (d'élite) coûtent 85 nourriture, 30 or."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 99311, leur bonus d'équipe augmente le temps de conversion minimal de 3 et le maximal de 1 au lieu d'augmenter le niveau de résistance à la conversion."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935 :",
+    "Les Chevaliers teutoniques (d'élite) ont 90 (110) points de vie.",
+    "La résistance à la conversion passe de 0 → 3.",
+    "Une nouvelle animation de transition est utilisée entre les attaques."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872 :",
+    "Les Chevaliers teutoniques profitent du bonus de civilisation teuton accordant +1/0 d'armure à l'Âge des châteaux et +2/0 d'armure à l'Âge impérial.",
+    "L'armure de mêlée du Chevalier teutonique d'élite est réduite à 8, donc inchangée avec le bonus de civilisation."
+   ]
+  }
+ ],
+ "trivia": [
+  "Les Chevaliers teutoniques sont inspirés des véritables chevaliers de l'ordre Teutonique. Cependant, le jeu représente l'unité combattant à pied alors que, historiquement, les chevaliers teutoniques combattaient presque toujours à cheval. Cela a probablement été fait pour des raisons de gameplay et parce que, sinon, l'unité ressemblerait fortement au Paladin.",
+  "Ils ont une version montée dans l'unité de l'éditeur de scénarios appelée Chevalier croisé, qui a moins de vitesse et de points de vie qu'un Paladin, mais une forte attaque et une forte armure (bien que moins d'armure de mêlée qu'un Chevalier teutonique), et le trait unique d'être immunisé contre la conversion.",
+  "Le Chevalier teutonique semble porter un haubert de mailles (sous une cotte d'armes et une cape). La cotte de mailles était très efficace pour dévier les coups d'armes tranchantes, comme les sabres courbes utilisés par les soldats du Moyen-Orient, mais elle pouvait être percée par les flèches, les armes d'estoc et, finalement, les armes à feu lorsqu'elles sont apparues.",
+  "Avec 110 points de vie, le Chevalier teutonique d'élite est à égalité avec le Condottière arménien avec Reliquaires comme deuxième unité d'infanterie la plus robuste du jeu, le Prêtre guerrier étant la plus robuste. Avant la mise à jour 141935, il était à égalité avec le Guerrier aigle d'élite maya avec Holcans et le Champion arménien avec Reliquaires, tous trois ayant 100 points de vie.",
+  "Avec 13 d'armure de mêlée, le Chevalier teutonique d'élite a la plus haute armure de mêlée de toutes les unités du jeu.",
+  "Avec 21 d'attaque, le Chevalier teutonique d'élite a la troisième plus forte attaque de toutes les unités d'infanterie, derrière seulement le Guerrier à shotel d'élite et le Guerrier jaguar d'élite.",
+  "Depuis la baisse du coût du Huskarl goth dans la mise à jour 141935 et jusqu'à la sortie de The Viking Sagas, le Chevalier teutonique détenait la distinction d'être l'unité d'infanterie non héroïque au coût de base le plus élevé du jeu, à 85 nourriture, 30 or. Depuis The Viking Sagas, il partage cette distinction avec la Troupe du Foyer saxonne (80 bois, 35 or). Cependant, le coût de cette dernière est toujours réduit d'au moins 5 %, ce qui fait du Chevalier teutonique l'unité d'infanterie non héroïque la plus chère en pratique.",
+  "Le Chevalier teutonique peut être comparé à la ligne des Hoplites d'Age of Empires ; tous deux se déplacent lentement, ont beaucoup de points de vie, une attaque et une armure de mêlée très élevées, et même une bonne armure perforante, mais seul l'hoplite macédonien a une résistance à la conversion et une armure perforante supérieure grâce aux bonus de sa civilisation.",
+  "Le Chevalier teutonique d'élite porte un casque à cornes inspiré du grand heaume de Pranckh, de l'héraldique allemande médiévale et des illustrations de chevaliers, ainsi que d'autres médias populaires. Il porte aussi une mantelet de fourrure avec une chaîne, des gantelets et des canons d'avant-bras (protections de bras), et sa cape arbore une croix argentée au lieu de la croix noire de l'unité normale.",
+  "Malgré ses statistiques attrayantes, le Chevalier teutonique fut l'une des unités uniques les moins utilisées, à cause de sa vitesse relativement faible, qui le rend vulnérable aux unités à distance (surtout que les Teutons n'ont pas de Tirailleurs d'élite particulièrement bons). Sa vitesse a été améliorée dans des patchs ultérieurs, en même temps que d'autres statistiques.",
+  "Depuis la mise à jour 56005, le code de triche « put on your capes » transforme toutes les unités d'infanterie du joueur en Chevaliers teutoniques d'élite."
+ ]
+}

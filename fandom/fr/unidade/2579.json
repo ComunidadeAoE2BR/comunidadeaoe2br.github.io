@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "Blackwood Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Blackwood_Archer",
+ "visao": [
+  "L'Archer Bois noir est la première unité unique des Tupi dans Age of Empires II: Definitive Edition - The Last Chieftains. C'est un archer à pied à faibles dégâts et haute cadence d'attaque, entraîné par paires au Château, qui n'occupe que la moitié d'une place de population chacun.",
+  "Il peut être amélioré en Archer Bois noir d'élite à l'Âge impérial.",
+  "Les Archers Bois noir sont incroyablement faibles individuellement, avec le moins de points de vie de toutes les unités du jeu (hors certaines unités de triche) et une faible attaque perforante, mais ils compensent par le nombre et un coût relativement bas. Leur cadence d'attaque rapide peut compenser leurs faibles dégâts, surtout contre les unités à forte armure perforante qui annuleraient autrement les dégâts d'un autre archer (comme les Huskarl). Comme pour les Guerriers à karambit, il est déconseillé de les envoyer au compte-gouttes dans un combat, car ils sont facilement éliminés en petit nombre : il faut d'abord les masser avant de les lancer à la bataille.",
+  "Ils sont très bons contre les Piquiers et les Hallebardiers grâce à leurs dégâts bonus, et leur vitesse de déplacement assez bonne leur permet de harceler l'infanterie plus lente en reculant, mais ils sont facilement massacrés par les Tirailleurs d'élite et les Jinetes. Contre les autres archers, ils s'en sortent généralement bien grâce à la supériorité numérique, à la probabilité que les archers ennemis les sur-tuent et gaspillent des tirs, et au fait que les Tupi sont en partie remboursés des unités perdues au combat. Contre les Fantassins à arc en rotin, les Chariots de guerre et les Éléphants archers, en revanche, ils sont très inefficaces.",
+  "Ils perdent contre la cavalerie lourde à cause de leurs faibles points de vie et de leurs dégâts faibles, et même avec un bon micro-contrôle, ils ne s'en sortent pas bien contre les Chevaliers. Même la Cavalerie légère sera assez rentable contre eux. Ils sont aussi terribles face à tout ce qui peut leur infliger des dégâts de zone, surtout les armes de siège à distance comme les Mangonneaux et les Scorpions.",
+  "L'amélioration d'élite de l'Archer Bois noir est précieuse quand on en entraîne de grandes quantités, car elle ajoute 5 points de vie et augmente légèrement leur précision, tout en réduisant leur temps d'entraînement de 4 secondes, ce qui les rend encore plus faciles à masser. Contre certains ennemis, les points de vie supplémentaires ne changent rien (par exemple contre les Mangonneaux ou les Onagres), mais contre d'autres ils permettent à l'Archer Bois noir de survivre à un coup de plus, comme contre un Huskarl d'élite, qui tue un Archer Bois noir non amélioré en un coup mais en demande deux pour un Archer Bois noir d'élite.",
+  "La technologie Curare rend l'Archer Bois noir bien plus mortel contre les unités à forte armure perforante, car les dégâts du poison ignorent l'armure et se cumulent s'ils sont appliqués par plusieurs archers. Même certaines des unités les plus solides à forte armure perforante (comme les Paladins, les Fantassins à arc en rotin, les Huskarl, les Ghulam et la Cavalerie du tigre) subissent plus de dégâts des Archers Bois noir avec Curare que des autres unités d'archers, ce qui leur permet de mieux tenir tête à leurs contres habituels. Cependant, cela peut aussi provoquer un excès de dégâts si une cible est déjà condamnée, ou ne pas agir assez vite contre certains adversaires. Le poison n'affecte pas non plus les armes de siège, les navires ni les bâtiments.",
+  "Avoir un coéquipier sarrasin peut rendre les Archers Bois noir étonnamment mortels contre les bâtiments, car chaque archer inflige des dégâts bonus aux structures. Avec leur grand nombre et leur cadence de tir rapide, ils peuvent exploiter ce bonus pour démolir les bâtiments plus faibles. Ils doivent tout de même éviter les structures défensives comme les Châteaux et les Donjons."
+ ],
+ "historia": [
+  "Vivant dans les denses forêts tropicales brésiliennes, les guerriers tupi étaient réputés pour leur force numérique et leur tir à l'arc exceptionnel, s'appuyant sur leurs compétences uniques et leur connaissance profonde de l'environnement. Vêtus de robes de plumes colorées, ils étaient célèbres pour leurs grands arcs en bois noir, qui leur permettaient de tirer à haute fréquence des flèches empoisonnées mortelles. Les sources européennes soulignent que la guerre tupi se distinguait par une bravoure exceptionnelle et un tir à l'arc à courte distance, faisant des archers tupi une force redoutable du Nouveau Monde."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Au départ, chaque Archer Bois noir rendait 15 % de son coût en ressources lorsqu'il était tué, soit un remboursement de 30 % quand deux Archers Bois noir étaient tués. Avec la mise à jour 170934, chaque Archer Bois noir rend 7,5 % de son coût, soit un remboursement de 15 % quand deux sont tués.",
+    "Au départ, les Archers Bois noir (d'élite) s'entraînent en 14 secondes. Avec la mise à jour 177723, le temps d'entraînement de l'Archer Bois noir passe à 18 secondes (inchangé pour l'élite).",
+    "Une paire d'Archers Bois noir (d'élite) coûte 35 de bois et 45 d'or."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, une paire d'Archers Bois noir (d'élite) coûte 40 de bois et 45 d'or."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'Archer Bois noir tupi est un guerrier indigène similaire fourni par la civilisation mineure tupi dans Age of Empires III. Il est aussi disponible pour le Brésil après l'envoi de la carte de ville « Tupi Blackwood Archers ».",
+  "L'Archer Bois noir et le Guerrier à karambit sont les seules unités à occuper une demi-place de population.",
+  "La possibilité d'entraîner plusieurs unités à la fois rappelle la façon dont les unités militaires sont entraînées dans Age of Empires III, où elles le sont par lots, ainsi que la mécanique des Ovoo des Mongols dans Age of Empires IV.",
+  "Les Archers Bois noir, avec le Guerrier Guecha et le Cavalier bolas introduits dans la même extension, partagent avec les Habitations et les Palissades la classe d'armure 40, inutilisée, mais aucune unité n'a de bonus d'attaque contre cette classe.",
+  "Bien que l'Archer Bois noir soit entraîné par paires pour 40 de bois et 45 d'or, chacun compte pour le coût entier dans le calcul du score, mais pas pour le bonus de remboursement des Tupi.",
+  "Pour le bonus de remboursement, entraîner quatre Archers Bois noir coûte 40 de bois et 45 d'or × 2 = 80 de bois et 90 d'or. Avant la mise à jour 170934, quand les quatre unités mouraient, le joueur récupérait 21 de bois et 27 d'or, soit 30 % de son investissement initial (70 de bois et 90 d'or avant la mise à jour 170934).",
+  "Pour le score, tant pour le joueur (valeur des unités restantes en vie) que pour les ennemis (valeur des unités tuées), la valeur est le double du coût initial. Ainsi, alors que le joueur a payé 90 ressources pour deux unités, il gagne un score équivalent à 90 ressources pour chaque unité."
+ ]
+}

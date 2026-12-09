@@ -1,0 +1,44 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Lancer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Lancer_(Age_of_Empires_II)",
+ "visao": [
+  "Der Feuerlanzenreiter ist eine Infanterieeinheit in Age of Empires II: Definitive Edition, die mit Update 141935 hinzugefügt wurde. Er kann in der Kaserne ausgebildet werden, sobald die Ritterzeit erreicht ist. Er ist eine regionale Einheit, die den Chinesen, Jurchen, Kitan, Koreanern und Vietnamesen zur Verfügung steht. Er kann in der Imperialzeit zum Elite-Feuerlanzenreiter aufgerüstet werden.",
+  "Feuerlanzenreiter erfüllen in der Rolle gegen Kavallerie eine ähnliche Aufgabe wie Pikeniere, haben aber zu Beginn des Kampfes einen aufgeladenen Fernangriff. Sie erleiden jedoch keinen Bonusschaden von Bogenschützen und erhalten durch Gambesons zusätzliche Durchschlagsrüstung, sodass sie widerstandsfähiger sind als Pikeniere, doch Bogenschützen und besonders Handkanoniere kontern sie in den meisten Fällen weiterhin. Sie gelten auch als Stoßinfanterie, weshalb Langschwertkämpfer und verschiedene einzigartige Infanterieeinheiten sie ebenfalls kontern. Ebenso erleiden sie Bonusschaden durch Angriffe gegen Schießpulver, was sie besonders schwach gegen Condottiere und Konas macht, obwohl sie Flügelhusaren bei gleichen Ressourcen trotzdem besiegen.",
+  "Zusätzlich zu ihrer Rolle gegen Kavallerie unterstützen ihr ordentlicher Nahangriff und ihre Trefferpunkte sowie ihr aufgeladener Fernangriff ihr Überfallpotenzial. Da sie Gold kosten, sind sie jedoch bei Weitem nicht so entbehrlich wie Pikeniere. Außerdem dauert ihre Ausbildung 10 Sekunden länger, sodass es in einer Verteidigungssituation weniger bequem ist, sie in Massen zu produzieren. Andererseits konzentrieren sich viele der Zivilisationen mit Feuerlanzenreitern auf Bogenschützen (Chinesen, Koreaner und Vietnamesen) oder Belagerungswaffen (Jurchen), ihre Wirtschaft sollte also bereits auf Holz und Gold ausgerichtet sein. So können sie Feuerlanzenreiter als Antwort auf gegnerische Kavallerie und Plänkler produzieren, ohne ihre Wirtschaft auf Nahrungsproduktion umstellen zu müssen. Bemerkenswert ist auch, dass sie die Speerkämpfer-Linie bei gleichen Ressourcen besiegen, was sie zu einem guten Allround-Konter gegen Billigeinheiten macht.",
+  "Da ihr Fernangriff eine recht lange Nachladezeit hat, dient er im Allgemeinen dazu, einen starken Treffer gegen eine gegnerische Streitmacht zu landen, bevor der Nahkampf beginnt, was besonders gegen Gegner mit hoher Rüstung wie schwere Kavallerie einen leichten Vorteil bringt. Zusammen mit ihrem Schaden gegen Kavallerie und ihren soliden Allround-Werten kann sie das gegen die Ritter-Linie wirksamer machen als Pikeniere, besonders was die Bevölkerungseffizienz angeht, auch wenn Pikeniere bei knappem Gold kosteneffizienter bleiben."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Die Elite-Aufwertung kostet 650 Nahrung, 400 Gold.",
+    "Feuerlanzenreiter werden in 32 Sekunden ausgebildet.",
+    "Ursprünglich hatte der Feuerlanzenreiter 8 Angriff und kostete 40 Holz, 50 Gold. Mit Update 147949 hat er 9 Angriff und kostet 40 Holz, 45 Gold.",
+    "Vietnamesen: Feuerlanzenreiter (zusammen mit Kiptschak und Einheiten des Schießstands) haben +20 % Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123:",
+    "Feuerlanzenreiter kosten 45 Holz, 45 Gold.",
+    "Die Kosten der Aufwertung zum Elite-Feuerlanzenreiter wurden auf 750 Nahrung, 400 Gold erhöht.",
+    "Feuerlanzenreiter werden in 35 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Vietnamesen: Mit Update 185872 gilt der Bonus von +20 % Trefferpunkten nicht mehr für Feuerlanzenreiter."
+   ]
+  }
+ ],
+ "trivia": [
+  "Dies ist die einzige Einheitenlinie der Kaserne, die keine Nahrung kostet.",
+  "Zusammen mit der Hausmacht ist sie die einzige Infanterielinie, bei der das so ist.",
+  "Keine der Zivilisationen mit Zugriff auf die Feuerlanzenreiter-Linie hat Zugriff auf Erlösung.",
+  "Die Fähigkeit, vor dem Angriff einen aufgeladenen Schuss abzufeuern, ähnelt dem äthiopischen Oromo-Krieger und dem Königlichen Musketier aus Age of Empires III: Definitive Edition, die beide einen anfänglichen aufgeladenen Fernangriff abfeuern, bevor sie in den Nahkampf übergehen."
+ ]
+}

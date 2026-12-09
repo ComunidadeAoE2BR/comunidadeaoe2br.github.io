@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Rocket Cart",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Rocket_Cart",
+ "visao": [
+  "Ağır Roket Arabası, Age of Empires II: Definitive Edition'ın 141935 güncellemesiyle getirilen bir barutlu kuşatma silahıdır. İmparatorluk Çağı'nda Kuşatma Atölyesi'nde Roket Arabası'ndan yükseltilebilir ve ona sahip medeniyetler için Ağır Mancınık'ın yerini alır. Dromon gibi (ve Elit Chu Ko Nu'nun aksine) hedeflenen bölgeye birkaç ana mermi atar ve Alan Etkili hasar verir. Ağır Mancınık gibi saldırıları ağaçları da yok eder.",
+  "Çinliler, Curçenler, Hıtaylar ve Koreliler'in kullanabildiği bölgesel bir birliktir.",
+  "Ağır Roket Arabası Ağır Mancınık'a benzer bir rol üstlenir; menzilden birlik gruplarıyla savaşmaya uygundur ve ayrıca orta derecede bina karşıtıdır. Ağır Mancınık'a kıyasla Ağır Roket Arabası, saldırıları zırhı aştığı için zırhlı birlik gruplarına karşı belirgin biçimde daha iyi hasar verir. Ancak birçok zayıf saldırıya bu bağımlılık, Taşçılık ve Mimarlık'a sahip binalara karşı Ağır Roket Arabası'nı daha az etkili kılar; çünkü bu teknolojiler her mermi için bina karşıtı bonus hasarı fiilen yok sayar ve zırhı yok sayan etki binalarda işe yaramaz. Bu nedenle birliğin hasar çıkışını karşılaştırmak büyük ölçüde birlik zırhına bağlıdır; Ağır Roket Arabası daha hızlı yeniden dolduğu için hesap daha da karmaşıklaşır.",
+  "Hasar çıkışını bir kenara bırakırsak Ağır Roket Arabası, Ağır Mancınık'a kıyasla +5 can puanına, +%15 üretim hızına, -0,5 kare (%-16,6) minimum menzile ve barut zırh sınıfına sahiptir. Barut zırh sınıfı, Condottiero ve Kanatlı Hüssar'ı dikkat edilmesi gereken büyük tehditler yapar. Kuşatma Mancınığı'na kıyasla can puanlarıyla aradaki farkın yarısını kapatırlar, ancak diğer istatistiklerinin hiçbiri yaklaşamaz. Üç birliğin de zırh istatistikleri aynıdır.",
+  "Ağır Roket Arabası'na sahip her medeniyetin tamamen yükseltildiğinde kendine özgü bir çeşidi vardır; Hıtaylar dışındakilerin hepsi onları etkileyen bir İmparatorluk Çağı özel teknolojisine erişebilir. Shinkichon'lu Kore Ağır Roket Arabaları en güçlüsü olur; 10 menzile ve en yüksek hasar çıkışına sahiptir. Bu, onları düşman Ağır Mancınıkları'na karşı sağlam bir karşı birlik yapar."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Ağır Roket Arabası 130 odun, 155 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Ağır Roket Arabası 135 odun, 155 altına mal olur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Barutlu bir birlik olarak Roket Arabası, patlayıcı mermiler kullanmasına rağmen Kimya'dan yararlanmaz.",
+  "Roket Arabası, erken dönem bir Çin çok namlulu roketatar türü olan tarihsel \"arı yuvası\" (Çince: 一窝蜂 / 一窩蜂; Yīwōfēng) silahına dayanır. Adı, düşman düzenlerini bunaltmak için kullanılan kümelenmiş ateş oku yağmuruna atıfta bulunur. Aynı şekilde Koreliler de hwacha adı verilen benzer bir silah kullandı.",
+  "Arı Yuvası, Age of Empires IV'te de yer alır.",
+  "Curçenler ve Hıtaylar kampanyalarda oynanabilir şekilde yer almadığı için Roket Arabası ve yükseltmesi yalnızca üç Tarihî Savaş'ta kullanılabilir; ikisi Çinliler, biri Koreliler için."
+ ]
+}

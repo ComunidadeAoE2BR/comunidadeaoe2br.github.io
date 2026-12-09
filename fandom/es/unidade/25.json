@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Teutonic Knight (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Teutonic_Knight_(Age_of_Empires_II)",
+ "visao": [
+  "El Caballero teutónico es la unidad única de los Teutones en Age of Empires II: The Age of Kings. Es una unidad de infantería lenta y muy acorazada, con un ataque poderoso y mucha armadura cuerpo a cuerpo.",
+  "Los Caballeros teutónicos se pueden mejorar a Caballeros teutónicos de élite en la Edad Imperial.",
+  "El Caballero teutónico es la unidad de infantería más poderosa del juego. Totalmente mejorados, tienen 110 puntos de vida, 21 de ataque, 13 de armadura cuerpo a cuerpo y 6 de armadura perforante. Pueden derrotar a Paladines totalmente mejorados con más eficacia que los Alabarderos totalmente mejorados, aunque estos últimos siguen siendo mucho más rentables contra la caballería.",
+  "Los Caballeros teutónicos son lo bastante duros para vencer a casi cualquier unidad sin ataque a distancia en un combate uno contra uno, pero incluso con su alta armadura cuerpo a cuerpo, sus muchos puntos de vida y su ataque poderoso, resultan vulnerables a unidades como el Elefante de guerra y la Catafracta, así como a ataques combinados de infantería con bonificaciones contra ellos, como los Samurai o los Guerreros jaguar, que pueden derrotar al Caballero teutónico en batallas masivas. El Leitis merece una mención aparte aquí, ya que su ataque ignora la armadura cuerpo a cuerpo, lo que deja al Caballero teutónico esencialmente indefenso y vulnerable ante ellos. El Martillo de guerra también es una amenaza importante, ya que cada ataque de un Martillo de guerra elimina armadura, de modo que pueden reducir fácilmente la gran ventaja de los Caballeros teutónicos y dejarlos expuestos a los ataques de otras unidades, aunque los Caballeros teutónicos vencerán a los Martillos de guerra por sí solos. El Espadachín urumi, con el ataque de carga y el ataque que puede ignorar armadura con Acero wootz, que afecta a todas las unidades cuerpo a cuerpo dravídicas, es otro problema para los Caballeros teutónicos. Y por último, el Liao Dao es otra amenaza importante, con daño por sangrado que ignora la armadura y reflejo de daño con Armadura laminada, lo que esencialmente hace inútil su alta armadura cuerpo a cuerpo.",
+  "Sin embargo, su mayor desventaja es su lentitud. Son más lentos que casi cualquier otra unidad del juego que no sea un Monje o de asedio. Esto los pone en desventaja frente a las unidades a distancia, ya que todas pueden atacar y retirarse contra ellos, aunque los Hostigadores de élite son ineficaces contra ellos por su bajo daño. Su lentitud también les impide forzar enfrentamientos, excepto contra unidades que pueden matarlos antes de que lleguen a su alcance (salvo los arietes y los Elefantes acorazados, que la mayoría de las unidades cuerpo a cuerpo contrarrestan con facilidad). Esto los convierte en una unidad ofensiva pobre para basar composiciones de ejército, sobre todo si se suma su falta de potencial de incursión. También son de las unidades de infantería más caras del juego.",
+  "Contra los Monjes, los Caballeros teutónicos pueden tener cierta resistencia a la conversión gracias a la bonificación de equipo de los Teutones, pero su lentitud aun así hace probable que sean convertidos. Esto se agrava porque los Teutones carecen de Caballería ligera y tienen malos arqueros, aunque Herejía está disponible si hace falta. Para solucionarlo, la resistencia a la conversión inherente de los Caballeros teutónicos se aumentó de 0 a 3 con la actualización 141935, además de su bonificación de equipo ya existente, lo que hace de los Monjes un contraataque menos eficaz. Como resultado, no pueden producirse conversiones antes del 11.º intervalo de conversión, y la conversión está garantizada en el 13.º intervalo.",
+  "Los mejores compañeros del Caballero teutónico son las armas de asedio. Con su armadura cuerpo a cuerpo aumentada gracias a Blindaje, pueden apoyar a los Caballeros teutónicos contra casi cualquier tipo de amenaza. Los Escorpiones y las Manganas se ocupan de los arqueros y los Cañones de asedio funcionan bien contra el asedio. Por desgracia, compiten con el Alabardero, que es menos caro, por este papel. La mayor amenaza para esta combinación son las armas de asedio del otro bando, especialmente otros Cañones de asedio y los Onagros de largo alcance, porque golpean muy fuerte a todo el ejército y también pueden alcanzar a los Caballeros teutónicos que se aproximan antes de ser alcanzados, debido a su lentitud."
+ ],
+ "historia": [
+  "En el apogeo de las Cruzadas cristianas a Tierra Santa, los cruzados alemanes formaron una orden de monjes guerreros llamada los Caballeros teutónicos. Esta orden abandonó las cruzadas en el Mediterráneo oriental y volvió su atención hacia Europa del Este. Mediante la conquista llevaron el cristianismo a la región báltica y a los bosques de lo que se convertiría en Prusia. Construyeron castillos desde los que podían controlar la campiña circundante. Los Caballeros teutónicos eran guerreros comprometidos que se labraron un imperio que perduró hasta el siglo XX."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Caballeros teutónicos (de élite) cuestan 85 de comida y 40 de oro, tienen 70 (100) puntos de vida, 0,65 de velocidad de movimiento y se entrenan en 19 segundos.",
+    "Los Caballeros teutónicos que no son de élite tienen 12 de ataque cuerpo a cuerpo y 5 de armadura cuerpo a cuerpo.",
+    "Los Caballeros teutónicos de élite tienen 10 de armadura cuerpo a cuerpo.",
+    "La mejora a Caballero teutónico de élite cuesta 1200 de comida y 600 de oro.",
+    "Los Caballeros teutónicos (de élite) tienen un nivel base de resistencia a la conversión de 0, que aumenta a 2 con su bonificación de equipo.",
+    "Alternan entre su animación de reposo y la de ataque después de cada ciclo de ataque (como todas las demás unidades), envainando y desenvainando las espadas tras cada ataque."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Caballeros teutónicos (de élite) se entrenan en 12 segundos."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los puntos de vida de los Caballeros teutónicos que no son de élite aumentan a 80."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Con el parche 4.8, la velocidad de movimiento de los Caballeros teutónicos (de élite) aumenta a 0,7."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Con la actualización 36906, la velocidad de movimiento de los Caballeros teutónicos (de élite) aumenta a 0,8."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005:",
+    "El ataque y la armadura cuerpo a cuerpo de los Caballeros teutónicos que no son de élite aumentan a 14 y 7, respectivamente.",
+    "La mejora a Caballero teutónico de élite cuesta 950 de comida y 500 de oro."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, los Caballeros teutónicos (de élite) cuestan 85 de comida y 30 de oro."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 99311, su bonificación de equipo aumenta en 3 el tiempo mínimo de conversión y en 1 el máximo, en lugar de aumentar el nivel de resistencia a la conversión."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935:",
+    "Los Caballeros teutónicos (de élite) tienen 90 (110) puntos de vida.",
+    "La resistencia a la conversión aumenta de 0 → 3.",
+    "Se usa una nueva animación de transición entre ataques."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872:",
+    "Los Caballeros teutónicos se benefician de la bonificación de civilización de los Teutones, que otorga +1/0 de armadura en la Edad de los Castillos y +2/0 de armadura en la Edad Imperial.",
+    "La armadura cuerpo a cuerpo del Caballero teutónico de élite se reduce a 8, por lo que no cambia con la bonificación de civilización."
+   ]
+  }
+ ],
+ "trivia": [
+  "Los Caballeros teutónicos se basan en los caballeros reales de la Orden Teutónica. Sin embargo, el juego representa a la unidad luchando a pie, mientras que, históricamente, los caballeros teutónicos casi siempre combatían a caballo. Probablemente se hizo por consideraciones de jugabilidad y porque, de otro modo, se parecería mucho al Paladín.",
+  "Tienen una versión a caballo en la unidad del Editor de escenarios llamada Caballero cruzado, que tiene menos velocidad y puntos de vida que un Paladín, pero un ataque y una armadura altos (aunque menos armadura cuerpo a cuerpo que un Caballero teutónico) y el rasgo único de ser inmune a la conversión.",
+  "El Caballero teutónico parece llevar una cota de malla (bajo una sobrevesta y una capa). La cota de malla era muy buena para desviar los golpes de armas con filo, como las espadas curvas que usaban los soldados de Oriente Medio, pero podía ser atravesada por flechas, armas de estocada y, finalmente, armas de fuego cuando estuvieron disponibles.",
+  "Con 110 puntos de vida, el Caballero teutónico de élite empata con el Condotiero armenio con Relicario como segunda unidad de infantería más resistente del juego, siendo el Sacerdote guerrero la más resistente. Antes de la actualización 141935, empataba con el Guerrero águila de élite maya con Holcanes y el Campeón armenio con Relicario, los tres con 100 puntos de vida.",
+  "Con 13 de armadura cuerpo a cuerpo, el Caballero teutónico de élite tiene la armadura cuerpo a cuerpo más alta de todas las unidades del juego.",
+  "Con 21 de ataque, el Caballero teutónico de élite tiene el tercer ataque más alto de todas las unidades de infantería, solo por detrás del Shotelai de élite y del Guerrero jaguar de élite.",
+  "Desde que el coste del Huscarle godo se redujo en la actualización 141935 y hasta el lanzamiento de The Viking Sagas, el Caballero teutónico tuvo la distinción de ser la unidad de infantería no héroe con el coste base más alto del juego, con 85 de comida y 30 de oro. Desde The Viking Sagas, comparte esta distinción con las Tropas del hogar sajonas (80 de madera, 35 de oro). Sin embargo, el coste de estas últimas siempre se reduce al menos un 5%, lo que hace del Caballero teutónico la unidad de infantería no héroe más cara en la práctica.",
+  "El Caballero teutónico se puede comparar con la línea del Hoplita de Age of Empires; ambos se mueven despacio, tienen muchos puntos de vida, un ataque y una armadura cuerpo a cuerpo muy altos e incluso una cantidad considerable de armadura perforante, pero solo el macedonio tiene resistencia a la conversión y más armadura perforante gracias a las bonificaciones de su civilización.",
+  "El Caballero teutónico de élite lleva un casco con cuernos inspirado en el gran yelmo de Pranckh, la heráldica alemana medieval y las ilustraciones de los Caballeros, así como en otros medios populares. También lleva un mantelete de piel con cota de malla, guanteletes y brazaletes (protectores de brazo), y su capa tiene una cruz plateada en lugar de la negra de la unidad normal.",
+  "A pesar de sus atractivas estadísticas, el Caballero teutónico fue una de las unidades únicas menos usadas, debido a su velocidad relativamente baja, que lo hace vulnerable a las unidades a distancia (sobre todo porque los Teutones no tienen Hostigadores de élite particularmente buenos). Su velocidad se mejoró en parches posteriores, junto con otras estadísticas.",
+  "Desde la actualización 56005, el código de trucos «put on your capes» convierte todas las unidades de infantería del jugador en Caballeros teutónicos de élite."
+ ]
+}

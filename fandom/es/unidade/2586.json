@@ -1,0 +1,45 @@
+{
+ "tipo": "unidade",
+ "titulo": "Temple Guard",
+ "url": "https://ageofempires.fandom.com/wiki/Temple_Guard",
+ "visao": [
+  "El Guardia del templo es la segunda unidad única de los Muiscas en Age of Empires II: Definitive Edition - The Last Chieftains. Es una poderosa unidad de infantería que se puede entrenar tanto en los Cuarteles como en el Monasterio una vez alcanzada la Edad de los Castillos.",
+  "Puede mejorarse a Guardia del templo de élite en la Edad Imperial, solo en los Cuarteles.",
+  "El Guardia del templo es una unidad de infantería peculiar. Tiene muchos puntos de vida y un ataque elevado, cuyo tiempo de recarga se reduce con cada golpe a su objetivo. Los Guardias del templo también tienen bonificaciones de ataque contra las unidades de caballería en general, lo que sitúa a esta unidad en un punto intermedio entre la línea de la Milicia y la línea del Lancero en cuanto a utilidad.",
+  "Los Guardias del templo son eficaces contra unidades con muchos puntos de vida o mucha armadura cuerpo a cuerpo, ya que su habilidad acelera su velocidad de ataque al enfrentarse a ellas, lo que los convierte en un contraataque eficaz contra las unidades de elefante, los Boyardos, los Paladines, etc. Sin embargo, las Catafractas siguen siendo una excepción importante, ya que anulan por completo la menor bonificación de ataque de los Guardias del templo contra la caballería, y los derrotan de forma decisiva en batallas campales, sobre todo con Logística. Los Konnik son otra excepción, porque se transforman en su forma desmontada.",
+  "Deben evitar a la infantería pesada, ya que los Guardias del templo son infantería de choque; los daneses y la infantería kitán son amenazas notables, pues Hamask y Armadura laminada hacen que el daño creciente de los Guardias del templo se vuelva en su contra. También deben evitar a los arqueros, dado que su velocidad de movimiento es media. A diferencia de la mayoría de la demás infantería, sus muchos puntos de vida y su armadura perforante decente los hacen más resistentes a los Arbalesteros, aunque los arqueros montados siguen siendo una gran amenaza. Aun así, son eficaces contra las unidades de relleno y contra otra infantería de choque. Según el posicionamiento y el micromanejo, los Guardias del templo pueden ser eficaces contra muchas armas de asedio, como los arietes, los Elefantes de asedio, los Lanzapiedras, los Cañones de asedio y los Onagros, pero deben evitar las masas de Escorpiones. Para lidiar con las armas de asedio, los Muiscas deberían usar por lo general Guerreros champi, Honderos con Huaracas (que obtienen el mismo alcance que los Onagros con Ingenieros de asedio) y sus excelentes Monjes.",
+  "Los Guardias del templo deben recibir apoyo de Honderos para contrarrestar a la infantería, y de Guerreros guecha, Guerreros champi o Hostigadores para contrarrestar a los arqueros. Como los Muiscas carecen de Alabardero y de Alto horno, el Guardia del templo debería ser su unidad preferida contra la caballería, salvo cuando se queden sin oro, algo poco probable hasta muy avanzada la partida, debido a que su bonificación de equipo hace que las fuentes naturales de oro (Minas de oro, Ostras, etc.) duren más.",
+  "Los Guardias del templo también se pueden entrenar en los Monasterios, así que si el jugador necesita proteger Reliquias, puede entrenar esta unidad en el Monasterio que guarda la Reliquia, lo que resulta especialmente útil en Capturar la Reliquia o en cualquier partida en la que el jugador aspire a una victoria por Reliquias.",
+  "Los Muiscas pueden realizar un ataque temprano con Guardias del templo de dos maneras. La primera es hacer un ataque temprano con Champi en la Edad Feudal e incorporar Guardias del templo al alcanzar la Edad de los Castillos. La otra es hacer un Castillo rápido, seguido de la construcción de muchos Monasterios, y combinar los Guardias del templo con Monjes, que los ayudarán a curarse y a convertir enemigos cuando sea posible.",
+  "Los Guardias del templo también son excelentes contra los edificios, ya que su habilidad, sus muchos puntos de vida, su armadura perforante decente y su daño adicional les permiten destruir edificios con facilidad. Una táctica útil para ello es usar arietes o Torres de asedio para acercarse a edificios como los Castillos y los Centros urbanos."
+ ],
+ "historia": [
+  "Estos humildes guardianes de los numerosos lugares sagrados de los Muiscas no compartían el alto estatus de los Guerreros guecha. Mantenían a salvo sus templos con armas de asta, que se asemejaban a un largo pico de guerra o a un martillo delgado hecho de tumbaga, una aleación de oro y cobre. Los Guardias del templo vestían ropa de algodón como los Guerreros guecha, pero para las ceremonias añadían adornos como pieles de animales, oro y esmeraldas. Las piezas de arte religioso, como las máscaras faciales o las delicadas estatuas de animales hechas de arcilla, cobre u oro, eran fundamentales en el culto muisca."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Al principio, los Guardias del templo (de élite) cuestan 80 de comida y 45 de oro.",
+    "Los Guardias del templo (de élite) tienen una bonificación de ataque de +3 (+6) contra la caballería, +2 (+4) contra las unidades de camello, +3 (+5) contra las unidades de elefante y +2 (+4) contra los barcos.",
+    "Con la actualización 177723:",
+    "Los Guardias del templo (de élite) cuestan 70 de comida y 45 de oro.",
+    "Los Guardias del templo (de élite) tienen una bonificación de ataque de +5 (+8) contra la caballería, +4 (+6) contra las unidades de camello, +5 (+8) contra las unidades de elefante y +4 (+6) contra los barcos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, el ataque del Guardia del templo se reduce de 12 a 11 (el de élite no cambia)."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Guardia del templo lleva una máscara basada en artefactos muiscas reales, y la versión de élite lleva una máscara dorada que refleja la célebre orfebrería muisca.",
+  "El Guardia del templo y el Sacerdote guerrero son las únicas unidades militares que se pueden entrenar en el Monasterio o su equivalente regional.",
+  "El Misionero, el Sacerdote guerrero y el Guardia del templo son las únicas unidades únicas que se entrenan en el Monasterio o su equivalente regional.",
+  "El Guardia del templo es la única unidad equivalente de Monasterio que no tiene la clase de armadura de Monje, no se beneficia de las tecnologías del Monasterio ni necesita Expiación para ser convertida.",
+  "Las líneas del Konnik, el Serjeant y el Guardia del templo son las únicas unidades militares que se pueden entrenar de forma intrínseca en dos edificios no relacionados, en lugar de requerir una tecnología única o una bonificación de civilización.",
+  "La reducción del tiempo de recarga es de -0,2 fijos y no un porcentaje. Así, si su tiempo de recarga se reduce, por ejemplo, cuando lo convierte un jugador Wei y lo lleva al aura de su héroe Cao Cao, su tiempo de recarga base baja a 1,826 segundos. Cuando este Guardia del templo entra en combate sostenido, su tiempo de recarga puede bajar a 0,026 segundos tras 9,886 segundos, momento en que la animación de ataque de la unidad se descompone. Este tiempo de recarga se mantiene incluso después de que la unidad se aleje del aura del héroe si sigue en combate sostenido."
+ ]
+}

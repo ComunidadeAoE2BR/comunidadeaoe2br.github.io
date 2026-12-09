@@ -1,0 +1,48 @@
+{
+ "tipo": "unidade",
+ "titulo": "Centurion (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Centurion_(Age_of_Empires_II)",
+ "visao": [
+  "Der Zenturio ist die Spezialeinheit der Römer in der Burg in Age of Empires II: Definitive Edition - Return of Rome. Er ist eine schwere Kavallerieeinheit mit der Fähigkeit, nahegelegene Einheiten der Milizsoldat-Linie zu verstärken.",
+  "Zenturios können in der Imperialzeit zu Elite-Zenturios aufgerüstet werden.",
+  "Zenturios können als deutlich stärkere Alternative zu Rittern gesehen werden, doch ihre hohen Kosten, die lange Ausbildungszeit und die Burg als Voraussetzung machen es schwer, sie in Massen zu produzieren. Gegen Armbrustschützen halten Zenturios dank ihrer höheren Durchschlagsrüstung deutlich mehr Treffer aus als Ritter, und ihr höherer Angriff bedeutet, dass sie einen Armbrustschützen in drei Treffern töten können, während ein Ritter vier braucht, wenn die Armbrustschützen Rüstungstechnologien haben. Im Nahkampf übertreffen Zenturios Ritter in jeder Hinsicht. Trotz ihrer besseren Werte werden sie weiterhin kosteneffizient von Pikenieren und Kamelreitern gekontert, ebenso von allen anderen Spezialeinheiten gegen Kavallerie wie den Genueser Armbrustschützen. Auch Mönche sind ein tödlicher Konter gegen Zenturios, da die Römer keine Ketzerei haben, obwohl ein Zenturio mit Eisengießen einen Mönch mit Heiligkeit in drei Treffern töten kann. Außerdem kommen sie wegen deren hoher Nahkampfrüstung weder mit Deutschrittern noch mit Bojaren zurecht, während Elefantenreiter sie mit roher Kraft besiegen.",
+  "In der Imperialzeit kann der Elite-Zenturio als starke Alternative zu Paladinen gesehen werden (die den Römern fehlen), besonders wenn Comitatenses erforscht ist, was dem Zenturio einen Ansturmangriff von +5 gibt und seine Ausbildungszeit stark verkürzt. Dennoch hat er dieselben Konter: Hellebardiere, Schwere Kamelreiter und Mönche kommen alle gut mit ihm zurecht, ebenso Spezialeinheiten gegen Kavallerie wie Mamelucken. Leitis und dravidische Infanterie mit Wootz-Stahl bekämpfen ihn sehr wirksam, und die Angriffe von Obuch entfernen seine hohe Rüstung, sodass er anfällig für die Angriffe anderer Einheiten wird. Da er außerdem eine Spezialeinheit ist, wird er leicht von Samurai gekontert. Zwar bedeuten die insgesamt besseren Werte, dass er gegenüber Paladinen bevölkerungseffizienter ist (er gewinnt bei gleicher Anzahl, außer gegen litauische Paladine mit 4 Reliquien), doch ist der Zenturio weniger kosteneffizient (Paladine können bei gleichen Ressourcen gegen ihn gewinnen), da er nach dem Kriegselefanten die teuerste berittene Spezialeinheit im Spiel ist. Seine hohen Kosten (besonders an Gold) und die langsame Ausbildungszeit vor Comitatenses sind ein großer Nachteil als Hauptlinieneinheit, weshalb er eher als Unterstützungseinheit bevorzugt wird, um nahegelegene Legionäre zu verstärken."
+ ],
+ "historia": [
+  "Der Zenturio war ein Rang im römischen Heer und der Befehlshaber einer Centuria, einer Hundertschaft (wörtlich und ursprünglich 100 Mann, wobei die Standardgröße im größten Teil des Römischen Reiches 80 Mann betrug).",
+  "Er blieb im mittelalterlichen byzantinischen Heer als Kentarches erhalten."
+ ],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863 wird die Formationsposition des (Elite-)Zenturios hinter die Infanterieeinheiten statt vor sie verlegt.",
+    "Mit Update 93001 werden die Trefferpunkte des normalen Zenturios von 120 auf 110 gesenkt."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 95810 wird der Auraeffekt des (Elite-)Zenturios für schnelleres Angreifen der Milizsoldat-Linie von 25 % (33 %) auf 20 % gesenkt."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der im Spiel dargestellte Zenturio ist aus mehreren Gründen historisch ungenau:",
+  "Auch wenn es nicht unbedingt ungenau ist, da ein spätrömischer Zenturio (in mehreren Quellen auch „Ordinarius“ genannt) nach Konstantin sowohl Infanterie- als auch Kavallerie-Legionäre befehligt hätte, wäre die Bezeichnung „Zenturio“ in dieser Zeit etwas veraltet gewesen und könnte angesichts der gängigen Assoziation des Begriffs mit einem Infanterieoffizier unaufrichtig wirken.",
+  "Wäre ein passenderer Name nötig gewesen, wäre eine bessere Alternative entweder „Ordinarius“ (als spätzeitliches Äquivalent des „Zenturio“) oder vielleicht „Tribun“ (ab dem späten 4./frühen 5. Jahrhundert ein Regimentskommandeur), falls die Entwickler die Rolle der Einheit als Offizier und nicht bloß als Elitekämpfer hätten betonen wollen.",
+  "Die Einheit trägt einen imperialen gallischen Helm, wie ihn die Zenturionen im frühen Kaiserreich trugen. Dieser Helm wurde vom spätrömischen Heer jedoch nicht mehr verwendet. Eine passendere Version für eine spätrömische Offizierseinheit wäre ein Helm im Berkasovo-Stil mit Nasenschutz und möglicherweise einem Federbusch. Es gibt kaum Belege dafür, dass die Römer Rosshaar für Helmbüsche verwendeten; sie bevorzugten stattdessen Federn.",
+  "Die Einheit ist mit Steigbügeln ausgestattet, die in Europa erst im 6. Jahrhundert auftauchten.",
+  "Auch wenn es ebenfalls nicht unbedingt ungenau ist, zeigt der Schild der Einheit ein „Chi-Rho“-Symbol (ein frühes Christogramm, gebildet durch das Übereinanderlegen der ersten beiden (Groß-)Buchstaben - Chi und Rho (ΧΡ) - des griechischen Wortes ΧΡΙΣΤΟΣ (Christos)), das von römischen Militäreinheiten in Wirklichkeit selten verwendet wurde. Angeblich wurde es nach einer Vision von Gott vor der Schlacht an der Milvischen Brücke (312 n. Chr.) auf die Schilde der Legionen Konstantins gemalt; danach fehlt das Symbol bemerkenswerterweise auf den meisten Schildentwürfen der Notitia Dignitatum (ein Verzeichnis der Ämter und Kommandos des spätrömischen Reiches, das die Schildzeichen jedes Heeresregiments abbildet) und taucht überwiegend in Gedenkskulpturen auf, die oft als unzuverlässiger Beleg gelten.",
+  "Ein Offizier im Rang eines Zenturios hätte mit ziemlicher Sicherheit das Abzeichen seines Regiments getragen, um besser erkannt zu werden, und selbst bis hinauf zum Tribun (Regimentskommandeur) wären die Schilde einheitlich gewesen und hätten einen in der Notitia zu sehenden Entwurf gezeigt.",
+  "Die Fähigkeit des Zenturios, die Bewegungs- und Angriffsgeschwindigkeit nahegelegener Einheiten der Milizsoldat-Linie zu steigern, ähnelt den Fähigkeiten einiger Einheiten aus Age of Empires III, etwa der spanischen Missionare mit der Karte Salbung, des Kriegshäuptlings der Lakota, der japanischen Daimyōs und der indischen Mansabdar-Einheiten. Sie ähnelt auch der Fähigkeit des chinesischen Generals in Age of Mythology: Tale of the Dragon und des osmanischen Mehters in Age of Empires IV.",
+  "Der Rang des Zenturio blieb bei den mittelalterlichen Byzantinern unter dem griechischen Namen Kentarches erhalten.",
+  "Zusammen mit dem Mameluck und dem Kriegselefanten ist der Zenturio die Spezialeinheit der Burg mit den höchsten Goldkosten.",
+  "Wenn sowohl normale als auch Elite-Zenturios eine Einheit verstärken, addieren sich ihre Effekte. Daher sinkt die Feuerrate auf 1,333 (2 - 0,333 - 0,333) und die Geschwindigkeit steigt um 25 % (10 % + 15 % = 25 %). Das lässt sich in normalen Partien mit Mönchen erreichen:",
+  "Der Spieler bekehrt zuerst einen normalen Zenturio, und wenn der römische Gegner die Aufwertung zum Elite-Zenturio erforscht, bekehrt er auch einen Elite-Zenturio.",
+  "Ein römischer Spieler bekehrt einen seiner normalen Zenturios zurück und erforscht selbst die Aufwertung zum Elite-Zenturio.",
+  "Ein römischer Spieler bekehrt den normalen Zenturio eines gegnerischen römischen Spielers und erschafft selbst Elite-Zenturios, oder umgekehrt.",
+  "Ein japanischer Spieler, der diese Strategie nutzt, kann seine Milizsoldat-Linie einmal pro Sekunde angreifen lassen, was 100 % schneller ist als bei normalen Elitekämpfern.",
+  "Ein keltischer Spieler, der diese Strategie nutzt, kann seine Milizsoldat-Linie mit 1,3 Feldern/s bewegen lassen, was 44 % schneller ist als Elitekämpfer ohne Knappen und genauso schnell wie Elite-Adlerkrieger ohne Knappen."
+ ]
+}

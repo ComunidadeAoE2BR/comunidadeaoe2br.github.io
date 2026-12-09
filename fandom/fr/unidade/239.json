@@ -1,0 +1,80 @@
+{
+ "tipo": "unidade",
+ "titulo": "War Elephant (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/War_Elephant_(Age_of_Empires_II)",
+ "visao": [
+  "L'Éléphant de guerre est une unité unique des Perses dans Age of Empires II: The Age of Kings. C'est une unité de cavalerie lente mais très puissante et résistante, avec un bonus d'attaque contre les bâtiments. C'est aussi une unité d'éléphant. Les Éléphants de guerre infligent des dégâts de piétinement.",
+  "Les Éléphants de guerre peuvent être améliorés en Éléphants de guerre d'élite à l'Âge impérial.",
+  "Les Éléphants de guerre sont parmi les unités les plus résistantes du jeu, avec 620 points de vie une fois entièrement améliorés (plus de trois fois les points de vie d'un Paladin), ainsi qu'une forte attaque de mêlée (24) et des dégâts de piétinement. Ces facteurs combinés font de l'unité la plus efficace du jeu en termes de population. Cependant, ils se déplacent lentement et sont de ce fait vulnérables aux unités qui infligent des dégâts à longue portée. Même contre des unités de mêlée, ils ont souvent du mal à forcer un engagement, car même l'infanterie peut fuir devant les Éléphants de guerre. Ils sont aussi parmi les unités les plus chères du jeu, avec un temps d'entraînement très élevé pour une unité du Château. Les Piquiers ennemis peuvent les vaincre de façon rentable, même s'il faudra un grand groupe pour les abattre. Leur faible vitesse les rend aussi vulnérables aux Archers de cavalerie, bien qu'il faille un certain temps aux archers pour les tuer à cause de leurs nombreux points de vie et de leur armure perforante correcte. Les Mamelouks, avec leur grande vitesse et leur bonus anti-cavalerie, sont un moyen efficace de combattre les Éléphants de guerre.",
+  "Comme ils sont grands, se déplacent lentement et n'ont qu'une attaque de mêlée, les armes de siège peuvent être efficaces. Les Scorpions, en particulier, infligent +6 (+8 pour le lourd) de dégâts bonus aux Éléphants de guerre. Les Mangonneaux sont efficaces contre eux, car les éléphants massifs peuvent difficilement esquiver les projectiles. L'Éléphant de guerre a assez de résistance pour parfois arriver jusqu'au siège, c'est pourquoi celui-ci doit toujours être appuyé par des Piquiers. Ils peuvent être convertis par des Moines ennemis, et les Perses n'ont pas accès à l'Hérésie, ils doivent donc toujours être déployés avec des unités à distance ou de la Cavalerie légère. Les Kamayuk échangent aussi de façon rentable avec les Éléphants de guerre. De plus, les Chameliers incendiaires infligent des dégâts bonus pour un total de 200 dégâts (avant prise en compte de l'armure et de la distance de l'explosion) contre les unités d'éléphants, et sont donc extrêmement mortels contre les groupes serrés d'Éléphants de guerre.",
+  "Tous ces facteurs font de l'Éléphant de guerre l'une des unités uniques les plus situationnelles du jeu. Cependant, si les unités spécifiques nécessaires pour les contrer sont éliminées, les Éléphants de guerre sont pratiquement imbattables. Cela, joint à leur grande résistance, les rend excellents pour les batailles rangées. Cela les aide aussi à abattre les bâtiments et les défenses, auxquels ils sont pratiquement immunisés."
+ ],
+ "historia": [
+  "La dernière civilisation du Moyen-Orient à employer des éléphants de guerre fut la Perse, qui obtenait ses éléphants de l'Inde. L'éléphant de guerre était un complément puissant pour une armée, surtout contre des troupes sans expérience de ceux-ci. Ils étaient très difficiles à tuer, mais aussi difficiles à contrôler. S'ils pouvaient être dirigés vers une formation ennemie, les troupes ennemies se repliaient presque toujours en désordre."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Éléphants de guerre coûtent 200 nourriture, 75 or, ont 4 (5) de champ de vision, ont 0,6 de vitesse, sont entraînés en 31 secondes et ont des niveaux de résistance à la conversion standard.",
+    "Seuls les Éléphants de guerre d'élite infligent des dégâts de piétinement.",
+    "Les Éléphants de guerre (d'élite) ont 7 (10) d'attaque contre tous les bâtiments et les défenses de pierre."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Introduction des Mahouts. Ils augmentent la vitesse de 30 % (à 0,78 sans Élevage)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Les Éléphants de guerre et les Éléphants de guerre d'élite infligent désormais des dégâts de piétinement."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 50292, les Éléphants de guerre coûtent 170 nourriture, 85 or et sont entraînés en 25 secondes."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863, les Éléphants de guerre (d'élite) ont 7 (8) de champ de vision."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 95810,",
+    "Les Mahouts sont supprimés. La vitesse de l'Éléphant de guerre augmente de 33 % (de 0,6 à 0,8).",
+    "Les Éléphants de guerre (d'élite) ont 30 d'attaque contre tous les bâtiments et les défenses de pierre.",
+    "Le coût de l'amélioration en Éléphant de guerre d'élite passe de 1 600 nourriture, 1 200 or à 1 350 nourriture, 800 or."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283, les Éléphants de guerre (d'élite) ont un niveau de résistance à la conversion de 2."
+   ]
+  }
+ ],
+ "trivia": [
+  "Avec 620, les Éléphants de guerre d'élite ont de loin le plus de points de vie de toutes les unités.",
+  "Avec 20, les Éléphants de guerre d'élite ont l'attaque de base la plus forte de toutes les unités hors de la section siège et poudre.",
+  "Cette version de l'Éléphant de guerre (comme la ligne des Éléphants blindés) est la seule de toute la série à ne pas avoir de cavalier.",
+  "L'icône de l'unité présente un vide béant dans le tissu du « jhul » sur son dos.",
+  "Depuis la mise à jour 37650, des têtes d'éléphants apparaissent à la vue sur les Navires de transport chargés de 10 Éléphants de guerre ou d'autres unités d'éléphants.",
+  "L'Empire perse n'employait pas d'éléphants de guerre à l'époque des campagnes de Saladin et de Barberousse. Il est cependant vrai que l'armée khwarezmienne déploya des éléphants de guerre contre les Mongols lorsqu'ils envahirent Samarcande ; les Mongols les vainquirent à l'aide de catapultes.",
+  "Historiquement, les éléphants de guerre étaient surtout utilisés par les Perses sassanides, mais leur usage disparut de la région avec la conquête musulmane. Leur usage était presque inexistant en dehors de l'Inde et de l'Asie du Sud-Est, et seuls quelques États persanisés du Moyen Âge (comme les Saffarides, les Ghaznévides, les Ghurides, les Khwarezmiens et les Timourides) les employèrent dans des cas très précis, comme la bataille d'Ankara.",
+  "Malgré l'affirmation du manuel selon laquelle les Perses « obtenaient leurs éléphants de l'Inde », l'unité elle-même semble représenter un éléphant d'Afrique, comme l'indiquent ses grandes oreilles et son front incliné qui ne donne pas à son crâne une apparence en dôme. Les éléphants d'Afrique ont de plus grandes oreilles que les éléphants d'Inde. C'est soit un oubli des développeurs, soit un choix de conception délibéré, puisque les éléphants d'Afrique sont plus reconnaissables pour la plupart des joueurs américains que les éléphants d'Asie.",
+  "Dans la version mod précédant Age of Empires II HD: The Forgotten, le sprite de l'Éléphant archer des Indiens est modifié à partir de l'Éléphant de guerre perse, mais il reçoit un sprite unique (basé sur un éléphant d'Asie) à partir de la version HD Edition.",
+  "Bien que les éléphants d'Afrique (dont les Éléphants de guerre sont inspirés) soient plus grands que les éléphants d'Asie, les unités basées sur l'éléphant d'Asie (l'Éléphant de combat et l'Éléphant à baliste) ont à peu près la même taille que les Éléphants de guerre.",
+  "Comme on peut le voir dans cette vidéo, les Éléphants de guerre ont une taille de collision de 0,25, la même que celle du Chevalier.",
+  "L'amélioration en Éléphant de guerre d'élite fut l'amélioration la plus chère d'Age of Empires II, de la sortie originale de The Age of Kings jusqu'à la sortie de The Mountain Royals. Depuis la mise à jour 95810, l'amélioration la plus chère est désormais l'Onagre de siège.",
+  "L'Éléphant de guerre est une unité très efficace en termes d'espace de population (aussi appelé efficacité de population), car l'unité est individuellement plus forte que toute autre unité du jeu, ce qui est vraiment important dans les parties très tardives (surtout en équipe), où la plupart des joueurs ont une population de plus de 100 Villageois, ce qui laisse bien moins de place aux unités de contre. Pour vaincre l'Éléphant de guerre d'élite, il est nécessaire de le surpasser largement en nombre (les Éléphants de guerre d'élite entièrement améliorés peuvent tuer des Hallebardiers en trois coups).",
+  "Bien que cela ne puisse pas se produire en jeu normal, les Éléphants de guerre sont affectés par plusieurs technologies uniques qui affectent les Éléphants de combat, comme l'Acier wootz, les Chatras, les Épées de défenses, le Howdah et le Corps médical."
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "tipo": "unidade",
+ "titulo": "War Elephant (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/War_Elephant_(Age_of_Empires_II)",
+ "visao": [
+  "Savaş Fili, Age of Empires II: The Age of Kings'te Perslerin özel birimlerinden biridir. Yavaş ama çok güçlü ve dayanıklı, binalara karşı saldırı bonusu olan bir süvari birimidir. Aynı zamanda bir fil birimidir. Savaş Fillerinin çiğneme hasarı vardır.",
+  "Savaş Filleri İmparatorluk Çağı'nda Elit Savaş Fillerine geliştirilebilir.",
+  "Savaş Filleri, tamamen geliştirildiğinde 620 can puanıyla (bir Paladin'in can puanının üç katından fazla) oyundaki en dayanıklı birimlerden biridir; ayrıca yüksek yakın dövüş saldırısına (24) ve çiğneme hasarına sahiptir. Bu etkenler bir araya geldiğinde birim, oyundaki nüfus açısından en verimli birim olur. Ancak yavaş hareket ederler ve bu nedenle uzaktan hasar veren birimlere karşı savunmasızdırlar. Yakın dövüş birimlerine karşı bile çoğu zaman çatışmayı zorlamakta güçlük çekerler, çünkü piyade bile Savaş Fillerinden kaçabilir. Ayrıca oyundaki en pahalı birimlerden biridir ve bir Kale birimi için eğitim süresi çok yüksektir. Düşman Mızraklı Askerleri onları maliyet açısından verimli biçimde yenebilir, ancak onları devirmek için büyük bir grup gerekir. Yavaş hızları onları Okçu Süvarilere karşı da savunmasız kılar, ancak yüksek canları ve iyi delici zırhları nedeniyle okçuların onları öldürmesi epey zaman alır. Yüksek hızları ve süvari karşıtı bonusları olan Memlukler, Savaş Fillerine karşı savaşmanın etkili bir yoludur.",
+  "Büyük olmaları, yavaş hareket etmeleri ve yalnızca yakın dövüş saldırısına sahip olmaları nedeniyle kuşatma silahları etkili olabilir. Özellikle Akrepler Savaş Fillerine +6 (Ağır için +8) bonus hasar verir. Mancınıklar onlara karşı etkilidir, çünkü kocaman Filler mermilerden zor kaçabilir. Savaş Fili kuşatmaya ulaşabilecek kadar dayanıklıdır, bu yüzden kuşatma birimleri her zaman Mızraklı Askerlerle desteklenmelidir. Düşman Keşişleri tarafından dönüştürülebilirler ve Persler Dalalet'e erişemediğinden, onlar her zaman menzilli birimlerle veya Hafif Süvari ile birlikte konuşlandırılmalıdır. Kamayuklar da Savaş Filleriyle maliyet açısından verimli biçimde çarpışır. Ayrıca Yanan Develer Fil birimlerine bonus hasar vererek toplam 200 hasar verir (zırh ve patlama mesafesi hesaba katılmadan önce) ve bu yüzden sıkışık Savaş Fili gruplarına karşı son derece öldürücüdürler.",
+  "Bu etkenlerin hepsi Savaş Filini oyundaki en duruma bağlı özel birimlerden biri yapar. Ancak onlara karşı gereken belirli birimler etkisiz hale getirilirse Savaş Fillerini yenmek neredeyse imkansızdır. Bu, yüksek dayanıklılıklarıyla birleşince onları açık meydan savaşları için mükemmel kılar. Ayrıca neredeyse bağışık oldukları binaları ve savunmaları yıkmalarına da yardımcı olur."
+ ],
+ "historia": [
+  "Orta Doğu'da savaş fillerini kullanan son medeniyet, fillerini Hindistan'dan alan Perslerdi. Savaş fili, özellikle onlara karşı deneyimi olmayan birliklere karşı bir ordu için güçlü bir tamamlayıcıydı. Öldürmesi çok zordu, ancak kontrol etmesi de zor olmaya devam ediyordu. Düşman hattına yönlendirilebilirlerse, düşman birlikleri neredeyse her zaman dağınık halde geri çekiliyordu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Savaş Filleri 200 yiyecek, 75 altına mal olur, 4 (5) Görüş Alanına ve 0.6 hıza sahiptir, 31 saniyede eğitilir ve standart dönüşüm direnci seviyelerine sahiptir.",
+    "Yalnızca Elit Savaş Filleri çiğneme hasarı verir.",
+    "(Elit) Savaş Fillerinin Tüm Binalara ve Taş Savunmaya karşı 7 (10) saldırısı vardır."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Mahout eklenir. Hızı %30 artırır (Hayvancılık olmadan 0.78'e)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Artık hem Elit olmayan hem de Elit Savaş Filleri çiğneme hasarı verir."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Güncelleme 50292 ile Savaş Filleri 170 yiyecek, 85 altına mal olur ve 25 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Güncelleme 87863 ile (Elit) Savaş Fillerinin Görüş Alanı 7 (8) olur."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Güncelleme 95810 ile,",
+    "Mahout kaldırılır. Savaş Fili hızı %33 artırılır (0.6'dan 0.8'e).",
+    "(Elit) Savaş Fillerinin Tüm Binalara ve Taş Savunmaya karşı 30 saldırısı vardır.",
+    "Elit Savaş Fili gelişiminin maliyeti 1.600 yiyecek, 1.200 altından 1.350 yiyecek, 800 altına düşürülür."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Güncelleme 125283 ile (Elit) Savaş Fillerinin dönüşüm direnci seviyesi 2'dir."
+   ]
+  }
+ ],
+ "trivia": [
+  "620 ile Elit Savaş Filleri açık ara tüm birimlerin en yüksek can puanına sahiptir.",
+  "20 ile Elit Savaş Filleri, kuşatma ve barut bölümü dışındaki tüm birimlerin en güçlü temel saldırısına sahiptir.",
+  "Savaş Filinin bu versiyonu (Zırhlı Fil hattıyla birlikte) tüm seride sırtında binici olmayan tek versiyondur.",
+  "Birimin simgesinde sırtındaki \"jhul\" kumaşında koca bir boşluk vardır.",
+  "Güncelleme 37650'den beri 10 Savaş Fili veya başka fil birimi yüklenmiş Taşıma Gemilerinden fil kafaları dışarı bakarken görünür.",
+  "Pers İmparatorluğu, Saladin ve Barbarossa kampanyalarının dönemlerinde savaş fili kullanmıyordu. Ancak Harezmşah ordusunun Semerkant'ı istila eden Moğollara karşı savaş fillerini konuşlandırdığı doğrudur; Moğollar onları mancınıklar kullanarak yendi.",
+  "Tarihsel olarak savaş fillerini en çok Sasani Persleri kullandı, ancak bölgede kullanımları Müslümanların fethiyle birlikte sona erdi. Hindistan ve Güneydoğu Asya dışında kullanım neredeyse hiç yoktu ve yalnızca birkaç Pers kültürlü devlet (Saffariler, Gazneliler, Guriler, Harezmşahlar ve Timurlular gibi) Orta Çağ boyunca onları Ankara Muharebesi gibi çok özel durumlarda kullandı.",
+  "Kılavuzun Perslerin \"fillerini Hindistan'dan aldığı\" iddiasına rağmen, birim büyük kulaklarından ve tacına kubbe şeklinde bir görünüm vermeyen eğimli alnından anlaşılacağı üzere bir Afrika filini tasvir ediyor gibi görünür. Afrika fillerinin kulakları Hint fillerinden daha büyüktür. Bu ya geliştiricilerin bir gözden kaçırmasıdır ya da kasıtlı bir tasarım kararıdır, çünkü Afrika filleri çoğu Amerikalı oyuncu için Asya fillerinden daha tanınabilirdir.",
+  "Age of Empires II HD: The Forgotten'dan önceki mod sürümünde, Hintlilerin kendi Filli Okçusunun sprite'ı Pers Savaş Filinden değiştirilmişti, ancak HD Edition sürümünden itibaren (bir Asya filine dayanan) özgün bir sprite aldı.",
+  "Savaş Fillerinin dayandığı Afrika filleri Asya fillerinden daha büyük olsa da Asya fillerine dayanan birimler (Harp Fili ve Balistalı Fil) kabaca Savaş Filleriyle aynı boyuttadır.",
+  "Bu videoda görülebileceği gibi, Savaş Fillerinin çarpışma boyutu Şövalyeninkiyle aynı olan 0.25'tir.",
+  "Elit Savaş Fili gelişimi, The Age of Kings'in ilk çıkışından The Mountain Royals'ın çıkışına kadar Age of Empires II'deki en pahalı gelişimdi. Güncelleme 95810'dan beri en pahalı gelişim Kuşatma Mancınığıdır.",
+  "Savaş Fili, nüfus alanı açısından (nüfus verimliliği de denir) çok etkili bir birimdir, çünkü birim tek başına oyundaki diğer her birimden daha güçlüdür; bu, çoğu oyuncunun 100'den fazla Köylü nüfusuna sahip olduğu ve karşı birimlere ayrılan alanın çok daha sınırlı kaldığı çok geç oyunlarda (özellikle takım oyunlarında) gerçekten önemlidir. Elit Savaş Filini yenmek için sayıca büyük ölçüde üstün olmak gerekir (tamamen geliştirilmiş Elit Savaş Filleri Teberli Piyadeleri üç vuruşta öldürebilir).",
+  "Normal oyunda gerçekleşemese de Savaş Filleri, Wootz Çeliği, Ettenkalkan, Fil Dişi Süngüleri, Mahfe ve Sıhhiye Birimleri gibi Harp Fillerini etkileyen çeşitli özel teknolojilerden etkilenir."
+ ]
+}

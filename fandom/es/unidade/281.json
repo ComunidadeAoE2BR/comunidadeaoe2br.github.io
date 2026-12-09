@@ -1,0 +1,83 @@
+{
+ "tipo": "unidade",
+ "titulo": "Throwing Axeman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Throwing_Axeman_(Age_of_Empires_II)",
+ "visao": [
+  "El Lanzador de hachas es la unidad única de los Francos en Age of Empires II: The Age of Kings. Es una unidad de infantería con un ataque cuerpo a cuerpo a distancia.",
+  "Los Lanzadores de hachas pueden mejorarse a Lanzadores de hachas de élite en la Edad Imperial.",
+  "El Lanzador de hachas causa daño cuerpo a cuerpo a distancia. Esto significa que, aunque funciona de forma similar a una infantería normal en cuanto a contraataques, puede desempeñar un papel de retaguardia parecido al de los arqueros. Esto es especialmente útil para los Francos con sus lamentables Ballesteros. En comparación con el Artillero manual, son bastante menos caros y rinden igual de bien en combate. El hecho de que causen daño cuerpo a cuerpo es beneficioso, ya que pocas unidades tienen una armadura cuerpo a cuerpo especialmente alta en comparación con la perforante.",
+  "Causan un daño alto para una unidad a distancia, en particular contra edificios, y pueden aguantar más golpes que el arquero medio. Sin embargo, su menor alcance significa que los Lanzadores de hachas son vulnerables a otras unidades a distancia. Los Lanzadores de hachas pueden matar armas de asedio con facilidad gracias a su daño cuerpo a cuerpo, siempre que puedan evitar que los golpeen y cerrar la distancia. Las unidades de caballería pesada como los Paladines también son bastante eficaces contra ellos.",
+  "Dado que los Francos dependen de sus Paladines, usar Lanzadores de hachas contra contraataques de la caballería como los Jinetes de camello y los Alabarderos es una táctica prometedora, ya que ambas unidades tienen poca armadura cuerpo a cuerpo. Combinados con los Paladines, pueden cubrirse mutuamente las debilidades.",
+  "No es aconsejable intentar hostigar a unidades cuerpo a cuerpo con Lanzadores de hachas, ya que tienen un largo retraso de ataque."
+ ],
+ "historia": [
+  "Los Francos tomaron su nombre del hacha que era su arma preferida en la Antigüedad. Siguieron usando el hacha durante la Alta Edad Media, y sus guerreros eran especialmente conocidos por su capacidad de arrojar esta hacha en la batalla. El hacha estaba bien equilibrada y un hombre fuerte podía lanzarla a buena distancia. Los Francos llevaban varias hachas a la batalla y conservaban una para el combate cuerpo a cuerpo. A medida que avanzaban, podían recoger hachas lanzadas antes para reponer su suministro de proyectiles. Los lanzadores de hachas eran especialmente buenos contra tropas ligeras que llevaban poca armadura. Llevar hachas también era útil para desmantelar fortificaciones."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Lanzadores de hachas tienen 50 (60 los de élite) puntos de vida.",
+    "Los Lanzadores de hachas se mueven a una velocidad de 0,9.",
+    "Los Lanzadores de hachas (de élite) tienen 3 (4) de alcance.",
+    "Los Lanzadores de hachas se entrenan en 17 segundos.",
+    "Los Lanzadores de hachas que no son de élite tienen un retraso de ataque de 1,23.",
+    "La mejora a Lanzador de hachas de élite cuesta 1.000 de comida y 850 de oro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Se introduce Herejía.",
+    "Se introduce Hacha de arista. Es una tecnología única de la Edad Imperial, cuesta 400 de comida y 400 de oro, y otorga +1 de alcance."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Lanzadores de hachas que no son de élite tienen un retraso de ataque de 1.",
+    "La mejora a Lanzador de hachas de élite cuesta 1.000 de comida y 750 de oro."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Los Lanzadores de hachas se mueven a una velocidad de 1.",
+    "Se introduce Incendiarismo.",
+    "Con el parche 4.8, los Lanzadores de hachas tienen 60 (70 los de élite) PV."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Se elimina Rastreo; ahora toda la infantería recibe +2 de Línea de visión desde la Edad Feudal."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Con la actualización 47820, Hacha de arista es una tecnología única de la Edad de los Castillos y cuesta 300 de comida y 300 de oro."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015:",
+    "Los Lanzadores de hachas se entrenan en 13 segundos.",
+    "La mejora a Lanzador de hachas de élite cuesta 850 de comida y 550 de oro.",
+    "Hacha de arista da +2 de alcance."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Se elimina Hacha de arista y los Lanzadores de hachas (de élite) tienen 5 (6) de alcance."
+   ]
+  }
+ ],
+ "trivia": [
+  "El hacha arrojadiza ya no la usaban los Francos en tiempos de Saladino, Barbarroja, los Grandes Duques y Juana de Arco.",
+  "En realidad, la francisca recibió ese nombre porque la usaban los Francos (cuyo nombre significa \"lanza\", cognado del eslavo eclesiástico prǫžь, \"vara\"), y no al revés.",
+  "En la vida real, la francisca tenía una sola hoja y era mucho más pequeña y ligera; su longitud media era de 17 pulgadas (~43 cm) y pesaba unas 1,3 libras (~0,6 kg). Cada guerrero franco llevaba solo una, junto con una espada y un escudo."
+ ]
+}

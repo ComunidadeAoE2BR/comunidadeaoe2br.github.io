@@ -1,0 +1,36 @@
+{
+ "tipo": "unidade",
+ "titulo": "Grenadier (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Grenadier_(Age_of_Empires_II)",
+ "visao": [
+  "Der Grenadier ist die zweite einzigartige Einheit der Jurchen in Age of Empires II: Definitive Edition - The Three Kingdoms. Er ist eine Schießpulvereinheit der Fußbogenschützen, die am Schießstand ausgebildet werden kann, sobald die Ritterzeit erreicht ist. Er hat keine Elite-Verbesserung.",
+  "Er wirft explosive Eisenkugeln auf sein Ziel und verursacht Flächenschaden. Man kann ihn als organische Mange mit geringer Treffsicherheit und ohne die Fähigkeit, den Boden anzugreifen, beschreiben. Wie Mangen haben Grenadiere eine Mindestreichweite, und ihre Angriffe verursachen Eigenbeschuss.",
+  "Der Grenadier dient in der Ritterzeit als Alternative zum Handkanonier. Er hat einen deutlichen Bonus gegen Infanterie, ist aber goldintensiver. Zusammen mit seinen niedrigen Trefferpunkten bedeutet das: Grenadiere müssen beschützt werden, sonst erleiden sie leicht kostspielige Verluste. Wegen ihrer extrem niedrigen Treffsicherheit und der langsamen Angriffsgeschwindigkeit sind sie zudem in kleiner Zahl schwach und müssen in großen Massen eingesetzt werden, um wirksam zu sein.",
+  "Im Vergleich zum Handkanonier macht der Explosionsradius des Grenadier-Angriffs ihn deutlich wirksamer gegen Infanteriegruppen, doch sein Schaden gegen einzelne Ziele ist geringer. Condottiere und Huskarle bleiben eine Bedrohung, da sie den Schaden des Grenadiers neutralisieren und Bonusschaden gegen ihn anrichten; Grenadiere in großer Zahl können diesen Kampf mit Mikromanagement aber trotzdem gewinnen, besonders mit Donnerschlag-Bomben.",
+  "Mit den Technologien der Schmiede übertreffen Armbrustschützen und Elite-Plänkler die Reichweite der Grenadiere. Theoretisch ist das ein schlechtes Duell für Grenadiere, besonders wegen des Anti-Bogenschützen-Bonus der Plänkler und ihrer hohen Durchschlagsrüstung. Wenn Grenadiere aber nah genug an die meisten gegnerischen Bogenschützen herankommen, können sie diese dank ihres Flächenschadens schnell auslöschen. Auch Plänkler lassen sich überbieten, weil der Grundangriff des Grenadiers hoch ist, und mit dessen Flächenschaden werden sie vor Ballistik im Kampf oft übertroffen. Gegnerische Bogenschützen müssen daher Abstand halten und auf Verbesserungen warten, um wirksam zu sein. Rattanschützen sind gegen Grenadiere unglaublich wirksam, und auch Ginete tauschen sehr kosteneffizient gegen sie. Elefantenbogenschützen und Kriegswagen sind zu widerstandsfähig, als dass Grenadiere gegen sie bestehen könnten, und sollten gemieden werden.",
+  "Gegen Kavallerie sind Grenadiere wegen ihrer hohen Kosten, geringen Widerstandsfähigkeit und der Mindestreichweite schrecklich, daher sollte man gegnerische Kavallerie möglichst meiden, besonders Flügelhusaren. Eine große Gruppe von Grenadieren kann aber auch gegen Kavallerie gefährlich werden, wenn man mit erforschten Donnerschlag-Bomben Abstand hält. Gegen Belagerungseinheiten sind Grenadiere im Allgemeinen eine schlechte Wahl, auch wenn sie gegen Rammen etwas Bonusschaden haben. Mangen können sie mit einem Schuss töten und übertreffen sie an Reichweite, und auch Skorpione sind sehr gefährlich, daher sollte man sie nach Möglichkeit meiden.",
+  "Donnerschlag-Bomben sind eine unglaublich wichtige Verbesserung für Grenadiere, da sie keine Elite-Verbesserung haben: Sie bringen eine drastische (wenn auch etwas unberechenbare) Steigerung des Schadensausstoßes. Sie macht Grenadiere gegen verschiedene Einheitentypen deutlich wirksamer und den Angriff auf sie im Nahkampf riskanter, da sie beim Tod explodieren und ihre Angreifer womöglich mitnehmen.",
+  "Der Flächenschaden der Grenadiere kann verbündeten Einheiten schaden, was aber durch den Bonus der Jurchen, der Eigenbeschuss um die Hälfte verringert, etwas abgemildert wird. Dieser gilt allerdings nicht für die Teamkameraden der Jurchen, die daher vollen Schaden durch verbündete Grenadiere nehmen (es sei denn, sie sind ebenfalls Jurchen).",
+  "Gegen gegnerische Grenadiere ist es sehr ratsam, die Einheiten versetzt aufzustellen, um den Flächenschaden zu minimieren. Obwohl sie Schießpulvereinheiten sind, profitieren Grenadiere von Ballistik. Das bedeutet, dass es viel weniger wirkt als gegen Handkanoniere, ihre Geschosse auszunutzen, indem man sie mit einer schnellen Einheit „ablenkt“.",
+  "Grenadiere können die Schwächen von Eisen-Pagoden, Hellebardieren und Feuerlanzenreitern gegen Infanterie abdecken, während die anderen Einheiten helfen, mit den Einheiten fertigzuwerden, gegen die Grenadiere sich schwertun. Mit Husaren (die schneller angreifen) und Belagerungskanonen lässt sich eine sehr schlagkräftige Armee zusammenstellen."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Ursprünglich kostete der Grenadier 35 Nahrung und 70 Gold, hatte 35 Trefferpunkte und 11 Durchschlagsangriff. Mit dem Update 147949 kostet er 35 Nahrung und 65 Gold, hat 40 Trefferpunkte und 12 Durchschlagsangriff."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit dem Update 185872 wurden die Kosten des Grenadiers auf 55 Nahrung und 50 Gold geändert."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Grenadier ist die einzige Schießpulvereinheit, die von Ballistik profitiert.",
+  "Der Grenadier hat den größten Explosionsradius außerhalb von Belagerungseinheiten und Helden."
+ ]
+}

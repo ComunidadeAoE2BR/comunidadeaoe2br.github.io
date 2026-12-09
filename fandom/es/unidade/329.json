@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Rider (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Rider_(Age_of_Empires_II)",
+ "visao": [
+  "El Jinete de camello (llamado Camello antes de la Definitive Edition) es una unidad de caballería de Age of Empires II que se puede entrenar en el Establo una vez alcanzada la Edad de los Castillos. Es buena contra la caballería. Todas las civilizaciones que tienen acceso a los Jinetes de camello (salvo los Cumanos) pueden mejorarlos a Jinetes de camello pesado.",
+  "Para los Gurjara, el Explorador a camello se mejora gratis a Jinete de camello al alcanzar la Edad de los Castillos, pero siguen considerándose unidades exploradoras, por lo que tienen una habilidad especial de exploración automática que se puede activar y desactivar, y tampoco pueden atacar animales de caza tímidos como los ciervos, algo que antes de una actualización[¿Cuándo?] era una restricción solo del Explorador a camello inicial. Nada de esto se aplica a los Jinetes de camello de otras civilizaciones.",
+  "El Jinete de camello tiene un ataque de 15 contra caballería (antes de la armadura), lo cual es notablemente alto para una unidad de la Edad de los Castillos. Las unidades de camello son el tercer tipo de unidad terrestre más rápido de Age of Empires II, solo superado por la Caballería ligera y los Jinetes shrivamsha. La caballería puede escapar de los Piqueros con más facilidad que de los Jinetes de camello debido a su velocidad; es decir, mientras que los Piqueros muchas veces solo logran ahuyentar a la caballería, los Jinetes de camello pueden perseguirla y acabar con ella. Usar Jinetes de camello contra civilizaciones que giran en torno a unidades montadas, como Bereberes, Francos, Mongoles, Persas y Sarracenos, suele dar muy buenos resultados. Mejorar a Jinete de camello pesado en la Edad Imperial ayuda a mantener el ritmo.",
+  "Los Jinetes de camello se usan mejor solo contra caballería cuerpo a cuerpo o para emboscar a grupos de arqueros montados. Aunque los Piqueros y los Hostigadores de élite pueden infligir mucho daño a los arqueros montados, solo los Jinetes de camello pueden forzar un combate con ellos. Debido a la armadura débil y al ataque base de los Jinetes de camello, están en desventaja contra la infantería y los arqueros a pie. También pierden su bonificación contra la resistente Catafracta, que tiene una defensa especial contra las bonificaciones de ataque anticaballería.",
+  "Cabe señalar que, aunque los Piqueros derrotan de forma rentable a la caballería cuerpo a cuerpo, los Jinetes de camello pueden batirse con éxito contra la mayoría de la caballería cuerpo a cuerpo y ganar una batalla en igualdad numérica. Los Jinetes de camello suelen rendir mejor que los Piqueros contra la caballería porque logran asestar más ataques gracias a su mayor velocidad de ataque y puntos de vida. Sin embargo, si el oro escasea, deben usarse Piqueros en su lugar."
+ ],
+ "historia": [
+  "El camello era una montura útil para los guerreros de las regiones desérticas del mundo porque podía moverse rápido por la arena y aguantar largos periodos sin agua. Además, los caballos se espantaban ante la presencia de los camellos. Los Sarracenos sacaron buen provecho de los camellos durante las cruzadas; los jinetes de camello surgían del desierto para asaltar los puestos avanzados y las caravanas de los cruzados, y luego escapaban de vuelta a terrenos que los caballos no podían cruzar."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "La unidad se llama Camello.",
+    "Los Camellos tienen un ataque base de 5.",
+    "Los Camellos tienen una bonificación de ataque contra caballería de +10.",
+    "Los Camellos necesitan 29 segundos para entrenarse.",
+    "Los Camellos tienen una velocidad de movimiento de 1,4.",
+    "Los Camellos tienen 4 de línea de visión.",
+    "Los Camellos pertenecen a la caballería, por lo que reciben daño adicional de los ataques anticaballería.",
+    "La mejora a Jinete de camello pesado necesita 125 segundos.",
+    "Chinos: Los Chinos tienen acceso a la línea del Jinete de camello."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Camellos se entrenan en 22 segundos.",
+    "Los Camellos tienen una velocidad de movimiento de 1,45.",
+    "Los Camellos se sacan de la clase de armadura de caballería y se ponen en la clase de armadura de barcos (en adelante, clase de armadura de barcos y camellos). Por lo tanto, reciben nuevos ataques antibarco (daño adicional de barcos y estructuras defensivas) y anticamello, estos últimos de casi la mitad que los anticaballería. Los Camellos también ganan una bonificación de ataque de +5 contra esta clase."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Camellos tienen un ataque base de 6.",
+    "Los Camellos tienen una bonificación de ataque contra caballería de +9.",
+    "La mejora a Camello pesado necesita 105 segundos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "La armadura de barcos se divide en clase de armadura de barcos y armadura de unidades de camello, para que los barcos y las estructuras defensivas sean eficaces solo contra barcos y no contra camellos. En consecuencia, estas bonificaciones de ataque contra camellos se redujeron a 0 y +1, respectivamente."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Con el parche 5.8, la clase de armadura del Pesquero se separa de la clase de armadura de barcos. Los Camellos tienen la misma bonificación contra la nueva clase de armadura que contra la clase de armadura de barcos."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "La unidad pasa a llamarse Jinete de camello."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 61321, la línea de visión aumenta a 5.",
+    "Gurjara: Solo el Jinete de camello mejorado a partir del Explorador a camello inicial tiene la habilidad de exploración automática."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjara: Con la actualización 111772, todos los Jinetes de camello tienen la habilidad de exploración automática."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chinos: Con la actualización 141935, los Chinos pierden el acceso a la línea del Jinete de camello."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, la clase de armadura del Pesquero se vuelve redundante y los Jinetes de camello ya no tienen ninguna bonificación contra ella."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Jinete de camello es una de las pocas unidades cuya disponibilidad depende estrictamente de la geografía. Distintos ejércitos usaron camellos entre el mar Mediterráneo y la India desde la antigüedad hasta hoy. Aunque no se sabe si los Mongoles y los Chinos usaron camellos en combate, sin duda los usaron para transporte, comercio y alimento.",
+  "Aunque los Chinos perdieron la línea del Jinete de camello, otra civilización del Lejano Oriente, los Kitán, tiene acceso a ella. Aunque las tierras del Imperio Liao no eran adecuadas para la cría de camellos, los Kara-Kitai que migraron a Asia Central pudieron haberlos utilizado, aunque no principalmente para la guerra. Los tangutos (otra civilización de la esfera sínica que se incorporó a los Kitán), sin embargo, sí habían utilizado históricamente los camellos en la guerra, incluido el uso de catapultas montadas sobre camellos.",
+  "Desde Rise of the Rajas hasta el lanzamiento de Dynasties of India, el Jinete de camello estuvo disponible para todas las civilizaciones con los estilos de edificios de Oriente Medio, África y Asia Central. El estilo de edificios de Asia Oriental era el único que incluía tanto civilizaciones con Jinete de camello (Mongoles, Chinos) como sin él (Coreanos, Japoneses, Vietnamitas).",
+  "En Age of Empires II: Definitive Edition, los Bizantinos pasan al estilo de edificios mediterráneo, lo que los convierte en la única civilización con Jinete de camello que tiene este estilo (o cualquier estilo de edificios europeo, ya que estamos).",
+  "En Dynasties of India, el Jinete de camello también está disponible en parte para el estilo de edificios de Asia Meridional: los Indostanos y los Gurjara tienen acceso, mientras que los Bengalíes y los Dravídicos no.",
+  "Ninguna de las civilizaciones introducidas en The Conquerors y The Forgotten (estas últimas desde Dynasties of India) tiene acceso a los Jinetes de camello (pesado). La falta de Jinetes de camello en expansiones posteriores no es notable, ya que dependen de la región.",
+  "Los Mongoles y los Chinos importaban camellos bactrianos domesticados, nativos de las estepas de Asia Central, ya que el dromedario, de una sola joroba y más común, es originario de Arabia. Los comerciantes de la Ruta de la Seda habrían montado ambos.",
+  "A pesar de que el camello bactriano es nativo de la región del Cáucaso septentrional y era utilizado por los Georgianos y los Armenios con fines domésticos y militares, ninguna de las dos civilizaciones tiene acceso al Jinete de camello.",
+  "En el juego, los Mamelucos sarracenos aparecen montando camellos bactrianos, algo históricamente inexacto, ya que la mayoría de los Mamelucos montaban caballos y la minoría que montaba camellos usaba dromedarios. Esta representación inexacta probablemente se debió a la necesidad de los desarrolladores de distinguir a los Mamelucos árabes de los Jinetes de camello genéricos.",
+  "Los Jinetes de camello son una de las tres unidades militares terrestres que no emiten el sonido militar habitual al ser creadas; las otras son los Lanzapiedras y los Camellos llameantes.",
+  "El Jinete de camello emite los mismos efectos de sonido que el Jinete de camello de Age of Empires.",
+  "Las unidades de la línea del Jinete de camello son las únicas unidades de caballería comunes que no tienen nada de armadura perforante base.",
+  "Los Cumanos son la única civilización que tiene acceso al Jinete de camello pero carece del Jinete de camello pesado.",
+  "Los Cumanos son la única civilización que tiene Jinetes de camello pero técnicamente carece de Ganadería. Sin embargo, la bonificación de civilización cumana compensa exactamente la falta de Ganadería en la Edad de los Castillos, y con creces en la Edad Imperial. Por ello, todas las civilizaciones con Jinete de camello tienen en la práctica acceso a Ganadería.",
+  "El efecto de sonido de cuando mueren los Camellos es el mismo que se usa cuando mueren los Imps en Doom."
+ ]
+}

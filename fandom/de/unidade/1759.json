@@ -1,0 +1,76 @@
+{
+ "tipo": "unidade",
+ "titulo": "Ratha",
+ "url": "https://ageofempires.fandom.com/wiki/Ratha",
+ "visao": [
+  "Der Ratha ist die Spezialeinheit der Bengalen in Age of Empires II: Definitive Edition - Dynasties of India. Er ist ein robuster Berittener Bogenschütze, der in den Nahkampfmodus und zurück umgeschaltet werden kann.",
+  "Rathas können in der Imperialzeit zu Elite-Rathas aufgerüstet werden.",
+  "In der Praxis sind die Rathas zwei getrennte Einheiten statt einer (Fernkampf und Nahkampf), die sich per Knopfdruck in die jeweils andere verwandeln können. Nicht aufgerüstete Rathas haben denselben Fernangriff wie ein Armbrustschütze und denselben Nahangriff wie ein Ritter. Deshalb dienen sie gleichzeitig als Ersatz der Bengalen für die Linien des Berittenen Bogenschützen und des Ritters, auf die sie keinen Zugriff haben.",
+  "Anders als Ritter haben Rathas die Rüstungsklassen Bogenschützen und Berittene Bogenschützen, auch wenn sie im Nahkampfmodus kämpfen. Das macht sie anfällig für Einheiten gegen Bogenschützen (wie Elite-Plänkler, Huskarle und Ghulams) und für Kamelbogenschutzen. Außerdem sind sie langsamer als die meisten berittenen Bogenschützen und schwerer in Massen herzustellen, da sie in Burgen produziert werden müssen. Zudem dauert es wegen der großen Zahl an Technologien, die nötig sind, um Rathas auf volle Stärke zu bringen, lange und kostet viele Ressourcen, bis sie ihr volles Potenzial erreichen.",
+  "Da den Bengalen die gesamte Ritter-Linie fehlt, kann der Ratha als holzkostender Ritter eingesetzt werden, mit 10 % langsamerem Angriff (Rathas greifen nach Paiks 8 % schneller an als Ritter), 3,7 % langsamerer Bewegung, schwieriger Massenproduktion und Anfälligkeit für Einheiten gegen Bogenschützen, besonders Plänkler. Elefantenbogenschützen sind zwar widerstandsfähiger als gewöhnliche Berittene Bogenschützen, aber 35,7 % langsamer und verlangen viel Nahrung. Der Ratha erfüllt die Rolle des Berittenen Bogenschützen besser, da er billiger und schneller ist als der Elefantenbogenschütze. Die Elite-Aufwertung gibt allerdings nur +10 Trefferpunkte, etwas bessere Treffsicherheit, +1 Durchschlagsrüstung, +1 Durchschlagsangriff im Fernkampfmodus und +2 Angriff im Nahkampfmodus, dafür kostet die Aufwertung zum Elite kein Gold und ist daher deutlich erschwinglicher.",
+  "Die Startrüstung des Ratha liegt bei 3/2 für die normale und 3/3 für die Elite-Form, was ihn zu einer der robusteren Einheiten macht. Außerdem verursacht er im Nahkampfmodus 20 % Flächenschaden bei umliegenden Einheiten und Gebäuden, was gegenüber dem entsprechenden Ritter zusätzlichen Schaden bringt, wenn auch nicht so viel wie der Schaden von Elefantenreitern. Dank ihres Trampelschadens sind Rathas im Nahkampf stark genug, um in Massenschlachten sogar normale Paladine zu besiegen. Kamelreiter stellen jedoch weiterhin eine große Gefahr für sie dar.",
+  "Der Hauptvorteil des Ratha ist, dass der Moduswechsel Flexibilität im Umgang mit verschiedenen Einheitentypen ermöglicht. Zum Beispiel können die Rathas im Fernkampfmodus langsamere und nicht fernkämpfende Einheiten wie Elitekämpfer oder Hellebardiere per Schlagen-und-Rückzug bekämpfen (der Spieler muss bei Hellebardieren aber vorsichtig sein, wenn diese den Abstand verkürzen), und im Nahkampfmodus können sie wegen der Mindestreichweite Belagerungseinheiten und Plänkler besser angreifen (im Nahkampfmodus haben sie +2 Bonusschaden gegen Plänkler). Der Wechsel des Angriffsmodus erlaubt dem Ratha auch, besser auf Einheiten mit guter Nahkampfrüstung, aber schlechter Durchschlagsrüstung zu reagieren und umgekehrt. Zum Beispiel ist es günstiger, Rathas im Fernkampfmodus gegen Deutschritter einzusetzen, die viel Nahkampfrüstung haben, aber langsam sind und eine schlechte Durchschlagsrüstung besitzen. Bei Huskarlen ist es besser, in den Nahkampfmodus zu wechseln, da sie eine niedrige Nahkampfrüstung, aber eine viel höhere Durchschlagsrüstung haben."
+ ],
+ "historia": [
+  "Obwohl Streitwagen in Indien ab etwa 300 v. Chr. an Bedeutung verloren, verhinderte ihre hohe kulturelle und religiöse Bedeutung, dass sie aufgegeben wurden, obwohl sie im Kampf weniger wirksam waren als berittene Kavallerie und Elefanten, und sie wurden weiterhin neben diesen eingesetzt. Zuletzt wurden sie bei den muslimischen Invasionen des 8. Jahrhunderts im Krieg verwendet."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Normale Rathas haben 105 Trefferpunkte und werden in 18 Sekunden ausgebildet.",
+    "Bei Veröffentlichung profitierten Nahkampf-Rathas nicht vom Teambonus der Tataren. Das wurde mit Update 66692 behoben, ohne es in den Patchnotizen zu erwähnen.",
+    "Mit Update 81058 erhalten Nahkampf-Rathas +2 Bonusschaden gegen Plänkler."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311 verursacht der Ratha im Nahkampfmodus 20 % Trampelschaden, und die Rüstung gegen Berittene Bogenschützen wurde von 0 auf 1 erhöht."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 111772 wurde die Rüstung des (Elite-)Ratha von 2/1 → 3/2 (3/3) erhöht. Der (Elite-)Ratha verursacht nun +1 (+2) Bonusschaden gegen die Rüstungsklasse Speerkämpfer. Diese Änderung diente als Ausgleich dafür, dass die Bengalen das Parthische Manöver verloren haben."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 haben normale Rathas 100 Trefferpunkte und werden in 20 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 wurde die Durchschlagsrüstung des normalen Ratha von 2 auf 1 gesenkt. Die Rüstung der (Elite-)Rathas in der Rüstungsklasse Berittene Bogenschützen wurde von 1 auf 0 gesenkt."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 wurde die Ausbildungszeit des Ratha von 20 Sekunden auf 24 Sekunden erhöht (Elite unverändert)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Ratha ist das indoiranische Wort für einen Speichenrad-Streitwagen oder Karren.",
+  "Obwohl der Ratha die erste Einheit im Spiel ist, die zwischen Nahkampf- und Fernangriff wechseln kann, wurde dieselbe Funktion während der Entwicklung von Age of Empires II: The Age of Kings zu verschiedenen Zeitpunkten erwogen, einmal für die Spezialeinheit der Japaner (Samurai) und der Perser (vorläufig „Mehrzweckkavallerie“ genannt).",
+  "Die Funktion ist bei Fernkampfeinheiten in Age of Empires III üblich, wo alle zwischen Fern- und Nahangriff wechseln können, ebenso wie beim chinesischen Unsterblichen aus Age of Mythology: Tale of the Dragon (wobei der Unsterbliche den Angriffsmodus je nach Ziel automatisch wählt und er nicht manuell eingestellt werden kann).",
+  "Im Nahkampfmodus kämpft der Ratha mit einem Khanda-Schwert.",
+  "Der Fernkampf-Ratha ist die einzige berittene Bogenschützen-Spezialeinheit, die keinen Zugriff auf den Daumenring hat.",
+  "Da Rathas Nahkampf- und Fernkampfmodus haben, ist der Ratha die Einheit, die im ganzen Spiel die meisten Aufwertungen benötigt, um vollständig aufgerüstet zu sein, und übertrifft darin sogar den bulgarischen Konnik.",
+  "Die Sichtweite des Nahkampf-Ratha wird von der Linie der Befiederungs-Aufwertungen erhöht, genau wie bei der Fernkampfversion.",
+  "Der Ratha ist die einzige Einheit, die sowohl einen Nahangriffstyp als auch die Rüstungsklasse der Bogenschützen besitzt. Vor der Veröffentlichung von Dynasties of India und seit The Conquerors besaß ursprünglich auch der Mameluck dieselbe Eigenschaft.",
+  "Zusammen mit dem Federpfeilschützen und dem Kiptschak ist der Ratha eine der wenigen Spezialeinheiten der Burg, deren Elite-Aufwertung kein Gold kostet.",
+  "Neben dem Konnik ist der Ratha eine von zwei Spezialeinheiten, deren Feuerrate durch eine einzigartige Technologie der Ritterzeit verbessert werden kann. Steigbügel verbessern nicht die Angriffsgeschwindigkeit des abgesessenen Konnik, während Paiks sowohl Nahkampf- als auch Fernkampf-Rathas betrifft, was ihn zur einzigen Spezialeinheit macht, bei der beide Formen von einer einzigartigen Technologie betroffen sind.",
+  "Seit Update 99311 verursacht der Nahkampf-Ratha Trampelschaden. Das ähnelt dem Sichelwagen in Age of Empires, der ebenfalls Trampelschaden verursacht.",
+  "Da Rathas normalerweise den Modus wechseln können (so wie bei der Umschaltung der Aufgaben eines bekehrten Dorfbewohners), wird dieser für den besitzenden Spieler zurückgesetzt, sodass er vom Technologiebaum der neuen Zivilisation profitieren kann. Das kann eine übermächtige Strategie sein, wenn die Zivilisation Boni für ihre Kavallerie oder Berittenen Bogenschützen hat.",
+  "Das Parthische Manöver kommt sowohl Nahkampf- als auch Fernkampf-Rathas zugute, was in normalen Partien aber nicht mehr sichtbar ist, seit die Bengalen das Parthische Manöver mit Update 111772 verloren haben. Ihre Rüstung kann auf gewaltige 7/9 steigen, wenn alle Rüstungstechnologien verfügbar sind.",
+  "Mongolische Rathas greifen nur in ihrem Fernkampfmodus schneller an, kumanische Rathas bewegen sich schneller, und fränkische Rathas haben mehr Trefferpunkte.",
+  "Der Rüstungswert kann 8/10 erreichen, wenn der Ratha von einem tatarischen Gegner bekehrt wird.",
+  "Die Ungarn können den Reflexbogen für ihren Fernkampfmodus haben und haben immer die Nahkampf-Angriffstechnologien der Schmiede erforscht.",
+  "Türkische Rathas mit Sipahi haben sowohl im Nahkampf- als auch im Fernkampfmodus mehr Trefferpunkte."
+ ]
+}

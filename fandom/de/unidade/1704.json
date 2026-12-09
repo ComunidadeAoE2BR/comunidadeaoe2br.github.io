@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hussite Wagon",
+ "url": "https://ageofempires.fandom.com/wiki/Hussite_Wagon",
+ "visao": [
+  "Der Hussitenwagen ist die erste einzigartige Einheit der Böhmen in Age of Empires II: Definitive Edition - Dawn of the Dukes. Er ist eine Belagerungswaffe mit Schießpulver, hohen Trefferpunkten und hoher Pfeilrüstung und besitzt die Fähigkeit, Einheiten hinter sich zu schützen, indem er den Schaden gegnerischer Projektile, die den Hussitenwagen durchqueren, halbiert.",
+  "Hussitenwagen können in der Imperialzeit zu Elite-Hussiten-Wagen aufgewertet werden.",
+  "Der Hussitenwagen kann als „mobiler Turm“ betrachtet werden, mit seiner hohen Pfeilrüstung und der Fähigkeit, Einheiten vor Schaden zu schützen. Um das zu erleichtern, werden Hussitenwagen, wenn man eine gemischte Gruppe von Einheiten auswählt, die sie enthält, und sie in eine Formation stellt, immer vor anderen Fernkampfeinheiten, aber hinter Nahkampfeinheiten platziert. Allein wegen dieser Fähigkeit ist die Einheit als effektive Ergänzung für böhmische Fernkampfeinheiten gedacht, da sie Schutz vor Fernangriffen bietet. Die Einheitenformation „Box“ ist nützlich, um Einheiten hinter Hussitenwagen zu schützen (einer der wenigen, wenn nicht der einzige wirklich sinnvolle Anwendungsfall für die weniger genutzte Formation).",
+  "Obwohl sie einen ähnlich klingenden Namen wie der koreanische Kriegswagen haben, werden sie nicht als Bogenschützen oder Kavallerie eingestuft. Daher erleiden sie keinen Bonusschaden von Hellebardieren, Schweren Kamelreitern oder Elite-Plänklern.",
+  "Besonders für erfahrenere Spieler kann die Fähigkeit des Hussitenwagens in einem echten Spiel schwer zu nutzen sein, wegen des absichtlichen Mangels an Mikromanagement, den sie erfordert, sowie wegen seines Opfercharakters angesichts der relativ hohen Kosten. Außerdem zieht der Hussitenwagen aufgrund seiner Position meist das Feuer der gegnerischen Einheiten auf sich, sodass seine Fähigkeit unnötig sein kann. In der Praxis dient er als Gegenstück zu einem Plänkler oder einem Rammbock, der gegnerisches Feuer absorbiert, und nicht als eigenständiger Schadensverursacher. Insgesamt kann er gegen Fernkampfeinheiten zwar nützlich sein, ist aber keineswegs ein notwendiger Bestandteil der böhmischen Armee im späten Spiel.",
+  "Der Hussitenwagen kann in die Basis eines Gegners geschickt werden und dessen Wirtschaft belästigen. Mit seiner hohen Widerstandsfähigkeit erfordert er vom Gegner Investitionen, um ihn loszuwerden, und die Angriffsprobleme der Einheit fallen gegen Dorfbewohner weniger auf. Mehrere Wagen können die Wirtschaft eines Gegners für kurze Zeit vollständig lahmlegen. Im Patch The Mountain Royals erhielten Dorfbewohner jedoch einen Bonus von +6 gegen Hussitenwagen, sodass der Schaden pro Angriff gegen sie von 2 auf 8 steigt. Durch die gleichzeitige Abschwächung der Trefferpunkte und Angriffswerte des Hussitenwagens ist es ratsam, sich nicht einem defensiven Dorfbewohner-Rush entgegenzustellen. Die wirtschaftliche Störung kann sich lohnen, wenn sie sich einige Zeit hinziehen lässt, aber bei einem Gegner, der Dorfbewohner aus 4+ Dorfzentren erzeugt, könnte der Schaden schnell abgemildert werden, sodass es wegen der hohen Kosten sowohl für die Aufwertung als auch für den Einsatz der Hussitenwagen wahrscheinlich ein Verlustgeschäft wird. Achte auf die Wagen, um das Beste aus ihnen herauszuholen."
+ ],
+ "historia": [
+  "Ein mittelalterlicher europäischer Kriegswagen wurde in den Hussitenkriegen um 1420 von den hussitischen Truppen entwickelt, die in Böhmen rebellierten. Es war ein schwerer Wagen mit Schutzwänden samt Schießscharten und großer Feuerkraft, entweder durch eine Kanone oder eine Truppe aus Handbüchsenschützen, Bogenschützen und Armbrustschützen, unterstützt von Infanterie mit Speeren, Piken und Dreschflegeln. Gruppen von ihnen konnten Verteidigungsanlagen bilden, sie wurden aber auch als Stützpunkte für Formationen oder als Feuerkraft bei Zangenbewegungen eingesetzt. Dieser frühe Einsatz von Schießpulver und die innovative Taktik halfen einer überwiegend bäuerlichen Infanterie, Angriffe der größeren Streitkräfte berittener Ritter des Heiligen Römischen Reiches abzuwehren.",
+  "Nach den Hussitenkriegen blieben sie als taktische Spezialwaffe böhmischer Söldner in Gebrauch, die sich gegen Ritter oder Fußsoldaten durchsetzte."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 56005:",
+    "Hussitenwagen verringern den Schaden von Flächenangriffen (Explosionsschaden) und Skorpion-Angriffen korrekt.",
+    "Die Bewegungsgeschwindigkeit wird verringert (0,85 → 0,8).",
+    "Der Angriffsbonus der burgundischen Belagerungskanone erhöht den Schaden gegen Hussitenwagen nun korrekt.",
+    "Hussitenwagen haben eine neue Projektilgrafik, um sie besser von Mange-Projektilen zu unterscheiden."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 sind Hussitenwagen nun wie Gebäude resistent gegen rüstungsignorierende Angriffe."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863 wurde die Frame-Verzögerung des Hussitenwagens von 30 auf 20 verringert.",
+    "Mit Update 93001, (Elite-)Hussitenwagen:",
+    "Trefferpunkte von 200 (250) auf 180 (230) verringert.",
+    "Angriff von 17 (20) auf 11 (13) verringert.",
+    "Anzahl der sekundären Projektile von 3 auf 5 erhöht.",
+    "Angriff der sekundären Projektile von immer 2 (rüstungsignorierend) auf 4 (6) Pfeilschaden (von Rüstung beeinflusst) erhöht, mit einem Bonus von +3 gegen Alle Gebäude und +3 gegen Rammen.",
+    "Alle Projektile werden gleichzeitig abgefeuert."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311 wurden die Trefferpunkte des Hussitenwagens von 180 auf 160 und der Angriff von 11 auf 10 verringert, und die Ausbildungszeit wurde von 21 Sekunden auf 26 Sekunden erhöht."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 125283 wurde die Ausbildungszeit des Hussitenwagens von 26 Sekunden auf 30 Sekunden erhöht."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015 wurde der Schaden der sekundären Projektile des (Elite-)Hussitenwagens von 4 (6) auf 3 (5) verringert."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 wurden die Kosten des (Elite-)Hussitenwagens von 110 Holz, 70 Gold auf 110 Holz, 80 Gold erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Hussitenwagen hat keine Zugtiere, die ihn ziehen.",
+  "In Age of Empires III erscheinen sie als deutscher Kriegswagen sowie als Söldnereinheit Fortified Wagon.",
+  "Zusammen mit dem Ballistenelefanten ist der Hussitenwagen die einzige Fernkampf-Belagerungseinheit ohne Mindestreichweite.",
+  "Zusammen mit der Orgelkanone ist der Hussitenwagen die einzige einzigartige Burg-Einheit, die von einem Mönch nicht geheilt werden kann.",
+  "Der Hussitenwagen ist eine von nur zwei Fernkampfeinheiten, deren Projektile unterschiedliche Größen haben (die andere ist Wus Lou Chuan mit Sitzender Tiger). Sein Hauptprojektil ist etwa so groß wie ein einzelnes Projektil eines Onagers, während seine zusätzlichen Projektile etwa so groß sind wie die eines Handkanoniers.",
+  "Anders als die Mange-Linie oder Orgelkanonen, die die Einheitenklasse „Siege“ haben, hat der Hussitenwagen die Einheitenklasse „Ballista“ (ähnlich der Skorpion-Linie). KI-Einheiten sind so programmiert, dass sie Projektilen von „Siege“-Einheiten wie Mangen und Belagerungskanonen ausweichen, aber Angriffen von „Ballista“-Einheiten wie Skorpionen und Hussitenwagen weichen sie nicht aus.",
+  "Obwohl er oberflächlich ähnlich ist, ist der koreanische Kriegswagen ein berittener Bogenschütze und keine Belagerungseinheit.",
+  "Ähnliche Fahrzeuge, die als mobile Verteidigungsanlagen dienten, tauchten zwischen dem 15. und 17. Jahrhundert in Russland, China und im Osmanischen Reich auf."
+ ]
+}

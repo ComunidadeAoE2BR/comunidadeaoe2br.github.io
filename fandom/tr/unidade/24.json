@@ -1,0 +1,109 @@
+{
+ "tipo": "unidade",
+ "titulo": "Crossbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Crossbowman_(Age_of_Empires_II)",
+ "visao": [
+  "Kundaklı Yaycı, Age of Empires II'de Kale Çağı'na ulaşıldığında Okçuluk Binası'nda Okçu'dan geliştirilebilen bir yaya okçu birimidir. Piyadelere ve Köylülere karşı iyidir, ancak süvarilere, Akıncılara ve kuşatma silahlarına karşı zorlanır.",
+  "Kundaklı Yaycılar Bulgarlar ve İspanyollar dışındaki tüm medeniyetlerde bulunur.",
+  "Kundaklı Yaycıya geliştirmek Okçunun menzilini ve saldırısını birer puan artırır ve eğitim süresini 35 saniyeden 27 saniyeye düşürür; bu da seçilen strateji Okçuları kitlesel olarak çoğaltmaksa ya da bunu içeriyorsa kritik bir gelişim yapar. Okçular, düşman yakın dövüş birimlerini aradaki mesafeyi kapatıp saldırmalarına fırsat vermeden öldürebilme yeteneği kazanarak daha büyük sayılarda daha da güçlenir. Bu nedenle Kundaklı Yaycılar, Şövalye ile birlikte Kale Çağı'nın iki geleneksel güç biriminden biridir. Bu bakımdan özellikle piyadelerle birlikte iyi çalışırlar. Saldırıda, menzilli saldırılar binalara karşı zayıf olduğundan Kundaklı Yaycıları bir yakın dövüş piyadesi grubunun içine yerleştirmek daha iyidir. Mızraklı Askerler süvarilere karşı mükemmel bir caydırıcıdır, dost süvariler ise kuşatma birimlerine ve Elit Akıncılara karşı koyabilir.",
+  "Oyuncu zaten Feodal Çağ Okçu baskınına yatırım yaptıysa, Kundaklı Yaycıya geliştirmek en öncelikli iş olmalıdır. Kale Çağı'nda Mancınık ve Şövalye hattı kullanılabilir hale gelir. Şövalyeler yüksek delici zırha, yüksek Can puanına ve hızlı harekete sahiptir; her iki taraf da az sayıdaysa Kundaklı Yaycıları kolayca kırıp geçirebilirler. Ancak Kundaklı Yaycılar kritik kitleye ulaştığında (ve tercihen dar bir alanda mevzilendiğinde) Şövalyeleri tek salvoda öldürebilir, dengeyi eşitleyebilir hatta onları alt edebilir. Araya birkaç Mızraklı Asker karıştırmak da Şövalyeleri savuşturmaya yardımcı olabilir. Mancınıklar Kundaklı Yaycılara karşı etkili bir karşı birimdir. Yüksek Etki Alanı saldırıları sayesinde büyük Kundaklı Yaycı gruplarını hızlı ve maliyet açısından verimli şekilde biçebilirler. Kundaklı Yaycılar ile Mancınıklar arasındaki bir çatışma, hangi oyuncunun mikro yönetiminin daha iyi olduğuna bağlıdır. Mancınıklara karşı Kundaklı Yaycılara iyi bir takviye, Keşişleri de caydıran ve okçu birimlerinden farklı türde kaynaklara mal olan Hafif Süvaridir. Şövalyeler de kullanılabilir, ancak altın ekonomisini yorarlar, daha kötü hıza ve Görüş Alanına sahiptirler ve Keşişler için birincil hedeflerdir.",
+  "Elit Akıncılar, yüksek delici zırhları ve makul hasarları sayesinde Kundaklı Yaycılara karşı bir başka karşı birimdir, ancak dezavantajları, yalnızca Kundaklı Yaycılara ve Mızraklı Askerlere karşı işe yaramalarıdır; diğer birimlerle savaşmakta berbat derecede etkisizdirler ve ayrıca zayıf baskın birimleridir.",
+  "Pers Kundaklı Yaycıları özel bir durumdur, çünkü Arbaletçilere geliştirilemezler, ancak özel teknolojileri Kamandaran altın maliyetlerini daha fazla odun maliyetiyle değiştirerek Kundaklı Yaycıyı ucuz bir birim haline getirir. Bu da Kundaklı Yaycıyı çok ucuz bir birime dönüştürür ve oyuncunun odun fazlası varsa kolayca kitlesel olarak çoğaltılabilirler. Maliyeti göz önüne alındığında, yiyecek ve altına mal olan ve Kundaklı Yaycılar için et kalkanı sağlayan Savar veya Savaş Fili ile daha verimli şekilde eşleştirilebilir."
+ ],
+ "historia": [
+  "Tatar yayı, bir ahşap dipçiğin ucuna yandan bağlanmış bir yaydan oluşan atışlı bir silahtı. Dipçik, modern bir tüfek gibi omuza dayanır ve bir tetik silahı ateşlerdi. Tatar yayı eski Çin'de icat edilmişti ancak Orta Çağ'a kadar Avrupa'da geniş çapta kullanılmadı. Ok yerine kısa oklar, taşlar veya metal toplar atardı. Güçlü bir silahtı ama en iyi yaylardan daha kısa bir menzille sınırlıydı. Kullanımı basitti, yapımı nispeten ucuzdu ve ölümcüldü. Yalnızca birkaç saatlik Tatar yayı pratiği yapmış bir köylü, bir servet değerinde zırha bürünmüş ve hayatı boyunca savaşa hazırlanmış seçkin bir şövalyeyi kolayca öldürebilirdi. Avrupa'daki şövalyeler bir ara Kilise'yi silahı yasaklamaya ikna etmeye çalıştı. İngiltere Kralı Aslan Yürekli Richard, bir kuşatma sırasında aldığı Tatar yayı okunun yarasından öldü."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Kundaklı Yaycıların Mızraklı Adamlara karşı özel bir saldırı bonusu yoktur.",
+    "Arbaletçi gelişiminin maliyeti 350 yiyecek, 300 altındır.",
+    "Sarazenler (takım bonusu): Kundaklı Yaycıların Standart Binalara karşı +2 saldırısı vardır."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Kundaklı Yaycılar Mızraklı Adamlara karşı +2 saldırı bonusu alır. Yama 1.0b ile +3'e yükseltildi.",
+    "Dalalet eklenir.",
+    "Zihgir eklenir.",
+    "Britonlar: Levazımcı eklenir. Yalnızca İmparatorluk Çağı'nda kullanılabilir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Britonlar: Levazımcı Kale Çağı'na taşınır.",
+    "Maya: Obsidiyen Oklar eklenir. Kundaklı Yaycılara Standart Binalara karşı +4 saldırı verir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "İtalyanlar: Pavise Kundaklı Yaycıları etkiler.",
+    "Maya: Obsidiyen Oklar Kundaklı Yaycılara Standart Binalara karşı +6 saldırı verir. Yama 4.8 ile Kundaklı Yaycılar ayrıca Taş Savunmaya karşı +6 saldırı kazanır."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamlılar: Başlangıçta Kundaklı Yaycıların Kale/İmparatorluk Çağı'nda +%15/+%20 CP'si vardı. Yama 5.8 ile +%20 CP'ye sahiptirler."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgarlar: Başlangıçta Takım Bonusu Demirci'ye %50 çalışma hızı artışı veriyordu. Güncelleme 42848 ile bu %80 çalışma hızı artışına çevrildi.",
+    "Persler: Kamandaran teknolojisi Kaynar Yağ'ın yerine eklenir.",
+    "Koreliler: Başlangıçta Kundaklı Yaycılar -%15 odun maliyetindeydi. Güncelleme 39284 ile -%20 odun maliyetindedir.",
+    "Ayrıca güncelleme 42848 ile okçu zırh gelişimleri ücretsizdir.",
+    "Portekizliler: Güncelleme 42848 ile Kundaklı Yaycılara fayda sağlayan teknolojiler %30 daha hızlı araştırılır.",
+    "Sarazenler: Başlangıçta Kundaklı Yaycıların Standart Binalara karşı +3 saldırı bonusu vardı. Güncelleme 34055 ile Kundaklı Yaycıların Kale/İmparatorluk Çağı'nda standart binalara karşı +2/+3 saldırı bonusu vardır."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: Obsidiyen Oklar kaldırılır.",
+    "Sarazenler: Güncelleme 44725 ile Kundaklı Yaycılar artık medeniyet bonusu olarak Standart Binalara karşı bonus hasar vermez. Takım bonusları +2'den +3'e yükselir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Güncelleme 66692 ile Arbaletçi gelişiminin maliyeti +100 yiyecek, +100 altın artar.",
+    "Portekizliler: Güncelleme 73855 ile Kundaklı Yaycılara fayda sağlayan teknolojiler takım bonusu olarak %25 daha hızlı araştırılır."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Güncelleme 87863 ile:",
+    "Çinliler: Kundaklı Yaycılara fayda sağlayan teknolojiler Feodal/Kale/İmparatorluk Çağı'nda %5/%10/%15 daha ucuzdur.",
+    "Koreliler: Kundaklı Yaycılar -%50 odun maliyetindedir.",
+    "Macarlar: Yaya okçulara +2 Görüş Alanı takım bonusunu kaybeder."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Güncelleme 125283 ile Arbaletçi gelişiminin maliyeti -50 altın azalır."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Güncelleme 162286 ile Kamandaran, Kundaklı Yaycıların 50 odun maliyetinde olmasını sağlar."
+   ]
+  }
+ ],
+ "trivia": [
+  "Kundaklı Yaycı Fransızcada Fantassin à arc olarak adlandırılır, oysa Okçu gibi bir yay (arc) değil, bir Tatar yayı (arbalète) kullanır. Arbalétrier (kundaklı yaycı) terimi ise zaten Arbaletçiler için kullanılır ve aynı zamanda Age of Empires IV'te bir Fransız özel biriminin adıdır.",
+  "Odun açısından Okçu hattındaki birimler oyundaki en ucuz okçulardır (Kamandaran'lı Persler hariç).",
+  "Okçu hattı birimleri, ne temel yakın dövüş zırhına ne de delici zırha sahip olan tek ortak okçu birimleridir.",
+  "Bulgarlar ve İspanyollar, Kundaklı Yaycı gelişimine erişimi olmayan tek medeniyetlerdir. Kundaklı Yaycının yokluğu oynanış hesaplarıyla yapılmıştır; tarihsel olarak Kastilya ve Aragon orduları kundaklı yaycı konuşlandırmıştır. Biraz tutarsız biçimde, bu birimin Age of Empires III'teki karşılığı İspanyollara açıktır.",
+  "Age of Empires II'nin yayın öncesi sürümlerinde Okçular ve Kundaklı Yaycılar iki ayrı hat vardı. Okçular ucuz, hızlı ateş eden, isabetsiz ve zayıf çöp birimlerdi ve Okçu'nun kendisinden ve Kompozit Okçu'dan oluşuyordu. Kundaklı Yaycılar pahalıydı, odun ve altına mal oluyordu, daha yavaş ateş ediyordu, daha isabetliydi ve yüksek hasar çıktısı veriyordu. Bu konsept Age of Empires IV'te geri döndü.",
+  "Gerçek hayatta bir okçunun eğitimi, bir kundaklı yaycınınkinden daha fazla zaman ve kaynak tüketir."
+ ]
+}

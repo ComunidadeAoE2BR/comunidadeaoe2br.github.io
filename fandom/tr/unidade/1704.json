@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hussite Wagon",
+ "url": "https://ageofempires.fandom.com/wiki/Hussite_Wagon",
+ "visao": [
+  "Hussit Yük Arabası, Age of Empires II: Definitive Edition - Dawn of the Dukes'te Bohemyalıların ilk özel birimidir. Yüksek can puanına ve delici zırha sahip, barutlu bir kuşatma silahıdır; Hussit Yük Arabası'ndan geçen düşman mermilerinin hasarını yarıya indirerek arkasındaki birimleri koruma yeteneği vardır.",
+  "Hussit Yük Arabaları İmparatorluk Çağı'nda Elit Hussit Yük Arabası'na yükseltilebilir.",
+  "Hussit Yük Arabası, yüksek delici zırhı ve birimleri zarardan koruma yeteneğiyle bir 'seyyar kule' olarak görülebilir. Bunu kolaylaştırmak için, onları da içeren karışık bir birim grubu seçilip bir dizilişe yerleştirildiğinde, Hussit Yük Arabaları her zaman diğer menzilli birimlerin önüne, ancak yakın dövüş birimlerinin arkasına yerleştirilir. Yalnızca bu yetenek yüzünden bu birim, menzilli saldırılara karşı koruma sağladığı için Bohemya menzilli birimleriyle etkili bir eşleşme olması üzere tasarlanmıştır. \"Kutu\" birim dizilişi, birimleri Hussit Yük Arabalarının arkasında korumak için kullanışlıdır (az kullanılan dizilişin gerçekten işe yarayan tek, ya da en azından tek olmasa da başlıca durumu).",
+  "Kore Savaş Vagonu'na benzer bir adı olsa da Okçu ya da Süvari olarak sınıflandırılmazlar. Bu yüzden Teberli Piyadelerden, Ağır Deve Binicilerinden ya da Elit Akıncılardan bonus hasar almazlar.",
+  "Özellikle daha deneyimli oyuncular için Hussit Yük Arabası'nın yeteneğini gerçek bir oyunda kullanmak zor olabilir; çünkü gerektirdiği mikro yönetimin kasıtlı olarak azlığı ve göreceli olarak yüksek maliyeti göz önüne alındığında feda edilebilir yapısı bunu güçleştirir. Ayrıca Hussit Yük Arabası konumu nedeniyle genellikle düşman birimlerinin ateşini üzerine çeker, bu yüzden yeteneği gereksiz olabilir. Pratikte, kendi başına özel bir hasar vericiden çok, düşman ateşini emen bir Akıncı ya da şahmerdan benzeri görev görür. Genel olarak menzilli birimlere karşı faydalı olabilse de Hussit Yük Arabası, Bohemya'nın geç oyun ordusunun hiçbir şekilde şart bir parçası değildir.",
+  "Hussit Yük Arabası düşmanın üssüne gönderilip ekonomisini taciz edebilir. Yüksek dayanıklılığı nedeniyle düşmanın bununla ilgilenmek için yatırım yapması gerekir ve birimin saldırı sorunları Köylülere karşı daha az fark edilir. Birkaç yük arabası düşmanın ekonomisini kısa bir süre tamamen durdurabilir. Ancak The Mountain Royals yamasında Köylülere Hussit Yük Arabalarına karşı +6 bonus verildi ve bu, onlara karşı saldırı başına hasarı 2'den 8'e çıkardı. Hussit Yük Arabası'nın can puanı ve saldırı değerlerinin birlikte zayıflatılmasıyla, savunma yapan bir Köylü baskınına karşı durmamak akıllıca olur. Ekonomik aksaklık bir süre uzatılabilirse değerli olabilir, ancak 4+ Şehir Merkezi'nden Köylü üreten bir rakip için hasar hızla giderilebilir; bu da Hussit Yük Arabalarını hem yükseltmenin hem de sahaya sürmenin yüksek maliyeti nedeniyle büyük olasılıkla net bir kayba dönüştürür. Onlardan en iyi şekilde yararlanmak için yük arabalarına dikkat edin."
+ ],
+ "historia": [
+  "Ortaçağ Avrupa'sının savaş arabası, yaklaşık 1420'de Bohemya'da isyan eden Hussit güçleri tarafından Hussit Savaşları'nda geliştirildi. Koruyucu yanları ve ateş ağızları bulunan ağır bir arabaydı; ya bir top ya da mızraklar, pikler ve savrukla donatılmış piyadelerin desteklediği el ateşli silah kullanan askerler, okçular ve tatar yaylı askerlerden oluşan güçlü bir ateş gücü taşırdı. Gruplar halinde savunma hatları oluşturabilirlerdi, ayrıca birlik dizilişleri için sağlam noktalar olarak ya da kıskaç hareketlerinde ateş gücü olarak da kullanıldılar. Barutun bu erken kullanımı ve yenilikçi taktikler, büyük ölçüde köylülerden oluşan bir piyadenin Kutsal Roma İmparatorluğu'nun daha büyük atlı şövalye güçlerinin saldırılarını savuşturmasına yardımcı oldu.",
+  "Hussit Savaşları'ndan sonra Bohemya paralı askerlerinin, şövalyelere ya da piyadelere karşı üstün gelen özel taktik silahı olarak kullanılmaya devam ettiler."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle:",
+    "Hussit Yük Arabaları alan etkili saldırıların (patlama hasarı) ve Akrep saldırılarının hasarını doğru şekilde azaltır.",
+    "Hareket hızı düşürüldü (0,85 → 0,8).",
+    "Burgonya Bombardıman Topu'nun saldırı bonusu Hussit Yük Arabalarına verilen hasarı doğru şekilde artırır.",
+    "Hussit Yük Arabaları, Mancınık mermilerinden daha iyi ayırt edilebilmeleri için yeni bir mermi grafiğine sahiptir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Hussit Yük Arabaları artık binalara benzer şekilde zırh yok sayan saldırılara dirençlidir."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle Hussit Yük Arabası kare gecikmesi 30'dan 20'ye düşürüldü.",
+    "93001 güncellemesiyle (Elit) Hussit Yük Arabası:",
+    "Can puanı 200'den (250) 180'e (230) düşürüldü.",
+    "Saldırı 17'den (20) 11'e (13) düşürüldü.",
+    "İkincil mermi sayısı 3'ten 5'e çıkarıldı.",
+    "İkincil mermi saldırısı her zaman 2 (zırh yok sayan) iken 4 (6) delici (zırhtan etkilenen) olarak artırıldı; Tüm Binalara karşı +3 ve Şahmerdanlara karşı +3 bonus vardır.",
+    "Tüm mermiler aynı anda ateşlenir."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle Hussit Yük Arabası'nın can puanı 180'den 160'a, saldırısı 11'den 10'a düşürüldü ve eğitim süresi 21 saniyeden 26 saniyeye çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "125283 güncellemesiyle Hussit Yük Arabası'nın eğitim süresi 26 saniyeden 30 saniyeye çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle (Elit) Hussit Yük Arabası'nın ikincil mermi hasarı 4'ten (6) 3'e (5) düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle (Elit) Hussit Yük Arabası'nın maliyeti 110 odun, 70 altından 110 odun, 80 altına çıkarıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Hussit Yük Arabası'nı çekecek hiçbir yük hayvanı yoktur.",
+  "Age of Empires III'te Alman Savaş Vagonu ve Fortified Wagon paralı asker birimi olarak görünürler.",
+  "Hussit Yük Arabası, Balistalı Fil ile birlikte minimum menzili olmayan tek menzilli kuşatma birimidir.",
+  "Hussit Yük Arabası, Organ Topu ile birlikte bir Keşiş tarafından iyileştirilemeyen tek Kale özel birimidir.",
+  "Hussit Yük Arabası, mermileri farklı boyutlara sahip yalnızca iki menzilli birimden biridir (diğeri Oturan Kaplan'lı Wu'nun Lou Chuan'ıdır). Ana mermisi bir Ağır Mancınık'ın tek mermisi kadar büyüktür, ek mermileri ise bir Tüfekçi'ninkiler kadar büyüktür.",
+  "\"Kuşatma\" birim sınıfına sahip Mancınık hattı ya da Organ Toplarının aksine, Hussit Yük Arabası \"Balista\" birim sınıfına sahiptir (Akrep hattı gibi). Yapay zeka birimleri Mancınıklar ve Bombardıman Topları gibi \"Kuşatma\" birimlerinin mermilerinden kaçınmak üzere programlanmıştır, ancak Akrepler ve Hussit Yük Arabaları gibi \"Balista\" birimlerinin saldırılarından kaçınmazlar.",
+  "Yüzeysel olarak benzer olsa da Kore Savaş Vagonu bir kuşatma birimi değil, atlı bir okçudur.",
+  "Seyyar savunma tahkimatı olarak kullanılan benzer araçlar 15. ve 17. yüzyıllar arasında Rusya'da, Çin'de ve Osmanlı İmparatorluğu'nda da ortaya çıktı."
+ ]
+}

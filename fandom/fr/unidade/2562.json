@@ -1,0 +1,29 @@
+{
+ "tipo": "unidade",
+ "titulo": "Guecha Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Guecha_Warrior",
+ "visao": [
+  "Le Guerrier Guecha est l'unité unique du Château des Muisca dans Age of Empires II: Definitive Edition - The Last Chieftains. C'est un archer à pied doté d'une forte armure perforante, qui lance des javelots à courte portée et se montre efficace contre les archers, comme un Tirailleur.",
+  "Il peut être amélioré en Guerrier Guecha d'élite à l'Âge impérial.",
+  "Le Guerrier Guecha peut être vu comme un Tirailleur polyvalent mais coûteux, qui sacrifie de la portée et de l'armure perforante contre davantage de points de vie et une attaque bien plus forte contre toute autre unité, tout en gardant son rôle anti-archers ; sa vitesse de déplacement plus élevée est essentielle pour le micro-contrôle et pour choisir ses combats. La capacité de soigner les autres Guecha en mourant fait d'un grand groupe une armée durable dans la plupart des situations.",
+  "En contrepartie, les Guerriers Guecha ont moins de portée que les Tirailleurs d'élite, ce qui signifie qu'à l'Âge des châteaux, ils sont moins efficaces contre les Arbalétriers ; mais leur vitesse supérieure peut compenser cela, et leur permet aussi d'esquiver les tirs de Mangonneau mieux que les autres unités à distance.",
+  "Les Guerriers Guecha souffrent des mêmes faiblesses que toute autre unité à distance face aux Tirailleurs, aux Huskarl, aux Ghulam et aux autres unités anti-archers, et sont aussi faibles même face aux unités montées de mêlée bengalies, à cause du bonus de dégâts supplémentaire contre les tirailleurs. En masse, les Guerriers Guecha sont plus performants contre les autres fantassins que même les Arbalétriers, grâce à leur attaque de base plus élevée. Contre la cavalerie, ils sont désavantagés par leur cadence d'attaque lente, leur faible armure de mêlée et leur portée minimale. Néanmoins, un groupe de 36 Guerriers Guecha d'élite peut tuer un Paladin en une seule salve, soit un peu plus de la moitié des 60 Arbalétriers lourds nécessaires pour y parvenir. Ils restent cependant efficacement contrés par la cavalerie lourde, les Savaran et la Cavalerie du tigre étant des menaces notables.",
+  "Les Guerriers Guecha sont utiles dans un rôle proche de celui des archers montés : ils profitent de leur vitesse pour harceler les fantassins lents et raider les Villageois, malgré leur cadence de tir lente. Contrairement aux archers de cavalerie, ils ne subissent pas de dégâts bonus anti-cavalerie, et leur capacité de soin à la mort peut améliorer la survie de tout le groupe."
+ ],
+ "historia": [
+  "Réputés pour leur endurance et leurs talents de combattants, les Guerriers Guecha occupaient un statut puissant et élitiste dans la société muisca. Ils jouissaient d'une grande estime, portaient les cheveux très courts et gagnaient le droit de porter des bijoux en or, en émeraudes et en plumes. Comme ils étaient les meilleurs guerriers de la civilisation au milieu d'une population d'agriculteurs et de marchands, ces hommes étaient équipés d'épaisses armures de coton, de longs boucliers et de diverses armes comme des javelots, des lances ou des massues. Face aux ennemis, qu'il s'agisse d'envahisseurs ou de rivaux locaux, ces guerriers s'appuyaient sur une solide connaissance de l'herboristerie et sur de fortes pratiques religieuses. De plus, les Muisca honoraient leurs morts : les Guerriers Guecha emportaient fréquemment des ancêtres momifiés au combat, pour s'inspirer d'eux ou intimider leurs adversaires."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "À la sortie, les Guerriers Guecha ont 50 points de vie. Avec la mise à jour 177723, les Guerriers Guecha (d'élite) ont 55 (60) points de vie."
+   ]
+  }
+ ],
+ "trivia": [
+  "C'est la seule unité unique de tirailleur entraînée au Château, ainsi que la seule qui ne soit pas accessible aux alliés en tant que bonus d'équipe.",
+  "Les Guerriers Guecha, avec l'Archer Bois noir et le Cavalier bolas introduits dans la même extension, partagent avec les Habitations et les Palissades la classe d'armure 40, inutilisée, mais aucune unité n'a de bonus d'attaque contre cette classe.",
+  "Le Guerrier Guecha était moins cher avant la sortie, mais son coût a été relevé lors des tests d'équilibrage internes."
+ ]
+}

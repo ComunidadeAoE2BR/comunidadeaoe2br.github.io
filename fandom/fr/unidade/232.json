@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Woad Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Woad_Raider",
+ "visao": [
+  "Le Guerrier de guède est l'unité unique des Celtes dans Age of Empires II. C'est une unité d'infanterie rapide, avec un bonus d'attaque contre les bâtiments standard, qui est produite très rapidement.",
+  "Les Guerriers de guède peuvent être améliorés en Guerriers de guède d'élite à l'Âge impérial.",
+  "Le Guerrier de guède est la deuxième unité d'infanterie la plus rapide du jeu, seulement dépassée par les Guerriers aigle d'élite avec Écuyers. Pour cette raison, ils sont très efficaces comme unité de raid. Sachant que la principale faiblesse de l'infanterie est son incapacité à forcer les combats, c'est un atout très utile, d'autant que les Celtes n'ont par ailleurs que peu de bonnes options rapides. La variante standard a des statistiques assez proches de celles du Fantassin à épée longue ; la variante d'élite est surtout comparable au Champion. Hormis la vitesse, les Guerriers de guède coûtent plus de nourriture et un peu plus d'or, mais ont plus de points de vie et d'attaque dans les deux cas.",
+  "Grâce à leur forte attaque et à leurs points de vie, ils peuvent tenir tête à la plupart des unités d'infanterie, mais ils font pâle figure face à la cavalerie et aux variantes plus fortes d'infanterie. Ils sont aussi efficaces contre les armes de siège et utiles pour détruire les Trébuchets gênants.",
+  "Ils sont assez fragiles face aux autres unités d'infanterie uniques, principalement les Chevaliers teutoniques, les Samouraïs, les Guerriers jaguar, les Obuchs, les Épéistes urumi et les Légionnaires. En tant qu'unités d'infanterie, ils ont aussi du mal contre la cavalerie lourde et les archers en masse."
+ ],
+ "historia": [
+  "La guède est une plante des îles Britanniques dont on peut extraire un pigment bleu. Les guerriers celtes se peignaient avec ce pigment avant la bataille pour paraître plus redoutables et déstabiliser leurs ennemis. Les guerriers celtes pillaient les régions plus développées de Grande-Bretagne et d'Europe depuis l'Antiquité. Les Écossais, par exemple, étaient à l'origine des pillards irlandais qui prirent aux Pictes des terres du nord de la Bretagne, devenues l'Écosse. Lorsque les Anglais cherchèrent à conquérir les Celtes habitant l'Irlande, le pays de Galles et l'Écosse au Moyen Âge, les Celtes étaient très désavantagés face aux chevaliers montés anglais. Les Celtes recoururent souvent à la guérilla, pillant les établissements anglais et se retirant avant l'arrivée des armées anglaises. Les pillards peints à la guède dévastèrent les régions frontalières. Un guerrier de guède renommé fut William Wallace d'Écosse, qui sema le chaos dans le nord de l'Angleterre pendant une décennie."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Guerriers de guède sont entraînés en 16 secondes, se déplacent à une vitesse de base de 1,03 et ont 0 d'armure perforante.",
+    "Les Guerriers de guède (d'élite) ont 65 (80) points de vie et 8 (13) d'attaque de base.",
+    "Les Guerriers de guède coûtent 65 nourriture, 25 or.",
+    "Les Guerriers de guède se déplacent 15 % plus vite."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Guerriers de guède sont entraînés en 10 secondes et ont 1 d'armure perforante.",
+    "Avec le patch 1.0b, les Guerriers de guède se déplacent à une vitesse de base de 1,2.",
+    "Introduction de l'Hérésie."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Introduction du Brasier."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Le Pistage est supprimé ; toute l'infanterie reçoit désormais +2 de champ de vision dès l'Âge féodal à la place."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005, les Guerriers de guède non d'élite ont 10 d'attaque."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, les Guerriers de guède (d'élite) ont 70 (85) points de vie et 11 (14) d'attaque de base."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935 :",
+    "Le coût du Guerrier de guède passe à 70 nourriture, 25 or.",
+    "La vitesse de déplacement de base du Guerrier de guède est réduite (1,2 → 1,17).",
+    "L'attaque de base du Guerrier de guède d'élite passe à 15.",
+    "Les Guerriers de guède se déplacent 15 %/20 % plus vite à l'Âge des châteaux/Âge impérial."
+   ]
+  }
+ ],
+ "trivia": [
+  "Cette unité est un anachronisme, car la pratique consistant à utiliser la guède comme peinture faciale était celle des Pictes, environ 1 000 ans avant la période médiévale. L'affirmation de la section historique du manuel selon laquelle William Wallace était un guerrier de guède renommé est elle aussi historiquement fausse ; elle repose en réalité sur la représentation du personnage dans le film Braveheart, sorti et devenu populaire avant la sortie d'Age of Empires II: The Age of Kings.",
+  "Les unités historiquement appropriées auraient pu être les kernes, infanterie légère de l'Irlande médiévale ; les gallowglasses, infanterie lourde mercenaire nordo-gaélique de l'Écosse et de l'Irlande du Haut Moyen Âge ; ou la cavalerie légère des hobelars de l'Irlande du Bas Moyen Âge (employée comme mercenaires par les deux camps durant les guerres d'indépendance de l'Écosse).",
+  "Age of Empires III: Definitive Edition propose des unités écossaises similaires comme le Clansman et le Gallowglass, ainsi que le Cavalier irlandais.",
+  "Dans Age of Empires IV: Raiders of the North, les Écossais peuvent entraîner le Cateran, semblable au Guerrier de guède mais historiquement plus approprié, ainsi que le Gallowglass, comme unités uniques.",
+  "Le Guerrier de guède (d'élite) est à égalité avec le Condottière celte comme deuxième unité d'infanterie la plus rapide du jeu, derrière seulement un Guerrier aigle d'élite avec Écuyers."
+ ]
+}

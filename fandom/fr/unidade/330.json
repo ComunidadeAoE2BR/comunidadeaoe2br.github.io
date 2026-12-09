@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Camel Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Camel_Rider",
+ "visao": [
+  "Le Chamelier lourd (appelé Chameau lourd avant la Definitive Edition) est une unité de cavalerie d'Age of Empires II qui peut être obtenue en améliorant le Chamelier à l'Écurie dès que l'Âge impérial est atteint. Il excelle au combat contre les autres unités de cavalerie, mais se montre plutôt inefficace contre le reste. Toutes les civilisations qui ont accès aux Chameliers, sauf les Coumans, peuvent les améliorer en Chameliers lourds, mais l'amélioration en Chamelier impérial est propre aux Hindoustanis.",
+  "Les Chameliers lourds gurjaras sont considérés comme des unités d'éclaireur : ils disposent donc d'une capacité spéciale d'éclairage automatique que l'on peut activer ou désactiver, et ils ne peuvent pas attaquer les animaux craintifs comme les cerfs, une restriction qui, avant une mise à jour[Quand ?], ne concernait que l'Éclaireur de chamellerie de départ. Cela ne s'applique pas aux Chameliers lourds des autres civilisations.",
+  "Les Chameliers lourds sont un excellent contre à la cavalerie ennemie. Ils se comportent mieux au combat que le Hallebardier, car ils infligent des dégâts similaires mais sont beaucoup plus résistants. De plus, contrairement aux Hallebardiers, ils peuvent forcer l'engagement contre la cavalerie ennemie. Ils s'en sortent aussi bien contre les archers montés ennemis grâce à leurs dégâts bonus, ce que la lignée du Hallebardier est incapable de faire. Les unités de chamellerie sont le deuxième type d'unité terrestre le plus rapide du jeu, derrière seulement la cavalerie légère. Cependant, la lignée du Lancier a un bonus d'attaque supplémentaire contre les éléphants (environ +100 %), tout en subissant une pénalité plus faible contre les chameaux (-20 % pour la lignée du Lancier, contre -50 % pour la lignée du Chamelier). La lignée du Lancier est donc meilleure contre les unités de cavalerie qui ne sont pas des chevaux. Contre les archers montés, la lignée du Lancier est vulnérable aux tactiques de harcèlement (sauf par les Éléphants archers d'élite), et il faut donc employer des Chameliers contre eux. Toutefois, la plupart du temps, le choix de l'unité à utiliser est dicté par l'arbre technologique de la civilisation, puisque la plupart des civilisations à Chamelier n'ont pas de Hallebardiers (les Gurjaras et les Turcs n'ont même pas le Piquier) ou que leurs Hallebardiers manquent de technologies clés.",
+  "Comme ils ont une armure et une attaque de base très faibles, ils ne sont efficaces contre rien d'autre que les unités montées ; il est donc sage de ne pas les envoyer contre des archers à pied ou de l'infanterie. Les Chameliers sont aussi inefficaces contre les bâtiments et subissent des dégâts supplémentaires des structures défensives (surtout avant The African Kingdoms). Leur coût est également assez élevé, 55 de nourriture et 60 d'or, surtout comparé au bon marché Hallebardier.",
+  "Par rapport à son prédécesseur, le Chamelier lourd a +20 points de vie, +1 d'attaque et +9 de dégâts bonus anticavalerie. Ce dernier point en particulier rend cette amélioration primordiale contre la cavalerie ennemie, et son coût modeste justifie de la prendre avant d'autres technologies.",
+  "Une comparaison directe n'est pas utile, car les unités sont trop différentes. Cette section aide donc à déterminer quelle unité est la meilleure contre les différents types d'unités."
+ ],
+ "historia": [
+  "Le chameau lourd était un guerrier et chamelier particulièrement expérimenté, qui portait une certaine armure. Il était employé par les civilisations désertiques du Moyen-Orient qui affrontaient les archers de l'Empire byzantin et les archers à cheval qui descendaient en raid des steppes d'Asie."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "L'unité s'appelle Chameau lourd.",
+    "Les Chameaux lourds s'entraînent en 29 secondes.",
+    "Les Chameaux lourds ont une vitesse de déplacement de 1,4.",
+    "Les Chameaux lourds font partie de la classe d'armure de cavalerie et subissent donc des dégâts bonus des attaques anticavalerie.",
+    "Les Chameaux lourds ont 4 de champ de vision.",
+    "L'amélioration depuis le Chameau demande 125 secondes.",
+    "Chinois : les Chinois ont accès à la lignée du Chamelier."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Chameaux lourds s'entraînent en 22 secondes.",
+    "Les Chameaux lourds ont une vitesse de déplacement de 1,45.",
+    "Les Chameaux lourds sont retirés de la classe d'armure de cavalerie et placés dans la classe d'armure des navires (désormais appelée classe d'armure des navires et chameaux). Ils subissent donc de nouvelles attaques antinavires (dégâts bonus des navires et des structures défensives) et anti-chameaux, ces dernières étant presque moitié moindres que les attaques anticavalerie. Les Chameaux lourds gagnent aussi un bonus d'attaque de +9 contre cette classe.",
+    "Sarrasins : Zélostime est introduit à l'Âge impérial. Il donne +30 points de vie aux Chameaux lourds."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "L'amélioration depuis le Chameau demande 105 secondes.",
+    "Le coût de l'amélioration en Chameau impérial est de 1 200 de nourriture et 600 d'or."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "La classe d'armure des navires est divisée en classe d'armure des navires et classe d'armure des unités de chamellerie, afin que les navires et les structures défensives soient efficaces uniquement contre les navires, mais pas contre les chameaux. En conséquence, ces bonus d'attaque contre les chameaux sont réduits à 0 et +1, respectivement."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le correctif 5.8, la classe d'armure des Navires de pêche est séparée de la classe d'armure des navires. Les Chameaux lourds ont le même bonus contre la nouvelle classe d'armure que contre la classe d'armure des navires."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "L'unité est renommée Chamelier lourd."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, le champ de vision passe à 5.",
+    "Avec la mise à jour 61321, le coût de la recherche du Chamelier impérial est réduit à 1 000 de nourriture et 500 d'or.",
+    "Gurjaras : seul le Chamelier lourd issu de l'amélioration de l'Éclaireur de chamellerie de départ possède la capacité d'éclairage automatique."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjaras : avec la mise à jour 111772, tous les Chameliers lourds possèdent la capacité d'éclairage automatique."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chinois : avec la mise à jour 141935, les Chinois perdent l'accès à la lignée du Chamelier."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, la classe d'armure des Navires de pêche devient redondante et les Chameliers lourds n'ont plus aucun bonus contre elle."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le Chamelier est l'une des rares unités dont la disponibilité selon les civilisations correspond très bien à l'histoire réelle. Des chameaux ont été utilisés par différentes armées entre la mer Méditerranée et l'Inde, de l'Antiquité à nos jours. On ne sait pas si les Mongols et les Chinois utilisaient des chameaux au combat, mais ils s'en servaient certainement, respectivement, pour transporter les munitions et pour l'alimentation. Les Coumans n'ont pas accès aux Chameliers lourds en jeu, peut-être pour des raisons d'équilibrage.",
+  "Les civilisations d'Extrême-Orient que sont les Mongols, les Chinois, les Coumans et les Tatars (ces deux derniers étant originaires d'Asie de l'Est) auraient aussi bien pu domestiquer la moins connue des deux espèces de chameaux, le chameau de Bactriane à deux bosses, originaire des steppes d'Asie centrale, que le dromadaire arabe à une bosse, plus familier ; les deux auraient été introduits par les marchands de la route de la soie.",
+  "Alors que les Chinois ont perdu la lignée du Chamelier, une autre civilisation d'Extrême-Orient, les Khitan, y a accès. Bien que l'empire Liao ne se prêtât pas à l'élevage de chameaux, les Kara-Khitans qui migrèrent en Asie centrale ont pu en utiliser, mais pas principalement à des fins militaires. Les Tangoutes (une autre civilisation de la sphère sinisée, intégrée aux Khitans) ont en revanche historiquement employé des chameaux à la guerre, y compris des catapultes montées sur des chameaux.",
+  "La lignée du Chamelier est l'une des trois unités militaires qui ne produisent pas le son militaire habituel lors de leur création, les autres étant les Trébuchets et les Chameliers incendiaires.",
+  "Le Chamelier lourd produit les mêmes effets sonores que le Chamelier d'Age of Empires.",
+  "Bien que « lourd » figure dans leur nom, les Chameliers lourds n'ont aucune armure.",
+  "Le modèle bêta du Chamelier lourd a été modifié et réutilisé pour le Chamelier impérial dans le mod Forgotten Empires jusqu'au correctif 3.5.",
+  "Ce sprite bêta montre le chameau portant un caparaçon. Même si ce n'est pas le cas dans les sprites finaux, l'icône de l'amélioration en Chamelier lourd montre toujours un chameau avec un caparaçon, et celle de l'amélioration en Chamelier impérial montre le chameau avec caparaçon et armure.",
+  "Les unités de la lignée du Chamelier sont les seules unités de cavalerie communes sans aucune armure perforante de base.",
+  "Bien qu'ils n'aient pas Haut fourneau, les Chameliers lourds gurjaras sont peut-être les plus forts du jeu : ils infligent 40 % de dégâts bonus en plus (ce qui leur permet d'égaler les Chameliers lourds maliens avec Farimba, en tuant des Paladins en 7 coups), coûtent autant de nourriture que les Chameliers lourds byzantins après avoir recherché la technologie unique de l'Âge des châteaux Kshatriya, tout en ayant accès à Lignes de sang et à de l'armure de mêlée supplémentaire avec la technologie unique de l'Âge impérial Gardesfrontières, et en s'entraînant 25 % plus vite grâce au bonus d'équipe. Il faut toutefois investir une grande quantité de ressources pour améliorer les Chameliers.",
+  "Aucune des civilisations introduites dans The Conquerors et The Forgotten (cette dernière depuis Dynasties of India) n'a accès aux Chameliers (lourds). L'absence de Chameliers dans les extensions suivantes n'est pas notable, puisqu'ils dépendent de la région plutôt que d'être génériques.",
+  "Toutes les civilisations ayant accès aux Chameliers lourds ont aussi accès à Élevage."
+ ]
+}

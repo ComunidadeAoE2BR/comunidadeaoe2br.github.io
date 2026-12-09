@@ -1,0 +1,38 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champi Runner",
+ "url": "https://ageofempires.fandom.com/wiki/Champi_Runner",
+ "visao": [
+  "El Corredor champi es una unidad de infantería exploradora de Age of Empires II: Definitive Edition - The Last Chieftains que se puede mejorar desde el Explorador champi en los Cuarteles una vez alcanzada la Edad Feudal. Es un generalista veloz y resistente a los arqueros que también puede construir Puestos de avanzada. Es una unidad regional, disponible solo para los Incas, los Mapuches, los Muiscas y los Tupís.",
+  "El Corredor champi ocupa un nicho similar al del Hombre de armas, pero con peculiaridades y estadísticas parecidas a las de un Explorador águila que permiten a la unidad hacer incursiones. En comparación con la línea de la Milicia, el Corredor champi tiene menos puntos de vida y un punto menos de ataque cuerpo a cuerpo, lo que significa que rinde peor contra las unidades cuerpo a cuerpo que la línea de la Milicia; pero también tiene un punto más de armadura perforante, mejor velocidad de movimiento y una Línea de visión considerable, lo que hace que la unidad sea mejor que la línea de la Milicia contra los ataques a distancia y, por consiguiente, mejor contra los Arqueros. Aun así, se recomienda evitar a las unidades de arqueros. En comparación con un Explorador águila, tienen menos puntos de vida pero más ataque, y además el Corredor champi tiene +1 de ataque contra la infantería de choque. Si se enfrentan a la línea de la Milicia, perderán, por lo que también se recomienda evitarla.",
+  "En cuanto a estadísticas, son mejores que el Explorador champi para hostigar Aldeanos y arrasar bases, gracias a +1 de ataque, aunque que sean eficientes o no en la práctica depende en gran medida del estado de desarrollo del enemigo. Aun así, la mejora es lo bastante barata como para valer la pena casi siempre, sobre todo contra Exploradores águila. Además, aunque son algo eficaces contra la Caballería de exploración, son vulnerables a que los rodeen en masa y morirán con mucha facilidad si están en inferioridad numérica.",
+  "Los Corredores champi funcionan mejor cuando van acompañados de tropas de apoyo adicionales. Una buena composición para una partida de incursión debería ser de alrededor de una docena de Corredores champi, algunos Hostigadores para contrarrestar a los Arqueros enemigos y, opcionalmente, algunos Lanceros si el enemigo emplea muchos de Caballería de exploración (por ejemplo, al jugar contra los Francos). Como Matacanes no está disponible en la Edad Feudal, su debilidad frente a las torres se puede sortear avanzando en zigzag hacia las bases de las estructuras, donde las torres no pueden apuntar a las unidades. Si es posible, mezclar varios Arqueros propios puede dar resultados de incursión mucho mejores.",
+  "Al igual que los Hombres de armas, los Corredores champi deben mejorarse lo antes posible al hacer la transición hacia la Edad de los Castillos, porque el árbol tecnológico del enemigo se amplía mucho y le proporciona muchos contraataques eficaces. Mejorar la línea del Explorador champi es más caro que la línea de la Milicia, pero solo tienen cuatro mejoras, mientras que la línea de la Milicia tiene cinco.",
+  "Cada civilización con acceso al Corredor champi tiene particularidades que hacen que su uso sea ligeramente distinto.",
+  "Los Corredores champi incas cuestan un 20% menos de comida en la Edad Feudal, lo que los hace algo más fáciles de entrenar. Los Incas tienen un descuento de piedra en el Puesto de avanzada.",
+  "Los Corredores champi mapuches tienen +5 puntos de vida, lo que los iguala a los Hombres de armas y los hace más resistentes que sus equivalentes de las otras civilizaciones sudamericanas.",
+  "Los Exploradores champi muiscas tienen +1 de armadura cuerpo a cuerpo en la Edad Feudal, pero carecen de Incendiarismo. Esto los hace mejores contra otras unidades cuerpo a cuerpo de la Edad Feudal en general, pero no son tan eficaces contra los edificios. Tienen Asentamientos que pueden curar 10 puntos de vida por minuto en la Edad Feudal, lo que ayuda al jugador a realizar su ataque temprano en la Edad Feudal, ya que sus Corredores champi pueden recibir algo de daño y luego retirarse al Asentamiento más cercano para curarse.",
+  "Los Corredores champi tupís devuelven el 15% de los recursos invertidos en ellos, de modo que si la incursión fracasa y el jugador pierde sus Corredores champi, recuperará parte de su inversión."
+ ],
+ "historia": [
+  "La maza champi, que solía tener una cabeza redonda o en forma de estrella hecha de piedra, cobre, tumbaga o incluso oro puro, era un arma popular de combate cercano. Causaba un daño considerable, pero era lo bastante pequeña como para no ralentizar a quien la portaba. Estos guerreros eran veloces, infligían un gran daño en las incursiones y servían con fiabilidad en la primera línea. Protegidos con armaduras y escudos de algodón o lana de llama, resistían los ataques a distancia de los arcos comunes o las hondas de piedra, lo que los convertía en guerreros versátiles y formidables."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "En el lanzamiento, los Corredores champi cuestan 45 de comida y 25 de oro, se entrenan en 30 segundos, tienen una bonificación de ataque de +1 contra edificios estándar y pueden construir un Puesto de avanzada en 15 segundos.",
+    "La mejora a Guerrero champi cuesta 125 de comida y 100 de oro.",
+    "Con la actualización 170934:",
+    "Los Corredores champi cuestan 50 de comida y 25 de oro y se entrenan en 40 segundos.",
+    "La bonificación de ataque del Corredor champi contra edificios estándar se reduce a 0.",
+    "Los Corredores champi pueden construir un Puesto de avanzada en 25 segundos.",
+    "La mejora a Guerrero champi cuesta 200 de comida y 175 de oro.",
+    "Con la actualización 177723, los Corredores champi se entrenan en 34 segundos, y la mejora a Guerrero champi cuesta 150 de comida y 175 de oro."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Corredor champi y el Explorador águila son las únicas unidades regionales disponibles en la Edad Feudal."
+ ]
+}

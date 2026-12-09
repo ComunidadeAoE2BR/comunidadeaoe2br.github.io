@@ -1,0 +1,28 @@
+{
+ "tipo": "unidade",
+ "titulo": "Legionary (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Legionary_(Age_of_Empires_II)",
+ "visao": [
+  "Der Legionär ist eine Infanterie-Spezialeinheit der Römer in Age of Empires II: Definitive Edition - Return of Rome. Er ist eine einzigartige Aufwertung des Langschwertkämpfers, die in der Imperialzeit den Zweihandschwertkämpfer und den Elitekämpfer ersetzt. Anders als die meisten Spezialeinheiten haben sie keine Elite-Aufwertung."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Legionäre haben 0,9 Geschwindigkeit und kosten 60 Nahrung, 20 Gold.",
+    "Bei Veröffentlichung hatte der Legionär keinen Angriffsbonus gegen Condottiere. Mit Hotfix 85208 erhält er +4 Angriff gegen Condottiere, passend zum Angriff gegen die Rüstungsklasse Infanterie."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 haben Legionäre 0,96 Geschwindigkeit und kosten 50 Nahrung, 20 Gold. Außerdem verlieren die Römer den Zugriff auf Brandstiftung."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Aussehen der Legionäre beruht auf spätrömischen Waffen und Rüstungen: Sie tragen einen Kammhelm nach dem Fund von Berkasovo II, eine Dalmatika-Tunika, ein Schuppenhemd, einen Paludamentum-Umhang, Braccae-Hosen, Calceus-Schuhe, Ocreae-Beinschienen, einen Schild nach dem Stil der Corniacenses und ein keltisches Eisenzeit-Schwert statt des Spatha-Schwertes, das für die spätere Epoche typisch war.",
+  "Der Schild des Legionärs ist auf den Burgen der Römer und Byzantiner zu sehen (bei Letzteren zusammen mit dem Schild des Kataphrakten)."
+ ]
+}

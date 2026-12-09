@@ -1,0 +1,31 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jarl (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Jarl_(Age_of_Empires_II)",
+ "visao": [
+  "El Jarl es la unidad única de los Varegos en Age of Empires II: Definitive Edition - The Viking Sagas. Es una unidad de caballería con un ataque cuerpo a cuerpo a distancia que arroja hachas contra las unidades enemigas y es buena contra la infantería.",
+  "Los Jarls pueden mejorarse a Jarls de élite en la Edad Imperial.",
+  "Los Jarls se usan de forma similar a los Mamelucos, ya que son una caballería a distancia que causa daño cuerpo a cuerpo, pero tienen daño adicional contra la infantería en lugar de contra la caballería. Por ello, con tácticas de golpe y huida, la infantería por lo general no es una amenaza para ellos, aunque los Piqueros siguen siéndolo si los Jarls se mantienen firmes. Su ataque cuerpo a cuerpo también les permite causar un daño considerable a las armas de asedio, aunque atacar un Onagro o un grupo de Escorpiones sigue siendo arriesgado. En esencia, los Jarls rinden mejor en casi cualquier situación que los Ballesteros montados varegos, pero los Ballesteros montados varegos siguen siendo una mejor opción para producir en masa y usar antes debido a su coste en madera y a que se entrenan en la Galería de tiro con arco.",
+  "Contra otras unidades, los Jarls no son tan impresionantes debido a su ataque medio y su armadura perforante inferior a la media para una unidad de caballería. Los arqueros a pie y los arqueros montados son eficaces contra ellos por su mayor alcance, y la caballería pesada por lo general puede aguantar el castigo y alcanzarlos. En grandes grupos, sin embargo, los Jarls empiezan a ser una amenaza notable para ambos, ya que la mayoría de las unidades a distancia y de caballería tienen poca armadura cuerpo a cuerpo, mientras que los Jarls tienen la ventaja de la movilidad para forzar combates y retirarse de enfrentamientos desfavorables, y su alcance decente ayuda a causar daño desde una distancia segura. Por ejemplo, 16 Jarls de élite pueden matar de un solo disparo a un Caballero común, mientras que 20 pueden hacer lo mismo con un Paladín genérico, una cifra considerablemente menor que la que necesitan los Arqueros a caballo (o los Jinetes con boleadoras). Contra los Arbalesteros, los Jarls de élite solo necesitan cuatro golpes.",
+  "Los Jinetes de camello son una amenaza seria, gracias a su daño adicional y su alta velocidad, al igual que varias unidades únicas, como los Mamelucos y los Genoveses ballesteros (por el daño adicional); el Boyardo es otro contraataque notable, gracias a su alta armadura cuerpo a cuerpo. Sin embargo, los Jarls aún pueden hostigar a los Boyardos en la mayoría de los casos debido a su mayor velocidad. Los Monaspas son uno de sus principales contraataques, no solo por su armadura cuerpo a cuerpo, sino también por el alto daño que pueden alcanzar en masa, así como por su regeneración y su velocidad de movimiento. Los Monjes también son una gran amenaza para los Jarls, que necesitan al menos 4 disparos para matar a un Monje con Santidad, lo que significa que corren el riesgo de ser convertidos antes de poder eliminarlos.",
+  "Los Jarls pueden usarse de forma similar a los Arqueros a caballo como potente unidad de incursión gracias a su daño cuerpo a cuerpo a distancia, ya que matan a los Aldeanos en 4 golpes (3 los de élite), y gracias al mayor beneficio que los Varegos obtienen de Pureza de sangre, pero su menor armadura perforante se convierte en un problema bajo el fuego de las estructuras defensivas enemigas. Producir Jarls en masa puede ser difícil por su alto coste en comida (sobre todo en la Edad de los Castillos), el requisito de un Castillo y el largo tiempo de entrenamiento para una unidad única. Sin embargo, en comparación con el Mameluco, el menor coste en oro hace que los Jarls sean mucho más fáciles de producir y sostener en la Edad Imperial.",
+  "Los Jarls pueden recibir apoyo de las potentes unidades de Establo de los Varegos, que también obtienen un mayor beneficio de Pureza de sangre, siendo los Caballeros una opción sólida con el daño de arrollamiento que obtienen de Legado de Vendel."
+ ],
+ "historia": [
+  "Los Jarls eran jefes carismáticos cuyo poder a menudo rivalizaba con el de los reyes locales. Paradigmas de la cultura guerrera escandinava, lideraban con el ejemplo en el campo de batalla, y sus hazañas inspiraban a sus bandas de guerra y desmoralizaban a sus oponentes. El skeggox (\"hacha de arista\") era un arma versátil que se podía blandir o arrojar, y estaba diseñada específicamente para estorbar a los oponentes enganchando sus escudos, armas o miembros."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "En el lanzamiento, los Jarls (de élite) tenían la clase de armadura de héroe. Con la actualización 188329, se eliminó."
+   ]
+  }
+ ],
+ "trivia": [
+  "A pesar de no ser un héroe, el Jarl tenía inicialmente la clase de armadura de héroe. Esto se debía a que estaba basado en la unidad héroe Jarl preexistente, que fue renombrada como Jefe nórdico con el lanzamiento de The Viking Sagas.",
+  "Esto no tenía ningún impacto en la jugabilidad en partidas estándar, ya que ninguna unidad entrenable tiene bonificación contra esta clase.",
+  "Cuando se le deja inactivo, la versión de élite a veces hace girar su hacha en el aire y la atrapa.",
+  "El Jarl de élite lleva un yelmo de Vendel, una armadura laminada al estilo de los nómadas de la estepa y un escudo skjöld muy parecido al icono de la civilización varega."
+ ]
+}

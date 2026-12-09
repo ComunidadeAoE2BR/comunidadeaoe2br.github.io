@@ -1,0 +1,40 @@
+{
+ "tipo": "unidade",
+ "titulo": "Monaspa",
+ "url": "https://ageofempires.fandom.com/wiki/Monaspa",
+ "visao": [
+  "Monaspa, Age of Empires II: Definitive Edition - The Mountain Royals'da Gürcistanlılar'ın özel süvari birliğidir. Kale Çağı'ndan itibaren Kale'de eğitilebilir.",
+  "Monaspa, İmparatorluk Çağı'nda Elit Monaspa'ya yükseltilebilir.",
+  "Monaspa, ağır süvarilerin tuhaf bir örneğidir; daha yüksek saldırısı (gruplarda artan), zırhı ve hızı vardır, ancak can puanı daha düşüktür. Özünde Leitis'e benzer işleyen bir \"cam top\" birliğidir. Her iki birlik de 22 saldırıya kadar çıkabilir; Elit Leitis 4+ Kutsal Emanet toplayarak, Elit Monaspa ise 29+'lık bir grupta, ancak Elit Leitis'in ayrıca zırhı yok sayma yeteneği de vardır. İki birliğin paylaştığı bir başka benzerlik, diğer ağır süvarilere kıyasla ucuz altın maliyetleridir; bu, oyuncuların 1'e 1 maçlarda daha fazlasını eğitmesine yardımcı olur.",
+  "Monaspa, yalnızca on dört saniyeyle Tarkan ve Macar Huszar gibi daha hafif süvarilerle eşit olarak en hızlı üretilen süvari birliklerinden biridir; Gözcü Süvari ve Şövalye hatlarında bu süre otuz saniyedir. Dolayısıyla Kale'deki bir Monaspa üretimi, Ahır'daki iki Şövalye üretiminden biraz daha iyidir. Bu yardım önemlidir, çünkü Monaspa yeteneği nedeniyle daha etkili olması için kitlesel üretilmelidir. Ancak önce Şövalye üretip sonra Monaspa katmak da uygulanabilirdir, çünkü Şövalye de Monaspa'yı güçlendirir (ama kendisi ondan veya ondan dolayı güçlenmez).",
+  "Monaspa, daha fazla can puanına sahip ama yakın dövüş zırhı daha düşük ve biraz daha yavaş olan Şövalye hattından farklı bir rolü yerine getirmek için tasarlanmıştır. İkincisinin ekstra yakın dövüş zırhı, Mızraklı Asker, Deve Binicisi, Memluk ve Cenevizli Kundaklı Yaycı gibi büyük saldırı bonuslarına sahip birliklere karşı yardımcı olmaz (son ikisi menzilli saldırıları nedeniyle daha etkilidir); Monaspa ise Şövalye hattına göre +6'ya kadar (+2 temel, yeteneğiyle +4'e kadar) çıkabilen daha yüksek saldırısıyla her birliği ezer. Bonus hasar söz konusu olmadığında bile Monaspa okçulara karşı zorlanır, çünkü Şövalye'ye kıyasla yeterince hasarı karşılayamaz. Dolayısıyla Monaspa hasar vermede (yakın dövüş) uzmanlaşmıştır, Şövalye hattı ise özellikle okçulara karşı hasarı karşılamada daha iyidir. Ancak Gürcistanlılar için Şövalye ve Monaspa'ya yalnızca görünüşüne bakılarak değer biçilmemelidir; çünkü birden fazla bonusları işlemektedir. İlk olarak dakikada 10 veya 15 can puanı yenilerler; bu, hızlı birlikler olarak savaştan kolayca güvenli bir yere çekilebildikleri için her iki birliğin de değerini korumasında iyidir. Sonra, Gürcistan birlikleri yüksek zeminlerde daha az hasar alır, bu da tepeden savunmayı kolaylaştırır. Ardından, Aznauri Süvarisi araştırıldığında %20 daha az nüfus kaplarlar. İkincisi, birliklerin can puanı dezavantajını gidermeye yardımcı olur (Monaspa'nın doğal olarak daha düşük can puanı vardır, Gürcü Şövalyeleri ise Paladin yükseltmesinden yoksundur).",
+  "Elit yükseltmesi +10 can puanı, +2 yakın dövüş zırhı, +2 saldırı ve +1 Görüş Alanı sağlar. Yeteneğine hiçbir güçlendirme sağlamaz ve aura menzilini de artırmaz.",
+  "Monaspa hâlâ Töton Şövalyesi, Boyar (Monaspa eşit kaynakla Boyar'ı yenebilse de), Savaş Fili, Leitis ve Wootz Çeliği'ne sahip Dravid piyadeleri gibi kaba kuvvet yakın dövüş birliklerine karşı zorlanır. Birlik, daha düşük can puanı nedeniyle okçu birliklerine karşı zorlanır, ancak yine de (Leitis'in aksine) makul bir delici zırha sahiptir ve 29+ birimlik tam kitleye ulaştığında, tamamen yükseltilmiş Elit Monaspa, Zincirli Okçu Zırh'ı olmayan Arbaletçi'yi iki vuruşta öldürebilir. Menzilli saldırılara karşı daha kısa süre dayansalar da, daha ucuz maliyetleri sayesinde daha büyük sayılarda onları bunaltabilir ve hedeflerine ulaştıklarında daha çok hasar verirler. Monaspa, karşı birliklere karşı diğer süvari birliklerinden daha kötü performans gösterir. Örneğin Teberli Piyade onları 3 vuruşta öldürebilir."
+ ],
+ "historia": [
+  "Yapıcı David veya Davit IV Aghmashenebeli olarak da adlandırılan IV. David (hükümdarlık 1089-1125), 1118-1120 yıllarında Gürcistan'ın ordusunda ve idaresinde reformlar gerçekleştirdi. Bu, bir elit kraliyet muhafız birliği ve alt soylulardan ve paralı askerlerden oluşan 'mona-spa' olarak bilinen bir hanedan gücünün kurulmasını da içeriyordu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "(Elit) Monaspa'nın 75 (90) can puanı vardır, 11 saniyede eğitilir ve ek saldırı için gereken yakındaki birlik sayısı her 5 birliktir."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "107882 güncellemesiyle (Elit) Monaspa 14 saniyede eğitilir ve ek saldırı için gereken yakındaki birlik sayısı her 7 birliktir.",
+    "125283 güncellemesiyle (Elit) Monaspa'nın 70 (80) can puanı vardır."
+   ]
+  }
+ ],
+ "trivia": [
+  "Monaspa'nın gruplarda daha güçlü olma özel yeteneği, Age of Mythology'deki Kuzeyliler'in Fenrir Kurt Soyu'nun, Lakota'nın Tashunke Pusucusu'nun, Birleşik Devletler'in Eyalet Milisi'nin ve Age of Empires III'te Roma Taktikleri Ana Şehir kartı gönderildikten sonra İtalyanlar'ın Pavisier, Mızraklı Asker ve Teberli Piyade birimlerinin yeteneğiyle aynıdır.",
+  "29 veya daha fazla kişilik bir grupta, tamamen yükseltilmiş Elit Monaspa 22 saldırıya kadar çıkabilir; bu, 4 Kutsal Emanet toplanmış Elit Leitis ve Elit Shotel Savaşçısı ile birlikte oyundaki yakın dövüş birlikleri arasında üçüncü en yüksek saldırıdır.",
+  "Boştayken Monaspa'nın duruşu Leitis'e çok benzer.",
+  "Monaspa, yalnızca 105 kaynağa mal olarak oyundaki en ucuz ikinci ağır süvari birliğidir ve 110 kaynaklı Coustillier ile 100 kaynaklı Keshik gibi orta süvari birlikleriyle rekabet eder. En ucuz ağır süvari birliği unvanı, Szlachta Ayrıcalıkları ile yalnızca 90 kaynağa mal olan Polonya Şövalye hattıyla tartışmalı biçimde paylaşılır; ancak onlarda Paladin ve Plaka Donatmalı Zırh yoktur, bu da onları İmparatorluk Çağı'nda \"daha hafif\" yapar.",
+  "Monaspa kalkanı aynı zamanda Gürcü medeniyet simgesidir.",
+  "Çıkışından bu yana Monaspa, Gürcistanlılar'ın çoğu turnuvada sıkça yasaklanmasının ana nedeni olmuştur; çünkü diğer süvari özel birliklerine göre birçok avantajı vardı (kendini yenileme, Kale'lerde eğitilen ağır süvari birlikleri arasında en ucuz olma, yüksek zeminde savaşırken diğerlerinden bile az hasar alma, Aznauri Süvarisi ile daha az nüfus alanı, yüksek yakın dövüş zırhı ve makul delici zırh, Şövalye hattından daha hızlı hareket etme, zaten yüksek temel saldırıya sahipken kitle halinde +4 saldırıya kadar ölçeklenme ve diğer süvari özel birliklerinden daha hızlı eğitim süresi). Öyle ki tamamen yükseltilmiş Elit Monaspa'lardan oluşan tek bir büyük ordu, Teberli Piyade ve Ağır Deve Binicisi gibi süvari karşıtı birliklerden oluşan ordulara karşı bile büyük savaşları kazanmaya yetiyordu (çıkış sürümünde kitle halindeki Monaspa'ların Deve birliklerine olması gerekenden fazla hasar vermesine neden olan bir hata bile vardı). Bu nedenle Monaspa çeşitli değişikliklere konu oldu: eğitim süresinin uzatılması, saldırı artışı için daha fazla birlik gerekmesi ve can puanı azaltılması."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "tipo": "unidade",
+ "titulo": "Imperial Camel Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Imperial_Camel_Rider",
+ "visao": [
+  "Le Chamelier impérial (appelé Chameau impérial avant la Definitive Edition) était la deuxième unité unique des Indiens dans Age of Empires II HD: The Forgotten, et est désormais la deuxième unité unique des Hindoustanis dans Dynasties of India. Il peut être amélioré à partir du Chamelier lourd à l'Écurie. C'est une unité de cavalerie anti-cavalerie.",
+  "Contrairement à la plupart des unités uniques, les Chameliers impériaux n'ont pas de version d'élite, car ils sont déjà une amélioration unique finale.",
+  "Les Chameliers impériaux sont parmi les unités de cavalerie les plus polyvalentes et les plus puissantes du jeu en raison de la variété de leurs usages sur le champ de bataille. En plus d'avoir un bonus d'attaque contre les autres unités montées, ils ont beaucoup de points de vie, une grande vitesse et sont moins chers que les Chevaliers. Ils n'ont cependant aucune armure de base et une attaque médiocre, ce qui constitue de gros défauts. Dans l'ensemble, le Chamelier impérial fonctionne de manière similaire à ses prédécesseurs : très fort contre la cavalerie ennemie mais moins performant contre les unités à pied. Grâce au bonus de civilisation et au bonus d'équipe des Hindoustanis, qui accordent respectivement une vitesse d'attaque accrue et des dégâts accrus contre les bâtiments, les Chameliers impériaux deviennent assez efficaces pour mettre la pression sur les villes ennemies. Cela peut aider à atténuer, dans une certaine mesure, l'absence de Cavaliers et de Paladins, même si les Chameliers impériaux restent moins efficaces contre ces unités à la plupart des égards.",
+  "Par rapport au Chamelier lourd, le Chamelier impérial a +20 points de vie, +1 d'attaque et est entraîné 10 % plus vite. Bien que l'amélioration ait un coût substantiel, elle en vaut généralement la peine vu à quel point elle s'accorde bien avec la composition d'armée des Hindoustanis.",
+  "Comme les Hindoustanis n'ont pas toute la ligne des Chevaliers, les Chameliers sont une partie vitale de leurs armées comme unité rapide mais résistante. Ils peuvent servir de bouclier pour les unités plus faibles tout en étant capables de massacrer les unités montées. Ils peuvent facilement tuer la plupart des cavaleries en combat singulier."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "L'unité s'appelle Chameau impérial et est disponible pour les Indiens.",
+    "Les Chameaux impériaux ont 9 d'attaque, +9 contre les navires, et 4 de champ de vision.",
+    "Les Chameaux impériaux sont dans une classe d'armure de navire avec les navires, et subissent des dégâts bonus des attaques anti-navire et anti-chameau.",
+    "Le bonus de civilisation indien donne aux Chameaux impériaux +1/+1 d'armure.",
+    "Le bonus d'équipe indien donne aux Chameaux impériaux +6 d'attaque contre tous les bâtiments."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "La classe d'armure des navires est scindée en classe d'armure des navires et classe d'armure des unités de chameaux, afin que les navires et les structures défensives soient efficaces de manière sélective contre les navires uniquement, mais pas contre les chameaux. Par conséquent, ces bonus d'attaque contre les chameaux ont été réduits à 0 et +1 respectivement."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le patch 5.8 :",
+    "Le bonus de civilisation indien supprime le bonus de +1 d'armure de mêlée.",
+    "La classe d'armure des Navires de pêche est séparée de la classe d'armure des navires. Les Chameaux impériaux ont le même bonus contre la nouvelle classe d'armure que celui qu'ils avaient contre la classe d'armure des navires."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "L'unité est renommée Chamelier impérial.",
+    "Avec la mise à jour 37650, le bonus d'équipe indien donne plutôt aux Chameliers impériaux +6 d'attaque contre les bâtiments standard, de sorte qu'il n'est plus annulé par la Maçonnerie ou l'Architecture. Avec la mise à jour 42848, le bonus est réduit à +4.",
+    "Avec la mise à jour 42848, le bonus de civilisation indien donne aux Chameliers impériaux +2 d'armure perforante. Les Indiens perdent l'accès à la Barde plaquée."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Les Hindoustanis reçoivent le Chamelier impérial avec 8 d'attaque, 5 de champ de vision, et retrouvent l'accès à la Barde plaquée.",
+    "À l'origine, les Chameliers impériaux attaquaient 25 % plus vite. Avec la mise à jour 73855, ils attaquent 20 % plus vite."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, la classe d'armure des Navires de pêche devient redondante et les Chameliers impériaux n'ont plus aucun bonus contre elle."
+   ]
+  }
+ ],
+ "trivia": [
+  "La ligne des Chameliers est l'une des trois unités militaires qui n'émettent pas le son militaire habituel à leur création, les autres étant les Trébuchets et les Chameliers incendiaires.",
+  "Le Chamelier impérial émet les mêmes effets sonores que le Chamelier d'Age of Empires.",
+  "Ils utilisaient la même icône que le Chamelier lourd jusqu'au patch 3.5.",
+  "Le design original de l'unité du Chamelier impérial (jusqu'au patch 3.5) était basé sur le design bêta de The Age of Kings pour le Chamelier lourd.",
+  "Dans Age of Empires II: The Forgotten Empires et Age of Empires II HD: The Forgotten, jusqu'au patch 3.5, le Chamelier impérial était un Chamelier lourd normal redessiné, avec une plus longue couverture de tissu et une animation d'attaque quelque peu semblable à celle d'un Mamelouk. Le design a été mis au niveau des autres unités d'extension au patch 3.6.",
+  "Le Chamelier impérial est l'une des trois seules unités uniques initialement entraînées à l'Écurie, les autres étant l'Éclaireur de chamellerie et le Pillard Shrivamsha. Ils sont rejoints par le Tarkan lorsque les Maraudeurs sont recherchés.",
+  "Les Chameliers impériaux gurjaras placés au début de la partie ont l'option d'exploration automatique.",
+  "Le Chamelier lourd perd sa cape lorsqu'il est amélioré en Chamelier impérial.",
+  "L'icône du bouton de l'amélioration du Chamelier impérial montre un chameau avec caparaçon et armure, alors que l'unité ne porte ni l'un ni l'autre."
+ ]
+}

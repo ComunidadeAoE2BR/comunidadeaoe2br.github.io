@@ -1,0 +1,83 @@
+{
+ "tipo": "unidade",
+ "titulo": "Flemish Militia",
+ "url": "https://ageofempires.fandom.com/wiki/Flemish_Militia",
+ "visao": [
+  "Flaman Milis, Age of Empires II: Definitive Edition - Lords of the West'te Burgonyalıların ikinci özel birimidir ve Feodal Çağ'dan itibaren Kışla'da kullanılabilir. Mızraklı Adam ile Milis hatları arasında bir yerde duran bir piyade birimidir. Çağlar atladıkça bedava istatistik artışları kazanır. Çoğu özel birimin aksine Elit yükseltmesi yoktur.",
+  "Mızraklı Adamlara göre 1 yakın dövüş ve delici zırh avantajı (ve daha yüksek bir atış hızı) sayesinde Flaman Milis, savaş açısından piyade birimlerine (Keşişler hariç) ve kuşatma birimlerine karşı belirleyici bir üstünlüğe sahiptir. Öte yandan Flaman Milis'in altın maliyeti Mızraklı Adam'ın odun maliyetine kıyasla yüksek olduğu için, harcanan kaynak başına daha iyi değeri Mızraklı Adamlar sunar. Zayıf istatistikleri ve 3'lük yavaş atış hızıyla Mızraklı Adam'la karşılaştırıldığında, Mızraklı Adam atsız tüm askeri birimlere karşı kötü performans gösterir.",
+  "Flaman Milis, piyadelerin kuşatma birimlerine ve tahkimatlara karşı ortak zayıflığını paylaşır. Tüm bonus hasarlarını emen Zırhlı Atlılara karşı da etkisizdir. Flaman Milis Özel Birim olarak değerlendirildiği için Samuraylar da çok etkilidir. Sapancılar ve Tüfekçiler de onlarla görece kolayca başa çıkar."
+ ],
+ "historia": [
+  "12. ve 13. yüzyıllarda Flaman şehirleri giderek zenginleşti ve kırsaldan giderek daha fazla insanı kendine çekti. Şehirler ayrıca askeri olarak örgütlenmeye başlıyor ve şehir milisleri kuruyordu.",
+  "Sıkıntılı zamanlarda silah taşıyabilecek tüm erkekler şehir ordusunda görev yapmak üzere çağrılabilirdi ve şehir yönetimi, askerlik hizmetine tabi olan burjuvaların ve zanaatkârların adlarını kayıt altında tutardı. 13. yüzyılın başlarında esas olarak yaşadıkları mahalleye göre örgütleniyorlardı, ancak yüzyılın sonuna doğru ait oldukları zanaata göre gruplanmaya başladılar. Şehir teçhizatı ve silahları sağlıyordu, ancak çoğu insanın kendi zırhı vardı ve evde saklardı.",
+  "Bir şehir milisi birkaç kata (fold) ayrılır. Bir fold yaklaşık 600 kişilik bir güçtür ve orantılı olarak burjuvaların (mahalle başına) ve zanaatkârların (zanaat başına) birliklerinden oluşur. Nüfus grubu ne kadar büyükse, o kadar çok savaşçı sağlamak gerekir. Dokumacılar geleneksel olarak bir fold'daki en büyük grubu oluşturur. Savaş zamanlarında bu fold'lar birleştirilerek milis oluşturulur. Seferin büyüklüğüne bağlı olarak şehir yönetimi bir ya da daha fazla fold seferber edebilir. Örneğin Brugge, on dördüncü yüzyılın başında yaklaşık 12 fold çıkarabilir ve 7.000'den fazla kişilik bir azami güç toplayabilirdi.",
+  "Kent milisinin başlıca görevi şehir surlarını düşman saldırganlara karşı savunmaktır. Bölge hükümdarı çeşitli şehir milislerini sınırlarını savunmak için talep edebilir. Ancak aldermanların onayı olmadan onları yurt dışında görevlendiremez."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Başlangıçta Flaman Milis'in Süvarilere karşı +12 saldırısı, fillere karşı +8, Deve Birimlerine ve Gemilere karşı +8 saldırısı vardı. 47820 güncellemesiyle süvarilere karşı +8 saldırı, develere ve gemilere karşı +6 saldırıları vardır.",
+    "Başlangıçta Flaman Milis'in Standart Binalara karşı +2 hasarı vardı. 50292 güncellemesiyle bu bonus kaldırıldı.",
+    "Flaman Milis'in maliyeti 60 yiyecek, 25 altındır; Şehir Merkezi'nde eğitilir, 75 can puanı, 12 saldırı, 1 delici zırhı ve 0,9 hareket hızı vardır."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle Flaman Milis'in maliyeti 50 yiyecek, 15 altındır; Kışla'da eğitilir, 60 can puanı, 11 saldırısı ve 0 delici zırhı vardır."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Flaman Milis, herhangi bir ön koşul olmadan Feodal Çağ'dan itibaren kullanılabilir; maliyeti 30 yiyecek, 30 altındır ve 45 can puanı ile 1 delici zırhı vardır. Ayrıca Mızraklı Adam zırh sınıfını kazanır. İmparatorluk Çağı'ndaki istatistikleri çoğunlukla değişmedi, ancak Kale Çağı'nda daha zayıf, Feodal Çağ'da ise daha da zayıftır; birim çağlar atladıkça bedava istatistik artışları kazanır. Fillere karşı saldırı bonusu 6'ya düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle Flaman Milis'in maliyeti 30 yiyecek, 25 altındır. Mızraklı Adam zırh sınıfı kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "162286 güncellemesiyle Flaman Milis'in hareket hızı 0,94'tür."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Feodal Çağ Flaman Milis'in can puanı 45'ten 40'a düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle,",
+    "Flaman Milis'in maliyeti 30 yiyecek, 25 altından 35 yiyecek, 25 altına çıkarıldı.",
+    "Feodal Çağ Flaman Milis'in eğitim süresi 14 saniyeden 16 saniyeye çıkarıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Birim, 12. yüzyıldan 14. yüzyılın sonlarına kadar Flaman ordusunun kullandığı bir silah olan goedendag ile silahlanmıştır.",
+  "Silahın yapımı ucuzdu ve süvarilere karşı etkiliydi. Silah çoğu zaman gürz ya da zincirli topuzla karıştırılır. Hiçbir goedendag günümüze ulaşmamıştır; yalnızca birkaç arkeolojik kalıntı bulunmuş ve Kortrijk 1302 Müzesi'nde sergilenmektedir.",
+  "Silahın en dikkat çekici kullanımı, Jülichli William ve Dampierre'li Guy önderliğindeki Flaman isyancıların Pieter De Coninck ve Jan Breydel'in desteğiyle Fransa Kralı IV. Philip'e karşı savaştığı Fransız-Flaman Savaşı'nda gerçekleşti. Savaş sırasında 1302'deki Altın Mahmuzlar Savaşı'nda Flaman piyadesi (mızraklar ve goedendaglarla) Fransız süvarisine ağır kayıplar verdirdi.",
+  "Genellikle yüksek rütbeli şövalyeler esir alınır ve büyük meblağlarla fidyeye bırakılırdı. Ancak Flamanlara kimseyi sağ bırakmamaları için kesin emir verilmişti. Sonuç olarak savaş alanı ölü şövalyelerle doldu ve Flamanlar cesetlerinin üzerinde yaklaşık 500 altın mahmuz buldu; savaşa adını veren de budur. Altın Mahmuzlar (Golden Spurs), Flaman Devrimi'ni araştırarak en az 50 Köylüyü Flaman Milis'e dönüştürerek elde edilebilen oyun içi başarımın da adıdır.",
+  "Flaman Milis'in kıyafetinin, Osprey'nin yayımladığı \"French Medieval Armies 1000–1300\" kitabına dayandığı görülüyor.",
+  "Hem erkek hem kadın Flaman Milis, Köylülerin aksine erkek versiyonu betimleyen aynı simgeyi kullanır.",
+  "Flaman şehir milisi, kendi dönemi için oldukça iyi korunuyordu; diz boyu gambeson ve diz boyu hauberk, zincir zırhlı bacak koruyucuları, zincir başlık ve bir cerveliere giyerek Askeri tarikat şövalyeleriyle neredeyse aynı koruma düzeyine sahipti.",
+  "Flaman Milis, birden fazla tasarıma sahip yalnızca dört eğitilebilir kara biriminden biridir; diğerleri Köylü, Keşiş ve Ticaret Arabasıdır.",
+  "Kadın Flaman Milis, oyundaki yalnızca dört normal kadın biriminden biridir; diğerleri kadın Köylü, Gbeto ve Güney Amerika Keşişidir. Ancak kadın versiyonu eğitilemez, çünkü yalnızca Flaman Devrimi'nden gelir.",
+  "Flaman Milis, açılması için özel bir teknoloji gerektiren yalnızca özel birimlerden biriydi; diğeri Timur Kuşatma İşçiliği ile Yanan Deve'ydi.",
+  "81058 güncellemesinden önce Flaman Milis, Şehir Merkezi'nde eğitilebilen tek askeri birimdi.",
+  "Flaman Milis, Samuraylardan bonus hasar alan normal bir birimin tek yükseltme sürümüdür.",
+  "81058 güncellemesinden önce Flaman Milis, üretim hızı hiçbir zaman iyileştirilemeyen tek birimdi.",
+  "Oyunda kadın Milis olmasına rağmen, hiçbir kadının milise katıldığına dair tarihsel bir kanıt ya da delil yoktur.",
+  "Flaman Milis Fransızca konuşmasına rağmen Flamanca konuşsalardı tarihsel olarak daha doğru olurdu.",
+  "107882 güncellemesinden beri \"grab your pitchforks\" hile kodu oyuncunun tüm Köylülerini Flaman Milis'e dönüştürür.",
+  "Serjeant, Develi Gözcü ve Flaman Milis, Feodal Çağ'da eğitilebilen tek özel birimlerdir."
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "tipo": "unidade",
+ "titulo": "Flemish Militia",
+ "url": "https://ageofempires.fandom.com/wiki/Flemish_Militia",
+ "visao": [
+  "Der Flämische Milizsoldat ist die zweite einzigartige Einheit der Burgunder in Age of Empires II: Definitive Edition - Lords of the West und ab der Feudalzeit in der Kaserne verfügbar. Er ist eine Infanterieeinheit, die irgendwo zwischen den Linien der Speerkämpfer und der Milizsoldaten liegt. Beim Aufstieg durch die Zeitalter erhält er kostenlose Wertverbesserungen. Anders als die meisten einzigartigen Einheiten haben sie keine Elite-Aufwertung.",
+  "Mit 1 Nahkampf- und Pfeilrüstung mehr als Speerkämpfer (sowie einer höheren Feuerrate) hat der Flämische Milizsoldat im Kampf einen entscheidenden Vorteil gegenüber Fußeinheiten (außer Mönchen) und Belagerungseinheiten. Andererseits bieten Speerkämpfer ein besseres Preis-Leistungs-Verhältnis pro eingesetzter Ressource, wegen der Goldkosten des Flämischen Milizsoldaten im Vergleich zu den Holzkosten des Speerkämpfers. Im Gegensatz dazu schneidet der Speerkämpfer mit seinen schwachen Werten und einer langsamen Feuerrate von 3 gegen alle nicht berittenen Militäreinheiten schlecht ab.",
+  "Der Flämische Milizsoldat teilt die übliche Schwäche der Infanterie gegenüber Belagerungseinheiten und Befestigungen. Er ist auch gegen Kataphrakte wirkungslos, die seinen gesamten Bonusschaden absorbieren. Samurai sind ebenfalls sehr effektiv, da der Flämische Milizsoldat als Einzigartige Einheit behandelt wird. Auch Schleuderer und Handkanoniere werden relativ leicht mit ihnen fertig."
+ ],
+ "historia": [
+  "Im 12. und 13. Jahrhundert wurden die flämischen Städte zunehmend reicher und zogen immer mehr Menschen vom Land an. Die Städte begannen außerdem, sich militärisch zu organisieren, und gründeten Stadtmilizen.",
+  "Alle kampffähigen Männer konnten in Notzeiten zum Dienst im Stadtheer einberufen werden, und die Stadtverwaltung führte Listen mit den Namen der Bürger und Handwerker, die dem Militärdienst unterlagen. Im frühen 13. Jahrhundert organisierten sie sich hauptsächlich nach dem Viertel, in dem sie wohnten, gegen Ende des Jahrhunderts jedoch gruppierten sie sich nach dem Handwerk, dem sie angehörten. Die Stadt stellte Ausrüstung und Waffen, aber die meisten Menschen besaßen ihre eigene Rüstung und bewahrten sie zu Hause auf.",
+  "Eine Stadtmiliz ist in eine Anzahl von Fähnlein unterteilt. Ein Fähnlein ist etwa 600 Mann stark und setzt sich anteilig aus Kontingenten der Bürger (je Stadtbezirk) und der Handwerker (je Handwerk) zusammen. Je größer die eigene Bevölkerungsgruppe, desto mehr Krieger müssen gestellt werden. Die Weber bilden traditionell die größte Gruppe in einem Fähnlein. In Kriegszeiten werden diese Fähnlein zur Miliz zusammengefasst. Je nach Umfang des Feldzugs kann die Stadtverwaltung ein oder mehrere Fähnlein mobilisieren. Brügge kann zum Beispiel zu Beginn des vierzehnten Jahrhunderts etwa 12 Fähnlein aufbieten und ist in der Lage, eine Streitmacht von höchstens mehr als 7.000 Mann zu versammeln.",
+  "Die Hauptaufgabe der Stadtmiliz ist es, die Stadtmauern gegen feindliche Angreifer zu verteidigen. Der Landesherr kann die verschiedenen Stadtmilizen zur Verteidigung seiner Grenzen heranziehen. Er kann sie jedoch nicht ohne die Zustimmung der Schöffen im Ausland einsetzen."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Ursprünglich hatten Flämische Milizsoldaten +12 Angriff gegen Kavallerie, +8 gegen Elefanten und +8 Angriff gegen Kameleinheiten und Schiffe. Mit Update 47820 haben sie +8 Angriff gegen Kavallerie und +6 Angriff gegen Kamele und Schiffe.",
+    "Ursprünglich hatten Flämische Milizsoldaten +2 Schaden gegen Standardgebäude. Mit Update 50292 wurde dieser Bonus entfernt.",
+    "Flämische Milizsoldaten kosten 60 Nahrung, 25 Gold, werden im Dorfzentrum ausgebildet, haben 75 Trefferpunkte, 12 Angriff, 1 Pfeilrüstung und eine Bewegungsgeschwindigkeit von 0,9."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 kosten Flämische Milizsoldaten 50 Nahrung, 15 Gold, werden in der Kaserne ausgebildet, haben 60 Trefferpunkte, 11 Angriff und 0 Pfeilrüstung."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 sind Flämische Milizsoldaten ab der Feudalzeit ohne Voraussetzungen verfügbar, kosten 30 Nahrung, 30 Gold und haben 45 Trefferpunkte und 1 Pfeilrüstung. Sie erhalten außerdem die Rüstungsklasse Speerkämpfer. Ihre Werte in der Imperialzeit bleiben größtenteils unverändert, aber sie sind in der Ritterzeit schwächer und in der Feudalzeit noch mehr, da die Einheit beim Aufstieg durch die Zeitalter kostenlose Wertverbesserungen erhält. Der Angriffsbonus gegen Elefanten wird auf 6 gesenkt."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015 kosten Flämische Milizsoldaten 30 Nahrung, 25 Gold. Die Rüstungsklasse Speerkämpfer wurde entfernt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit Update 162286 haben Flämische Milizsoldaten eine Bewegungsgeschwindigkeit von 0,94."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 wurden die Trefferpunkte der Flämischen Milizsoldaten in der Feudalzeit von 45 auf 40 gesenkt."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872,",
+    "wurden die Kosten des Flämischen Milizsoldaten von 30 Nahrung, 25 Gold auf 35 Nahrung, 25 Gold erhöht.",
+    "wurde die Ausbildungszeit des Flämischen Milizsoldaten in der Feudalzeit von 14 Sekunden auf 16 Sekunden erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Einheit ist mit einem Goedendag bewaffnet, einer Waffe, die vom flämischen Heer vom 12. Jahrhundert bis zum späten 14. Jahrhundert verwendet wurde.",
+  "Die Waffe war billig herzustellen und gegen Kavallerie wirksam. Sie wird meist mit dem Dreschflegel oder dem Morgenstern verwechselt. Es sind keine Goedendags erhalten geblieben; nur wenige archäologische Überreste wurden gefunden und sind im Museum Kortrijk 1302 ausgestellt.",
+  "Der bekannteste Einsatz der Waffe erfolgte im Französisch-Flämischen Krieg, in dem die flämischen Rebellen unter Wilhelm von Jülich und Guido von Dampierre, unterstützt von Pieter De Coninck und Jan Breydel, gegen König Philipp IV. von Frankreich kämpften. Während des Krieges in der Schlacht der Goldenen Sporen im Jahr 1302 fügte die flämische Infanterie (mit Piken und Goedendags) der französischen Kavallerie schwere Verluste zu.",
+  "Üblicherweise wurden hochrangige Ritter gefangen genommen und gegen hohe Summen Geld freigekauft. Aber die Flamen hatten den strengen Befehl erhalten, niemanden zu verschonen. Dadurch lagen tote Ritter über das Schlachtfeld verstreut, und die Flamen fanden auf ihren Leichen etwa 500 goldene Sporen, die der Schlacht ihren Namen gaben. Goldene Sporen ist auch der Name der Errungenschaft im Spiel, die man erhält, wenn man durch die Erforschung der Flämischen Revolution mindestens 50 Dorfbewohner in Flämische Milizsoldaten verwandelt.",
+  "Die Kleidung des Flämischen Milizsoldaten scheint auf dem bei Osprey erschienenen Buch „French Medieval Armies 1000–1300“ zu beruhen.",
+  "Männliche und weibliche Flämische Milizsoldaten verwenden dasselbe Symbol, das die männliche Version zeigt, anders als Dorfbewohner.",
+  "Die flämische Stadtmiliz war für ihre Zeit ordentlich geschützt, mit knielangem Gambeson und knielangem Panzerhemd, Kettenbeinlingen, Kettenhaube und einer Cerveliere, was ihr fast das gleiche Schutzniveau gab wie den Rittern der Ritterorden.",
+  "Der Flämische Milizsoldat ist eine von nur vier ausbildbaren Landeinheiten mit mehreren Designs; die anderen sind der Dorfbewohner, der Mönch und der Marktkarren.",
+  "Der weibliche Flämische Milizsoldat ist eine von nur vier regulären weiblichen Einheiten im Spiel; die anderen sind der weibliche Dorfbewohner, der Gbeto und der südamerikanische Mönch. Die weibliche Version kann jedoch nicht ausgebildet werden, da sie nur durch die Flämische Revolution entsteht.",
+  "Der Flämische Milizsoldat war eine der wenigen einzigartigen Einheiten, für die eine einzigartige Technologie freigeschaltet werden musste; die andere ist das Brandkamel mit Belagerungskunst der Timuriden.",
+  "Vor Update 81058 war der Flämische Milizsoldat die einzige Militäreinheit, die im Dorfzentrum ausgebildet werden konnte.",
+  "Der Flämische Milizsoldat ist die einzige Einheitenaufwertung zu einer regulären Einheit, die Bonusschaden von Samurai erleidet.",
+  "Vor Update 81058 war der Flämische Milizsoldat die einzige Einheit, deren Erschaffungsgeschwindigkeit nie verbessert werden konnte.",
+  "Obwohl es im Spiel weibliche Milizsoldaten gibt, gibt es keinen historischen Beleg oder Nachweis dafür, dass sich Frauen der Miliz angeschlossen hätten.",
+  "Obwohl der Flämische Milizsoldat Französisch spricht, wäre es historisch genauer, wenn er Flämisch sprechen würde.",
+  "Seit Update 107882 verwandelt der Cheatcode „grab your pitchforks“ alle Dorfbewohner des Spielers in Flämische Milizsoldaten.",
+  "Der Serjeant, der Kamelspäher und der Flämische Milizsoldat sind die einzigen einzigartigen Einheiten, die in der Feudalzeit ausgebildet werden können."
+ ]
+}

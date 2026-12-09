@@ -1,0 +1,36 @@
+{
+ "tipo": "unidade",
+ "titulo": "Savar",
+ "url": "https://ageofempires.fandom.com/wiki/Savar",
+ "visao": [
+  "Savar, Age of Empires II: Definitive Edition - The Mountain Royals'da yalnızca Persler'in kullanabildiği ağır bir süvari birliğidir. Savar, Süvari'ye yapılan özel bir yükseltmedir; Paladin'in yerini alır ve benzer bir rol üstlenir.",
+  "Savar'lar en güçlü birliklerden bazılarıdır. Büyük bir grup, hazırlıksız herhangi bir kasabayı veya orduyu kolayca yok edebilir, ancak Savar'lar yine de standart süvari karşıtı önlemlerle karşılanır. Bire bir çatışmada Savar'lar Teberli Piyade'yi öldürebilir, ancak maliyet verimliliğinde büyük farkla kaybeder ve Ağır Deve Binicisi'ne hem nüfus verimliliğinde hem maliyet verimliliğinde yenilir. Savar'lar, yüksek altın maliyetleri ve Persler'in Dalalet'ten yoksun olması nedeniyle düşman Keşişleri'ne karşı savunmasızdır.",
+  "Kuşatma silahları çoğu durumda Savar'lara karşı etkisizdir, ancak dikkatli kullanılırsa Ağır Mancınık büyük miktarda hasar verebilir. Ancak sıradan piyadelere, okçulara, kuşatma birliklerine ve habersiz kasabalara karşı kullanıldıklarında Savar'lar sahaya hükmeder. Yine de Savar'lar her zaman dikkatle kullanılmalıdır, çünkü bu birliklerin uygulanmasındaki hatalar çok pahalıya mal olabilir.",
+  "Savar'lar Süvari'ye göre belirgin biçimde üstündür: +25 can puanı, +2 yakın dövüş saldırısı ve +1/+2 zırh. Yerini aldığı Paladin ile kıyaslandığında Savar, +1/+1 zırh, Okçulara karşı +2 saldırı ve daha iyi bir Ateş Hızı (Süvari kadar hızlı saldırır) karşılığında 15 can puanından vazgeçer. Son olarak Savar'ları yükseltmek belirgin biçimde daha kolaydır; Paladin'in 1.300 yiyecek, 750 altınına karşılık yalnızca 1.200 yiyecek, 600 altına mal olur ve yükseltme 160 saniye sürer, yani Paladin yükseltmesinden 10 saniye daha hızlıdır. Paladin'in aksine, tamamen yükseltilmiş bir Savar, Zincirli Okçu Zırh yükseltmesi olmayan Arbaletçi'yi (saldırı bonusu sayesinde) üç yerine iki vuruşta öldürebilir ve 60 yerine 83 Arbaletçi atışına dayanabilir; bu da Savar'ları düşman okçu birlikleriyle başa çıkmada çok daha iyi yapar. Ancak Cenevizli Kundaklı Yaycı (büyük süvari karşıtı saldırısı olan), Karma Okçu (saldırısı delici zırhı yok sayan) ve Bolas Binicisi (süvarilere karşı saldırı bonusu olan ve yavaşlatabilen) Savar için büyük tehdit oluşturabilir."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Başlangıçta Savar'ların Okçulara karşı +3 saldırısı vardı ve öldürülen her askeri birlik için 5 altın üretiyorlardı. Savar yükseltmesinin araştırılması 150 saniye sürüyordu.",
+    "99311 güncellemesiyle:",
+    "Savar'ların Okçulara karşı +2 saldırısı vardır.",
+    "Savar'lar artık askeri birlikleri öldürdüğünde altın üretmez.",
+    "Savar yükseltmesinin araştırılması 160 saniye sürer.",
+    "Savar yükseltmesi 1.000 yiyecek, 600 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle Savar yükseltmesi 1.200 yiyecek, 600 altına mal olur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Savar, Bizans Zırhlı Atlısı'nın da temelini oluşturan Sasani Aswaran'ına dayanır. Ancak birincisi okçulara dayanıklıdır, ikincisi ise piyade karşıtıdır ve süvari karşıtı saldırılara dayanıklıdır.",
+  "Savar modelinin sprite dosyaları başlangıçta Definitive Edition'ın ilk çıkışında oyun dosyalarının bir parçasıydı, daha sonra kaldırıldı ve en sonunda bu birlik olarak yeniden eklendi.",
+  "Savar'ın görünümü Zırhlı Atlı'ya ve ayrıca yine okçulara dayanıklı olan Bölük Komutanı'na benzer."
+ ]
+}

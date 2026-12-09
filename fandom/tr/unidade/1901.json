@@ -1,0 +1,44 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Lancer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Lancer_(Age_of_Empires_II)",
+ "visao": [
+  "Alev Mızraklı Süvari, Age of Empires II: Definitive Edition'a 141935 güncellemesiyle eklenen bir piyade birliğidir. Kale Çağı'na ulaşıldığında Kışla'da eğitilebilir. Çinliler, Curçenler, Hıtaylar, Koreliler ve Vietnamlılar'ın kullanabildiği bölgesel bir birliktir. İmparatorluk Çağı'nda Elit Alev Mızraklı Süvari'ye yükseltilebilir.",
+  "Alev Mızraklı Süvari, süvari karşıtı rolde Mızraklı Asker ile benzer bir işlev görür, ancak çatışmanın başında şarjlı bir menzilli saldırısı vardır. Ancak okçulardan bonus hasar almazlar ve Gambesonlar'dan ek delici zırh kazanırlar; bu yüzden Mızraklı Asker'den daha dayanıklıdırlar, ama okçular ve özellikle Tüfekçi çoğu durumda onlara karşı hâlâ karşı birliktir. Ayrıca şok piyadesi olarak sınıflandırıldıkları için Uzun Kılıçlı ve çeşitli özel piyade birlikleri de onlara karşı koyar. Aynı şekilde barut karşıtı saldırılardan bonus hasar alırlar; bu da onları özellikle Condottiero ve Kona'ya karşı zayıf yapar, ancak eşit kaynakla yine de Kanatlı Hüssar'ı yenerler.",
+  "Süvari karşıtı rollerine ek olarak, makul yakın dövüş saldırısı ve can puanı ile şarjlı menzilli saldırıları akın potansiyellerine yardımcı olur. Ancak altına mal oldukları için Mızraklı Asker kadar harcanabilir değildirler. Ayrıca eğitilmeleri 10 saniye daha uzun sürer, bu da savunma durumunda kitlesel üretmeyi daha az elverişli kılar. Öte yandan, Alev Mızraklı Süvari medeniyetlerinin çoğu okçulara (Çinliler, Koreliler ve Vietnamlılar) veya kuşatmaya (Curçenler) odaklandığı için, ekonomileri zaten odun ve altına odaklanmış olmalıdır; bu da ekonomilerini yiyecek üretimine doğru yeniden yapılandırmaya gerek kalmadan düşman süvarisine ve Akıncı'ya karşı yanıt olarak Alev Mızraklı Süvari üretmelerine olanak tanır. Dikkat çekici biçimde eşit kaynakla Mızraklı Adam hattını da yenerler; bu da onları her yönlü iyi bir değersiz birlik karşıtı yapar.",
+  "Menzilli saldırılarının yeniden doldurulması oldukça uzun sürdüğü için, bu saldırı genellikle yakın dövüşe girmeden önce düşman kuvvetine güçlü bir vuruş yapmaya yarar; özellikle ağır süvari gibi yüksek zırhlı düşmanlara karşı hafif bir üstünlük sağlar. Süvari karşıtı hasarları ve sağlam genel istatistikleriyle birleşince bu, onları özellikle nüfus verimliliği söz konusu olduğunda Şövalye hattına karşı Mızraklı Asker'den daha etkili kılabilir; ancak altın kıt olduğunda Mızraklı Asker maliyet açısından daha verimli kalır."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Elit yükseltmesi 650 yiyecek, 400 altına mal olur.",
+    "Alev Mızraklı Süvari 32 saniyede eğitilir.",
+    "Başlangıçta Alev Mızraklı Süvari'nin 8 saldırısı vardı ve 40 odun, 50 altına mal oluyordu. 147949 güncellemesiyle 9 saldırısı vardır ve 40 odun, 45 altına mal olur.",
+    "Vietnamlılar: Alev Mızraklı Süvari (Kıpçak ve Okçuluk Binası birlikleriyle birlikte) +%20 can puanına sahiptir."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle:",
+    "Alev Mızraklı Süvari 45 odun, 45 altına mal olur.",
+    "Elit Alev Mızraklı Süvari yükseltmesinin maliyeti 750 yiyecek, 400 altına çıkarıldı.",
+    "Alev Mızraklı Süvari 35 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Vietnamlılar: 185872 güncellemesiyle +%20 can puanı bonusu artık Alev Mızraklı Süvari için geçerli değildir."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bu, yiyecek harcamayan tek Kışla birlik hattıdır.",
+  "Ateş Birliği ile birlikte bunu yapan tek piyade birlik hattıdır.",
+  "Alev Mızraklı Süvari hattına erişimi olan medeniyetlerin hiçbirinin Kurtarılma'ya erişimi yoktur.",
+  "Saldırmadan önce şarjlı bir atış yapabilme yeteneği, Age of Empires III: Definitive Edition'daki Etiyopya Oromo Savaşçısı ve Kraliyet Tüfekçisi'ne benzer; ikisi de yakın dövüşe girmeden önce ilk şarjlı menzilli saldırıyı yapar."
+ ]
+}

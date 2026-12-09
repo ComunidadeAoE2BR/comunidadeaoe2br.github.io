@@ -1,0 +1,52 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champi Scout",
+ "url": "https://ageofempires.fandom.com/wiki/Champi_Scout",
+ "visao": [
+  "El Explorador champi es una unidad de infantería exploradora de Age of Empires II: Definitive Edition - The Last Chieftains que se puede entrenar en los Cuarteles. Es un generalista veloz y resistente a los arqueros que además puede construir Puestos de avanzada. Es una unidad regional, disponible solo para los Incas, los Mapuches, los Muiscas y los Tupís.",
+  "A diferencia de su equivalente normal, la Milicia, las civilizaciones con acceso al Explorador champi reciben uno como unidad inicial de exploración. En este papel, los Exploradores champi son comparables a los Exploradores águila en cuanto a velocidad de movimiento y campo visual, pero a diferencia de la Milicia o de los Exploradores águila, el Explorador champi puede construir Puestos de avanzada.",
+  "Desde el punto de vista militar, el Explorador champi se puede usar para un ataque temprano en la Alta Edad Media de forma parecida a la Milicia, con algunas diferencias. Un ataque temprano con Exploradores champi consiste en entrenar rápidamente y enviar un pequeño grupo de Exploradores champi a la base enemiga para hostigar, interrumpir sus actividades económicas y, a menudo, impedir que construyan murallas pronto. Matar Aldeanos no es una prioridad. El explorador del jugador se usa para bloquear a los Aldeanos con pocos puntos de vida que huyen, para que los Exploradores champi intenten matarlos. Dadas las pésimas capacidades defensivas de los pueblos en la Alta Edad Media, esta táctica es viable si el jugador logra sorprender a sus oponentes. Los Aldeanos enemigos aún pueden atacar, aunque sin Telar caerán muy rápido ante los Exploradores champi del jugador. Aun así, conviene ser prudente, ya que los Aldeanos enemigos con Telar pueden derrotar a sus agresores si consiguen asestar el primer golpe o si se refugian en el Centro urbano. Normalmente, el objetivo de un ataque temprano es interrumpir la construcción de murallas enemigas o darle al jugador tiempo extra para amurallar. En el primer caso, los jugadores deben continuar su ataque temprano con una Edad Feudal rápida y conseguir la mejora a Corredor champi, que ayuda a matar Aldeanos, exploradores y murallas más rápido.",
+  "Los Exploradores champi son mejores que la Milicia contra los ataques a distancia por tener una armadura perforante más, mejor velocidad de movimiento y un campo visual considerable, pero por lo general rinden peor contra otras unidades cuerpo a cuerpo, ya que tienen menos puntos de vida. Su coste de oro y su tiempo de entrenamiento hacen un poco más difícil realizar un ataque con Exploradores champi que uno con Milicia.",
+  "Cada civilización con acceso al Explorador champi tiene especialidades que pueden hacer que su uso sea ligeramente distinto.",
+  "Los Exploradores champi de los Incas cuestan un 15% menos de comida en la Alta Edad Media, lo que los hace un poco más fáciles de entrenar. Los Incas tienen un descuento de piedra en el Puesto de avanzada.",
+  "Los Exploradores champi de los Mapuches son los más genéricos en la Alta Edad Media, ya que todas las bonificaciones que se aplican a la unidad llegan en edades posteriores.",
+  "Los Exploradores champi de los Muiscas no tienen bonificaciones directas en la Alta Edad Media, pero tienen Asentamientos que curan 5 puntos de vida por minuto, y esto ayuda al jugador a realizar su ataque temprano, ya que sus Exploradores champi pueden recibir algo de daño y luego retirarse al Asentamiento más cercano para curarse.",
+  "Los Exploradores champi de los Tupís devuelven el 15% de los recursos invertidos en ellos, de modo que si el ataque temprano fracasa y el jugador pierde sus Exploradores champi, recuperará parte de su inversión."
+ ],
+ "historia": [
+  "La maza champi, que normalmente tenía una cabeza redonda o en forma de estrella hecha de piedra, cobre, tumbaga o incluso oro puro, era un arma popular de combate cuerpo a cuerpo. Infligía un daño considerable, pero seguía siendo lo bastante pequeña para no ralentizar a quien la portaba. Estos guerreros eran veloces, causaban graves daños en las incursiones y servían con fiabilidad en la primera línea. Protegidos con armaduras y escudos de algodón o de lana de llama, eran resistentes a los ataques a distancia de arcos comunes u hondas de piedra, lo que los hacía guerreros versátiles y formidables."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "En el lanzamiento, los Exploradores champi cuestan 45 de comida y 25 de oro y se entrenan en 30 segundos.",
+    "Los Exploradores champi tienen 4 de ataque, +1 de ataque contra infantería de choque y ninguna bonificación de ataque contra caballería y unidades de camello. Tienen una velocidad de movimiento de 1,1.",
+    "Los Exploradores champi pueden construir un Puesto de avanzada en 15 segundos.",
+    "La mejora a Corredor champi cuesta 100 de comida y 60 de oro y tarda 40 segundos en investigarse.",
+    "Con la actualización 170934:",
+    "Los Exploradores champi cuestan 50 de comida y 25 de oro y se entrenan en 45 segundos.",
+    "Los Exploradores champi tienen 3 de ataque, +3 de ataque contra infantería de choque, +1 contra caballería y +1 contra unidades de camello.",
+    "La velocidad de movimiento se reduce a 1,0.",
+    "Los Exploradores champi pueden construir un Puesto de avanzada en 30 segundos.",
+    "La mejora a Corredor champi cuesta 120 de comida y 60 de oro y tarda 50 segundos en investigarse.",
+    "Con la actualización 177723:",
+    "Los Exploradores champi se entrenan en 42 segundos.",
+    "La mejora a Corredor champi cuesta 90 de comida y 60 de oro y tarda 40 segundos en investigarse."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 188329, los Exploradores champi tienen +2 de ataque contra caballería y unidades de camello."
+   ]
+  }
+ ],
+ "trivia": [
+  "La línea del Explorador champi es la primera línea de unidades regionales que comienza en la Alta Edad Media.",
+  "Por ser un reemplazo de la línea de la Milicia, el Explorador champi es el único explorador que se puede entrenar en la Alta Edad Media. En consecuencia, también es el único explorador inicial que se puede mejorar activamente en la Edad Feudal.",
+  "Con la actualización 188329, los Exploradores champi y los Corredores champi tienen el mismo ataque contra la mayor parte de la infantería de choque y las unidades montadas. Esto se debe a que el primero tiene 3 (base) + 3 (bonificación de ataque contra infantería de choque)/2 (bonificación de ataque contra unidades montadas) de ataque, mientras que el segundo tiene 5 + 1/0 de ataque.",
+  "Las estadísticas de ataque del Corredor champi son mejores contra las Catafractas, las unidades montadas sicilianas y los elefantes bengalíes.",
+  "Las estadísticas de ataque del Explorador champi son mejores contra unidades muy acorazadas."
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "tipo": "unidade",
+ "titulo": "Pikeman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Pikeman_(Age_of_Empires_II)",
+ "visao": [
+  "El Piquero es una unidad de infantería de Age of Empires II que se mejora a partir del Lancero en los Cuarteles una vez alcanzada la Edad de los Castillos. Se puede entrenar en los Cuarteles y, en el caso de los Sicilianos, también en las Torres del homenaje. Es un excelente contraataque a la caballería, pero débil contra todo lo que no sea caballería, en particular los arqueros, aunque lo compensa siendo una de las unidades militares más baratas del juego. Además, no requiere oro para entrenarse, lo que lo convierte en una unidad basura.",
+  "Los Piqueros están disponibles para todas las civilizaciones excepto los Gurjara y los Turcos.",
+  "El Piquero rinde de forma sobresaliente contra la caballería, con +22 de daño adicional contra Caballeros, +18 contra Jinetes de camello y +47 contra Elefantes de guerra. Esto es más de un 45% de aumento en el ataque (los Lanceros tienen +15, +12 y +30, respectivamente), lo que, junto con unos sólidos +10 puntos de vida, hace que su mejora a partir de los Lanceros sea importantísima. Sin embargo, mantienen la incapacidad del Lancero para forzar enfrentamientos contra la caballería enemiga (aparte de los elefantes). Por esta razón, para las civilizaciones que tienen acceso a ellos, los Jinetes de camello son preferibles contra los Caballeros.",
+  "Los Piqueros son útiles al atacar a jugadores que basan su ejército en unidades de caballería o al defenderse de incursiones de caballería. Sin embargo, por su fragilidad deben operar en grupos. Son un excelente complemento para las armas de asedio, ya que pueden protegerlas de la caballería cuerpo a cuerpo enemiga. Aunque carezcan de poder ofensivo para derrotar a unidades enemigas que no sean de caballería, pueden servir como carne de cañón, ya que son tan baratos como puede serlo una unidad militar."
+ ],
+ "historia": [
+  "El éxito de los lanceros contra la caballería llevó a innovar en el equipo y las tácticas que usaban. Los piqueros fueron una innovación de las ciudades y comunidades que no tenían los recursos para poner en el campo grandes ejércitos de caballería pesada. Las picas eran baratas y podían resultar bastante eficaces con entrenamiento. Un cambio importante fue el alargamiento del asta del arma. Donde la lanza medía de 6 a 8 pies de largo, la pica tenía un asta de hasta 18 pies. El arma más larga significaba que más puntas podían extenderse más allá de los cuerpos de los hombres de la primera fila. Los piqueros se combinaron con ballesteros o artilleros manuales para formar una útil unidad de armas combinadas. Los piqueros impedían que la caballería arrollara al grupo, mientras que las tropas de proyectiles causaban bajas al enemigo a distancia. Trabajando juntos, esta combinación dominó los campos de batalla a finales de la era. A medida que las armas de fuego mejoraron después de la Edad Media, el componente de piqueros se hizo menos necesario. La bayoneta volvió obsoleto el componente de la pica y permitió al mosquetero defenderse de la caballería."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Piqueros no tienen bonificación de ataque contra barcos.",
+    "Los Piqueros reciben el daño adicional antiinfantería estándar.",
+    "Godos: Los Piqueros son un 15% y un 25% más baratos en la Edad de los Castillos y la Edad Imperial, respectivamente, y tienen +1 de ataque adicional contra edificios estándar.",
+    "Vikingos: Los Piqueros tienen +15% y +20% de puntos de vida en la Edad de los Castillos y la Edad Imperial, respectivamente."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Como las unidades de camello se movieron a la clase de armadura de barcos (desde la clase de armadura de caballería), los Piqueros reciben +11 de bonificación de ataque contra esta clase. Por lo tanto, su bonificación de ataque contra unidades de camello se reduce de +22 a +11, y la bonificación de ataque contra barcos aumenta de 0 a +11.",
+    "Los Piqueros reciben daño antilancero de las estructuras defensivas y los arqueros.",
+    "Todos los arqueros a pie tienen +2 de bonificación de ataque contra ellos.",
+    "Los Arqueros a caballo (de caballería pesada) y los Mangudai (de élite) tienen +1 de bonificación de ataque contra ellos.",
+    "Las Torres y los Castillos (solo las flechas principales) tienen +2 de bonificación de ataque contra ellos.",
+    "Con el parche 1.0b, todas las unidades de la Galería de tiro con arco tienen +1 adicional de bonificación de ataque contra ellos.",
+    "Con el parche 1.0b, los Arqueros a caballo (de caballería pesada) y los Mangudai (de élite) con Tácticas de los partias tienen +4 y +2 adicionales de bonificación de ataque contra ellos.",
+    "Se introduce Herejía.",
+    "Aztecas: Se introduce Guerras Floridas.",
+    "Godos: Con el parche 1.0b, los Piqueros son un 35% más baratos. Se introduce Movilización."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Piqueros tienen +16 de ataque contra barcos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Se introduce Incendiarismo.",
+    "Etíopes: La mejora a Alabardero es gratuita.",
+    "Vikingos: Con el parche 4.8, Hérsires afecta a los Piqueros. Da a los Piqueros +2 de ataque contra unidades de camello."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Con el parche 5.7:",
+    "Los Piqueros infligen +18 de daño contra unidades de camello.",
+    "Etíopes: La mejora a Alabardero ya no es gratuita.",
+    "Vikingos: Hérsires da a los Piqueros +4 de ataque adicional contra unidades de camello.",
+    "Con el parche 5.8, la clase de armadura del Pesquero se separa de la clase de armadura de barcos. Los Piqueros tienen la misma bonificación contra la nueva clase de armadura que contra la clase de armadura de barcos."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Se elimina Rastreo; en su lugar, toda la infantería recibe +2 de línea de visión desde la Edad Feudal.",
+    "Búlgaros: Inicialmente, la bonificación de equipo daba a la Herrería un aumento del 50% en la velocidad de trabajo. Con la actualización 42848, pasó a ser un aumento del 80%.",
+    "Además, con la actualización 42848, las tecnologías de la Herrería que benefician a los Piqueros cuestan un 50% menos de comida.",
+    "Coreanos: Los Piqueros cuestan un 15% menos de madera. Con la actualización 39284, cuestan un 20% menos de madera.",
+    "Godos: Con la actualización 36202, la bonificación de costo es del 30% y el 35% en la Edad de los Castillos y la Edad Imperial, respectivamente, y el daño adicional contra edificios estándar es de +2 y +3 en la Edad de los Castillos y la Edad Imperial, respectivamente. Los Godos pierden el acceso a Incendiarismo.",
+    "Teutones: Con la actualización 35584, desde la Edad de los Castillos las unidades de los Cuarteles ganan +1 de armadura. Con la actualización 36906, reciben otro +1 de armadura en la Edad Imperial.",
+    "Lituanos: Inicialmente, Escudos rectangulares otorgaba +1 de armadura perforante. Con la actualización 36906, otorga +2 de armadura perforante.",
+    "Portugueses: Con la actualización 42848, las tecnologías que benefician a los Piqueros se investigan un 30% más rápido como bonificación de civilización."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Vikingos: Con la actualización 56005, los Piqueros tienen +20% de puntos de vida."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilianos: Con la actualización 66692, los Piqueros resisten solo el 33% del daño adicional.",
+    "Portugueses: Con la actualización 73855, las tecnologías que benefician a los Piqueros se investigan un 25% más rápido como bonificación de equipo.",
+    "Con la actualización 81058:",
+    "La mejora a Piquero tarda 35 segundos y cuesta 160 de comida y 90 de oro.",
+    "Incas: Los Piqueros cuestan un 25% y un 30% menos de comida en la Edad de los Castillos y la Edad Imperial, respectivamente.",
+    "Malayos: Las mejoras de armadura de infantería son gratuitas.",
+    "Sicilianos: Las Torres del homenaje ya pueden entrenar Piqueros."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Chinos: Con la actualización 87863, las tecnologías que benefician a los Piqueros son un 5%, 10% y 15% más baratas en la Edad Feudal, la Edad de los Castillos y la Edad Imperial, respectivamente.",
+    "Coreanos: Con la actualización 87863, los Piqueros cuestan un 50% menos de madera."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Incas: Con la actualización 99311, los Piqueros cuestan un 20% y un 25% menos de comida en la Edad de los Castillos y la Edad Imperial, respectivamente."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935:",
+    "Godos: Los Piqueros son un 25% y un 30% más baratos en la Edad de los Castillos y la Edad Imperial, respectivamente.",
+    "Eslavos: Incendiarismo es gratuito."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015:",
+    "Las Torres del homenaje pueden mejorar a los Piqueros a Alabarderos.",
+    "El daño adicional del Piquero contra la clase de armadura de Mameluco se reduce de 11 a 7.",
+    "Sicilianos: Los Piqueros resisten el 40% del daño adicional."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, la clase de armadura del Pesquero se vuelve redundante y los Piqueros ya no tienen ninguna bonificación contra ella."
+   ]
+  }
+ ],
+ "trivia": [
+  "Las unidades de la línea del Lancero son las segundas unidades militares más baratas de todas, empatadas con la línea del Hostigador, ya que cuestan solo 60 recursos y nada de oro, solo por detrás de la Recluta con karambit (que cuesta 40 recursos pero no es una unidad basura).",
+  "Las unidades de la línea del Lancero son las únicas unidades basura y también las únicas unidades de infantería comunes que no tienen nada de armadura perforante base.",
+  "Aunque el Piquero es una unidad de la Edad de los Castillos, pierde de lleno contra un Aldeano con Telar si él mismo no tiene mejoras.",
+  "Aunque se llame Piquero, su arma es en realidad una gleve-guisarma y no una pica, como se ve por la hoja ancha y el gancho del arma. Las picas de verdad se parecen a las lanzas, pero son bastante más largas.",
+  "Los Piqueros infligen daño adicional contra la unidad de trucos Saboteur (desde The Conquerors) porque está en la misma clase de armadura que los barcos.",
+  "Los Lanceros y los Piqueros usan la misma animación de ataque que los Aldeanos en la Edad del Hierro de Age of Empires.",
+  "El Piquero malí completamente mejorado puede ser derrotado por el Lancero turco completamente mejorado."
+ ]
+}

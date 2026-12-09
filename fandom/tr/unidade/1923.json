@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mounted Trebuchet",
+ "url": "https://ageofempires.fandom.com/wiki/Mounted_Trebuchet",
+ "visao": [
+  "Taşınabilir Katapult, Age of Empires II: Definitive Edition - The Three Kingdoms'taki Hıtaylar'ın ikinci özel birimidir. Uzun süre etkili alan hasarı veren bir saldırıya sahip, deve süvarisi sınıfından bir kuşatma birimidir. İmparatorluk Çağı'na ulaşıldığında Kuşatma Atölyesi'nde eğitilebilir. Elit yükseltmesi yoktur. Birim, bir Katapult olmasına rağmen işlev olarak Bombardıman Topu'na benzer. Katapult'un aksine ve Bombardıman Topu gibi, düşman birimlerine saldırmayı binalara saldırmaya tercih eder.",
+  "Taşınabilir Katapultlar en iyi Bombardıman Topu'na bir alternatif olarak görülür; Kale'lerin menzilini aşamadıkları ve binalara karşı bonus hasarları zayıf olduğu için binalardan çok birimlerle uğraşmaya daha uygundurlar. Patlama yarıçapları, kalıcı ateş hasarları ve makul hareketlilikleri onları diğer kuşatma birimlerine karşı etkili kılar; ancak ağır kuşatma sayıldıkları için bir düşman Bombardıman Topu veya Ağır Mancınık onlara bir atış isabet ettirirse kolayca etkisiz hale gelirler; yine de Bombardıman Topu'na kıyasla daha hızlı hareket etmeleri sayesinde mikro yönetimleri daha kolaydır. Süvari zırhı teknolojilerinden de yararlanırlar; bu, düşman okçularının onları yere sermesini zorlaştırabilir, ancak saldırı bonusu nedeniyle Mangudai bir istisnadır. Çoğu kuşatma biriminin aksine beş yakın dövüş zırhı sayesinde yakın dövüş birimlerine karşı o kadar savunmasız değildirler; ama bonus saldırıları nedeniyle Ağır Deve Binicisi, Teberli Piyade ve Macar Huszar gibi, yüksek temel saldırıları nedeniyle de Paladin ve Şampiyon gibi yüksek hasarlı birimler onları kolayca öldürebilir. Bu nedenle kuşatma birimleri arasındaki yüksek yakın dövüş zırhları en çok Hüssar ve Karambit Savaşçısı gibi daha zayıf birimlere karşı işe yarar.",
+  "Taşınabilir Katapultların kilidinin açılması için Kimya gerekmez; bu da onlara erken İmparatorluk Çağı'nda, kuşatma silahlarının saldırılarını güvenli bir mesafeden geri püskürtmenin iyi bir yolu olarak büyük bir avantaj sağlar. Ancak odun yerine yiyeceğe mal oldukları için, daha küçük ekonomili oyuncular için üretim bir darboğaz olacaktır."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Başlangıçta Taşınabilir Katapult, deve birimleriyle ilgili takım bonuslarından yararlanmıyordu. 153015 güncellemesiyle bu düzeltildi."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "162286 güncellemesiyle, kalıcı ateşin kare alanı 0,65'ten 0,7'ye, kalıcı ateşin süresi 8 saniyeden 10 saniyeye çıkarıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Taşınabilir Katapult, yakın dövüş saldırısı veren bir süvari birimi olmasına rağmen, Demir Dövme teknoloji hattından yakın dövüş saldırısı kazanmasından özellikle hariç tutulmuştur.",
+  "Taşınabilir Katapultlar Ordo Süvarisi'nden de yararlanmaz; çünkü diğer süvari birimlerinin teknolojiden yararlanmasına yardım eden özellikler onlarda tanımlanmamıştır.",
+  "Taşınabilir Katapult, Senaryo Editörü aracılığıyla Nesil teknolojisine sahip bir medeniyete verilirse +20 can puanı kazanır.",
+  "Düşman yapay zeka birimleri, Katapult, Bombardıman Topu hattı, Mancınık hattı gibi diğer benzer kuşatma birimlerinin aksine Taşınabilir Katapultların mermilerinden kaçmaya çalışmaz. Bunun nedeni, birimin bir kuşatma silahı değil, Memluk gibi mermi atan bir yakın dövüş süvarisi olmasıdır.",
+  "Bu özel birim kökeni itibarıyla Hıtay değildir. Taşınabilir Katapult, askerlerin sırtlarında minyatür mancınıklar veya uzun sırıklı sapanlar taşıyan develer kullandığı Tangut askeri birliği Boxi'ye (泼喜, 潑喜) dayanır.",
+  "Bu özel birim, Tangut medeniyetinin Hıtaylar'a katılan iki unsurundan biridir (diğeri Kale tasarımıdır)."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Houfnice",
+ "url": "https://ageofempires.fandom.com/wiki/Houfnice",
+ "visao": [
+  "Obüs, Age of Empires II: Definitive Edition - Dawn of the Dukes'te Bohemyalıların ikinci özel birimidir. İmparatorluk Çağı'nda Kimya araştırıldıktan sonra Kuşatma Atölyesi'nde eğitilebilir. Bombardıman Topu'nun yükseltmesi olarak, uzun menzilli barutlu bir kuşatma silahıdır.",
+  "Çoğu özel birimin aksine Obüsün Elit sürümü yoktur, çünkü zaten son özel yükseltmedir.",
+  "Sıradan bir Bombardıman Topu ile karşılaştırıldığında Obüsün +10 can puanı, +1 delici zırhı, +10 yakın dövüş hasarı, +0,2 karelik patlama yarıçapı (0,7), Gemilere, Taş Savunmaya ve Ağır Kuşatmaya karşı +10 bonus hasarı ve Tüm Binalara karşı +50 bonus hasarı vardır. Yükseltme hatırı sayılır bir 1.100 yiyecek, 800 altına mal olur, ancak Bombardıman Topları zaten pahalı olduğu için kendini göründüğünden daha çabuk amorti eder.",
+  "Obüs, Bombardıman Topu'nun 16'sına karşılık tam yükseltilmiş 23 Arbaletçi okuna kadar dayanabilir. Ayrıca patlama yarıçapı %40 daha büyüktür; bu da onu kitlesel piyadelere ve yaya okçulara karşı daha etkili kılar. Obüsü iki atışta öldüren Kuşatma Mancınıklarıyla (Obüse bir saldırı emriyle (zemine saldırı değil) 4–5 ekstra Kuşatma Mancınığı mermisi isabet ederse, Kimya'ya bağlı olarak tek atışta) takası tersine çevirir; ancak Obüsün öldürülmek için yalnızca bir Obüs atışına ihtiyacı vardır (zemine saldırıda garantidir). Sıradan Bombardıman Topları için bunun tersi geçerlidir.",
+  "Daha yüksek delici zırhı, tam yükseltilmiş Elit Akıncılardan bir Bombardıman Topu'nun alacağı 2 hasar yerine 1 hasar aldığı anlamına da gelir."
+ ],
+ "historia": [
+  "Çekçe houfnice sözcüğü, Almanca ve İngilizce howitzer sözcüğünün kaynağıdır. O da kalabalık anlamına gelen houf sözcüğünden türemiştir.",
+  "1420'ler ve 1430'lardaki Hussit Savaşları'nda Çekler, piyade kalabalıklarına ya da hücum eden ağır süvarilere yakın mesafeden ateş etmek, atları ürkütmek için kısa namlulu houfnice toplarını kullandılar."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Obüslerin yükseltme maliyeti 950 yiyecek, 750 altındır; 55 yakın dövüş saldırıları, Gemilere ve Ağır kuşatmaya karşı saldırı bonusları ve 0,85 patlama yarıçapları vardır."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Obüslerin 50 yakın dövüş saldırısı, Gemilere ve Ağır kuşatmaya karşı saldırı bonusları ve 0,80 patlama yarıçapı vardır.",
+    "78174 güncellemesiyle Obüslerin yükseltme maliyeti 1.100 yiyecek, 800 altındır ve patlama yarıçapları 0,7'ye düşürüldü."
+   ]
+  }
+ ],
+ "trivia": [
+  "Süvarilere karşı daha güçlü Teberli Piyadelerle ve genel olarak Bombardıman Topu'ndan daha iyi olmasıyla birlikte, yüksek saldırısı ve patlama yarıçapı nedeniyle kapalı haritalarda dar geçitlerdeki gücü yüzünden Obüs sıkça eleştirilir. Birimin istatistiklerinin zamanla birkaç kez düşürülmesinin nedeni budur.",
+  "İngilizce \"howitzer\" sözcüğü Obüs adının Çekçe kaynağı houfnice sözcüğünden türemiştir.",
+  "Normal oyunda görülmesi mümkün olmasa da Obüs, özel teknoloji Topçuluk'tan etkilenir.",
+  "Ortaçağ Obüsü, kuşatma ya da binalara hasar vermek için değil, personel karşıtı bir silah olarak kullanılıyordu."
+ ]
+}

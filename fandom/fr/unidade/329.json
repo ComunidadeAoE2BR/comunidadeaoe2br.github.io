@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Rider (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Rider_(Age_of_Empires_II)",
+ "visao": [
+  "Le Chamelier (appelé Chameau avant la Definitive Edition) est une unité de cavalerie d'Age of Empires II qui peut être entraînée à l'Écurie dès que l'Âge des châteaux est atteint. Il est efficace contre la cavalerie. Toutes les civilisations qui ont accès aux Chameliers (sauf les Coumans) peuvent les améliorer en Chameliers lourds.",
+  "Pour les Gurjaras, l'Éclaireur de chamellerie est amélioré gratuitement en Chamelier en atteignant l'Âge des châteaux, mais il reste considéré comme une unité d'éclaireur : il dispose donc d'une capacité spéciale d'éclairage automatique que l'on peut activer ou désactiver, et il ne peut pas attaquer les animaux craintifs comme les cerfs, une restriction qui, avant une mise à jour[Quand ?], ne concernait que l'Éclaireur de chamellerie de départ. Cela ne s'applique pas aux Chameliers des autres civilisations.",
+  "Le Chamelier a une attaque de 15 contre la cavalerie (avant armure), ce qui est notablement élevé pour une unité de l'Âge des châteaux. Les unités de chamellerie sont le troisième type d'unité terrestre le plus rapide d'Age of Empires II, derrière seulement la cavalerie légère et les Pillards Shrivamsha. La cavalerie échappe plus facilement aux Piquiers qu'aux Chameliers à cause de leur vitesse : si les Piquiers se contentent souvent de faire fuir la cavalerie, les Chameliers peuvent la poursuivre et l'achever. Employer des Chameliers contre des civilisations tournées vers les unités montées, comme les Berbères, les Francs, les Mongols, les Perses et les Sarrasins, donne souvent d'excellents résultats. L'amélioration en Chamelier lourd à l'Âge impérial les aide à garder le rythme.",
+  "Les Chameliers s'utilisent surtout contre la cavalerie de mêlée ou pour tendre une embuscade à des groupes d'archers montés. Bien que les Piquiers et les Tirailleurs d'élite puissent infliger de lourds dégâts aux archers montés, seuls les Chameliers peuvent les forcer au combat. En raison de la faible armure et de l'attaque de base des Chameliers, ils sont désavantagés face à l'infanterie et aux archers à pied. Ils perdent aussi leur bonus contre le résistant Cataphractaire, qui possède une défense spéciale contre les bonus d'attaque anticavalerie.",
+  "Il faut noter que, même si les Piquiers battent la cavalerie de mêlée de façon rentable, les Chameliers peuvent affronter avec succès la plupart des cavaleries de mêlée en duel, et gagner un combat à nombre égal. Les Chameliers ont tendance à mieux s'en sortir que les Piquiers contre la cavalerie, en portant plus de coups grâce à leur vitesse d'attaque et à leurs points de vie supérieurs. Toutefois, si l'or est rare, il vaut mieux utiliser des Piquiers."
+ ],
+ "historia": [
+  "Le chameau était une monture utile pour les guerriers des régions désertiques du monde, car il se déplaçait vite sur le sable et pouvait rester longtemps sans eau. De plus, les chevaux s'effarouchaient en présence de chameaux. Les Sarrasins firent bon usage des chameaux pendant les croisades : des chameliers surgissaient du désert pour attaquer les avant-postes et les caravanes des croisés, puis s'échappaient vers des terrains que les chevaux ne pouvaient pas traverser."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "L'unité s'appelle Chameau.",
+    "Les Chameaux ont une attaque de base de 5.",
+    "Les Chameaux ont un bonus d'attaque contre la cavalerie de +10.",
+    "Les Chameaux ont besoin de 29 secondes pour être entraînés.",
+    "Les Chameaux ont une vitesse de déplacement de 1,4.",
+    "Les Chameaux ont 4 de champ de vision.",
+    "Les Chameaux font partie de la cavalerie et subissent donc des dégâts bonus des attaques anticavalerie.",
+    "L'amélioration en Chamelier lourd demande 125 secondes.",
+    "Chinois : les Chinois ont accès à la lignée du Chamelier."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Chameaux s'entraînent en 22 secondes.",
+    "Les Chameaux ont une vitesse de déplacement de 1,45.",
+    "Les Chameaux sont retirés de la classe d'armure de cavalerie et placés dans la classe d'armure des navires (désormais appelée classe d'armure des navires et chameaux). Ils subissent donc de nouvelles attaques antinavires (dégâts bonus des navires et des structures défensives) et anti-chameaux, ces dernières étant presque moitié moindres que les attaques anticavalerie. Les Chameaux gagnent aussi un bonus d'attaque de +5 contre cette classe."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Chameaux ont une attaque de base de 6.",
+    "Les Chameaux ont un bonus d'attaque contre la cavalerie de +9.",
+    "L'amélioration en Chameau lourd demande 105 secondes."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "L'armure des navires est divisée en classe d'armure des navires et armure des unités de chamellerie, afin que les navires et les structures défensives soient efficaces uniquement contre les navires, mais pas contre les chameaux. En conséquence, ces bonus d'attaque contre les chameaux sont réduits à 0 et +1, respectivement."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le correctif 5.8, la classe d'armure des Navires de pêche est séparée de la classe d'armure des navires. Les Chameaux ont le même bonus contre la nouvelle classe d'armure que contre la classe d'armure des navires."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "L'unité est renommée Chamelier."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, le champ de vision passe à 5.",
+    "Gurjaras : seul le Chamelier issu de l'amélioration de l'Éclaireur de chamellerie de départ possède la capacité d'éclairage automatique."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjaras : avec la mise à jour 111772, tous les Chameliers possèdent la capacité d'éclairage automatique."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chinois : avec la mise à jour 141935, les Chinois perdent l'accès à la lignée du Chamelier."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, la classe d'armure des Navires de pêche devient redondante et les Chameliers n'ont plus aucun bonus contre elle."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le Chamelier est l'une des rares unités dont la disponibilité dépend strictement de la géographie. Des chameaux ont été utilisés par différentes armées entre la mer Méditerranée et l'Inde, de l'Antiquité à nos jours. On ne sait pas si les Mongols et les Chinois utilisaient des chameaux au combat, mais ils s'en servaient certainement pour le transport, le commerce et l'alimentation.",
+  "Alors que les Chinois ont perdu la lignée du Chamelier, une autre civilisation d'Extrême-Orient, les Khitan, y a accès. Bien que les terres de l'empire Liao ne se prêtent pas à l'élevage de chameaux, les Kara-Khitans qui migrèrent en Asie centrale ont pu en utiliser, mais pas principalement pour la guerre. Les Tangoutes (une autre civilisation de la sphère sinisée, intégrée aux Khitans) ont en revanche historiquement employé des chameaux à la guerre, y compris des catapultes montées sur des chameaux.",
+  "De Rise of the Rajas jusqu'à la sortie de Dynasties of India, le Chamelier était disponible pour toutes les civilisations ayant les styles d'architecture du Moyen-Orient, d'Afrique et d'Asie centrale. Le style d'architecture d'Extrême-Orient était le seul à compter à la fois des civilisations avec Chamelier (Mongols, Chinois) et sans Chamelier (Coréens, Japonais, Vietnamiens).",
+  "Dans Age of Empires II: Definitive Edition, les Byzantins sont passés au style d'architecture méditerranéen, ce qui en fait la seule civilisation à Chamelier de ce style (ou de n'importe quel style d'architecture européen, d'ailleurs).",
+  "Dans Dynasties of India, le Chamelier est aussi partiellement disponible pour le style d'architecture d'Asie du Sud : les Hindoustanis et les Gurjaras y ont accès, mais pas les Bengalis ni les Dravidiens.",
+  "Aucune des civilisations introduites dans The Conquerors et The Forgotten (cette dernière depuis Dynasties of India) n'a accès aux Chameliers (lourds). L'absence de Chameliers dans les extensions suivantes n'est pas notable, puisqu'ils dépendent de la région.",
+  "Les Mongols et les Chinois importaient des chameaux de Bactriane domestiqués, originaires des steppes d'Asie centrale, car le dromadaire à une bosse, plus courant, vient d'Arabie à l'origine. Les deux auraient été montés par les marchands de la route de la soie.",
+  "Bien que le chameau de Bactriane soit originaire de la région du Caucase du Nord et ait été utilisé par les Géorgiens comme par les Arméniens à des fins domestiques et militaires, aucune de ces civilisations n'a accès au Chamelier.",
+  "En jeu, les Mamelouks sarrasins sont représentés montant des chameaux de Bactriane, ce qui est historiquement inexact, car la plupart des Mamelouks montaient des chevaux, et la minorité qui montait des chameaux utilisait des dromadaires. Cette représentation inexacte vient peut-être du besoin des développeurs de distinguer les Mamelouks arabes des Chameliers génériques.",
+  "Les Chameliers sont l'une des trois unités terrestres militaires qui ne produisent pas le son militaire habituel lors de leur création, les autres étant les Trébuchets et les Chameliers incendiaires.",
+  "Le Chamelier produit les mêmes effets sonores que le Chamelier d'Age of Empires.",
+  "Les unités de la lignée du Chamelier sont les seules unités de cavalerie communes sans aucune armure perforante de base.",
+  "Les Coumans sont la seule civilisation qui a accès au Chamelier mais pas au Chamelier lourd.",
+  "Les Coumans sont la seule civilisation qui possède des Chameliers mais qui, techniquement, n'a pas Élevage. Cependant, le bonus de civilisation coumane compense exactement l'absence d'Élevage à l'Âge des châteaux, et plus que compense à l'Âge impérial. Ainsi, toutes les civilisations à Chamelier ont pratiquement accès à Élevage.",
+  "L'effet sonore de la mort des Chameaux est le même que celui de la mort des Imps dans Doom."
+ ]
+}

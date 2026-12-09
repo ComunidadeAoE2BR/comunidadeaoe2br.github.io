@@ -1,0 +1,40 @@
+{
+ "tipo": "unidade",
+ "titulo": "Monaspa",
+ "url": "https://ageofempires.fandom.com/wiki/Monaspa",
+ "visao": [
+  "Die Monaspa ist die Kavallerie-Spezialeinheit der Georgier in Age of Empires II: Definitive Edition - The Mountain Royals. Sie kann ab der Ritterzeit in der Burg ausgebildet werden.",
+  "Monaspas können in der Imperialzeit zu Elite-Monaspas aufgerüstet werden.",
+  "Die Monaspa ist ein besonderer Fall schwerer Kavallerie: Sie hat höheren Angriff, höhere Rüstung und höhere Geschwindigkeit, wobei der Angriff in Gruppen steigt, aber weniger Trefferpunkte. Im Kern ist sie eine „Glaskanone“ und funktioniert ähnlich wie der Leitis. Beide Einheiten können bis zu 22 Angriff erreichen - der Elite-Leitis, wenn 4 oder mehr Reliquien gesammelt wurden, und die Elite-Monaspa in einer Gruppe von 29 oder mehr -, wobei der Elite-Leitis zusätzlich seine rüstungsignorierende Fähigkeit hat. Eine weitere Gemeinsamkeit beider Einheiten sind ihre im Vergleich zu anderer schwerer Kavallerie niedrigen Goldkosten, die es Spielern erleichtern, im 1-gegen-1 mehr von ihnen auszubilden.",
+  "Die Monaspa gehört mit nur vierzehn Sekunden zu den am schnellsten hergestellten Kavallerieeinheiten, gleichauf mit leichterer Kavallerie wie dem Tarkan und dem Ungarischen Husaren, verglichen mit den dreißig Sekunden sowohl des Berittenen Spähers als auch der Ritter-Linie. Daher ist eine Monaspa-Produktion in der Burg etwas besser als zwei Ritter-Produktionen im Stall. Diese Hilfe ist wichtig, da die Monaspa wegen ihrer Fähigkeit in Massen auftreten muss, um effektiver zu sein. Es ist jedoch ebenfalls brauchbar, zuerst Ritter zu bauen und dann Monaspas beizumischen, da der Ritter die Monaspa ebenfalls verstärkt (selbst aber weder von ihr noch von sich verstärkt wird).",
+  "Die Monaspa soll eine andere Rolle erfüllen als die Ritter-Linie, die mehr Trefferpunkte, aber eine niedrigere Nahkampfrüstung hat und etwas langsamer ist. Während die zusätzliche Nahkampfrüstung der Monaspa gegen Einheiten mit großen Angriffsboni, wie die von Pikenier, Kamelreiter, Mameluck und Genueser Armbrustschütze (die beiden Letzteren sind wegen ihrer Fernangriffe wirksamer), nicht hilft, zermalmt die Monaspa jede Einheit mit ihrem höheren Angriff, der gegenüber der Ritter-Linie um bis zu +6 höher sein kann (+2 Basis, bis zu +4 mit ihrer Fähigkeit). Selbst wenn kein Bonusschaden im Spiel ist, tut sich die Monaspa gegen Bogenschützen schwer, da sie im Vergleich zum Ritter nicht genug Schaden einstecken kann. Die Monaspa ist also darauf spezialisiert, Schaden auszuteilen (Nahkampf), während die Ritter-Linie besser darin ist, Schaden einzustecken, besonders gegen Bogenschützen. Ritter und Monaspas sollten bei den Georgiern jedoch nicht für sich genommen betrachtet werden, da mehrere Boni für sie wirken. Erstens regenerieren sie 10 oder 15 Trefferpunkte pro Minute, wodurch beide Einheiten ihren Wert besser behalten, denn als schnelle Einheiten können sie leicht einen Kampf verlassen und sich in Sicherheit bringen. Zweitens erleiden georgische Einheiten auf höherem Gelände weniger Schaden, was die Verteidigung von einem Hügel aus erleichtert. Drittens nehmen sie mit erforschter Aznaui-Kavallerie -20 % Bevölkerung ein. Letzteres hilft, den Nachteil bei den Trefferpunkten auszugleichen (Monaspas haben von Natur aus weniger Trefferpunkte, während den georgischen Rittern die Aufwertung zum Paladin fehlt).",
+  "Die Elite-Aufwertung gibt +10 Trefferpunkte, +2 Nahkampfrüstung, +2 Angriff und +1 Sichtweite. Sie verstärkt weder die Fähigkeit noch vergrößert sie die Reichweite der Aura.",
+  "Monaspas tun sich weiterhin schwer gegen Nahkampfeinheiten mit roher Kraft wie den Deutschritter, den Bojar (wobei Monaspas Bojaren bei gleichen Ressourcen besiegen können), den Kriegselefanten, den Leitis und dravidische Infanterie mit Wootz-Stahl. Die Einheit tut sich wegen ihrer niedrigeren Trefferpunkte gegen Bogenschützen schwer, hat aber dennoch eine ordentliche Durchschlagsrüstung (anders als der Leitis), und in voller Masse ab 29 Einheiten können voll aufgerüstete Elite-Monaspas Arbalestenschützen ohne Kettenhemd f. Bogenschütz. in zwei Treffern töten. Auch wenn sie gegen Fernangriffe kürzer durchhalten, können sie diese wegen ihrer günstigeren Kosten in größerer Zahl überwältigen und richten mehr Schaden an, wenn sie ihre Ziele erreichen. Gegen Konter-Einheiten schneiden Monaspas schlechter ab als andere Kavallerieeinheiten. Zum Beispiel können Hellebardiere sie in 3 Treffern erschlagen."
+ ],
+ "historia": [
+  "David IV. (reg. 1089-1125), auch David der Erbauer oder Dawit IV. Aghmaschenebeli genannt, führte in den Jahren 1118-1120 Reformen im Militär und in der Verwaltung Georgiens durch. Dazu gehörte die Einrichtung einer königlichen Elitegarde und einer Haustruppe, die als „Mona-Spa“ bekannt war und aus niederem Adel und Söldnern bestand."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "(Elite-)Monaspas haben 75 (90) Trefferpunkte, werden in 11 Sekunden ausgebildet, und für zusätzlichen Angriff werden alle 5 Einheiten in der Nähe benötigt."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 107882 werden (Elite-)Monaspas in 14 Sekunden ausgebildet, und für zusätzlichen Angriff werden alle 7 Einheiten in der Nähe benötigt.",
+    "Mit Update 125283 haben (Elite-)Monaspas 70 (80) Trefferpunkte."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die einzigartige Fähigkeit der Monaspa, in Gruppen stärker zu sein, entspricht der der Fenriswolf-Brut der Nordmänner in Age of Mythology sowie des Tashunke-Pirschers der Lakota, der Staatsmilizsoldaten der Vereinigten Staaten und der Pavisiers, Pikeniere und Hellebardiere der Italiener, nachdem die Heimatstadtkarte Römische Taktik gesendet wurde, in Age of Empires III.",
+  "In einer Gruppe von 29 oder mehr kann die voll aufgerüstete Elite-Monaspa bis zu 22 Angriff erreichen, den dritthöchsten Angriff unter den Nahkampfeinheiten im Spiel, gleichauf mit dem Elite-Shotelkrieger und dem Elite-Leitis mit 4 gesammelten Reliquien.",
+  "Im Ruhezustand hat die Monaspa eine sehr ähnliche Gestalt wie der Leitis.",
+  "Die Monaspa ist die zweitgünstigste der schweren Kavallerieeinheiten im Spiel und kostet nur 105 Ressourcen, womit sie mit mittelschweren Kavallerieeinheiten wie dem Coutilier mit 110 Ressourcen und dem Keshig mit 100 Ressourcen konkurriert. Der Titel der günstigsten schweren Kavallerieeinheit geht, umstritten, an die polnische Ritter-Linie mit Szlachta-Privilegien, die dadurch nur 90 Ressourcen kostet, der aber Paladin und Plattenpanzer für Pferde fehlen, was sie in der Imperialzeit „leichter“ macht.",
+  "Der Schild der Monaspa ist auch das Symbol der georgischen Zivilisation.",
+  "Seit ihrer Einführung war die Monaspa oft der Hauptgrund dafür, dass die Georgier in den meisten Turnieren häufig gebannt werden, dank mehrerer Vorteile gegenüber anderen Kavallerie-Spezialeinheiten (Selbstregeneration, günstigste unter den in Burgen ausgebildeten schweren Kavallerieeinheiten, noch weniger Schaden als andere bei Kämpfen auf höherem Gelände, weniger Bevölkerungsplatz mit Aznaui-Kavallerie, hohe Nahkampfrüstung und ordentliche Durchschlagsrüstung, schneller als die Ritter-Linie, bis zu +4 Angriff in Massen bei bereits hohem Basisangriff und kürzere Ausbildungszeit als andere Kavallerie-Spezialeinheiten), bis zu dem Punkt, dass allein eine große Armee voll aufgerüsteter Elite-Monaspas ausreichte, um große Schlachten zu gewinnen, selbst gegen Armeen aus Einheiten gegen Kavallerie wie Hellebardieren und Schweren Kamelreitern (bei der Veröffentlichung gab es sogar einen Fehler, durch den massierte Monaspas gegen Kameleinheiten mehr Schaden verursachten, als sie sollten). Aus diesem Grund war die Monaspa Gegenstand verschiedener Änderungen: längere Ausbildungszeit, mehr benötigte Einheiten für den Angriffsbonus und eine Verringerung der Trefferpunkte."
+ ]
+}

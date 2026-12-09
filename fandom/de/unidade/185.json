@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Slinger (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Slinger_(Age_of_Empires_II)",
+ "visao": [
+  "Der Schleuderer ist eine Bogenschützeneinheit zu Fuß in Age of Empires II HD: The Forgotten. Er kann am Schießstand ausgebildet werden, sobald die Ritterzeit erreicht ist. Er ist eine regionale Einheit der südamerikanischen Zivilisationen, nämlich der Inka, Mapuche, Muisca und Tupi. Schleuderer können nicht aufgerüstet werden.",
+  "Vor The Last Chieftains war er die zweite Spezialeinheit der Inka, die erste war der Kamayuk.",
+  "Schleuderer sind Bogenschützen zu Fuß mit niedrigem Basisangriff und einer Mindestreichweite über null. Sie sind Einheiten gegen Infanterie und gegen Mönche. Sie sind in der ersten Rolle nicht so stark wie Handkanoniere und in der zweiten nicht so stark wie Leichte Kavallerie. Für die südamerikanischen Zivilisationen ist der Schleuderer jedoch der einzige Konter gegen diese Einheitentypen, wobei die Bogenschützen der Tupi gegen alle Einheiten wirklich gut sein können.",
+  "Außerdem haben Schleuderer einen Angriffsbonus gegen Belagerungseinheiten, obwohl Belagerungseinheiten mit Fernangriff selbst ein Konter gegen Bogenschützen zu Fuß sind. Das Duell hängt daher vom Mikromanagement ab. Sicher ist, dass sie ein guter Konter gegen Belagerungseinheiten ohne Fernangriff sind, nämlich die Linien der Rammböcke, Gepanzerten Elefanten und Belagerungstürme, da diese Belagerungseinheiten kaum Schaden anrichten können, sowie gegen Triboks, da diese gegen Einheiten wenig treffsicher sind. Orgelkanonen sind eine besondere Bedrohung für sie, da sie Bonusschaden gegen die Rüstungsklasse Plänkler verursachen.",
+  "Dass Schleuderer Billigeinheiten sind, hilft ihnen auch im späten Spiel, kann in der frühen Ritterzeit aber zum Engpass werden.",
+  "Wie Plänkler haben sie eine Mindestreichweite, was bedeutet, dass sie von Kavallerie und sogar von schneller Infanterie leicht ausgenutzt werden können. Die Inka können dieses Problem mit der Erforschung der Andenschleuder in der Burg abmildern. Ihre Geschosse bewegen sich langsamer als die des Handkanoniers und der meisten Bogenschützen. Das macht es schwerer, sie intensiv per Mikromanagement zu steuern, und macht sie anfälliger für Bogenschützen eines geschickten Gegners. Anders als die Geschosse des Handkanoniers werden die Geschosse von Schleuderern jedoch von der Ballistik beeinflusst.",
+  "Die Schleuderer sind außerdem der einzige Konter gegen Stoßinfanterie, den die südamerikanischen Zivilisationen haben. Stoßinfanterie ist jedoch schnell und kann den Abstand leicht schließen und zurückschlagen. Die Linie der Champi-Späher hat zwar einen ordentlichen Basisangriff und für Infanterie gute Geschwindigkeit, erhält aber nur einen dürftigen Angriffsbonus von +1 gegen Stoßinfanterie, der durch ihre im Vergleich zum Langschwertkämpfer und darüber niedrigere Nahkampfrüstung leicht aufgewogen wird. Dennoch sollte eine gute Kombination aus Champi-Kriegern und Schleuderern gegen Stoßinfanterie gut sein, da die Ersteren stark darin sind, Schaden einzustecken, und die Letzteren stark darin, Schaden auszuteilen.",
+  "Jede Zivilisation, die sie einsetzen kann, hat Besonderheiten, die ihr nützen, wodurch sich ihr Einsatz unterscheidet:",
+  "Schleuderer kosten in der Ritter- bzw. Imperialzeit 25 %/30 % weniger Nahrung und kosten somit nur 38/35 Nahrung, wodurch sie früher erschwinglich sind. Sie profitieren außerdem stark von beiden einzigartigen Technologien: Die Andenschleuder entfernt ihre Mindestreichweite und gibt +1 Angriff, und Stoffschilde geben +1/+1 Rüstung. Dadurch schlagen sich Schleuderer der Inka besser gegen Einheiten im Nahbereich, richten gegen andere Einheiten mehr Schaden an und erleiden weniger Schaden. Schleuderer der Inka sind möglicherweise die besten und vielseitigsten unter den südamerikanischen Zivilisationen, da sie kosteneffizient sind und für jede Situation gute Aufwertungen haben; sie sind der Schlüssel, um Kamayuks und Champi-Krieger vor anderer Infanterie und Belagerungswaffen zu schützen.",
+  "Schleuderer der Mapuche erhalten in der Ritter- bzw. Imperialzeit 10/15 zusätzliche Trefferpunkte und sind damit die widerstandsfähigsten von allen. Sie können mit Malón außerdem durchdringenden Schaden verursachen. Das macht Schleuderer der Mapuche zu den besten im Umgang mit Infanteriegruppen und gleichzeitig zu den robustesten. Der fehlende Armschutz verringert allerdings ihren Schadensausstoß und begrenzt ihre Reichweite, sodass sie zum Beispiel von Onagern übertroffen werden, was sie im Umgang mit Belagerungswaffen zu den schwächsten macht. Trotzdem sind Schleuderer wohl die beste Einheit gegen Infanterie, die die Mapuche haben, und helfen, ihre berittenen Einheiten und ihre Infanterie zu schützen.",
+  "Schleuderer der Muisca erhalten in der Ritter- bzw. Imperialzeit +2/+3 Nahkampfrüstung und erleiden dadurch insgesamt weniger Schaden von Nahkampfeinheiten. In der Imperialzeit fehlt Schleuderern der Muisca wegen des fehlenden Kettenhemds f. Bogenschütz. jedoch +2 Durchschlagsrüstung, und sie haben gegenüber Schleuderern der Inka nur +1 Nahkampfrüstung, wodurch sie gegen die meisten Fernangriffe weit schwächer sind. Dafür können sie in nahegelegenen Siedlungen Trefferpunkte regenerieren und erhalten nach der Erforschung von Huaracas +1 Reichweite und werden 50 % schneller ausgebildet. Mit der zusätzlichen Reichweite haben Schleuderer der Muisca dieselbe Reichweite wie Onager mit Belagerungsingenieuren und übertreffen Schwere Skorpione mit Belagerungsingenieuren, wodurch sie die besten Schleuderer im Umgang mit Belagerungswaffen sind.",
+  "Schleuderer der Tupi geben beim Tod 15 % ihrer Kosten zurück, was ihnen im Grunde einen Rabatt verschafft, und feuern mit Caciques 25 % schneller; insgesamt sind sie am besten darin, Schaden zu verursachen, besonders gegen Infanterie, Mönche und Belagerungswaffen. Die Rolle der Schleuderer gegen Infanterie ist bei ihnen jedoch weit weniger bedeutend als bei den anderen Zivilisationen, da die Bogenschützen der Tupi zu Fuß sehr gut gegen Infanterie sind, besonders ihre einzigartigen Schwarzholz-Bogenschützen."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Schleuderer sind eine Spezialeinheit der Inka und haben daher die Rüstungsklasse der Spezialeinheiten.",
+    "Schleuderer haben 40 Trefferpunkte, einen Angriff von 5 und kosten 30 Nahrung, 40 Gold.",
+    "Schleuderer profitieren nicht vom Daumenring.",
+    "Schleuderer haben Angriffsboni von +10, +3 und +1 gegen Infanterie, Rammböcke und Speerkämpfer und keine Angriffsboni gegen Belagerungswaffen und Mönche.",
+    "Schleuderer haben 0 Basis-Bekehrungswiderstand.",
+    "Inka: Schleuderer erfordern eine Burg, um am Schießstand verfügbar zu sein.",
+    "Inka: Kuriere geben Schleuderern +10 % Bewegungsgeschwindigkeit."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Schleuderer haben ein neues Aussehen erhalten.",
+    "Inka: Schleuderer erfordern keine Burg mehr.",
+    "Inka: Kuriere geben Schleuderern +1 Nahkampf- / +2 Durchschlagsrüstung statt +10 % Bewegungsgeschwindigkeit."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Schleuderer haben einen Angriff von 4.",
+    "Inka: Kuriere wurden in Stoffschilde umbenannt."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 73855 wurde die interne Umsetzung des Daumenrings sauberer und einfacher gestaltet. Als Nebeneffekt profitieren Helden und Schleuderer davon. Diese Änderung wurde in den Patchnotizen nicht erwähnt. Mit Update 81058 wurde dies rückgängig gemacht und als Fehlerbehebung eingestuft.",
+    "Mit Update 81058 kosten Schleuderer 40 Nahrung, 40 Gold, um den Nahrungsrabatt-Bonus der Inka auszugleichen.",
+    "Inka: Mit Update 81058 gibt die Andenschleuder Schleuderern zusätzlich +1 Angriff."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Schleuderer wurden mit Update 169123 überarbeitet:",
+    "Schleuderer sind eine regionale Einheit der südamerikanischen Zivilisationen und verlieren daher die Rüstungsklasse der Spezialeinheiten. Stattdessen erhalten sie die Rüstungsklasse Plänkler.",
+    "Schleuderer haben 35 Trefferpunkte und kosten 70 Nahrung, 10 Holz.",
+    "Schleuderer haben Angriffsboni von +4, +4, +3 und +1 gegen Infanterie, Mönche, Belagerungswaffen und Speerkämpfer und keinen Angriffsbonus gegen Rammböcke.",
+    "Inka: Stoffschilde geben nur +1 Nahkampf- / +1 Durchschlagsrüstung.",
+    "Mit Update 177723 kosten Schleuderer 50 Nahrung, 25 Holz, und ihre minimale und maximale Bekehrungszeit wird um 2 erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Schleuderer ist die zweite Spezialeinheit, die zu einer regionalen Einheit umgebaut wurde; die erste war der (Elite-)Elefantenbogenschütze.",
+  "Das Design des Schleuderers wurde möglicherweise teilweise von Guamán Pomas Darstellung von Pachacuti als solchem inspiriert.",
+  "Historisch waren Schleuderer gewöhnliche Plänkler, die nicht nur von den Inka, sondern auch von den Azteken und Maya sowie verschiedenen anderen mesoamerikanischen Zivilisationen aufgestellt wurden; Adlerkrieger waren dagegen den Azteken vorbehalten. Dennoch zogen die Entwickler manchmal spielerische Überlegungen der historischen Genauigkeit vor, was zur Einzigartigkeit der Schleuderer und zur Allgemeingültigkeit des Adlerkriegers im Spiel führte. Mit The Last Chieftains steht der Schleuderer neben den Inka auch den Mapuche, Muisca und Tupi zur Verfügung.",
+  "Der Schild des Schleuderers, Hualcanca genannt, ähnelt dem Symbol der Zivilisation der Inka.",
+  "Mit Update 81058 erhalten Schleuderer nach der Erforschung der Chemie ein Feuergeschoss."
+ ]
+}

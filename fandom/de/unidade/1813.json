@@ -1,0 +1,36 @@
+{
+ "tipo": "unidade",
+ "titulo": "Savar",
+ "url": "https://ageofempires.fandom.com/wiki/Savar",
+ "visao": [
+  "Der Savar ist eine schwere Kavallerieeinheit in Age of Empires II: Definitive Edition - The Mountain Royals, die nur den Persern zur Verfügung steht. Der Savar ist eine einzigartige Aufwertung des Chevaliers, ersetzt den Paladin und erfüllt eine ähnliche Rolle.",
+  "Savars gehören zu den stärksten Einheiten. Eine große Gruppe kann jede schlecht vorbereitete Stadt oder Armee mühelos zerstören, doch Savars werden weiterhin durch die üblichen Maßnahmen gegen Kavallerie gekontert. Im Zweikampf können Savars Hellebardiere erschlagen, verlieren dabei aber deutlich an Kosteneffizienz und unterliegen Schweren Kamelreitern sowohl in der Bevölkerungs- als auch in der Kosteneffizienz. Savars sind wegen ihrer hohen Goldkosten und der fehlenden Ketzerei der Perser anfällig für gegnerische Mönche.",
+  "Belagerungswaffen sind in den meisten Situationen wirkungslos gegen Savars, doch bei vorsichtigem Einsatz können Onager sehr viel Schaden anrichten. Setzt man Savars hingegen gegen gewöhnliche Infanterie, Bogenschützen, Belagerungseinheiten und ahnungslose Städte ein, beherrschen sie das Schlachtfeld. Dennoch sollten Savars immer mit Vorsicht eingesetzt werden, da Fehler beim Einsatz dieser Einheiten sehr teuer werden können.",
+  "Savars sind den Chevaliers deutlich überlegen, mit +25 Trefferpunkten, +2 Nahangriff und +1/+2 Rüstung. Im Vergleich zum Paladin, den er ersetzt, opfert der Savar 15 Trefferpunkte im Tausch gegen +1/+1 Rüstung, +2 Angriff gegen Bogenschützen und eine bessere Feuerrate (er greift so schnell an wie der Chevalier). Schließlich sind Savars deutlich leichter aufzurüsten: Sie kosten nur 1.200 Nahrung, 600 Gold gegenüber 1.300 Nahrung, 750 Gold beim Paladin, und die Aufwertung dauert 160 Sekunden, 10 Sekunden schneller als die Aufwertung zum Paladin. Anders als der Paladin kann ein voll aufgerüsteter Savar Arbalestenschützen ohne die Aufwertung Kettenhemd f. Bogenschütz. in zwei statt drei Treffern töten (dank des Angriffsbonus) und hält 83 statt 60 Arbalestenschüsse aus, wodurch Savars viel besser mit gegnerischen Bogenschützeneinheiten zurechtkommen. Genueser Armbrustschützen (mit großem Angriff gegen Kavallerie), Kompositbogenschützen (deren Angriff die Durchschlagsrüstung ignoriert) und Bolasreiter (die einen Angriffsbonus gegen Kavallerie haben und fesseln können) können für den Savar jedoch eine große Bedrohung darstellen."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Ursprünglich hatten Savars +3 Angriff gegen Bogenschützen und erzeugten 5 Gold für jede getötete Militäreinheit. Die Erforschung der Aufwertung zum Savar dauert 150 Sekunden.",
+    "Mit Update 99311:",
+    "Savars haben +2 Angriff gegen Bogenschützen.",
+    "Savars erzeugen beim Töten von Militäreinheiten kein Gold mehr.",
+    "Die Erforschung der Aufwertung zum Savar dauert 160 Sekunden.",
+    "Die Aufwertung zum Savar kostet 1.000 Nahrung, 600 Gold."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015 kostet die Aufwertung zum Savar 1.200 Nahrung, 600 Gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Savar basiert auf dem sassanidischen Aswaran, der auch die Grundlage des byzantinischen Kataphrakten ist. Der Erstere ist jedoch widerstandsfähig gegen Bogenschützen, während der Letztere stark gegen Infanterie ist und widerstandsfähig gegen Angriffe gegen Kavallerie.",
+  "Sprite-Dateien für das Modell des Savar waren bei der ersten Veröffentlichung der Definitive Edition zunächst Teil der Spieldateien, wurden anschließend entfernt und erst als diese Einheit wieder hinzugefügt.",
+  "Das Aussehen des Savar ähnelt dem des Kataphrakten sowie dem des Zenturios, der ebenfalls widerstandsfähig gegen Bogenschützen ist."
+ ]
+}

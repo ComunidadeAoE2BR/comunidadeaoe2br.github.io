@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "L'Archer de feu est la première unité unique des Wu dans Age of Empires II: Definitive Edition - The Three Kingdoms. C'est une unité d'archer à pied anti-bâtiment et anti-navire qui peut être entraînée au Château dès l'Âge des châteaux. Lorsqu'il attaque des navires et des bâtiments, il a une très longue portée. Contre les unités, sa portée est plus courte, mais il tire plusieurs flèches qui infligent aussi des dégâts de zone, sans tir allié.",
+  "Les Archers de feu peuvent être améliorés en Archers de feu d'élite à l'Âge impérial.",
+  "Les Archers de feu sont la seule unité de l'Âge des châteaux capable de surpasser en portée même les Châteaux et les tours améliorés. Combiné à leur bonus d'attaque contre les bâtiments et à leur technologie unique Tact. Falaise rouge, cela offre aux Wu la possibilité unique d'assiéger des fortifications dès l'Âge des châteaux en restant relativement à l'abri. Ils restent capables de le faire à l'Âge impérial, mais avec la présence des Trébuchets et consorts, c'est en général moins marquant.",
+  "Pour compenser, ils sont moins efficaces en combat classique, et seront nettement moins bons qu'un nombre égal d'Arbalétriers ou d'Arbalétriers lourds dans la plupart des affrontements."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Les Archers de feu (d'élite) ont 4 (5) d'attaque perforante.",
+    "Ils infligent +3 (+4) dégâts contre les Navires de pêche."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123 :",
+    "Les Archers de feu (d'élite) ont 5 (6) d'attaque perforante.",
+    "Ils perdent le bonus d'attaque contre les Navires de pêche."
+   ]
+  }
+ ],
+ "trivia": [
+  "Il utilise son attaque anti-bâtiment contre tous les animaux.",
+  "Si les Archers de feu et les Lou chuan ont tous deux plusieurs types d'attaque, les Archers de feu utilisent leur attaque anti-bâtiment contre les navires et leur attaque anti-unité contre toutes les unités de siège, tandis que les Lou chuan utilisent leur attaque anti-unité contre les navires et leur attaque anti-bâtiment contre les armes de siège mécaniques."
+ ]
+}

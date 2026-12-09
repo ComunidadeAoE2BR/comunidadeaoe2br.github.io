@@ -1,0 +1,35 @@
+{
+ "tipo": "unidade",
+ "titulo": "Rocket Cart",
+ "url": "https://ageofempires.fandom.com/wiki/Rocket_Cart",
+ "visao": [
+  "Roket Arabası, Age of Empires II: Definitive Edition'ın 141935 güncellemesiyle getirilen bir barutlu kuşatma silahıdır. Kale Çağı'ndan itibaren Kuşatma Atölyesi'nde eğitilebilir ve ona sahip medeniyetler için Mancınık'ın yerini alıp onun işlevini görür. Dromon gibi (ve Chu Ko Nu'nun aksine) hedeflenen bölgeye birkaç ana mermi atar ve Alan Etkili hasar verir. İmparatorluk Çağı'nda Ağır Roket Arabası'na yükseltilebilir.",
+  "Çinliler, Curçenler, Hıtaylar ve Koreliler'in kullanabildiği bölgesel bir birliktir.",
+  "Roket Arabası Mancınık'a benzer bir rol üstlenir; menzilden birlik gruplarıyla savaşmaya uygundur ve ayrıca orta derecede bina karşıtıdır. Mancınık'a kıyasla Roket Arabası, saldırıları zırhı aştığı için zırhlı birlik gruplarına karşı belirgin biçimde daha iyi hasar verir ve biraz daha hızlı ateş eder. Ancak birçok zayıf saldırıya bu bağımlılık, Taşçılık'a sahip binalara karşı Roket Arabası'nı daha az etkili kılar; çünkü Taşçılık her mermi için bina karşıtı bonus hasarı fiilen yok sayar ve zırhı yok sayan etki binalarda işe yaramaz. Bu nedenle birliğin hasar çıkışını karşılaştırmak büyük ölçüde birlik zırhına bağlıdır; Roket Arabası daha hızlı yeniden dolduğu için hesap daha da karmaşıklaşır.",
+  "Hasar çıkışını bir kenara bırakırsak Roket, Mancınık'a kıyasla genel olarak daha pahalı bir yükseltme maliyetine (ama yiyecekten çok odun ağırlıklı), -5 can puanına, +%15 üretim hızına, -0,5 kare (%-16,6) minimum menzile ve barut zırh sınıfına sahiptir. Barut zırh sınıfı, Condottiero ve Kanatlı Hüssar'ı dikkat edilmesi gereken büyük tehditler yapar.",
+  "İmparatorluk Çağı'ndaki Ağır Roket Arabası'nın aksine, Kale Çağı Roket Arabaları için medeniyete özgü tek kayda değer fark, Kuşatma Mühendisleri'ne daha erken erişimi olan ve Görüş Alanı geliştirilmiş Curçenler'dedir. Kale Çağı'ndaki bu +1 menzil, Roket Arabası'nın Keskin Ok'lu tüm sıradan okçuları ve Kale Çağı'ndaki kuşatma birliklerini menzil dışında bırakmasına olanak tanıması bakımından potansiyel olarak önemlidir. Menzile yalnızca Khmer müttefikli Akrepler, Briton yaya okçuları ile Aztek ve Briton Akıncıları ulaşabilir."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Roket Arabası 130 odun, 155 altına mal olur.",
+    "Ağır Roket Arabası yükseltmesi 800 odun, 750 altına mal olur.",
+    "153015 güncellemesiyle Ağır Roket Arabası yükseltmesinin maliyeti 800 odun, 600 altına düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Roket Arabası 135 odun, 155 altına mal olur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Barutlu bir birlik olarak Roket Arabası, patlayıcı mermiler kullanmasına rağmen Kimya'dan yararlanmaz.",
+  "Roket Arabası, erken dönem bir Çin çok namlulu roketatar türü olan tarihsel \"arı yuvası\" (Çince: 一窝蜂 / 一窩蜂; Yīwōfēng) silahına dayanır. Adı, düşman düzenlerini bunaltmak için kullanılan kümelenmiş ateş oku yağmuruna atıfta bulunur. Aynı şekilde Koreliler de hwacha adı verilen benzer bir silah kullandı.",
+  "Arı Yuvası, Age of Empires IV'te de yer alır.",
+  "Curçenler ve Hıtaylar kampanyalarda oynanabilir şekilde yer almadığı için Roket Arabası ve yükseltmesi yalnızca üç Tarihî Savaş'ta kullanılabilir; ikisi Çinliler, biri Koreliler için."
+ ]
+}

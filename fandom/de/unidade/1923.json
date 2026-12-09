@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mounted Trebuchet",
+ "url": "https://ageofempires.fandom.com/wiki/Mounted_Trebuchet",
+ "visao": [
+  "Der Montierte Tribok ist die zweite einzigartige Einheit der Kitan in Age of Empires II: Definitive Edition - The Three Kingdoms. Er ist eine Belagerungseinheit auf Kamelen mit einem Flächenangriff von langer Wirkungsdauer. Er kann in der Waffenschmiede ausgebildet werden, sobald die Imperialzeit erreicht ist. Er hat keine Elite-Verbesserung. Die Einheit ähnelt in ihrer Funktion einer Belagerungskanone, obwohl sie ein Tribok ist. Anders als der Tribok und wie die Belagerungskanone greifen sie gegnerische Einheiten vorrangig vor Gebäuden an.",
+  "Montierte Triboks betrachtet man am besten als Alternative zur Belagerungskanone. Sie eignen sich besser gegen Einheiten als gegen Gebäude, da sie Burgen nicht an Reichweite übertreffen können und nur einen schwachen Bonusschaden gegen Gebäude haben. Ihr Explosionsradius, der anhaltende Feuerschaden und die ordentliche Beweglichkeit machen sie wirksam gegen andere Belagerungseinheiten. Da sie als schwere Belagerung zählen, werden sie aber leicht ausgeschaltet, wenn eine gegnerische Belagerungskanone oder ein Onager sie trifft. Dank der höheren Geschwindigkeit im Vergleich zur Belagerungskanone sind sie jedoch leichter zu steuern. Sie profitieren auch von den Rüstungstechnologien der Kavallerie, wodurch gegnerische Bogenschützen sie nur schwer erledigen können; Mangudai sind wegen ihres Angriffsbonus eine Ausnahme. Anders als die meisten Belagerungseinheiten sind sie mit ihren fünf Nahkampfrüstung nicht sehr anfällig gegen Nahkampfeinheiten, doch Einheiten mit hohem Schaden wie Schwere Kamelreiter, Hellebardiere und Ungarische Husaren aufgrund ihrer Angriffsboni sowie Paladine und Elitekämpfer aufgrund ihres hohen Grundangriffs können sie leicht töten. Ihre für Belagerungseinheiten hohe Nahkampfrüstung ist daher vor allem gegen schwächere Einheiten wie Husaren und Karambitkämpfer nützlich.",
+  "Montierte Triboks brauchen Chemie nicht, um freigeschaltet zu werden, und haben daher in der frühen Imperialzeit einen großen Vorteil, um Angriffe von Belagerungswaffen aus sicherer Entfernung zurückzudrängen. Da sie Nahrung statt Holz kosten, wird die Produktion für Spieler mit kleinerer Wirtschaft jedoch zum Engpass."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Ursprünglich profitierte der Montierte Tribok nicht von Teamboni, die sich auf Kameleinheiten beziehen. Mit dem Update 153015 wurde das behoben."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit dem Update 162286 wurde die Fläche des anhaltenden Feuers von 0,65 auf 0,7 Felder und seine Dauer von 8 auf 10 Sekunden erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Montierte Tribok ist ausdrücklich davon ausgeschlossen, Nahkampfangriff durch die Technologien der Schmiedekunst-Linie zu erhalten, obwohl er als Kavallerieeinheit Nahkampfschaden verursacht.",
+  "Montierte Triboks profitieren auch nicht von der Ordo-Kavallerie, da ihnen die Eigenschaften fehlen, die anderen Kavallerieeinheiten helfen, von der Technologie zu profitieren.",
+  "Wird der Montierte Tribok über den Szenario-Editor einer Zivilisation mit Zuchtauswahl gegeben, erhält er +20 Trefferpunkte.",
+  "Gegnerische KI-Einheiten versuchen nicht, den Geschossen von Montierten Triboks auszuweichen, anders als bei ähnlichen Belagerungseinheiten wie Triboks, der Belagerungskanonen-Linie, der Mangen-Linie usw. Das liegt daran, dass er wie der Mameluck eine Nahkampf-Kavallerie mit Projektilen ist und keine Belagerungswaffe.",
+  "Die einzigartige Einheit ist nicht kitanischen Ursprungs. Stattdessen geht der Montierte Tribok auf das tangutische Militärregiment Boxi (泼喜, 潑喜) zurück, dessen Soldaten Kamele mit kleinen Katapulten oder langen Stabschleudern auf dem Rücken einsetzten.",
+  "Die einzigartige Einheit ist eines der beiden Elemente der tangutischen Zivilisation, die in die Kitan aufgenommen wurden (das andere ist das Design der Burg)."
+ ]
+}

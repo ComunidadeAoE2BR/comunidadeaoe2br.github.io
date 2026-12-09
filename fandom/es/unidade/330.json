@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Camel Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Camel_Rider",
+ "visao": [
+  "El Jinete de camello pesado (llamado Camello pesado antes de la Definitive Edition) es una unidad de caballería de Age of Empires II que se mejora a partir del Jinete de camello en el Establo una vez alcanzada la Edad Imperial. Destaca al combatir contra otra caballería, pero por lo demás es bastante ineficaz. Todas las civilizaciones que tienen acceso a los Jinetes de camello, salvo los Cumanos, pueden mejorarlos a Jinetes de camello pesado, pero la mejora a Jinete de camello imperial es exclusiva de los Indostanos.",
+  "Los Jinetes de camello pesado gurjara se consideran unidades exploradoras, por lo que tienen una habilidad especial de exploración automática que se puede activar y desactivar, y tampoco pueden atacar animales de caza tímidos como los ciervos, algo que antes de una actualización[¿Cuándo?] era una restricción solo del Explorador a camello inicial. Nada de esto se aplica a los Jinetes de camello pesado de otras civilizaciones.",
+  "Los Jinetes de camello pesado son un gran contraataque a la caballería enemiga. Rinden mejor en combate que el Alabardero, ya que infligen cantidades de daño similares pero son mucho más resistentes. Además, a diferencia de los Alabarderos, pueden forzar enfrentamientos contra la caballería enemiga. También se desempeñan bien contra los arqueros montados enemigos gracias a su daño adicional, algo que la línea del Alabardero no puede hacer. Las unidades de camello son el segundo tipo de unidad terrestre más rápido del juego, solo superado por la Caballería ligera. Sin embargo, la línea del Lancero tiene una bonificación de ataque adicional contra elefantes (de cerca de +100%), y además una penalización menor contra camellos (-20% para la línea del Lancero, mientras que la línea del Jinete de camello tiene -50%). Por ello, la línea del Lancero es mejor contra unidades de caballería que no sean de caballos. Contra arqueros montados, la línea del Lancero es propensa a las tácticas de golpear y huir (salvo por los Arqueros en elefante de élite), y por eso deben usarse Jinetes de camello contra ellos. Sin embargo, la mayoría de las veces la decisión de qué unidad usar la determina el árbol tecnológico de la civilización, ya que la mayoría de las civilizaciones con Jinete de camello o bien no tienen Alabarderos (los Gurjara y los Turcos ni siquiera tienen el Piquero) o bien sus Alabarderos carecen de tecnologías clave.",
+  "Como tienen muy poca armadura y un ataque base bajo, no son eficaces contra nada que no sean unidades montadas, por lo que conviene no enviarlos contra arqueros a pie ni contra infantería. Los Jinetes de camello también son ineficaces contra edificios y reciben daño adicional de las estructuras defensivas (sobre todo antes de The African Kingdoms). Además, tienen un costo bastante elevado de 55 de comida y 60 de oro, sobre todo en comparación con el barato Alabardero.",
+  "En comparación con su predecesor, el Jinete de camello pesado tiene +20 puntos de vida, +1 de ataque y +9 de daño adicional anticaballería. Esto último en particular hace que esta mejora sea fundamental contra la caballería enemiga, y su costo económico hace que valga la pena conseguirla antes que otras tecnologías.",
+  "Una comparación directa no resulta útil, ya que las unidades son demasiado distintas. Por ello, esta sección ayuda a decidir qué unidad es mejor contra los distintos tipos de unidad."
+ ],
+ "historia": [
+  "El camello pesado era un guerrero y jinete de camello especialmente experimentado que llevaba algo de armadura. Lo usaban las civilizaciones del desierto de Oriente Medio que luchaban contra los arqueros del Imperio bizantino y contra los arqueros a caballo que atacaban desde las estepas de Asia."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "La unidad se llama Camello pesado.",
+    "Los Camellos pesados tardan 29 segundos en entrenarse.",
+    "Los Camellos pesados tienen una velocidad de movimiento de 1,4.",
+    "Los Camellos pesados pertenecen a la clase de armadura de caballería, por lo que reciben daño adicional de los ataques anticaballería.",
+    "Los Camellos pesados tienen 4 de línea de visión.",
+    "La mejora a partir del Camello necesita 125 segundos.",
+    "Chinos: Los Chinos tienen acceso a la línea del Jinete de camello."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Camellos pesados se entrenan en 22 segundos.",
+    "Los Camellos pesados tienen una velocidad de movimiento de 1,45.",
+    "Los Camellos pesados se sacan de la clase de armadura de caballería y se ponen en la clase de armadura de barcos (en adelante, clase de armadura de barcos y camellos). Por lo tanto, reciben nuevos ataques antibarco (daño adicional de barcos y estructuras defensivas) y anticamello, estos últimos de casi la mitad que los anticaballería. Los Camellos pesados también ganan una bonificación de ataque de +9 contra esta clase.",
+    "Sarracenos: Se introduce Fervor en la Edad Imperial. Da +30 puntos de vida a los Camellos pesados."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "La mejora a partir del Camello necesita 105 segundos.",
+    "El costo de la mejora a Camello imperial es de 1.200 de comida y 600 de oro."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "La clase de armadura de barcos se divide en clase de armadura de barcos y clase de armadura de unidades de camello, para que los barcos y las estructuras defensivas sean eficaces solo contra barcos y no contra camellos. En consecuencia, estas bonificaciones de ataque contra camellos se redujeron a 0 y +1, respectivamente."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Con el parche 5.8, la clase de armadura del Pesquero se separa de la clase de armadura de barcos. Los Camellos pesados tienen la misma bonificación contra la nueva clase de armadura que contra la clase de armadura de barcos."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "La unidad pasa a llamarse Jinete de camello pesado."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 61321, la línea de visión aumenta a 5.",
+    "Con la actualización 61321, el costo de la investigación de Jinete de camello imperial se reduce a 1.000 de comida y 500 de oro.",
+    "Gurjara: Solo el Jinete de camello pesado mejorado a partir del Explorador a camello inicial tiene la habilidad de exploración automática."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Gurjara: Con la actualización 111772, todos los Jinetes de camello pesado tienen la habilidad de exploración automática."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chinos: Con la actualización 141935, los Chinos pierden el acceso a la línea del Jinete de camello."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, la clase de armadura del Pesquero se vuelve redundante y los Jinetes de camello pesado ya no tienen ninguna bonificación contra ella."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Jinete de camello es una de las pocas unidades cuya disponibilidad entre las civilizaciones se corresponde muy bien con la historia real. Distintos ejércitos usaron camellos entre el mar Mediterráneo y la India desde la antigüedad hasta hoy. Aunque no se sabe si los Mongoles y los Chinos usaron camellos en combate, sin duda los usaron para transportar munición y como alimento, respectivamente. Los Cumanos no tienen acceso a los Jinetes de camello pesado en el juego, posiblemente por razones de equilibrio.",
+  "Las civilizaciones del Lejano Oriente de los Mongoles, los Chinos, los Cumanos y los Tártaros (estos dos últimos originarios de Asia Oriental) habrían tenido tantas probabilidades de domesticar la menos conocida de las dos especies de camello, el camello bactriano de dos jorobas, nativo de las estepas de Asia Central, como el familiar dromedario árabe de una joroba; ambos habrían sido introducidos por los comerciantes de la Ruta de la Seda.",
+  "Aunque los Chinos perdieron la línea del Jinete de camello, otra civilización del Lejano Oriente, los Kitán, tiene acceso a ella. Aunque el Imperio Liao no era adecuado para la cría de camellos, los Kara Kitai que migraron a Asia Central pudieron haberlos utilizado, aunque no principalmente con fines militares. Los tangutos (otra civilización de la esfera sínica que se incorporó a los Kitán), sin embargo, sí habían utilizado históricamente los camellos en la guerra, incluido el uso de catapultas montadas sobre camellos.",
+  "La línea del Jinete de camello es una de las tres unidades militares que no emiten el sonido militar habitual al ser creadas; las otras son los Lanzapiedras y los Camellos llameantes.",
+  "El Jinete de camello pesado emite los mismos efectos de sonido que el Jinete de camello de Age of Empires.",
+  "Aunque lleva \"pesado\" en el nombre, los Jinetes de camello pesado no tienen armadura.",
+  "El modelo beta del Jinete de camello pesado fue modificado y reutilizado para el Jinete de camello imperial en el mod Forgotten Empires hasta el parche 3.5.",
+  "Este sprite beta muestra al camello con un caparazón de tela. Aunque este no es el caso en los sprites finales, el icono de la mejora a Jinete de camello pesado sigue mostrando un camello con caparazón de tela, y el icono de la mejora a Jinete de camello imperial muestra al camello con caparazón de tela y armadura.",
+  "Las unidades de la línea del Jinete de camello son las únicas unidades de caballería comunes que no tienen nada de armadura perforante base.",
+  "A pesar de carecer de Alto horno, los Jinetes de camello pesado gurjara podrían ser los más fuertes del juego, ya que infligen un 40% más de daño adicional (lo que significa que rinden tan bien como los Jinetes de camello pesado malíes con Farimba, matando Paladines de 7 golpes), cuestan la misma cantidad de comida que los Jinetes de camello pesado bizantinos tras investigar la tecnología única de la Edad de los Castillos Chatrias, tienen acceso a Pureza de sangre y a armadura cuerpo a cuerpo adicional con la tecnología única de la Edad Imperial Guardas fronterizos, y además se entrenan un 25% más rápido gracias a la bonificación de equipo. Sin embargo, es necesario invertir una gran cantidad de recursos para mejorar a los Jinetes de camello.",
+  "Ninguna de las civilizaciones introducidas en The Conquerors y The Forgotten (estas últimas desde Dynasties of India) tiene acceso a los Jinetes de camello (pesado). La falta de Jinetes de camello en expansiones posteriores no es notable, ya que dependen de la región y no son genéricos.",
+  "Todas las civilizaciones con acceso a los Jinetes de camello pesado tienen también acceso a Ganadería."
+ ]
+}

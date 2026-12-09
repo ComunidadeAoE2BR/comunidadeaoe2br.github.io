@@ -1,0 +1,71 @@
+{
+ "tipo": "unidade",
+ "titulo": "Imperial Camel Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Imperial_Camel_Rider",
+ "visao": [
+  "İmparatorluk Deve Binicisi (Definitive Edition öncesinde İmparatorluk Devesi adıyla anılıyordu), Age of Empires II HD: The Forgotten'da Hintlilerin ikinci özel birimiydi ve şimdi Dynasties of India'da Hindistanlıların ikinci özel birimidir. Ahır'da Ağır Deve Binicisi'nden geliştirilebilir. Süvarilere karşı etkili bir süvari birimidir.",
+  "Çoğu özel birimin aksine İmparatorluk Deve Binicilerinin Elit versiyonu yoktur, çünkü zaten son özel gelişim aşamasındadırlar.",
+  "İmparatorluk Deve Binicileri, savaş alanındaki çok yönlü kullanımları sayesinde oyundaki en çok yönlü ve en güçlü süvari birimlerinden biridir. Diğer atlı birimlere karşı saldırı bonusuna sahip olmalarının yanı sıra yüksek can puanına ve hızlı harekete sahiptirler ve Şövalyelerden daha ucuzdurlar. Ancak temel zırhları yoktur ve saldırı değerleri vasattır; bunlar büyük dezavantajlardır. Genel olarak İmparatorluk Deve Binicisi, selefleri gibi işlev görür: düşman süvarilerine karşı çok güçlüdür, ancak piyade birimlerine karşı daha az başarılıdır. Hindistanlıların sırasıyla saldırı hızını ve binalara karşı hasarı artıran medeniyet ve takım bonusları sayesinde İmparatorluk Deve Binicileri, düşman kasabalarına baskı kurmakta oldukça etkili hale gelir. Bu, Süvari ve Paladin eksikliğini belirli bir ölçüde dengelemeye yardımcı olabilir; yine de İmparatorluk Deve Binicileri bu birimlere karşı çoğu açıdan daha az etkili kalır.",
+  "Ağır Deve Binicisi ile karşılaştırıldığında İmparatorluk Deve Binicisi +20 can puanına, +1 saldırıya sahiptir ve %10 daha hızlı eğitilir. Gelişimin maliyeti hatırı sayılır düzeyde olsa da Hindistanlı ordu kompozisyonuyla ne kadar iyi çalıştığı düşünülürse genellikle buna değer.",
+  "Hindistanlılarda Şövalye hattının tamamı bulunmadığından, Deve Binicileri hızlı ama dayanıklı bir birim olarak ordularının hayati bir parçasıdır. Daha zayıf birimler için kalkan görevi görürken atlı birimleri katletmeye devam edebilirler. Çoğu süvariyi bire bir çatışmada kolayca öldürebilirler."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Birim İmparatorluk Devesi olarak adlandırılır ve Hintlilerde bulunur.",
+    "İmparatorluk Develeri 9 saldırıya, gemilere karşı +9 bonusa ve 4 Görüş Alanına sahiptir.",
+    "İmparatorluk Develeri gemilerle birlikte bir gemi zırh sınıfındadır ve gemi karşıtı ve deve karşıtı saldırılardan bonus hasar alırlar.",
+    "Hint medeniyet bonusu İmparatorluk Develerine +1/+1 zırh verir.",
+    "Hint takım bonusu İmparatorluk Develerine Tüm Binalara karşı +6 saldırı verir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Gemi zırh sınıfı, gemilerin ve savunma yapılarının yalnızca gemilere karşı seçici olarak iyi olması, develere karşı ise olmaması için gemi zırh sınıfı ve deve birimleri zırh sınıfı olarak ikiye bölünür. Sonuç olarak develere karşı bu saldırı bonusları sırasıyla 0'a ve +1'e düşürülür."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Yama 5.8 ile:",
+    "Hint medeniyet bonusundaki +1 yakın dövüş zırhı bonusu kaldırılır.",
+    "Balıkçı Gemisi zırh sınıfı gemi zırh sınıfından ayrılır. İmparatorluk Develeri yeni zırh sınıfına karşı gemi zırh sınıfına karşı sahip oldukları bonusun aynısına sahiptir."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Birimin adı İmparatorluk Deve Binicisi olarak değiştirilir.",
+    "Güncelleme 37650 ile Hint takım bonusu bunun yerine İmparatorluk Deve Binicilerine Standart Binalara karşı +6 saldırı verir; böylece Taşçılık veya Mimarlık tarafından etkisiz hale getirilmez. Güncelleme 42848 ile bonus +4'e düşürülür.",
+    "Güncelleme 42848 ile Hint medeniyet bonusu İmparatorluk Deve Binicilerine +2 delici zırh verir. Hintliler Plaka Donatmalı Zırh'a erişimini kaybeder."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Hindistanlılar İmparatorluk Deve Binicisini 8 saldırı ve 5 Görüş Alanı ile alır ve Plaka Donatmalı Zırh'a yeniden erişim kazanır.",
+    "Başlangıçta İmparatorluk Deve Binicileri %25 daha hızlı saldırıyordu. Güncelleme 73855 ile %20 daha hızlı saldırırlar."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Güncelleme 169123 ile Balıkçı Gemisi zırh sınıfı gereksiz hale getirilir ve İmparatorluk Deve Binicilerinin buna karşı artık herhangi bir bonusu yoktur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Deve Binicisi hattı, oluşturulduğunda olağan askeri sesi çıkarmayan üç askeri birimden biridir; diğerleri Katapultlar ve Yanan Develerdir.",
+  "İmparatorluk Deve Binicisi, Age of Empires'taki Deve Binicisi ile aynı ses efektlerini çıkarır.",
+  "Yama 3.5'e kadar Ağır Deve Binicisi ile aynı simgeyi kullanıyorlardı.",
+  "İmparatorluk Deve Binicisinin özgün birim tasarımı (yama 3.5'e kadar), Ağır Deve Binicisi için beta The Age of Kings tasarımına dayanıyordu.",
+  "Age of Empires II: The Forgotten Empires ve Age of Empires II HD: The Forgotten'da, yama 3.5'e kadar, İmparatorluk Deve Binicisi daha uzun bir kumaş örtüsü olan ve saldırı animasyonu bir Memluk'unkine biraz benzeyen, yeniden tasarlanmış sıradan bir Ağır Deve Binicisiydi. Tasarım, yama 3.6'da diğer genişleme birimleriyle aynı seviyeye getirildi.",
+  "İmparatorluk Deve Binicisi, başlangıçta Ahır'da eğitilen yalnızca üç özel birimden biridir; diğerleri Develi Gözcü ve Shrivamsha Atlısıdır. Yağmacı araştırıldığında Tarkan da bunlara katılır.",
+  "Oyunun başında yerleştirilen Gurjara İmparatorluk Deve Binicileri otomatik keşif seçeneğine sahiptir.",
+  "Ağır Deve Binicisi, İmparatorluk Deve Binicisine geliştirildiğinde pelerinini kaybeder.",
+  "İmparatorluk Deve Binicisi gelişiminin düğme simgesi, birim ikisini de giymediği halde zırhlı ve örtülü bir deve gösterir."
+ ]
+}

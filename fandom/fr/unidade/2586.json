@@ -1,0 +1,45 @@
+{
+ "tipo": "unidade",
+ "titulo": "Temple Guard",
+ "url": "https://ageofempires.fandom.com/wiki/Temple_Guard",
+ "visao": [
+  "Le Garde de temple est la deuxième unité unique des Muisca dans Age of Empires II: Definitive Edition - The Last Chieftains. C'est une puissante unité d'infanterie qui peut être entraînée à la fois aux Casernes et au Monastère une fois l'Âge des châteaux atteint.",
+  "Il peut être amélioré en Garde de temple d'élite à l'Âge impérial, uniquement aux Casernes.",
+  "Le Garde de temple est une unité d'infanterie particulière. Il a beaucoup de points de vie et une forte attaque, dont le temps de rechargement diminue à chaque coup porté à sa cible. Les Gardes de temple ont aussi des bonus d'attaque contre les unités de cavalerie en général, ce qui place cette unité quelque part entre la lignée du Milicien et celle du Lancier par son utilité.",
+  "Les Gardes de temple sont efficaces contre les unités qui ont beaucoup de points de vie ou une forte armure de mêlée, puisque leur capacité accélère leur cadence d'attaque face à ces unités, ce qui en fait des contres efficaces des unités d'éléphants, des Boyards, des Paladins, etc. Cependant, les Cataphractaires restent une exception majeure : le bonus d'attaque plus faible des Gardes de temple contre la cavalerie est entièrement annulé, et ils sont nettement battus par eux en bataille rangée, surtout avec Logistique. Les Konniks sont une autre exception, car ils se transforment en leur forme démontée.",
+  "Ils doivent éviter l'infanterie lourde, puisque les Gardes de temple sont de l'infanterie de choc, l'infanterie danoise et khitane étant des menaces notables, car Hamask et l'Armure lamellaire font se retourner contre eux la hausse de leurs dégâts ; ils doivent aussi éviter les archers, car leur vitesse de déplacement est moyenne. Contrairement à la plupart des autres fantassins, leurs nombreux points de vie et leur armure perforante correcte les rendent meilleurs pour résister aux Arbalétriers lourds, bien que les archers montés restent une menace majeure. Ils restent efficaces contre les unités bon marché et les autres unités d'infanterie de choc. Selon le placement et le micro-contrôle, les Gardes de temple peuvent être efficaces contre de nombreuses armes de siège, comme les béliers, les Éléphants de siège, les Trébuchets, les Canons à bombarde et les Onagres, mais ils doivent éviter les masses de Scorpions. Pour s'occuper des armes de siège, les Muisca devraient en général employer plutôt des Guerriers Champi, des Frondeurs avec Huaracas (qui gagnent la même portée que les Onagres avec Experts de siège) et leurs excellents Moines.",
+  "Les Gardes de temple doivent être soutenus par des Frondeurs pour contrer l'infanterie, et par des Guerriers Guecha, des Guerriers Champi ou des Tirailleurs pour contrer les archers. Comme les Muisca n'ont ni le Hallebardier ni le Haut fourneau, le Garde de temple doit être leur unité anti-cavalerie de prédilection, sauf quand ils manquent d'or, un scénario peu probable avant la toute fin de partie, car leur bonus d'équipe fait durer plus longtemps les sources d'or naturelles (mines d'or, huîtres, etc.).",
+  "Les Gardes de temple peuvent aussi être entraînés dans les Monastères : si le joueur doit protéger des Reliques, il peut entraîner cette unité depuis le Monastère qui abrite la Relique, ce qui est particulièrement utile pour Capture de la Relique ou toute partie où le joueur vise une victoire par les Reliques.",
+  "Les Muisca peuvent faire un rush de Gardes de temple de deux façons. La première consiste à lancer un rush de Champi précoce à l'Âge féodal, puis à intégrer des Gardes de temple en atteignant l'Âge des châteaux. Sinon, ils peuvent enchaîner un Château rapide, construire de nombreux Monastères et combiner les Gardes de temple avec des Moines, qui les soigneront et convertiront les ennemis quand c'est possible.",
+  "Les Gardes de temple sont aussi excellents contre les bâtiments : leur capacité, leurs nombreux points de vie, leur armure perforante correcte et leurs dégâts bonus leur permettent de les détruire sans peine. Une tactique utile consiste à se servir de béliers ou de Tours de siège pour s'approcher de bâtiments comme les Châteaux et les Forums."
+ ],
+ "historia": [
+  "Ces humbles gardiens des nombreux sites sacrés des Muisca n'avaient pas le statut élevé des Guerriers Guecha. Ils protégeaient leurs temples avec des armes d'hast ressemblant à un long pic de guerre ou à un marteau fin en tumbaga, un alliage d'or et de cuivre. Les Gardes de temple portaient des vêtements de coton comme les Guerriers Guecha, mais pour les cérémonies ils y ajoutaient des ornements comme des fourrures d'animaux, de l'or et des émeraudes. Les objets d'art religieux, tels que les masques ou les délicates statues d'animaux façonnées en argile, en cuivre ou en or, étaient au cœur du culte muisca."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Au départ, les Gardes de temple (d'élite) coûtent 80 de nourriture et 45 d'or.",
+    "Les Gardes de temple (d'élite) ont un bonus d'attaque de +3 (+6) contre la cavalerie, +2 (+4) contre les unités de chameaux, +3 (+5) contre les unités d'éléphants et +2 (+4) contre les navires.",
+    "Avec la mise à jour 177723 :",
+    "Les Gardes de temple (d'élite) coûtent 70 de nourriture et 45 d'or.",
+    "Les Gardes de temple (d'élite) ont un bonus d'attaque de +5 (+8) contre la cavalerie, +4 (+6) contre les unités de chameaux, +5 (+8) contre les unités d'éléphants et +4 (+6) contre les navires."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, l'attaque du Garde de temple passe de 12 à 11 (inchangée pour l'élite)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le Garde de temple porte un masque inspiré de véritables artefacts muisca, la version d'élite portant un masque en or qui reflète la célèbre orfèvrerie muisca.",
+  "Le Garde de temple et le Prêtre guerrier sont les seules unités militaires qui peuvent être entraînées au Monastère ou à son équivalent régional.",
+  "Le Missionnaire, le Prêtre guerrier et le Garde de temple sont les seules unités uniques entraînées au Monastère ou à son équivalent régional.",
+  "Le Garde de temple est la seule unité équivalente du Monastère qui n'a pas la classe d'armure Moine, ne profite pas des technologies du Monastère et n'a pas besoin d'Expiation pour être converti.",
+  "Les lignées du Konnik, du Sergent et du Garde de temple sont les seules unités militaires qui peuvent être entraînées intrinsèquement dans deux bâtiments sans rapport, au lieu d'exiger une technologie unique ou un bonus de civilisation.",
+  "La réduction du temps de rechargement est un -0,2 fixe et non un pourcentage. Ainsi, si son temps de rechargement est abaissé, par exemple quand il est converti par un joueur wei et amené dans l'aura de leur héros Cao Cao, son temps de rechargement de base tombe à 1,826 seconde. Quand ce Garde de temple entre en combat soutenu, son temps de rechargement peut descendre à 0,026 seconde au bout de 9,886 secondes, et l'animation d'attaque de l'unité se brise alors. Ce temps de rechargement est conservé même après que l'unité s'éloigne de l'aura du héros, si elle reste en combat soutenu."
+ ]
+}

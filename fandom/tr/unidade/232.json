@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Woad Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Woad_Raider",
+ "visao": [
+  "Çivit Baskıncısı, Age of Empires II'de Keltlerin özel birimidir. Standart Binalara karşı saldırı bonusu olan, çok hızlı üretilen çevik bir piyade birimidir.",
+  "Çivit Baskıncıları İmparatorluk Çağı'nda Elit Çivit Baskıncısına geliştirilebilir.",
+  "Çivit Baskıncısı, tüm oyundaki ikinci en hızlı piyade birimidir; yalnızca Yaverler araştırılmış Elit Kartal Savaşçılar onlardan hızlıdır. Bu nedenle baskın birimi olarak çok etkilidirler. Piyadenin ana zayıflığının çatışmayı zorlayamamaları olduğu düşünülürse bu çok faydalı bir özelliktir, özellikle de Keltlerin başka iyi hızlı seçenekleri pek olmadığından. Standart versiyonun değerleri Uzun Kılıçlı'ya oldukça benzer; elit versiyon ise en çok Şampiyon ile kıyaslanabilir. Hız dışında Çivit Baskıncıları daha fazla yiyeceğe ve biraz daha fazla altına mal olur, ama her iki durumda da daha fazla can puanına ve saldırıya sahiptirler.",
+  "Yüksek saldırı ve can puanları sayesinde çoğu piyadeye karşı kendilerini savunabilirler, ancak süvarilere ve daha güçlü piyade türlerine kıyasla sönük kalırlar. Kuşatma silahlarına karşı da etkilidirler ve ortalığı karıştıran Katapultları yok etmek için faydalıdırlar.",
+  "Diğer özel piyadelere, başlıca Töton Şövalyelerine, Samuraylara, Jaguar Savaşçılara, Obuchlara, Urumi Savaşçılarına ve Lejyonerlere karşı biraz kırılgandırlar. Piyade birimleri olarak ağır süvarilere ve kalabalık okçulara karşı da zorlanırlar."
+ ],
+ "historia": [
+  "Çivit, Britanya Adaları'nda bulunan ve mavi bir pigmentin elde edilebildiği bir bitkidir. Kelt savaşçıları savaştan önce daha korkunç görünmek ve düşmanlarının moralini bozmak için vücutlarını bu pigmentle boyarlardı. Kelt savaşçıları eski çağlardan beri Britanya'nın ve Avrupa'nın daha gelişmiş bölgelerine baskınlar düzenliyordu. Örneğin İskoçlar, kuzey Britanya'da Piktlerin topraklarını alan ve burayı İskoçya haline getiren İrlandalı baskıncılardı. Orta Çağ'da İngilizler İrlanda'da, Galler'de ve İskoçya'da yaşayan Keltleri fethetmeye çalıştığında, Keltler İngilizlerin atlı şövalyelerine karşı büyük bir dezavantaj içindeydi. Keltler sıklıkla gerilla taktiklerine başvurdu; İngiliz yerleşimlerine baskın yapıp İngiliz orduları gelmeden geri çekildiler. Çivitle boyanmış baskıncılar sınır bölgelerini kasıp kavurdu. Ünlü bir çivit baskıncısı, on yıl boyunca Kuzey İngiltere'yi talan eden İskoçyalı William Wallace'tı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Çivit Baskıncıları 16 saniyede eğitilir, 1.03 temel hızla hareket eder ve 0 delici zırha sahiptir.",
+    "(Elit) Çivit Baskıncıları 65 (80) can puanına ve 8 (13) temel saldırıya sahiptir.",
+    "Çivit Baskıncıları 65 yiyecek, 25 altına mal olur.",
+    "Çivit Baskıncıları %15 daha hızlı hareket eder."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Çivit Baskıncıları 10 saniyede eğitilir ve 1 delici zırha sahiptir.",
+    "Yama 1.0b ile Çivit Baskıncıları 1.2 temel hızla hareket eder.",
+    "Dalalet eklenir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Kundakçılık eklenir."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "İz Sürme kaldırılır; bunun yerine tüm piyadeler artık Feodal Çağ'dan itibaren +2 Görüş Alanı alır."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Güncelleme 56005 ile Elit olmayan Çivit Baskıncıları 10 saldırıya sahiptir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Güncelleme 81058 ile (Elit) Çivit Baskıncıları 70 (85) can puanına ve 11 (14) temel saldırıya sahiptir."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Güncelleme 141935 ile:",
+    "Çivit Baskıncısının maliyeti 70 yiyecek, 25 altına yükseltilir.",
+    "Çivit Baskıncısının temel hareket hızı düşürülür (1.2 → 1.17).",
+    "Elit Çivit Baskıncısının temel saldırısı 15'e yükseltilir.",
+    "Çivit Baskıncıları Kale/İmparatorluk Çağı'nda %15/%20 daha hızlı hareket eder."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bu birim bir anakronizmdir, çünkü çiviti yüz boyası olarak kullanma uygulaması Piktler tarafından, Orta Çağ'dan kabaca 1.000 yıl önce yapılıyordu. Kılavuzun tarih bölümündeki William Wallace'ın ünlü bir çivit baskıncısı olduğu iddiası da tarihsel olarak yanlıştır ve bunun yerine Age of Empires II: The Age of Kings'in çıkışından önce yayımlanıp popüler olan Braveheart filmindeki karakter tasvirine dayanır.",
+  "Tarihsel olarak uygun birimler, Orta Çağ İrlanda'sının hafif piyadesi olan kernler; Yüksek Orta Çağ İskoçya'sının ve İrlanda'sının paralı Norse-Gael ağır piyadesi olan gallowglass'lar; veya Geç Orta Çağ İrlanda'sının (İskoç Bağımsızlık Savaşlarının her iki tarafınca paralı asker olarak kullanılan) hafif hobelar süvarisi olabilirdi.",
+  "Age of Empires III: Definitive Edition'da Clansman ve Gallowglass gibi benzer İskoç birimlerinin yanı sıra İrlandalı Horseman da bulunur.",
+  "Age of Empires IV: Raiders of the North'ta İskoçlar, özel birimleri olarak Çivit Baskıncılarına benzeyen ama tarihsel olarak daha uygun olan Cateran'ı ve Gallowglass'ı eğitebilir.",
+  "(Elit) Çivit Baskıncısı, Kelt Condottiero ile birlikte oyundaki ikinci en hızlı piyade birimidir; yalnızca Yaverler araştırılmış bir Elit Kartal Savaşçının gerisindedir."
+ ]
+}

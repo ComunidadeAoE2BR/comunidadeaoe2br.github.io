@@ -1,0 +1,28 @@
+{
+ "tipo": "unidade",
+ "titulo": "Legionary (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Legionary_(Age_of_Empires_II)",
+ "visao": [
+  "軍團兵是《世紀帝國 II：決定版》資料片 Return of Rome 中羅馬人的獨特步兵單位。它是長劍兵的獨特升級，在帝王時代取代雙手劍兵與劍兵勇士。與大多數獨特單位不同，它沒有精銳升級。"
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "軍團兵的速度為 0.9，花費 60 食物、20 黃金。",
+    "發售時，軍團兵對傭兵隊長沒有攻擊加成。熱修正 85208 讓它獲得對傭兵隊長的 +4 攻擊，以與對步兵護甲類別的攻擊一致。"
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "update 141935：軍團兵的速度為 0.96，花費 50 食物、20 黃金。此外，羅馬人失去縱火。"
+   ]
+  }
+ ],
+ "trivia": [
+  "軍團兵的外觀以晚期羅馬的武器與盔甲為基礎：戴著以貝爾卡索沃 II 出土文物為基礎的脊形頭盔，穿著達爾馬提亞長袍、鱗甲、paludamentum 斗篷、braccae 長褲、calceus 鞋與 ocreae 脛甲，持有以 corniacenses 風格為基礎的盾牌，以及凱爾特鐵器時代的劍，而不是後期傳統的 spatha 長劍。",
+  "軍團兵的盾牌出現在羅馬人與拜占庭人的城堡上（後者還同時有拜占庭聖騎兵的盾牌）。"
+ ]
+}

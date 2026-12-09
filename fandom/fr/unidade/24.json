@@ -1,0 +1,109 @@
+{
+ "tipo": "unidade",
+ "titulo": "Crossbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Crossbowman_(Age_of_Empires_II)",
+ "visao": [
+  "L'Arbalétrier est une unité d'archer à pied d'Age of Empires II qui peut être amélioré à partir de l'Archer au Camp de tir à l'arc dès l'Âge des châteaux. Il est bon contre l'infanterie et les Villageois, mais a du mal contre la cavalerie, les Tirailleurs et les armes de siège.",
+  "Les Arbalétriers sont disponibles pour toutes les civilisations sauf les Bulgares et les Espagnols.",
+  "L'amélioration en Arbalétrier augmente la portée et l'attaque de l'Archer de 1 chacune et réduit son temps d'entraînement de 35 secondes à 27 secondes, ce qui en fait une amélioration critique si la stratégie choisie est ou implique de produire des Archers en masse. Les Archers deviennent plus forts en grand nombre en gagnant la capacité de tuer les unités de mêlée ennemies avant qu'elles ne comblent la distance et n'attaquent. Pour cette raison, les Arbalétriers sont, avec le Chevalier, l'une des deux unités de puissance traditionnelles de l'Âge des châteaux. Ils fonctionnent particulièrement bien avec l'infanterie à cet égard. À l'attaque, il vaut mieux placer les Arbalétriers au sein d'un groupe d'infanterie de mêlée, car les attaques à distance sont faibles contre les bâtiments. Les Piquiers sont un excellent moyen de dissuasion contre la cavalerie, tandis que la cavalerie alliée peut contrer les unités de siège et les Tirailleurs d'élite.",
+  "Si le joueur a déjà investi dans un rush d'Archers à l'Âge féodal, l'amélioration en Arbalétrier devrait être une priorité absolue. À l'Âge des châteaux, le Mangonneau devient disponible, ainsi que la ligne des Chevaliers. Les Chevaliers ont une forte armure perforante, beaucoup de points de vie et une grande vitesse, ce qui leur permet de décimer les Arbalétriers si les deux sont en petit nombre. Lorsque les Arbalétriers atteignent une masse critique cependant (et de préférence retranchés dans un espace étroit), ils peuvent tuer des Chevaliers en une seule volée, rétablissant l'équilibre ou même l'emportant. Mêler quelques Piquiers peut aussi aider à repousser les Chevaliers. Les Mangonneaux sont un contre efficace des Arbalétriers. Ils ont une forte attaque de zone, ce qui leur permet de faucher rapidement et à moindre coût de grands groupes d'Arbalétriers. Un combat entre Arbalétriers et Mangonneaux dépend de quel joueur gère le mieux le micro-contrôle. Un bon complément des Arbalétriers contre les Mangonneaux est la Cavalerie légère, qui dissuade aussi les Moines et coûte d'autres types de ressources que les unités d'archers. Les Chevaliers peuvent aussi être utilisés, mais ils pèsent sur l'économie de l'or, ont une moins bonne vitesse et un moins bon champ de vision, et sont des cibles de choix pour les Moines.",
+  "Les Tirailleurs d'élite sont un autre contre des Arbalétriers, grâce à leur forte armure perforante et à leurs dégâts corrects, mais leur inconvénient est qu'ils ne servent que contre les Arbalétriers et les Piquiers, car ils sont lamentablement inefficaces contre les autres unités, et sont aussi de mauvaises unités de raid.",
+  "Les Arbalétriers perses sont un cas particulier, car ils ne peuvent pas être améliorés en Arbalétriers lourds, mais leur technologie unique Kamandaran remplace leur coût en or par un coût supplémentaire en bois, faisant de l'Arbalétrier une unité de masse jetable. Cela fait de l'Arbalétrier une unité très abordable, facile à produire en masse si le joueur a un surplus de bois. Vu son coût, il peut être associé plus efficacement au Savaran ou à l'Éléphant de guerre, qui coûtent tous deux de la nourriture et de l'or et offrent un bouclier de chair aux Arbalétriers."
+ ],
+ "historia": [
+  "L'arbalète était une arme de jet composée d'un arc placé sur le côté, fixé à l'extrémité d'un fût en bois. Le fût était tenu contre l'épaule comme un fusil moderne et une gâchette déclenchait l'arme. L'arbalète avait été inventée dans la Chine antique, mais elle ne fut largement utilisée en Europe qu'au Moyen Âge. Elle tirait de courts carreaux, des pierres ou des boulets de métal plutôt que des flèches. C'était une arme puissante mais limitée à une portée plus courte que celle des meilleurs arcs. Elle était simple à utiliser, relativement peu coûteuse à fabriquer, et mortelle. Un paysan avec seulement quelques heures d'entraînement à l'arbalète pouvait facilement tuer un chevalier d'élite enfermé dans une armure valant une fortune et entraîné à la guerre toute sa vie. Les chevaliers d'Europe tentèrent à un moment de faire interdire l'arme par l'Église. Richard Cœur de Lion, roi d'Angleterre, mourut d'une blessure causée par un carreau d'arbalète reçue lors d'un siège."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Arbalétriers n'ont pas de bonus d'attaque spécial contre les Lanciers.",
+    "L'amélioration Arbalétrier lourd coûte 350 nourriture, 300 or.",
+    "Sarrasins (bonus d'équipe) : les Arbalétriers ont +2 d'attaque contre les bâtiments standard."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Arbalétriers reçoivent un bonus d'attaque de +2 contre les Lanciers. Avec le patch 1.0b, il est passé à +3.",
+    "Introduction de l'Hérésie.",
+    "Introduction de la Bague de pouce.",
+    "Britanniques : introduction des Yeomen. Disponible uniquement à l'Âge impérial."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Britanniques : les Yeomen sont déplacés à l'Âge des châteaux.",
+    "Mayas : introduction des Flèches d'obsidienne. Elles donnent aux Arbalétriers +4 d'attaque contre les bâtiments standard."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italiens : le Pavois affecte les Arbalétriers.",
+    "Mayas : les Flèches d'obsidienne donnent aux Arbalétriers +6 d'attaque contre les bâtiments standard. Avec le patch 4.8, les Arbalétriers gagnent aussi +6 d'attaque contre les défenses de pierre."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamiens : à l'origine, les Arbalétriers avaient +15 %/+20 % de PV à l'Âge des châteaux/Âge impérial. Avec le patch 5.8, ils ont +20 % de PV."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgares : à l'origine, le bonus d'équipe donnait à la Forge un gain de 50 % de vitesse de travail. Avec la mise à jour 42848, il est passé à 80 %.",
+    "Perses : introduction de la technologie Kamandaran en remplacement de l'Huile bouillante.",
+    "Coréens : à l'origine, les Arbalétriers coûtaient -15 % de bois. Avec la mise à jour 39284, ils coûtent -20 % de bois.",
+    "De plus, avec la mise à jour 42848, les améliorations d'armure d'archers sont gratuites.",
+    "Portugais : avec la mise à jour 42848, les technologies qui profitent aux Arbalétriers sont recherchées 30 % plus vite.",
+    "Sarrasins : à l'origine, les Arbalétriers ont un bonus d'attaque de +3 contre les bâtiments standard. Avec la mise à jour 34055, les Arbalétriers ont un bonus d'attaque de +2/+3 contre les bâtiments standard à l'Âge des châteaux/Âge impérial."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mayas : suppression des Flèches d'obsidienne.",
+    "Sarrasins : avec la mise à jour 44725, les Arbalétriers n'infligent plus de dégâts bonus contre les bâtiments standard comme bonus de civilisation. Leur bonus d'équipe passe de +2 à +3."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 66692, l'amélioration Arbalétrier lourd coûte +100 nourriture, +100 or.",
+    "Portugais : avec la mise à jour 73855, les technologies qui profitent aux Arbalétriers sont recherchées 25 % plus vite en tant que bonus d'équipe."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863 :",
+    "Chinois : les technologies qui profitent aux Arbalétriers sont 5 %/10 %/15 % moins chères à l'Âge féodal/Âge des châteaux/Âge impérial.",
+    "Coréens : les Arbalétriers coûtent -50 % de bois.",
+    "Magyars : perte du bonus d'équipe de +2 de champ de vision pour les archers à pied."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283, l'amélioration Arbalétrier lourd coûte -50 or."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286, Kamandaran fait coûter 50 bois aux Arbalétriers."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'Arbalétrier s'appelle Fantassin à arc en français, bien qu'il manie une arbalète et non un arc comme l'Archer. Le terme Arbalétrier est cependant déjà utilisé pour les Arbalétriers lourds, et c'est aussi le nom d'une unité unique française dans Age of Empires IV.",
+  "En termes de bois, les unités de la ligne des Archers sont les archers les moins chers du jeu (sauf pour les Perses avec Kamandaran).",
+  "Les unités de la ligne des Archers sont les seules unités d'archers communes qui n'ont ni armure de mêlée de base ni armure perforante de base.",
+  "Les Bulgares et les Espagnols sont les seules civilisations à ne pas avoir accès à l'amélioration en Arbalétrier. L'absence de l'Arbalétrier est motivée par des considérations de jeu ; historiquement, les armées castillanes et aragonaises déployaient bien des arbalétriers. De façon un peu incohérente, l'équivalent de cette unité dans Age of Empires III est disponible pour les Espagnols.",
+  "Dans les versions préliminaires d'Age of Empires II, les Archers et les Arbalétriers étaient deux lignes distinctes. Les Archers étaient des unités jetables, bon marché, à tir rapide, imprécises et faibles, composées de l'Archer lui-même et de l'Archer composite. Les Arbalétriers étaient chers, coûtaient du bois et de l'or, tiraient plus lentement, étaient plus précis et infligeaient de gros dégâts. Ce concept est revenu dans Age of Empires IV.",
+  "Dans la réalité, l'entraînement d'un archer demande plus de temps et de ressources que celui d'un arbalétrier."
+ ]
+}

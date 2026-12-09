@@ -1,0 +1,52 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champi Scout",
+ "url": "https://ageofempires.fandom.com/wiki/Champi_Scout",
+ "visao": [
+  "L'Éclaireur Champi est une unité d'infanterie éclaireuse dans Age of Empires II: Definitive Edition - The Last Chieftains qui peut être entraînée aux Casernes. C'est un généraliste rapide et résistant aux archers, qui peut aussi construire des Postes avancés. C'est une unité régionale, disponible uniquement pour les Incas, les Mapuche, les Muisca et les Tupi.",
+  "Contrairement à son équivalent classique, le Milicien, les civilisations ayant accès à l'Éclaireur Champi en reçoivent un comme unité d'exploration initiale. Dans ce rôle, les Éclaireurs Champi sont comparables aux Éclaireurs aigle pour la vitesse de déplacement et le champ de vision, mais contrairement au Milicien ou aux Éclaireurs aigle, l'Éclaireur Champi peut construire des Postes avancés.",
+  "Sur le plan militaire, l'Éclaireur Champi peut être utilisé pour un rush de l'Âge sombre de la même manière que le Milicien, avec quelques différences. Un drush d'Éclaireurs Champi consiste à entraîner rapidement et à envoyer une petite bande d'Éclaireurs Champi dans la base ennemie pour harceler, perturber ses activités économiques et souvent empêcher une construction précoce de murs. Tuer des Villageois n'est pas une priorité. L'éclaireur du joueur sert à bloquer les Villageois en fuite à faibles points de vie pour que les Éclaireurs Champi tentent de les tuer. Vu les capacités défensives extrêmement faibles des villes à l'Âge sombre, cette tactique est viable si le joueur peut prendre ses adversaires par surprise. Les Villageois ennemis peuvent encore attaquer, mais sans Métier à tisser, ils seront tout de même abattus très vite par les Éclaireurs Champi du joueur. Cependant, la prudence reste de mise, car des Villageois ennemis avec Métier à tisser peuvent parvenir à battre leurs agresseurs s'ils réussissent à porter le premier coup ou en se réfugiant dans le Forum. En général, le but d'un drush est de perturber la construction de murs ennemie et/ou de donner du temps supplémentaire au joueur pour bâtir les siens. Dans le premier cas, les joueurs devraient enchaîner leur drush avec un passage rapide à l'Âge féodal et prendre l'amélioration Coursier Champi, qui aide à tuer plus vite les Villageois, les éclaireurs et les murs.",
+  "Les Éclaireurs Champi sont meilleurs que les Miliciens contre les attaques à distance grâce à une armure perforante de plus, une meilleure vitesse de déplacement et un champ de vision important, mais sont généralement moins bons contre les autres unités de mêlée, car ils ont moins de points de vie. Leur coût en or et leur temps d'entraînement rendent un peu plus difficile un rush d'Éclaireurs Champi qu'un rush de Miliciens.",
+  "Chaque civilisation ayant accès à l'Éclaireur Champi a des spécificités qui peuvent rendre leur usage légèrement différent.",
+  "Les Éclaireurs Champi incas coûtent 15 % de nourriture en moins à l'Âge sombre, ce qui les rend un peu plus faciles à entraîner. Les Incas ont une réduction de pierre sur le Poste avancé.",
+  "Les Éclaireurs Champi mapuche sont les plus génériques à l'Âge sombre, car tous les bonus qui s'appliquent à l'unité arrivent aux âges suivants.",
+  "Les Éclaireurs Champi muisca n'ont aucun bonus direct à l'Âge sombre, mais ils ont des Établissements qui peuvent soigner 5 points de vie par minute, ce qui aide le joueur à mener son drush, car ses Éclaireurs Champi peuvent subir quelques dégâts puis se replier vers l'Établissement le plus proche pour se soigner.",
+  "Les Éclaireurs Champi tupi renvoient 15 % des ressources investies en eux, donc si le drush échoue et que le joueur perd ses Éclaireurs Champi, le joueur récupérera une partie de son investissement."
+ ],
+ "historia": [
+  "La masse champi, dotée généralement d'une tête ronde ou en forme d'étoile en pierre, en cuivre, en tumbaga ou même en or pur, était une arme de corps à corps populaire. Elle infligeait de lourds dégâts tout en restant assez petite pour ne pas ralentir son porteur. Ces guerriers étaient rapides, infligeant de lourds dégâts lors des raids et servant de façon fiable en première ligne. Protégés par des armures et des boucliers en coton ou en laine de lama, ils résistaient aux attaques à distance des arcs ordinaires ou des frondes, ce qui en faisait des guerriers polyvalents et redoutables."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "À la sortie, les Éclaireurs Champi coûtent 45 nourriture, 25 or et sont entraînés en 30 secondes.",
+    "Les Éclaireurs Champi ont 4 d'attaque, +1 d'attaque contre l'infanterie de choc, et aucun bonus d'attaque contre la cavalerie et les chameaux. Ils ont une vitesse de déplacement de 1,1.",
+    "Les Éclaireurs Champi peuvent construire un Poste avancé en 15 secondes.",
+    "L'amélioration Coursier Champi coûte 100 nourriture, 60 or et prend 40 secondes à rechercher.",
+    "Avec la mise à jour 170934 :",
+    "Les Éclaireurs Champi coûtent 50 nourriture, 25 or et sont entraînés en 45 secondes.",
+    "Les Éclaireurs Champi ont 3 d'attaque, +3 d'attaque contre l'infanterie de choc, +1 contre la cavalerie et +1 contre les chameaux.",
+    "Vitesse de déplacement réduite à 1,0.",
+    "Les Éclaireurs Champi peuvent construire un Poste avancé en 30 secondes.",
+    "L'amélioration Coursier Champi coûte 120 nourriture, 60 or et prend 50 secondes à rechercher.",
+    "Avec la mise à jour 177723 :",
+    "Les Éclaireurs Champi sont entraînés en 42 secondes.",
+    "L'amélioration Coursier Champi coûte 90 nourriture, 60 or et prend 40 secondes à rechercher."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 188329, les Éclaireurs Champi ont +2 d'attaque contre la cavalerie et les chameaux."
+   ]
+  }
+ ],
+ "trivia": [
+  "La ligne de l'Éclaireur Champi est la première ligne d'unités régionales qui commence à l'Âge sombre.",
+  "Étant un remplacement de la ligne du Milicien, l'Éclaireur Champi est le seul éclaireur qui peut être entraîné à l'Âge sombre. Par conséquent, c'est aussi le seul éclaireur de départ qui peut être activement amélioré à l'Âge féodal.",
+  "Avec la mise à jour 188329, les Éclaireurs Champi et les Coursiers Champi ont la même attaque contre la plupart de l'infanterie de choc et des unités montées. En effet, les premiers ont 3 (de base) + 3 (bonus d'attaque contre l'infanterie de choc)/2 (bonus d'attaque contre les unités montées) d'attaque, tandis que les seconds ont 5 + 1/0 d'attaque.",
+  "Les statistiques d'attaque du Coursier Champi sont meilleures contre les Cataphractaires, les unités montées siciliennes et les éléphants bengalis.",
+  "Les statistiques d'attaque de l'Éclaireur Champi sont meilleures contre les unités fortement blindées."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Iron Pagoda (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Iron_Pagoda_(Age_of_Empires_II)",
+ "visao": [
+  "Die Eisen-Pagode ist die einzigartige Einheit der Jurchen in Age of Empires II: Definitive Edition - The Three Kingdoms. Sie ist eine schwere Kavallerieeinheit, die in der Burg ausgebildet werden kann, sobald die Ritterzeit erreicht ist.",
+  "Eisen-Pagoden lassen sich in der Imperialzeit zu Elite-Eisen-Pagoden verbessern.",
+  "Die Eisen-Pagode ist wie die Ritter-Linie eine schwere Kavallerieeinheit, über die die Jurchen nicht verfügen. Sie wird in 14 Sekunden ausgebildet, was für einzigartige Kavallerieeinheiten eher schnell ist. Verglichen mit der Ausbildungszeit der Ritter-Linie von 30 Sekunden produziert eine Eisen-Pagoden-Produktion in der Burg mehr Einheiten als zwei Ritter-Produktionen im Stall. Die Jurchen haben im Stall keine schwere Kavallerie, daher ist es äußerst wichtig, Eisen-Pagoden auszubilden, um diese Rolle zu füllen. Eisen-Pagoden kosten im Vergleich zur Ritter-Linie +20 Nahrung und -20 Gold; die Gesamtkosten sind also gleich, verschieben sich aber deutlich in Richtung Nahrung. Das macht sie in der frühen Ritterzeit schwer zu finanzieren, auch wegen der Burg-Voraussetzung, in späteren Spielphasen aber viel leichter auszubilden.",
+  "Die Eisen-Pagoden und Elite-Eisen-Pagoden haben die einzigartige Fähigkeit, alle 40 bzw. 30 Sekunden einen Nahkampfangriff zu blockieren. Man kann diese Fähigkeit auf verschiedene Arten betrachten. Eine Möglichkeit ist, sich vorzustellen, dass die Eisen-Pagode zusätzliche Trefferpunkte in Höhe des Schadens der gegnerischen Einheit erhält. Dadurch sind sie gegen Einheiten mit hohem Schaden relativ stärker als gegen Einheiten mit niedrigem Schaden. Eine andere Sichtweise ist, dass die Eisen-Pagode eine Angriffsrunde früher ausführt als die gegnerische Einheit. So gesehen sind sie relativ stärker gegen Einheiten mit wenigen Trefferpunkten. Die Fähigkeit lädt sich allerdings relativ langsam wieder auf und beeinflusst daher in einem Gefecht nicht mehr als einen Schlag. Eisen-Pagoden gewinnen sonst knappe Nahkampfgefechte, aber die harten Konter bleiben harte Konter. Gegen Projektilangriffe wirkt die Fähigkeit nicht.",
+  "Ihre Werte in der Ritterzeit sind wie bei anderen einzigartigen schweren Kavallerieeinheiten, etwa dem Zenturio und dem Bojar, deutlich eher mit dem Chevalier vergleichbar. Auch im Vergleich zum Chevalier decken sich die Werte nicht ganz: Manche sind bei der einen, manche bei der anderen Einheit geringfügig besser, und die wichtigsten Unterschiede sind +1 Sichtweite, -1/+1 Rüstung und +0,05 Geschwindigkeit der Eisen-Pagode gegenüber dem Chevalier sowie ihre einzigartige Fähigkeit, einen Nahkampfangriff zu blockieren. Diese Fähigkeit wirkt zwar nicht gegen Projektilangriffe, aber die Eisen-Pagode hat ohnehin eine Durchschlagsrüstung mehr, was sie gegen Bogenschützen besser macht. Beides hilft jedoch nicht gegen Fernkampf-Nahkampfangriffe, wie sie der Mameluck (der die Einheit hart kontert) und der Gbeto ausführen.",
+  "In der Imperialzeit stimmen die meisten Werte im Vergleich zum Paladin überein. Beide Einheiten haben dieselbe Sichtweite, Nachladezeit und Rüstung. Während der Unterschied bei den Trefferpunkten in der vorigen Stufe nur fünf betrug, ist er nun auf 20 gewachsen. Die Elite-Eisen-Pagode hat gegenüber dem Paladin -1 Nahkampfangriff. Sie bleiben schneller, und ihre Fähigkeit lädt sich ebenfalls 20 % schneller auf. Der wichtigste Unterschied in dieser Stufe ist jedoch, dass die Verbesserung zur Elite-Eisen-Pagode etwas billiger und viel schneller erforscht ist, ähnlich wie die Elite-Verbesserungen anderer einzigartiger Kavallerieeinheiten. Da die Verbesserungen der harten Konter, wie der Schwere Kamelreiter und der Bonusangriff des Hellebardiers, deutlich stärker werden, neutralisiert die Fähigkeit der Elite-Eisen-Pagode mehr als den Unterschied von 20 Trefferpunkten. Eisen-Pagoden sind extrem anfällig für Bekehrung, da ihnen sowohl Glauben als auch Ketzerei fehlen.",
+  "Um ihre üblichen Konter auszugleichen, lassen sich Eisen-Pagoden gegen Kamelreiter und stärkere Kavallerieeinheiten mit dem Speerkämpfer oder dem Feuerlanzenreiter kombinieren (die ebenfalls vom Angriffsgeschwindigkeitsbonus von 25 % profitieren), während der Grenadier und der Raketenkarren mit der Infanterie und den Plänklern besser fertigwerden. Da beide Einheiten Eigenbeschuss verursachen, verringert einer der Zivilisationsboni der Jurchen diesen um 50 %. Selbst die eigenen Plänkler des Spielers, die vollständig verbessert werden können, taugen dazu, Speerkämpfer und knifflige Bogenschützen wie den Genueser Armbrustschützen und den Kompositbogenschützen zu erledigen."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Die Fähigkeit der (Elite-)Eisen-Pagode lädt sich in 60 (50) Sekunden wieder auf und hat eine Feuerrate von 1,9.",
+    "Mit dem Update 147949 lädt sich die Fähigkeit der (Elite-)Eisen-Pagode in 40 (30) Sekunden wieder auf.",
+    "Die Verbesserung zur Elite-Eisen-Pagode kostet 950 Nahrung und 750 Gold. Mit dem Update 147949 kostet sie 950 Nahrung und 550 Gold."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit dem Update 162286 haben (Elite-)Eisen-Pagoden eine Feuerrate von 1,728."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Grundangriffsgeschwindigkeit der Eisen-Pagoden ist mit einer Nachladezeit von 2,16 Sekunden langsamer als die aller anderen Kavallerieeinheiten im Spiel, die keine Belagerungseinheiten sind; nur berittene Konniks sind mit 2,4 Sekunden langsamer. Ihr Zivilisationsbonus, durch den alle berittenen Einheiten 25 % schneller angreifen, bringt ihre Nachladezeit jedoch auf 1,73 und damit unter die der anderen einzigartigen Kavallerieeinheiten (die bei 1,9 liegen); auf dieselbe Weise erhöhen Steigbügel die Angriffsgeschwindigkeit berittener Konniks auf 1,8 Sekunden. Dadurch liegt ihre Nachladezeit sehr nah an der des Elite-Kataphrakten.",
+  "Mit 80 Nahrung hat die Eisen-Pagode die höchsten Nahrungskosten aller schweren Kavallerieeinheiten ohne Elefanten. Den Titel unter allen berittenen Einheiten ohne Elefanten teilt sie sich mit den Linien des Berittenen Spähers und des Ungarischen Husaren (letzterer nach der Erforschung von Heeresreform).",
+  "Die Waffen der normalen und der Elite-Eisen-Pagode im Spiel scheinen das Zhanmajian (斩马剑) und das Zhanmadao (斩马刀) zu sein, auf Chinesisch wörtlich „Pferdespaltschwert“ und „Pferdespaltsäbel“. Der Unterschied ist, dass die Klinge des ersteren zweischneidig ist, die des letzteren einschneidig.",
+  "Zhanmajian und Zhanmadao waren historisch jedoch traditionelle chinesische Waffen, die von Infanterie zur Abwehr von Kavallerie eingesetzt wurden; ein bekanntes Beispiel ist der Einsatz durch die Song-Infanterie gegen die Eisen-Pagode der Jin-Dynastie."
+ ]
+}

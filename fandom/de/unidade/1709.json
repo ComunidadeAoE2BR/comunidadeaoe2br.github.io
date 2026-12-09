@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Houfnice",
+ "url": "https://ageofempires.fandom.com/wiki/Houfnice",
+ "visao": [
+  "Die Haufnitze ist die zweite einzigartige Einheit der Böhmen in Age of Empires II: Definitive Edition - Dawn of the Dukes. Sie kann in der Imperialzeit in der Waffenschmiede ausgebildet werden, sobald Chemie erforscht ist. Als Aufwertung der Belagerungskanone ist sie eine Belagerungswaffe mit Schießpulver und großer Reichweite.",
+  "Anders als die meisten einzigartigen Einheiten haben Haufnitzen keine Elite-Version, da sie bereits eine endgültige einzigartige Aufwertung sind.",
+  "Im Vergleich zu einer normalen Belagerungskanone hat die Haufnitze +10 Trefferpunkte, +1 Pfeilrüstung, +10 Nahkampfschaden, +0,2 Felder Explosionsradius (0,7), +10 Bonusschaden gegen Schiffe, Steinverteidigung und Schwere Belagerung sowie +50 Bonusschaden gegen Alle Gebäude. Die Aufwertung kostet stolze 1.100 Nahrung und 800 Gold, aber sie zahlt sich schneller aus, als es scheint, da Belagerungskanonen ohnehin teuer sind.",
+  "Die Haufnitze hält bis zu 23 Bolzen vollständig aufgewerteter Arbalestenschützen aus, verglichen mit 16 bei einer Belagerungskanone. Sie hat außerdem einen 40 % größeren Explosionsradius, was sie effektiver gegen Massen von Infanterie und Fußbogenschützen macht. Gegen Belagerungsonager dreht sie den Austausch um: Diese töten die Haufnitze mit zwei Schüssen (mit einem Schuss, wenn je nach Chemie 4–5 zusätzliche Projektile des Belagerungsonagers die Haufnitze bei einem Angriffsbefehl (nicht Boden angreifen) treffen), brauchen aber selbst nur einen Schuss der Haufnitze, um getötet zu werden (garantiert bei Boden angreifen). Bei gewöhnlichen Belagerungskanonen ist es umgekehrt.",
+  "Ihre höhere Pfeilrüstung bedeutet auch, dass sie von vollständig aufgewerteten Elite-Plänklern 1 Schaden erleidet statt 2 Schaden wie eine Belagerungskanone."
+ ],
+ "historia": [
+  "Das tschechische Wort houfnice ist der Ursprung des deutschen Wortes Haubitze und des englischen Wortes howitzer. Es leitet sich wiederum vom Wort houf ab, das Menge bedeutet.",
+  "In den Hussitenkriegen der 1420er und 1430er Jahre setzten die Tschechen kurzläufige Houfnice-Kanonen ein, um auf kurze Distanz in Infanteriemassen oder in angreifende schwere Kavallerie zu schießen und so die Pferde scheu zu machen."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Die Aufwertung zur Haufnitze kostet 950 Nahrung, 750 Gold; Haufnitzen haben 55 Nahkampfangriff und Angriffsboni gegen Schiffe und Schwere Belagerung sowie 0,85 Explosionsradius."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 haben Haufnitzen 50 Nahkampfangriff und Angriffsboni gegen Schiffe und Schwere Belagerung sowie 0,80 Explosionsradius.",
+    "Mit Update 78174 kostet die Aufwertung zur Haufnitze 1.100 Nahrung, 800 Gold, und ihr Explosionsradius wurde auf 0,7 verringert."
+   ]
+  }
+ ],
+ "trivia": [
+  "Zusammen mit stärkeren Hellebardieren gegen Kavallerie und der Tatsache, dass sie insgesamt besser als die Belagerungskanone ist, wird die Haufnitze oft kritisiert, weil sie auf geschlossenen Karten an Engpässen wegen ihres hohen Angriffs und Explosionsradius so stark ist. Das ist der Grund, warum mehrere Werte der Einheit im Lauf der Zeit verringert wurden.",
+  "Das englische Wort „howitzer“ leitet sich von Haufnitze ab.",
+  "Obwohl es im normalen Spiel nicht zu sehen ist, wird die Haufnitze von der einzigartigen Technologie Artillerie beeinflusst.",
+  "Die mittelalterliche Haufnitze wurde als Waffe gegen Personen eingesetzt, nicht zum Belagern oder zum Beschädigen von Gebäuden."
+ ]
+}

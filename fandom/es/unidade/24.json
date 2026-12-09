@@ -1,0 +1,109 @@
+{
+ "tipo": "unidade",
+ "titulo": "Crossbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Crossbowman_(Age_of_Empires_II)",
+ "visao": [
+  "El Ballestero es una unidad de arquero a pie de Age of Empires II que se puede mejorar desde el Arquero en la Galería de tiro con arco al llegar a la Edad de los Castillos. Es bueno contra la infantería y los Aldeanos, pero sufre contra la caballería, los Hostigadores y las armas de asedio.",
+  "Los Ballesteros están disponibles para todas las civilizaciones excepto los Búlgaros y los Españoles.",
+  "Mejorar a Ballestero aumenta en 1 el alcance y el ataque del Arquero y reduce su tiempo de entrenamiento de 35 a 27 segundos, lo que hace de esta una mejora crítica si la estrategia elegida es o incluye producir Arqueros en masa. Los arqueros se vuelven más fuertes en grandes cantidades al ganar la capacidad de matar a las unidades cuerpo a cuerpo enemigas antes de que puedan cerrar la distancia y atacar. Por esta razón, los Ballesteros son una de las dos unidades de poder tradicionales de la Edad de los Castillos, junto con el Caballero. Funcionan especialmente bien con infantería en este sentido. En ataque, es mejor poner a los Ballesteros dentro de un grupo de infantería cuerpo a cuerpo, ya que los ataques a distancia son débiles contra edificios. Los Piqueros son un excelente elemento disuasorio contra la caballería, mientras que la caballería aliada puede contrarrestar las unidades de asedio y los Hostigadores de élite.",
+  "Si el jugador ya ha invertido en un ataque temprano de Arqueros en la Edad Feudal, mejorar a Ballestero debe ser una prioridad máxima. En la Edad de los Castillos aparece la Mangana, así como la línea del Caballero. Los Caballeros tienen mucha armadura perforante, muchos puntos de vida y gran velocidad, lo que les permite diezmar a los Ballesteros si ambos están en poca cantidad. Sin embargo, cuando los Ballesteros alcanzan una masa crítica (y preferiblemente están atrincherados en un espacio reducido), pueden matar Caballeros de una sola descarga, igualando las probabilidades o incluso superándolos. Mezclar unos cuantos Piqueros también puede ayudar a repeler a los Caballeros. Las Manganas son un contraataque eficaz contra los Ballesteros. Tienen un ataque de gran área de efecto, que les permite segar grandes grupos de Ballesteros de forma rápida y rentable. Un combate entre Ballesteros y Manganas depende de qué jugador tenga mejor microgestión. Un buen complemento de los Ballesteros contra las Manganas es la Caballería ligera, que además disuade a los Monjes y cuesta recursos distintos a los de las unidades de arquero. También se pueden usar Caballeros, pero son gravosos para la economía de oro, tienen peor velocidad y campo visual, y son objetivos preferentes de los Monjes.",
+  "Los Hostigadores de élite son otro contraataque contra los Ballesteros, gracias a su alta armadura perforante y su daño aceptable, pero su inconveniente es que solo sirven contra Ballesteros y Piqueros, ya que son lamentablemente ineficaces contra otras unidades, y además son malas unidades de incursión.",
+  "Los Ballesteros persas son un caso especial, ya que no se pueden mejorar a Arbalesteros, pero su tecnología única Kamandaran sustituye su coste de oro por más coste de madera, lo que convierte al Ballestero en una unidad barata. Esto lo vuelve una unidad muy asequible, y se pueden producir en masa fácilmente si el jugador tiene un excedente de madera. Considerando su coste, se puede combinar con más eficiencia con el Savar o el Elefante de guerra, que cuestan comida y oro y sirven de escudo para los Ballesteros."
+ ],
+ "historia": [
+  "La ballesta era un arma de proyectiles que consistía en un arco colocado de lado y sujeto al extremo de una culata de madera. La culata se apoyaba contra el hombro como un fusil moderno y un gatillo disparaba el arma. La ballesta se había inventado en la antigua China, pero no se usó mucho en Europa hasta la Edad Media. Disparaba virotes cortos, piedras o bolas de metal en lugar de flechas. Era un arma poderosa, pero con un alcance menor que los mejores arcos. Era sencilla de usar, relativamente barata de fabricar y mortífera. Un campesino con solo unas horas de práctica con la ballesta podía matar fácilmente a un caballero de élite, enfundado en una armadura que valía una fortuna y que se había entrenado para la guerra toda su vida. En cierto momento, los caballeros de Europa intentaron que la Iglesia prohibiera el arma. Ricardo Corazón de León, rey de Inglaterra, murió por la herida de un virote de ballesta recibida durante un asedio."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Ballesteros no tienen una bonificación de ataque especial contra los Lanceros.",
+    "La mejora a Arbalestero cuesta 350 de comida y 300 de oro.",
+    "Sarracenos (bonificación de equipo): los Ballesteros tienen +2 de ataque contra edificios estándar."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Ballesteros reciben una bonificación de ataque de +2 contra los Lanceros. Con el parche 1.0b, aumentó a +3.",
+    "Se introduce Herejía.",
+    "Se introduce Dactilera.",
+    "Britanos: se introduce Yeomen. Solo está disponible en la Edad Imperial."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Britanos: Yeomen pasa a la Edad de los Castillos.",
+    "Mayas: se introduce Flechas de obsidiana. Otorga a los Ballesteros +4 de ataque contra edificios estándar."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italianos: Escudo pavés afecta a los Ballesteros.",
+    "Mayas: Flechas de obsidiana otorga a los Ballesteros +6 de ataque contra edificios estándar. Con el parche 4.8, los Ballesteros también ganan +6 de ataque contra defensas de piedra."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamitas: inicialmente, los Ballesteros tenían +15%/+20% de puntos de vida en la Edad de los Castillos/Edad Imperial. Con el parche 5.8, tienen +20% de puntos de vida."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Búlgaros: inicialmente, la bonificación de equipo daba a la Herrería un 50% más de ritmo de trabajo. Con la actualización 42848, esto cambió a un 80% más de ritmo de trabajo.",
+    "Persas: se introduce la tecnología Kamandaran en sustitución de Aceite hirviendo.",
+    "Coreanos: inicialmente los Ballesteros costaban -15% de madera. Con la actualización 39284, cuestan -20% de madera.",
+    "Además, con la actualización 42848, las mejoras de armadura de arquero son gratuitas.",
+    "Portugueses: con la actualización 42848, las tecnologías que benefician a los Ballesteros se investigan un 30% más rápido.",
+    "Sarracenos: inicialmente, los Ballesteros tienen una bonificación de ataque de +3 contra edificios estándar. Con la actualización 34055, los Ballesteros tienen una bonificación de ataque de +2/+3 contra edificios estándar en la Edad de los Castillos/Edad Imperial."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mayas: se elimina Flechas de obsidiana.",
+    "Sarracenos: con la actualización 44725, los Ballesteros ya no infligen daño adicional contra edificios estándar como bonificación de civilización. Su bonificación de equipo aumenta de +2 a +3."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 66692, la mejora a Arbalestero cuesta +100 de comida y +100 de oro.",
+    "Portugueses: con la actualización 73855, las tecnologías que benefician a los Ballesteros se investigan un 25% más rápido como bonificación de equipo."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Con la actualización 87863:",
+    "Chinos: las tecnologías que benefician a los Ballesteros son un 5%/10%/15% más baratas en la Edad Feudal/Edad de los Castillos/Edad Imperial.",
+    "Coreanos: los Ballesteros cuestan -50% de madera.",
+    "Magiares: pierden la bonificación de equipo de +2 de campo visual para arqueros a pie."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 125283, la mejora a Arbalestero cuesta -50 de oro."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, Kamandaran hace que los Ballesteros cuesten 50 de madera."
+   ]
+  }
+ ],
+ "trivia": [
+  "En francés, el Ballestero se llama Fantassin à arc, aunque empuña una ballesta (arbalète) y no un arco (arc) como el Arquero. Sin embargo, el término Arbalétrier (ballestero) ya se usa para los Arbalesteros, y también es el nombre de una unidad única francesa en Age of Empires IV.",
+  "En cuanto a la madera, las unidades de la línea del Arquero son los arqueros más baratos del juego (excepto los Persas con Kamandaran).",
+  "Las unidades de la línea del Arquero son las únicas unidades de arquero comunes que no tienen ni armadura base cuerpo a cuerpo ni armadura perforante.",
+  "Los Búlgaros y los Españoles son las únicas civilizaciones que no tienen acceso a la mejora a Ballestero. La ausencia del Ballestero responde a consideraciones de jugabilidad; históricamente, los ejércitos castellano y aragonés sí desplegaron ballesteros. De forma algo incoherente, el equivalente de esta unidad en Age of Empires III sí está disponible para los españoles.",
+  "En las versiones previas al lanzamiento de Age of Empires II, los Arqueros y los Ballesteros eran dos líneas distintas. Los Arqueros eran unidades baratas, de disparo rápido, imprecisas y débiles, y constaban del propio Arquero y del Arquero compuesto. Los Ballesteros eran caros, costaban madera y oro, disparaban más despacio, eran más precisos y tenían un gran daño. Este concepto volvió en Age of Empires IV.",
+  "En la vida real, el entrenamiento de un arquero consume más tiempo y recursos que el de un ballestero."
+ ]
+}
