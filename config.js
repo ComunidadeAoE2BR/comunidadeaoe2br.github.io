@@ -26,6 +26,7 @@ window.SITE = {
   contas: {
     principal: {
       26479408: [26367434, 26400530, 230085, 25621898],   // GAX | Marcio_RTS; ficam de fora Voren (antiga), Prof. Marcio (série), a conta antiga de 2050 (com o grupo dela) e a | NBP | (dono confirmou 07/12)
+      6879043: [26418200, 8733173, 24062284, 17851958, 22111267, 13428181, 15748577],   // Ry4n é a principal; RapTor (rating maior) e as outras ligadas são smurf (dono, 09/12/2026)
     },
     separadas: [],
   },
