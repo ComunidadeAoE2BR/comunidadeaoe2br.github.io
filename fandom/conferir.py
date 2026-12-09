@@ -39,7 +39,8 @@ def _acha(oficial, texto, zh):
             i = t.find(o[:-1])
             if i >= 0: return _apaga(texto, i, i + len(o) - 1)
         return None
-    partes = [re.escape(w[:max(4, len(w) - 2)] if len(w) > 4 else w) for w in re.split(r"[\s-]+", o) if w]
+    # radical: palavra longa perde até 3 letras (sufixo -lar/-ler do turco), curta até 2, nunca menos de 4
+    partes = [re.escape(w[:max(4, len(w) - (3 if len(w) >= 7 else 2))] if len(w) > 4 else w) for w in re.split(r"[\s-]+", o) if w]
     m = re.search(r"\w*[\s-]+".join(partes), t)
     if m: return _apaga(texto, m.start(), m.end())
     return None

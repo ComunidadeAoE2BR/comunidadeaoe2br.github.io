@@ -56,6 +56,9 @@ ok(conferir._acha("蜀國", "蜀、魏、吳有黑光騎", True) is not None, "z
 ok(conferir._acha("法蘭克人", "法蘭克騎兵", True) is not None, "zh-tw: 法蘭克 não aceito")
 ok(conferir._acha("骑士", "游侠", True) is None, "zh: achou nome que não está")
 
+ok(conferir._acha("Franklar", "Frank uygarlık simgesi", False) is not None, "tr: Frank (adjetivo de Franklar) não aceito")
+ok(conferir._acha("İmparatorluk Çağı", "Kale Çağı'nda 15%/25% daha ucuz", False) is None, "tr: Kale Çağı passou por İmparatorluk Çağı")
+
 # CLI: cópia do en em en passa (sai 0)
 r = subprocess.run([sys.executable, os.path.join(AQUI, "conferir.py"), "en"], capture_output=True, text=True, encoding="utf-8")
 ok(r.returncode == 0, "conferir.py en saiu %d: %s" % (r.returncode, r.stdout[-300:]))
