@@ -98,22 +98,49 @@
       if (d.players.length < d.perPage) break;
     }
     await carregarContas();
+    await ligarNovas(todos);
     br = semSmurf(todos);
     br.forEach((p, i) => { p.rankOriginal = p.rankCountry; p.rankCountry = i + 1; });
   }
 
   // ---------- smurfs: uma conta por jogador ----------
   // grupos de contas do mesmo jogador (coleta a cada 3 h) + correções à mão do config.js
+  // a lista é baixada de novo a cada atualização do ranking (página aberta por horas no celular ficava com a
+  // lista velha e mostrava a smurf nova); se o download falhar, segue com a última que deu certo
   let grupoDe = null;                       // profileId -> id do grupo
-  const fixa = new Map();                   // profileId -> id da principal escolhida à mão
+  let fixa = new Map();                     // id do grupo -> id da principal escolhida à mão
+  let contasEm = 0, conhecidos = new Set();
+  const extras = new Map();                 // conta que o robô ainda não consultou -> contas ligadas (consulta na hora)
+  function aplicarExtras() {
+    for (const [id, ligadas] of extras) {
+      if (!ligadas.length) continue;
+      const ids = [id, ...ligadas];
+      const gs = new Set(ids.map((x) => grupoDe.get(x)).filter(Boolean));
+      const g = [...gs].find((x) => x.startsWith("m")) || [...gs][0] || "x" + id;
+      for (const [x, gg] of grupoDe) if (gs.has(gg)) grupoDe.set(x, g);
+      ids.forEach((x) => grupoDe.set(x, g));
+    }
+  }
+  // contas do ranking que o robô ainda não conhece (entraram depois da última coleta): pergunta à aoe2companion
+  async function ligarNovas(lista) {
+    const faltam = lista.filter((p) => !conhecidos.has(p.profileId) && !extras.has(p.profileId)).slice(0, 20);
+    if (!faltam.length) return;
+    await Promise.all(faltam.map(async (p) => {
+      try { const d = await pegar(`${API}/profiles/${p.profileId}`); extras.set(p.profileId, (d.linkedProfiles || []).map((x) => x.profileId)); }
+      catch {}
+    }));
+    aplicarExtras();
+  }
   async function carregarContas() {
-    if (grupoDe) return;
-    grupoDe = new Map();
-    const sep = new Set((S.contas?.separadas || []).map(Number));
-    try {
-      const d = await pegar("dados/contas.json");
-      d.grupos.forEach((g, k) => g.forEach((id) => { if (!sep.has(id)) grupoDe.set(id, "g" + k); }));
-    } catch {}
+    if (grupoDe && Date.now() - contasEm < 60000) return;
+    let d;
+    try { d = await pegar("dados/contas.json"); } catch { if (!grupoDe) grupoDe = new Map(); return; }
+    contasEm = Date.now();
+    const novo = new Map(), sep = new Set((S.contas?.separadas || []).map(Number));
+    d.grupos.forEach((g, k) => g.forEach((id) => { if (!sep.has(id)) novo.set(id, "g" + k); }));
+    grupoDe = novo; fixa = new Map();
+    conhecidos = new Set(Object.keys(d.perfis || {}).map(Number));
+    aplicarExtras();
     // conta principal escolhida à mão: junta os grupos de todas as contas listadas num só
     for (const [prin, outras] of Object.entries(S.contas?.principal || {})) {
       const ids = [Number(prin), ...outras.map(Number)], g = "m" + prin;
