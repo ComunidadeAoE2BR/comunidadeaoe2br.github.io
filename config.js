@@ -48,14 +48,15 @@ window.SITE = {
   // FeSG: lista do clã FS mandada pelo Marcio em 08/12/2026 (sem o exFs.NegoDrama).
   clasMembros: {
     // bK: servidor "The Brotherhood Kappa [bK]" (08/12/2026): cargo Membros (BK), moderação/Super e nick com [bK].
-    // Fora por estarem em outro clã no jogo: The Dodge (GAX), Paganini (PNLN), xanaína (SSx), wapetry = Fs.Petry (FeSG).
+    // xanaína (SSx) e wapetry = Fs.Petry (FeSG) jogam muito no bK: contam nos dois clãs (dono, 09/12/2026).
+    // Fora: The Dodge (é do GAX) e Paganini (é do PNLN), dono confirmou 09/12/2026.
     // Sem conta achada: JonasBadin, Pedro_win, noobaza, Carlos Vinicius, BoidaBlackFace, Guidao.
     bK: [
       [2522079, "[bK] milho"], [1006706, "[bK] Clark"], [4196517, "[bK] Filipe"], [1866529, "[bK] Filipe"],
       [347851, "[bK] _Feanor"], [277476, "[bK] pedrohames"], [553584, "[bK] martinhs"], [289216, "[bK] alphaStar"],
       [238641, "AnTiDeMoN"], [221879, "Old Time"], [1021651, "SapO_Faraday"], [1893799, "SupeR_Kawaki_3k"],
       [559189, "Klécius"], [2755172, "Galarra"], [718959, "Dudu"], [738999, "M070R"], [1330940, "Sparta"],
-      [36778, "Kenshin"]
+      [36778, "Kenshin"], [1959139, "xanaína"], [1692250, "Fs.Petry"]
     ],
     FeSG: [
       [2861438, "Fs.FASTTURTLE"], [1629889, "Fs.Alive"], [1612939, "Fs.General Enk"], [284552, "Fs.Jubileu"],

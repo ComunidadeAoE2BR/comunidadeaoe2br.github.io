@@ -486,8 +486,9 @@
   }
   function desenharClas() {
     const limite = Date.now() - S.claDiasAtivo * 86400000;
-    const claDe = new Map();   // lista de membros do próprio clã (config) vale mais que a tag do jogo
-    for (const [cla, lista] of Object.entries(S.clasMembros || {})) for (const [id] of lista) claDe.set(id, cla);
+    // listas de membros do próprio clã (config): o jogador conta nelas E no clã do jogo (pode estar em mais de um clã)
+    const claDe = new Map();
+    for (const [cla, lista] of Object.entries(S.clasMembros || {})) for (const [id] of lista) { if (!claDe.has(id)) claDe.set(id, new Set()); claDe.get(id).add(cla); }
     // tag do clã no nome ("[bK] milho", "GAX | Six Seven") vale quando o campo de clã do jogo está vazio.
     // A tag vira o nome que a maioria de quem usa ela tem no campo (PNLN -> PNLIN, RZ -> RAIZ, DKT -> DRKT)
     const tagDe = (n) => { const m = /^\s*[\[(]\s*([^\])]{1,8}?)\s*[\])]|^\s*([A-Za-z0-9]{2,6})\s*\|/.exec(n || ""); return m ? (m[1] || m[2]).trim() : ""; };
@@ -504,16 +505,18 @@
       Object.assign(e, { name: p.name, clan: (p.clan || "").trim() || apelido(tagDe(p.name)) || e.clan || "", p, u: p.lastMatchTime, ru: p.rating });
       mem.set(p.profileId, e);
     }
-    for (const [id, cla] of claDe) { const e = mem.get(id); if (e) e.clan = cla; }
     const grupos = new Map(), visto = new Map();
     for (const e of mem.values()) {
-      if (!e.clan) continue;
+      const cs = new Set([e.clan, ...(claDe.get(e.profileId) || [])].filter(Boolean));
+      if (!cs.size) continue;
       e.rating = e.ru || e.rt;
-      // a mesma pessoa com duas contas no clã conta uma vez (fica a de 1v1 ou a de maior rating)
       const gp = grupoDe && grupoDe.get(e.profileId);
-      if (gp) { const k = e.clan + "|" + gp, o = visto.get(k); if (o && (o.p || o.rating >= e.rating)) continue; if (o) { const g = grupos.get(e.clan); g.todos.delete(o); } visto.set(k, e); }
-      if (!grupos.has(e.clan)) grupos.set(e.clan, { todos: new Set() });
-      grupos.get(e.clan).todos.add(e);
+      for (const cla of cs) {
+        // a mesma pessoa com duas contas no clã conta uma vez (fica a de 1v1 ou a de maior rating)
+        if (gp) { const k = cla + "|" + gp, o = visto.get(k); if (o && (o.p || o.rating >= e.rating)) continue; if (o) grupos.get(cla).todos.delete(o); visto.set(k, e); }
+        if (!grupos.has(cla)) grupos.set(cla, { todos: new Set() });
+        grupos.get(cla).todos.add(e);
+      }
     }
     clas = [...grupos.entries()].map(([nome, g]) => {
       const todos = [...g.todos];

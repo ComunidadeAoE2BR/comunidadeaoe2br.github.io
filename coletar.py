@@ -118,14 +118,14 @@ def clas(um):
         return c if n >= 2 and n / sum(v.values()) >= 0.75 else t
     cfg = (AQUI / "config.js").read_text(encoding="utf-8")
     bloco = cfg[cfg.index("clasMembros:"):cfg.index("clasFixos:")] if "clasFixos:" in cfg else ""
-    da_lista = {}                                   # listas de membros do config (clã -> ids), valem mais que o jogo
+    da_lista = {}                                   # listas de membros do config (id -> clã): entra no arquivo mesmo sem clã no jogo
     for nome, corpo in re.findall(r"^\s{4}(\w+): \[(.*?)^\s{4}\]", bloco, re.M | re.S):
         for i in re.findall(r"\[(\d+),", corpo):
             da_lista[int(i)] = nome
     m = {}
     for qual, lista in (("u", um), ("t", time_)):
         for x in lista:
-            c = da_lista.get(x["profileId"]) or (x.get("clan") or "").strip() or apelido(tag(x["name"]))
+            c = (x.get("clan") or "").strip() or apelido(tag(x["name"])) or da_lista.get(x["profileId"])   # o site soma as listas do config
             if not c:
                 continue
             e = m.setdefault(x["profileId"], {"n": x["name"], "c": c, "u": ["", 0], "t": ["", 0]})
