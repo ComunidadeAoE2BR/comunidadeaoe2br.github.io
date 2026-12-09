@@ -1,0 +1,50 @@
+{
+ "tipo": "civ",
+ "titulo": "Tupi (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Tupi_(Age_of_Empires_II)",
+ "visao": [
+  "Tupiler, Age of Empires II: Definitive Edition - The Last Chieftains ile oyuna eklenen bir Güney Amerika medeniyetidir. Güney Amerika'nın Tupi halklarını temel alır; bunlar ağırlıklı olarak Amazon yağmur ormanında ve Brezilya'nın Atlantik kıyısında yaşayan, Kolomb öncesi dönemden gelen büyük bir kabile grubudur. Okçulara, daha açık söylemek gerekirse yaya okçulara ve piyadeye odaklanırlar.",
+  "Age of Empires III'te de küçük bir medeniyet olarak yer alırlar."
+ ],
+ "bonus": [
+  "#uu",
+  "Karaodun Okçusu: İkili gruplar halinde eğitilen ve her biri 0,5 nüfus yer kaplayan ucuz menzilli asker",
+  "Ibirapema Savaşçısı: Önündeki alana hasar veren ağır piyade",
+  "#ut",
+  "Cacique: Champi Öncüsü hattı ve Sapancılar %25 daha hızlı saldırır.",
+  "Kürar: Yaya okçular ve tahkimatlar zehir hasarı verir.",
+  "#cb",
+  "İlk Şehir Merkezi inşa edildiğinde her kaynaktan +25 ile başlanır.",
+  "Köylüler Yerleşimlerde barınabilir (en fazla 5).",
+  "Ölen birimler, gemiler ve kuşatma silahları hariç, maliyetlerinin %15'ini geri verir.",
+  "Okçuluk Binası ve Kışla teknolojilerinin yiyecek maliyeti -%50 olur.",
+  "#tb",
+  "Gözcü Kulesi hattı, Bombardıman Kuleleri, Krepostlar, Donjonlar ve Kaleler +10 nüfus alanı sağlar."
+ ],
+ "historia": [
+  "“Tupi”, Brezilya kıyı şeridinde yaşayan bir dizi yerli kabileyi kapsayan şemsiye bir terimdir. Fransız ve Portekizli sömürgeciler onlarla temas kurduktan sonra çeşitli kabileler iki ana grup oluşturdu: Temiminó (ünlü Araribóia'nın yönettiği Maracajás kabilesini de içeriyordu) ve Tamoio (daha çok kötü şöhretli Cunhambebe'nin yönettiği Tupinambás kabilesini de içeriyordu). Tupi halkı hakkındaki başlıca kaynaklardan biri, 1552'den 1555'e kadar Cunhambebe tarafından yakalanıp rehin tutulan Alman kaşif Hans Staden'dir. Sonunda kaçıp Avrupa'ya döndükten sonra Tupilerle yaşadığı deneyimi yazdı. 1557'de yayımlanan kitabında deneyimini gösteren onlarca tahta baskı resim yer alıyordu. Bu metin, Portekizli misyonerlerin ve kaşiflerin diğer birincil kaynaklarıyla birlikte Tupi kültürü hakkında değerli bilgiler sunar. Tupiler olağanüstü yırtıcı savaşçılardı; Portekizli yerleşimciler, adamlarından iki veya daha fazlasının tek bir Tupi askeriyle karşılaşmakta zorlanacağını belirtmişti. Tupiler iki ana silah kullanırdı: yay ve ok ile ibirapema adı verilen eşsiz bir tahta gürz. Tupi yayları genellikle karaodundan yapılırdı ve geleneksel Avrupa yaylarından daha büyüktü. Bazen bir ok ucuna pamuk bağlayıp balmumuna batırarak ve ateşe vererek yanan oklar yaparlardı. Ayrıca vatoz dikenlerini ok ucu olarak kullanarak zehirli oklar da yaptılar. Tupi yayları savaşta olduğu kadar avcılıkta ve balıkçılıkta da kullanılan çok yönlü silahlardı, ibirapema ise törensel bir anlam taşıyordu. Tüylerle ve renkli boyayla süslenir, düşmanların ritüel olarak öldürülmesinde kullanılırdı. Tupiler ibirapemaları yakın dövüş durumlarında da kullanırdı. Okyanusa yakın olmaları nedeniyle Tupiler beslenme için deniz canlılarına dayanıyordu: kanolarla balık ve denizineği avlar, mangrov ormanlarında yengeç, karides ve diğer kabuklu deniz canlılarını toplardı. Ayrıca kes-yak tarımı yapar, mısır, fasulye ve kabak yetiştirirlerdi. Sanat eserleri pek bilinmese de Tupilerin çok değer verdiği sanatsal bir nesne, kızıl ibis tüylerinden yapılan ritüel tüy pelerinleriydi. Avrupalı sömürgeciler geldiğinde başlıca ilgileri, kumaş boyamada kullanılan ve ihraç edilen brezilya ağacıydı. Hem Fransızlar hem Portekizliler 16. yüzyılın sonlarında günümüzde Rio de Janeiro yakınlarındaki Guanabara Körfezi'nde bir dayanak noktası edinmeye çalıştı. Avrupalı sömürgeciler Tupi kabileleri arasındaki köklü rekabetlerden yararlandı ve her biri bazılarını kendi adlarına savaşmaya ikna etti. Temiminó kabileleri Portekizlilerle, Tamoio ise Fransızlarla birlikte savaştı. İki grup arasında Fort Coligny Muharebesi (1560) ve Kanolar Muharebesi (1566) gibi birkaç savaş yaşandı. Çatışma, Temiminó şefi Araribóia'nın kahramanca liderliği sayesinde büyük ölçüde Portekizlilerin ve Temiminóların kazandığı 1567 tarihli Rio de Janeiro Muharebesi'yle doruğa ulaştı. Portekizliler daha sonra Rio de Janeiro şehrini kurdu ve çatışmadaki rolleri nedeniyle Araribóia'ya ve Temiminó halkına geniş bir arazi parçası verdi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Elit olmayan Karaodun Okçusu 14 saniyede eğitilir.",
+    "Başlangıçta her Karaodun Okçusu öldürüldüğünde maliyetinin %15'ini kaynak olarak geri verir; iki Karaodun Okçusu öldürüldüğünde %30 geri ödeme olur. 170934 güncellemesiyle her Karaodun Okçusu maliyetinin %7,5'ini geri verir; iki tanesi öldürüldüğünde %15 geri ödeme olur.",
+    "177723 güncellemesiyle elit olmayan Karaodun Okçusu 18 saniyede eğitilir."
+   ]
+  }
+ ],
+ "trivia": [
+  "Tupi medeniyet simgesi, Guarani yüz boyama sanat motiflerine benzer.",
+  "Arayüz görseli, Ibirapema Savaşçısı'nın kullandığı silah olan bir çift ibirapema gürzünü gösterir.",
+  "Tupi Kalesi'nin, Theodor de Bry'ın 16. yüzyıla ait tipik bir Tupi köyü çiziminden esinlendiği görülüyor.",
+  "Tupi Dünya Harikası'nın, Paraguay-Arjantin-Brezilya sınırındaki ünlü büyük şelaleler topluluğu ve Dünyanın Yedi Doğal Harikası'ndan biri sayılan Iguazu Şelaleleri'nden esinlendiği görülüyor.",
+  "Bu, onu oyunda bir bina yerine doğal bir simgeyi temel alan ilk Dünya Harikası yapar.",
+  "Üstündeki yapı bir oca veya maloca olabilir.",
+  "Merdiven, Iguazu'nun parçası olmayan ve yakınında bulunmayan Pico da Tijuca'dan esinlenmiş olabilir.",
+  "Tupiler, Dünya Harikası gerçek hayattaki bir anıta dayanmayan yalnızca dört medeniyetten biridir (diğerleri Moğollar, Mapuçe ve Danimarkalılardır).",
+  "Tupi Dünya Harikası ayrıca Age of Empires II'de yıkım animasyonu dışında animasyonlu bir sprite'a sahip ilk Dünya Harikası'dır. Aztekler'in Dünya Harikası Definitive Edition'da animasyonlu alevlere sahiptir, ancak bunlar parçacık efekti olarak yapılmıştır ve Dünya Harikası sprite'ının kendisi animasyonsuzdur.",
+  "Tupi yapay zeka oyuncu adlarından birkaçı bireyler yerine kabilelere veya halk gruplarına atıfta bulunur. Ayrıca oyuncu adlarından biri, Age of Empires II kampanyalarının belirlediği zaman diliminin dışında, 17. yüzyılda yaşamış olan Cabelo de Velha'dır.",
+  "Tupilere özgü yol noktası bayrağı, enduape (bir tür tüy etek) adlı nesneden esinlenmiş olabilir. Ayrıca bir güneş şemsiyesine de benzer."
+ ]
+}

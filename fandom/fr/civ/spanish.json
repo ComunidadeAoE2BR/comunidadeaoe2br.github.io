@@ -1,0 +1,106 @@
+{
+ "tipo": "civ",
+ "titulo": "Spanish (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Spanish_(Age_of_Empires_II)",
+ "visao": [
+  "Les Espagnols sont une civilisation européenne méditerranéenne introduite dans Age of Empires II: The Conquerors. Ils descendent des Celtibères, des Romains et des Wisigoths, et sont étroitement apparentés aux Portugais, qui ont eux aussi leur patrie dans la péninsule Ibérique. Les Espagnols misent sur les unités à poudre et les Moines.",
+  "Les Espagnols apparaissent aussi comme civilisation jouable dans Age of Empires III. Le royaume de Castille apparaît comme allié de commanderie des Chevaliers templiers dans Age of Empires IV: Knights of Cross and Rose.",
+  "Les Espagnols sont classés comme une civilisation de poudre et de Moines. Leurs unités à poudre ont une cadence de tir plus rapide pour leurs Canonniers à main, leurs Canons à bombarde et leurs Galions à canon. Leurs Moines disposent de toutes les améliorations, ainsi que de l'Inquisition pour accélérer leurs conversions, et leur Missionnaire est plus rapide qu'un Moine. Leurs unités d'infanterie et de cavalerie sont excellentes et ne manquent d'aucune amélioration. Ils ont aussi des Tirailleurs d'élite entièrement améliorés et sont la seule civilisation dont toutes les unités « de masse » sont entièrement améliorées.",
+  "Au début de l'Âge des châteaux, le Conquistador est une unité extrêmement menaçante grâce à ses dégâts élevés et à sa grande mobilité. La marine espagnole est excellente, avec un arbre technologique parfait qu'elle ne partage qu'avec les Byzantins. Leurs Galions à canon tirent plus vite et leurs boulets sont plus précis, bien que leur coût élevé limite leur usage. En défense, les Espagnols sont solides, ne manquant que du Projectile en feu, et ils ont la Suprématie, qui rend leurs Villageois bien plus difficiles à harceler. Enfin, ils ont un bonus de civilisation qui leur accorde 20 d'or à chaque technologie recherchée, ce qui facilite leur progression technologique.",
+  "Cependant, les Espagnols ont aussi des faiblesses. Leurs archers sont très médiocres, car ils n'ont pas l'amélioration Arbalétrier. Malgré leurs Canons à bombarde à tir plus rapide, leurs armes de siège sont globalement en dessous de la moyenne, sans Experts de siège, ni Scorpion lourd, ni Onagre de siège. Leur économie est médiocre, faute de véritable bonus de début de partie. Combinée au fait que leurs bonus militaires ne s'appliquent qu'à l'Âge impérial et à l'absence complète de l'Arbalétrier, cela en fait l'une des civilisations les plus faibles en début de partie.",
+  "Dans l'ensemble, les Espagnols ont un arbre technologique raisonnablement large qui leur permet de choisir parmi une grande variété de stratégies viables. L'arbre technologique et les unités uniques espagnols leur offrent une grande variété d'unités puissantes en milieu et en fin de partie. Tout comme les Portugais, les Espagnols ont plusieurs bonus qui leur permettent d'économiser et d'accumuler de l'or. Cependant, leur démarrage lent et l'absence d'Arbalétriers les font peiner sur la plupart des cartes dans une partie en 1 contre 1, et ils s'appuient souvent sur leur Conquistador."
+ ],
+ "bonus": [
+  "#uu",
+  "Conquistador : unité à poudre montée.",
+  "Missionnaire : Moine monté.",
+  "#ut",
+  "Inquisition : augmente la vitesse de conversion des Moines et des Missionnaires. Les Missionnaires ont +1 de portée.",
+  "Suprématie : donne aux Villageois +6 d'attaque, +2/+2 d'armure et +40 points de vie.",
+  "#cb",
+  "Les bâtisseurs travaillent 30 % plus vite (20 % pour les Merveilles).",
+  "Les améliorations de la Forge ne coûtent pas d'or.",
+  "Les projectiles des Galions à canon peuvent suivre les cibles en mouvement et vont plus vite.",
+  "Les unités à poudre tirent 18 % plus vite.",
+  "Reçoivent 20 d'or pour chaque technologie recherchée.",
+  "#tb",
+  "Les unités commerciales génèrent +25 % d'or."
+ ],
+ "historia": [
+  "L'histoire de l'Espagne au Moyen Âge s'écrit en trois chapitres principaux : la création de l'Espagne wisigothique, puis de l'Espagne musulmane, puis la Reconquista, la reconquête de l'Espagne par les chrétiens. La péninsule Ibérique était un appendice de l'Empire romain, abandonné lorsque l'empire se désintégra, car elle ne pouvait être défendue face aux invasions barbares qui apportèrent la dévastation jusque dans les rues de Rome elle-même. La péninsule fut occupée en grande partie par l'un des groupes barbares migrants, les Wisigoths, qui venaient le plus récemment des plaines du sud-ouest de l'actuelle Russie, chassés par les Huns. Les Wisigoths devinrent chrétiens et occupèrent le centre de la péninsule pendant plusieurs siècles.",
+  "Lorsqu'un des seigneurs wisigoths fit appel aux musulmans d'Afrique du Nord au VIIIe siècle pour obtenir de l'aide contre le roi, il ouvrit la porte à l'expansion musulmane par-delà le détroit de Gibraltar. En 50 ans, les musulmans avaient pris la plus grande partie de la péninsule, ne laissant hors de leur contrôle que de petites zones dans les montagnes et au nord. L'Espagne musulmane, ou maure, devint vite l'une des civilisations européennes les plus avancées du Moyen Âge. Elle prospéra dans une paix relative grâce à une bonne agriculture, au commerce, à la monnaie et à l'industrie. Elle profita de la diffusion du savoir dans tout le monde musulman. Cordoue devint la plus grande et la plus raffinée des villes d'Europe après Constantinople, avec une population de plus de 500 000 habitants, une architecture merveilleuse, de grandes œuvres d'art, une bibliothèque fabuleuse et d'importants centres d'enseignement. La paix et la prospérité furent toutefois troublées par des désordres internes, des dirigeants locaux importants se disputant le pouvoir global, et par des attaques extérieures, venues à la fois du nord chrétien et de l'Afrique du Nord musulmane. Au milieu du XIIIe siècle, l'Espagne musulmane était réduite à un seul royaume centré sur Grenade. Les royaumes chrétiens du nord grignotèrent peu à peu la puissance musulmane, bien que leurs efforts fussent souvent dispersés lorsqu'ils se combattaient entre eux. Le Portugal se détacha et créa un royaume distinct. Grenade la musulmane survécut plusieurs siècles grâce à de généreux tributs versés aux chrétiens du nord et à une diplomatie habile qui opposait ses ennemis les uns aux autres. En 1469, cependant, Isabelle Ire de Castille épousa Ferdinand II d'Aragon, unissant les deux royaumes chrétiens rivaux et annonçant la fin de l'Espagne musulmane. L'Espagne du Moyen Âge était un monde de contrastes. Elle offrait les grands avantages d'une société multiethnique, fusionnant des influences latines, juives, chrétiennes, arabes et musulmanes en une culture unique et riche. En même temps, cependant, nombre de ces mêmes forces culturelles s'affrontaient violemment. Lorsque deux cultures différentes s'affrontent, le résultat est souvent sombre. La reconquête s'étira sur huit siècles, reflétant les croisades en Terre sainte et créant une atmosphère de plus en plus impitoyable et intolérante. Les guerriers chrétiens qui finirent par expulser les musulmans se forgèrent la réputation d'être parmi les meilleurs combattants d'Europe. Grenade tomba aux mains des forces d'Aragon et de Castille au début de 1492, année capitale, puisque, sous le patronage de la reine Isabelle, Christophe Colomb découvrit ensuite pour les Européens les grands continents du Nouveau Monde et leurs populations autochtones."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Bonus d'équipe : les unités commerciales génèrent +33 % d'or.",
+    "Les Conquistadors (d'élite) ne subissent pas de dégâts des attaques anti-Archers de cavalerie.",
+    "Les Conquistadors non élites ont 2 d'armure perforante.",
+    "Les Missionnaires nécessitent un Château et ne sont pas affectés par les Lignes de sang, la Ferveur, l'Élevage et les améliorations d'armure de cavalerie de la Forge.",
+    "La Balistique affecte les projectiles des Galions à canon."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "L'Inquisition est introduite. Elle coûte 400 de nourriture et 400 d'or.",
+    "Les Missionnaires bénéficient des Lignes de sang et de la Ferveur.",
+    "Les Galions à canon tirent toujours avec une précision semblable à celle de la Balistique, même sans la Balistique recherchée ; la technologie Balistique ne les affecte plus."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Bonus d'équipe : avec le patch 4.8, les unités commerciales génèrent +25 % d'or.",
+    "L'Inquisition coûte 100 de nourriture et 300 d'or.",
+    "Les Missionnaires n'ont plus besoin d'un Château."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Les Conquistadors (d'élite) subissent les dégâts des attaques anti-Archers de cavalerie.",
+    "Les Missionnaires se soignent aussi vite que les Moines normaux et bénéficient de l'Élevage.",
+    "Le style d'architecture passe d'Europe occidentale à méditerranéen."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, comme nouveau bonus de civilisation, les Espagnols reçoivent 20 d'or pour chaque technologie recherchée. Les Jaques sont ajoutés à l'arbre technologique, les Conquistadors non élites ont 1 d'armure perforante, l'Inquisition donne aussi aux Missionnaires +1 de portée, et le bonus de vitesse de construction ne s'applique plus au Forum de départ."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Missionnaires bénéficient des améliorations d'armure de cavalerie de la Forge."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, les Espagnols ont accès aux Arbalétriers montés (lourds) et perdent l'accès aux Archers de cavalerie (lourds)."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation espagnole s'inspire des armoiries de la Couronne de Castille, qui représentent les royaumes de León et de Castille.",
+  "Avant la Definitive Edition, l'image de l'interface utilisateur montrait le lion du bouclier de León.",
+  "L'image de l'interface utilisateur dans la Definitive Edition montre un morion, casque porté par le Conquistador. Il sert aussi d'icône à The Conquerors.",
+  "À l'origine, l'unité unique des Espagnols devait être le Jinete, mais il fut remplacé par le Conquistador avant la sortie.",
+  "La Merveille espagnole, la Torre del Oro, fut en réalité construite par le califat berbère almohade, familièrement appelé les « Maures », et ne passa aux mains des Espagnols qu'après la prise de Séville durant la Reconquista.",
+  "Avec les Bulgares, les Espagnols sont la seule civilisation à ne pas avoir accès à l'amélioration Arbalétrier.",
+  "L'absence de l'Arbalétrier relève d'un choix de jeu ; historiquement, les armées de Castille et d'Aragon déployaient bel et bien des arbalétriers.",
+  "Par incohérence, l'équivalent de cette unité dans Age of Empires III est disponible pour les Espagnols.",
+  "Depuis The Viking Sagas, les Espagnols peuvent former des Arbalétriers montés.",
+  "Les héros suivants disponibles dans l'éditeur de scénarios ont pour thème les Espagnols : El Cid, El Cid Campeador, Gonzalo Pizarro, le roi Alphonse, le roi Sanche et Francisco de Orellana.",
+  "Les Espagnols sont la seule civilisation à avoir des améliorations complètes pour leurs « unités de masse » (Hallebardier, Hussard et Tirailleur d'élite), ce qui en fait une civilisation forte quand l'or est rare.",
+  "C'est la deuxième civilisation de langue romane ajoutée à The Age of Kings, après leurs cousins les Francs.",
+  "Contrairement à leurs voisins portugais, les Espagnols mettent davantage l'accent sur une armée mobile et sur les Moines. Cela se reflète dans l'accès des Espagnols aux améliorations Paladin et Hussard, dans leur unité unique de Moine monté et dans leur unité unique à poudre montée, mais ils ont des archers à pied médiocres (étant l'une des deux civilisations à ne pas avoir l'amélioration Arbalétrier).",
+  "Avant la Definitive Edition, les Espagnols étaient la seule civilisation d'Europe occidentale avec les Lignes de sang et la Bague de pouce. Après être devenus une civilisation méditerranéenne, aucune civilisation d'Europe occidentale n'a eu l'une ou l'autre de ces technologies jusqu'à l'introduction des Saxons dans The Viking Sagas, qui ont accès aux deux.",
+  "Selon Sandy Petersen, The Conquerors devait à l'origine s'appeler The Renaissance. Il fut toutefois décidé que les joueurs ne connaîtraient pas assez cette époque pour la trouver attrayante. Bien que le thème ait changé, c'est en réfléchissant à cette idée initiale de Renaissance que Petersen inclut la civilisation espagnole.",
+  "Le drapeau de point de ralliement unique espagnol depuis la mise à jour 141935 est une Senyera fondée sur les armoiries de la Couronne d'Aragon.",
+  "Le drapeau sicilien est aussi une Senyera."
+ ]
+}

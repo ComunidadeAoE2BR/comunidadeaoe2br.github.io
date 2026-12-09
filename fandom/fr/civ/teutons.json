@@ -1,0 +1,117 @@
+{
+ "tipo": "civ",
+ "titulo": "Teutons",
+ "url": "https://ageofempires.fandom.com/wiki/Teutons",
+ "visao": [
+  "Les Teutons sont une civilisation d'Europe centrale dans Age of Empires II. Ils s'inspirent de l'Allemagne médiévale et du Saint-Empire romain germanique, ainsi que des ordres militaires chrétiens médiévaux, comme les chevaliers teutoniques et l'ordre livonien. Ils misent sur l'infanterie, avec le soutien de la cavalerie, des unités de siège et des fortifications.",
+  "Les Teutons apparaissent aussi dans Age of Empires III et Age of Empires IV sous les noms d'Allemands et de Saint-Empire romain germanique, respectivement. Dans les deux épisodes, ils partagent la même caractéristique que les Teutons : une civilisation axée sur l'infanterie, dotée d'une forte économie et d'une grande capacité défensive.",
+  "Les Teutons sont bâtis autour d'une force lente mais puissante. Leur unité unique, le Chevalier teutonique, en est la meilleure illustration : une unité à la vitesse de déplacement médiocre mais à l'armure de mêlée extrêmement élevée, ainsi qu'à l'attaque et aux points de vie élevés. Hormis cela, leurs unités d'infanterie et leurs unités montées reçoivent +1/+2 d'armure de mêlée supplémentaire aux Âges des châteaux et impérial, et elles possèdent toutes les améliorations d'infanterie disponibles. Leurs armes de siège sont aussi excellentes, car il ne leur manque que le Bélier de siège, et elles ont les Cuirasses, qui compensent leur principale faiblesse : les attaques de mêlée. Les Moines teutons sont excellents, avec toutes les améliorations et une portée de soin doublée. En défense, ils ont une capacité de garnison supplémentaire dans leurs Forums et leurs tours, ce qui leur donne une meilleure capacité à protéger leurs Villageois des raids. Les Crénelures sont un autre grand atout de leurs capacités défensives, car elles permettent à leurs Châteaux de riposter aux Canons à bombarde, normalement une menace majeure. Enfin, leur économie est très puissante en milieu de partie grâce à leurs fermes 40 % moins chères, car cela réduit fortement la production de bois nécessaire pour soutenir une économie de culture, libérant des ressources pour d'autres usages.",
+  "Cependant, les Teutons ont plusieurs faiblesses notables. Leur cavalerie se limite à la lignée du Chevalier, car leur Cavalerie d'éclairage n'a pas l'amélioration Cavalerie légère. Ils perdent donc une unité de harcèlement importante et une unité anti-Moines. De plus, ils n'ont pas l'Élevage, si bien que leurs Chevaliers peuvent peiner à forcer les combats et à tirer parti de leur armure de mêlée. Leurs archers sont très faibles, avec des améliorations manquantes partout, ce qui ne laisse que le Canonnier à main comme unité viable du Camp de tir à l'arc. La marine teutonne est très décevante sans Cale sèche ni Brassard, une combinaison malheureuse, car le Navire d'incendie comme le Galion sont fortement handicapés par leur absence. Ils n'ont aucun bonus économique de début de partie, ce qui les rend très vulnérables à la pression précoce, même avec leurs bonus défensifs. Enfin, la combinaison de Tirailleurs médiocres et d'une Cavalerie d'éclairage médiocre signifie qu'ils ont peu de bonnes options lorsqu'ils manquent d'or.",
+  "Dans l'ensemble, les Teutons sont une civilisation lente mais redoutable, avec une variété d'options solides, tant que l'or ne manque pas. Ils sont particulièrement forts sur les cartes fermées comme Arena, où ils peuvent atteindre leurs options les plus puissantes sans avoir à se soucier de leur début de partie."
+ ],
+ "bonus": [
+  "#uu",
+  "Chevalier teutonique : infanterie lente mais puissante.",
+  "#ut",
+  "Cuirasses : donne +4 d'armure de mêlée aux armes de siège.",
+  "Crénelures : donne +3 de portée aux Châteaux et fait tirer des flèches à l'infanterie en garnison.",
+  "#cb",
+  "Les Moines ont une portée de soin doublée.",
+  "Les tours peuvent abriter deux fois plus d'unités en garnison.",
+  "Les Mâchicoulis et la Médecine aux plantes sont gratuits.",
+  "Les fermes sont 40 % moins chères.",
+  "Les Forums peuvent abriter +10 unités en garnison.",
+  "Les unités d'infanterie et les unités montées reçoivent +1/+2 d'armure de mêlée à l'Âge des châteaux/à l'Âge impérial.",
+  "#tb",
+  "Les unités et les bâtiments résistent à la conversion (+3/+1 aux intervalles min/max de conversion)."
+ ],
+ "historia": [
+  "L'origine de l'Allemagne remonte au couronnement de Charlemagne comme empereur du Saint-Empire romain germanique en 800. À sa mort, l'empire fut divisé en trois parties qui se fondirent peu à peu en deux : le royaume franc occidental, devenu la France, et le royaume oriental, devenu l'Allemagne. Le titre d'empereur du Saint-Empire resta dans la famille de Charlemagne jusqu'au Xe siècle, quand elle s'éteignit. En 919, Henri, duc de Saxe, fut élu roi d'Allemagne par ses pairs les ducs. Son fils Otton devint empereur en 962.",
+  "Le Saint-Empire romain germanique qu'Otton Ier dirigeait s'étendait sur la plaine allemande, au nord jusqu'à la Baltique, à l'est sur des parties de l'actuelle Pologne et, au sud, à travers l'actuelle Suisse, l'actuelle Autriche et le nord de l'Italie. Dès le départ, les empereurs eurent du mal à garder le contrôle de deux régions disparates, l'Allemagne et l'Italie, séparées par les Alpes. Le Saint-Empire connut d'abord le succès parce qu'il profitait à ses principaux membres, l'Allemagne et l'Italie. Les Allemands n'étaient pas loin de la condition barbare. Ils n'avaient été conquis par Charlemagne qu'un siècle plus tôt. Ils profitèrent grandement de la culture, de la technologie et du commerce italiens. Les Italiens se réjouirent de la paix et de la stabilité relatives que l'empire assurait. L'Italie avait été envahie à maintes reprises durant les 500 années précédentes. La protection de l'empire défendait la papauté et permit aux cités-États d'Italie de commencer à croître. Les armées impériales étaient en partie composées de tenanciers des terres de l'Église, qui devaient le service à l'empereur. Un second contingent important était celui des ministériaux, un corps de serfs qui recevaient le meilleur entraînement et le meilleur équipement en tant que chevaliers mais qui n'étaient pas des hommes libres. Ces armées servaient à réprimer les révoltes ou l'ingérence de nobles et de paysans locaux, ou à se défendre contre les raids des Vikings venus du nord et des Magyars venus de l'est. Comme l'Allemagne demeurait un ensemble de principautés indépendantes en compétition, les guerriers allemands devinrent très habiles. Les soldats allemands les plus renommés étaient les chevaliers teutoniques, un ordre religieux de guerriers inspiré par les croisades. Les chevaliers teutoniques répandirent le christianisme dans la région de la Baltique par la conquête, mais furent finalement arrêtés par Alexandre Nevski lors de la bataille du lac gelé Peïpous. Un affrontement entre les empereurs et l'Église au sujet de l'investiture des évêques affaiblit les empereurs en Allemagne comme en Italie. Pendant les périodes d'excommunication temporaire de l'empereur et de guerre ouverte contre Rome, l'autorité impériale s'effondra. Les princes allemands locaux consolidèrent leurs possessions ou repoussèrent les Vikings sans ingérence ni aide de l'empereur. En Italie, les cités-États montantes s'unirent pour former la Ligue lombarde et refusèrent de reconnaître l'empereur. Le pouvoir politique, en Allemagne comme en Italie, passa de l'empereur aux princes et aux cités locaux. Les ministériaux se rebellèrent, prenant le contrôle des villes et des châteaux qu'ils gardaient et se déclarant libres. Lors de tentatives désespérées pour reprendre l'Italie, davantage de concessions furent accordées aux princes locaux en Allemagne. Au milieu du XIIIe siècle, le Saint-Empire n'existait plus que de nom. Le trône resta vide pendant 20 ans. Les princes allemands ne se souciaient que de leurs propres possessions. Les cités-États italiennes ne voulaient pas d'un souverain allemand et étaient assez fortes pour se défendre. Les futurs empereurs du Moyen Âge furent élus par les princes allemands, mais ils ne régnaient que de nom, ne contrôlant guère plus que leurs propres domaines familiaux. L'Allemagne resta une puissance mineure en Europe pendant des siècles.",
+  "Les Teutons historiques furent mentionnés pour la première fois par des auteurs romains de l'époque républicaine comme originaires de Scandinavie et alliés des Cimbres contre Rome. Les « Teutons » du jeu représentent en réalité de nombreux peuples de langue germanique occidentale de la période des migrations, la Francie orientale, le Saint-Empire romain germanique, les États croisés et trois célèbres ordres de croisade : les chevaliers hospitaliers, les chevaliers templiers et les chevaliers teutoniques."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Forums n'ont plus +5 de portée, bien qu'ils aient toujours +5 de champ de vision (rétroporté au patch 2.0a).",
+    "Les Crénelures sont introduites.",
+    "Les Chevaliers teutoniques sont formés plus vite (19 → 12 secondes)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Moines soignent désormais automatiquement à 2x la portée. Auparavant, ils soignaient automatiquement à portée normale (bien que leur portée soit correctement doublée lorsqu'ils étaient chargés de soigner).",
+    "Les Forums peuvent abriter 25 unités en garnison au lieu d'avoir +2 d'attaque et +5 de champ de vision.",
+    "Les Cuirasses sont introduites.",
+    "Les Chevaliers teutoniques non élites ont plus de points de vie (70 → 80)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Le coût en bois des Cuirasses est réduit (500 de bois → 400 de bois).",
+    "Avec le patch 4.8, les Chevaliers teutoniques se déplacent plus vite (0,65 → 0,7)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Reçoivent la Médecine aux plantes, qui leur est offerte gratuitement.",
+    "Avec la mise à jour 35584 :",
+    "Nouveau bonus de civilisation : les unités des Casernes reçoivent +1 d'armure de mêlée à l'Âge des châteaux.",
+    "La réduction sur les fermes augmente (33 % → 40 % moins chères).",
+    "Avec la mise à jour 36906 :",
+    "Le bonus d'armure de mêlée des unités des Casernes affecte désormais les unités des Écuries et passe à +2 à l'Âge impérial (au lieu de +1).",
+    "Les Chevaliers teutoniques se déplacent plus vite (0,7 → 0,8)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005 :",
+    "Les Chevaliers teutoniques non élites ont plus d'attaque (12 → 14) et d'armure de mêlée (5 → 7).",
+    "Le coût de l'amélioration Chevalier teutonique d'élite diminue (1 200 de nourriture et 600 d'or → 950 de nourriture et 500 d'or)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 66692, la Grue à poulie est retirée de l'arbre technologique teuton.",
+    "Avec la mise à jour 81058, le coût en or des Chevaliers teutoniques diminue (40 d'or → 30 d'or)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Chevaliers teutoniques (d'élite) ont 90 (110) points de vie et leur résistance de base à la conversion passe de 0 → 3."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872 :",
+    "Le bonus de civilisation « unités des Écuries et des Casernes +1/+2 d'armure de mêlée à l'Âge des châteaux/à l'Âge impérial » devient « unités d'infanterie et unités montées +1/+2 d'armure de mêlée à l'Âge des châteaux/à l'Âge impérial ».",
+    "L'armure de mêlée du Chevalier teutonique d'élite passe de 10 à 8 (inchangée avec le bonus de civilisation).",
+    "Les Teutons ont accès aux Arbalétriers montés (lourds) et perdent l'accès aux Archers de cavalerie."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation teutonne s'inspire du Reichsadler d'Henri VII et de Louis IV au XIIe siècle.",
+  "L'image de l'interface utilisateur dans la Definitive Edition montre un globus cruciger, l'orbe impérial du Saint-Empire romain germanique appelé Reichsapfel, qui fait partie des insignes impériaux. Avant la Definitive Edition, l'illustration était une représentation stylisée moderne d'un arbre, généralement utilisé pour désigner Yggdrasil.",
+  "Le mot « Teuton » désignait à l'origine une ancienne tribu d'Europe du Nord décrite par des auteurs romains au IIe siècle avant notre ère, mais fut réutilisé plus tard par les auteurs latins médiévaux comme traduction de « Allemand » (Deutsch), appliqué au royaume d'Allemagne (Regnum Teutonicorum) du Saint-Empire romain germanique puis à l'ordre teutonique.",
+  "Leur unité unique, le Chevalier teutonique, représentait un groupe de soldats de l'ordre teutonique, qui participèrent aux croisades du Nord contre de nombreuses nations païennes de la mer Baltique, en particulier les Lituaniens. Ils combattirent plus tard aussi d'autres nations chrétiennes, notamment la Pologne.",
+  "À l'exception des civilisations amérindiennes, les Teutons sont la seule civilisation d'Age of Empires II à ne pas avoir accès à la Cavalerie légère.",
+  "Depuis The Age of Kings, les Teutons obtiennent les trois améliorations les plus rares (l'Onagre de siège, le Paladin et la Tour de Bombarde).",
+  "Dans la Definitive Edition, les Teutons ont le plus grand nombre de bonus de civilisation, avec 6.",
+  "Les Teutons et les Goths sont les premières civilisations à avoir les mêmes répliques de dialogue.",
+  "Les Byzantins et les Teutons sont les seules civilisations « défensives » de The Age Of Kings.",
+  "Le style de jeu des Teutons repose sur des unités lentes mais blindées à forte résistance à la conversion, ce qui rappelle de près les Macédoniens d'Age of Empires: The Rise of Rome, qui se jouent de façon semblable.",
+  "Les Teutons, les Francs et les Lituaniens sont les seules civilisations à avoir accès aux Paladins sans avoir les Hussards, signe qu'ils misent sur la cavalerie lourde. Dans le cas des Lituaniens, ils ont un équivalent unique avec l'amélioration Hussard ailé.",
+  "Les héros suivants disponibles dans l'éditeur de scénarios ont pour thème les Teutons : l'Empereur dans un tonneau, Frédéric Barberousse, Henri le Lion, l'empereur Sigismond et Ulrich von Jungingen. De plus, l'unité de l'éditeur de scénarios, le Chevalier croisé, est une unité souvent associée aux Teutons dans de nombreux scénarios et campagnes officiels.",
+  "Les Teutons sont surtout des antagonistes dans les campagnes de Dawn of the Dukes.",
+  "Avant les améliorations introduites dans les mises à jour 35584 et 36906, les Teutons étaient l'une des civilisations les moins jouées, surtout sur les cartes ouvertes comme Arabia, en raison de leurs options militaires très limitées. Leur cavalerie manque de mobilité à cause de l'absence d'Élevage, et le Chevalier teutonique est aussi lent. L'armure de mêlée supplémentaire pour les unités des Casernes et des Écuries leur a permis d'acquérir une forte identité de civilisation lente axée sur le combat de mêlée, ce qui leur donne plus de raisons d'être choisis sur les cartes ouvertes, tout en les plaçant parmi les plus fortes sur les cartes fermées comme Arena et Black Forest."
+ ]
+}

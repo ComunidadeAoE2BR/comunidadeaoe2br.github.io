@@ -1,0 +1,156 @@
+{
+ "tipo": "civ",
+ "titulo": "Portuguese (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Portuguese_(Age_of_Empires_II)",
+ "visao": [
+  "Portekizliler, Age of Empires II HD: The African Kingdoms ile oyuna eklenen bir Akdeniz medeniyetidir; İber Yarımadası'nın batısında, İspanyolların komşusu olan aynı adlı krallığa dayanır. Donanmaya ve barutlu birliklere odaklanırlar.",
+  "Portekizliler Age of Empires III'te de yer alır; orada da Age of Empires II'deki karşılıkları gibi güçlü menzilli birlikleri ve donanması ile sağlam bir ekonomisi vardır.",
+  "Deniz medeniyeti olarak Portekizliler en iyi donanmalardan birine sahiptir. Gemileri, medeniyet bonusu olan +%10 can puanı ve Gemiyle Dünya Turu'nun sağladığı +%33 üretim hızı sayesinde daha dayanıklıdır. Ayrıca gemileri daha ucuza çıkar: -%20 altın indirimi diğer birliklerine de yayılır. Portekizliler, aynı anda birden fazla gemiye hasar verebilen Karavela'ya da erişir; bu gemi büyük deniz çatışmalarında güçlü bir koz olabilir.",
+  "Karada Portekizliler çeşitlilikte öne çıkar ve çok yönlü bir ordu çıkarır. Demirci'deki tüm teknolojilere ve Üniversite'deki teknolojilerin neredeyse hepsine sahiptirler. Okçuları her teknolojiye erişir, piyadeleri yalnızca Yaverler'den yoksundur, süvarileri ise (son yükseltmeler hariç) bütün teknolojilere sahiptir. Bu esnekliği her askeri birlikte geçerli olan -%20 altın indirimi bir arada tutar. Barutlu birlikler Portekizliler için ayrıca anılmayı hak eder: hepsi tam olarak yükseltilebilir, Organ Topu ile bir silah arkadaşı edinirler ve Arkebüz ile isabet oranında önemli bir artış alırlar. Keşişleri de çok iyidir, yalnızca Aydınlanma eksiktir. Bu birlikler altın açısından çok pahalı olduğundan altın indirimi burada da işe yarar.",
+  "Portekiz ekonomisi hem erken hem geç oyunda güçlüdür. Erken oyunda yiyecek toplayıcıları her yiyecek başına 0,33 odun üretir ve bu, erken odun stoğuna destek olur. Daha sonra sürekli bir kaynak akışı sağlayan Feitoria devreye girer. Her oyun modunda, özellikle kaynakları sınırlı haritalarda çok işe yarayan çok yönlü bir yapıdır. Ayrıca Portekizlilerin ve müttefiklerinin teknolojileri %25 daha hızlı araştırılır; bu da diğer medeniyetlere karşı teknolojik üstünlüğü korumalarını sağlar.",
+  "Ancak Portekizlilerin bazı zayıf yanları da vardır. Piyadeleri Yaverler'den yoksun olduğu için önemli bir hız bonusunu kaçırır. Ayrıca Portekizliler, tüm atlı ve kara kuşatma birimlerinin son yükseltmelerinden yoksundur; yani Hüssar, Paladin, Ağır Atlı Okçu, Şahmerdan, Kuşatma Mancınığı ve Ağır Akrep ellerinde yoktur. Parthialı Taktikleri bile yoktur. Yine de Ağır Akrep eksikliği onları pek rahatsız etmez, çünkü Kale'deki özel birlikleri benzer bir rolü doldurur. Ayrıca Kuşatma Mühendisleri'ni alan Ağır Mancınıklar ve tam yükseltilmiş Süvariler her zamanki gibi iş görür; Portekizlilerin bunlar için indirimi bile vardır. Son olarak, Tahta Perde ve Ok Yarıkları eksikliği sırasıyla Kale'nin ve İç Kale'nin potansiyelini sınırlar.",
+  "Genel olarak Portekizliler, çok çeşitli güçlü birlikleri olan çok esnek bir medeniyettir. Deniz gücü olağanüstüdür, kara kuvvetleri ise büyük çok yönlülük sunar. Karadaki oyun planı bu çok yönlülükten yararlanmak olmalıdır."
+ ],
+ "bonus": [
+  "#uu",
+  "Organ Topu: Akrep'e benzer bir amaca hizmet eden barutlu kuşatma birimi.",
+  "Karavela: Akrep gibi içinden geçen hasar veren savaş gemisi.",
+  "#ut",
+  "Gemiyle Dünya Turu: Tüm haritayı keşfedilmiş yapar, gemiler +%33 daha hızlı üretilir.",
+  "Arkebüz: Barutlu birlikler hareket eden hedefleri takip edebilir.",
+  "#cb",
+  "Tüm birlikler -%20 altına mal olur.",
+  "Tüm gemilerin +%10 can puanı vardır.",
+  "Yiyecek toplayıcıları yiyeceğe ek olarak odun da üretir (her yiyecek başına 0,33 odun).",
+  "#tb",
+  "Tüm teknolojiler (çağ atlama hariç) %25 daha hızlı araştırılır."
+ ],
+ "historia": [
+  "İspanyolların tarihine benzer şekilde, Portekizlilerin Orta Çağ tarihi üç ana bölüme ayrılabilir: Roma İmparatorluğu'nun dağılmasının ardından Vizigot krallığının genişlemesi, İslami İberya'nın ortaya çıkışı ve İberya'daki Hristiyan krallıkların yeniden fethi. Portekizliler ile İspanyollar özellikle üçüncü bölümde birbirinden ayrı yollara girdi ve iki ayrı kültür ortaya çıktı.",
+  "İber Yarımadası'ndaki Reconquista'yı, MS 722 civarında Müslüman fatihlere karşı başarıyla ayaklanan Vizigot soylusu Pelagius başlattı. Bu hareketle Hristiyanların ilk tutunduğu yer olan Asturias krallığını kurdu. Sonraki iki yüzyıl boyunca Pelagius'un halefleri yarımadanın kuzeybatısında egemenliklerini genişletti. Özellikle MS 868'de Vimara Peres, Portucale (bugünkü Porto) şehrini ve çevresini fethetti. Kral III. Alfonso, minnettarlığının işareti olarak onu Portekiz Kontu ilan etti. Coğrafi olarak izole olan ve bir sınır bölgesi olarak kraliyet sarayından uzak bulunan Portekiz Kontluğu, nispeten yüksek bir siyasi özerkliğe sahipti. Kültürel olarak Portekiz dilinin gelişimi, kontluğun vasalı olduğu Asturias'ın halefi Leon ile bir farklılık ortaya koydu. Bunun sonucunda kendilerine özgü kimlik duygusu, Portekizlilerin Leon'dan fiilen bağımsızlık kazanma arzusunu körükledi. Bu bağımsızlık sonunda MS 1128 ile MS 1143 arasında, Afonso Henriques'in annesine, yani Portekiz kontesine ve Leon kralına karşı isyan etmesiyle sağlandı. Sonraki yüzyıl boyunca Portekizliler topraklarını güneye doğru genişletti. Afonso Henriques, Endülüs'teki Emevi Halifeliği'nin çöküşünden yararlanarak büyük toprak kazanımları elde etti. Yoldan geçen bir Haçlı ordusunun yardımıyla MS 1147'de Lizbon şehrini aldı. En güneydeki bölge olan Algarve MS 1250'ye kadar fethedildi ve Portekiz doğal sınırlarını pekiştirdi. O zamandan beri ülkenin sınırları nispeten sabit kaldı. Portekiz ekonomisi geleneksel olarak balıkçılığa ve tarıma dayanıyordu. Ayrıca krallık, Orta Çağ Avrupası'nın en zengin bakır ve kalay kaynaklarından birine sahipti. Algarve bölgesinin katılmasıyla İngiltere'ye ve Flandre'a şarap ve tuz ihraç edilebildi. On dördüncü yüzyıldan itibaren ticaret, özellikle deniz ticareti, daha da önem kazandı. Kral IV. Afonso (MS 1291 – 1357) ve Prens Infante Henrique (MS 1394 – 1460) donanmaya ve keşif seferlerine büyük yatırım yaptı. Bu nedenle Infante Henrique, Keşifler Çağı'nın baş başlatıcısı olarak kabul edilir. Hafif ve hızlı bir gemi olan karavelanın geliştirilmesini yönetmekle kalmadı, Afrika kıtasına yapılan birçok seferi de bizzat finanse ederek Portekiz İmparatorluğu'nun temellerini attı. Keşif seferleriyle kurulan devasa ticaret ağı Portekiz'in altın çağını başlattı. On beşinci ve on altıncı yüzyıllar arasında Portekiz ordusu, barutlu silahları yaygın biçimde kullanan, dünyanın teknolojik açıdan en ileri ordularından biri oldu. Bununla birlikte ticaretle elde edilen servet sanatın ve bilimin gelişimine de kaynak oldu. Bilginler ve sanatçılar Avrupa'nın dört bir yanından Portekiz'e çekildi ve kendine özgü bir Portekiz Rönesansı başlattı. Erken Modern Dönem'in büyük bölümünde Portekiz önemli bir ekonomik, siyasi ve kültürel güç olarak kaldı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "İmha Salı hattına erişimleri vardır.",
+    "4.8 yamasıyla:",
+    "Ok Yarıkları teknoloji ağacından çıkarıldı.",
+    "Feitoria'ların odun maliyeti taş maliyetiyle değiştirildi (250 odun → 250 taş).",
+    "Feitoria'nın yiyecek ve odun akışı artırıldı (saniyede 0,7 yiyecek, 0,7 odun → 0,8 yiyecek, 0,8 odun); taş akışı azaltıldı (saniyede 0,45 taş → 0,25 taş).",
+    "Organ Toplarının asgari menzili artırıldı (0 (yok) → 1) ve +1 olan piyadeye karşı bonus saldırıları kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Arkebüz barutlu birlikler üzerinde daha az etki eder; hız çarpanı %75 azaltıldı.",
+    "5.2 yamasıyla, Arkebüz'ün Bombardıman Topları ve Bombardıman Kuleleri üzerindeki hız çarpanı kaldırıldı (+0,5'ten).",
+    "5.7 yamasıyla:",
+    "Arkebüz'ün Bombardıman Topları ve Bombardıman Kuleleri üzerindeki hız çarpanı +0,2 oldu.",
+    "Organ Toplarının ikincil mermilerinin isabet başına hasarı artırıldı (1 → 2).",
+    "Haritacılık oyundan fiilen kaldırıldı (artık bir Market inşa edildikten sonra otomatik araştırılıyor). Bu güncellemeden önce Portekizliler onu Karanlık Çağ'dan itibaren bedavaya alırdı. Ancak Portekizlilerin takım bonusu, takım oyunlarının başından itibaren tüm müttefiklerin görüş alanını paylaşmaya devam ediyor; diğer tüm medeniyetlerin görüş alanını paylaşabilmesi için bir Market inşa etmesi gerekiyor."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "35584 güncellemesiyle Feitoria'ların kaynak akışı artırıldı (0,8 yiyecek, 0,8 odun, 0,45 altın, 0,25 taş → saniyede 1,6 yiyecek, 1,0 odun, 0,7 altın, 0,3 taş).",
+    "39284 güncellemesiyle birliklerdeki altın indirimi artırıldı (-%15 altın → -%20 altın).",
+    "Karavela'nın maliyeti, indirimden sonra 34 altın maliyetini koruyacak şekilde ayarlandı.",
+    "42848 güncellemesiyle yeni medeniyet bonusu: tüm teknolojiler %30 daha hızlı araştırılır."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "47820 güncellemesiyle Organ Topu'nun ıskalayan ikincil mermileri de %100 hasar verir."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "51737 güncellemesiyle Organ Toplarının mermi hızı artırıldı (5,5 → 7,5).",
+    "54480 güncellemesiyle Feitoria'ların can puanı azaltıldı (5.200 → 2.700)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle:",
+    "Feitoria'ların odun akışı azaltıldı (saniyede 1,0 odun → 0,7 odun); altın akışı artırıldı (saniyede 0,7 altın → 1,0 altın).",
+    "Organ Topları artık yapılara benzer şekilde zırh delen saldırılara karşı dirençlidir.",
+    "73855 güncellemesiyle:",
+    "Takım oyunlarında tüm takımlar varsayılan olarak ortak görüşle başladığından, daha hızlı araştırma medeniyet bonusu takım bonusu yapıldı ve bu sırada azaltıldı (%30 → %25 daha hızlı).",
+    "Yeni medeniyet bonusu: Yiyecek toplayıcıları toplanan her yiyecek başına 0,33 odun üretir.",
+    "81058 güncellemesiyle:",
+    "Organ Topları baştan elden geçirildi:",
+    "Birincil mermiler 16 (Elit olmayan)/20 (Elit → 7/9) hasar verir. İkincil mermiler ana mermiyle aynı hasarı verir (2'den).",
+    "Daha fazla mermi atar (5 (ikisi de) → 6 (Elit olmayan)/7 (Elit)), isabet oranı düşürüldü (%50 → %0) ve saçılma azaltıldı (0,75 → 0,25).",
+    "Yalnızca Elit için piyadeye karşı +1 bonus saldırı, ikisi için de tüm yapılara karşı +1 bonus saldırı eklendi.",
+    "Elit Karavela yükseltmesi değiştirildi (750 yiyecek, 475 altın → 700 yiyecek, 525 altın).",
+    "82587 acil yamasıyla Organ Toplarında çok sayıda düzeltme yapıldı:",
+    "Organ Toplarının ikincil mermileri kaldırıldı ve tüm mermiler birincil yapıldı. Bu sayede tüm mermilerin yamaç bonuslarını/cezalarını alması ve ele geçirilen Elit Organ Toplarının, yükseltilmemiş Organ Toplarının hasarı yerine olması gereken hasarı vermesi sağlandı.",
+    "Iskalayan mermiler %100 hasar verir.",
+    "Daha az mermi atarlar (6 (Elit olmayan)/7 (Elit) → 5/6) ek (ama birincil) mermi ve saçılma 0,6'dır.",
+    "Akıncılara karşı +1 saldırı alırlar.",
+    "Mermilerinin düzgün saçılmasını engelleyen ve mermilerin birimlerin arasından isabet etmeden geçmesine yol açan sorunlar giderildi."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle Feitoria maliyeti artırıldı (250 altın, 250 taş → 350 altın, 300 taş)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle (Elit) Organ Topu hasarı 7'den (9) 6'ya (8) düşürüldü. (Elit) Organ Topu'nun piyadeye ve akıncılara karşı bonus hasarı 1'den 2'ye çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "125283 güncellemesiyle,",
+    "(Elit) Karavela üretim süresi 36 saniyeden 25 saniyeye düşürüldü.",
+    "Organ Topu üretim süresi 21 saniyeden 25 saniyeye çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Elit olmayan Organ Topu'nun can puanı 60'tan 50'ye düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle:",
+    "Karak, yerini Gemiyle Dünya Turu'na bıraktı.",
+    "İmha Salı hattına erişimlerini kaybettiler."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Okçu Süvari birimlerine erişimlerini kaybettiler, Atlı Okçu birimlerine erişim kazandılar.",
+    "Kurtarılma teknolojisine erişimlerini kaybettiler."
+   ]
+  }
+ ],
+ "trivia": [
+  "Definitive Edition'daki kullanıcı arayüzü görseli, özel gemileri olan Karavela'dır.",
+  "Definitive Edition'dan önce, kullanıcı arayüzündeki gezinme çubuğunun sol ve sağ alt kısmında Azulejo olarak bilinen mavi karolar yer alırdı; bu, İspanyolların ve Portekizlilerin boyalı, kalay sırlı seramik karo işçiliğidir. Gezinme çubuğunun ortasında ise geleneksel Portekiz kraliyet arması görünürdü.",
+  "HD Edition'daki arma, Definitive Edition'da Portekizlilerin medeniyet simgesi olarak da kullanılır.",
+  "Vasco da Gama, Senaryo Düzenleyicisi'nde bulunan ve Portekizlilere göre tasarlanmış tek kahramandır.",
+  "Portekizliler, Age of Empires II'de özel yapıya sahip ilk medeniyettir: Feitoria.",
+  "Bohemyalılarla birlikte Portekizliler, Kale'deki özel birimi bir Keşiş tarafından iyileştirilemeyen ve Kurtarılma araştırmamış keşişler tarafından da ele geçirilemeyen tek medeniyettir.",
+  "Dynasties of India çıkmadan önce Portekizliler, hem Ateş Gemisi hem de İmha Gemisi'ne erişen özel gemili tek medeniyetti; ondan sonra Dravidler de aynı özelliğe kavuştu.",
+  "Bohemyalıların çıkışından önce Portekizliler, barutlu birliklere odaklanan en son eklenen medeniyetti.",
+  "Bulgar (Demircileri %80 daha hızlı çalıştıran), Litvan (Manastırları %20 daha hızlı çalıştıran) ve Malili (Üniversiteleri %80 daha hızlı çalıştıran) müttefikleri olan Portekizliler, neredeyse tüm teknolojileri oyundaki diğer tüm medeniyetlerden çok daha hızlı araştırabilir.",
+  "Portekizlilerin savaş gemileri, medeniyetin tüm askeri bonuslarından ve özel teknolojilerinden etkilenir: hepsi -%20 altına mal olur, +%10 can puanına sahiptir, %25 daha hızlı yükseltilebilir, Gemiyle Dünya Turu ile +%33 daha hızlı üretilir; Toplu Kalyon ise Arkebüz sayesinde daha iyi mermiler alır. Yiyecek toplama bonusu da deniz birliklerine yardım eder, çünkü erken oyunda odun toplamayı kolaylaştırır.",
+  "Portekizliler, hem özel gemiye hem de özel yapıya erişen tek medeniyettir.",
+  "Portekizliler, Franklar, Koreliler, Curçenler ve Vietnamlılarla birlikte, Parthialı Taktikleri olmadan Okçu Süvarilerine doğrudan bonusu olan beş medeniyetten biridir (onlarda Okçu Süvariler daha az altına mal olur). Portekiz Okçu Süvarileri Kale Çağı'nda iş görse de Ağır Okçu Süvari'den de yoksun oldukları için en iyi ihtimalle duruma bağlı birimlerdir."
+ ]
+}

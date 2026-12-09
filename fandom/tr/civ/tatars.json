@@ -1,0 +1,98 @@
+{
+ "tipo": "civ",
+ "titulo": "Tatars (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Tatars_(Age_of_Empires_II)",
+ "visao": [
+  "Tatarlar, Age of Empires II: Definitive Edition - The Last Khans ile oyuna eklenen bir Orta Asya medeniyetidir. Timur İmparatorluğu ve Altın Orda gibi çeşitli Orta Asya Türk-Moğol imparatorluklarını temel alır; bugün Tatar olarak bilinen toplulukların çoğu da sonuçta Altın Orda'dan doğmuştur. Okçu Süvarilere odaklanırlar.",
+  "Tatarlar, Age of Empires III: Definitive Edition'da Chuvash Cape görevinde yalnızca Tarihi Savaş medeniyeti olarak yer alır, ancak Çinlilerin birimlerini kullanır. Tatarların bazı unsurları Age of Empires III'teki Rusların medeniyetine de katılmıştır: Okçu Süvarileri için özel bir geliştirme olan Tatar Loyalists ve Definitive Edition'da Ruslarla bir Ana Şehir Kartıyla 9 Okçu Süvari gönderildiğinde açılan \"Fierce Cavalrymen of Tartars\" adlı başarım bunlardan bazılarıdır. Tatarlar Definitive Edition'da Tengri Shrine adlı bir dini mekan olarak da görünür; buranın yerel savaşçısı Tatar Archer'dır (ama birimin kendisi Tatar askeri seslendirmeleri yerine Kumanların askeri birimlerinin seslendirmelerini kullanır). Ayrıca Tatar hanlıklarından biri olan Altın Orda, Age of Empires IV: Dynasties of the East ile oynanabilir bir varyant medeniyet olarak oyuna girmiştir.",
+  "Tatarlar bir okçu süvari medeniyeti olarak sınıflandırılır. Okçu Süvarileri son derece güçlüdür: mümkün olan tüm teknolojilere sahiptirler (bunlardan ikisi, Parthialı Taktikleri ve Zihgir, onlar için bedavadır), yüksek zeminden savaşırken yükseklik bonus hasarını 1,2 kat artırırlar (bonus %25'ten %50'ye çıkar; bu bonus tüm Tatar birimleri için geçerlidir), görüş alanları daha geniştir (takım bonusları budur) ve onlara ek yakın dövüş ve delici zırhı veren İpek Zırh özel teknolojisine sahiptirler; bu sayede Tatar Okçu Süvarileri Türklerdeki emsalleriyle aynı seviyeye çıkar. Yaya okçuları da iyidir; bedava Zihgir'den ve yükseklik bonusundan yararlanırlar, yalnızca Arbaletçi geliştirmesinden yoksundurlar.",
+  "Tatarların süvari kadrosu da güçlüdür; Paladin geliştirmesine sahip olmasalar bile, savaştığı diğer birimlerden altın kazandıran Keshik'e (orta ağırlıkta bir süvari birimi) ve teknoloji ağacındaki fil dışındaki tüm atlı birimlere erişimleri vardır. Gözcü Süvari ve Bozkır Mızraklısı hatları da İpek Zırh özel teknolojisinden yararlanır ve bu birimlerin dayanıklılığı artar. Ayrıca Patlatıcı süvarilere benzeyen, alışılmadık bir atlı birim türü olan ve fillere karşı görev yapan Yanan Develer'i vardır. Düşman süvarileriyle uğraşmaları gerekirse tamamen geliştirilebilen Ağır Deve Binicileri de mevcuttur.",
+  "Tatarların kuşatma kadrosu iyidir; yalnızca Kuşatma Mancınığı ve Bombardıman Topu eksiktir, ayrıca Timur Kuşatma İşçiliği ile oyundaki en uzun menzilli Katapultlara sahiptirler. Özel birimleri Yanan Deve, bir Deve Binicisi ile Patlatıcı karışımıdır; fillere karşı çok etkilidir, kuşatma araçlarına ve binalara karşı da fena değildir. Tatar donanması ortalamadır; yalnızca Ağır İmha Gemisi ve Tersane İşçisi eksiktir. Ekonomileri oyunun ilk yarısında oldukça güçlüdür: evcil hayvanları %50 daha fazla yiyecek içerir ve Kale Çağı'ndan başlayarak yeni inşa edilen her Şehir Merkezi için iki bedava Koyun alırlar (bundan önce Şehir Merkezi'ni yeniden inşa etmek Koyun vermez).",
+  "Tatarların belirgin birkaç zayıflığı vardır: piyade birimleri ve Keşişleri. Piyadeleri çok kırılgandır; mevcut tüm saldırı teknolojilerine ve Teberli Piyade'ye erişimleri olsa da Şampiyon geliştirmesinden yoksundurlar ve Zincirli Örme Zırh teknolojisinden yoksun olan tek medeniyettirler; bu yüzden piyadeleri oyundaki her birimden +2 ile +4 arasında fazladan hasar alır. Tatar Manastırı'nda genel olarak birçok önemli teknoloji eksiktir ve hem İnanç hem de Dalalet teknolojisinden yoksun olan birkaç medeniyetten biri oldukları için dönüştürülmeye karşı dirençleri oyundaki en kötü dirençtir. Ayrıca Tahta Perde, Mimarlık, İç Kale ve Ok Yarıkları eksik olduğu için savunmaları da zayıftır. Buna karşılık Bombardıman Kulesi'ne erişimleri vardır.",
+  "Genel olarak Tatarlar, oyunun her aşamasında güçlü bir askeri varlık gösteren, çok hareketli ve saldırgan bir medeniyettir."
+ ],
+ "bonus": [
+  "#uu",
+  "Keshik: Her saldırıyla altın üreten süvari.",
+  "Yanan Deve: Patlatıcı gibi patlayan, atlı birimlere ve fillere karşı saldırı bonusu olan deve.",
+  "#ut",
+  "İpek Zırh: Gözcü Süvari hattı, Bozkır Mızraklıları ve atlı okçuların +1/+1 zırhı olur.",
+  "Timur Kuşatma İşçiliği: Katapultların menzili +2 olur.",
+  "#cb",
+  "Evcil hayvanlar +%50 daha fazla yiyecek içerir.",
+  "Birimler daha yüksek zeminden saldırırken +%20 hasar verir (+%25 yerine +%50).",
+  "Parthialı Taktikleri ve Zihgir bedavadır.",
+  "Kale Çağı'ndan başlayarak yeni inşa edilen Şehir Merkezlerinin yakınında iki Koyun belirir.",
+  "#tb",
+  "Atlı okçuların görüş alanı +2 olur."
+ ],
+ "historia": [
+  "Tarihsel olarak Tatar etnonimi, Avrasya bozkırlarında ve çevresinde yaşayan çeşitli Türkçe ve Moğolca konuşan grupları ifade etmek için sürekli değişen anlamlarda kullanılmıştır. Terim ilk olarak beşinci yüzyıldan itibaren kuzeydoğu Moğolistan'da yaşayan göçebe kabilelerin bir konfederasyonu için kullanıldı. On birinci yüzyıla gelindiğinde Moğollarla çetin bir savaşa girmişlerdi. Ancak Cengiz Han'ın (hd. 1206-1227) yönetiminde Moğollar Tatarları yenip tarihin en büyük imparatorluklarından birini kurdu. İronik biçimde, Ruslar ve Avrupalılar Moğol egemenliği altındaki halka Tatar demeye başladı. Cengiz Han'ın ölümünden sonra bu Tatarlar, Moğol İmparatorluğu'nun birçok halef devletini kurdu. Hiçbiri imparatorluğun genişliğine ulaşamasa da bu devletlerden bazıları güçlü imparatorluklara dönüştü: Moğol İmparatorluğu dört ulusa bölününce Tatar adı daha çok Altın Orda (1227-1502) olarak bilinen kuzeybatı bölgesiyle özdeşleşti. Batu Han'ın (hd. 1227-1255) yönetiminde Tatarlar batıya doğru genişlemeyi sürdürdü; Kumanya'yı, Volga Bulgaristan'ını, Kiev Rus'unu ve Doğu Avrupa'yı fethetti. Bu geniş toprakları denetlemek için hafif süvarilerden oluşan ordularının yüksek hareketliliğine güvendiler. Dayanıklı Moğol atları, Rus bozkırının soğuk havasında etkili biçimde sefer yapmalarını sağladı. Düşmanlarını açık savaşlara çekmeyi tercih etseler de şehirlere saldırırken kuşatma silahları yapmaları için düzenli olarak Çinli mühendisler tuttular. Birçok Türk kabilesinin fethedilmesi nedeniyle Tatar kültürü zamanla Türkleşti. Özbek Han (hd. 1313-1341) İslam'ı devlet dini olarak benimseyince Altın Orda aynı zamanda İslamlaştı. Geleneklerle bağı daha da koparmak için Saray başkentini yeni bir yere taşıdı. Bu şehir kısa sürede bölgenin en büyük kentsel merkezlerinden biri oldu. Özbek öldüğünde Altın Orda en geniş sınırlarına ulaşmıştı, ama kısa süre sonra gerilemeye başladı. 1340'larda Kara Veba'nın yol açtığı büyük can kaybı, haraca ve İpek Yolu'ndaki kıtalararası ticarete dayanan Tatar ekonomisini sarstı. Devasa ordularını sürdüremeyen imparatorluk daha küçük hanlıklara bölündü. On dördüncü yüzyılın sonuna gelindiğinde Moğol İmparatorluğu'nun halef devletlerinin hepsi çözülürken göçebe savaşçıların çağı sona ermiş gibi görünüyordu. Ancak bu siyasi boşlukta, Batı'da Tamerlane olarak bilinen Timur (hd. 1370-1405) adlı yeni bir Tatar savaş ağası iktidara yükseldi. Kariyerine küçük bir akıncı grubunun başında başlayan Timur, askeri dehasını kullanarak 1370'te Çağatay Hanlığı'nı ele geçirdi ve Timur İmparatorluğu'nu (1370-1507) kurdu. Takip eden onyıllar boyunca bir dizi kanlı seferle Orta Asya'nın büyük bölümünü fethetti. Örneğin Delhi ve Halep'te, esir alınan düşman askerlerinin başları kesildikten sonra kafataslarından \"minareler\" yapılmasını emretti. Savaş alanındaki acımasızlığının aksine Timur kültürün etkin bir hamisiydi. İmparatorluğun dört bir yanından usta zanaatkarları işe aldı ve onları Semerkant'taki sarayında bir araya getirdi. Onun kolaylaştırdığı kültürel etkileşim sayesinde yeni üsluplar ve teknikler gelişti, sanatlar gelişti. Timurlular, kubbeler ile mavi ve turkuaz çinilerden oluşan geometrik desenlerle bilinen Selçuklu mimari üslubunda ustalaştı. Timur'un türbesi olan Gur-i Amir, Fars-Moğol mimarisinin zirvesi sayılır. Bu kültürel patlama Timur'un ölümünden sonra da sürse de siyasi mirası sınırlı kaldı. Timur İmparatorluğu'nun birliği Timur'un kişisel karizmasına dayanıyordu ve o ölünce devlet iç savaşlarla parçalandı. Tatar egemenliği çağı sonunda sona ermişti."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "34055 güncellemesiyle (Elit) Keshik'lerde birkaç değişiklik yapıldı:",
+    "Altın maliyeti düşürüldü (80 altın → 40 altın).",
+    "Can puanı 10 artırıldı (100 (standart)/130 (Elit) → 110/140)",
+    "Yakın dövüş saldırısı düşürüldü (12 (standart)/14 (Elit) → 9/11).",
+    "35584 güncellemesiyle Teberli Piyade teknoloji ağaçlarına eklendi.",
+    "36202 güncellemesiyle:",
+    "Yeni medeniyet bonusu: Zihgir bedavadır.",
+    "(Elit) Keshik'lerin eğitim süresi düşürüldü (23 (standart)/20 (Elit) → 16/14 saniye).",
+    "İpek Zırh artık (Elit) Bozkır Mızraklılarına da uygulanır.",
+    "Timur Kuşatma İşçiliği'nin Katapultlara verdiği menzil bonusu artırıldı (+1 → +2).",
+    "Yanan Develer artık Timur Kuşatma İşçiliği araştırıldıktan sonra eğitilebilir.",
+    "37650 güncellemesiyle Erzaklar teknoloji ağaçlarından çıkarıldı.",
+    "42848 güncellemesiyle:",
+    "İpek Zırh, mevcut +1 delici zırhın üstüne +1 yakın dövüş zırhı da sağlar.",
+    "Yeni medeniyet bonusu: Feodal Çağ'a ulaşıldığında Şehir Merkezi'nin yakınında iki Koyun belirir. İnşa edilen her ek Şehir Merkezi'nin yakınında iki Koyun daha belirir."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "44725 güncellemesiyle:",
+    "Koyunlar artık yalnızca yeni inşa edilen Şehir Merkezlerinde ve yalnızca Kale Çağı'na geçildikten sonra belirir.",
+    "Keshik'lerin yiyecek maliyeti artırıldı (50 yiyecek → 60 yiyecek)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Yanan Develer kuşatma birimlerine karşı 25 bonus hasar verir (önceden bonusu yoktu) ve binalara karşı daha fazla bonus hasar verir (100 → 200). Ancak Kuşatma Mühendisleri'nin sağladığı bonus hasar artışı değişmediği için yüzde olarak sağlanan artış %20'ye düştü.",
+    "73855 güncellemesiyle Kuşatma Mühendisleri artık amaçlanan %40'lık artışı sağlar.",
+    "81058 güncellemesiyle (Elit) Keshik'lerin eğitimi +1 saniye daha uzun sürer (16 (standart)/14 (Elit) → 17/15 saniye)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "107882 güncellemesiyle Yanan Deve'nin Kalelerde eğitilmesi için artık Timur Kuşatma İşçiliği gerekmez; bunun yerine İmparatorluk Çağı'na ulaşıldığında Kuşatma Atölyesi'nde anında kullanılabilir hale gelir. Yanan Deve'nin eğitim süresi 20 saniyeden 30 saniyeye çıkarıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Tatarlar, Demirci'de Zincirli Örme Zırh teknolojisinden yoksun olan tek medeniyettir.",
+  "Tatarlar ve Ermeniler, Bombardıman Kulesi'ne erişimi olup İç Kale'si olmayan tek medeniyetlerdir.",
+  "Tatar yapay zeka oyuncu adlarından ikisi, Tamerlane ve Oz Beg Khan (Uzbeg), daha önce Moğol yapay zeka oyuncu adlarıydı.",
+  "Avrupalı vakanüvisler Tatar etnonimine fazladan bir -r- ekleyerek aşağılayıcı bir dış ad olan Tartar'ı ortaya çıkardı; bunun muhtemelen Yunan mitolojisindeki yeraltı dünyası Tartarus ile bağlantısı vardı. Tartar adı, diğer Avrupalı etnograflar tarafından yanlışlıkla Moğollar için ve Moğol egemenliği altındaki çeşitli Türkçe konuşan halklar için de kullanıldı. Böylece Tatarlar, \"Tartarlar\" olarak geniş tarihsel bölge Tartary'nin adının kaynağı oldu.",
+  "Urgunge Onon (2001), Moğolların Avrupalılar tarafından başlangıçta Tatar olarak bilinmesinin nedeninin, fethedilen Tatarların Moğol ordusunun öncü birlikleri olarak görev yapması olduğunu öne sürdü.",
+  "Tatarlar, Tüfekçilere erişimi olan tek \"göçebe bozkır medeniyeti\" ve aynı zamanda tek Orta Asya medeniyetidir. Bu, Altın Orda'nın çöktüğü döneme göre biraz anakronik olsa da halef devletlerinden bazıları (Kırım ve Kasım hanlıkları gibi), Babürlüler (kökleri Timurlulara dayanır, Hindistanlılar tarafından temsil edilir) ve Timurlular yine de geç Orta Çağ'dan erken modern döneme kadar ayakta kaldı ve barutlu silahları vardı.",
+  "Senaryo Düzenleyicisi'ndeki şu kahramanlar Tatar temalıdır: Tamerlane, Babur (Hindistanlılarla da ilişkilidir), Genç Babur ve Qutlugh.",
+  "Çıktığında Tatarlar, The Last Khans'te eklenen medeniyetler arasında Teberli Piyade'ye erişimi olmayan tek medeniyetti. Ancak 35584 güncellemesinden beri Tatarların Teberli Piyadesi vardır; böylece The Last Khans ile gelen tüm medeniyetlerde bulunur.",
+  "Beta sırasında Tatarlar Tersane İşçisi'ne erişebiliyordu; bu da onları The Last Khans'te buna erişimi olan tek medeniyet yapıyordu. Ayrıca Güçlendirilmiş Sur'a erişimleri yoktu.",
+  "Tatarların ortalama donanması coğrafi olarak yanlıştır, çünkü Türk kabilelerinin çoğu nadiren suda savaştı. Ayrıca oyundaki Tatarlar, Orta Asya'da çift kara kilitli bir ülke olan günümüz Özbekistan'ında kurulmuş Timur İmparatorluğu'nu temsil eder. Tarihin bazı dönemlerinde Timurlular Hazar Denizi'ne erişebiliyordu, ama yine de donanmaları yoktu.",
+  "Tatarlar, Curçenler ve Danimarkalılarla birlikte hem Dalalet hem de İnanç teknolojisinden yoksun olan birkaç medeniyetten biri olduğu için dönüştürülmeye karşı en kötü dirence sahiptir.",
+  "Bu nedenle sonradan eklenen Dindarlık teknolojisinden en çok yararlananlar onlar oldu.",
+  "Tatarlar, Keşiş modelinde Tengri şamanını kullanmayan iki Bozkır Mızraklısı medeniyetinden biridir (diğeri 144358 güncellemesinden beri Curçenlerdir). Imam modelini kullanan tek Bozkır Mızraklısı medeniyetidir.",
+  "Tarihsel olarak Tatarlar ve çeşitli doğu Türk kabileleri Orta Çağ'ın büyük bölümünde Tengricilik inancına sahipti, ancak sonradan Fars kültürünün etkisiyle İslam'a geçti. Bazı Tatar ve doğu Türk kabileleri atalarının Tengri inançlarının unsurlarını bugün de İslam'ın içinde yaşatır.",
+  "Burgonyalılarla birlikte Tatarlar, bir özel teknolojiyle ikincil bir özel birimin kilidini açabilen tek medeniyettir (ikisi de İmparatorluk Çağı'nda). Ancak sonraki yamalarla bu özel birimlerin ikisi de herhangi bir teknoloji araştırmaya gerek kalmadan kullanılabilir hale geldi.",
+  "Tatarlar hem tarihsel olarak hem de oynanış açısından Moğollarla karşılaştırılabilir; çünkü Tatar adı aslen Moğol Platosu'ndaki büyük bir kabile konfederasyonunu ifade ediyordu ve zamanla ortaçağ Avrupalıları tarafından genel olarak Moğollar ile Moğol egemenliği altındaki çeşitli Türk kabileleri için kullanıldı. Bu durum güçlü ve zayıf yönlerine de yansır: ana ordu bileşimleri Moğollarınkine benzer ve atlı okçu, hafif süvari ve kuşatma birimlerinden oluşur. Her iki medeniyetin de Keşişleri zayıftır.",
+  "Tatarlar teknoloji ağacı bakımından da Türklerle birçok benzerlik taşır. Oyunda Tatarlar en doğudaki Türk kabilelerini, Türkler ise batıdaki kabileleri temsil eder. İkisinin de güçlü Hafif Süvarisi ve Okçu Süvarisi vardır ve Kale Çağı özel teknolojileri Okçu Süvarilerine fayda sağlar. Medeniyetlerin Ahırları ve Okçuluk Binaları benzerdir, ancak Tatarların ayrıca Bozkır Mızraklıları ve Elit Akıncıları vardır, ikisinin de piyadesi çok zayıftır. Aralarındaki farklar şunlardır: Türklerin barutlu birimleri ve donanması daha güçlüdür, altın ekonomisine odaklanırlar ve zayıf kitle birimleri vardır; Tatarların atlı birimleri ise daha çok yönlüdür, süvari veya Okçu Süvari baskınlarını desteklemek için bir miktar yiyecek ekonomisine sahiptirler.",
+  "Bir Berberi ve bir Kuman müttefiki olan ve Kuman Paralı Askerleri araştırılmış Tatarlar, 9 ile en çok çeşit atlı birim eğitebilen medeniyettir.",
+  "Buna ek olarak, bir Berberi ve bir Kuman müttefiki olan ve Kuman Paralı Askerleri araştırılmış Tatarlar, yüksek delici zırhlı en çok atlı birime sahiptir: Hüssarlar, Elit Bozkır Mızraklıları, Ağır Okçu Süvariler, Elit Kıpçaklar ve Elit Keshik'lerin hepsi 7 delici zırha sahiptir, Elit Genitour'lar ise 9 delici zırha sahiptir.",
+  "36202 güncellemesinden beri Tatarlar, 3 farklı intihar birimine erişimi olan tek medeniyettir: Patlatıcı, İmha Gemisi ve Yanan Deve."
+ ]
+}

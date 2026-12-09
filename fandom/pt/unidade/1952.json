@@ -1,0 +1,42 @@
+{
+ "tipo": "unidade",
+ "titulo": "Xianbei Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Xianbei_Raider",
+ "visao": [
+  "O Invasor Xianbei é a segunda unidade única dos Wei em Age of Empires II: Definitive Edition - The Three Kingdoms. É uma unidade de arqueiro montado anti-infantaria que pode ser treinada no Campo de Arqueiros a partir da Idade dos Castelos.",
+  "Ele substitui a linha do Arqueiro Montado para os Wei, mas não tem melhoria de Elite.",
+  "O Invasor Xianbei é um arqueiro montado fraco, tanto em pontos de vida quanto em ataque, e por isso não pode ser comparado diretamente ao Arqueiro Montado. Seus pontos de vida sem Linhagem são muito parecidos com os da linha do Arqueiro. Seu ataque é bem baixo, igual ao do Besteiro. No entanto, o Invasor Xianbei recebe +1 de ataque contra infantaria, e seu ataque de carga tem cinco projéteis adicionais. Os projéteis da carga são ainda mais fortes contra unidades de lanceiros, causando cerca de 30 de dano antes das Táticas Partas. Por fim, o Invasor Xianbei ataca 11,1% mais rápido do que o Arqueiro (e pode ser aprimorado se Cao Cao estiver perto dele). A maior desvantagem da unidade é o longo atraso do ataque, ligeiramente pior do que o do Arqueiro Montado.",
+  "Ele custa 65 de madeira e 35 de ouro, o que é o custo do Arqueiro Montado redistribuído entre madeira e ouro. A unidade é baratíssima em ouro, tornando-a extremamente acessível no fim do jogo, e, como arqueiro montado, é muito fácil mantê-la viva. Por fim, ela é treinada no Campo de Arqueiros em 29 segundos, muito parecido com o Besteiro, garantindo que a produção seja facilmente disponível. Ao contrário da maioria dos arqueiros montados, os Invasores Xianbei podem obter alta armadura corpo a corpo com a Armadura de Ming Guang, num total de 8, o que os torna muito resistentes contra unidades de ataque baixo, como Hussardos ou Guerreiros de Karambit, embora seus poucos pontos de vida os deixem muito vulneráveis a unidades com dano bônus.",
+  "Como a maioria dos arqueiros montados, os Invasores Xianbei podem se sair de forma aceitável contra cavalaria se usarem táticas de bater e correr, mas Paladinos e, principalmente, Savars e Cavalaria Tigre geralmente serão demais para eles. Eles são fortemente neutralizados por Escaramuçadores de Elite e Genitours, e os Cameleiros também são letais contra os Invasores Xianbei. Arqueiros a Elefante também os neutralizam com muita eficácia. Entre as unidades únicas que os neutralizam estão Besteiros Genoveses, Cavaleiros Boleadores (especialmente com Malon), Arqueiros a Camelo e Mamelucos, que causam dano bônus aos Invasores Xianbei, além de Arqueiros de Rattan, por causa da alta armadura de perfuração. Infantaria rápida com alta armadura de perfuração, como Huscarls, Ghulams e Guerreiros Águia de Elite, também pode lhes dar trabalho, embora não tanto quanto as outras unidades que os neutralizam, devido à alta velocidade do Invasor Xianbei e ao seu dano bônus contra infantaria (mas o dano é negado contra Huskarls de Elite totalmente melhorados). O ataque em rajada também não é usado ao mirar em armas de cerco, o que os torna ineficazes contra Manganelas, Escorpiões e aríetes.",
+  "Monges são ineficazes contra os Invasores Xianbei, devido ao custo relativamente baixo destes e ao ataque em rajada, que lhes permite abater Monges rapidamente quando os Invasores Xianbei formam até um grupo modesto. Converter um Invasor Xianbei também geralmente não compensa, já que cada um é individualmente fraco."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originalmente, o Invasor Xianbei não tinha a classe de armadura de Unidades Únicas e seu ataque anti-infantaria não se aplicava ao Condotiero. Com a update 144358, os dois problemas foram corrigidos.",
+    "Com a update 147949, o ataque do Invasor Xianbei aumentou de 4 para 5. O ataque de carga agora também dispara o projétil principal com 5 de dano, além dos 5 projéteis já existentes com 1 de ataque cada, e o ataque de carga passou a ser afetado corretamente pelas Táticas Partas.",
+    "Originalmente, o Invasor Xianbei tinha +15%/+30% de pontos de vida na Idade dos Castelos/Imperial, elevando seus pontos de vida de 30 para 35 e 40, respectivamente (o último por causa de um erro de arredondamento). Com a update 153015, o bônus foi alterado para +20% na Idade dos Castelos (pontos de vida da Idade dos Castelos aumentados de 35 para 36) e, especificamente, +31,75% na Idade Imperial, para garantir que os pontos de vida da Idade Imperial não caíssem para 39.",
+    "Os Invasores Xianbei custam 60 de madeira e 25 de ouro e são treinados em 26 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a update 169123, os Invasores Xianbei custam 65 de madeira e 25 de ouro e são treinados em 29 segundos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a update 185872, os Invasores Xianbei custam 65 de madeira e 35 de ouro."
+   ]
+  }
+ ],
+ "trivia": [
+  "A unidade tem o nome dos Xianbei, um povo proto-mongol que governou a estepe do leste da Eurásia de cerca de 300 a.C. a 300 d.C., e cujos descendentes formaram depois seus próprios reinos (por exemplo, o Wei do Norte, os Tuyuhun e o Canato Rouran). Os Xianbei eram considerados ancestrais dos Quitais e dos Mongóis.",
+  "Totalmente melhorado, o Invasor Xianbei tem a maior armadura corpo a corpo de todas as unidades de arqueiros do jogo, com 8.",
+  "O Invasor Xianbei é muito parecido com o Centauro de Age of Mythology: Retold. Ambas as unidades funcionam como arqueiros montados comuns, e suas habilidades únicas lhes permitem disparar vários projéteis em um arco alto."
+ ]
+}

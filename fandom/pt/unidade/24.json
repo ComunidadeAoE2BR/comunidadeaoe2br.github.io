@@ -1,0 +1,109 @@
+{
+ "tipo": "unidade",
+ "titulo": "Crossbowman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Crossbowman_(Age_of_Empires_II)",
+ "visao": [
+  "O Besteiro é uma unidade de arqueiro a pé em Age of Empires II que pode ser aprimorada a partir do Arqueiro no Campo de Arqueiros assim que a Idade dos Castelos é alcançada. É bom contra infantaria e Aldeões, mas tem dificuldade contra cavalaria, Escaramuçadores e armas de cerco.",
+  "Os Besteiros estão disponíveis para todas as civilizações, exceto Búlgaros e Espanhóis.",
+  "Aprimorar para Besteiro aumenta em 1 o alcance e o ataque do Arqueiro e reduz o tempo de treinamento de 35 para 27 segundos, o que torna este um aprimoramento crítico se a estratégia escolhida for ou envolver arqueiros em massa. Os arqueiros ficam mais fortes em maior número, ganhando a capacidade de matar unidades corpo a corpo inimigas antes que elas fechem a distância e ataquem. Por isso, os Besteiros são uma das duas unidades de poder tradicionais da Idade dos Castelos, junto com o Cavaleiro. Funcionam especialmente bem com infantaria nesse sentido. No ataque, é melhor colocar os Besteiros no meio de um grupo de infantaria corpo a corpo, pois ataques à distância são fracos contra construções. Os Piqueiros são um excelente impedimento contra a cavalaria, enquanto a cavalaria aliada pode neutralizar unidades de cerco e Escaramuçadores de Elite.",
+  "Se o jogador já investiu em um ataque rápido de Arqueiros na Idade Feudal, aprimorar para Besteiro deve ser prioridade máxima. Na Idade dos Castelos, a Manganela fica disponível, assim como a linha do Cavaleiro. Os Cavaleiros têm armadura perfurante alta, muitos pontos de vida e velocidade elevada, o que lhes permite dizimar os Besteiros se ambos estiverem em pequeno número. Quando os Besteiros atingem uma massa crítica, porém (e de preferência estão entrincheirados em um espaço apertado), conseguem matar Cavaleiros em uma única saraivada, equilibrando o confronto ou até levando a melhor. Misturar alguns Piqueiros também ajuda a repelir os Cavaleiros. As Manganelas são um contra-ataque eficaz aos Besteiros. Elas têm um ataque em área alto, que permite ceifar grandes grupos de Besteiros com rapidez e boa relação de custo. Um combate entre Besteiros e Manganelas depende de qual jogador faz o melhor microgerenciamento. Um bom complemento aos Besteiros contra Manganelas é a Cavalaria Ligeira, que também dissuade Monges e custa tipos de recursos diferentes dos das unidades de arqueiros. Os Cavaleiros também podem ser usados, mas pesam na economia de ouro, têm velocidade e Campo de Visão piores e são alvos preferenciais dos Monges.",
+  "Os Escaramuçadores de Elite são outro contra-ataque aos Besteiros, graças à armadura perfurante alta e ao dano razoável, mas a desvantagem é que só servem contra Besteiros e Piqueiros, sendo lamentavelmente ineficazes contra outras unidades, além de serem péssimas unidades de saque.",
+  "Os Besteiros persas são um caso especial: não podem ser aprimorados para Arbalesteiros, mas a tecnologia única deles, Kamandaran, substitui o custo em ouro por mais custo em madeira, fazendo do Besteiro uma unidade descartável. Isso transforma o Besteiro em uma unidade muito acessível, que pode ser produzida em massa com facilidade se o jogador tiver excesso de madeira. Considerando o custo, ele combina de forma mais eficiente com o Savar ou com o Elefante de Guerra, que custam comida e ouro e servem de escudo para os Besteiros."
+ ],
+ "historia": [
+  "A besta era uma arma de projéteis formada por um arco montado de lado na ponta de uma coronha de madeira. A coronha era apoiada no ombro como um fuzil moderno, e um gatilho disparava a arma. A besta havia sido inventada na China antiga, mas só foi amplamente usada na Europa na Idade Média. Disparava virotes curtos, pedras ou bolas de metal em vez de flechas. Era uma arma poderosa, porém limitada a um alcance menor que o dos melhores arcos. Era simples de usar, relativamente barata de fabricar e mortal. Um camponês com apenas algumas horas de treino com a besta podia facilmente matar um cavaleiro de elite envolto numa armadura que valia uma fortuna e que havia treinado para a guerra a vida inteira. Os cavaleiros da Europa chegaram a tentar fazer a Igreja proibir a arma. Ricardo Coração de Leão, rei da Inglaterra, morreu de um ferimento causado por um virote de besta durante um cerco."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Besteiros não têm bônus de ataque especial contra Lanceiros.",
+    "O aprimoramento para Arbalesteiro custa 350 de comida e 300 de ouro.",
+    "Sarracenos (bônus de equipe): os Besteiros têm +2 de ataque contra Construções Padrão."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Besteiros recebem um bônus de ataque de +2 contra Lanceiros. Com o patch 1.0b, ele aumentou para +3.",
+    "Heresia introduzida.",
+    "Anel de Arqueria introduzido.",
+    "Bretões: Yeomen introduzida. Só está disponível na Idade Imperial."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Bretões: Yeomen movida para a Idade dos Castelos.",
+    "Maias: Obsidian Arrows introduzida. Dá aos Besteiros +4 de ataque contra Construções Padrão."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italianos: Pavês afeta os Besteiros.",
+    "Maias: Obsidian Arrows dá aos Besteiros +6 de ataque contra Construções Padrão. Com o patch 4.8, os Besteiros também ganham +6 de ataque contra Defesas de Pedra."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamitas: inicialmente, os Besteiros tinham +15%/+20% de PV na Idade dos Castelos/Idade Imperial. Com o patch 5.8, eles têm +20% de PV."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Búlgaros: inicialmente, o bônus de equipe dava à Ferraria um aumento de 50% na taxa de trabalho. Com a atualização 42848, isso foi alterado para um aumento de 80% na taxa de trabalho.",
+    "Persas: tecnologia Kamandaran introduzida em substituição a Boiling Oil.",
+    "Coreanos: inicialmente os Besteiros custavam -15% de madeira. Com a atualização 39284, passaram a custar -20% de madeira.",
+    "Além disso, com a atualização 42848, os aprimoramentos de armadura dos arqueiros são gratuitos.",
+    "Portugueses: com a atualização 42848, as tecnologias que beneficiam os Besteiros são pesquisadas 30% mais rápido.",
+    "Sarracenos: inicialmente, os Besteiros tinham +3 de bônus de ataque contra Construções Padrão. Com a atualização 34055, os Besteiros têm +2/+3 de bônus de ataque contra construções padrão na Idade dos Castelos/Idade Imperial."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maias: Obsidian Arrows removida.",
+    "Sarracenos: com a atualização 44725, os Besteiros não causam mais dano bônus contra Construções Padrão como bônus de civilização. O bônus de equipe deles aumenta de +2 para +3."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 66692, o aprimoramento para Arbalesteiro custa +100 de comida e +100 de ouro.",
+    "Portugueses: com a atualização 73855, as tecnologias que beneficiam os Besteiros são pesquisadas 25% mais rápido como bônus de equipe."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Com a atualização 87863:",
+    "Chineses: as tecnologias que beneficiam os Besteiros são 5%/10%/15% mais baratas na Idade Feudal/Idade dos Castelos/Idade Imperial.",
+    "Coreanos: os Besteiros custam -50% de madeira.",
+    "Magiares: perdem o bônus de equipe de +2 de Campo de Visão para arqueiros a pé."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 125283, o aprimoramento para Arbalesteiro custa -50 de ouro."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Com a atualização 162286, Kamandaran faz os Besteiros custarem 50 de madeira."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Besteiro se chama Fantassin à arc em francês, embora empunhe uma besta (arbalète) e não um arco (arc) como o Arqueiro. O termo Arbalétrier (besteiro) já é usado para os Arbalesteiros, porém, e também é o nome de uma unidade única francesa em Age of Empires IV.",
+  "Em termos de madeira, as unidades da linha do Arqueiro são os arqueiros mais baratos do jogo (exceto os Persas com Kamandaran).",
+  "As unidades da linha do Arqueiro são as únicas unidades comuns de arqueiro que não têm armadura base corpo a corpo nem perfurante.",
+  "Os Búlgaros e os Espanhóis são as únicas civilizações sem acesso ao aprimoramento para Besteiro. A ausência do Besteiro foi feita por questões de jogabilidade; historicamente, os exércitos castelhano e aragonês empregaram besteiros. De forma um tanto inconsistente, o equivalente desta unidade em Age of Empires III está disponível para os Espanhóis.",
+  "Em versões de pré-lançamento de Age of Empires II, Arqueiros e Besteiros eram duas linhas separadas. Os Arqueiros eram unidades descartáveis, baratas, de disparo rápido, imprecisas e fracas, e consistiam no próprio Arqueiro e no Arqueiro Composto. Os Besteiros eram caros, custavam madeira e ouro, atiravam mais devagar, eram mais precisos e davam um alto dano. Esse conceito voltou em Age of Empires IV.",
+  "Na vida real, o treinamento de um arqueiro consome mais tempo e recursos que o de um besteiro."
+ ]
+}

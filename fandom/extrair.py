@@ -47,6 +47,7 @@ def sem_galeria(s):
 # subárvores que não viram texto
 def _pula(tag, a):
     cl = set((a.get("class") or "").split())
+    if tag == "annotation": return True                    # LaTeX da fórmula ({displaystyle ...})
     if tag in ("aside", "style", "script", "figure", "sup", "noscript", "svg"):
         return tag != "sup" or "reference" in cl
     if a.get("id") == "toc" or a.get("typeof", "").startswith("mw:File"):

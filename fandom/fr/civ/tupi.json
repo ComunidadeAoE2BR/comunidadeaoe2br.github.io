@@ -1,0 +1,50 @@
+{
+ "tipo": "civ",
+ "titulo": "Tupi (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Tupi_(Age_of_Empires_II)",
+ "visao": [
+  "Les Tupi sont une civilisation d'Amérique du Sud introduite avec Age of Empires II: Definitive Edition - The Last Chieftains. Ils s'inspirent des peuples tupi d'Amérique du Sud, un vaste ensemble de tribus précolombiennes établies principalement dans la forêt amazonienne et sur la côte atlantique du Brésil. Ils misent sur les archers, plus précisément les archers à pied, et sur l'infanterie.",
+  "Ils apparaissent aussi dans Age of Empires III comme civilisation mineure."
+ ],
+ "bonus": [
+  "#uu",
+  "Archer Bois noir : soldat à distance bon marché qui est formé par paires et coûte 0,5 de population chacun",
+  "Guerrier Ibirapema : fantassin lourd qui inflige des dégâts de zone devant lui",
+  "#ut",
+  "Caciques : la lignée de l'Éclaireur Champi et les Frondeurs attaquent 25 % plus vite.",
+  "Curare : les archers à pied et les fortifications infligent des dégâts de poison.",
+  "#cb",
+  "Commencent avec +25 de chaque ressource une fois le premier Forum construit.",
+  "Les Villageois peuvent se mettre en garnison dans les Établissements (max. 5).",
+  "Les unités tombées, sauf les navires et les armes de siège, rendent 15 % de leur coût.",
+  "Les technologies du Camp de tir à l'arc et des Casernes coûtent -50 % de nourriture.",
+  "#tb",
+  "La lignée de la Tour de guet, les Tours de Bombarde, les Kreposts, les Donjons normands et les Châteaux fournissent +10 de places de population."
+ ],
+ "historia": [
+  "« Tupi » est un terme générique désignant un certain nombre de tribus autochtones qui habitaient le littoral brésilien. Les diverses tribus formèrent deux grands groupes après le contact avec les colons français et portugais : les Temiminós (dont la tribu des Maracajás, dirigée par le célèbre Araribóia) et les Tamoios (dont la tribu des Tupinambás, dirigée par le plutôt tristement célèbre Cunhambebe). L'une des principales sources dont nous disposons sur les Tupi provient de Hans Staden, un explorateur allemand capturé et retenu en otage par Cunhambebe de 1552 à 1555 de notre ère. Après s'être enfin évadé et être rentré en Europe, il écrivit sur son expérience de vie avec les Tupi. Publié en 1557, son livre comportait des dizaines de gravures sur bois illustrant son expérience. Ce texte, avec d'autres sources primaires de missionnaires et d'explorateurs portugais, offre de précieux éclairages sur la culture tupi. Les Tupi étaient des guerriers exceptionnellement féroces : les colons portugais remarquaient que deux hommes ou plus de leur côté auraient du mal à affronter un seul soldat tupi. Les Tupi utilisaient deux armes principales : l'arc et les flèches, et l'ibirapema, une massue de bois unique. Les arcs tupi étaient généralement faits de bois noir et étaient plus grands que les arcs européens traditionnels. Ils fabriquaient parfois des flèches enflammées en attachant du coton à une pointe, en la trempant dans de la cire, puis en l'allumant. Ils créaient aussi des flèches empoisonnées en utilisant des épines de raie comme pointes. Si les arcs tupi étaient des armes polyvalentes, utilisées à la guerre comme pour la chasse et la pêche, l'ibirapema avait une signification cérémonielle. Elle était décorée de plumes et de peintures colorées, et servait aux mises à mort rituelles des ennemis. Les Tupi employaient aussi l'ibirapema dans les situations de combat rapproché. En raison de leur proximité avec l'océan, les Tupi dépendaient de la vie marine pour se nourrir : ils pêchaient et chassaient les lamantins en pirogue, et ramassaient des crabes, des crevettes et d'autres crustacés dans les mangroves. De plus, ils pratiquaient l'agriculture sur brûlis et cultivaient le maïs, les haricots et les courges. Bien que moins connus pour leur art, un objet artistique que les Tupi prisaient hautement était leur cape de plumes rituelle, réalisée avec des plumes d'ibis rouge. À l'arrivée des colons européens, ceux-ci s'intéressaient surtout au bois de braise, destiné à l'exportation et utilisé pour teindre les tissus. Les Français comme les Portugais tentèrent de prendre pied dans la baie de Guanabara, près de l'actuelle Rio de Janeiro, à la fin du XVIe siècle. Les colons européens tirèrent parti des rivalités anciennes entre les tribus tupi, chacun en persuadant certaines de se battre pour eux. Les tribus temiminós combattirent avec les Portugais, tandis que les Tamoios combattirent avec les Français. Plusieurs batailles opposèrent les deux groupes, dont la bataille du fort Coligny (1560 de notre ère) et la bataille des Pirogues (1566 de notre ère). Ce conflit culmina avec la bataille de Rio de Janeiro en 1567 de notre ère, que les Portugais et les Temiminós remportèrent, en grande partie grâce au commandement héroïque du chef temiminó Araribóia. Les Portugais fondèrent ensuite la ville de Rio de Janeiro et attribuèrent à Araribóia et au peuple temiminó une grande portion de terre en raison du rôle qu'ils avaient joué dans le conflit."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Les Archers Bois noir non élites sont formés en 14 secondes.",
+    "Au départ, chaque Archer Bois noir rend 15 % de son coût en ressources lorsqu'il est tué, ce qui donne un remboursement de 30 % lorsque deux Archers Bois noir sont tués. Avec la mise à jour 170934, chaque Archer Bois noir rend 7,5 % de son coût, ce qui donne un remboursement de 15 % lorsque deux sont tués.",
+    "Avec la mise à jour 177723, les Archers Bois noir non élites sont formés en 18 secondes."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation tupi rappelle les motifs artistiques guaranis de peinture faciale.",
+  "L'image de l'interface utilisateur montre une paire de massues ibirapema, l'arme maniée par le Guerrier Ibirapema.",
+  "Le Château tupi semble s'inspirer d'une illustration d'un village tupi typique du XVIe siècle par Theodor de Bry.",
+  "La Merveille tupi semble s'inspirer des chutes d'Iguazú, célèbre ensemble de grandes cascades à la frontière entre le Paraguay, l'Argentine et le Brésil, considérées comme l'une des sept merveilles naturelles du monde.",
+  "Ce serait la première Merveille du jeu fondée principalement sur un site naturel plutôt que sur un bâtiment.",
+  "La structure au sommet pourrait être une oca ou une maloca.",
+  "L'escalier pourrait s'inspirer du Pico da Tijuca, qui ne fait pas partie d'Iguazú et n'en est pas proche.",
+  "Les Tupi sont l'une des quatre seules civilisations dont la Merveille ne s'inspire pas d'un monument réel (les autres étant les Mongols, les Mapuche et les Danois).",
+  "La Merveille tupi est aussi la première Merveille d'Age of Empires II à avoir un sprite animé en dehors de son animation de destruction. La Merveille aztèque présente des flammes animées dans la Definitive Edition, mais celles-ci sont réalisées sous forme d'effets de particules, le sprite de la Merveille lui-même n'étant pas animé.",
+  "Plusieurs des noms de joueurs IA tupi renvoient à des tribus ou à des groupes de peuples plutôt qu'à des individus. De plus, l'un des noms de joueur est Cabelo de Velha, qui vécut au XVIIe siècle, hors de la période établie par les campagnes d'Age of Empires II.",
+  "Le drapeau de point de ralliement unique tupi pourrait s'inspirer de l'enduape (un type de jupe de plumes). Il ressemble aussi à une ombrelle."
+ ]
+}

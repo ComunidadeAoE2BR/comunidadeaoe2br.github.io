@@ -1,0 +1,62 @@
+{
+ "tipo": "civ",
+ "titulo": "Wei",
+ "url": "https://ageofempires.fandom.com/wiki/Wei",
+ "visao": [
+  "Wei es una civilización de Asia oriental introducida en Age of Empires II: Definitive Edition - The Three Kingdoms, basada en el reino de Cao Wei durante el periodo de los Tres Reinos y en los Tuoba Wei xianbei de las dinastías del Norte y del Sur."
+ ],
+ "bonus": [
+  "#uu",
+  "Caballería tigresa: caballería pesada que gana puntos de vida y ataque al derrotar a unidades enemigas",
+  "Saqueador xianbei: arquero montado que dispara varias flechas periódicamente",
+  "Cao Cao (héroe): héroe de caballería con límite de construcción de 1 que aumenta la velocidad de ataque de las unidades cercanas",
+  "#ut",
+  "Tuntian: los soldados producen comida de forma pasiva.",
+  "Armadura de Ming Guang: las unidades montadas tienen +4 de armadura cuerpo a cuerpo.",
+  "#cb",
+  "Reciben un Aldeano gratis por cada tecnología económica investigada",
+  "La Caballería de Hei Guang y el Saqueador xianbei tienen +20%/30% de puntos de vida en la Edad de los Castillos/Imperial",
+  "Los Mangonel y los Lou Chuan cuestan un 25% menos",
+  "#tb",
+  "Las unidades de caballería tienen +2 de ataque contra armas de asedio"
+ ],
+ "historia": [
+  "Aunque no fue el primer emperador oficial de los Wei, el señor de la guerra Cao Cao es generalmente aceptado como el fundador del reino de Wei. Se hizo un nombre durante la rebelión de los Turbantes Amarillos en 184 d. C. y luchó contra Dong Zhuo en 190 d. C. junto a figuras como Liu Bei, Yuan Shao y Sun Jian. Tras la muerte de Dong Zhuo, la ambición despiadada de Cao Cao se hizo más evidente para sus antiguos aliados: lanzó un ataque brutal contra Tao Qian y la provincia de Xu con el pretexto de la supuesta implicación de Tao Qian en la muerte del padre de Cao Cao. Esta campaña causó la muerte de miles de civiles. En 196 d. C., se apoderó del emperador títere y se nombró a sí mismo Primer Ministro de los Han, con lo que tomó de hecho el control del imperio Han. Tras someter a otros señores de la guerra, Cao Cao empezó entonces a expandir su territorio hacia el norte contra su antiguo aliado Yuan Shao. Lo derrotó en la batalla de Guan Du, a orillas del río Amarillo. Tras la derrota de Yuan Shao, sus hijos, enfrentados entre sí, no pudieron unirse contra la amenaza de Cao Cao: Cao Cao logró apoderarse de todos los territorios del norte controlados por la familia Yuan en aproximadamente siete años, y unificó el norte de China. La conquista del norte por parte de Cao Cao le dio acceso a una poderosa caballería: una de sus unidades más famosas era su apreciada Caballería tigresa, una unidad de caballería pesada que servía como su guardia personal. Su sometimiento de las tribus del norte también le permitió absorber soldados de los ejércitos que conquistó, como los saqueadores de la tribu xianbei, a quienes conquistó en la batalla de la Montaña del Lobo Blanco en 207 d. C. Con su ejército reforzado, Cao Cao se volvió entonces hacia el sur y chocó contra Liu Bei y Sun Quan en Chi Bi (la batalla de los Acantilados Rojos) en 208 d. C., donde fue derrotado por su armada más débil y por una enfermedad en su campamento. Nunca logró conquistar nada al sur del río Yangtsé, pero el emperador Xian lo nombró Rey de Wei en 216 d. C. Cao Cao no solo era famoso por su destreza militar: también era un hábil poeta y construyó la famosa Terraza del Pájaro de Bronce en 210 d. C. en la ciudad de Ye. La terraza se usaba como espacio para recitar poesía y para honrar los logros de Cao Cao. Sus hijos y sucesores continuaron la tradición de alta destreza poética. Tras la muerte de Cao Cao en 220 d. C., el Imperio Wei fue fundado oficialmente por el hijo y sucesor de Cao Cao, Cao Pi, después de que el emperador Xian le «cediera» el trono. Cao Pi solo reinó como emperador seis años antes de su muerte en 226 d. C.; le sucedió su hijo Cao Rui, que gobernó hasta 239 d. C. Su hijo adoptivo Cao Fang fue nombrado sucesor; sin embargo, solo tenía siete años, por lo que se nombró a dos regentes: Cao Shuang y Sima Yi. Sima Yi había trabajado durante mucho tiempo bajo la familia Cao y era popular entre el ejército y los militares. En 249 d. C., capturó a Cao Fang y asesinó a Cao Shuang. Esta acción puso fin de hecho a la dinastía Wei: hubo una serie de emperadores títeres controlados por Sima Yi y sus descendientes hasta 266 d. C., cuando Sima Yan, el nieto de Sima Yi, obligó a Cao Huan a abdicar del trono. Sima Yan estableció entonces la dinastía Jin, que duró hasta 420 d. C."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "En el lanzamiento, reciben un Aldeano gratis por cada tecnología del Molino, el Campamento maderero y el Campamento minero investigada. Con la actualización 153015, reciben un Aldeano gratis por cada tecnología económica investigada.",
+    "Los Wei no tienen acceso a Pozo minero aurífero.",
+    "Con la actualización 147949:",
+    "El ataque del Saqueador xianbei aumentó de 4 → 5. El ataque de carga ahora también dispara el proyectil principal con 5 de daño, además de los 5 proyectiles existentes con 1 de daño cada uno, y el ataque de carga ahora se ve correctamente afectado por Tácticas de los partias.",
+    "La generación de comida de Tuntian por soldado aumentó de 1,2 de comida/minuto → 1,8 de comida/minuto, y el coste se ajustó de 250 de comida y 300 de oro → 250 de comida y 300 de madera.",
+    "Obtienen acceso a Pozo minero aurífero.",
+    "En el lanzamiento, el Saqueador xianbei y la Caballería de Hei Guang (pesada) tenían +15% de puntos de vida en la Edad de los Castillos. Con la actualización 153015, aumentó a +20%. Además, la bonificación de la Edad Imperial para el Saqueador xianbei aumentó de +30% a +31,75% para asegurar que los puntos de vida de la Edad Imperial no disminuyeran de 40 a 39 por el cambio de la Edad de los Castillos.",
+    "Los Saqueadores xianbei cuestan 60 de madera y 25 de oro y se entrenan en 26 segundos.",
+    "La Caballería tigresa (de élite) tiene 115 (130) puntos de vida y se entrena en 15 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, los Saqueadores xianbei cuestan 65 de madera y 25 de oro y se entrenan en 29 segundos.",
+    "Con la actualización 177723, la Caballería tigresa (de élite) tiene 110 (125) puntos de vida y se entrena en 18 segundos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, los Saqueadores xianbei cuestan 65 de madera y 35 de oro."
+   ]
+  }
+ ],
+ "trivia": [
+  "El icono/emblema de la civilización Wei presenta el color azul, que es la asociación habitual de la facción Wei en la franquicia Dynasty Warriors.",
+  "El emblema de la interfaz de usuario de los Wei representa a un fénix chino (fenghuang), que se puede ver a menudo en los patrones tradicionales de las vigas de los tejados chinos.",
+  "El Castillo Wei se basa en una reconstrucción moderna de la Terraza del Pájaro de Bronce en Yecheng.",
+  "La Maravilla Wei es anacrónica para el periodo de los Tres Reinos, ya que la Pagoda de Songyue se construyó hacia el 523 d. C. bajo la dinastía Wei del Norte, gobernada por el pueblo nómada xianbei, y no por el reino de Cao Wei, liderado por los chinos han.",
+  "Los Wei son la tercera civilización de Age of Empires II con una Maravilla anacrónica para el periodo en el que se basan (las otras son los eslavos y los indios antes de que se sustituyera el Gol Gumbaz)."
+ ]
+}

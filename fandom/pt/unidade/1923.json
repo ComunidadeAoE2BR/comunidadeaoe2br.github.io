@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mounted Trebuchet",
+ "url": "https://ageofempires.fandom.com/wiki/Mounted_Trebuchet",
+ "visao": [
+  "O Trabuco Montado é a segunda unidade única dos Quitais em Age of Empires II: Definitive Edition - The Three Kingdoms. É uma unidade de cerco de cavalaria sobre camelo, com um ataque de dano em área duradouro. Pode ser treinado na Oficina de Cerco a partir da Idade Imperial. Não tem melhoria de Elite. A unidade é funcionalmente parecida com um Canhão, apesar de ser um Trabuco. Ao contrário do Trabuco e como o Canhão, ela prioriza atacar unidades inimigas em vez de construções.",
+  "Os Trabucos Montados são melhor vistos como uma alternativa ao Canhão, sendo mais indicados para enfrentar unidades do que construções, por não conseguirem superar o alcance dos Castelos e por terem um dano bônus contra construções fraco. Seu raio de explosão, o dano de fogo persistente e a mobilidade razoável os tornam eficazes contra outras unidades de cerco, mas, como contam como cerco pesado, serão facilmente eliminados se um Canhão ou Onagro inimigo acertar um tiro neles; ainda assim, graças à velocidade de movimento maior em comparação com o Canhão, são mais fáceis de controlar. Eles também se beneficiam das tecnologias de armadura de cavalaria, o que pode dificultar que arqueiros inimigos os derrubem, mas os Mangudai são uma exceção por causa do bônus de ataque. Ao contrário da maioria das unidades de cerco, eles não são tão vulneráveis a unidades corpo a corpo com suas cinco de armadura corpo a corpo, mas unidades de dano alto, como Cameleiros Pesados, Alabardeiros e Hussardos Magiares por causa de seus bônus de ataque, e Paladinos e Campeões por causa do ataque base elevado, conseguem matá-los com facilidade. Assim, sua alta armadura corpo a corpo entre as unidades de cerco é mais útil contra unidades mais fracas, como Hussardos e Guerreiros de Karambit.",
+  "Os Trabucos Montados não precisam de Química para serem desbloqueados, o que lhes dá uma grande vantagem no início da Idade Imperial como uma boa forma de repelir ataques de armas de cerco a uma distância segura. Porém, como custam comida em vez de madeira, a produção será um gargalo para jogadores com economias menores."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originalmente, o Trabuco Montado não se beneficiava dos bônus de equipe relacionados a unidades de camelo. Com a update 153015, isso foi corrigido."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Com a update 162286, a área em casas do fogo persistente aumentou de 0,65 para 0,7, e a duração do fogo persistente aumentou de 8 segundos para 10 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Trabuco Montado é especificamente excluído de ganhar ataque corpo a corpo das tecnologias da linha Forja, apesar de ser uma unidade de cavalaria que causa ataque corpo a corpo.",
+  "Os Trabucos Montados também não se beneficiam da Cavalaria Ordo, porque não têm as propriedades definidas que permitem às outras unidades de cavalaria se beneficiarem da tecnologia.",
+  "Se o Trabuco Montado for dado a uma civilização com Linhagem por meio do Editor de Cenários, ele ganhará +20 pontos de vida.",
+  "As unidades inimigas controladas pela IA não tentam desviar dos projéteis dos Trabucos Montados, ao contrário de outras unidades de cerco semelhantes, como Trabucos, a linha do Canhão, a linha da Manganela etc. Isso ocorre porque ele é uma cavalaria corpo a corpo de projéteis, como o Mameluco, e não uma arma de cerco.",
+  "A unidade única não é de origem quitai. O Trabuco Montado é baseado no regimento militar tangut Boxi (泼喜, 潑喜), em que os soldados usavam camelos equipados com catapultas em miniatura ou fundas de cabo longo nas costas.",
+  "A unidade única é um dos dois elementos da civilização tangut que foram incorporados aos Quitais (o outro é o design do Castelo)."
+ ]
+}

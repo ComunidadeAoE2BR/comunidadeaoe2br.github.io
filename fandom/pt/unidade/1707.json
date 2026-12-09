@@ -1,0 +1,45 @@
+{
+ "tipo": "unidade",
+ "titulo": "Winged Hussar (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Winged_Hussar_(Age_of_Empires_II)",
+ "visao": [
+  "O Hussardo Alado é uma unidade de cavalaria ligeira em Age of Empires II: Definitive Edition - Dawn of the Dukes, melhorada a partir da Cavalaria Ligeira para os Lituanos e os Poloneses quando a Idade Imperial é alcançada. É uma melhoria única da Cavalaria Ligeira que substitui a melhoria para Hussardo.",
+  "Como todas as outras melhorias únicas, o Hussardo Alado não tem versão de Elite.",
+  "O Hussardo Alado pode parecer uma unidade regional, mas é oficialmente descrito como uma unidade única disponível para duas civilizações, os Poloneses e os Lituanos, que juntos representam a histórica Comunidade Polaco-Lituana.",
+  "O Hussardo Alado tem as mesmas vantagens do Hussardo comum (ou seja, alta velocidade, boa armadura perfurante, alta Linha de Visão, resistência inata à conversão e bônus de ataque contra Monges), mas com um pouco mais de versatilidade. A melhoria também aprimora os outros atributos não listados que a linha da Cavalaria Ligeira tem. Ele tem bônus de ataque de 14 contra Monges, 4 a mais que o da Cavalaria Ligeira e 2 a mais que o do Hussardo. Além disso, o Hussardo Alado também tem +4 de bônus de ataque contra Unidades de Pólvora, o que nenhuma das outras unidades da linha do Batedor a Cavalo tem. Em segundo lugar, Hussardos Alados e Hussardos comuns também têm velocidade de ataque um pouco maior, atacando uma vez a cada 1,9 segundo, em comparação com a Cavalaria Ligeira, que ataca uma vez a cada 2 segundos. Devido ao ataque mais rápido e melhor, um Hussardo Alado sem Linhagem derrota sem problemas uma Cavalaria Ligeira com Linhagem. Os Hussardos Alados também mantêm a maior resistência à conversão da linha da Cavalaria Ligeira contra Monges. Eles precisam de no mínimo 8 ciclos de conversão para serem convertidos, enquanto outras unidades precisam de 4. Em comparação com seu predecessor (a Cavalaria Ligeira) e sua alternativa (o Hussardo), os Hussardos Alados têm:",
+  "À primeira vista, é fácil descartar a utilidade da linha do Batedor a Cavalo como unidades de combate, mas as principais vantagens do Hussardo Alado são a velocidade e o preço acessível. Hussardos Alados podem ser usados para hostilizar pequenas cidades e pequenos exércitos antes que se tornem uma ameaça real, podem se defender de pequenos ataques de armas de cerco e são hábeis em destruir pequenos exércitos de arqueiros, já que se movem rápido e têm boa armadura perfurante. Os Hussardos Alados também são o esteio da cavalaria dos Poloneses e dos Lituanos quando o ouro é escasso. Como unidades \"trash\", tornam-se especialmente importantes no fim do jogo, quando os jogadores precisam depender da economia de madeira e comida. Formam um clássico pedra-papel-tesoura tático com as outras unidades trash, sendo counter dos Escaramuçadores de Elite e countered pelos Alabardeiros. O Hussardo Alado é ótimo contra unidades de pólvora, graças ao seu bônus de ataque pequeno, mas útil.",
+  "Como essa unidade só está disponível para os Lituanos e os Poloneses, há certas diferenças que podem tornar seu uso um pouco diferente. Primeiro, os Hussardos Alados poloneses têm +1 de ataque contra arqueiros devido ao bônus de equipe. No entanto, a falta de Barda de Placas os torna mais vulneráveis a fogo de flechas. Eles também se beneficiam da tecnologia única Legado Lequítico, que lhes dá dano de explosão, tornando seus Hussardos Alados muito eficazes em batalhas em massa. Os Hussardos Alados poloneses também têm acesso a Alto-Forno, o que os faz brilhar em combates corpo a corpo. Para os Lituanos, apesar de não terem Alto-Forno, seus Hussardos Alados têm Barda de Placas e Heresia, o que os torna mais resistentes em geral, especialmente contra arqueiros, e melhores contra Monges. Os Hussardos Alados lituanos são muito mais parecidos com os Hussardos genéricos do que os Hussardos poloneses ou até os mongóis.",
+  "Apesar de os Lituanos não serem uma civilização especializada em Arqueiros Montados, eles ainda podem empregar uma estratégia de Hussardo Alado com Arqueiro Montado, já que Arqueiros Montados custam madeira e ouro, enquanto Hussardos Alados precisam apenas de comida. No entanto, essa estratégia será um pouco subótima, pois os Lituanos não têm Táticas Partas, o que não importará muito quando os Hussardos Alados forem usados corretamente como escudos humanos. Isso é ainda mais fraco para os Poloneses, já que eles não têm Cranequins nem Armadura Ar. de Anéis para seus Besteiros Montados, nem Barda de Placas para sua cavalaria. Para os Poloneses, Arbalesteiros podem ser misturados aos Hussardos Alados para eliminar Alabardeiros inimigos, enquanto, para os Lituanos, Canhoneiros de Mão podem ser misturados para cumprir o mesmo papel, embora ao custo de comida. Essas são composições subótimas, já que ambas as unidades deixarão o exército mais lento."
+ ],
+ "historia": [
+  "Os Hussardos poloneses, ou Hussardos Alados, foram um dos principais tipos de cavalaria polonesa na Polônia e na Comunidade Polaco-Lituana entre os séculos XVI e XVIII.",
+  "Modelados a partir dos Hussardos húngaros, os primeiros Hussardos da Polônia eram unidades de cavalaria ligeira formadas por guerreiros balcânicos exilados que chegaram à Polônia como mercenários em 1503. Após as reformas militares do rei da Polônia e grão-duque da Lituânia Estêvão Báthory (r. 1576-1586), o exército polonês adotou a unidade de Hussardo e a transformou numa cavalaria de choque fortemente blindada. Os estandartes e unidades da husaria participaram da maior carga de cavalaria da história na Batalha de Viena, em 1683, e foram a elite da cavalaria polonesa até a dissolução, na década de 1770."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Lituanos: Hussardos Alados substituíram os Hussardos como melhoria da Cavalaria Ligeira.",
+    "Inicialmente, Hussardos Alados têm nível de resistência à conversão 8 (o que reduz a chance de conversão do padrão de 25% para 3%). Com a update 56005, os Hussardos têm a resistência à conversão padrão (nível 0), mas levam +4 segundos mínimos para serem convertidos."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a update 99311:",
+    "O modificador do tempo de conversão do Hussardo Alado muda para +3 mín/+1 máx, em linha com as outras mudanças relacionadas ao tempo de conversão, garantindo que mantenham o intervalo de 8 a 10 segundos de tempo de conversão.",
+    "Hussardos Alados ganham nível de resistência à conversão 2 (o que reduz a chance de conversão do padrão de 38% para 19%)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Apesar de estar disponível de forma independente para mais de uma civilização, a saber, os Lituanos e os Poloneses, o Hussardo Alado é descrito como unidade única nas árvores tecnológicas e na tela de seleção de civilização, e não como unidade regional. Os Hussardos Alados também só estão disponíveis para essas duas civilizações no modo de árvore tecnológica completa, ao contrário das unidades regionais, que são desbloqueadas para todas as civilizações.",
+  "Por serem melhorias únicas, os Hussardos Alados também não têm a classe de armadura Unidades Únicas, então não sofrem dano adicional de Samurais.",
+  "Nem os Poloneses nem os Lituanos conseguem melhorar totalmente seus Hussardos Alados. Os Poloneses não têm Barda de Placas, enquanto os Lituanos não têm Alto-Forno desde a update 51737.",
+  "Foi uma escolha de design, incorporando a necessidade de os Lituanos perderem Alto-Forno devido ao bônus de Relíquia para cavalaria pesada. Assim, os Hussardos Alados sem Alto-Forno têm o mesmo ataque que os Hussardos com Alto-Forno.",
+  "O Hussardo Alado polonês empata com o Alabardeiro birmanês no quarto maior ataque entre todas as unidades trash (com 13 de ataque), sendo superado pelo Hussardo Magiar de Elite com Exército Corvínio, pela Cavalaria Ligeira malinesa com Farimba (ambos com 14 de ataque) e pelo Espadachim de Duas Mãos malaio com Recrutamento Forçado (com 16 de ataque).",
+  "Internamente, o jogo trata o Hussardo Alado como uma melhoria do Hussardo, assim como os Hussardos também são uma melhoria do Batedor a Cavalo. Pesquisar a melhoria de Hussardo Alado melhora todos os Hussardos para Hussardos Alados, mas não o contrário. Como nenhuma das duas civilizações tem acesso ao Hussardo, isso é mais uma questão do Editor de Cenários. Todos os bônus do Hussardo (como +1 de armadura perfurante dos Turcos e +30% de pontos de vida dos Mongóis) afetam também os Hussardos Alados.",
+  "Todas as unidades \"hussardo\" do jogo têm asas ornamentais.",
+  "O bônus de ataque do Hussardo Alado contra unidades de pólvora é uma referência à vitória da Comunidade Polaco-Lituana sobre o Império Otomano na Batalha de Viena, na qual a primeira lançou uma carga de Hussardos Alados contra o Império Otomano, que usava pólvora."
+ ]
+}

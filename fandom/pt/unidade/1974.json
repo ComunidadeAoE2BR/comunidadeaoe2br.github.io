@@ -1,0 +1,43 @@
+{
+ "tipo": "unidade",
+ "titulo": "Jian Swordsman",
+ "url": "https://ageofempires.fandom.com/wiki/Jian_Swordsman",
+ "visao": [
+  "O Espadachim de Jian é a segunda unidade única dos Wu em Age of Empires II: Definitive Edition - The Three Kingdoms. É uma unidade de infantaria de choque que pode ser treinada no Quartel a partir da Idade dos Castelos. Não tem melhoria de Elite.",
+  "Devido à alta armadura de perfuração e à armadura bônus contra arqueiros, os Espadachins de Jian podem ser vistos como Guerreiros Águia aprimorados, rivalizando com os Huscarls como opções antiarqueiros dos Wu, e podem até superar os Huscarls graças à regeneração.",
+  "No entanto, ao contrário dos Huscarls, eles têm a classe de armadura de infantaria de choque, o que os torna extremamente fracos contra Espadachins e Campeões, bem como contra muitas unidades únicas de infantaria. Samurais e Guerreiros Jaguar, em particular, são os piores confrontos para os Espadachins de Jian, já que ambos causam dano bônus contra infantaria de choque, e o primeiro também causa dano bônus contra unidades únicas, enquanto o segundo também causa dano bônus contra infantaria em geral.",
+  "A mesma lógica vale para a infantaria à distância, já que ela pode dar o primeiro ataque contra eles, enquanto todas elas têm bônus de ataque contra infantaria de choque, com velocidade relativamente alta, e podem mantê-los à distância. Além disso, apesar da alta armadura de perfuração, os Espadachins de Jian vão mal contra Canhoneiros de Mão, que superam sua armadura e conseguem matá-los em quatro tiros, enquanto Fundeiros e Granadeiros são extremamente eficazes para neutralizá-los pelos mesmos motivos.",
+  "Mesmo assim, sua armadura de perfuração base, a segunda maior entre as unidades de infantaria (atrás do Ghulam e do Huscarl), precisa só da Armadura de Escamas para chegar a 6 de armadura de perfuração, o que significa que Besteiros causarão apenas 1 de dano por tiro, e com a Armadura de Malha o mesmo vale para Arqueiros Montados. Isso torna um saque no início da Idade dos Castelos com Espadachins de Jian em cidades inimigas extremamente devastador, embora o longo tempo de treinamento dificulte produzi-los em massa rapidamente nessa fase. No entanto, uma armadura de perfuração tão alta é inútil contra Arqueiros de Arco Composto (que ignoram a armadura de perfuração) e tem menos impacto contra os arqueiros a pé tupis com Curare (que causam dano persistente).",
+  "Os Espadachins de Jian não são particularmente eficazes contra cavalaria corpo a corpo, e tendem a perder lutas com recursos equivalentes. Felizmente, os Wu podem combiná-los com seus próprios Piqueiros (que também se regeneram) para formar um exército difícil de deter e, ao mesmo tempo, fácil de alcançar.[What?] Se Sun Jian estiver por perto, a velocidade deles é aumentada em 15%, reforçando ainda mais seu desempenho já poderoso contra arqueiros."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originalmente, o Espadachim de Jian não tinha a classe de armadura de unidade única. Com a update 144358, isso foi corrigido.",
+    "Os Espadachins de Jian são treinados em 27 segundos.",
+    "Com a update 153015:",
+    "Armadura corpo a corpo (com escudo) reduzida de 3 → 2.",
+    "Armadura de Infantaria de Choque reduzida de 1 → 0."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Com a update 162286, os Espadachins de Jian são treinados em 35 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a update 169123, a armadura corpo a corpo do Espadachim de Jian (com escudo) foi reduzida de 2 para 0."
+   ]
+  }
+ ],
+ "trivia": [
+  "As duas formas da unidade são chamadas de \"com escudo\" e \"sem escudo\" nos arquivos gráficos. Esses termos não aparecem no jogo.",
+  "Embora não haja uma melhoria formal de Elite para a unidade, ela ganha +2 de ataque e regeneração de +15 pontos de vida/min ao chegar à Idade Imperial, ambos por causa dos bônus de sua civilização.",
+  "O arquivo \"key-value-strings-utf8\" indica que o Espadachim de Jian havia sido planejado como uma melhoria única dos Wu a partir do Homem de Armas."
+ ]
+}

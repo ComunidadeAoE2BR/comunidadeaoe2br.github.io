@@ -1,0 +1,90 @@
+{
+ "tipo": "civ",
+ "titulo": "Romans (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Romans_(Age_of_Empires_II)",
+ "visao": [
+  "Romalılar, Age of Empires II: Definitive Edition - Return of Rome'daki bir Akdeniz Avrupa medeniyetidir ve Roma ile Ravenna merkezli Batı Roma İmparatorluğu'na dayanır.",
+  "Romalılar ilk kez Age of Empires: The Rise of Rome'da oynanabilir bir medeniyet olarak yer aldı. İmparatorluklarının ve kültürlerinin doğudaki devamı Age of Empires II'de Bizanslılar olarak temsil edilir. Aynı zamanda İtalyanların atalarından biridirler.",
+  "Romalılar bir piyade medeniyeti olarak sınıflandırılır; ayrıca çok güçlü Akreplere, etkili bir donanmaya ve ağır süvariye sahiptir. Piyadeleri, Demirci zırh yükseltmelerinin etkisini iki katı olarak alır; bu, Plaka Örme Zırh eksikliğiyle dengelenir (geç oyunda piyadelerine, sıradan piyadelere kıyasla +1/0 zırh verir). Romalılar, Çift El Kılıçlısı ve Şampiyon yükseltmelerine erişmek yerine, Uzun Kılıçlı için son özel yükseltmeye, yani Şampiyon'un çok daha ucuza tam yükseltilebilen daha sağlam bir sürümü sayılabilecek Lejyoner'e sahiptir. Süvarilerinde Hafif Süvari ve Süvari için ihtiyaç duydukları tüm yükseltmeler vardır ve yakındaki Milis hattı birimlerinin savaş etkinliğini artıran özel birimleri Bölük Komutanı'na erişirler.",
+  "Age of Empires: The Rise of Rome'daki Romalılar gibi çok etkili kuşatma silahları vardır; yalnızca Kuşatma Mancınığı ve Bombardıman Topu eksiktir. Özellikle Ağır Akrepleri altın açısından çok daha ucuzdur ve Balistalar ile (Kadırga hattına da fayda sağlar) daha hızlı ateş edebilir; bu da felaket düzeydeki Okçuluk Binalarını büyük ölçüde telafi eder. Donanmalarında ihtiyaç duydukları yükseltmelerin neredeyse hepsi vardır ve Kadırga hattının Balistalar sayesinde ek saldırısı olmakla kalmaz, çoğu medeniyetinkinden daha dayanıklıdır. Keşişleri ortalamadır; düşman Bombardıman Topuna karşılık vermek için Kurtarılma'ya sahip olsalar da Kutsallık eksikliği düşman kuşatmasından kolayca ölebilecekleri anlamına gelir ve Teokrasi eksikliği, Keşişlerini İmparatorluk Çağı'nda çok sınırlı kullanım alanıyla bırakır. Ekonomileri sağlamdır; köylüleri %5 daha hızlı çalışır ve yalnızca Yeraltı Taş Madenciliği ile İki Kollu Testere eksiktir.",
+  "Romalıların belirgin zayıflıkları da vardır. Age of Empires: The Rise of Rome'daki karşılıkları gibi Okçuluk Binaları berbattır; Kol Zırhı, Zihgir, Arbaletçi ve Parthialı Taktikleri yoktur. Kol Zırhı eksikliği Kadırga hattını da etkiler ve Kuru Havuz'dan yoksun oldukları için daha az hareketlidirler. Milis hattının dayanıklılığı, piyadelerin zırh yükseltmelerinin etkisini iki katı alması sayesinde artmıştır. Bu yüzden, gerçek hayattaki rakipleri Gotlardan çok farklı olarak, nicelikten çok nitelikli birimlere odaklanırlar. Süvarileri de son birim yükseltmeleri ya da bölgesel bir birimi olmadan mükemmel değildir. Kale'deki özel birimleri Paladin rolünü doldurur; aura etkisinin ek avantajı ve maliyet dezavantajıyla. İmparatorluk Çağı özel teknolojileri Komitatensler oldukça ilginçtir, çünkü ağır birimlerini (Kılıçlı, Şövalye ve Bölük Komutanı hatları) %50 daha hızlı üretir ve 20 saniye boyunca +5 hücum saldırısı vererek yine nicelik yerine nitelik temasını pekiştirir. Üstelik Romalılar Dalalet'ten yoksundur; bu da nispeten pahalı ordu bileşimlerini dönüştürmeye karşı savunmasız bırakır. Savunmaları biraz yamalıdır; İç Kale, Mimarlık ve Güçlendirilmiş Sur'ları olsa da Ok Yarıkları, Tahta Perde, Isıtılmış Atış ve Bombardıman Kulesi yoktur."
+ ],
+ "bonus": [
+  "#uu",
+  "Lejyoner: Sağlam piyade birimi. Çift El Kılıçlısı ve Şampiyon yükseltmelerinin yerini alır.",
+  "Bölük Komutanı: Yakındaki Milis hattı birimlerinin saldırı ve hareket hızını artıran ağır süvari birimi.",
+  "#ut",
+  "Balistalar: Akrepler %33 daha hızlı ateş eder, Kadırga hattının +2 saldırısı olur.",
+  "Komitatensler: Milis hattı, Şövalye hattı ve Bölük Komutanları %50 daha hızlı üretilir ve 20 saniye boyunca +5 hücum saldırısı alır.",
+  "#cb",
+  "Köylüler %5 daha hızlı toplar, inşa eder ve onarır.",
+  "Kadırga hattı ve Dromon +1/+1 zırh.",
+  "Piyadeler Demirci zırh yükseltmelerinin etkisini iki katı alır.",
+  "Akrepler -%50 altına mal olur.",
+  "#tb",
+  "Akrep hattının asgari menzili 1'e düşürülür."
+ ],
+ "historia": [
+  "İmparator I. Theodosius'un MS 395'te ölümü üzerine Roma İmparatorluğu son kez ikiye bölündü. Bu dönemde Roma ve bir bütün olarak Avrupa, sayısız sorun ve değişimle karşı karşıya kaldı. On yıllardır süren iç istikrarsızlık ve iç savaş imparatorluğu içeriden oymuştu; doğudan gelen Hun göçleri ise Cermen ve Alan göçmenlerinin dalga dalga Ren ve Tuna'daki Roma sınırlarına akmasına yol açan bir zincirleme tepki başlatmıştı. 395'e gelindiğinde, yüzyıllardır süren askeri üstünlüğe alışmış olmasına rağmen Roma bu tehditlerle yüzleşmeye hazır değildi. Bir zamanlar sağlam olan sınır tahkimatları bakımsızdı, bir zamanlar çok sayıda olan lejyonlar az maaş alıyor ve eksik kadroyla çalışıyordu, bir zamanlar refah içinde olan imparatorluk toprakları harap olmuş ve ıslahata şiddetle ihtiyaç duyuyordu. Roma ordusu savunma stratejisini değiştirmek zorunda kaldı: eskiden her şeyi her zaman savunabilecek durumdayken, yeni stratejisi sınırları sembolik bir güçle tutmak ve sınırı aşan her tehdide hızlıca karşılık vermesi için seçkin bir seyyar yedek kuvvete güvenmekti. Sorunu daha da ağırlaştıran şey, Roma'nın kuzeydeki komşularının çoğunun 400'lerin başında sınırı zorla aşıp ya düşman akıncılar ya da müttefik federatlar olarak, yani İmparatorluğun askeri hizmet karşılığında toprak ve para verdiği paralı askerler olarak Roma topraklarında yerleşmiş olmasıydı. Bu federatlar sıkışık zamanda yararlı olsa da uzun vadeli bir sorun oluşturmaya başladı. Roma kültürüne ve hukukuna uyum sağlamaya çoğu zaman isteksiz olan bu gruplar, bağlılıkları bir anda değişen, fiilen bağımsız siyasi yapılardı ve Roma'nın maliyesi için ağır bir yüktü. Hoşnutsuz federatlar başıboş kalabilirdi; örneğin Vizigotlar 410'da Roma'yı yağmalayacak ve Galya'nın (bugünkü Fransa) büyük bölümünü ele geçirecek kadar ileri gitti. 5. yüzyıl ilerledikçe Roma yeni bir tehditle karşılaştı: Cermen, Alan ve Hun halk gruplarından oluşan devasa bir konfederasyon olan Hun İmparatorluğu, Pannonia'da ve Germania'da kendini kurdu ve Roma sınırlarına sürekli akınlar yapmaya başladı. Bu rakip, Doğu ve Batı İmparatorluklarının büyük bölümünü yağmalayıp kuzey İtalya'ya yürüyen ve Roma'yı neredeyse yağmalayan Attila döneminde zirveye ulaştı. Çağdaş kaynaklar, dönemin Papası I. Leo'nun araya girip Attila'yı geri dönmeye ikna ettiğini belirtir; ancak sefer uzadıkça ordularındaki kıtlık ve salgın hastalık, ilahi cezanın tehdidinden muhtemelen daha etkili sebeplerdi. Attila'nın MS 453'teki ölümünden sonra Hun İmparatorluğu parçalandı ve Hun konfederasyonu ile Roma ile onun birkaç Cermen müttefiki arasındaki güç dengesini bozdu. Etkisiz hükümdarlar, çöken bir ekonomi ve azalan askeri insan gücü, daha az savunulabilir ve daha yoksul olan Batı Roma İmparatorluğu'nun, istilacı grupların İmparatorluk topraklarını koparmasını önlemesini imkânsız kıldı. Vandallar İmparatorluğun Kuzey Afrika'daki tahıl ambarını ele geçirirken, hırslı barbar generaller imparatorluk sarayı üzerinde güçlerini gösterdi. Sonunda Cermen reisi Odoacer, 476'da son Batı Roma İmparatoru'nu tahttan indirerek Batı'daki Roma egemenliği çağına son verdi."
+ ],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Romalılar, Akreplerinin Balistik'ten yararlandığı tek medeniyettir.",
+    "Kundakçılık'a erişimleri vardır.",
+    "İmha Salı hattının tamamından yoksundurlar.",
+    "87863 güncellemesiyle:",
+    "Romalılar Sıralamalı oyun için etkinleştirildi.",
+    "Kadırga hattı +1 saldırı medeniyet bonusu kaldırıldı.",
+    "Savaş Gemileri +1/+1 zırh, Kalyonlar ve Dromonlar +2/+2 zırh medeniyet bonusu, Kadırga hattı ve Dromonlar +1/+1 zırh olarak değiştirildi.",
+    "Balistaların Kadırga hattı üzerindeki etkisi +%33 saldırı hızından +2 saldırıya çevrildi; Akrepler üzerindeki etkisi değişmedi.",
+    "Bölük Komutanı'nın formasyon konumu, piyade birimlerinin önü yerine arkasına taşındı.",
+    "93001 güncellemesiyle Bölük Komutanı'nın (yalnızca Elit olmayan) can puanı 120'den 110'a düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Bölük Komutanı'nın Milis hattını daha hızlı saldırtan aura etkisi %25'ten (%33) %20'ye düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "125283 güncellemesiyle tüm Akrepler Balistik'ten yararlanır. Bu nedenle bonusun ifadesi yeniden düzenlendi."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Kundakçılık'a erişimlerini kaybettiler."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle Akreplerin daha az altına mal olması medeniyet bonusu -%60'tan -%50'ye düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle İmha Salı ve İmha Gemisi teknoloji ağaçlarına eklendi."
+   ]
+  }
+ ],
+ "trivia": [
+  "Roma medeniyet simgesi (Aquila işlenmiş kalkan), Geç Batı Roma İmparatorluğu'nun Praetorianların yerini alan Palatini kraliyet muhafızlarının kullandığı kalkan amblemlerine, özellikle Jovianlar ve Herculeanlar tarafından kullanılanlara dayanır.",
+  "Kullanıcı arayüzü görseli, ilk Roma İmparatoru Augustus Caesar'ın MS 1. yüzyıla tarihlenen tam boy mermer heykelini tasvir eder.",
+  "İçerik oluşturucu önizlemesiyle içerik oluşturucuların sıralamalı oyunda kullanımına sunulmuş olsalar da Romalılar çıkışta başlangıçta yalnızca tek oyunculu ve sıralamasız çok oyunculu oyunlarda oynanabiliyordu. 26 Mayıs 2023'te Haziran 2023'te sıralamalı oyunda da kullanılabilir olacakları duyuruldu. 28 Haziran 2023'te 87863 güncellemesiyle birlikte Romalılar sıralamalı ladder'da kullanıma açıldı.",
+  "Bu güncellemeden önce, sıralamasız çok oyunculu oyunda rastgele medeniyet seçeneğiyle de onları almak imkânsızdı.",
+  "Bu medeniyet, orijinal Age of Empires'ın Romalılarından ve Age of Empires II'deki Bizanslılardan sonra, serideki üçüncü Roma medeniyetidir.",
+  "Age of Empires II'deki Romalılar, ilk oyundaki karşılıklarıyla birçok güçlü ve zayıf yönü paylaşır; ikisinin de nispeten güçlü piyadesi, donanması ve kuşatması ile vasat süvarisi vardır. Age of Empires'taki karşılıkları gibi, Age of Empires II'deki Romalıların da Okçuluk Binası birim seçenekleri nispeten zayıftır.",
+  "Ayrıca Age of Empires II'deki Romalılar, ilk oyundaki karşılıklarıyla aynı medeniyet müzik temasını kullanır.",
+  "Dünya Harikası modeli Amfitiyatro'dan yeniden kullanılmıştır, oysa oyunda Kolezyum adlı ayrı bir yapı da vardır.",
+  "Kale modeli, surlarla birbirine bağlanmış iki Castra kapı yapısını andırır; bir kapı yapısının dışarıda yuvarlak duvarlı bir çift kulesi, diğerinin ise dikdörtgen bir çift kulesi vardır. Bu tür Kaleler Avrupa'nın dört bir yanında, özellikle İmparatorluğun uzak sınırlarında, örneğin Britannia'da (İngiltere) Hadrian Suru boyunca, Hispania'da (İspanya), Germania'da (Almanya) vb. bulunabilir.",
+  "Müzik teması başında Aulos/tibia adlı, Greko-Romen gayda benzeri bir enstrüman içerir. Bu temayı Age of Empires'taki Romalılarla paylaşır, çünkü iki tema da aynı anda tanıtılmıştır.",
+  "Papa I. Leo, Senaryo Düzenleyicisi'nde bulunan ve (batı) Romalılara göre tasarlanmış tek kahramandır."
+ ]
+}

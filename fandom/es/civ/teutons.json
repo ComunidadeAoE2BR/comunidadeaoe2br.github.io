@@ -1,0 +1,117 @@
+{
+ "tipo": "civ",
+ "titulo": "Teutons",
+ "url": "https://ageofempires.fandom.com/wiki/Teutons",
+ "visao": [
+  "Los teutones son una civilización de Europa central en Age of Empires II. Se basan en la Alemania medieval y el Sacro Imperio Romano, así como en las órdenes militares cristianas medievales, como los Caballeros Teutónicos y la Orden de Livonia. Se centran en la infantería, con el apoyo de la caballería, las unidades de asedio y las fortificaciones.",
+  "Los teutones también aparecen en Age of Empires III y Age of Empires IV como los alemanes y el Sacro Imperio Romano, respectivamente. En ambas entregas comparten la misma característica de los teutones: ser una civilización centrada en la infantería, con una economía fuerte y gran capacidad defensiva.",
+  "Los teutones se construyen en torno a una fuerza lenta pero poderosa. La parte más representativa es su unidad única, el Caballero teutónico, una unidad con poca velocidad de movimiento pero con una armadura cuerpo a cuerpo extremadamente alta, además de un ataque y una vida elevados. Aparte de esto, sus unidades de infantería y montadas reciben +1/+2 de armadura cuerpo a cuerpo adicional en las Edades de los Castillos e Imperial, y poseen todas las mejoras de infantería disponibles. Sus armas de asedio también son excelentes, ya que solo les falta el Ariete de asedio y tienen Blindaje, que ayuda a tapar su principal debilidad: los ataques cuerpo a cuerpo. Los Monjes teutones son excelentes, con todas las mejoras y el doble de alcance de curación. En defensa, tienen más capacidad de guarnición en sus Centros urbanos y Torres, lo que les da más capacidad de proteger a sus Aldeanos de las incursiones. Almenas es otra gran ventaja para su capacidad defensiva, ya que permite a sus Castillos responder al fuego de los Cañones de asedio, normalmente una amenaza importante. Por último, su economía es muy potente a mitad de partida gracias a sus granjas un 40% más baratas, ya que reduce mucho la cantidad de producción de madera necesaria para mantener una economía de granjas y libera recursos para otros usos.",
+  "Sin embargo, los teutones tienen varias debilidades notables. Su caballería se limita a la línea del Caballero, ya que su Caballería de exploración carece de la mejora de Caballería ligera. Esto significa que pierden una importante unidad de incursión y una unidad anti-Monjes. Además, carecen de Ganadería, por lo que sus Caballeros pueden tener problemas para forzar combates y aprovechar su armadura cuerpo a cuerpo. Sus arqueros son muy débiles, y les faltan mejoras en todos los frentes, de modo que los Artilleros manuales son la única unidad viable de su Galería de tiro con arco. La armada teutona es muy decepcionante sin Dique seco ni Brazal, una combinación desafortunada, ya que tanto el Barco incendiario como el Galeón se ven muy perjudicados por su ausencia. No tienen ninguna bonificación económica de inicio de partida, lo que significa que son muy vulnerables a la presión temprana incluso con sus bonificaciones defensivas. Por último, la combinación de Hostigadores y Caballería de exploración pobres significa que tienen pocas buenas opciones cuando se quedan cortos de oro.",
+  "En conjunto, los teutones son una civilización lenta pero formidable, con una variedad de opciones fuertes, siempre que el oro no escasee. Son especialmente fuertes en mapas cerrados como Arena, donde pueden llegar a sus opciones más fuertes sin tener que preocuparse por el inicio de la partida."
+ ],
+ "bonus": [
+  "#uu",
+  "Caballero teutónico: infantería lenta pero fuerte.",
+  "#ut",
+  "Blindaje: da a las armas de asedio +4 de armadura cuerpo a cuerpo.",
+  "Almenas: da a los Castillos +3 de alcance y hace que la infantería en guarnición dispare flechas.",
+  "#cb",
+  "Los Monjes tienen el doble de alcance de curación.",
+  "Las Torres alojan el doble de unidades.",
+  "Matacanes y Hierbas medicinales son gratis.",
+  "Las Granjas son un 40% más baratas.",
+  "Los Centros urbanos pueden alojar +10 unidades.",
+  "Las unidades de infantería y montadas reciben +1/+2 de armadura cuerpo a cuerpo en la Edad de los Castillos/Imperial.",
+  "#tb",
+  "Las unidades y los edificios resisten la conversión (+3/+1 en los intervalos mínimo/máximo de conversión)."
+ ],
+ "historia": [
+  "El origen de Alemania se remonta a la coronación de Carlomagno como emperador del Sacro Imperio Romano en el año 800. A su muerte, el imperio se dividió en tres partes que poco a poco se fundieron en dos: el reino franco occidental, que se convirtió en Francia, y el reino oriental, que se convirtió en Alemania. El título de emperador del Sacro Imperio Romano permaneció en la familia de Carlomagno hasta el siglo X, cuando esta se extinguió. En 919, Enrique, duque de Sajonia, fue elegido rey de Alemania por sus compañeros duques. Su hijo Otón se convirtió en emperador en 962.",
+  "El Sacro Imperio Romano que controlaba Otón I se extendía por la llanura alemana hacia el norte hasta el Báltico, hacia el este por partes de la actual Polonia y hacia el sur por la actual Suiza, la actual Austria y el norte de Italia. Desde el principio, los emperadores tuvieron un difícil problema para mantener el control de dos regiones dispares, Alemania e Italia, separadas por los Alpes. Al principio el Sacro Imperio Romano tuvo éxito porque beneficiaba a sus principales miembros, Alemania e Italia. Los alemanes no estaban lejos de la condición bárbara. Habían sido conquistados por Carlomagno solo un siglo antes. Se beneficiaron enormemente de la cultura, la tecnología y el comercio italianos. Los italianos acogieron con agrado la relativa paz y estabilidad que garantizaba el imperio. Italia había sido invadida una y otra vez durante los 500 años anteriores. La protección del imperio defendía al papado y permitió que las ciudades-estado de Italia empezaran a crecer. Los ejércitos imperiales estaban formados en parte por arrendatarios de tierras de la Iglesia que debían servicio al emperador. Un segundo contingente importante eran los ministeriales, un cuerpo de siervos que recibían el mejor entrenamiento y equipo como caballeros pero que no eran hombres libres. Estos ejércitos se usaban para sofocar revueltas o interferencias de nobles y campesinos locales, o para defenderse de las incursiones de los vikingos desde el norte y de los magiares desde el este. Como Alemania seguía siendo un conjunto de principados independientes en competencia, los guerreros alemanes llegaron a ser muy hábiles. Los soldados alemanes más renombrados fueron los Caballeros Teutónicos, una orden religiosa de guerreros inspirada por las Cruzadas. Los Caballeros Teutónicos extendieron el cristianismo por la región del Báltico mediante la conquista, pero finalmente fueron detenidos por Alejandro Nevski en la batalla del lago Peipus helado. Un enfrentamiento entre los emperadores y la Iglesia por la investidura de los obispos debilitó a los emperadores tanto en Alemania como en Italia. Durante los periodos de excomunión temporal del emperador y de guerra abierta contra Roma, la autoridad imperial decayó. Los príncipes alemanes locales consolidaron sus dominios o rechazaron a los vikingos sin interferencia ni ayuda del emperador. En Italia, las ciudades-estado en ascenso se unieron para formar la Liga Lombarda y se negaron a reconocer al emperador. El poder político, tanto en Alemania como en Italia, pasó del emperador a los príncipes y ciudades locales. Los ministeriales se rebelaron, tomaron el control de las ciudades y castillos que guarnecían y se declararon libres. Durante los desesperados intentos de recuperar Italia, se hicieron más concesiones a los príncipes locales de Alemania. A mediados del siglo XIII, el Sacro Imperio Romano existía solo de nombre. El trono permaneció vacío durante 20 años. A los príncipes alemanes solo les importaban sus propios dominios. Las ciudades-estado italianas no querían un gobernante alemán y eran lo bastante fuertes para defenderse. Los futuros emperadores de la Edad Media fueron elegidos por los príncipes alemanes, pero gobernaban solo de nombre, y controlaban poco más que las propiedades de su propia familia. Alemania siguió siendo una potencia menor en Europa durante siglos.",
+  "Los teutones históricos fueron mencionados por primera vez por autores romanos de la República como procedentes de Escandinavia y aliados de los cimbrios contra Roma. Los «teutones» del juego representan en realidad a muchos pueblos de lengua germánica occidental del periodo de las migraciones, a la Francia oriental, al Sacro Imperio Romano, a los estados cruzados y a tres famosas órdenes de cruzados: los Caballeros Hospitalarios, los Caballeros Templarios y los Caballeros Teutónicos."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Centros urbanos ya no tienen +5 de alcance, aunque siguen teniendo +5 de Línea de visión (adaptado a la versión anterior en el parche 2.0a).",
+    "Se introduce Almenas.",
+    "Los Caballeros teutónicos se entrenan más rápido (19 → 12 segundos)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Monjes ahora se curan automáticamente desde el doble de alcance. Antes se curaban automáticamente desde el alcance normal (aunque su alcance al recibir la orden de curar sí estaba correctamente duplicado).",
+    "Los Centros urbanos pueden alojar 25 unidades en lugar de tener +2 de ataque y +5 de Línea de visión.",
+    "Se introduce Blindaje.",
+    "Los Caballeros teutónicos no de élite tienen más puntos de vida (70 → 80)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "El coste de madera de Blindaje se redujo (500 de madera → 400 de madera).",
+    "Con el parche 4.8, los Caballeros teutónicos se mueven más rápido (0,65 → 0,7)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Reciben Hierbas medicinales, que tienen disponible gratis.",
+    "Con la actualización 35584:",
+    "Nueva bonificación de civilización: las unidades de los Cuarteles reciben +1 de armadura cuerpo a cuerpo en la Edad de los Castillos.",
+    "El descuento de las Granjas aumentó (33% → 40% más baratas).",
+    "Con la actualización 36906:",
+    "La bonificación de armadura cuerpo a cuerpo de las unidades de los Cuarteles ahora afecta a las unidades del Establo y aumenta a +2 en la Edad Imperial (desde +1).",
+    "Los Caballeros teutónicos se mueven más rápido (0,7 → 0,8)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005:",
+    "Los Caballeros teutónicos no de élite tienen más ataque (12 → 14) y armadura cuerpo a cuerpo (5 → 7).",
+    "El coste de la mejora a Caballero teutónico de élite disminuyó (1.200 de comida y 600 de oro → 950 de comida y 500 de oro)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 66692, Grúa se elimina del árbol tecnológico teutón.",
+    "Con la actualización 81058, el coste de oro del Caballero teutónico disminuyó (40 de oro → 30 de oro)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, los Caballeros teutónicos (de élite) tienen 90 (110) puntos de vida y su resistencia base a la conversión aumenta de 0 → 3."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872:",
+    "La bonificación de civilización de +1/+2 de armadura cuerpo a cuerpo en la Edad de los Castillos/Imperial para las unidades del Establo y los Cuarteles cambió a +1/+2 de armadura cuerpo a cuerpo en la Edad de los Castillos/Imperial para las unidades de infantería y montadas.",
+    "La armadura cuerpo a cuerpo del Caballero teutónico de élite se redujo de 10 a 8 (sin cambios con la bonificación de civilización).",
+    "Los teutones obtienen acceso a los Ballesteros montados (pesados) y pierden el acceso a los Arqueros a caballo."
+   ]
+  }
+ ],
+ "trivia": [
+  "El icono de la civilización teutona se basa en el Reichsadler de Enrique VII y Luis IV en el siglo XII.",
+  "La imagen de la interfaz de usuario en la Definitive Edition muestra un globus cruciger, el orbe imperial del Sacro Imperio Romano llamado Reichsapfel, parte de las Insignias Imperiales. Antes de la Definitive Edition, la ilustración era una representación moderna estilizada de un árbol, usado típicamente para denotar a Yggdrasil.",
+  "La palabra «teutón» se refería originalmente a una antigua tribu del norte de Europa descrita por autores romanos en el siglo II a. C., pero más tarde la reutilizaron los escritores latinos medievales como traducción de «alemán» (Deutsch), y se aplicó al Reino de Alemania (Regnum Teutonicorum) del Sacro Imperio Romano y más tarde a la Orden Teutónica.",
+  "Su unidad única, el Caballero teutónico, era un grupo de soldados de la Orden Teutónica, que participaron en las Cruzadas del Norte contra muchas naciones paganas del mar Báltico, especialmente los lituanos. Más tarde combatieron también contra otras naciones cristianas, en particular Polonia.",
+  "Salvo las civilizaciones de los nativos americanos, los teutones son la única civilización de Age of Empires II que no tiene acceso a la Caballería ligera.",
+  "Desde The Age of Kings, los teutones obtienen las tres mejoras más raras (el Onagro de asedio, el Paladín y la Torre de bombardeo).",
+  "En la Definitive Edition, los teutones tienen la mayor cantidad de bonificaciones de civilización, con 6.",
+  "Los teutones y los godos son las primeras civilizaciones con las mismas frases de diálogo.",
+  "Los bizantinos y los teutones son las únicas civilizaciones «defensivas» de The Age Of Kings.",
+  "El estilo de juego de los teutones se centra en unidades lentas pero acorazadas con gran resistencia a la conversión, lo que recuerda mucho a los macedonios de Age of Empires: The Rise of Rome, que juegan de forma similar.",
+  "Los teutones, los francos y los lituanos son las únicas civilizaciones que tienen acceso a los Paladines pero no a los Húsares, lo que indica que se centran en la caballería pesada. En el caso de los lituanos, tienen un equivalente único en la mejora de Húsar alado.",
+  "Los siguientes héroes disponibles en el Editor de escenarios tienen temática teutona: Emperador en un barril, Federico Barbarroja, Enrique el León, el emperador Segismundo y Ulrich von Jungingen. Además, la unidad del Editor de escenarios Caballero cruzado es una unidad a menudo asociada con los teutones en muchos de los escenarios y campañas oficiales.",
+  "Los teutones son sobre todo antagonistas de las campañas de Dawn of the Dukes.",
+  "Antes de las mejoras introducidas en las actualizaciones 35584 y 36906, los teutones eran una de las civilizaciones menos jugadas, sobre todo en mapas abiertos como Arabia, debido a sus opciones militares muy limitadas. Su caballería carece de movilidad por la ausencia de Ganadería y el Caballero teutónico también es lento. La armadura cuerpo a cuerpo adicional para las unidades de los Cuarteles y del Establo les permitió ganar una identidad fuerte como la civilización lenta centrada en el combate cuerpo a cuerpo, con lo que hay más razones para elegirlos en mapas abiertos, al tiempo que los sitúa entre los más fuertes en mapas cerrados como Arena y Selva Negra."
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Teutonic Knight (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Teutonic_Knight_(Age_of_Empires_II)",
+ "visao": [
+  "O Cavaleiro Teutão é a unidade única dos Teutões em Age of Empires II: The Age of Kings. É uma unidade de infantaria lenta e fortemente blindada, com ataque poderoso e armadura corpo a corpo alta.",
+  "Os Cavaleiros Teutões podem ser aprimorados para Cavaleiros Teutões de Elite na Idade Imperial.",
+  "O Cavaleiro Teutão é a unidade de infantaria mais poderosa do jogo. Totalmente aprimorado, tem 110 pontos de vida, 21 de ataque, 13 de armadura corpo a corpo e 6 de armadura perfurante. Ele derrota Paladinos totalmente aprimorados com mais eficácia que Alabardeiros totalmente aprimorados, mas estes continuam sendo muito mais econômicos contra a cavalaria.",
+  "Os Cavaleiros Teutões são resistentes o bastante para vencer quase todas as unidades sem ataque à distância em um combate individual, mas, mesmo com a armadura corpo a corpo alta, os muitos pontos de vida e o ataque poderoso, mostram-se vulneráveis a unidades como o Elefante de Guerra e o Catafractário, além de ataques em dupla de infantarias que têm bônus contra eles, como Samurais ou Guerreiros Jaguar, que podem derrotar o Cavaleiro Teutão em batalhas em massa. O Leitis merece menção à parte, pois seu ataque ignora a armadura corpo a corpo, o que deixa o Cavaleiro Teutão essencialmente indefeso diante dele. O Obuch também é uma grande ameaça, pois cada ataque do Obuch remove armadura, de modo que os Obuchs podem reduzir com facilidade a principal vantagem dos Cavaleiros Teutões e deixá-los expostos aos ataques de outras unidades, embora os Cavaleiros Teutões vençam os Obuchs sozinhos. O Espadachim Urumi, com o ataque de investida e o ataque que pode ignorar armadura com Aço Wootz, que afeta todas as unidades corpo a corpo dravídicas, é outro problema para os Cavaleiros Teutões. Por fim, o Liao Dao é mais uma grande ameaça, com dano de sangramento que ignora armadura e reflexo de dano com Armadura Lamelar, o que torna a armadura corpo a corpo alta deles essencialmente inútil.",
+  "A maior desvantagem deles, porém, é a baixa velocidade. São mais lentos que quase todas as outras unidades do jogo que não sejam Monges ou de cerco. Isso os coloca em desvantagem contra unidades à distância, pois todas podem atacar e recuar contra eles, embora os Escaramuçadores de Elite sejam ineficazes contra eles por causa do dano baixo. A lentidão também os impede de forçar combates, exceto contra unidades que conseguem matá-los antes que cheguem ao alcance (exceto aríetes/Elefantes Blindados, que a maioria das unidades corpo a corpo neutraliza com facilidade). Isso os torna uma péssima unidade ofensiva para basear composições de exército, principalmente somado à falta de potencial de saque. Também estão entre as unidades de infantaria mais caras do jogo.",
+  "Contra Monges, os Cavaleiros Teutões podem ter alguma resistência à conversão por causa do bônus de equipe dos Teutões, mas a baixa velocidade ainda os torna propensos a serem convertidos. Isso se agrava porque os Teutões não têm Cavalaria Ligeira e têm arqueiros fracos, embora Heresia esteja disponível se necessário. Para tratar disso, a resistência inerente à conversão dos Cavaleiros Teutões foi aumentada de 0 para 3 com a atualização 141935, além do bônus de equipe que já existia, tornando os Monges um contra-ataque menos eficaz. Como resultado, nenhuma conversão pode ocorrer antes do 11º intervalo de conversão, e a conversão é garantida a partir do 13º intervalo.",
+  "O melhor parceiro do Cavaleiro Teutão são as armas de cerco. Com a armadura corpo a corpo aumentada por Revestimento de Ferro, elas podem apoiar os Cavaleiros Teutões contra quase qualquer tipo de ameaça. Escorpiões e Manganelas lidam com arqueiros, e Canhões funcionam bem contra cerco. Infelizmente, elas competem com o Alabardeiro, mais barato, nesse papel. A maior ameaça a essa combinação são as armas de cerco do outro lado, especialmente outros Canhões e Onagros de longo alcance, pois atingem o exército inteiro com muita força e também podem acertar os Cavaleiros Teutões que se aproximam antes de serem alcançados, por causa da baixa velocidade deles."
+ ],
+ "historia": [
+  "No auge das Cruzadas cristãs rumo à Terra Santa, cruzados alemães formaram uma ordem de monges guerreiros chamada Cavaleiros Teutônicos. Essa ordem abandonou as cruzadas no Mediterrâneo Oriental e voltou sua atenção para a Europa Oriental. Por meio da conquista, levaram o cristianismo à região do Báltico e às florestas do que viria a ser a Prússia. Construíram castelos de onde podiam controlar o campo ao redor. Os Cavaleiros Teutônicos eram guerreiros dedicados que criaram um império que durou até o século XX."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Cavaleiros Teutões (de Elite) custam 85 de comida e 40 de ouro, têm 70 (100) pontos de vida, velocidade de movimento 0,65 e são treinados em 19 segundos.",
+    "Os Cavaleiros Teutões comuns (não de Elite) têm 12 de ataque corpo a corpo e 5 de armadura corpo a corpo.",
+    "Os Cavaleiros Teutões de Elite têm 10 de armadura corpo a corpo.",
+    "O aprimoramento para Cavaleiro Teutão de Elite custa 1.200 de comida e 600 de ouro.",
+    "Os Cavaleiros Teutões (de Elite) têm nível base de resistência à conversão 0, que aumenta para 2 com o bônus de equipe deles.",
+    "Eles alternam entre a animação de repouso e a de ataque após cada ciclo de ataque (como todas as outras unidades), embainhando e desembainhando as espadas após cada ataque."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Cavaleiros Teutões (de Elite) são treinados em 12 segundos."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os pontos de vida dos Cavaleiros Teutões comuns (não de Elite) aumentaram para 80."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Com o patch 4.8, a velocidade de movimento dos Cavaleiros Teutões (de Elite) aumentou para 0,7."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Com a atualização 36906, a velocidade de movimento dos Cavaleiros Teutões (de Elite) aumentou para 0,8."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 56005:",
+    "O ataque e a armadura corpo a corpo dos Cavaleiros Teutões comuns (não de Elite) aumentaram para 14 e 7, respectivamente.",
+    "O aprimoramento para Cavaleiro Teutão de Elite custa 950 de comida e 500 de ouro."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, os Cavaleiros Teutões (de Elite) custam 85 de comida e 30 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 99311, o bônus de equipe deles aumenta o tempo mínimo de conversão em 3 e o máximo em 1, em vez de aumentar o nível de resistência à conversão."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935:",
+    "Os Cavaleiros Teutões (de Elite) têm 90 (110) pontos de vida.",
+    "A resistência à conversão aumentou de 0 → 3.",
+    "Uma nova animação de transição é usada entre os ataques."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872:",
+    "Os Cavaleiros Teutões se beneficiam do bônus de civilização dos Teutões, que concede +1/0 de armadura na Idade dos Castelos e +2/0 de armadura na Idade Imperial.",
+    "A armadura corpo a corpo do Cavaleiro Teutão de Elite foi reduzida para 8, ficando assim inalterada com o bônus de civilização."
+   ]
+  }
+ ],
+ "trivia": [
+  "Os Cavaleiros Teutões são baseados nos cavaleiros reais da Ordem Teutônica. No entanto, o jogo retrata a unidade lutando a pé, quando, historicamente, os cavaleiros teutônicos quase sempre lutavam a cavalo. Isso provavelmente foi feito por questões de jogabilidade e porque, de outra forma, a unidade se pareceria muito com o Paladino.",
+  "Eles têm uma versão montada no Editor de Cenários, uma unidade chamada Cavaleiro Cruzado, que tem menos velocidade e pontos de vida que um Paladino, mas ataque e armadura altos (embora com menos armadura corpo a corpo que um Cavaleiro Teutão) e a característica única de ser imune à conversão.",
+  "O Cavaleiro Teutão parece vestir uma cota de malha (sob uma sobrecota e uma capa). A cota de malha era muito boa para desviar golpes de armas de lâmina, como as espadas curvas usadas por soldados do Oriente Médio, mas podia ser perfurada por flechas, armas de estocada e, por fim, armas de fogo quando estas surgiram.",
+  "Com 110 pontos de vida, o Cavaleiro Teutão de Elite empata com o Condotiero armênio com Relicários como a segunda unidade de infantaria mais resistente do jogo, sendo o Sacerdote Guerreiro a mais resistente. Antes da atualização 141935, ele empatava com o Guerreiro Águia de Elite maia com Holcans e o Campeão armênio com Relicários, os três com 100 pontos de vida.",
+  "Com 13 de armadura corpo a corpo, o Cavaleiro Teutão de Elite tem a maior armadura corpo a corpo de todas as unidades do jogo.",
+  "Com 21 de ataque, o Cavaleiro Teutão de Elite tem o terceiro maior ataque entre todas as unidades de infantaria, atrás apenas do Guerreiro de Shotel de Elite e do Guerreiro Jaguar de Elite.",
+  "Desde que o custo do Huscarl godo foi reduzido na atualização 141935 e até o lançamento de The Viking Sagas, o Cavaleiro Teutão teve a distinção de ser a unidade de infantaria não heroica com o maior custo base do jogo, a 85 de comida e 30 de ouro. Desde The Viking Sagas, ele divide essa distinção com a Tropa da Forja saxã (80 de madeira e 35 de ouro). No entanto, o custo desta última é sempre reduzido em pelo menos 5%, o que faz do Cavaleiro Teutão a unidade de infantaria não heroica mais cara na prática.",
+  "O Cavaleiro Teutão pode ser comparado à linha do Hoplita de Age of Empires; ambos se movem devagar, têm muitos pontos de vida, ataque e armadura corpo a corpo muito altos e até uma quantidade razoável de armadura perfurante, mas apenas o macedônio tem resistência à conversão e armadura perfurante maior, por causa dos bônus de civilização.",
+  "O Cavaleiro Teutão de Elite usa um elmo com chifres inspirado no grande elmo de Pranckh, na heráldica medieval alemã e em ilustrações dos Cavaleiros, além de outras mídias populares. Ele também usa uma mantelete de pele com malha, manoplas e braçais (proteções de braço), e sua capa tem uma cruz prateada em vez da cruz preta da unidade comum.",
+  "Apesar dos atributos atraentes, o Cavaleiro Teutão foi uma das unidades únicas menos usadas, por causa da velocidade relativamente baixa, que o deixa vulnerável a unidades à distância (especialmente porque os Teutões não têm Escaramuçadores de Elite particularmente bons). Sua velocidade foi melhorada em patches posteriores, junto com outros atributos.",
+  "Desde a atualização 56005, o código de trapaça “put on your capes” transforma todas as unidades de infantaria do jogador em Cavaleiros Teutões de Elite."
+ ]
+}

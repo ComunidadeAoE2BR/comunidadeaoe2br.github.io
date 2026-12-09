@@ -1,0 +1,106 @@
+{
+ "tipo": "civ",
+ "titulo": "Spanish (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Spanish_(Age_of_Empires_II)",
+ "visao": [
+  "İspanyollar, Age of Empires II: The Conquerors ile oyuna eklenen bir Akdeniz Avrupa medeniyetidir. Kelt-İberlerin, Romalıların ve Vizigotların torunlarıdır ve anavatanını yine İber Yarımadası'nda kuran Portekizlilerle yakından ilişkilidir. İspanyollar barutlu birliklere ve Keşişlere odaklanır.",
+  "İspanyollar Age of Empires III'te de oynanabilir bir medeniyet olarak yer alır. Kastilya Krallığı, Age of Empires IV: Knights of Cross and Rose'da Tapınak Şövalyeleri'nin komanderi müttefiki olarak görünür.",
+  "İspanyollar barutlu birlik ve Keşiş medeniyeti olarak sınıflandırılır. Barutlu birliklerinden Tüfekçi, Bombardıman Topu ve Toplu Kalyon daha hızlı ateş eder. Keşişlerinde mevcut tüm yükseltmeler vardır; ayrıca dönüştürmeyi hızlandıran Engizisyon'a sahiptirler ve Misyonerleri bir Keşiş'ten daha hızlıdır. Piyade ve süvari birlikleri harikadır ve tek bir yükseltmeyi bile kaçırmaz. Elit Akıncıları da tam yükseltilmiştir ve her bir değersiz birliğin tam yükseltilmiş olduğu tek medeniyettirler.",
+  "Kale Çağı'nın başlarında Konkistador, yüksek hasar çıktısı ve hızlı hareket kabiliyeti sayesinde son derece tehditkâr bir birimdir. İspanyol donanması mükemmeldir; kusursuz teknoloji ağacını yalnızca Bizanslılarla paylaşır. Toplu Kalyonları daha hızlı ateş eder ve gülleleri daha isabetlidir, ancak yüksek maliyetleri kullanışlılıklarını sınırlar. Savunmada İspanyollar güçlüdür, yalnızca Isıtılmış Atış eksiktir; ayrıca Köylülerinin akınla vurulmasını çok daha zorlaştıran Üstünlük'e sahiptirler. Son olarak, araştırdıkları her teknoloji başına 20 altın veren bir medeniyet bonusları vardır; bu da teknolojik ilerlemelerini kolaylaştırır.",
+  "Ancak İspanyolların da zayıf yanları vardır. Kundaklı Yaycı yükseltmesi olmadığı için okçuları çok zayıftır. Daha hızlı ateş eden Bombardıman Toplarına rağmen kuşatma silahları genel olarak ortalamanın altındadır; Kuşatma Mühendisleri, Ağır Akrep ve Kuşatma Mancınığı yoktur. Gerçek bir erken oyun bonusu olmadığı için ekonomileri zayıftır. Askeri bonuslarının yalnızca İmparatorluk Çağı'nda geçerli olması ve Kundaklı Yaycı'nın tamamen eksikliğiyle birleşince, erken oyunda en zayıf medeniyetlerden biridir.",
+  "Genel olarak İspanyolların, çok çeşitli uygulanabilir stratejiler arasından seçim yapmalarını sağlayan makul ölçüde geniş bir teknoloji ağacı vardır. İspanyol teknoloji ağacı ve özel birimleri onlara orta ve geç oyunda çok çeşitli güçlü birlikler sunar. Portekizliler gibi, İspanyolların da altın biriktirmelerini ve biriktirmelerini sağlayan birkaç bonusu vardır. Ancak yavaş başlangıçları ve Kundaklı Yaycı eksikliği nedeniyle birebir oyunlarda çoğu haritada zorlanırlar ve çoğunlukla Konkistador'a güvenirler."
+ ],
+ "bonus": [
+  "#uu",
+  "Konkistador: Atlı barutlu birim.",
+  "Misyoner: Atlı Keşiş.",
+  "#ut",
+  "Engizisyon: Keşişlerin ve Misyonerlerin dönüştürme hızını artırır. Misyonerlere +1 menzil verir.",
+  "Üstünlük: Köylülere +6 saldırı, +2/+2 zırh ve +40 can puanı verir.",
+  "#cb",
+  "İnşaatçılar %30 daha hızlı çalışır (Dünya Harikaları için %20).",
+  "Demirci yükseltmeleri altına mal olmaz.",
+  "Toplu Kalyon mermileri hareket eden hedefleri takip edebilir ve daha hızlı gider.",
+  "Barutlu birlikler %18 daha hızlı ateş eder.",
+  "Araştırılan her teknoloji için 20 altın alınır.",
+  "#tb",
+  "Ticaret birimleri +%25 altın üretir."
+ ],
+ "historia": [
+  "Orta Çağ'da İspanya'nın tarihi üç ana bölümde yazılır: Vizigot İspanyası'nın kuruluşu, ardından Müslüman İspanya ve sonra Hristiyanların İspanya'yı yeniden fethi olan Reconquista. İber yarımadası, Roma İmparatorluğu'nun bir uzantısıydı; imparatorluk dağılırken, Roma'nın sokaklarına bile yıkım getiren barbar istilaları karşısında savunulamadığı için terk edildi. Yarımadanın büyük bölümünü, göç eden barbar gruplardan biri olan, en son modern Rusya'nın güneybatı ovalarından Hunlar tarafından yerinden edilerek gelmiş Vizigotlar işgal etti. Vizigotlar Hristiyan oldu ve yarımadanın merkezini birkaç yüzyıl boyunca elinde tuttu.",
+  "Vizigot beylerinden biri 8. yüzyılda krala karşı Kuzey Afrika'daki Müslümanlardan yardım isteyince, Müslümanların Cebelitarık Boğazı'nın ötesine yayılması için kapı açılmış oldu. 50 yıl içinde Müslümanlar yarımadanın büyük bölümünü aldı; yalnızca dağlardaki ve kuzeydeki küçük bölgeler denetimleri dışında kaldı. Müslüman ya da Moor İspanyası, kısa sürede Orta Çağ'ın en ileri Avrupa medeniyetlerinden biri haline geldi. İyi tarım, ticaret, madeni para ve sanayi sayesinde nispeten barış içinde refaha kavuştu. Müslüman dünyası boyunca yayılan ilimden de yararlandı. Kurtuba, 500.000'in üzerinde nüfusu, harika mimarisi, büyük sanat eserleri, muhteşem kütüphanesi ve önemli ilim merkezleriyle İstanbul'dan sonra Avrupa'nın en büyük ve en gelişmiş şehri oldu. Ancak barış ve refah, önemli yerel hükümdarların genel iktidar için yarışmasıyla ortaya çıkan iç karışıklıklarla, ayrıca hem Hristiyan kuzeyden hem Müslüman Kuzey Afrika'dan gelen dış saldırılarla bozuldu. 13. yüzyılın ortasında Müslüman İspanya, Granada merkezli tek bir krallığa indirgenmişti. Kuzeydeki Hristiyan krallıklar Müslüman gücünü yavaş yavaş aşındırdı, ancak birbirleriyle savaştıkları için çabaları sık sık dağıldı. Portekiz ayrılıp ayrı bir krallık kurdu. Müslüman Granada, kuzeyindeki Hristiyanlara ödediği cömert haraç ve düşmanlarını birbirine karşı oynayan akıllı diplomasi sayesinde birkaç yüzyıl ayakta kaldı. Ancak 1469'da Kastilya'lı I. Isabel, Aragon'lu II. Fernando ile evlendi; birbiriyle rekabet eden iki Hristiyan krallığı birleştirdi ve Müslüman İspanya'nın sonunu haber verdi. Orta Çağ İspanyası bir zıtlıklar dünyasıydı. Latin, Yahudi, Hristiyan, Arap ve Müslüman etkilerini kendine özgü zengin bir kültürde birleştiren çok etnikli bir toplumun büyük avantajlarına sahipti. Aynı zamanda bu kültürel güçlerin çoğu şiddetle çatıştı. İki farklı kültür çatıştığında sonuç çoğu zaman kasvetli olur. Yeniden fetih sekiz yüzyıl sürdü, kutsal topraklardaki Haçlı Seferleri'ni yansıttı ve giderek daha acımasız ve hoşgörüsüz hale gelen bir hava yarattı. Müslümanları sonunda kovan Hristiyan savaşçılar, Avrupa'nın en iyi savaşçıları arasında olmakla ün kazandı. Granada, 1492'nin başında Aragon ve Kastilya kuvvetlerine düştü; bu önemli bir yıldı, çünkü Kraliçe Isabel'in himayesi altında Kristof Kolomb, ardından Avrupalılar için Yeni Dünya'nın büyük kıtalarını ve yerli halklarını keşfetti."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Takım bonusu: Ticaret birimleri +%33 altın üretir.",
+    "(Elit) Konkistadorlar, Okçu Süvarilere karşı olan saldırılardan hasar almaz.",
+    "Elit olmayan Konkistadorların 2 delici zırhı vardır.",
+    "Misyonerler Kale gerektirir ve Nesil, Tutku, Hayvancılık ve Demirci'deki süvari zırhı yükseltmelerinden etkilenmez.",
+    "Balistik, Toplu Kalyonların mermilerini etkiler."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Engizisyon eklendi. 400 yiyecek, 400 altına mal olur.",
+    "Misyonerler Nesil ve Tutku'dan yararlanır.",
+    "Toplu Kalyonlar, Balistik araştırılmamış olsa bile her zaman Balistik'teki gibi isabetle ateş eder; Balistik teknolojisi artık onları etkilemez."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Takım bonusu: 4.8 yamasıyla ticaret birimleri +%25 altın üretir.",
+    "Engizisyon 100 yiyecek, 300 altına mal olur.",
+    "Misyonerler artık Kale gerektirmez."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "(Elit) Konkistadorlar, Okçu Süvarilere karşı olan saldırılardan hasar alır.",
+    "Misyonerler normal Keşişler kadar hızlı iyileştirir ve Hayvancılık'tan yararlanır.",
+    "Mimari stili Batı Avrupa'dan Akdeniz'e değiştirildi."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle, yeni bir medeniyet bonusu olarak İspanyollar araştırdıkları her teknoloji için 20 altın alır. Gambesonlar teknoloji ağacına eklendi, Elit olmayan Konkistadorların 1 delici zırhı vardır, Engizisyon ayrıca Misyonerlere +1 menzil verir ve inşaat hızı bonusu artık başlangıçtaki Şehir Merkezi için geçerli değildir."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Misyonerler, Demirci'deki süvari zırhı yükseltmelerinden yararlanır."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle İspanyollar (Ağır) Atlı Okçu birimlerine erişim kazandı ve (Ağır) Okçu Süvari birimlerine erişimi kaybetti."
+   ]
+  }
+ ],
+ "trivia": [
+  "İspanyolların medeniyet simgesi, Leon ve Kastilya krallıklarını temsil eden Kastilya Tacı'nın armasına dayanır.",
+  "Definitive Edition'dan önce kullanıcı arayüzü görselinde León Kalkanı'ndaki aslan gösteriliyordu.",
+  "Definitive Edition'daki kullanıcı arayüzü görseli, Konkistador'un taktığı bir morion miğferini gösterir. Aynı zamanda The Conquerors simgesi olarak da kullanılır.",
+  "İspanyolların özel biriminin başlangıçta Genitour olması planlanmıştı, ancak çıkıştan önce yerini Konkistador aldı.",
+  "İspanyol Dünya Harikası olan Torre del Oro, aslında halk arasında 'Moorlar' olarak bilinen Berberi Muvahhidler Halifeliği tarafından inşa edilmiştir ve ancak Reconquista sırasında Sevilla'nın ele geçirilmesinden sonra İspanyolların eline geçmiştir.",
+  "İspanyollar, Bulgarlarla birlikte Kundaklı Yaycı yükseltmesine erişemeyen tek medeniyettir.",
+  "Kundaklı Yaycı'nın yokluğu oynanış hesaplarıyla yapılmıştır; tarihsel olarak Kastilya ve Aragon orduları arbaletçi kullanmıştır.",
+  "Tutarsız bir biçimde bu birimin Age of Empires III'teki karşılığı İspanyollara açıktır.",
+  "The Viking Sagas'tan beri İspanyollar Atlı Okçu üretebilir.",
+  "Senaryo Düzenleyicisi'nde bulunan şu kahramanlar İspanyollara göre tasarlanmıştır: El Cid, El Cid Campeador, Gonzalo Pizarro, Kral Alfonso, Kral Sancho ve Francisco de Orellana.",
+  "İspanyollar, 'değersiz birimleri' (Teberli Piyade, Hüssar ve Elit Akıncı) için eksiksiz yükseltmelere sahip tek medeniyettir; bu da altın kıt olduğunda onları güçlü bir medeniyet yapar.",
+  "Bu, kuzenleri Franklardan sonra The Age of Kings'e eklenen ikinci Latin dilli medeniyettir.",
+  "Komşuları Portekizlilerin aksine İspanyollar hareketli bir orduya ve Keşişlere daha çok vurgu yapar. Bu, İspanyolların Paladin ve Hüssar yükseltmelerine, özel atlı Keşiş birimine ve atlı barutlu özel birimine erişmesinde yansır; ancak yaya okçuları (Kundaklı Yaycı yükseltmesinden yoksun iki medeniyetten biri olarak) vasattır.",
+  "Definitive Edition'dan önce İspanyollar, Nesil ve Zihgir'e sahip tek Batı Avrupa medeniyetiydi. Akdeniz medeniyeti olduktan sonra, The Viking Sagas'ta her iki teknolojiye de erişen Saksonlar eklenene kadar hiçbir Batı Avrupa medeniyeti bu teknolojilerden hiçbirine sahip olmadı.",
+  "Sandy Petersen'a göre The Conquerors başlangıçta The Renaissance olacaktı. Ancak oyuncuların o dönem hakkında yeterince bilgi sahibi olmayacağı ve bu yüzden çekici bulmayacağı düşünüldü. Tema değişse de bu ilk Rönesans fikrini düşünmek, Petersen'ın İspanyol medeniyetini dahil etmesinin nedeniydi.",
+  "141935 güncellemesinden itibaren özel İspanyol yol noktası bayrağı, Aragon Tacı'nın armasına dayanan bir Senyera'dır.",
+  "Sicilya bayrağı da bir Senyera'dır."
+ ]
+}

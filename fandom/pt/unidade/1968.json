@@ -1,0 +1,33 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "O Arqueiro de Fogo é a primeira unidade única dos Wu em Age of Empires II: Definitive Edition - The Three Kingdoms. É uma unidade de arqueiro a pé anticonstrução e antinavio que pode ser treinada no Castelo a partir da Idade dos Castelos. Ao atacar navios e construções, ele tem um alcance muito longo. Contra unidades, o alcance é menor, mas ele dispara várias flechas que também causam dano em área, sem dano aliado.",
+  "Os Arqueiros de Fogo podem ser melhorados para Arqueiros de Fogo de Elite na Idade Imperial.",
+  "Os Arqueiros de Fogo são a única unidade da Idade dos Castelos capaz de superar em alcance até Castelos e torres melhorados. Combinado ao bônus de ataque contra construções e à tecnologia única Táticas dos Penhascos Vermelhos, isso dá aos Wu a possibilidade única de cercar fortificações na Idade dos Castelos com relativa segurança. Eles continuam capazes de fazer isso na Idade Imperial, mas, devido à presença de Trabucos e similares, isso geralmente tem menos impacto.",
+  "Para equilibrar isso, eles sofrem com eficiência reduzida em combate comum e têm um desempenho substancialmente pior do que um número igual de Besteiros ou Arbalesteiros na maioria dos confrontos."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Os Arqueiros de Fogo (de Elite) têm 4 (5) de ataque de perfuração.",
+    "Eles causam +3 (+4) de dano contra Navios de Pesca."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a update 169123:",
+    "Os Arqueiros de Fogo (de Elite) têm 5 (6) de ataque de perfuração.",
+    "Perdem o bônus de ataque contra Navios de Pesca."
+   ]
+  }
+ ],
+ "trivia": [
+  "Ele usa o ataque anticonstrução contra todos os animais.",
+  "Embora tanto os Arqueiros de Fogo quanto os Lou Chuans tenham vários tipos de ataque, os Arqueiros de Fogo usam o ataque anticonstrução contra navios e o ataque antiunidade contra todas as unidades de cerco, enquanto os Lou Chuans usam o ataque antiunidade contra navios e o ataque anticonstrução contra armas de cerco mecânicas."
+ ]
+}

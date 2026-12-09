@@ -1,0 +1,123 @@
+{
+ "tipo": "civ",
+ "titulo": "Sicilians",
+ "url": "https://ageofempires.fandom.com/wiki/Sicilians",
+ "visao": [
+  "Sicilyalılar, Age of Empires II: Definitive Edition - Lords of the West ile oyuna eklenen bir Akdeniz medeniyetidir. Güney İtalya'daki Sicilya adasında ve Malta'da kendi devletlerini kuran, Normanların (onlar da Vikinglerin torunlarıdır) torunları olan Siculo-Normanları temsil ederler. Fransızların, Bizanslıların, Batı Latinlerinin ve Arapların etkisi, Norman kültürünü ve geleneklerini korumalarına rağmen kültürlerini yıllarca şekillendirdi. Sicilyalılar, Sicilya Krallığı olarak (başkent Palermo altında) gelişti. Piyadeye ve süvariye odaklanırlar.",
+  "Sicilyalılar bir piyade ve süvari medeniyetidir. Belirgin medeniyet bonusları, kara askeri birimlerinin %40 daha az bonus hasar almasıdır; bu da karşı birimlerle karşılaştıklarında biraz daha uzun hayatta kalabilecekleri anlamına gelir ve onları akın stratejileri için ideal bir medeniyet yapar. Yine de Sicilyalılar, sağlam ekonomileri ve kendine özgü savunma oyun tarzı sayesinde hem kaplumbağa hem de ekonomik büyüme stratejilerini seçebilir. Sicilyalılar genel Gözcü Kulesi hattına erişemez, ancak bunun yerine özel birimleri Serjeant'ı ve Mızraklı Adam hattını üretebilen kendi özel kuleleri olan Donjon'u inşa edebilir; bu da hem akın hem de savunma stratejileri için çok yönlülük sağlar. Üstelik Kaleleri %50 daha hızlı inşa edebilirler; bu da orta oyun savunmalarını kurmalarını ya da Kale bırakma stratejisine gitmelerini sağlar. Piyadeleri tam yükseltilebilir ve piyade özel birimleri Serjeant, Donjon inşa edebilir; Donjon da yeni Serjeant'lar üretebilir. Ahırlarında Hüssar ve Paladin olmasa da süvarileri karşı birimlere daha dirençlidir ve iki özel teknolojileri, İlk Haçlı Seferi ve Hauberk, Şövalye hattına sırasıyla daha fazla dönüştürme direnci ve zırh verir (ilki, Dalalet eksikliğini telafi eder). Ekonomileri de sağlamdır; Tarlaları yükseltmelerinin ek yiyecek vermesi sayesinde yalnızca daha odun-verimli kalmakla kalmaz, Şehir Merkezlerini %100 daha hızlı inşa edebilirler; eksik tek ekonomi teknolojisi İki Kollu Testere'dir. Kuşatma silahları da güçlüdür; teknoloji ağaçlarında eksik tek kuşatma silahı Bombardıman Topu'dur. Donanmaları da mükemmeldir, yalnızca Elit Toplu Kalyon eksiktir.",
+  "Sicilyalıların birkaç belirgin zayıflığı da vardır. Zihgir, Zincirli Okçu Zırh, Tüfekçi ve Parthialı Taktikleri yoktur; bu da Arbaletçi'ye sahip olmalarına ve düşman Akıncılardan daha az bonus hasar almalarına rağmen okçularını birçok medeniyete göre zayıf yapar, gerçi Atlı Okçuları aksi halde tam yükseltilmiştir. Manastır'daki teknolojilerin neredeyse yarısı eksik olduğu için Keşişleri zayıftır ve neredeyse kullanılamaz haldedir. Donjon sayesinde çok sağlam savunmaları olsa ve Kaleleri çoğu medeniyetten daha hızlı inşa edebilseler de Mimarlık ve Güçlendirilmiş Sur eksikliği, Kalelerinin ve surlarının geç oyunda o kadar güçlü olmayacağı anlamına gelir (Sicilyalıların Donjon'un da yararlandığı Tahta Perde'si olsa da). Sicilyalılar çok güçlü bir akın medeniyeti olsa ve erken İmparatorluk Çağı'nda çok dayanıklı Süvarileri olsa da, geç oyunları zayıf noktalarıdır; çünkü Paladin, Tüfekçi, Ağır Okçu Süvari ve Bombardıman Topu gibi güçlü bir 'güç' birimi yoktur ve genel, tam yükseltilmiş Kuşatma Mancınığı, piyadelerini ve süvarilerini desteklemek için tek güvenilir geç oyun birimleridir. Genel olarak sağlam bir ekonomileri vardır, ancak bu erken oyunda iyi performans göstermez.",
+  "Genel olarak Sicilyalılar, Donjon ile sağladıkları özel savunmaları ve hem Donjon'larda hem Kalelerde üretilebilen ve ek Donjon'lar inşa edebilen özel birimleri Serjeant nedeniyle medeniyetler arasında çok özgündür. Barutlu birimleri ve Keşişleri için önemli teknolojileri olmayan, ancak piyadeye ve süvariye daha çok odaklanan birçok Akdeniz medeniyeti arasında özgündürler. Sicilyalılar farklı haritalarda nispeten esnektir; birimlerinin daha az bonus hasar alması ve Donjon akın stratejileri sayesinde Arabia gibi açık haritalarda sağlam bir seçim olabilirler; savunmacı oyun tarzları ve çok sağlam bir ekonomileri sayesinde Black Forest ve Arena gibi kapalı haritalarda da sağlam bir seçimdirler."
+ ],
+ "bonus": [
+  "#uu",
+  "Serjeant: Donjon da inşa edebilen ağır zırhlı piyade birimi. Feodal Çağ'dan itibaren kullanılabilir ve Kale Çağı'na ulaşıldığında bedavaya yükseltilir.",
+  "#ut",
+  "İlk Haçlı Seferi: Her Şehir Merkezi (en fazla 5) bir kereye mahsus 5 Serjeant'lık bir grup doğurur; ayrıca dönüştürmeye karşı direnci artırır (+4/+4 asgari/azami dönüştürme aralığı, etkisi İnanç ile aynıdır).",
+  "Hauberk: Şövalye hattına +1/+2 zırh.",
+  "#cb",
+  "+100 taşla başlanır.",
+  "Tahkimatlar %50, Şehir Merkezleri %100 daha hızlı inşa edilir.",
+  "Kara askeri birimleri (kuşatma silahları hariç) %40 daha az bonus hasar alır.",
+  "Tarla yükseltmeleri ek +%125 yiyecek sağlar.",
+  "#tb",
+  "Taşıma Gemilerinin +5 görüş alanı vardır ve -%50 daha ucuzdur."
+ ],
+ "historia": [
+  "Batı Roma İmparatorluğu MS 5. yüzyılda iç istikrarsızlığa ve dış tehditlerin baskısına yenik düşerken çekirdek toprakları bile işgal edildi; İtalya ve Sicilya sırayla önce Vandallara, sonra Ostrogotlara düştü. Kısa süre sonra Bizans İmparatoru Justinianus (482-565), kaybedilen toprakları yeniden fethetmek için, çoğunlukla generalleri Belisarius ve Narses komutasında bir dizi sefer başlattı. Gotik Savaş (535-554) olarak bilinen bu çatışma Bizans zaferiyle bitti, ancak İtalya'nın büyük bölümünü onarılamayacak biçimde harap etti. Justinianus'un ölümünden kısa süre sonra Lombardlar İtalya'ya akın etti ve yarımadanın büyük bölümünü ele geçirdi; Bizanslılar ise Sicilya'yı ve İtalya'nın güney kısmını elinde tuttu. Bu bölgeler sonraki birkaç yüzyıl boyunca Bizans'ın elinde kaldı, ancak İslam halifelikleri etki alanlarını Kuzey Afrika'ya ve Akdeniz'e yaydıkça güneyden gelen istilalar ve korsan akınlarıyla sürekli tehdit altındaydı. Tam ölçekli fetih 9. yüzyılda gerçekleşti; Sicilya'da İtalya'dakinden daha kalıcıydı. Apulia'da Bari Emirliği 871'de Karolenj ve Bizans kuvvetleri tarafından geri alındı, ancak bölgedeki birçok koy hâlâ, onların mirasının ve süregiden korsanlık faaliyetinin bir kanıtı olarak 'Sarazenlerin Koyu' anlamına gelen Covo dei Saracini adını taşır. 965'e gelindiğinde Sicilya tamamen İslam emirlerinin elindeydi. İslam yönetimi altındaki ekonomik reformlar ve istikrarlı, barışçıl yönetim bir refah dönemine yol açtı, ancak 11. yüzyılın başındaki Bizans yayılmacılığı, İtalya'da Lombardlarla ve Sicilya'da İslam emirleriyle yenilenen bir çatışmaya yol açtı. Ortaya çıkan güç boşluğu yeni bir istilacıyı çekti: Normanlar. Başlangıçta bölgeye paralı asker olarak getirilen bu gözü pek maceracılar ve korkunç savaşçılar, İtalya'da, Normandiya'da küçük soylular ya da topraksız şövalyeler olarak bulabileceklerinden daha umut verici ve kazançlı bir gelecek kurma fırsatı gördü. Özellikle iki Norman ailesi, Drengotlar ve Hautevilleler, göç edip zamanla İtalya'ya yerleşti. Böyle bir adam olan, çağdaşlarının 'Tilki' anlamına gelen Guiscard adını verdiği Robert de Hauteville (1015-1085), MS 1047 civarında küçük bir yandaş grubunun başında İtalya'ya geldi. 1059'a gelindiğinde Apulia'nın ve Calabria'nın büyük bölümünü dük olarak yönetiyordu ve kısa süre sonra kardeşi Roger Bosso ile birlikte Sicilya'yı fethetme seferini başlattı. Robert kurnaz bir savaşçıyken Roger, karşılaştığı karmaşık siyasi ve idari ortamlarda yol alabilen, aynı derecede kurnaz bir devlet adamıydı. Çok geçmeden Roger Sicilya'yı fethederken Guiscard, İtalya'da ve Yunanistan'da Bizanslılara karşı başka seferlerle ilgilendi; 1071'de Bari'yi ele geçirdi ve karısı Sikelgaita ile oğlu Taranto'lu Bohemond ile birlikte 1081'de Dyrrhachium yakınlarında bir Bizans ordusunu ezdi. Papa II. Urban'ın Haçlı Seferi çağrısının ardından Avrupalı şövalyeler ve maiyetleri sürüler halinde doğuya akarken, Bohemond ve yeğeni Tancred haçı alıp Haçlı kuvvetine katıldı. Antakya'nın Selçuklu Türklerinden ele geçirilmesini ve ardından savunulmasını başarıyla yöneten Bohemond kendini şehrin hükümdarı ilan etti; Tancred ise Kudüs'e doğru ilerlemeye devam etti. Haçlıların çoğu kötü şöhretli biçimde şiddet yanlısı ve acımasız olsa da Tancred, Kudüs'ün, Filistin'in ve Suriye'nin bazı bölgelerinin hızlı Haçlı fethi sırasında masum sivillerin ve diğer savaşçı olmayanların katledilmesini önlemeye çalışan, kurnaz ama soylu bir savaşçı olarak ün kazandı. Norman İtalya'sında ve Sicilya'da fatihler ve hükümdarlar olarak bugün İtalo-Normanlar diye anılanlar, vahşi mizaçları, güçlü askeri gelenekleri, taktiklere ve kurnazlığa keskin yatkınlıkları ve kavurucu hızları sayesinde savaş alanında başarılıydı. Bunlarda en çok Viking ve Frank atalarına benziyorlardı, ancak İtalya'ya ve Sicilya'ya yerleştikçe yerel kültürel gelenekleri ve yönetim normlarını benimsediler. Bu sentez, yerel halklara ve dini gruplara giderek artan hoşgörülü muameleyle birleşince eşsiz ve canlı bir kültür yarattı ve başarılı bir devletin temellerini attı. İtalo-Normanlar aynı zamanda etkileyici inşaatçılardı: topraklarını sağlam donjon'larla (iç kalelerle) güvenceye alırken gösterişli saraylar ve yüksek katedraller inşa ettiler. Hiçbir hükümdar bu nitelikler ve geçmişler bütününü Sicilya'lı II. Roger'dan (1095-1154) daha iyi örneklemedi; Roger iç isyanlara ve dış istilalara göğüs gererek tüm Norman İtalya'sını ve Sicilya'yı tek bir tacın altında birleştirdi ve krallığını ekonomik bir güç merkezine dönüştürdü. Farklı geçmişlerden saray mensuplarını ve görevlileri atayarak, kıtasal, Yunan ve Arap sanatını ve kültürünü himaye ederek Roger gerçekten kozmopolit bir devlet yarattı. Ancak halefleri daha az yetkindi ve krallığı kötü yönetmeleri, onun sonradan Alman, Frank, İspanyol ve Bizans etki alanlarına düşmesine izin verdi; bu etki alanları altında hızla geriledi ve sonunda yutuldu."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Kaleler %100 daha hızlı inşa edilir.",
+    "Sicilyalıların kara askeri birimleri için -%50 bonus hasar direnci vardır.",
+    "Donjon Serjeant'ları 20 saniyede üretilir.",
+    "Serjeant'lar 60 yiyecek, 35 altına mal olur.",
+    "Takım bonusu: Taşıma Gemilerinin +5 taşıma kapasitesi ve +10 gemi zırhı vardır.",
+    "Başlangıçta tüm Şehir Merkezleri %100 daha hızlı inşa ediliyordu. 45185 acil yaması, Nomad tarzı haritalarda ilk Şehir Merkezi için inşaat hızı bonusunu kaldırdı.",
+    "Başlangıçta bonus hasar direnci tüm kara askeri birimleri için geçerliydi. 45185 acil yamasıyla bonus hasar direnci kuşatma birimleri için geçerli değildir.",
+    "İlk Haçlı Seferi: Başlangıçta en fazla 5 Şehir Merkezinin her biri 10 Serjeant doğuruyordu. 45185 acil yamasıyla yalnızca 7 Serjeant doğurur.",
+    "Başlangıçta Kuşatma Mancınığı araştıramazlardı. 47820 güncellemesiyle teknoloji ağacına eklendi.",
+    "Donjon'lar Karanlık Çağ'da inşa edilemez."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "51737 güncellemesiyle, İmparatorluk Çağı özel teknolojisi Scutage (her takım üyesi sahip olunan askeri birim başına altın alır) yerini Hauberk'e bıraktı (Şövalye hattına +1/+2 zırh; 500 yiyecek, 400 altına mal olur).",
+    "51737 güncellemesiyle takım bonusunun yerini, ilk Taşıma Gemisi'nin bedava olması ve anında üretilmesi aldı.",
+    "51737 güncellemesiyle Sicilyalılar +100 taşla başlar.",
+    "54480 güncellemesiyle takım bonusu, Taşıma Gemilerinin +5 görüş alanı kazanması ve -%50 daha ucuz olması şeklinde değiştirildi."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Donjon Serjeant'ları Feodal Çağ'da 16 saniyede üretilir. Kale Çağı'ndan itibaren Donjon (Elit) Serjeant'ları, Kalelerde üretilen (Elit) Serjeant'ların üretim süresiyle eşleşecek şekilde 12 saniyede üretilir.",
+    "61321 güncellemesiyle Hauberk 700 yiyecek, 600 altına mal olur.",
+    "66692 güncellemesiyle Sicilyalıların kara askeri birimleri için -%33 bonus hasar direnci vardır.",
+    "66692 güncellemesiyle Çarklı Vinç'e erişimlerini kaybettiler.",
+    "81058 güncellemesiyle Kaleler %50 daha hızlı inşa edilir, Tarla yükseltmesi bonus yiyeceği %125'tir, Donjon'lar Tahta Perde'den etkilenir, Mızraklı Adam hattını üretebilir ve Okçuluk Binaları ile Ahırlar için ön koşul sayılır; İlk Haçlı Seferi 400 yiyecek, 300 altına mal olur ve Şehir Merkezi başına 5 Serjeant doğurur, Serjeant'ların Feodal Çağ'da 50, Kale Çağı'nda 65 can puanı vardır, Elit yükseltmeleri 800 yiyecek, 675 altına mal olur ve Feodal Çağ'da %25 daha yavaş inşa eder/onarır. Sicilyalılar Gambesonlar alır ve 100 taş bonusu ilk Şehir Merkezi tamamlandıktan sonra verilir.",
+    "93001 güncellemesiyle Serjeant'lar 50 yiyecek, 35 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "111772 güncellemesiyle,",
+    "Kaleler %50, Şehir Merkezleri %100 daha hızlı inşa edilir medeniyet bonusu, tahkimatlar %50, Şehir Merkezleri %100 daha hızlı inşa edilir şeklinde değiştirildi.",
+    "Donjon'un temel inşaat süresi 90 saniyeden 125 saniyeye çıkarıldı (medeniyet bonusundan sonra 83 saniye).",
+    "Donjon maliyeti 75 odun, 175 taştan 50 odun, 175 taşa düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle:",
+    "Donjon'lar Karanlık Çağ'da inşa edilebilir.",
+    "(Elit) Serjeant'ın hareket hızı 0,9'dan 0,95'e çıkarıldı.",
+    "Serjeant zırhı, Feodal Çağ'da 2/2, Kale Çağı'nda 3/3'ten Feodal Çağ'da 2/1, Kale Çağı'nda 4/2'ye çıkarıldı.",
+    "Elit Serjeant zırhı 4/4'ten 6/3'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle:",
+    "Askerlerin daha az bonus hasar alması medeniyet bonusu %33'ten %40'a çıkarıldı.",
+    "(Elit) Serjeant: Maliyet 60 yiyecek, 25 altından 55 yiyecek, 25 altına düşürüldü.",
+    "Donjon:",
+    "Artık Elit Serjeant yükseltmesini araştırabilir.",
+    "Artık Mızraklı Asker ve Teberli Piyade yükseltmesini araştırabilir."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Sicilyalılar (Ağır) Atlı Okçu birimlerine ve Arbalet Gücü'ne erişim kazandı, Okçu Süvari birimlerine erişimi kaybetti."
+   ]
+  }
+ ],
+ "trivia": [
+  "Sicilyalıların medeniyet simgesi, 11. ve 12. yüzyıllar boyunca güney İtalya'yı ve Sicilya'yı birleştiren Norman Hauteville ailesinin armasını taşıyan bir uçurtma kalkandır. Aynı kalkanı Sicilya özel birimi Serjeant da taşır.",
+  "Kullanıcı arayüzü görseli, Palermo'daki Palazzo dei Normanni'de (12. yüzyıl) Sicilya Kralı II. Roger'ın Salonu'ndaki mozaik sanat eseridir.",
+  "Sicilyalılar, geleneksel kule hattına (Gözcü Kulesi, Nöbetçi Kulesi, İç Kale yok) ve Bombardıman Kulelerine sahip olmayan tek medeniyettir. Sahip oldukları kule yerine geçen Donjon, Çağlar ilerledikçe istatistiklerini iyileştirir. Bu mekanik, Koreli bedava kule yükseltmesi bonusuna benzer.",
+  "Sicilyalıların özel Kale tasarımında ve özel Donjon yapısında, Haçlı tarikatlarıyla ve Sicilya'ya yakın olan Malta adasıyla ilişkili bir sembol olan Malta haçını taşıyan süs kalkanlar vardır.",
+  "İlk duyurulduğunda Sicilya kara askeri birimleri gelen bonus hasarın yalnızca %33'ünü emiyordu (bu, sonunda 66692 güncellemesinde %50'den geri alındı), Tarla yükseltmeleri çiftçilere yalnızca +1 taşıma kapasitesi veriyordu ve Kale Çağı özel teknolojisi İlk Haçlı Seferi yalnızca 7 Serjeant'lık gruplar doğuruyordu; bu da sonunda 45185 acil yamasıyla 10'dan düşürülerek yapılan zayıflatmaydı.",
+  "Eklentinin duyuru fragmanında, Sicilya ordusunda savaşan bazı Bombardıman Topları ve Tüfekçiler görülür; bu, çıkıştan önce ikisine de sahip olduklarını gösteriyor olabilir. Oynanış dengesi nedeniyle teknoloji ağaçlarından büyük olasılıkla kaldırıldılar.",
+  "Senaryo Düzenleyicisi'nde bulunan şu kahramanlar Sicilyalılara göre tasarlanmıştır: Bohemond, Robert Guiscard ve Roger Bosso.",
+  "Çıkışta, İlk Haçlı Seferi'nin 10'luk Serjeant grupları doğurma etkisi ve kuşatma silahlarına da uygulanan gelen bonus hasar azaltımı, çok büyük etkilerinin oyuncuya fazla ödül vermesi nedeniyle büyük eleştiri aldı. Buna rağmen Sicilyalılar, çok sınırlı teknoloji ağaçları nedeniyle özellikle İmparatorluk Çağı'nda çok zayıf bir medeniyet olarak görüldü. Bu yüzden Kuşatma Mancınığı'na erişim kazandılar, ayrıca İlk Haçlı Seferi'ne yeni bir kalıcı etki eklendi, Serjeant'ın istatistikleri biraz iyileştirildi ve Donjon'lar 47820 güncellemesinden itibaren daha az taşa mal oldu. Ancak galibiyet oranları hâlâ ortalamanın altındadır ve kazanma konumlarındaki iyileşme çok önemli değildir. Başlıca neden, Karanlık Çağ'da bir üstünlüklerinin olmaması ve bonuslarının etkili olması için çok uzun bir süreye ihtiyaç duymasıdır. Bu yüzden Feodal Çağ'ın ortasına kadar çok savunmasızdırlar. Dawn of the Dukes ile ek taşla başlarlar; bu, Donjon akını ve yeni Şehir Merkezi arasında uygulanabilir seçenekler sunarak Feodal Çağ'larını destekler (çünkü taş toplamadan bir Donjon ve bir Şehir Merkezi inşa edebilirler). Scutage'in yerine Hauberk'in gelmesi de onlara birebir maçlarda son derece dayanıklı Süvarilerle yeni bir güç kazandırır. Bazı oyuncular bunu dengesiz bir teknoloji olarak eleştirdi, çünkü kısa sürede 8 delici zırh kazanırlar ve bu, erken İmparatorluk Çağı'nda yaygın birimlere karşı koymayı zorlaştırır. Sicilyalıların bonus hasar direnci sonunda çıkış öncesi değeri olan %33'e geri getirildi ve bu da Sicilyalıların yeniden pek tercih edilmemesine yol açtı.",
+  "Sicilyalılara karşı belirli medeniyetlerle oynanan zor oyunlara giren çok sayıda karmaşık mekanik nedeniyle (İlk Haçlı Seferi, bonus hasar direnci, %100 daha hızlı inşa edilen Kaleler ve Şehir Merkezleri, iki kez değiştirilen takım bonusu - bu değişikliklerden birinde bedava ve anında üretilen bir Taşıma Gemisi idi ve su haritalarında haksız sayıldı), Sicilyalılar artık tasarımı ve dengesi en zor medeniyet olarak bilinir. Bu aynı zamanda 81058 güncellemesinde Tarla yükseltmelerinin neden %100 yerine %125 daha fazla yiyecek verdiğini, %100 daha hızlı inşa bonusunun Kaleler için %50'ye düşürüldüğünü, İlk Haçlı Seferi Serjeant'larının 5'e indirilirken araştırmasının ucuzlatıldığını, Serjeant'ların can puanlarının iyileştirildiğini ve Elit yükseltmenin ucuzlatıldığını, Donjon'ların artık Mızraklı Adam üretebildiğini, Tahta Perde'den etkilendiğini ve ayrıca Ahırlar ile Okçuluk Binaları için ön koşul olduğunu, Gambesonları aldığını da açıklar. Sicilyalılar artık daha çok bir piyade medeniyeti yönünde oynar.",
+  "Bu aynı zamanda Sicilyalıları, Inca ile birlikte takım bonusu iki kez değiştirilen yalnızca iki medeniyetten biri yapar.",
+  "Serjeant'lar ve Donjon'lar için birçok ayarlamaya ve bonus saldırıya karşı direncin biraz geri getirilmesine rağmen Sicilyalılar, net bir askeri yönleri olmadığından turnuvalarda hâlâ en az seçilen medeniyetlerden biridir. Serjeant ve Donjon akın taktiği, düşük kademeli oyunlardaki kadar etkili değildir.",
+  "Dalalet eksikliğine rağmen Sicilyalılar, İnanç ile aynı etkiyi veren özel teknolojileri İlk Haçlı Seferi sayesinde dönüştürmeye karşı en güçlü dirence sahiptir. Ayrıca İnanç'a da erişirler. Tötonlarla müttefik olurlarsa bu daha da güçlü olabilir.",
+  "111772 güncellemesinde eklenen, tahkimatların inşaat hızını artıran bonus, daha önce The Forgotten ile alıp Definitive Edition'da kaybeden Korelilere aitti.",
+  "Güney İtalya'ya dayanan, Age of Empires III: Definitive Edition - Knights of the Mediterranean ile eklenen bir medeniyet olan Maltalılar, Sicilyalılarla birçok benzerlik paylaşır:",
+  "Sabit Toplar, Depolar ve Komanderilerle, Age of Empires III'teki birçok Avrupa medeniyetinden farklı, özel bir savunmacı oyun tarzını vurgularlar.",
+  "Sicilya piyade birimleri gibi dayanıklı piyade birimlerini vurgularlar (özel piyade birimlerinden ikisi Avrupalı karşılıklarından daha dayanıklı olmakla kalmaz, özel birimlerinden biri olan Sentinel, Serjeant'ların Donjon inşa etmesine benzer şekilde Karakol inşa edebilir).",
+  "Ana Şehir Kartlarından ikisi, De Redin Towers ve Sicilian Supply, sırasıyla Donjon'un ve Tarla bonuslarının işlevine benzer; ilki piyade birimlerini Karakollarda üretmelerini sağlarken, ikincisi Değirmenlerinin verimliliğini artırır.",
+  "Temaları açısından hem Sicilyalılar hem Maltalılar, güney İtalya'ya dayanan çok etnikli ve çok kültürlü bir medeniyet olarak tasvir edilir.",
+  "141935 güncellemesinden itibaren özel Sicilya yol noktası bayrağı Sicilya Krallığı bayrağıdır.",
+  "İspanyol bayrağı gibi bir Senyera'dır."
+ ]
+}

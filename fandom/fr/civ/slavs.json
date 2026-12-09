@@ -1,0 +1,126 @@
+{
+ "tipo": "civ",
+ "titulo": "Slavs",
+ "url": "https://ageofempires.fandom.com/wiki/Slavs",
+ "visao": [
+  "Les Slaves sont une civilisation d'Europe de l'Est introduite dans Age of Empires II HD: The Forgotten, qui représente les Slaves orientaux. Ils s'inspirent de diverses principautés et cités-États de la Rus' dans l'ouest de la Russie, l'actuelle Ukraine et la Biélorussie. Ils misent sur l'infanterie et les armes de siège, avec une économie solide sur leurs fermes et une excellente cavalerie, mais manquent d'améliorations essentielles pour leurs défenses, leur marine et leurs archers.",
+  "Dans le jeu, les Slaves correspondent à peu près à la civilisation russe d'Age of Empires III et à la civilisation Rus d'Age of Empires IV, bien qu'ils représentent surtout une civilisation d'avant la poudre. D'autres peuples slaves, comme les Bulgares slaves du Sud et les Bohémiens et Polonais slaves de l'Ouest, étaient auparavant représentés par les Slaves dans Age of Empires II, avant d'être ajoutés comme civilisations distinctes dans des extensions ultérieures.",
+  "Civilisation d'infanterie, les Slaves ont accès à tout l'arbre technologique de l'infanterie et reçoivent gratuitement le Brasier et les Jaques, ce qui leur donne un fort avantage dès le début. Plus tard, ils ont accès à la Druzhina, ce qui rend leurs unités d'infanterie très utiles dans les batailles de masse. Leur cavalerie est aussi bonne malgré l'absence de l'amélioration Paladin, grâce à leur unité unique qui joue le même rôle que le Paladin, tout en ayant accès aux Hussards et à un arbre technologique complet. Ces deux types d'unités sont renforcés par leurs fermiers 15 % plus rapides, qui leur donnent une très forte économie de nourriture en milieu de partie. Les bâtiments de production militaire de leur équipe accordent aussi +5 de place de population chacun, ce qui libère des ressources autrement nécessaires pour les logements. Leur infanterie est soutenue par les unités de leur Atelier de siège, qui bénéficient d'une réduction de 15 %. Les Moines slaves sont excellents en attaque, avec toutes les améliorations disponibles (sauf la Ferveur) et une vitesse de déplacement 20 % plus rapide. Enfin, les Detinets leur permettent de créer des Châteaux et des Tours de garde avec un coût en pierre plus faible.",
+  "Cependant, les Slaves ont plusieurs faiblesses importantes. Leurs archers sont parmi les pires de toutes les civilisations, car il leur manque la Bague de pouce, le Brassard et l'Arbalétrier lourd. Leur marine est aussi faible, sans Brassard ni Chantier naval. Leur bonus économique s'accorde mal avec les cartes maritimes, où leur bonus de culture est atténué par les Navires de pêche. Leur économie est aussi faible en début de partie, car les Fermes ne sont pas créées en quantité suffisante pour les aider avant le milieu ou la fin de l'Âge féodal. Leurs structures défensives manquent de nombreuses améliorations, notamment le Brassard, le Donjon et les Tours de Bombarde."
+ ],
+ "bonus": [
+  "#uu",
+  "Boyard : cavalerie lourdement armurée, résistante aux attaques de mêlée.",
+  "#ut",
+  "Detinets : remplace 40 % du coût en pierre des Châteaux et des tours par du bois.",
+  "Druzhina : les unités d'infanterie infligent 5 de dégâts aux unités adjacentes dans un rayon de +0,5 case.",
+  "#cb",
+  "Les fermiers travaillent 15 % plus vite.",
+  "Le Brasier et les Jaques sont gratuits.",
+  "Les unités de l'Atelier de siège sont 15 % moins chères.",
+  "Les Moines se déplacent 20 % plus vite.",
+  "#tb",
+  "Les Casernes, les Camps de tir à l'arc, les Écuries et les Ateliers de siège fournissent +5 de population."
+ ],
+ "historia": [
+  "Les migrations massives du Ve siècle, provoquées par les invasions huns, laissèrent l'Europe du nord-est ouverte au peuplement et, à partir d'environ 500 de notre ère, les Slaves devinrent la civilisation dominante de la région. Bien que les preuves archéologiques indiquent que les Slaves s'étaient déjà installés en Europe dans les siècles précédents, peut-être dans les zones de l'actuelle Ukraine et de la Biélorussie, les sources historiques ne les mentionnent d'abord que par des écrits byzantins décrivant les grandes masses de Slaves rassemblées près de leurs frontières. Une fois sédentarisés, les Slaves établirent plusieurs États concurrents à travers l'Europe de l'Est, tombant dans la sphère d'influence byzantine ou dans celle du Saint-Empire romain.",
+  "Le premier grand État slave, l'Empire bulgare, se forma en 681 de notre ère. Cette nation fut fondée par les Bulgares, un peuple turcique établi dans les Balkans orientaux (au nord de l'Empire byzantin). Cependant, l'Empire bulgare s'étendit à la plus grande partie des Balkans, alors majoritairement slave, et au Xe siècle l'État était de fait slavisé. L'Empire bulgare joua un rôle important dans la consolidation de la civilisation slave, sa langue devenant une lingua franca pour la diffusion du christianisme et de l'alphabétisation en Europe de l'Est. Un autre grand État slave médiéval, la Grande-Moravie, se forma en Europe centrale après l'union des principautés de Nitra et de Moravie en 833. Bien que la Grande-Moravie n'ait jamais atteint une position dominante, elle joua un rôle crucial dans l'équilibre des forces entre Francs, Bulgares et Byzantins. Lorsque le roi Rastislav de Grande-Moravie demanda l'aide des Byzantins pour traduire des textes chrétiens en slave, les missionnaires byzantins chargés de la tâche, Cyrille et Méthode, mirent au point avec succès le premier alphabet slave et consignèrent par écrit le plus ancien texte de la littérature slave (une traduction de l'Évangile chrétien) en 863. Le dernier grand État slave médiéval se forma peut-être autour de Kiev, dans l'actuelle Ukraine, en 882 de notre ère. Ce royaume de la Rus' de Kiev, bien que peuplé en majorité de Slaves, était dirigé par des Scandinaves (appelés Rus') qui prirent le pouvoir dans la région en battant les Khazars turciques qui y régnaient. La libération de cette ville et de plusieurs autres villes slaves leur permit de se concentrer davantage sur leur développement interne que sur le service de terres étrangères. La région tira profit de sa géographie sur le plan économique, car elle se trouvait au milieu de la route commerciale entre l'Europe et l'Asie et près des Byzantins et des Perses. Sous le règne de Iaroslav le Sage, l'État de Kiev devint non seulement le plus vaste de son temps, mais atteignit aussi un taux d'alphabétisation élevé, reconnut des droits de propriété aux femmes, et les peines légales n'impliquaient généralement pas de condamnation à mort. Cependant, la mort de Iaroslav entraîna la désintégration progressive de l'État, qui finit par tomber aux mains des Mongols en 1240 de notre ère. Au Moyen Âge, les gouvernements slaves suivaient un système féodal, mais contrairement à d'autres régions d'Europe, le pouvoir des rois était contraint par celui d'aristocrates de haut rang appelés boyards. Les boyards étaient non seulement de puissants propriétaires terriens ayant plusieurs serfs sous leurs ordres, mais aussi généralement des chefs de l'armée et des administrations. L'alliance et la compétition entre ces aristocrates façonnèrent le développement économique des États slaves, améliorant la vitalité de leurs domaines mais affaiblissant les gouvernements centraux. À la fin du Moyen Âge, l'essor des monarques absolus entraîna la chute des boyards."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Avec le patch 4.8 :",
+    "Les Meurtrières ont été retirées de l'arbre technologique.",
+    "La vitesse de déplacement des Boyards (d'élite) a augmenté de 0,05 (1,35 → 1,4)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Le bonus de Ferme accélère désormais la vitesse de production des Fermes comme celle des fermiers. Auparavant, ils finissaient par avoir les mêmes taux de collecte que les civilisations génériques après avoir recherché la Brouette et la Charrette à bras, car les Fermes ont une limite d'efficacité intégrée.",
+    "Avec le patch 5.8, les valeurs internes du bonus de ferme ont été ajustées pour correspondre plus fidèlement au taux annoncé de 15 % plus rapide (elles étaient auparavant modérément plus élevées)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "La Foi a été ajoutée à l'arbre technologique.",
+    "Le bonus de Pistage gratuit est devenu un Ravitaillement gratuit (le Pistage étant devenu gratuit pour toutes les civilisations en atteignant l'Âge féodal).",
+    "Le bonus de vitesse de travail des fermiers a été réduit (15 % → 10 % plus rapide).",
+    "Le temps de formation du Boyard (d'élite) a été réduit (23 (20) → 15 (15) secondes).",
+    "Avec la mise à jour 36906, l'armure perforante de base du Boyard (d'élite) a augmenté (1 (1) → 2 (3)) et sa vitesse de déplacement a diminué (1,4 → 1,3)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 44725, la Grue à poulie est retirée de l'arbre technologique.",
+    "Avec la mise à jour 50292, l'armure de mêlée de base du Boyard d'élite a augmenté de 2 (6 → 8)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, l'Orthodoxie est retirée du jeu et remplacée par les Detinets.",
+    "Avec la mise à jour 81058 :",
+    "Le coût en nourriture du Boyard (d'élite) augmente de 10 (50 de nourriture → 60 de nourriture) et son coût en or diminue de 10 (80 d'or → 70 d'or).",
+    "Le coût en nourriture de la Druzhina baisse de 300 (1 200 de nourriture → 900 de nourriture).",
+    "Les Jaques sont introduits et deviennent gratuits pour les Slaves."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863 :",
+    "Nouveau bonus de civilisation : les Moines se déplacent 20 % plus vite.",
+    "La Ferveur est retirée de l'arbre technologique, bien que l'effet de leur nouveau bonus soit plus important."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 95810, leurs fermiers travaillent de nouveau aux taux d'avant la Definitive Edition (10 → 15 %)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, le Ravitaillement est retiré du jeu et le bonus devient un Brasier gratuit à l'Âge féodal."
+   ]
+  }
+ ],
+ "trivia": [
+  "Remarque : cette section concerne les Slaves du jeu, qui s'inspirent surtout de l'identité slave orientale d'avant la division de la Rus' de Kiev.",
+  "Les Slaves du jeu représentaient l'identité slave orientale d'avant la division de la Rus' de Kiev. Comme l'explique cette vidéo TedEd sur l'histoire de la Russie, ils étaient un peuple « peuplé de Slaves, dirigé par des Vikings, instruit par des Grecs et divisé par des Mongols, qui développerait des différences de société, de culture et de langue qui subsistent encore aujourd'hui ».",
+  "Cela se reflète dans le fait que tous les noms de joueurs IA, à l'exception de Dracula, sont liés spécifiquement à l'histoire de la Rus', et non à d'autres États ou groupes de peuples slaves.",
+  "De plus, dans la campagne Vlad Dracula, les Slaves servent à représenter les Valaques et les Moldaves (respectivement les Roumains et les Moldaves actuels), bien que ceux-ci ne soient pas des peuples slaves.",
+  "Bien que la Rus' de Kiev ait été dirigée par des Vikings (Varègues), les Slaves n'ont pas accès à la lignée de la Garde Varègue.",
+  "L'icône de la civilisation slave s'inspire du symbole du trident de l'époque de Iaroslav le Sage utilisé par les Riourikides. Ce symbole est aujourd'hui utilisé comme armoiries de l'Ukraine.",
+  "Avant la Definitive Edition, l'image de l'interface utilisateur montrait l'aigle bicéphale utilisé par le grand-duché de Moscou. Depuis la Definitive Edition, l'interface utilisateur montre un casque de Boyard, aussi appelé casque de Gnezdovo / Rus / en goutte d'eau.",
+  "Le bonus d'équipe slave est l'un des bonus les plus mal formulés du jeu.",
+  "Bien que ce soient des bâtiments militaires, les murs, les portes et les Postes avancés n'en bénéficient pas.",
+  "On pourrait toutefois défendre que d'autres bâtiments militaires dotés de capacités de combat, comme les tours (y compris les Donjons normands et les Tours de Bombarde), en bénéficient aussi, mais ce n'est pas le cas.",
+  "Bien que les Châteaux et les Kreposts soient des bâtiments militaires, ils ne sont pas non plus affectés par le bonus de population des bâtiments militaires slaves. C'est très probablement parce qu'ils fournissent déjà de la population.",
+  "Les héros suivants disponibles dans l'éditeur de scénarios ont pour thème les Slaves : Alexandre Nevski, Dmitri de Moscou, Mikhaïl de Tver et Iouri. Vlad Dracula, qui était historiquement valaque (aujourd'hui rattaché à l'identité roumaine), est aussi représenté comme un Slave faute de civilisation adaptée.",
+  "Historiquement, les États slaves orientaux et les principautés de la Rus' adoptèrent le tir à l'arc monté pour affronter la Horde d'or et les Mongols au corps à corps. Plusieurs principautés russes, comme la Rus' de Kiev, intégrèrent même des archers de cavalerie coumans (qu'ils appelaient Polovtses) et tatars comme mercenaires pour compléter leurs armées. Malgré cela, les Archers de cavalerie slaves sont à la limite de l'inutilisable, car il leur manque plusieurs technologies essentielles.",
+  "Leurs équivalents dans les jeux ultérieurs, les Russes et les Rus, les représentent avec des archers de cavalerie en bonne place (les premiers ayant des cartes de Métropole qui augmentent l'efficacité au combat des Archers de cavalerie, tandis que les seconds disposent d'un archer monté unique exclusif).",
+  "Parmi les autres inexactitudes historiques de la civilisation figurent le style d'architecture, largement inspiré du gothique de brique d'Europe centrale et doté de briques cuites rouges, alors que la Rus' passa en grande partie de l'architecture en bois à une période de pierre blanche (représentée dans certains bâtiments de l'Âge impérial), la langue des répliques vocales, anachronique pour l'époque, ainsi que le Boyard, un mélange d'éléments de diverses cultures.",
+  "Dans la bêta, les Slaves avaient accès au Brassard mais n'avaient pas la Cotte mailles plaquée. Ils ne pouvaient pas former d'Archers de cav. lourde ni construire de Murs fortifiés. Les Boyards d'élite avaient 16 d'attaque.",
+  "Dans la bêta, le style de bâtiments d'Europe de l'Est était propre aux Slaves (les Magyars étant d'Europe centrale) et avait un aspect différent des versions ultérieures.",
+  "Avant le retrait de la Grue à poulie, les Slaves avaient le départ le plus puissant de toutes les civilisations en Deathmatch.",
+  "Les Slaves sont extrêmement proches des Teutons en matière de jeu. Ils ont de fortes unités de mêlée, comme une infanterie et une cavalerie puissantes, leurs unités uniques sont toutes deux des unités lourdement armurées et lentes par rapport aux autres unités de leur type, et ils ont des archers et une marine très faibles. Tous deux ont une bonne économie de culture, d'excellentes armes de siège et de bons Moines. La différence évidente est que les Slaves sont bien plus faibles en défense, tandis que les Teutons sont moins mobiles.",
+  "Les Slaves sont l'une des trois civilisations dont la Merveille a été jugée anachronique par rapport à la période du jeu (l'autre étant le Taj Mahal des Indiens dans le mod Forgotten Empires), car la Merveille slave est le Pogost de Kiji. Ils sont actuellement l'une des deux civilisations à avoir une Merveille anachronique (l'autre étant les Wei).",
+  "Avant la Definitive Edition, les Slaves, avec leurs fermiers 15 % plus rapides, avaient la plus forte économie de culture de toutes les civilisations et étaient donc considérés comme l'une des civilisations les plus problématiques en 1 contre 1. Leur boom était très rapide, ce qui rendait leur jeu de Chevaliers extrêmement fort. Comme la nourriture comptait davantage aux Âges féodal et des châteaux, les Slaves avaient un avantage énorme pour produire des unités aussi gourmandes en nourriture. Et ce, malgré un bonus bien plus faible (le Pistage gratuit), une technologie unique peu pratique (l'Orthodoxie), ainsi que des Boyards à l'armure plus faible et au temps de formation plus long. Après la réduction du bonus de culture à 10 % et l'introduction de bonus de culture plus forts (les fermiers khmers n'ayant pas besoin de points de dépôt, et le Folwark des Polonais), l'usage des Slaves a chuté de façon spectaculaire dans les parties multijoueurs, même s'ils ont reçu d'autres améliorations, comme le Ravitaillement gratuit, des améliorations de l'armure et du temps de formation du Boyard, et le remplacement de l'Orthodoxie par les Detinets. Avec The Mountain Royals, ils ont retrouvé le bonus de fermiers 15 % plus rapides.",
+  "Avec les Perses et les Birmans, les Slaves sont la seule civilisation à avoir retrouvé la valeur d'origine d'un bonus de civilisation qui avait été réduit ou supprimé par la suite.",
+  "Les Villageois slaves ont été doublés par les parents de Vitalis Eirich, le compositeur des thèmes de civilisation du jeu.",
+  "Les Slaves, les Magyars et les Japonais sont les trois seules civilisations n'ayant qu'une seule unité unique et aucun bâtiment unique, ni unité ou bâtiment régional.",
+  "Remarque : cette section concerne tous les Slaves historiques.",
+  "Leur unité unique, le Boyard, qui était une classe sociale aristocratique, n'existait historiquement pas chez les Slaves occidentaux (Polonais et Bohémiens).",
+  "Certains États slaves comme le royaume de Bohême, le grand-duché de Moscou et le royaume de Pologne utilisaient assez souvent des armes à poudre, à partir de la fin du XIVe siècle et du début du XVe siècle (avec des exemples célèbres lors de la Grande Station sur l'Ougra, où Ivan III déploya un bon nombre de canons pour se défendre contre le dernier vestige tatar de la Horde d'or, et lors des guerres hussites, où les arquebuses furent très employées). Les Bohémiens sont déjà une civilisation à poudre et la seule civilisation dont les deux unités uniques sont toutes deux des unités à poudre, et les Polonais ont des unités à poudre plus polyvalentes que les Slaves (orientaux), puisque les premiers peuvent accéder au Canon à bombarde et à la Tour de Bombarde.",
+  "Avant la sortie de The Forgotten, toutes les factions slaves des campagnes Gengis Khan et Barberousse (Polonais, Bohémiens et Ruthènes) étaient surtout représentées par des Goths et des Teutons. Cependant, les Polonais et les Bohémiens étant devenus leurs propres civilisations avec Dawn of the Dukes, la plupart de ces factions slaves ont été remplacées par les nouvelles civilisations dans les campagnes précédentes.",
+  "Dans le jeu, toutes les civilisations d'États slaves ont une marine faible et des Moines et des armes de siège légèrement bons, peut-être parce que la plupart des États slaves sont sans accès à la mer ou ont de mauvais estuaires.",
+  "Durant le développement de The Conquerors, les Slaves (avec les Huns, les Suisses, les Magyars et les Habsbourg) avaient été envisagés pour devenir la nouvelle civilisation représentant l'Europe de l'Est. Cependant, l'équipe d'Ensemble Studios choisit finalement les Huns, car elle était impressionnée par l'histoire d'Attila et que les Russes médiévaux avaient très peu envahi d'autres pays par rapport aux Huns.",
+  "Lorsque l'équipe de Forgotten Empires travaillait sur le mod Forgotten Empires (qui deviendrait finalement The Forgotten), elle prévoyait d'abord d'ajouter les Scythes comme l'une des nouvelles civilisations. Mais le projet fut finalement abandonné, car les Scythes furent jugés « trop déplacés », et ils furent remplacés par les Slaves."
+ ]
+}

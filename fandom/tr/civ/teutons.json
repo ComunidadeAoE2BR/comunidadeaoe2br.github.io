@@ -1,0 +1,117 @@
+{
+ "tipo": "civ",
+ "titulo": "Teutons",
+ "url": "https://ageofempires.fandom.com/wiki/Teutons",
+ "visao": [
+  "Tötonlar, Age of Empires II'deki bir Orta Avrupa medeniyetidir. Ortaçağ Almanyası'nı ve Kutsal Roma İmparatorluğu'nu, ayrıca Töton Şövalyeleri ve Livonya Tarikatı gibi ortaçağ Hristiyan askeri tarikatlarını temel alır. Süvari, kuşatma birimleri ve tahkimatlarla desteklenen piyadeye odaklanırlar.",
+  "Tötonlar Age of Empires III ve Age of Empires IV'te de sırasıyla Almanlar ve Kutsal Roma İmparatorluğu olarak yer alır. Her iki oyunda da Tötonlarla aynı özelliği taşırlar: güçlü bir ekonomisi ve savunma kapasitesi olan, piyade odaklı bir medeniyettirler.",
+  "Tötonlar yavaş ama güçlü bir ordu etrafında kurulmuştur. Bunun en belirgin parçası özel birimleri Töton Şövalyesi'dir; hareket hızı düşük ama yakın dövüş zırhı son derece yüksek, saldırısı ve canı da yüksek bir birimdir. Bunun dışında piyadeleri ve atlı birimleri Kale ve İmparatorluk Çağlarında fazladan +1/+2 yakın dövüş zırhı kazanır ve mevcut tüm piyade geliştirmelerine sahiptirler. Kuşatma silahları da harikadır; yalnızca Şahmerdan eksiktir ve ana zayıflıkları olan yakın dövüş saldırılarını kapatmaya yardım eden Zırhlı Araç'a sahiptirler. Töton Keşişleri her geliştirmeyle birlikte mükemmeldir ve iyileştirme menzilleri iki katıdır. Savunmada Şehir Merkezlerinde ve Kulelerde ek garnizon kapasiteleri vardır; bu da Köylülerini baskınlardan koruma yeteneklerini artırır. Mazgallı Siperler savunma yeteneklerine bir başka büyük üstünlük sağlar, çünkü Kalelerin normalde büyük bir tehdit olan Bombardıman Toplarına karşılık ateş etmesine izin verir. Son olarak ekonomileri oyunun orta evresinde %40 daha ucuz Tarlalar sayesinde çok güçlüdür; çünkü tarım ekonomisini sürdürmek için gereken odun üretimini büyük ölçüde azaltır ve kaynakların başka yerlerde kullanılmasını sağlar.",
+  "Ancak Tötonların birkaç önemli zayıflığı vardır. Gözcü Süvarileri Hafif Süvari geliştirmesinden yoksun olduğu için süvarileri Şövalye hattıyla sınırlıdır. Bu, önemli bir baskın birimini ve Keşiş karşıtı birimi kaybettikleri anlamına gelir. Ayrıca Hayvancılık teknolojisi yoktur; bu yüzden Şövalyeleri savaşı zorlamakta ve yakın dövüş zırhlarını kullanmakta zorlanabilir. Okçuları çok zayıftır, her alanda geliştirme eksiktir ve Tüfekçiler Okçuluk Binası'ndaki tek işe yarar birim olarak kalır. Töton donanması Kuru Havuz ve Kol Zırhı olmadan çok sönüktür; Ateş Gemisi ve Kalyon'un ikisi de bunların yokluğundan ciddi şekilde etkilendiği için bu talihsiz bir birleşimdir. Erken oyun ekonomi bonusları yoktur; bu da savunma bonuslarına rağmen erken baskıya karşı çok savunmasız oldukları anlamına gelir. Son olarak zayıf Akıncıların ve zayıf Gözcü Süvarilerin birleşimi, altınları azalınca elde pek az iyi seçenekleri kaldığı anlamına gelir.",
+  "Genel olarak Tötonlar, altın kıt olmadığı sürece çeşitli güçlü seçenekleri olan, yavaş ama müthiş bir medeniyettir. Erken oyunu dert etmeden en güçlü seçeneklerine ulaşabilecekleri Arena gibi kapalı haritalarda özellikle güçlüdürler."
+ ],
+ "bonus": [
+  "#uu",
+  "Töton Şövalyesi: Yavaş ama güçlü piyade.",
+  "#ut",
+  "Zırhlı Araç: Kuşatma silahlarına +4 yakın dövüş zırhı verir.",
+  "Mazgallı Siperler: Kalelere +3 menzil verir ve garnizondaki piyadelerin ok atmasını sağlar.",
+  "#cb",
+  "Keşişlerin iyileştirme menzili iki katıdır.",
+  "Kuleler iki kat fazla birim barındırır.",
+  "Kale Mazgalları ve Bitkisel İlaçlar bedavadır.",
+  "Tarlalar %40 daha ucuzdur.",
+  "Şehir Merkezleri +10 birim barındırabilir.",
+  "Piyade ve atlı birimler Kale/İmparatorluk Çağı'nda +1/+2 yakın dövüş zırhı alır.",
+  "#tb",
+  "Birimler ve binalar dönüştürülmeye karşı dirençlidir (+3/+1 en düşük/en yüksek dönüştürme aralıkları)."
+ ],
+ "historia": [
+  "Almanya'nın kökeni, Charlemagne'ın 800 yılında Kutsal Roma İmparatoru olarak taç giymesine dayanır. Onun ölümünün ardından imparatorluk üç parçaya bölündü ve bunlar zamanla ikiye indi: Fransa'ya dönüşen batıdaki Frank krallığı ve Almanya'ya dönüşen doğudaki krallık. Kutsal Roma İmparatoru unvanı, soy tükenene kadar onuncu yüzyıla dek Charlemagne'ın ailesinde kaldı. 919'da Saksonya Dükü Henry, diğer dükler tarafından Almanya kralı seçildi. Oğlu Otto 962'de imparator oldu.",
+  "I. Otto'nun hâkim olduğu Kutsal Roma İmparatorluğu, Alman ovasında kuzeyde Baltık'a, doğuda günümüz Polonya'sının bazı bölgelerine, güneyde ise günümüz İsviçresi'ne, günümüz Avusturyası'na ve kuzey İtalya'ya uzanıyordu. İmparatorlar daha en başından, Alplerle ayrılmış iki farklı bölgeyi, Almanya ile İtalya'yı, denetim altında tutmak gibi zor bir sorunla karşı karşıyaydı. Kutsal Roma İmparatorluğu başlangıçta başarılıydı, çünkü ana üyeleri olan Almanya ve İtalya'ya yarar sağlıyordu. Almanlar barbar durumundan çok uzaklaşmış değildi. Charlemagne tarafından fethedilmelerinin üzerinden yalnızca bir yüzyıl geçmişti. İtalyan kültüründen, teknolojisinden ve ticaretinden büyük yarar sağladılar. İtalyanlar ise imparatorluğun güvence altına aldığı görece barışı ve istikrarı memnuniyetle karşıladı. İtalya, önceki 500 yıl boyunca defalarca istila edilmişti. İmparatorluğun koruması papalığı savundu ve İtalya'nın şehir devletlerinin büyümeye başlamasına imkan verdi. İmparatorluk orduları kısmen imparatora hizmet borcu olan kilise arazilerindeki kiracılardan oluşuyordu. İkinci önemli birlik ise şövalye olarak en iyi eğitimi ve teçhizatı alan ama özgür insan olmayan serflerden oluşan ministerialesti. Bu ordular yerel soyluların ve köylülerin isyanlarını veya müdahalelerini bastırmak ya da kuzeyden gelen Vikinglerin ve doğudan gelen Macarların akınlarına karşı savunma yapmak için kullanıldı. Almanya birbiriyle rekabet halindeki bağımsız prensliklerin bir toplamı olarak kaldığı için Alman savaşçılar çok yetenekli hale geldi. En ünlü Alman askerleri, Haçlı Seferlerinden esinlenen dini bir savaşçı tarikatı olan Töton Şövalyeleriydi. Töton Şövalyeleri fetihle Hristiyanlığı Baltık bölgesine yaydı, ancak sonunda donmuş Peipus Gölü'ndeki savaşta Aleksandr Nevski tarafından durduruldu. İmparatorlarla kilise arasında piskoposların atanması konusunda yaşanan çatışma, imparatorları hem Almanya'da hem İtalya'da zayıflattı. İmparatorun geçici olarak aforoz edildiği ve Roma'ya karşı açıkça savaşıldığı dönemlerde imparatorluk otoritesi çöktü. Yerel Alman prensleri, imparatorun müdahalesi veya yardımı olmadan topraklarını sağlamlaştırdı ya da Vikinglere karşı kendi başlarına savaştı. İtalya'da yükselen şehir devletleri Lombard Birliği'ni kurmak için birleşti ve imparatoru tanımayı reddetti. Hem Almanya'da hem İtalya'da siyasi güç imparatordan yerel prenslere ve şehirlere geçti. Ministeriales isyan etti; garnizonda bulundukları şehirlerin ve kalelerin denetimini ele geçirip kendilerini özgür ilan etti. İtalya'yı geri almaya yönelik umutsuz girişimler sırasında Almanya'daki yerel prenslere daha fazla taviz verildi. On üçüncü yüzyılın ortasına gelindiğinde Kutsal Roma İmparatorluğu yalnızca adıyla var oluyordu. Taht 20 yıl boş kaldı. Alman prensleri yalnızca kendi topraklarını umursuyordu. İtalyan şehir devletleri bir Alman hükümdar istemiyordu ve kendilerini savunacak kadar güçlüydü. Orta Çağ'ın sonraki imparatorları Alman prensler tarafından seçildi, ama yalnızca adlarıyla hüküm sürdüler ve kendi aile mülklerinden biraz fazlasını denetlediler. Almanya yüzyıllarca Avrupa'da küçük bir güç olarak kaldı.",
+  "Tarihteki Tötonlar, Cumhuriyet dönemi Romalı yazarlar tarafından ilk kez İskandinavya'dan gelen ve Roma'ya karşı Cimbrilerle müttefik olan bir halk olarak anıldı. Oyundaki \"Tötonlar\" aslında göç dönemindeki birçok Batı Germen dilli halkı, Doğu Francia'yı, Kutsal Roma İmparatorluğu'nu, Haçlı devletlerini ve üç ünlü haçlı tarikatını temsil eder: Hospitaller Şövalyeleri, Tapınak Şövalyeleri ve Töton Şövalyeleri."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Şehir Merkezlerinin artık +5 menzili yok, ancak +5 Görüş Alanı hâlâ var (2.0a yamasına geri uyarlandı).",
+    "Mazgallı Siperler eklendi.",
+    "Töton Şövalyeleri daha hızlı eğitilir (19 → 12 saniye)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Keşişler artık 2 kat menzilden otomatik olarak iyileştirir. Önceden normal menzilden otomatik olarak iyileştiriyorlardı (iyileştirme görevi verildiğinde menzilleri doğru biçimde iki katıydı).",
+    "Şehir Merkezleri +2 saldırı ve +5 Görüş Alanı yerine 25 birim barındırabilir.",
+    "Zırhlı Araç eklendi.",
+    "Elit olmayan Töton Şövalyelerinin can puanı arttı (70 → 80)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Zırhlı Araç'ın odun maliyeti düşürüldü (500 odun → 400 odun).",
+    "4.8 yamasıyla Töton Şövalyeleri daha hızlı hareket eder (0,65 → 0,7)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bedava olarak sahip oldukları Bitkisel İlaçlar'ı aldılar.",
+    "35584 güncellemesiyle:",
+    "Yeni medeniyet bonusu: Kışla birimleri Kale Çağı'nda +1 yakın dövüş zırhı alır.",
+    "Tarla indirimi artırıldı (%33 → %40 daha ucuz).",
+    "36906 güncellemesiyle:",
+    "Kışla birimlerinin yakın dövüş zırhı bonusu artık Ahır birimlerini de etkiler ve İmparatorluk Çağı'nda +2'ye çıkar (önceden +1).",
+    "Töton Şövalyeleri daha hızlı hareket eder (0,7 → 0,8)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle:",
+    "Elit olmayan Töton Şövalyelerinin saldırısı (12 → 14) ve yakın dövüş zırhı (5 → 7) arttı.",
+    "Elit Töton Şövalyesi geliştirme maliyeti düşürüldü (1.200 yiyecek, 600 altın → 950 yiyecek, 500 altın)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "66692 güncellemesiyle Çarklı Vinç Töton teknoloji ağacından çıkarıldı.",
+    "81058 güncellemesiyle Töton Şövalyelerinin altın maliyeti düşürüldü (40 altın → 30 altın)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle (Elit) Töton Şövalyelerinin can puanı 90 (110) olur ve temel dönüştürülmeye karşı dirençleri 0'dan 3'e çıkar."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle:",
+    "Kale/İmparatorluk Çağı'nda Ahır ve Kışla birimlerine +1/+2 yakın dövüş zırhı veren medeniyet bonusu, Kale/İmparatorluk Çağı'nda piyade ve atlı birimlere +1/+2 yakın dövüş zırhı verecek şekilde değiştirildi.",
+    "Elit Töton Şövalyesi'nin yakın dövüş zırhı 10'dan 8'e düşürüldü (medeniyet bonusuyla birlikte değişmedi).",
+    "Tötonlar (Ağır) Atlı Okçulara erişim kazanır ve Okçu Süvarilere erişimi kaybeder."
+   ]
+  }
+ ],
+ "trivia": [
+  "Tötonların medeniyet simgesi, 12. yüzyılda VII. Henry ve IV. Louis'nin Reichsadler'ini temel alır.",
+  "Definitive Edition'daki arayüz görseli, İmparatorluk Regalyasının bir parçası olan ve Reichsapfel adı verilen Kutsal Roma İmparatorluğu'nun İmparatorluk Küresi'ni, yani globus cruciger'i gösterir. Definitive Edition öncesinde görsel, genellikle Yggdrasil'i simgelemek için kullanılan bir ağacın modern üslupla çizilmiş bir tasviriydi.",
+  "\"Teuton\" sözcüğü aslen İÖ ikinci yüzyılda Romalı yazarların anlattığı eski bir Kuzey Avrupa kabilesini ifade ediyordu, ancak sonradan ortaçağ Latin yazarları tarafından \"Alman\" (Deutsch) karşılığı olarak yeniden kullanıldı; Kutsal Roma İmparatorluğu'nun Almanya Krallığı (Regnum Teutonicorum) ve daha sonra Töton Tarikatı için kullanıldı.",
+  "Özel birimleri Töton Şövalyesi, Baltık Denizi'ndeki birçok pagan ulusa, özellikle de Litvanyalılara karşı Kuzey Haçlı Seferlerine katılan Töton Tarikatı askerlerinden oluşan bir gruptu. Daha sonra başka Hristiyan uluslarla, özellikle Polonya ile de savaştılar.",
+  "Yerli Amerikan medeniyetleri dışında Tötonlar, Age of Empires II'de Hafif Süvari'ye erişimi olmayan tek medeniyettir.",
+  "The Age of Kings'ten beri Tötonlar, en nadir üç geliştirmenin hepsini (Kuşatma Mancınığı, Paladin ve Bombardıman Kulesi) alır.",
+  "Definitive Edition'da Tötonlar 6 ile en çok medeniyet bonusuna sahiptir.",
+  "Tötonlar ve Gotlar, aynı diyalog satırlarına sahip ilk medeniyetlerdir.",
+  "Bizanslılar ve Tötonlar, The Age Of Kings'te tek \"savunmacı\" medeniyetlerdir.",
+  "Tötonların oyun tarzı, dönüştürülmeye karşı yüksek dirence sahip yavaş ama zırhlı birimler etrafında döner; bu da benzer oynanan Age of Empires: The Rise of Rome'daki Makedonyalılara çok benzer.",
+  "Tötonlar, Franklar ve Litvanyalılar, Paladin'e erişimi olan ama Hüssar'a erişimi olmayan tek medeniyetlerdir; bu da ağır süvariye odaklandıklarını gösterir. Litvanyalılar için Kanatlı Hüssar geliştirmesi ile eşdeğer bir özel seçenek vardır.",
+  "Senaryo Düzenleyicisi'ndeki şu kahramanlar Tötonlar temalıdır: Emperor in a Barrel, Frederick Barbarossa, Henry the Lion, Emperor Sigismund ve Ulrich von Jungingen. Ayrıca Senaryo Düzenleyicisi birimi Haçlı Şövalyesi, resmi senaryoların ve kampanyaların çoğunda Tötonlarla ilişkilendirilen bir birimdir.",
+  "Tötonlar, Dawn of the Dukes kampanyalarında çoğunlukla karşıt rolündedir.",
+  "35584 ve 36906 güncellemeleriyle gelen güçlendirmelerden önce Tötonlar, çok sınırlı askeri seçenekleri nedeniyle çoğunlukla Arabia gibi açık haritalarda en az oynanan medeniyetlerden biriydi. Süvarileri Hayvancılık eksikliği nedeniyle hareketlilikten yoksundu ve Töton Şövalyesi de yavaştır. Hem Kışla hem Ahır birimleri için gelen ek yakın dövüş zırhı, onlara yakın dövüşe odaklanan yavaş medeniyet olarak güçlü bir kimlik kazandırdı; bu da açık haritalarda seçilmeleri için daha fazla neden sağladı ve onları Arena ve Black Forest gibi kapalı haritalarda en güçlüler arasına koydu."
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "tipo": "civ",
+ "titulo": "Tatars (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Tatars_(Age_of_Empires_II)",
+ "visao": [
+  "Les Tatars sont une civilisation d'Asie centrale introduite dans Age of Empires II: Definitive Edition - The Last Khans. Ils s'inspirent de divers empires turco-mongols d'Asie centrale comme l'Empire timouride et la Horde d'or, cette dernière ayant fini par donner naissance à la plupart des communautés connues aujourd'hui sous le nom de Tatars. Ils misent sur les Archers de cavalerie.",
+  "Les Tatars apparaissent comme civilisation réservée aux batailles historiques au cap Chuvash dans Age of Empires III: Definitive Edition, bien qu'ils y utilisent des unités de la civilisation chinoise. Certains éléments des Tatars sont intégrés à la civilisation des Russes dans Age of Empires III, comme une amélioration unique pour leurs Archers de cavalerie, les Loyalistes tatars, et l'un des succès de la Definitive Edition, intitulé « Fierce Cavalrymen of Tartars », obtenu en envoyant une carte de Métropole de 9 Archers de cavalerie avec les Russes. Les Tatars apparaissent aussi comme site religieux dans la Definitive Edition, le sanctuaire de Tengri, leur guerrier autochtone étant l'Archer tatar (bien que l'unité elle-même utilise les répliques vocales des unités militaires des Coumans plutôt que celles des unités militaires tatares). De plus, l'un des khanats tatars, la Horde d'or, apparaît comme civilisation variante jouable introduite dans Age of Empires IV: Dynasties of the East.",
+  "Les Tatars sont classés comme une civilisation d'archers de cavalerie. Leurs Archers de cavalerie sont extrêmement forts : non seulement ils ont toutes les technologies possibles (dont deux, les Tactiques parthes et la Bague de pouce, sont gratuites pour eux), mais ils infligent aussi 1,2× le bonus de dégâts d'élévation (faisant passer le bonus de +25 % à +50 %) lorsqu'ils combattent depuis un terrain plus élevé (ce bonus s'applique à toutes les unités tatares), ont un champ de vision accru (c'est leur bonus d'équipe) et disposent de la technologie unique Armure de soie, qui leur donne de l'armure de mêlée et perforante supplémentaire, plaçant les Archers de cavalerie tatars au même niveau que leurs équivalents turcs. Leurs archers à pied sont aussi bons, bénéficiant de la Bague de pouce gratuite et du bonus d'élévation, et ne manquant que de l'amélioration Arbalétrier lourd.",
+  "Les Tatars ont aussi une forte cavalerie, malgré l'absence de l'amélioration Paladin, car ils ont le Keshik (une unité de cavalerie moyenne qui génère de l'or en combattant d'autres unités) et l'accès à toutes les unités montées de l'arbre technologique, hors éléphants. Leurs lignées de la Cavalerie d'éclairage et du Lancier des steppes bénéficient aussi de la technologie unique Armure de soie, qui renforce la résistance de ces unités. De plus, ils ont les Chameliers incendiaires, un type d'unité montée peu orthodoxe, semblable à une cavalerie de Bombardiers et jouant le rôle d'unité anti-éléphants. Ils ont aussi des Chameliers lourds entièrement améliorables pour affronter la cavalerie ennemie.",
+  "Les Tatars ont de bonnes armes de siège, ne manquant que de l'Onagre de siège et du Canon à bombarde, tout en possédant les Trébuchets de plus longue portée du jeu grâce à l'Arme de siège timuride. Leur unité unique, le Chamelier incendiaire, est un hybride entre un Chamelier et un Bombardier, qui excelle contre les éléphants tout en restant correct contre les engins de siège et les bâtiments. La marine tatare est moyenne, ne manquant que du Nav. de dém. lourd et du Chantier naval. Leur économie est assez forte durant la première moitié de la partie, car leurs animaux d'élevage contiennent 50 % de nourriture en plus, et ils obtiennent deux Moutons gratuits par nouveau Forum, à partir de l'Âge des châteaux (reconstruire le Forum avant cela ne donne pas de Moutons).",
+  "Les Tatars ont plusieurs faiblesses notables : leurs unités d'infanterie et leurs Moines. Leur infanterie est très fragile ; bien qu'ils aient toutes les technologies d'attaque disponibles et l'accès au Hallebardier, ils n'ont pas l'amélioration Champion et sont la seule civilisation à ne pas avoir la Cotte mailles chaînée, ce qui fait que leur infanterie subit entre +2 et +4 de dégâts de chaque unité du jeu. Le Monastère tatar manque de plusieurs technologies essentielles dans tous les domaines, et leur résistance à la conversion est la pire du jeu, car ils sont l'une des rares civilisations à n'avoir ni la Foi ni l'Hérésie. De plus, leurs défenses sont médiocres, faute de Hourds, d'Architecture, de Donjon et de Meurtrières. Ils ont toutefois accès à la Tour de Bombarde.",
+  "Dans l'ensemble, les Tatars sont une civilisation très mobile et offensive, avec une forte présence militaire à tous les stades de la partie."
+ ],
+ "bonus": [
+  "#uu",
+  "Keshik : cavalerie qui génère de l'or à chaque attaque.",
+  "Chamelier incendiaire : chamelier qui explose comme un Bombardier, avec des bonus d'attaque contre les unités montées et les éléphants.",
+  "#ut",
+  "Armure de soie : la lignée de la Cavalerie d'éclairage, les Lanciers des steppes et les archers montés ont +1/+1 d'armure.",
+  "Arme de siège timuride : les Trébuchets ont +2 de portée.",
+  "#cb",
+  "Les animaux d'élevage contiennent +50 % de nourriture.",
+  "Les unités infligent +20 % de dégâts en attaquant depuis une élévation supérieure (+50 % au lieu de +25 %).",
+  "Les Tactiques parthes et la Bague de pouce sont gratuites.",
+  "Deux Moutons apparaissent près des Forums nouvellement construits à partir de l'Âge des châteaux.",
+  "#tb",
+  "Les archers montés ont +2 de champ de vision."
+ ],
+ "historia": [
+  "Historiquement, le sens de l'ethnonyme tatar n'a cessé de changer pour désigner divers groupes turcophones et mongolophones dans et autour des steppes eurasiennes. Le terme fut d'abord appliqué à une confédération de tribus nomades qui habitaient le nord-est de la Mongolie à partir du Ve siècle. Au XIe siècle, elles étaient engagées dans une guerre acharnée contre les Mongols. Sous le règne de Gengis Khan (r. 1206-1227), cependant, les Mongols vainquirent les Tatars et établirent l'un des plus vastes empires de toute l'histoire. Ironie du sort, les Rus' et les Européens appelaient Tatars les peuples sous contrôle mongol. Après la mort de Gengis Khan, ces Tatars fondèrent les nombreux États successeurs de l'Empire mongol. Si aucun n'égala son étendue, certains de ces États devinrent de puissants empires : lorsque l'Empire mongol fut divisé en quatre apanages, la connotation avec les Tatars devint plus spécifique à la région du nord-ouest, connue sous le nom de Horde d'or (1227-1502). Sous Batu Khan (r. 1227-1255), les Tatars poursuivirent leur expansion vers l'ouest, conquérant la Cumanie, la Bulgarie de la Volga, la Rus' de Kiev et l'Europe de l'Est. Pour contrôler ces vastes territoires, ils s'appuyaient sur la grande mobilité de leurs armées de cavalerie légère. Les robustes chevaux mongols leur permettaient de faire campagne efficacement dans le froid de la steppe russe. Bien qu'ils préférassent attirer leurs ennemis dans des batailles en terrain ouvert, les Tatars engageaient régulièrement des ingénieurs chinois pour construire des armes de siège lors de l'attaque des villes. En raison de la conquête de nombreuses tribus turciques, la culture tatare se turquisa avec le temps. La Horde d'or s'islamisa aussi lorsque Özbeg Khan (r. 1313-1341) adopta l'islam comme religion d'État. Pour rompre davantage avec la tradition, il déplaça la capitale, Saraï, vers un nouvel emplacement. Cette ville devint vite l'un des plus grands centres urbains de la région. À la mort d'Özbeg, la Horde d'or avait atteint sa plus grande étendue territoriale, mais elle sombra bientôt dans le déclin. Les pertes immenses causées par la peste noire dans les années 1340 désorganisèrent l'économie tatare, fondée sur le tribut et sur le commerce intercontinental de la route de la soie. Incapable d'entretenir ses armées massives, l'empire se disloqua en khanats plus petits. À la fin du XIVe siècle, l'ère des guerriers nomades semblait révolue, les États successeurs de l'Empire mongol se désintégrant tous. Dans ce vide politique, cependant, un nouveau chef de guerre tatar nommé Timur (r. 1370-1405), connu en Occident sous le nom de Tamerlan, accéda au pouvoir. Débutant sa carrière à la tête d'une petite bande de pillards, Timur utilisa son génie militaire pour s'emparer du khanat de Djaghataï en 1370 et établir l'Empire timouride (1370-1507). Au cours des décennies suivantes, il conquit une grande partie de l'Asie centrale par une série de campagnes sanglantes. À Delhi et à Alep, par exemple, il ordonna la construction de « minarets » de crânes après la décapitation des soldats ennemis capturés. Contrastant avec sa brutalité sur le champ de bataille, Timur fut un mécène actif de la culture. Il engagea des artisans qualifiés dans tout l'empire et les réunit à sa cour de Samarcande. Les arts s'épanouirent à mesure que de nouveaux styles et techniques se développaient grâce aux interactions culturelles qu'il favorisait. Les Timourides maîtrisèrent le style architectural seldjoukide, caractérisé par des dômes et des motifs géométriques de carreaux bleus et turquoise. Le Gour-e Amir, le mausolée de Timur, est considéré comme le sommet de l'architecture perso-mongole. Si cet essor culturel se poursuivit après la mort de Timur, son héritage politique fut limité. L'unité de l'Empire timouride reposait sur le charisme personnel de Timur, et après sa mort l'État fut déchiré par des guerres civiles. L'ère de la domination tatare avait définitivement pris fin."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Avec la mise à jour 34055, les Keshiks (d'élite) ont reçu plusieurs changements :",
+    "Le coût en or a diminué (80 d'or → 40 d'or).",
+    "Les points de vie ont augmenté de 10 (100 (standard)/130 (d'élite) → 110/140)",
+    "L'attaque de mêlée a diminué (12 (standard)/14 (d'élite) → 9/11).",
+    "Avec la mise à jour 35584, le Hallebardier est ajouté à leur arbre technologique.",
+    "Avec la mise à jour 36202 :",
+    "Nouveau bonus de civilisation : la Bague de pouce est gratuite.",
+    "Le temps de formation des Keshiks (d'élite) a diminué (23 (standard)/20 (d'élite) → 16/14 secondes).",
+    "L'Armure de soie s'applique désormais aux Lanciers des steppes (d'élite).",
+    "Le bonus de portée de l'Arme de siège timuride pour les Trébuchets a augmenté (+1 → +2).",
+    "Les Chameliers incendiaires peuvent désormais être formés après avoir recherché l'Arme de siège timuride.",
+    "Avec la mise à jour 37650, le Ravitaillement a été retiré de leur arbre technologique.",
+    "Avec la mise à jour 42848 :",
+    "L'Armure de soie fournit +1 d'armure de mêlée, en plus du +1 d'armure perforante existant.",
+    "Nouveau bonus de civilisation : deux Moutons apparaissent près du Forum en atteignant l'Âge féodal. Deux Moutons supplémentaires apparaissent près de chaque Forum supplémentaire construit."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 44725 :",
+    "Les Moutons n'apparaissent plus que près des Forums nouvellement construits, et seulement après le passage à l'Âge des châteaux.",
+    "Le coût en nourriture des Keshiks a augmenté (50 de nourriture → 60 de nourriture)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, les Chameliers incendiaires infligent 25 de dégâts bonus contre les unités de siège (auparavant sans bonus) et infligent plus de dégâts bonus contre les bâtiments (100 → 200). Cependant, l'augmentation des dégâts bonus des Experts de siège n'a pas changé, si bien que le gain en pourcentage a été ramené à 20 %.",
+    "Avec la mise à jour 73855, les Experts de siège donnent désormais le gain de 40 % prévu.",
+    "Avec la mise à jour 81058, les Keshiks (d'élite) mettent +1 seconde à être formés (16 (standard)/14 (d'élite) → 17/15 secondes)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 107882, le Chamelier incendiaire n'a plus besoin de l'Arme de siège timuride pour être formé dans les Châteaux, mais devient instantanément disponible à l'Atelier de siège en atteignant l'Âge impérial. Le temps de formation du Chamelier incendiaire passe de 20 secondes à 30 secondes."
+   ]
+  }
+ ],
+ "trivia": [
+  "Les Tatars sont la seule civilisation à ne pas avoir la Cotte mailles chaînée à la Forge.",
+  "Les Tatars et les Arméniens sont les seules civilisations à avoir accès aux Tours de Bombarde, mais pas aux Donjons.",
+  "Deux des noms de joueurs IA tatars, Tamerlan et Oz Beg Khan (Uzbeg), étaient auparavant des noms de joueurs IA mongols.",
+  "Les chroniqueurs européens ajoutèrent un -r- supplémentaire à l'ethnonyme tatar, d'où l'exonyme péjoratif Tartare, probablement en lien avec le Tartare, les enfers de la mythologie grecque. Tartare fut employé à tort par d'autres ethnographes européens pour désigner aussi bien les Mongols que divers peuples turcophones sous domination mongole. Ainsi, les Tatars, sous le nom de « Tartares », donnèrent leur nom à la vaste région historique de la Tartarie.",
+  "Urgunge Onon (2001) a proposé que les Mongols furent d'abord connus des Européens sous le nom de Tatars parce que les Tatars conquis servaient d'avant-garde à l'armée mongole.",
+  "Les Tatars sont la seule « civilisation nomade des steppes », ainsi que la seule civilisation d'Asie centrale, à avoir accès aux Canonniers à main ; bien que ce soit quelque peu anachronique par rapport à l'effondrement de la Horde d'or, certains de ses États successeurs (comme les khanats de Crimée et de Qasim), les Moghols (aux racines timourides, représentés par les Hindoustanis) et les Timourides ont néanmoins survécu jusqu'à la fin du Moyen Âge et au début de l'époque moderne, et disposaient d'armes à poudre.",
+  "Les héros suivants disponibles dans l'éditeur de scénarios ont pour thème les Tatars : Tamerlan, Babur (également associé aux Hindoustanis), le jeune Babur et Qutlugh.",
+  "À la sortie, les Tatars étaient la seule civilisation ajoutée dans The Last Khans à ne pas avoir accès aux Hallebardiers. Cependant, depuis la mise à jour 35584, les Tatars ont accès aux Hallebardiers, ce qui les rend disponibles pour toutes les civilisations introduites dans The Last Khans.",
+  "Pendant la bêta, les Tatars avaient accès au Chantier naval, ce qui en faisait la seule civilisation de The Last Khans à l'avoir. Ils n'avaient pas non plus accès au Mur fortifié.",
+  "La marine moyenne des Tatars est géographiquement inexacte, car la plupart des tribus turciques combattaient rarement sur l'eau. De plus, les Tatars du jeu représentent l'Empire timouride, qui était basé dans l'actuel Ouzbékistan, pays doublement enclavé d'Asie centrale. À certaines périodes de l'histoire, les Timourides avaient accès à la mer Caspienne, mais ne disposaient toujours pas d'une marine.",
+  "Les Tatars ont la pire résistance à la conversion, car ils sont l'une des seules civilisations à n'avoir ni l'Hérésie ni la Foi, avec les Jürchen et les Danois.",
+  "Par conséquent, ils ont été les plus grands bénéficiaires de la technologie Dévotion introduite plus tard.",
+  "Les Tatars sont l'une des deux civilisations de Lanciers des steppes à ne pas utiliser le chaman Tengri pour leur modèle de Moine (l'autre étant les Jürchen depuis la mise à jour 144358). Ils sont la seule civilisation de Lanciers des steppes à utiliser le modèle d'imam.",
+  "Historiquement, les Tatars et diverses tribus turciques orientales pratiquèrent le tengrisme durant une grande partie du Moyen Âge, mais se convertirent plus tard à l'islam sous l'influence de la culture perse. Certaines tribus tatares et turciques orientales intègrent encore des éléments de leurs croyances ancestrales de Tengri dans l'islam.",
+  "Avec les Bourguignons, les Tatars sont la seule civilisation qui pouvait débloquer une unité unique secondaire grâce à une technologie unique (les deux à l'Âge impérial). Cependant, avec des patchs ultérieurs, ces deux unités uniques sont devenues disponibles sans avoir à rechercher de technologie.",
+  "Les Tatars sont comparables aux Mongols, tant historiquement que dans le jeu, car le nom de Tatar désignait à l'origine une grande confédération tribale du plateau mongol, et fut finalement utilisé par les Européens médiévaux pour désigner les Mongols en général, ainsi que diverses tribus turciques sous domination mongole. Cela se reflète aussi dans leurs forces et faiblesses, car leur composition d'armée principale ressemble à celle des Mongols, faite d'archers montés, de cavalerie légère et d'unités de siège. Les deux civilisations ont aussi de mauvais Moines.",
+  "Les Tatars partagent aussi de nombreuses similitudes d'arbre technologique avec les Turcs. Dans le jeu, ils représentent les tribus turques les plus orientales, alors que les Turcs représentent les tribus occidentales. Tous deux ont une puissante Cavalerie légère et des Archers de cavalerie, et leur technologie unique de l'Âge des châteaux profite à leurs Archers de cavalerie. Les civilisations ont des Écuries et des Camps de tir à l'arc semblables, bien que les Tatars aient aussi des Lanciers des steppes et des Tirailleurs d'élite, et que les deux aient une infanterie très faible. Les différences sont que les Turcs ont des unités à poudre et une marine plus puissantes et se concentrent sur une économie d'or avec de mauvaises unités de masse, tandis que les unités montées des Tatars sont plus polyvalentes, avec une certaine économie de nourriture pour soutenir leurs rushs de cavalerie ou d'Archers de cavalerie.",
+  "Les Tatars, avec un allié berbère et un allié coumans ayant recherché les Mercenaires coumans, peuvent former le plus grand nombre de types d'unités montées, soit 9.",
+  "En outre, avec un allié berbère et un allié coumans ayant recherché les Mercenaires coumans, les Tatars ont la plus grande quantité d'unités montées à forte armure perforante, avec des Hussards, des Lanciers des steppes d'élite, des Archers de cav. lourde, des Kipchaks d'élite et des Keshiks d'élite tous à 7 d'armure perforante, ainsi que des Jinetes d'élite à 9 d'armure perforante.",
+  "Depuis la mise à jour 36202, les Tatars sont la seule civilisation à avoir accès à 3 unités suicides différentes : le Bombardier, le Navire de démolition et le Chamelier incendiaire."
+ ]
+}

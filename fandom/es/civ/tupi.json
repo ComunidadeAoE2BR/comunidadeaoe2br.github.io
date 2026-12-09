@@ -1,0 +1,50 @@
+{
+ "tipo": "civ",
+ "titulo": "Tupi (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Tupi_(Age_of_Empires_II)",
+ "visao": [
+  "Los tupís son una civilización sudamericana introducida con Age of Empires II: Definitive Edition - The Last Chieftains. Se basan en los pueblos tupí de Sudamérica, una gran agrupación de tribus precolombinas asentadas sobre todo en la selva amazónica y en la costa atlántica de Brasil. Se centran en los arqueros, o más concretamente los arqueros a pie, y en la infantería.",
+  "También aparecen en Age of Empires III como una civilización menor."
+ ],
+ "bonus": [
+  "#uu",
+  "Arquero de los bosques: soldado a distancia barato que se entrena en parejas y cuesta 0,5 de población cada uno",
+  "Guerrero ibirapema: infantería pesada que inflige daño en área frente a sí",
+  "#ut",
+  "Caciques: la línea de Explorador champi y los Honderos atacan un 25% más rápido.",
+  "Curare: los arqueros a pie y las fortificaciones infligen daño de veneno.",
+  "#cb",
+  "Empiezan con +25 de cada recurso una vez construido el primer Centro urbano.",
+  "Los Aldeanos pueden guarnecerse en los Asentamientos (máx. 5).",
+  "Las unidades caídas, salvo barcos y armas de asedio, devuelven el 15% de su coste.",
+  "Las tecnologías de la Galería de tiro con arco y los Cuarteles cuestan un 50% menos de comida.",
+  "#tb",
+  "La línea de la Torre de guardia, las Torres de bombardeo, los Kreposts, las Torres del homenaje y los Castillos proporcionan +10 de espacio de población."
+ ],
+ "historia": [
+  "«Tupí» es un término general para varias tribus indígenas que habitaban la costa brasileña. Las diversas tribus formaron dos grandes grupos tras el contacto con los colonos franceses y portugueses: los temiminós (que incluían a la tribu de los maracajás, dirigida por el famoso Araribóia) y los tamoios (que incluían a la tribu de los tupinambás, dirigida por el bastante tristemente célebre Cunhambebe). Una de las principales fuentes que tenemos sobre los tupís procede de Hans Staden, un explorador alemán que fue capturado y mantenido como rehén por Cunhambebe de 1552 a 1555 d. C. Tras escapar por fin y regresar a Europa, escribió sobre su experiencia viviendo con los tupís. Publicado en 1557, su libro incluía decenas de grabados en madera que ilustraban su experiencia. Este texto, junto con otras fuentes primarias de misioneros y exploradores portugueses, aporta valiosas perspectivas sobre la cultura tupí. Los tupís eran guerreros excepcionalmente feroces: los colonos portugueses comentaban que dos o más de sus hombres tendrían problemas para enfrentarse a un solo soldado tupí. Los tupís utilizaban dos armas principales: el arco y la flecha, y la ibirapema, una maza de madera singular. Los arcos tupíes solían estar hechos de madera negra y eran más grandes que los arcos europeos tradicionales. A veces fabricaban flechas incendiarias atando algodón a una punta de flecha, sumergiéndola en cera y prendiéndole fuego. También creaban flechas envenenadas usando espinas de raya como puntas de flecha. Mientras que los arcos tupíes eran armas polifacéticas, usadas tanto en la guerra como en la caza y la pesca, la ibirapema tenía un significado ceremonial. Se decoraba con plumas y pintura de colores, y se usaba en los asesinatos rituales de enemigos. Los tupís también empleaban las ibirapemas en situaciones de combate cuerpo a cuerpo. Por su cercanía al océano, los tupís dependían de la vida marina para alimentarse: pescaban y cazaban manatíes en canoas, y recogían cangrejos, camarones y otros mariscos en los manglares. Además, practicaban la agricultura de tala y quema y cultivaban maíz, frijoles y calabazas. Aunque no eran tan conocidos por su arte, un objeto artístico que los tupís valoraban mucho eran sus capas rituales de plumas, creadas con plumas de ibis escarlata. Cuando llegaron los colonos europeos, les interesaba sobre todo el palo brasil como producto de exportación, que se usaba para teñir telas. Tanto los franceses como los portugueses intentaron afianzarse en la bahía de Guanabara, cerca de la actual Río de Janeiro, a finales del siglo XVI. Los colonos europeos aprovecharon las rivalidades de larga data entre las tribus tupíes, y cada uno persuadió a algunas para que lucharan en su nombre. Las tribus temiminós lucharon con los portugueses, mientras que los tamoios lucharon con los franceses. Se sucedieron varias batallas entre los dos grupos, incluidas la batalla del Fuerte Coligny (1560 d. C.) y la batalla de las Canoas (1566 d. C.). Este conflicto culminó en la batalla por Río de Janeiro en 1567 d. C., que ganaron los portugueses y los temiminós, en gran parte gracias al liderazgo heroico del jefe temiminó Araribóia. Los portugueses fundaron entonces la ciudad de Río de Janeiro y asignaron a Araribóia y al pueblo temiminó una gran extensión de tierra por el papel que habían desempeñado en el conflicto."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Los Arqueros de los bosques no de élite se entrenan en 14 segundos.",
+    "Al principio, cada Arquero de los bosques devuelve el 15% de su coste en recursos al morir, lo que da un reembolso del 30% cuando mueren dos Arqueros de los bosques. Con la actualización 170934, cada Arquero de los bosques devuelve el 7,5% de su coste, lo que da un reembolso del 15% cuando mueren dos.",
+    "Con la actualización 177723, los Arqueros de los bosques no de élite se entrenan en 18 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "El icono de la civilización tupí recuerda a los motivos artísticos guaraníes de pintura facial.",
+  "La imagen de la interfaz de usuario muestra un par de mazas ibirapema, el arma que empuña el Guerrero ibirapema.",
+  "El Castillo tupí parece basarse en una ilustración de una aldea tupí típica del siglo XVI de Theodor de Bry.",
+  "La Maravilla tupí parece basarse en las cataratas del Iguazú, un famoso conjunto de grandes cascadas en la frontera entre Paraguay, Argentina y Brasil, consideradas una de las Siete Maravillas Naturales del Mundo.",
+  "Esto la convertiría en la primera Maravilla del juego basada principalmente en un monumento natural en lugar de un edificio.",
+  "La estructura de la parte superior podría ser una oca o maloca.",
+  "La escalinata podría basarse en el Pico da Tijuca, que no forma parte de Iguazú ni está cerca.",
+  "Los tupís son una de las solo cuatro civilizaciones cuya Maravilla no se basa en un monumento de la vida real (las otras son los mongoles, los mapuches y los daneses).",
+  "La Maravilla tupí es además la primera Maravilla de Age of Empires II con un sprite animado aparte de su animación de destrucción. La Maravilla azteca tiene llamas animadas en la Definitive Edition, pero esas se logran con efectos de partículas, y el sprite de la propia Maravilla no está animado.",
+  "Varios de los nombres de jugadores de IA de los tupís se refieren a tribus o grupos de personas, en lugar de a individuos. Además, uno de los nombres de jugador es Cabelo de Velha, que vivió en el siglo XVII, fuera del marco temporal establecido por las campañas de Age of Empires II.",
+  "La bandera de punto de ruta exclusiva de los tupís podría estar inspirada en el enduape (un tipo de falda de plumas). También se parece a una sombrilla."
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "tipo": "civ",
+ "titulo": "Sicilians",
+ "url": "https://ageofempires.fandom.com/wiki/Sicilians",
+ "visao": [
+  "Les Siciliens sont une civilisation méditerranéenne introduite dans Age of Empires II: Definitive Edition - Lords of the West. Ils représentent les Sicilo-Normands, descendants des Normands (eux-mêmes descendants des Vikings) qui fondèrent leur propre État sur les îles de Sicile, dans le sud de l'Italie, et de Malte. L'influence des Français, des Byzantins, des Latins d'Occident et des Arabes façonnerait leur culture pendant des années, tout en conservant la culture et les traditions normandes. Les Siciliens prospérèrent sous le nom de royaume de Sicile (avec Palerme pour capitale). Ils misent sur l'infanterie et la cavalerie.",
+  "Les Siciliens sont une civilisation d'infanterie et de cavalerie. Leur bonus de civilisation distinctif est que leurs unités militaires terrestres subissent -40 % de dégâts bonus, ce qui leur permet de rester en vie un peu plus longtemps face à leurs contres et en fait une civilisation idéale pour les stratégies de rush. Cependant, les Siciliens peuvent aussi opter pour des stratégies de défense et de boom grâce à leur économie solide et à leur style défensif unique. Les Siciliens n'ont pas accès à la lignée générique de la Tour de guet, mais peuvent construire leur propre tour unique, le Donjon normand, qui peut former leur unité unique, le Sergent, ainsi que la lignée du Lancier, ce qui offre de la polyvalence pour le rush comme pour la défense. De plus, ils peuvent construire des Châteaux 50 % plus vite, ce qui leur permet soit de mettre en place leurs défenses de milieu de partie, soit de tenter une stratégie de Château posé en avant. Leur infanterie peut être entièrement améliorée, et leur unité unique d'infanterie, le Sergent, peut construire des Donjons normands, qui peuvent à leur tour former d'autres Sergents. Bien que leur Écurie n'ait ni Hussards ni Paladins, leur cavalerie résiste mieux aux unités contres, et leurs deux technologies uniques, Première croisade et Haubert, donnent à leur lignée du Chevalier respectivement plus de résistance à la conversion et plus d'armure (la première compensant l'absence d'Hérésie). Leur économie est aussi solide : leurs Fermes sont non seulement plus économes en bois grâce à des améliorations qui fournissent de la nourriture supplémentaire, mais ils peuvent aussi construire leurs Forums 100 % plus vite, la Scie à deux bras étant la seule technologie économique qui leur manque. Leurs armes de siège sont également fortes, le Canon à bombarde étant la seule arme de siège absente de leur arbre technologique. Leur marine est elle aussi excellente, ne lui manquant que le Galion à canon d'élite.",
+  "Les Siciliens ont aussi plusieurs faiblesses notables. Ils n'ont ni Bague de pouce, ni Arm. d'archer à chaînes, ni Canonniers à main, ni Tactiques parthes, ce qui rend leurs archers plus faibles que ceux de nombreuses civilisations malgré les Arbalétriers lourds et les dégâts bonus réduits des Tirailleurs ennemis, bien que leurs Arbalétriers montés soient par ailleurs entièrement améliorés. Leurs Moines sont faibles, car il leur manque près de la moitié des technologies du Monastère, ce qui les rend presque inutilisables. S'ils ont des défenses très solides grâce au Donjon normand et peuvent construire des Châteaux plus vite que la plupart des civilisations, l'absence d'Architecture et de Mur fortifié signifie que leurs Châteaux et leurs murs ne seront pas aussi robustes en fin de partie (même si les Siciliens ont toujours les Hourds, dont le Donjon normand bénéficie aussi). Si les Siciliens sont une civilisation de rush très forte et possèdent des Cavaliers très résistants au début de l'Âge impérial, leur fin de partie est leur point faible, faute d'unité de « puissance » comme le Paladin, le Canonnier à main, l'Archer de cav. lourde et le Canon à bombarde, l'Onagre de siège générique entièrement amélioré étant leur seule unité fiable de fin de partie pour soutenir leur infanterie et leur cavalerie. Leur économie est globalement solide, mais elle ne se montre pas à la hauteur en début de partie.",
+  "Dans l'ensemble, les Siciliens sont très singuliers parmi les civilisations en raison de leurs défenses uniques avec le Donjon normand et de leur unité unique, le Sergent, qui peut être formé au Donjon normand comme au Château et peut construire d'autres Donjons normands. Ils se distinguent de nombreuses civilisations méditerranéennes en ce qu'ils n'ont pas d'unités à poudre ni de technologies importantes pour leurs Moines, mais mettent davantage l'accent sur l'infanterie et la cavalerie. Les Siciliens sont relativement flexibles selon les cartes : ils peuvent être un choix solide sur les cartes ouvertes comme Arabia grâce à leurs unités qui subissent moins de dégâts bonus et à leurs stratégies de rush au Donjon normand, et aussi sur les cartes fermées comme Black Forest et Arena grâce à leur style défensif et à une économie très solide."
+ ],
+ "bonus": [
+  "#uu",
+  "Sergent : unité d'infanterie lourdement armurée qui peut aussi construire des Donjons normands. Elle est disponible dès l'Âge féodal et est améliorée gratuitement en atteignant l'Âge des châteaux.",
+  "#ut",
+  "Première croisade : chaque Forum (jusqu'à 5) fait apparaître une fois un groupe de 5 Sergents ; augmente aussi la résistance à la conversion (+4/+4 aux intervalles min/max de conversion, effet identique à la Foi).",
+  "Haubert : la lignée du Chevalier a +1/+2 d'armure.",
+  "#cb",
+  "Commence avec +100 de pierre.",
+  "Les fortifications sont construites 50 % plus vite et les Forums 100 % plus vite.",
+  "Les unités militaires terrestres (sauf les armes de siège) subissent 40 % de dégâts bonus en moins.",
+  "Les améliorations de Ferme fournissent +125 % de nourriture supplémentaire.",
+  "#tb",
+  "Les Navires de transport ont +5 de champ de vision et coûtent -50 %."
+ ],
+ "historia": [
+  "Lorsque l'Empire romain d'Occident succomba à l'instabilité interne et à la pression de menaces extérieures au Ve siècle de notre ère, son cœur même fut envahi ; l'Italie et la Sicile tombèrent successivement aux mains des Vandales puis des Ostrogoths. Peu après, l'empereur Justinien (482-565) de l'Empire byzantin lança une série de campagnes, menées principalement par ses généraux Bélisaire et Narsès, pour reconquérir le territoire perdu. Le conflit qui en résulta, connu sous le nom de guerre des Goths (535-554), se termina par une victoire byzantine, mais dévasta irrémédiablement la majeure partie de l'Italie. Peu après la mort de Justinien, les Lombards déferlèrent sur l'Italie et s'emparèrent de la plus grande partie de la péninsule, bien que les Byzantins aient conservé la Sicile et le sud de l'Italie. Ces régions resteraient aux mains des Byzantins pendant les siècles suivants, mais étaient constamment menacées par des invasions et des raids de pirates venus du sud, à mesure que les califats islamiques étendaient leurs sphères d'influence à travers l'Afrique du Nord et la Méditerranée. Une véritable conquête eut lieu au IXe siècle, de façon plus durable en Sicile qu'en Italie. Dans les Pouilles, l'émirat de Bari fut repris par les forces carolingiennes et byzantines en 871, bien que plusieurs baies de la région portent encore le nom de Covo dei Saracini, « crique des Sarrasins », témoignage de leur héritage et de la poursuite des activités de piraterie. En 965, la Sicile était entièrement aux mains des émirs islamiques. Les réformes économiques et une administration stable et paisible sous domination islamique menèrent à une période de prospérité, mais l'expansionnisme byzantin du début du XIe siècle ranima le conflit avec les Lombards en Italie et avec les émirs de Sicile. Le vide de pouvoir qui en résulta attira un nouvel envahisseur : les Normands. Recrutés à l'origine dans la région comme mercenaires, ces aventuriers intrépides et ces guerriers redoutables virent en l'Italie l'occasion de se bâtir un avenir plus prometteur et plus profitable que celui qu'ils auraient pu trouver comme petits nobles ou chevaliers sans terre en Normandie. Deux familles normandes en particulier, les Drengot et les Hauteville, émigrèrent et s'établirent peu à peu en Italie. L'un de ces hommes, Robert de Hauteville (1015-1085), surnommé Guiscard « le Rusé » par ses contemporains, arriva en Italie à la tête d'une petite bande de partisans vers 1047. En 1059, il gouvernait en duc une grande partie des Pouilles et de la Calabre, et peu après, lui et son frère Roger Bosso commencèrent leur campagne pour conquérir la Sicile. Alors que Robert était un guerrier rusé, Roger était un homme d'État tout aussi avisé, capable de naviguer dans les climats politiques et administratifs complexes auxquels il était confronté. Bientôt, Roger conquit la Sicile tandis que Guiscard menait d'autres campagnes contre les Byzantins en Italie et en Grèce, s'emparant de Bari en 1071 et, avec sa femme Sikelgaita et son fils Bohémond de Tarente, écrasant une armée byzantine près de Dyrrachium en 1081. Alors que des foules de chevaliers européens et de leurs suites affluaient vers l'est à la suite de l'appel du pape Urbain II à la croisade, Bohémond et son neveu Tancrède prirent la croix et rejoignirent la force croisée. Après avoir réussi à organiser la prise puis la défense d'Antioche contre les Turcs seldjoukides, Bohémond s'établit comme souverain de la ville, tandis que Tancrède poursuivit vers Jérusalem. Si la plupart des croisés étaient réputés violents et brutaux, Tancrède se forgea la réputation d'un guerrier rusé mais noble, qui s'efforça d'empêcher le massacre de civils innocents et d'autres non-combattants durant la rapide conquête croisée de Jérusalem, de la Palestine et d'une partie de la Syrie. Les Italo-Normands, comme on appelle aujourd'hui les conquérants et dirigeants de l'Italie normande et de la Sicile, l'emportaient sur le champ de bataille grâce à leur tempérament féroce, leur vigoureuse tradition militaire, leur vif sens de la tactique et de la ruse, et leur pure rapidité torride. En cela, ils ressemblaient le plus à leurs ancêtres vikings et francs, mais en s'établissant en Italie et en Sicile, ils adoptèrent les coutumes culturelles et les normes de gouvernance locales. Ce syncrétisme, joint à un traitement de plus en plus tolérant des populations et des groupes religieux locaux, créa une culture unique et vibrante et posa les bases d'un État prospère. Les Italo-Normands étaient aussi de remarquables bâtisseurs : ils protégeaient leurs terres par de formidables donjons tout en construisant de somptueux palais et des cathédrales imposantes. Aucun souverain n'incarna mieux cet ensemble de qualités et d'origines que Roger II de Sicile (1095-1154), qui brava rébellions internes et invasions extérieures pour unir toute l'Italie normande et la Sicile sous une seule couronne et transformer son royaume en puissance économique. En nommant des courtisans et des fonctionnaires d'origines diverses et en patronnant l'art et la culture continentaux, grecs et arabes, Roger créa un État véritablement cosmopolite. Ses successeurs, cependant, furent moins compétents, et leur mauvaise gestion du royaume permit à celui-ci de tomber ensuite dans les sphères d'influence allemande, franque, espagnole et byzantine, sous lesquelles il déclina rapidement et finit par être absorbé."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Les Châteaux sont construits 100 % plus vite.",
+    "Les Siciliens ont -50 % de dégâts bonus subis pour les unités militaires terrestres.",
+    "Les Sergents du Donjon normand sont créés en 20 secondes.",
+    "Les Sergents coûtent 60 de nourriture et 35 d'or.",
+    "Bonus d'équipe : les Navires de transport ont +5 de capacité de transport et +10 d'armure de navire.",
+    "Au départ, tous les Forums étaient construits 100 % plus vite. Le correctif 45185 a retiré le bonus de vitesse de construction pour le premier Forum sur les cartes de style Nomade.",
+    "Au départ, la résistance aux dégâts bonus s'appliquait à toutes les unités militaires terrestres. Avec le correctif 45185, la résistance aux dégâts bonus ne s'applique plus aux unités de siège.",
+    "Première croisade : au départ, chacun des 5 Forums au maximum faisait apparaître 10 Sergents. Avec le correctif 45185, ils n'en font plus apparaître que 7.",
+    "Au départ, ils ne pouvaient pas rechercher l'Onagre de siège. Avec la mise à jour 47820, il a été ajouté à l'arbre technologique.",
+    "Les Donjons normands ne peuvent pas être construits à l'Âge sombre."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 51737, la technologie unique de l'Âge impérial Scutage (chaque membre de l'équipe reçoit de l'or par unité militaire possédée) a été remplacée par Haubert (la lignée du Chevalier a +1/+2 d'armure ; coûte 500 de nourriture et 400 d'or).",
+    "Avec la mise à jour 51737, le bonus d'équipe a été remplacé par le premier Navire de transport gratuit et créé instantanément.",
+    "Avec la mise à jour 51737, les Siciliens commencent avec +100 de pierre.",
+    "Avec la mise à jour 54480, le bonus d'équipe est devenu : les Navires de transport gagnent +5 de champ de vision et coûtent -50 %."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, les Sergents du Donjon normand sont formés en 16 secondes à l'Âge féodal. À partir de l'Âge des châteaux, les Sergents (d'élite) du Donjon normand sont formés en 12 secondes, ce qui correspond au temps de formation des Sergents (d'élite) formés dans les Châteaux.",
+    "Avec la mise à jour 61321, Haubert coûte 700 de nourriture et 600 d'or.",
+    "Avec la mise à jour 66692, les Siciliens ont -33 % de dégâts bonus subis pour les unités militaires terrestres.",
+    "Avec la mise à jour 66692, ils perdent l'accès à la Grue à poulie.",
+    "Avec la mise à jour 81058, les Châteaux sont construits 50 % plus vite, le bonus de nourriture des améliorations de Ferme est de 125 %, les Donjons normands sont affectés par les Hourds, peuvent former la lignée du Lancier et servent de prérequis aux Camps de tir à l'arc et aux Écuries, Première croisade coûte 400 de nourriture et 300 d'or et fait apparaître 5 Sergents par Forum, les Sergents ont 50 points de vie à l'Âge féodal et 65 à l'Âge des châteaux, leur amélioration d'élite coûte 800 de nourriture et 675 d'or, et ils construisent/réparent 25 % plus lentement à l'Âge féodal. Les Siciliens reçoivent les Jaques, et le bonus de 100 de pierre est reçu une fois le premier Forum terminé.",
+    "Avec la mise à jour 93001, les Sergents coûtent 50 de nourriture et 35 d'or."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 111772,",
+    "le bonus de civilisation « Châteaux construits 50 %, Forums construits 100 % plus vite » devient « fortifications construites 50 %, Forums construits 100 % plus vite ».",
+    "Le temps de construction de base du Donjon normand passe de 90 secondes à 125 secondes (83 secondes après le bonus de civilisation).",
+    "Le coût du Donjon normand passe de 75 de bois et 175 de pierre à 50 de bois et 175 de pierre."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935 :",
+    "Les Donjons normands peuvent être construits à l'Âge sombre.",
+    "La vitesse de déplacement du Sergent (d'élite) passe de 0,9 → 0,95.",
+    "L'armure du Sergent passe de 2/2 à l'Âge féodal et 3/3 à l'Âge des châteaux → 2/1 à l'Âge féodal et 4/2 à l'Âge des châteaux.",
+    "L'armure du Sergent d'élite passe de 4/4 → 6/3."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015 :",
+    "Les soldats reçoivent moins de dégâts bonus : le bonus de civilisation passe de 33 % → 40 %",
+    "Sergent (d'élite) : coût réduit de 60 de nourriture et 25 d'or → 55 de nourriture et 25 d'or.",
+    "Donjon normand :",
+    "Peut désormais rechercher l'amélioration Sergent d'élite.",
+    "Peut désormais rechercher les améliorations Piquier et Hallebardier."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, les Siciliens ont accès aux Arbalétriers montés (lourds) et aux Cranequins, et perdent l'accès aux Archers de cavalerie."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation sicilienne est un écu en amande portant les armes de la famille normande des Hauteville, qui unifia le sud de l'Italie et la Sicile aux XIe et XIIe siècles. Le même écu est porté par l'unité unique sicilienne, le Sergent.",
+  "L'image de l'interface utilisateur est la mosaïque de la salle du roi Roger II de Sicile au Palazzo dei Normanni (XIIe siècle) à Palerme.",
+  "Les Siciliens sont la seule civilisation à ne pas avoir la lignée de tours classique (ni Tour de guet, ni Tour de garde, ni Donjon, ni Tour de Bombarde). La tour de remplacement dont ils disposent, le Donjon normand, améliore plutôt ses statistiques au fil des Âges. Cette mécanique est semblable au bonus d'amélioration gratuite des tours des Coréens.",
+  "Le design unique de Château sicilien comme le bâtiment spécial du Donjon normand portent des boucliers décoratifs ornés de la croix de Malte, symbole associé aux ordres de croisade et à l'île de Malte, située près de la Sicile.",
+  "Lors de leur première annonce, les unités militaires terrestres siciliennes n'absorbaient que 33 % des dégâts bonus reçus (valeur finalement rétablie à 50 % dans la mise à jour 66692), les améliorations de Ferme n'accordaient que +1 de capacité de transport aux fermiers et la technologie unique de l'Âge des châteaux, Première croisade, ne faisait apparaître que des groupes de 7 Sergents, ce qui fut finalement l'affaiblissement du correctif 45185, qui les fit passer de 10 à 7.",
+  "Dans la bande-annonce de l'extension, on voit des Canons à bombarde et des Canonniers à main combattre dans l'armée sicilienne, ce qui peut indiquer qu'ils disposaient des deux avant la sortie. Ils ont très probablement été retirés de leur arbre technologique pour des raisons d'équilibrage.",
+  "Les héros suivants disponibles dans l'éditeur de scénarios ont pour thème les Siciliens : Bohémond, Robert Guiscard et Roger Bosso.",
+  "À la sortie, l'effet de Première croisade, qui faisait apparaître des groupes de 10 Sergents, et la réduction des dégâts bonus reçus, qui s'appliquait aussi aux armes de siège, furent très critiqués, car leur effet très important récompensait trop le joueur. Malgré cela, les Siciliens sont considérés comme une civilisation très faible, surtout à l'Âge impérial, en raison de leur arbre technologique très limité. Ils ont gagné l'accès à l'Onagre de siège pour cette raison, ainsi qu'un nouvel effet permanent de Première croisade ; les statistiques du Sergent ont été un peu améliorées et les Donjons normands coûtent moins de pierre depuis la mise à jour 47820. Mais leur taux de victoire reste inférieur à la moyenne et l'amélioration de leur position gagnante n'est pas très significative. La raison principale est qu'ils n'ont aucun avantage à l'Âge sombre et que leur bonus met très longtemps à devenir efficace. Ils sont donc très vulnérables jusqu'au milieu de l'Âge féodal. Avec Dawn of the Dukes, ils commencent avec de la pierre supplémentaire, ce qui soutiendra leur Âge féodal tout en offrant des choix viables entre le rush au Donjon normand et un nouveau Forum (puisqu'ils peuvent construire un Donjon normand et un Forum sans collecter de pierre). Le remplacement de Scutage par Haubert leur donne aussi une nouvelle force dans les parties en un contre un, avec des Cavaliers très résistants. Certains joueurs l'ont critiquée comme une technologie déséquilibrée, car ils obtiennent vite 8 d'armure perforante, ce qui rend les unités courantes plus difficiles à contrer au début de l'Âge impérial. La résistance aux dégâts bonus des Siciliens a finalement été ramenée à sa valeur d'avant la sortie, 33 %, ce qui les a de nouveau rendus impopulaires.",
+  "En raison du grand nombre de mécaniques complexes qui peuvent intervenir dans les parties difficiles contre les Siciliens avec certaines civilisations (Première croisade, résistance aux dégâts bonus, Châteaux et Forums construits 100 % plus vite, le bonus d'équipe qui a été changé deux fois - dans l'un de ces changements, il s'agissait d'un Navire de transport gratuit et instantané, jugé injuste sur les cartes maritimes), les Siciliens sont désormais connus pour être la civilisation la plus difficile à concevoir et à équilibrer correctement. Cela explique aussi pourquoi, dans la mise à jour 81058, les améliorations de Ferme donnent désormais 125 % de nourriture en plus au lieu de 100 %, le bonus de construction 100 % plus rapide a été réduit à 50 % pour les Châteaux, les Sergents de Première croisade sont passés à 5 tout en étant moins chers à rechercher, les Sergents ont vu leurs points de vie améliorés et l'amélioration d'élite est devenue moins chère, les Donjons normands peuvent désormais former des Lanciers, sont affectés par les Hourds et sont aussi un prérequis pour les Écuries et les Camps de tir à l'arc, et les Siciliens ont reçu les Jaques. Les Siciliens se jouent désormais davantage comme une civilisation d'infanterie.",
+  "Cela fait aussi des Siciliens, avec les Incas, l'une des deux seules civilisations dont le bonus d'équipe a été changé deux fois.",
+  "Même après de nombreux ajustements des Sergents et des Donjons normands, et un léger rétablissement d'une partie de la résistance aux attaques bonus, les Siciliens restent l'une des civilisations les moins choisies en tournoi, car elles manquent d'une orientation militaire claire. La tactique de rush aux Sergents et au Donjon normand n'est pas aussi efficace que dans les parties de bas niveau.",
+  "Bien qu'ils n'aient pas l'Hérésie, les Siciliens ont la plus forte résistance à la conversion, grâce à leur technologie unique, Première croisade, qui leur donne le même effet que la Foi. De plus, ils ont accès à la Foi. Cela peut être encore plus puissant s'ils s'allient aux Teutons.",
+  "Le bonus qui augmente la vitesse de construction des fortifications, ajouté dans la mise à jour 111772, appartenait auparavant aux Coréens, qui l'avaient reçu dans The Forgotten et l'ont perdu dans la Definitive Edition.",
+  "Les Maltais, une civilisation inspirée du sud de l'Italie introduite dans Age of Empires III: Definitive Edition - Knights of the Mediterranean, partagent de nombreuses similitudes avec les Siciliens :",
+  "Ils mettent l'accent sur un style défensif unique avec des canons fixes, des dépôts et des commanderies, différent de celui de nombreuses civilisations européennes d'Age of Empires III.",
+  "Ils privilégient des unités d'infanterie résistantes, tout comme l'infanterie sicilienne (non seulement deux de leurs unités d'infanterie uniques sont plus résistantes que leurs équivalents européens, mais l'une de leurs unités uniques, la Sentinelle, peut construire des Postes avancés, comme les Sergents peuvent construire des Donjons normands).",
+  "Deux de leurs cartes de Métropole, les tours De Redin et le ravitaillement sicilien, sont semblables au fonctionnement du Donjon normand et de leur bonus de Ferme, respectivement : la première leur permet de former leurs unités d'infanterie dans les Postes avancés, tandis que le second améliore l'efficacité de leurs Moulins.",
+  "Sur le plan thématique, les Siciliens comme les Maltais sont représentés comme une civilisation multiethnique et multiculturelle centrée sur le sud de l'Italie.",
+  "Le drapeau de point de ralliement unique sicilien depuis la mise à jour 141935 est le drapeau du royaume de Sicile.",
+  "C'est une Senyera, comme le drapeau espagnol."
+ ]
+}

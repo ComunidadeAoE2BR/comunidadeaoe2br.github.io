@@ -37,7 +37,12 @@
   "civ/mayans",
   "civ/mongols",
   "civ/muisca",
-  "civ/persians"
+  "civ/persians",
+  "civ/poles",
+  "civ/portuguese",
+  "civ/romans",
+  "civ/saracens",
+  "civ/saxons"
  ],
  "en": [
   "civ/armenians",
@@ -275,7 +280,17 @@
   "civ/saracens",
   "civ/saxons",
   "civ/shu",
-  "civ/sicilians"
+  "civ/sicilians",
+  "civ/slavs",
+  "civ/spanish",
+  "civ/tatars",
+  "civ/teutons",
+  "civ/tupi",
+  "civ/turks",
+  "civ/varangians",
+  "civ/vietnamese",
+  "civ/vikings",
+  "civ/wei"
  ],
  "fr": [
   "civ/armenians",
@@ -319,7 +334,17 @@
   "civ/poles",
   "civ/portuguese",
   "civ/romans",
-  "civ/saracens"
+  "civ/saracens",
+  "civ/saxons",
+  "civ/shu",
+  "civ/sicilians",
+  "civ/slavs",
+  "civ/spanish",
+  "civ/tatars",
+  "civ/teutons",
+  "civ/tupi",
+  "civ/turks",
+  "civ/varangians"
  ],
  "pt": [
   "civ/armenians",
@@ -403,6 +428,7 @@
   "unidade/1699",
   "unidade/1701",
   "unidade/1704",
+  "unidade/1707",
   "unidade/1709",
   "unidade/1735",
   "unidade/1741",
@@ -410,6 +436,7 @@
   "unidade/1751",
   "unidade/1755",
   "unidade/1759",
+  "unidade/1790",
   "unidade/1793",
   "unidade/1800",
   "unidade/1803",
@@ -420,7 +447,31 @@
   "unidade/1904",
   "unidade/1907",
   "unidade/1908",
-  "unidade/1911"
+  "unidade/1911",
+  "unidade/1920",
+  "unidade/1923",
+  "unidade/1944",
+  "unidade/1946",
+  "unidade/1949",
+  "unidade/1952",
+  "unidade/1959",
+  "unidade/1962",
+  "unidade/1968",
+  "unidade/1974",
+  "unidade/1978",
+  "unidade/207",
+  "unidade/232",
+  "unidade/239",
+  "unidade/24",
+  "unidade/25",
+  "unidade/2550",
+  "unidade/2552",
+  "unidade/2554",
+  "unidade/2562",
+  "unidade/2566",
+  "unidade/2569",
+  "unidade/2579",
+  "unidade/2582"
  ],
  "tr": [
   "civ/armenians",
@@ -461,7 +512,18 @@
   "civ/mongols",
   "civ/muisca",
   "civ/persians",
-  "civ/poles"
+  "civ/poles",
+  "civ/portuguese",
+  "civ/romans",
+  "civ/saracens",
+  "civ/saxons",
+  "civ/shu",
+  "civ/sicilians",
+  "civ/slavs",
+  "civ/spanish",
+  "civ/tatars",
+  "civ/teutons",
+  "civ/tupi"
  ],
  "zh": [
   "civ/armenians",
@@ -531,7 +593,14 @@
   "unidade/1126",
   "unidade/1129",
   "unidade/1132",
-  "unidade/1134"
+  "unidade/1134",
+  "unidade/1155",
+  "unidade/1225",
+  "unidade/1228",
+  "unidade/1231",
+  "unidade/1234",
+  "unidade/1263",
+  "unidade/1370"
  ],
  "zh-tw": [
   "civ/armenians",
@@ -572,6 +641,13 @@
   "civ/mongols",
   "civ/muisca",
   "civ/persians",
-  "civ/poles"
+  "civ/poles",
+  "civ/portuguese",
+  "civ/romans",
+  "civ/saracens",
+  "civ/saxons",
+  "civ/shu",
+  "civ/sicilians",
+  "civ/spanish"
  ]
 }

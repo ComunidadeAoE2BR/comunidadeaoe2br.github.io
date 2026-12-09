@@ -1,0 +1,90 @@
+{
+ "tipo": "civ",
+ "titulo": "Romans (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Romans_(Age_of_Empires_II)",
+ "visao": [
+  "Die Römer sind eine mediterrane europäische Zivilisation in Age of Empires II: Definitive Edition - Return of Rome und basieren auf dem Weströmischen Reich mit den Zentren Rom und Ravenna.",
+  "Die Römer traten erstmals in Age of Empires: The Rise of Rome als spielbare Zivilisation auf. Die östliche Fortsetzung ihres Reiches und ihrer Kultur wird in Age of Empires II durch die Byzantiner dargestellt. Sie gehören außerdem zu den Vorfahren der Italiener.",
+  "Die Römer gelten als Infanterie-Zivilisation und verfügen zusätzlich über sehr mächtige Skorpione sowie über eine schlagkräftige Marine und schwere Kavallerie. Ihre Infanterie erhält den doppelten Effekt der Rüstungsverbesserungen der Schmiede, was durch das Fehlen des Plattenpanzers ausgeglichen wird (dadurch hat ihre Infanterie im späten Spiel +1/0 Rüstung im Vergleich zu gewöhnlicher Infanterie). Statt Zugang zu den Verbesserungen zum Zweihandschwertkämpfer und zum Elitekämpfer zu haben, besitzen die Römer die letzte einzigartige Verbesserung für ihren Langschwertkämpfer, den Legionär, der als robustere Version des Elitekämpfers gesehen werden kann und viel günstiger vollständig zu verbessern ist. Ihre Kavallerie hat alle Verbesserungen, die sie für ihre Leichte Kavallerie und den Chevalier braucht, und mit dem Zenturio besitzt sie eine einzigartige Einheit, die die Kampfstärke von Einheiten der Milizlinie in der Nähe erhöht.",
+  "Ganz wie die Römer in Age of Empires: The Rise of Rome verfügen sie über sehr schlagkräftige Belagerungswaffen; es fehlen nur der Belagerungsonager und die Belagerungskanone. Besonders ihre Schweren Skorpione sind beim Gold viel günstiger und können dank der Ballisten schneller feuern (die auch ihrer Galeeren-Linie zugutekommen), was den katastrophalen Schießstand erheblich ausgleicht. Bei der Marine haben sie fast alle benötigten Verbesserungen, und ihre Galeeren-Linie hat mit den Ballisten nicht nur einen zusätzlichen Angriff, sondern ist auch widerstandsfähiger als die der meisten Zivilisationen. Ihre Mönche sind durchschnittlich: Zwar haben sie die Erlösung, um auf feindliche Belagerungskanonen zu antworten, doch das Fehlen der Heiligkeit bedeutet, dass sie leicht durch feindliche Belagerungswaffen sterben können, und das Fehlen der Theokratie lässt ihren Mönchen in der Imperialzeit nur sehr begrenzte Einsatzmöglichkeiten. Ihre Wirtschaft ist solide, da ihre Dorfbewohner 5 % schneller arbeiten und ihnen nur Steinbergbau und die Zwei-Mann-Säge fehlen.",
+  "Die Römer haben allerdings deutliche Schwächen. Ganz wie ihr Gegenstück aus Age of Empires: The Rise of Rome ist ihr Schießstand schrecklich; es fehlen Armschutz, Daumenring, Arbalestenschütze und Parthisches Manöver. Das Fehlen des Armschutzes schadet auch ihrer Galeeren-Linie, die zudem weniger beweglich ist, da ihnen das Trockendock fehlt. Ihre Milizlinie ist robuster, weil die Infanterie den doppelten Effekt der Rüstungsverbesserungen erhält. Daher setzen sie auf Qualität statt Quantität, ganz anders als ihre realen Gegner, die Goten. Auch ihre Kavallerie ist nicht perfekt, da ihr alle letzten Einheitenverbesserungen und jede regionale Einheit fehlen. Ihre einzigartige Burgeinheit füllt die Rolle des Paladins aus, mit dem zusätzlichen Vorteil des Aura-Effekts und dem Nachteil der Kosten. Ihre einzigartige Technologie der Imperialzeit, Comitatenses, ist ziemlich interessant, denn sie lässt ihre schweren Einheiten (die Linien der Schwertkämpfer, der Ritter und der Zenturios) 50 % schneller ausbilden und verleiht ihnen über 20 Sekunden einen zusätzlichen Schlag mit +5 Ansturmangriff, was das Thema Qualität statt Quantität erneut unterstreicht. Obendrein fehlt den Römern die Ketzerei, wodurch ihre verhältnismäßig teure Heereszusammensetzung anfällig für Bekehrung ist. Ihre Verteidigung ist etwas lückenhaft: Sie haben zwar Haupttürme, Architektur und Befestigte Wälle, doch es fehlen Schießscharten, Wehrgänge, Glühendes Geschoss und der Kanonenturm."
+ ],
+ "bonus": [
+  "#uu",
+  "Legionär: Robuste Infanterieeinheit. Ersetzt die Verbesserungen zum Zweihandschwertkämpfer und zum Elitekämpfer.",
+  "Zenturio: Schwere Kavallerieeinheit, die Angriffs- und Bewegungsgeschwindigkeit von Einheiten der Milizlinie in der Nähe erhöht.",
+  "#ut",
+  "Ballisten: Skorpione feuern 33 % schneller, die Galeeren-Linie hat +2 Angriff.",
+  "Comitatenses: Die Milizlinie, die Ritter-Linie und Zenturios werden 50 % schneller ausgebildet und erhalten über 20 Sekunden +5 Ansturmangriff.",
+  "#cb",
+  "Dorfbewohner sammeln, bauen und reparieren 5 % schneller.",
+  "Galeeren-Linie und Dromone +1/+1 Rüstung.",
+  "Infanterie erhält den doppelten Effekt der Rüstungsverbesserungen der Schmiede.",
+  "Skorpione kosten 50 % weniger Gold.",
+  "#tb",
+  "Die Mindestreichweite der Skorpion-Linie wird auf 1 verringert."
+ ],
+ "historia": [
+  "Beim Tod von Kaiser Theodosius I. im Jahr 395 n. Chr. wurde das Römische Reich zum letzten Mal in zwei Hälften geteilt. Unzählige Schwierigkeiten und Veränderungen betrafen in dieser Zeit Rom und Europa insgesamt. Jahrzehnte innerer Instabilität und Bürgerkriege hatten das Reich von innen ausgehöhlt, während die Wanderungen der Hunnen aus dem Osten eine Kettenreaktion auslösten, die Welle um Welle germanischer und alanischer Migranten an die römischen Grenzen am Rhein und an der Donau trieb. Bis 395 war Rom, obwohl es an jahrhundertelange militärische Überlegenheit gewöhnt war, schlecht gerüstet, diesen Bedrohungen zu begegnen. Die einst gewaltigen Grenzbefestigungen waren verfallen, die einst zahlreichen Legionen unterbezahlt und unterbesetzt, und das einst blühende Kaiserreich war verwüstet und dringend reformbedürftig. Das römische Heer war gezwungen, seine Verteidigungsstrategie zu ändern: Während es früher in der Lage gewesen war, alles jederzeit zu verteidigen, bestand die neue Strategie darin, die Grenzen mit einer Symbolstreitmacht zu halten und sich auf eine bewegliche Eliteeinheit als Reserve zu verlassen, die rasch auf jede Bedrohung reagieren konnte, welche die Grenze durchbrach. Erschwerend kam hinzu, dass sich viele von Roms nördlichen Nachbarn schon in den frühen 400er Jahren über die Grenze gedrängt und im römischen Gebiet niedergelassen hatten, sei es als feindliche Plünderer oder als verbündete Föderaten – Söldner, die das Reich im Austausch für Militärdienst mit Land und Geld versorgte. Diese Föderaten waren zwar in der Not nützlich, begannen aber, ein langfristiges Problem darzustellen. Oft unwillig, sich an römische Kultur und römisches Recht anzupassen, waren sie praktisch unabhängige Gemeinwesen, deren Loyalitäten nach Laune wechselten und die Roms Finanzen massiv belasteten. Verärgerte Föderaten konnten abtrünnig werden; die Westgoten gingen beispielsweise so weit, 410 Rom zu plündern und einen Großteil Galliens (des heutigen Frankreichs) an sich zu reißen. Im Laufe des 5. Jahrhunderts sah sich Rom einer neuen Bedrohung gegenüber: Das Hunnenreich – ein gewaltiger Zusammenschluss germanischer, alanischer und hunnischer Völkergruppen – hatte sich in Pannonien und Germanien festgesetzt und begann, die römischen Grenzen ständig zu überfallen. Dieser Rivale erreichte seinen Höhepunkt unter Attila, der große Teile des Ost- wie des Westreichs plünderte, ehe er nach Norditalien marschierte und Rom beinahe eroberte. Zeitgenössische Quellen schreiben dem amtierenden Papst Leo I. zu, eingegriffen und Attila zur Umkehr bewegt zu haben – obwohl Hunger und Seuchen in seinen Heeren im Verlauf des Feldzugs wohl stärkere Beweggründe waren als die Drohung göttlicher Vergeltung. Nach Attilas Tod im Jahr 453 n. Chr. zerfiel das Hunnenreich, wodurch das Machtgleichgewicht zwischen dem hunnischen Bündnis und Rom mit seinen wenigen germanischen Verbündeten zerbrach. Unfähige Herrscher, eine zusammenbrechende Wirtschaft und schwindende militärische Personalstärke machten es dem schwerer zu verteidigenden und ärmeren Weströmischen Reich unmöglich, einfallende Gruppen daran zu hindern, Reichsgebiet abzureißen. Während die Vandalen die Kornkammer des Reiches in Nordafrika an sich rissen, ließen ehrgeizige barbarische Feldherren am Kaiserhof ihre Muskeln spielen. Schließlich setzte ein germanischer Heerführer, Odoaker, 476 den letzten weströmischen Kaiser ab und beendete damit die Ära der römischen Herrschaft im Westen."
+ ],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Die Römer sind die einzige Zivilisation, deren Skorpione von der Ballistik profitieren.",
+    "Sie haben Zugang zur Brandstiftung.",
+    "Ihnen fehlt die gesamte Sprengfloß-Linie.",
+    "Mit Update 87863:",
+    "Die Römer sind für Ranglistenspiele freigeschaltet.",
+    "Der Zivilisationsbonus von +1 Angriff für die Galeeren-Linie wurde entfernt.",
+    "Der Zivilisationsbonus von +1/+1 Rüstung für Kriegsgaleeren und +2/+2 Rüstung für Galeonen und Dromonen wurde geändert in +1/+1 Rüstung für die Galeeren-Linie und Dromonen.",
+    "Der Effekt der Ballisten auf die Galeeren-Linie wurde von +33 % Angriffsgeschwindigkeit in +2 Angriff geändert; der Effekt auf Skorpione bleibt unverändert.",
+    "Die Formationsposition der Zenturios wurde hinter die Infanterieeinheiten statt vor sie verlegt.",
+    "Mit Update 93001 wurden die Lebenspunkte des Zenturios (nur nicht Elite) von 120 auf 110 verringert."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Der Aura-Effekt des Zenturios für schneller angreifende Einheiten der Milizlinie wurde von 25 % (33 %) auf 20 % verringert."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 125283 profitieren alle Skorpione von der Ballistik. Daher wurde der Bonus umformuliert."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 verlieren sie den Zugang zur Brandstiftung."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015 wurde der Zivilisationsbonus, dass Skorpione weniger Gold kosten, von -60 % auf -50 % verringert."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 wurden das Sprengfloß und der Brander ihrem Technologiebaum hinzugefügt."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Römer (der mit einem Aquila verzierte Schild) basiert auf Schildabzeichen der palatinischen Palastgarde (die die Prätorianer ersetzte) des späten Weströmischen Reiches, insbesondere der Jovianer und Herkulianer.",
+  "Das Bild der Benutzeroberfläche zeigt die ganzfigurige Marmorstatue des ersten römischen Kaisers Augustus Caesar aus dem 1. Jahrhundert n. Chr.",
+  "Obwohl sie mit der Content-Creator-Vorschau für Content Creator in Ranglistenspielen verfügbar gemacht worden waren, waren die Römer bei der Veröffentlichung zunächst nur in Einzelspieler- und nicht gewerteten Mehrspielerpartien spielbar. Am 26. Mai 2023 wurde angekündigt, dass sie im Juni 2023 auch in der Rangliste verfügbar sein würden. Am 28. Juni 2023 wurden die Römer zusammen mit Update 87863 in der Ranglisten-Ladder freigeschaltet.",
+  "Vor diesem Update war es auch nicht möglich, sie über die Option „Zufällige Zivilisation“ in nicht gewerteten Mehrspielerpartien zu erhalten.",
+  "Diese Zivilisation ist nach den Römern des ursprünglichen Age of Empires und den Byzantinern in Age of Empires II die dritte römische Zivilisation der Reihe.",
+  "Die Römer in Age of Empires II teilen viele Stärken und Schwächen mit ihrem Gegenstück aus dem ersten Spiel, da beide verhältnismäßig starke Infanterie, Marine und Belagerungswaffen sowie ordentliche Kavallerie haben. Ganz wie ihr Gegenstück aus Age of Empires haben auch die Römer in Age of Empires II verhältnismäßig schwache Einheitenoptionen am Schießstand.",
+  "Außerdem verwenden die Römer in Age of Empires II dasselbe Zivilisationsmusikthema wie ihre Gegenstücke aus dem ersten Spiel.",
+  "Das Modell des Weltwunders wurde vom Amphitheater wiederverwendet, während im Spiel auch ein eigenes Gebäude namens Kolosseum existiert.",
+  "Das Modell der Burg ähnelt einem Paar Torhäuser eines Castrums, die durch Wälle verbunden sind, wobei ein Torhaus ein Paar Türme mit außen gerundeten Mauern und das andere ein Paar rechteckiger Türme hat. Solche Burgen findet man überall in Europa, besonders an den fernen Grenzen des Reiches, etwa in Britannia (England) entlang des Hadrianswalls, in Hispania (Spanien), in Germania (Deutschland) usw.",
+  "Das Musikthema beginnt mit einem griechisch-römischen dudelsackähnlichen Instrument namens Aulos/Tibia. Es teilt dieses Thema mit den Römern aus Age of Empires, da beide Themen gleichzeitig eingeführt wurden.",
+  "Papst Leo I. ist der einzige im Szenario-Editor verfügbare Held, der thematisch den Römern (des Westens) zugeordnet ist."
+ ]
+}

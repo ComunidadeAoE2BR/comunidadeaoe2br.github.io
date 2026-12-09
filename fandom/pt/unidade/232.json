@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Woad Raider",
+ "url": "https://ageofempires.fandom.com/wiki/Woad_Raider",
+ "visao": [
+  "O Saqueador Azul é a unidade única dos Celtas em Age of Empires II. É uma unidade de infantaria veloz, com bônus de ataque contra Construções Padrão, que é produzida muito rapidamente.",
+  "Os Saqueadores Azuis podem ser aprimorados para Saqueadores Azuis de Elite na Idade Imperial.",
+  "O Saqueador Azul é a segunda unidade de infantaria mais rápida de todo o jogo, superado apenas pelo Guerreiro Águia de Elite com Escudeiros. Por isso, é muito eficaz como unidade de saque. Como a principal fraqueza da infantaria é a incapacidade de forçar combates, essa característica é muito útil, principalmente porque os Celtas não têm muitas outras opções rápidas boas. A variante comum tem atributos bastante parecidos com os do Espadachim; a variante de elite é mais comparável ao Campeão. Além da velocidade, os Saqueadores Azuis custam mais comida e um pouco mais de ouro, mas têm mais pontos de vida e mais ataque nos dois casos.",
+  "Graças ao ataque e aos pontos de vida elevados, eles se saem bem contra a maioria das unidades de infantaria, embora fiquem muito atrás da cavalaria e das variantes mais fortes de infantaria. Também são eficazes contra armas de cerco e úteis para destruir Trabucos inconvenientes.",
+  "Eles são um tanto frágeis contra outras infantarias únicas, principalmente Cavaleiros Teutões, Samurais, Guerreiros Jaguar, Obuchs, Espadachins Urumi e Legionários. Como unidades de infantaria, também sofrem contra a cavalaria pesada e contra arqueiros em massa."
+ ],
+ "historia": [
+  "O woad (pastel-dos-tintureiros) é uma planta encontrada nas Ilhas Britânicas da qual se extrai um pigmento azul. Os guerreiros celtas pintavam o corpo com esse pigmento antes da batalha para parecerem mais ferozes e intimidar os inimigos. Os guerreiros celtas faziam incursões em áreas mais desenvolvidas da Grã-Bretanha e da Europa desde a Antiguidade. Os escoceses, por exemplo, eram originalmente saqueadores irlandeses que tomaram dos pictos as terras do norte da Grã-Bretanha que se tornariam a Escócia. Quando os ingleses tentaram conquistar os celtas que habitavam a Irlanda, o País de Gales e a Escócia durante a Idade Média, os celtas ficaram em grande desvantagem diante dos cavaleiros ingleses montados. Os celtas recorriam com frequência a táticas de guerrilha, atacando povoados ingleses e se retirando antes da chegada dos exércitos ingleses. Saqueadores pintados com woad devastaram as regiões de fronteira. Um saqueador azul famoso foi William Wallace, da Escócia, que arrasou o norte da Inglaterra durante uma década."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Saqueadores Azuis são treinados em 16 segundos, movem-se com velocidade base de 1,03 e têm 0 de armadura perfurante.",
+    "Os Saqueadores Azuis (de Elite) têm 65 (80) pontos de vida e 8 (13) de ataque base.",
+    "Os Saqueadores Azuis custam 65 de comida e 25 de ouro.",
+    "Os Saqueadores Azuis se movem 15% mais rápido."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Os Saqueadores Azuis são treinados em 10 segundos e têm 1 de armadura perfurante.",
+    "Com o patch 1.0b, os Saqueadores Azuis se movem com velocidade base de 1,2.",
+    "Heresia introduzida."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Incêndio introduzido."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Rastreamento removido; em vez disso, toda a infantaria agora recebe +2 de Campo de Visão a partir da Idade Feudal."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 56005, os Saqueadores Azuis comuns (não de Elite) têm 10 de ataque."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, os Saqueadores Azuis (de Elite) têm 70 (85) pontos de vida e 11 (14) de ataque base."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935:",
+    "O custo do Saqueador Azul aumentou para 70 de comida e 25 de ouro.",
+    "A velocidade base de movimento do Saqueador Azul foi reduzida (1,2 → 1,17).",
+    "O ataque base do Saqueador Azul de Elite aumentou para 15.",
+    "Os Saqueadores Azuis se movem 15%/20% mais rápido na Idade dos Castelos/Idade Imperial."
+   ]
+  }
+ ],
+ "trivia": [
+  "Esta unidade é um anacronismo, pois o uso do woad como pintura facial era praticado pelos pictos cerca de 1.000 anos antes do período medieval. A seção de história do manual, que chama William Wallace de saqueador azul famoso, também é historicamente falsa e se baseia, na verdade, na representação do personagem no filme Coração Valente, que foi lançado e se tornou popular antes do lançamento de Age of Empires II: The Age of Kings.",
+  "Unidades historicamente apropriadas poderiam ser os kerns, infantaria leve da Irlanda medieval; os gallowglasses, infantaria pesada mercenária nórdico-gaélica da Escócia e da Irlanda da Alta Idade Média; ou os hobelars, cavalaria leve da Irlanda do fim da Idade Média (usados como mercenários pelos dois lados das Guerras de Independência da Escócia).",
+  "Age of Empires III: Definitive Edition tem unidades escocesas semelhantes, como o Clansman e o Gallowglass, além do Cavaleiro Irlandês.",
+  "Em Age of Empires IV: Raiders of the North, os escoceses podem treinar o Cateran, que é parecido com o Saqueador Azul, porém mais apropriado historicamente, além do Gallowglass, como unidades únicas.",
+  "O Saqueador Azul (de Elite) empata com o Condotiero celta como a segunda unidade de infantaria mais rápida do jogo, atrás apenas do Guerreiro Águia de Elite com Escudeiros."
+ ]
+}

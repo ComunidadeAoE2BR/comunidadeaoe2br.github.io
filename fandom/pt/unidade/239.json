@@ -1,0 +1,80 @@
+{
+ "tipo": "unidade",
+ "titulo": "War Elephant (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/War_Elephant_(Age_of_Empires_II)",
+ "visao": [
+  "O Elefante de Guerra é uma unidade única dos Persas em Age of Empires II: The Age of Kings. É uma unidade de cavalaria lenta, mas muito poderosa e resistente, com bônus de ataque contra construções. Também é uma unidade de elefante. Os Elefantes de Guerra causam dano de pisoteio.",
+  "Os Elefantes de Guerra podem ser aprimorados para Elefantes de Guerra de Elite na Idade Imperial.",
+  "Os Elefantes de Guerra estão entre as unidades mais resistentes do jogo, com 620 pontos de vida totalmente aprimorados (mais de três vezes os pontos de vida de um Paladino), além de ataque corpo a corpo elevado (24) e dano de pisoteio. Esses fatores combinados fazem dela a unidade mais eficiente em população do jogo. No entanto, eles se movem devagar e, por isso, são vulneráveis a unidades que causam dano à distância. Mesmo contra unidades corpo a corpo, eles muitas vezes têm dificuldade de forçar um combate, pois até a infantaria consegue fugir dos Elefantes de Guerra. Também são uma das unidades mais caras do jogo, com um tempo de treinamento muito alto para uma unidade do Castelo. Piqueiros inimigos podem derrotá-los com boa relação de custo, embora seja preciso um grupo grande para derrubá-los. A baixa velocidade também os deixa vulneráveis a Arqueiros Montados, embora os arqueiros demorem a matá-los por causa dos pontos de vida altos e da boa armadura perfurante. Os Mamelucos, com a alta velocidade e o bônus contra cavalaria, são um método eficaz de enfrentar Elefantes de Guerra.",
+  "Como são grandes, se movem devagar e só têm ataque corpo a corpo, as armas de cerco podem ser eficazes. Os Escorpiões, em particular, causam +6 (+8 contra os pesados) de dano bônus aos Elefantes de Guerra. As Manganelas são eficazes contra eles, porque os enormes elefantes mal conseguem desviar dos projéteis. O Elefante de Guerra tem resistência suficiente para às vezes chegar até o cerco, então esse cerco deve sempre ser protegido por Piqueiros. Eles podem ser convertidos por Monges inimigos, e os Persas não têm acesso a Heresia, por isso devem sempre ser levados junto de unidades à distância ou de Cavalaria Ligeira. Os Kamayuks também trocam bem em custo com os Elefantes de Guerra. Além disso, os Camelos Flamejantes causam dano bônus contra unidades de elefante, para um total de 200 de dano (antes de considerar armadura e distância da explosão), e por isso são extremamente letais contra grupos compactos de Elefantes de Guerra.",
+  "Todos esses fatores fazem do Elefante de Guerra uma das unidades únicas mais situacionais do jogo. Porém, se as unidades específicas necessárias para enfrentá-lo forem neutralizadas, os Elefantes de Guerra são praticamente imbatíveis. Isso, somado à alta resistência, os torna excelentes para batalhas campais. Também os ajuda a derrubar construções e defesas, às quais são praticamente imunes."
+ ],
+ "historia": [
+  "A última civilização do Oriente Médio a empregar elefantes de guerra foi a Pérsia, que obteve seus elefantes da Índia. O elefante de guerra era um complemento poderoso para um exército, principalmente contra tropas sem experiência com eles. Eram muito difíceis de matar, mas também continuavam difíceis de controlar. Se conseguissem ser dirigidos contra uma formação inimiga, as tropas inimigas quase sempre recuavam em desordem."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Os Elefantes de Guerra custam 200 de comida e 75 de ouro, têm 4 (5) de Campo de Visão, velocidade 0,6, são treinados em 31 segundos e têm níveis normais de resistência à conversão.",
+    "Apenas os Elefantes de Guerra de Elite causam dano de pisoteio.",
+    "Os Elefantes de Guerra (de Elite) têm 7 (10) de ataque contra Todas as Construções e Defesas de Pedra."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Mahouts introduzida. Aumenta a velocidade em 30% (para 0,78 sem Pecuária)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Agora tanto os Elefantes de Guerra comuns quanto os de Elite causam dano de pisoteio."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 50292, os Elefantes de Guerra custam 170 de comida e 85 de ouro e são treinados em 25 segundos."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Com a atualização 87863, os Elefantes de Guerra (de Elite) têm 7 (8) de Campo de Visão."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 95810,",
+    "Mahouts removida. A velocidade do Elefante de Guerra aumentou em 33% (de 0,6 para 0,8).",
+    "Os Elefantes de Guerra (de Elite) têm 30 de ataque contra Todas as Construções e Defesas de Pedra.",
+    "O custo do aprimoramento para Elefante de Guerra de Elite foi reduzido de 1.600 de comida e 1.200 de ouro para 1.350 de comida e 800 de ouro."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 125283, os Elefantes de Guerra (de Elite) têm nível 2 de resistência à conversão."
+   ]
+  }
+ ],
+ "trivia": [
+  "Com 620, os Elefantes de Guerra de Elite têm de longe os maiores pontos de vida entre todas as unidades.",
+  "Com 20, os Elefantes de Guerra de Elite têm o maior ataque base entre todas as unidades fora da seção de cerco e pólvora.",
+  "Esta versão do Elefante de Guerra (assim como a linha do Elefante Blindado) é a única de toda a série que não tem um cavaleiro montado.",
+  "O ícone da unidade tem um buraco aberto no tecido do “jhul” nas costas dela.",
+  "Desde a atualização 37650, cabeças de elefante aparecem espiando para fora dos Navios de Transporte carregados com 10 Elefantes de Guerra ou outras unidades de elefante.",
+  "O Império Persa não usava elefantes de guerra na época das campanhas de Saladino e Barbarossa. No entanto, é verdade que o exército corásmio usou elefantes de guerra contra os mongóis quando estes invadiram Samarcanda; os mongóis os derrotaram usando catapultas.",
+  "Historicamente, os elefantes de guerra foram usados principalmente pelos persas sassânidas, mas seu uso morreu na região com a conquista muçulmana. O uso foi quase inexistente fora da Índia e do Sudeste Asiático, e apenas alguns Estados persianizados durante a Idade Média (como os saféridas, gaznévidas, gúridas, corásmios e timúridas) os usaram em casos muito específicos, como a Batalha de Ancara.",
+  "Apesar da afirmação do manual de que os persas “obtiveram seus elefantes da Índia”, a própria unidade parece representar um elefante africano, como indicam as orelhas grandes e a testa inclinada, que não dá à cabeça um aspecto de cúpula. Os elefantes africanos têm orelhas maiores que as dos elefantes indianos. Isso é um descuido dos desenvolvedores ou uma decisão de design intencional, já que os elefantes africanos são mais reconhecíveis para a maioria dos jogadores americanos que os elefantes asiáticos.",
+  "Na versão em mod anterior a Age of Empires II HD: The Forgotten, o sprite do Arqueiro a Elefante dos indianos era uma modificação do Elefante de Guerra persa, mas recebeu um sprite exclusivo (baseado em um elefante asiático) a partir da versão HD Edition.",
+  "Embora os elefantes africanos (nos quais os Elefantes de Guerra se baseiam) sejam maiores que os asiáticos, as unidades baseadas em elefantes asiáticos (Elefante de Batalha e Elefante Balista) têm aproximadamente o mesmo tamanho que os Elefantes de Guerra.",
+  "Como se pode ver neste vídeo, os Elefantes de Guerra têm tamanho de colisão de 0,25, o mesmo do Cavaleiro.",
+  "O aprimoramento para Elefante de Guerra de Elite foi o aprimoramento mais caro de Age of Empires II desde o lançamento original de The Age of Kings até o lançamento de The Mountain Royals. Desde a atualização 95810, o aprimoramento mais caro é o Onagro de Cerco.",
+  "O Elefante de Guerra é uma unidade muito eficaz em termos de espaço de população (também chamado de eficiência de população), pois a unidade é individualmente mais forte que qualquer outra do jogo, o que é muito importante em jogos bem avançados (especialmente partidas em equipe), em que a maioria dos jogadores está com uma população de mais de 100 Aldeões, o que deixa o espaço para unidades de contra-ataque muito mais limitado. Para derrotar o Elefante de Guerra de Elite, é preciso superá-lo muito em número (Elefantes de Guerra de Elite totalmente aprimorados matam Alabardeiros em três golpes).",
+  "Embora isso não possa ocorrer em uma partida normal, os Elefantes de Guerra são afetados por várias tecnologias únicas que afetam os Elefantes de Batalha, como Aço Wootz, Chatras, Espadas de Presa, Howdah e Corpo Médico."
+ ]
+}
