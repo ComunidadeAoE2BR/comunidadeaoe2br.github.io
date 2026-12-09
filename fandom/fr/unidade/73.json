@@ -1,0 +1,70 @@
+{
+ "tipo": "unidade",
+ "titulo": "Chu Ko Nu (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Chu_Ko_Nu_(Age_of_Empires_II)",
+ "visao": [
+  "Le Chu Ko Nu est une unité unique des Chinois dans Age of Empires II. C'est un archer à pied qui tire plusieurs flèches en succession rapide.",
+  "Seule la première flèche inflige cependant les dégâts complets. Toutes les autres flèches tirées infligent 3 de dégâts perforants et 0 de dégâts de mêlée ; ce n'est pas la même chose que de n'infliger aucun dégât de mêlée. Il en résulte des dégâts supplémentaires contre les béliers, dont l'armure de mêlée est négative. Un Chu Ko Nu normal tire trois flèches par volée, et un Chu Ko Nu d'élite en tire cinq.",
+  "Les Chu Ko Nu peuvent être améliorés en Chu Ko Nu d'élite à l'Âge impérial.",
+  "Les Chu Ko Nu coûtent plus de bois que les Arbalétriers lourds, mais moins d'or. On les utilise généralement en combinaison avec des Hallebardiers et de la Cavalerie légère comme soutien de première ligne, et avec des Béliers de siège contre les bâtiments. Ils sont corrects contre les bâtiments non défensifs et excellents contre la plupart des unités. Les unités sans aucune armure perforante (comme les Moines) ou à armure de mêlée négative (comme les béliers) sont particulièrement vulnérables aux projectiles supplémentaires.",
+  "Le Chu Ko Nu, à la manière des Kipchaks, a la particularité de se comporter encore assez bien contre les unités résistantes aux archers. En effet, même si les unités résistantes aux archers (comme les Tirailleurs d'élite) peuvent survivre aux tirs d'archers grâce à leur armure perforante, le grand nombre de flèches tirées par le Chu Ko Nu (surtout d'élite) inflige tout de même des dégâts considérables. Ils devraient néanmoins essayer d'éviter les unités anti-archers si possible, et leur affrontement est particulièrement défavorable contre les Huskarls et les Ghulams. La plupart des autres archers ont une portée de plus que les Chu Ko Nu et peuvent les harceler en tirant puis en reculant. Les Chu Ko Nu, eux, ne sont pas doués pour cette tactique, à cause du fonctionnement de leurs tirs multiples en matière de rechargement et de leur long délai d'attaque.",
+  "Les meilleurs contres du Chu Ko Nu sont les archers à plus longue portée, les Huskarls, les Ghulams ou les armes de siège qui infligent des dégâts de zone."
+ ],
+ "historia": [
+  "L'arbalète fut inventée en Chine dans l'Antiquité, et le chu ko nu était une arbalète améliorée inventée là-bas pendant le Moyen Âge européen. Le chu ko nu était une sorte d'arbalète semi-automatique. Il était équipé d'un magasin de carreaux. Lorsque l'opérateur tirait la corde en arrière, un nouveau carreau était automatiquement chargé. Quand la corde atteignait sa limite, l'arme tirait automatiquement. L'opérateur tirait en arrière aussi vite que possible pour maintenir une cadence de tir rapide. Les faiblesses de l'arme étaient sa courte portée et sa puissance moindre comparée aux grandes arbalètes à tir unique."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Chu Ko Nu non élite sont entraînés en 19 secondes.",
+    "Les Chu Ko Nu d'élite ont une attaque perforante de base de 8.",
+    "L'amélioration Chu Ko Nu d'élite a un coût de base de 950 de nourriture, 950 d'or."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Chu Ko Nu gagnent un bonus d'attaque de +2 contre les Lanciers.",
+    "Les projectiles principal et secondaires infligent en plus 0 de dégâts de mêlée (soit +3 de dégâts contre les béliers à –3 d'armure de mêlée).",
+    "Introduction de la Bague de pouce.",
+    "Introduction de la Propulsion."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Chu Ko Nu non élite sont entraînés en 16 secondes."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 50292, les Chu Ko Nu ajoutent le bon nombre de projectiles supplémentaires aux fortifications lorsqu'ils y sont en garnison."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935 :",
+    "Les Chu Ko Nu d'élite ont une attaque perforante de base de 10.",
+    "L'amélioration Chu Ko Nu d'élite a un coût de base de 1 300 de nourriture, 1 300 d'or.",
+    "Ne profitent plus de la Propulsion."
+   ]
+  }
+ ],
+ "trivia": [
+  "Le nom Chu Ko Nu (諸葛弩), aussi romanisé Zhūgě Nǔ, signifie littéralement « arbalète de Zhuge ». Zhuge Liang était un célèbre stratège et tacticien qui vécut et mourut à l'époque des Trois Royaumes chinois. Les Chinois l'appellent toutefois plus couramment Lian Nu (連弩), ce qui se traduit littéralement par « arbalète à répétition ».",
+  "« Le Zhuge Nu est une petite arme pratique que même le lettré confucéen ou les femmes du palais peuvent utiliser pour se défendre... Elle tire faiblement, il faut donc enduire les fléchettes de poison. Une fois les fléchettes enduites de « poison tue-tigre », on peut tirer sur un cheval ou un homme et, tant que l'on fait couler le sang, l'adversaire meurt immédiatement. L'inconvénient de l'arme est sa portée très limitée. » - extrait du Gujin Tushu Jicheng, l'Encyclopédie impériale (dynastie Qing).",
+  "Les plus anciennes platines d'arbalète en métal et les plus anciens carreaux d'arbalète se trouvent bien au Shandong, en Chine, et datent d'environ 650 av. J.-C. ; toutefois, des indices linguistiques laissent penser que les arbalètes auraient pu être inventées par d'anciens locuteurs austroasiatiques.",
+  "Malgré son nom, le Chu Ko Nu n'a pas été inventé par Zhuge : il était utilisé environ deux cents ans avant sa naissance. Il est cependant probable qu'il en ait amélioré la conception pour en faire une arme de guerre plus efficace.",
+  "Le véritable Chu Ko Nu avait une cadence de tir d'environ deux flèches toutes les trois secondes, ce qui en faisait l'arme à la cadence la plus rapide jamais conçue jusqu'à l'invention de la mitrailleuse Gatling 1 800 ans plus tard.",
+  "À cause d'une particularité du moteur concernant les projectiles dupliqués et de la conception du projectile de flèche, les flèches du Chu Ko Nu infligent 0 de dégâts de mêlée, et les supplémentaires infligent 3 de dégâts perforants. Normalement, cela ne change rien, mais comme les Béliers ont -3 d'armure de mêlée, chaque flèche inflige en fait 3 et non 1 de dégâts aux Béliers. Cela fait du Chu Ko Nu l'une des meilleures unités anti-Bélier du jeu : un Chu Ko Nu d'élite peut infliger 15 de dégâts par volée à distance aux béliers.",
+  "Historiquement, les auteurs militaires chinois considéraient les arbalètes à répétition comme trop faibles pour le combat, plutôt comme une arme de défense domestique contre la faune. Néanmoins, on a signalé l'emploi d'arbalètes à répétition jusqu'à la première guerre sino-japonaise de 1894.",
+  "Avant Return of Rome, l'amélioration d'élite avait le deuxième plus haut coût en or parmi les unités uniques (valeur de base), soit 950. Seule l'amélioration Éléphant de guerre d'élite coûte plus d'or, avec 1 200. Le bonus de civilisation des Chinois ramène toutefois le coût à 760.",
+  "Depuis The Mountain Royals, l'amélioration d'élite du Chu Ko Nu devient la plus chère en or à valeur de base. Leur bonus de civilisation ramène désormais le coût en or à 807, ce qui est le troisième plus cher de toutes les améliorations d'unités uniques en or.",
+  "Même si la cible se tient juste devant un Chu Ko Nu, celui-ci peut quand même rater avec chaque flèche de la volée.",
+  "Avec 14 d'attaque, un Chu Ko Nu d'élite entièrement amélioré a l'attaque la plus élevée de tous les archers à pied, ainsi que la deuxième attaque la plus élevée de toutes les unités à distance hors catégories siège et poudre (derrière seulement l'Arambai d'élite, avec 15 d'attaque).",
+  "Le Chu Ko Nu est l'unité qui profite le plus de la Bague de pouce en amélioration de cadence de tir, à 25 %."
+ ]
+}

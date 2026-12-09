@@ -1,0 +1,72 @@
+{
+ "tipo": "unidade",
+ "titulo": "Berserk (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Berserk_(Age_of_Empires_II)",
+ "visao": [
+  "Le Berserker est l'unité unique du Château des Vikings dans Age of Empires II: The Age of Kings. C'est une unité d'infanterie lourde dotée d'une capacité de régénération.",
+  "Les Berserkers peuvent être améliorés en Berserkers d'élite à l'Âge impérial.",
+  "Le Berserker est une unité d'infanterie lourde armée d'une hache et d'un bouclier, capable de régénérer 40 points de vie par minute. Cela lui permet de tenir longtemps entre les combats et le rend efficace dans les batailles rangées. Comme la plupart des fantassins, les Berserkers ont un petit bonus d'attaque contre les bâtiments standard et l'infanterie de choc. Le bonus de civilisation des Vikings leur donne +20 % de points de vie : un Berserker aura donc 65 points de vie, 14 d'attaque et 3/3 d'armure à l'Âge des châteaux. Un Berserker d'élite aura 74 points de vie, 18 d'attaque et 5/5 d'armure une fois toutes les améliorations obtenues. Ils ont aussi une bonne vitesse pour une unité d'infanterie, ce qui les rend corrects pour combattre de petits groupes d'archers à pied.",
+  "Sur les cartes terrestres, un joueur viking doit choisir entre entraîner des Berserkers d'élite ou des Champions. Vu les coûts d'amélioration des deux unités et le rôle qu'elles remplissent, il n'est pas pratique d'entraîner les deux. Les avantages du Berserker sur la lignée du Milicien résident dans sa régénération et sa vitesse. En contrepartie, il a moins de points de vie, moins d'armure perforante (à cause des Jaques), coûte 15 de nourriture de plus (même si le coût en or est le même) et est plus difficile à produire en masse dans les Châteaux que dans les Casernes. La lignée du Milicien viking a de meilleurs points de vie que les Berserkers, puisque les deux unités profitent également du bonus de points de vie des Vikings, mais les Berserkers ont tout de même plus de points de vie que la lignée du Milicien des autres civilisations, hormis les Arméniens. Les deux lignées, ainsi que celle du Lancier, profitent aussi également des Chefs de tribu.",
+  "Les Berserkers partagent toutes les faiblesses de la plupart des fantassins, mais à un moindre degré. Ils peuvent rattraper les archers à pied, mais il ne faut pas pour autant les utiliser contre eux, surtout dans les batailles de masse. Les Canonniers à main et les Frondeurs dévastent absolument les Berserkers. Des Scorpions en masse peuvent aussi leur infliger des pertes énormes. Les Samouraïs (contrairement aux Champions) et les Guerriers jaguar sont les unités de mêlée qui menacent les Berserkers. Les Cataphractaires contrent aussi les Berserkers. Comme contre presque toutes les unités de mêlée, les Chevaliers teutoniques et les Boyards sont également efficaces contre les Berserkers, bien que la lenteur des premiers soit encore plus flagrante face à la vitesse du Berserker. Les Berserkers devraient éviter les batailles contre les Leitis, car leur attaque ignore l'armure de mêlée, mais leur régénération peut leur donner un léger avantage. Cependant, l'attaque des Leitis peut être très dévastatrice avec les 4 reliques collectées, infligeant 22 de dégâts par coup. Malgré l'avantage de la régénération, un combat prolongé contre des Obuchs peut laisser les Berserkers exposés aux attaques d'autres unités, surtout des archers, car les attaques de l'Obuch retirent de l'armure. De plus, les Berserkers sont à peu près à égalité avec les Obuchs à nombre égal, alors que ces derniers sont moins chers. Les Monaspas peuvent rapidement submerger les Berserkers grâce à leur forte attaque en masse, et leur propre régénération les aide à durer plus longtemps. La régénération ne suffit pas à surmonter les dégâts de saignement du Liao dao. Les Liao dao sont donc extrêmement efficaces contre les Berserkers."
+ ],
+ "historia": [
+  "À la fin du VIIIe siècle, des pillards des mers vikings venus de Scandinavie apparurent soudainement en Europe du Nord. Ils attaquèrent et pillèrent les communautés côtières pendant les 150 années suivantes. L'essentiel des progrès accomplis par Charlemagne pour unir l'Europe du Nord et amorcer une renaissance de la civilisation fut effacé par le chaos qu'ils provoquèrent. Les Vikings étaient connus pour leur grand talent de marins et leur férocité au combat. Des témoins affirmaient que les guerriers vikings devenaient parfois « berserks » et attaquaient avec un zèle presque inhumain, inconscients de tout danger. Un tel comportement était terrifiant à voir et très difficile à endurer. La capacité de sombrer dans la folie du combat était un atout puissant à une époque de superstition généralisée."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Berserkers ont 48 PV (60 pour l'élite) et régénèrent 20 PV/minute.",
+    "Les Berserkers (d'élite) sont entraînés en 16 secondes.",
+    "Les Berserkers (d'élite) se déplacent à une vitesse de 0,9.",
+    "Les Berserkers ont 0/0 d'armure.",
+    "Les Berserkers ont 9 d'attaque.",
+    "Les Berserkers coûtent 65 de nourriture, 25 d'or.",
+    "L'amélioration Berserker d'élite coûte 1 300 de nourriture, 550 d'or.",
+    "Le bonus de civilisation des Vikings donne aux Berserkers (d'élite) +15 %/+20 % de PV à l'Âge des châteaux/Âge impérial."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Berserkers ont 1 d'armure perforante.",
+    "Introduction de Berserkergang.",
+    "Avec le patch 1.0b, les Berserkers se déplacent à une vitesse de 1,05."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Berserkers ont 54 PV (62 pour l'élite).",
+    "Les Berserkers (d'élite) sont entraînés en 14 secondes.",
+    "Introduction des Chefs de tribu."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005, les Berserkers ont 12 d'attaque et 1 d'armure de mêlée, les Berserkers d'élite sont entraînés en 12 secondes, et l'amélioration Berserker d'élite coûte 1 075 de nourriture, 475 d'or.",
+    "Le bonus de civilisation des Vikings donne aux Berserkers +20 % de points de vie. En effet secondaire, les points de vie de la version d'élite passent de 75 à 74."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, Berserkergang a été supprimée et la vitesse de régénération du Berserker (d'élite) est passée à 40 PV/minute. En d'autres termes, Berserkergang est devenue gratuite dès le début de la partie."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Berserkers coûtent 65 de nourriture, 20 d'or."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bien que les guerriers vikings n'aient jamais porté de casques à cornes, les Berserkers sont représentés avec des casques à cornes, très probablement parce qu'ils seraient ainsi plus reconnaissables. Les casques à cornes n'étaient utilisés par les Vikings que lors de certains rituels religieux.",
+  "Selon les légendes, les berserkers vikings portaient peu ou pas d'armure ni de vêtements, et partaient au combat vêtus seulement de peaux d'ours ou de loup.",
+  "Les Berserkers ont été les premières unités dotées d'une capacité de régénération (dans The Age of Kings). Par la suite, d'autres unités les ont rejoints, comme les héros (depuis The Conquerors), les unités de chameaux berbères avec les Chameaux du Maghreb recherchés, les Villageois polonais, les navires bengalis, les unités d'éléphants dravidiennes avec le Corps médical recherché, la cavalerie géorgienne et l'infanterie wu. Les structures défensives jurchen se régénèrent aussi avec les Bastions fortifiés recherchés.",
+  "Le calcul d'origine du bonus de points de vie de l'infanterie viking était échelonné par âge, à partir de l'Âge féodal. Les Berserkers avaient 75 points de vie avant la mise à jour 56005, à cause de l'arrondi après chaque âge. Depuis la mise à jour 56005, les Berserkers ont 62 × 1,2 = 74,4 (arrondi à 74) points de vie, soit 1 point de vie de moins.",
+  "Le Berserker de The Forgotten était unique en ce que ses deux technologies uniques l'affectaient exclusivement. Dans The African Kingdoms, les Chefs de tribu ont été modifiés pour affecter toute l'infanterie."
+ ]
+}

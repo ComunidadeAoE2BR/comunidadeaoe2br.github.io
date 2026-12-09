@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champion",
+ "url": "https://ageofempires.fandom.com/wiki/Champion",
+ "visao": [
+  "El Campeón es una unidad de infantería de Age of Empires II que se puede mejorar desde el Espadachín de mandoble en los Cuarteles en la Edad Imperial. Es el nivel final de la línea de la Milicia."
+ ],
+ "historia": [
+  "Entre los mejores espadachines había unos pocos que, por su renombre en el campo de batalla y en los torneos, alcanzaron la condición de campeón. Estos hombres se convertían en jefes de guerra y ascendían en la escala social gracias a unas habilidades tan apreciadas en la época. Los señores tenían campeones a su servicio por prestigio y porque en ocasiones se recurría a combates escenificados entre guerreros de élite para resolver disputas. Tener a un gran campeón a sueldo o como vasallo era el equivalente medieval a tener un buen abogado. Los campeones eran guerreros profesionales que también podían pertenecer a la nobleza. Un campeón de éxito podía ganar un título nobiliario mediante victorias en torneos, honores de batalla o matrimonio. Un caballero menor de Inglaterra llamado John Marshal tuvo tanto éxito en los torneos que ascendió hasta convertirse en un noble de alto rango y gran riqueza gracias a los premios y a sucesivos matrimonios con admiradoras adineradas."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Campeones tienen +3 de ataque contra edificios estándar.",
+    "Los Campeones tienen 0 de armadura perforante, 13 de ataque y 0,9 de velocidad, y cuestan 60 de comida y 20 de oro.",
+    "El tiempo de investigación de la mejora a Campeón es de 100 segundos."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Campeones tienen +6 de ataque contra infantería de choque.",
+    "Los Campeones tienen 1 de armadura perforante."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Campeones tienen +4 de ataque contra edificios estándar.",
+    "Los Campeones tienen +8 de ataque contra infantería de choque.",
+    "Incas: El Campeón está disponible."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Se introduce Suministros."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058:",
+    "El tiempo de investigación del Campeón es de 85 segundos.",
+    "Se introduce Gambesones. Requiere investigar Suministros primero."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935:",
+    "Se elimina Suministros.",
+    "Gambesones no tiene ningún requisito previo.",
+    "Los Campeones tienen 14 de ataque y 0,96 de velocidad, y cuestan 50 de comida y 20 de oro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Incas: Con la actualización 169123, pierden el acceso al Campeón."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, los Campeones tienen +9 de ataque contra infantería de choque."
+   ]
+  }
+ ],
+ "trivia": [
+  "La línea de la Milicia es la única línea de unidades del juego con más de tres etapas simultáneas.",
+  "Debido a un pequeño error gráfico, antes de la Definitive Edition el Campeón podía parecer empuñar dos espadas a la vez según el ángulo de rotación de la unidad.",
+  "En la alfa, el Campeón estaba en una línea distinta a la del Hombre de armas.",
+  "Los Campeones japoneses tienen el segundo ataque más rápido de todas las unidades de infantería, con un tiempo de recarga de 1,5, solo por detrás del Samurai y del Condotiero japonés, con un tiempo de recarga de 1,425.",
+  "Durante la beta, los Malayos tenían acceso a los Campeones pero carecían de Arm. placas de malla, y los Vietnamitas carecían de ellos.",
+  "Todas las civilizaciones con los conjuntos de arquitectura de Europa occidental y mediterránea tienen acceso a los Campeones (o a un equivalente similar en el caso de los Romanos, que pueden mejorar sus Soldados con espada larga a Legionarios).",
+  "Los Campeones malíes se suelen llamar \"Champskarls\" porque su bonificación de civilización da a su línea de unidades de Milicia una armadura perforante relativamente alta.",
+  "Según Sandy Petersen, durante el desarrollo estaban esperando a que el departamento de arte produjera el arte del Campeón y sintieron que los artistas lo iban posponiendo, así que hicieron que un programador pusiera una \"H\" flotante sobre la unidad. Cuando los artistas la vieron, se quedaron hasta tarde en el estudio para arreglarlo."
+ ]
+}

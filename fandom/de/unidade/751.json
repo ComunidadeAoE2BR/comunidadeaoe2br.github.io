@@ -1,0 +1,108 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Scout (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Scout_(Age_of_Empires_II)",
+ "visao": [
+  "Der Adlerspäher ist eine Infanterie-Späher-Einheit in Age of Empires II HD: The Forgotten, die in der Kaserne ausgebildet werden kann, sobald die Feudalzeit erreicht ist. Er ist eine regionale Einheit, die nur den Azteken und Maya zur Verfügung steht.",
+  "Bei seiner Einführung übernahm er das alte Design des Adlerkriegers, während der Adlerkrieger selbst und sein Elite-Gegenstück ein neues Design erhielten.",
+  "Die Adler-Linie ersetzt bei den indianischen Zivilisationen die Kavallerie. Daher ist der Adlerspäher (in The Conquerors der Adlerkrieger) für sie die Erkundungseinheit. Der Adlerspäher zu Spielbeginn startet in der Einheitenhaltung Stellung halten. Alle Adlerspäher haben eine besondere, umschaltbare Fähigkeit Automatisches Erkunden. Adlerspäher können außerdem keine scheuen jagdbaren Tiere wie Rotwild angreifen, was vor einem Update[Wann?] nur eine Einschränkung des Adlerspähers zu Spielbeginn war.",
+  "Adlerspäher bewegen sich schnell, haben eine große Sichtweite, Bekehrungswiderstand und einen Angriffsbonus gegen Mönche. Sie haben außerdem einen Angriffsbonus gegen Belagerungswaffen und einen kleinen Bonus gegen Kavallerie (in der Ritterzeit), doch fast jede andere Infanterieeinheit verursacht Bonusschaden gegen Adlerspäher. Im Wesentlichen helfen sie, den Mangel der Azteken und Maya an Kavallerie auszugleichen.",
+  "Bei seiner Einführung in The Forgotten war der Adlerspäher nur in der Ritterzeit verfügbar. Das wurde in The African Kingdoms geändert, um den indianischen Zivilisationen in der Feudalzeit einen Ersatz für den Berittenen Späher zu geben.",
+  "In der Dunklen Zeit bewegen sich Adlerspäher etwas langsamer, haben aber mehr Sicht als (nicht mit den Mongolen verbündete) Berittene Späher und Kamelspäher. In Kombination sind Adlerspäher die besten Späher der Dunklen Zeit. Sie haben außerdem sehr gute Kampfwerte, mit denen sie bei Bedarf die beiden anderen Späher und Dorfbewohner besiegen. Das ist einer der Gründe, warum die indianischen Zivilisationen in der Dunklen Zeit und der frühen Feudalzeit als großartig gelten.",
+  "In der Feudalzeit erhält der Adlerspäher im Gegensatz zum Berittenen Späher keinen Kampfvorteil, bekommt aber insgesamt +3 Sichtweite. Er ist deutlich langsamer als der Berittene Späher, aber viel schwerer zu kontern, da es keine billige oder leicht zu produzierende Konter-Einheit für ihn gibt. Um dem entgegenzuwirken, werden Adlerspäher sehr langsam ausgebildet. Folglich braucht der Spieler für einen Adler-Rush mindestens zwei Kasernen. Das klingt nach viel, kostet aber dasselbe wie eine Kaserne und ein Stall, die ein Spieler, der einen Späher-Rush durchführt, ohnehin baut (außer bei den Khmer und Kumanen).",
+  "Da indianische Zivilisationen Adlerspäher statt eines Berittenen Spähers haben, funktioniert das Erkunden der Karte für diese Zivilisationen anders, denn Adlerspäher sind langsamer, haben aber eine große Sichtweite. Wie bei allen anderen Infanterieeinheiten ist es wichtig, Knappen zu erforschen, und Fährtenlesen wird in der Feudalzeit kostenlos erforscht, wodurch das Erkunden noch besser wird.",
+  "Die Aufrüstung zum Adlerkrieger bringt, obwohl billig, nur wenig Verbesserung (+5 TP, +1 Durchschlagsrüstung, +0,05 Geschwindigkeit und +1 Angriff gegen alle berittenen Einheiten). Daher sollte sie zugunsten der Ausbildung von Truppen und der Erforschung von Technologien mit breiterem Nutzen, wie Knappen oder Kettenpanzer, aufgeschoben werden.",
+  "In The Forgotten konnten Adlerspäher erst ab der Ritterzeit ausgebildet werden, daher war es wichtig, beim Erkunden oder in einem Kampf vorsichtig zu sein, um ihn nicht zu verlieren.",
+  "Wegen des Mangels an Kontern in der Feudalzeit dauert die Ausbildung des Adlerspähers 50 Sekunden. Sobald die Ritterzeit erreicht ist, sinkt die Ausbildungszeit auf 35 Sekunden. Der Adlerspäher erhält außerdem +3 Basisangriff sowie +2 Angriffsbonus gegen Kavallerie und +1 Angriffsbonus gegen Kameleinheiten und Schiffe."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Adlerspäher sind ab der Ritterzeit verfügbar und werden in 32 Sekunden ausgebildet.",
+    "Die Aufrüstung zum Adlerkrieger kostet 300 Nahrung, 200 Gold.",
+    "Adlerspäher kosten 20 Nahrung, 50 Gold.",
+    "Adlerspäher haben eine Bekehrungswiderstandsstufe von 8 (wodurch die Bekehrungschance vom Standardwert 25% auf 3% sinkt).",
+    "Adlerspäher erhalten mit Erreichen der Ritterzeit +1 Angriff gegen Schiffe.",
+    "Inka:",
+    "Der Adlerspäher ist verfügbar.",
+    "Kuriere gibt Adlerspähern +10% Bewegungsgeschwindigkeit."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Adlerspäher sind ab der Feudalzeit verfügbar und werden in 60 Sekunden ausgebildet (in der Ritterzeit weiterhin in 32 Sekunden).",
+    "Die Aufrüstung zum Adlerkrieger kostet 200 Nahrung, 200 Gold.",
+    "Inka: Kuriere gibt +1 Nahkampf-/+2 Durchschlagsrüstung statt +10% Bewegungsgeschwindigkeit."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Mit Patch 5.8:",
+    "Adlerspäher werden ab der Ritterzeit in 35 Sekunden ausgebildet.",
+    "Die Rüstungsklasse Fischkutter wird von der Rüstungsklasse Schiff getrennt. Adlerspäher haben gegen die neue Rüstungsklasse denselben Bonus wie gegen die Rüstungsklasse Schiff."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Adlerspäher haben nur in der Dunklen Zeit -1 Sichtweite und Suchradius."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 56005 haben Adlerspäher den Standard-Bekehrungswiderstand (Stufe 0), brauchen aber mindestens +4 Sekunden zur Bekehrung."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 kosten Adlerspäher 25 Nahrung, 50 Gold."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311:",
+    "Der Modifikator der Bekehrungszeit des Adlerspähers wurde im Einklang mit anderen Änderungen der Bekehrungszeit auf +3 min/+1 max geändert, sodass sie die Bekehrungszeitspanne von 8 bis 10 Sekunden behalten.",
+    "Adlerspäher erhalten eine Bekehrungswiderstandsstufe von 2 (wodurch die Bekehrungschance vom Standardwert 38% auf 19% sinkt)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 werden Adlerspäher in der Feudalzeit in 50 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit Update 162286 kosten Adlerspäher 20 Nahrung, 50 Gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123:",
+    "Inka: Sie verlieren den Zugang zum Adlerspäher.",
+    "Die Rüstungsklasse Fischkutter wird überflüssig, und Adlerspäher haben keinen Bonus mehr gegen sie."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 wurde die Ausbildungszeit des Adlerspähers in der Feudalzeit von 50 Sekunden auf 46 Sekunden gesenkt."
+   ]
+  }
+ ],
+ "trivia": [
+  "Obwohl er in The Forgotten eingeführt wurde, wird der Adlerspäher im Szenario-Editor mit einem Symbol von The Conquerors angezeigt.",
+  "Das liegt daran, dass er der ursprüngliche Adlerkrieger aus The Conquerors ist. Er wurde umbenannt, und der Adlerkrieger und der Elite-Adlerkrieger aus The Forgotten wurden mit neuen Einheiteneinträgen erstellt.",
+  "Adlerspäher erhalten in der Ritterzeit nicht den erhöhten Angriff, wenn mit der Option Voller Technologiebaum oder (über den Szenario-Editor) mit einer nicht indianischen Zivilisation gespielt wird.",
+  "In der aztekischen Gesellschaft waren Adlerkrieger hochrangige Soldaten, keine Späher. Diejenigen, die tatsächlich für Aufklärungsmissionen eingesetzt wurden, hießen quimichtin (\"Mäuse\")."
+ ]
+}

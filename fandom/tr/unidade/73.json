@@ -1,0 +1,70 @@
+{
+ "tipo": "unidade",
+ "titulo": "Chu Ko Nu (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Chu_Ko_Nu_(Age_of_Empires_II)",
+ "visao": [
+  "Chu Ko Nu, Age of Empires II'de Çinliler'in özel birimidir. Peş peşe hızla birden fazla ok atan bir yaya okçudur.",
+  "Ancak yalnızca ilk ok tam hasar verir. Atılan diğer tüm oklar 3 delici hasar ve 0 yakın dövüş hasarı verir; bu, hiç yakın dövüş hasarı vermemekle aynı şey değildir. Bu da negatif yakın dövüş zırhına sahip koçbaşlarına ek hasar vermelerine yol açar. Normal bir Chu Ko Nu salvo başına üç ok atar, Elit Chu Ko Nu ise beş.",
+  "Chu Ko Nu, İmparatorluk Çağı'nda Elit Chu Ko Nu'ya geliştirilebilir.",
+  "Chu Ko Nu, Arbaletçilerden daha fazla odun ama daha az altın harcar. Genellikle Teberli Piyade ve Hafif Süvari ile birlikte ön hat desteği olarak, yapılara karşı ise Şahmerdan ile birlikte kullanılırlar. Savunma amaçlı olmayan yapılara karşı idare edebilir, çoğu birime karşı ise harikadırlar. Delici zırhı olmayan birimler (Keşiş gibi) ya da negatif yakın dövüş zırhına sahip birimler (koçbaşı gibi) ek mermilere karşı özellikle savunmasızdır.",
+  "Chu Ko Nu, Kıpçaklar'a benzer biçimde okçulara dirençli birimlere karşı hâlâ oldukça iyi sonuç almasıyla öne çıkar. Çünkü okçulara dirençli birimler (Elit Akıncı gibi) delici zırhları sayesinde ok yağmuruna dayanabilse de Chu Ko Nu'nun (özellikle Elit'in) attığı çok sayıdaki ok yine de hatırı sayılır miktarda hasar verir. Yine de elinden geliyorsa okçu karşıtı birimlerden kaçınmaya çalışmalıdır; özellikle Huskarl ve Ghulam'a karşı kötü bir eşleşmedir. Diğer okçuların çoğunun menzili Chu Ko Nu'dan bir fazladır ve onlara vur-kaç yapabilir. Chu Ko Nu ise çoklu atışlarının yeniden doldurma işleyişi ve uzun saldırı gecikmesi nedeniyle vur-kaçta iyi değildir.",
+  "Chu Ko Nu'ya karşı en iyi karşılıklar daha uzun menzilli okçular, Huskarl'lar, Ghulam'lar veya alan hasarı veren kuşatma silahlarıdır."
+ ],
+ "historia": [
+  "Tatar yayı eski çağlarda Çin'de icat edildi ve chu ko nu, Avrupa'nın Orta Çağı sırasında orada icat edilmiş geliştirilmiş bir tatar yayıydı. Chu ko nu, bir tür yarı otomatik tatar yayına benziyordu. İçinde bir ok şarjörü bulunurdu. Kullanan kişi yay kirişini geri çektiğinde yeni bir ok otomatik olarak yerleşirdi. Kiriş sınırına ulaştığında silah kendiliğinden ateşlenirdi. Kullanıcı hızlı atışı sürdürebilmek için yayı olabildiğince çabuk geri çekerdi. Silahın zayıflıkları, daha büyük tek atışlı tatar yaylarına kıyasla kısa menzili ve daha düşük gücüydü."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Elit olmayan Chu Ko Nu 19 saniyede üretilir.",
+    "Elit Chu Ko Nu'nun temel delici saldırısı 8'dir.",
+    "Elit Chu Ko Nu geliştirmesinin temel maliyeti 950 yiyecek, 950 altındır."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Chu Ko Nu, Mızraklı Adam'a karşı +2 saldırı bonusu kazanır.",
+    "Ana ve ikincil mermiler ayrıca 0 yakın dövüş hasarı verir (yani –3 yakın dövüş zırhlı koçbaşlarına karşı +3 hasar).",
+    "Zihgir eklendi.",
+    "Roketçilik eklendi."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Elit olmayan Chu Ko Nu 16 saniyede üretilir."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "50292 güncellemesiyle Chu Ko Nu, tahkimatların içine yerleştirildiğinde bunlara doğru miktarda ek mermi ekler."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle:",
+    "Elit Chu Ko Nu'nun temel delici saldırısı 10'dur.",
+    "Elit Chu Ko Nu geliştirmesinin temel maliyeti 1.300 yiyecek, 1.300 altındır.",
+    "Artık Roketçilikten yararlanmaz."
+   ]
+  }
+ ],
+ "trivia": [
+  "Chu Ko Nu (諸葛弩) adı, Zhūgě Nǔ olarak da romanize edilir ve kelimenin tam anlamıyla \"Zhuge'nin tatar yayı\" demektir. Zhuge Liang, Çin'in Üç Krallık döneminde yaşayıp ölmüş ünlü bir strateji ve taktik uzmanıydı. Ancak Çinliler ona daha çok, kelimenin tam anlamıyla \"çoklu atış tatar yayı\" anlamına gelen Lian Nu (連弩) der.",
+  "\"Zhuge Nu, Konfüçyüsçü bir bilginin ya da saray kadınlarının bile kendini savunmada kullanabileceği kullanışlı küçük bir silahtır... Zayıf ateşler, bu yüzden okların ucunu zehirlemek gerekir. Oklar \"kaplan öldüren zehir\" ile kaplandığında bir ata ya da bir adama ateş edebilirsiniz; kan akıttığınız sürece düşmanınız hemen ölür. Silahın dezavantajı çok sınırlı menzilidir.\" - Qing Hanedanı'nın İmparatorluk Ansiklopedisi Gujin Tushu Jicheng'den.",
+  "En eski metal tatar yayı kilitleri ve tatar yayı okları gerçekten de Çin'in Shandong bölgesinde bulunmuş olup MÖ 650 civarına tarihlenir; ancak dilbilimsel kanıtlar tatar yaylarının eski Austroasiatik dil konuşurları tarafından icat edilmiş olabileceğine işaret edebilir.",
+  "Adına rağmen Chu Ko Nu'yu Zhuge icat etmedi; silah onun doğumundan yaklaşık iki yüz yıl önce kullanımdaydı. Ancak tasarımını geliştirip onu daha etkili bir savaş silahı haline getirmiş olması muhtemeldir.",
+  "Gerçek Chu Ko Nu'nun atış hızı üç saniyede yaklaşık iki oktu; bu da onu 1800 yıl sonra Gatling silahının icadına kadar var olan en hızlı atış yapan silah yapıyordu.",
+  "Çoğaltılmış mermiler konusunda oyun motorundaki bir tuhaflık ve ok mermisinin tasarımı yüzünden, Chu Ko Nu'nun okları 0 yakın dövüş hasarı verir, ek oklar ise 3 delici hasar verir. Bu normalde fark yaratmaz, ama koçbaşlarının -3 yakın dövüş zırhı olduğundan her ok koçbaşına aslında 1 değil 3 hasar verir. Bu da Chu Ko Nu'yu oyundaki en iyi koçbaşı karşıtı birimlerden biri yapar; zira bir Elit Chu Ko Nu koçbaşlarına uzaktan salvo başına 15 hasar verebilir.",
+  "Tarihsel olarak Çinli askeri yazarlar çoklu atış tatar yaylarını savaş için fazla zayıf buluyor, daha çok vahşi hayvanlara karşı ev savunması silahı sayıyordu. Yine de çoklu atış tatar yaylarının 1894'teki Birinci Çin-Japon Savaşı'nda bile kullanıldığına dair kayıtlar vardır.",
+  "Return of Rome'dan önce Elit geliştirmesi, 950 altınla özel birimler arasında (temel değerde) en yüksek ikinci altın maliyetine sahipti. Yalnızca Elit Savaş Fili geliştirmesi 1.200 altınla daha fazlaya mal olur. Ancak Çin medeniyet bonusu maliyeti 760'a düşürür.",
+  "The Mountain Royals'tan beri Chu Ko Nu'nun Elit geliştirmesi, temel değerde altın bakımından en pahalı olanıdır. Medeniyet bonusu artık altın maliyetini 807'ye düşürür; bu da tüm özel birim geliştirmeleri arasında altın bakımından üçüncü en pahalı olandır.",
+  "Hedef doğrudan bir Chu Ko Nu'nun önünde dursa bile Chu Ko Nu salvodaki her okla isabet ettirmeyi başaramayabilir.",
+  "14 saldırıyla tamamen geliştirilmiş bir Elit Chu Ko Nu, tüm yaya okçular arasında en yüksek saldırıya ve kuşatma ile barut bölümü dışındaki tüm menzilli birimler arasında ikinci en yüksek saldırıya sahiptir (yalnızca 15 saldırılı Elit Arambai'nin gerisindedir).",
+  "Chu Ko Nu, %25 ile ateş hızı iyileştirmesinde Zihgir'den en çok yararlanan birimdir."
+ ]
+}

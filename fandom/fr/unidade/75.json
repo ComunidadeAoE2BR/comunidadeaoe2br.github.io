@@ -1,0 +1,129 @@
+{
+ "tipo": "unidade",
+ "titulo": "Man-at-Arms (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Man-at-Arms_(Age_of_Empires_II)",
+ "visao": [
+  "L'Homme d'armes est une unité d'infanterie d'Age of Empires II qui peut être entraînée aux Casernes dès l'Âge féodal. Il a un net avantage contre la plupart des unités à l'Âge féodal, ce qui en fait une unité efficace pour perturber l'économie d'un adversaire. Il est disponible pour toutes les civilisations qui ont le Milicien. Il n'est donc pas disponible pour les civilisations d'Amérique du Sud, à savoir les Incas, les Mapuche, les Muisca et les Tupi, qui ont à la place le Coursier Champi.",
+  "En tant qu'unité militaire, l'Homme d'armes occupe une niche semblable à celle du Milicien, avec assez d'attaque pour servir de pillard occasionnel. Côté statistiques, il est meilleur que le Milicien pour harceler les Villageois et raser les bases grâce à +2 d'attaque (une augmentation de 50 %), même si son efficacité en pratique dépend largement du niveau de développement de l'ennemi. L'amélioration est néanmoins assez bon marché pour valoir presque toujours la peine, surtout contre les Éclaireurs aigles ou les bâtiments. Comme il est lent, il est particulièrement faible contre les Archers. De plus, bien que quelque peu efficace contre la Cavalerie d'éclairage, il est vulnérable à l'encerclement et mourra très facilement s'il est en infériorité numérique.",
+  "Les Hommes d'armes fonctionnent mieux associés à des troupes de soutien supplémentaires. Une bonne composition de groupe de raid devrait comporter une douzaine d'Hommes d'armes, quelques Tirailleurs pour contrer les Archers ennemis et, en option, quelques Lanciers si l'ennemi emploie un grand nombre de Cavalerie d'éclairage (par exemple face aux Francs). Comme les Mâchicoulis ne sont pas disponibles à l'Âge féodal, leur faiblesse face aux tours peut être contournée en zigzaguant vers la base des structures, où les tours ne peuvent pas cibler les unités. Si possible, mêler plusieurs Archers du joueur peut donner de bien meilleurs résultats de raid.",
+  "Les Hommes d'armes doivent être améliorés le plus vite possible lors de la transition vers l'Âge des châteaux, car l'arbre technologique de l'ennemi s'élargit alors considérablement et lui fournit de nombreux contres efficaces."
+ ],
+ "historia": [
+  "Les hommes qui avaient reçu une formation aux armes et portaient une forme d'armure au combat étaient appelés hommes d'armes. Par définition, tous les chevaliers étaient des hommes d'armes, mais tous les hommes d'armes n'étaient pas des chevaliers. La classe des hommes d'armes comprenait aussi des combattants professionnels non nobles appelés sergents et des chevaliers en formation appelés écuyers. Les armées des seigneurs féodaux se divisaient en deux groupes distincts : les hommes d'armes de toutes classes et la milice paysanne. Les combattants formés fournissaient l'essentiel de la puissance de combat de l'armée. Les hommes d'armes à pied combattaient à l'épée. C'était une arme efficace, qui contribuait à distinguer les hommes d'armes des soldats de rang social inférieur comme les Lanciers, les Tirailleurs et les troupes de trait. Les hommes d'armes portaient une armure, généralement de la tête aux pieds, et étaient très entraînés. Ils étaient particulièrement efficaces contre les Lanciers s'ils parvenaient à se glisser sous les pointes des lances. Ils combattaient aux côtés de chevaliers démontés dans certaines conditions, comme les assauts de châteaux. Pendant la guerre de Cent Ans, les Anglais combattaient souvent à pied car les chevaliers français les surpassaient généralement largement en nombre. En terrain découvert, un homme d'armes était très désavantagé face à un chevalier monté. Les chevaliers gardaient un corps d'hommes d'armes à leur service pour aider à maintenir l'ordre dans le fief local et pour les accompagner lorsqu'ils étaient appelés au service militaire."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Hommes d'armes ont +1 d'attaque contre les bâtiments standard, 0 d'armure perforante et 0,9 de vitesse, et coûtent 60 de nourriture, 20 d'or.",
+    "Le coût de l'amélioration Fantassin à épée longue est de 200 de nourriture, 65 d'or et sa recherche prend 45 secondes.",
+    "Celtes : les Hommes d'armes se déplacent 15 % plus vite.",
+    "Goths : les Hommes d'armes coûtent 10 %/15 %/25 % moins cher à l'Âge féodal/Âge des châteaux/Âge impérial et ont +1 d'attaque supplémentaire contre les bâtiments standard.",
+    "Vikings : les Hommes d'armes ont +10 %/+15 %/+20 % de PV à l'Âge féodal/Âge des châteaux/Âge impérial."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Hommes d'armes ont 1 d'armure perforante.",
+    "Introduction de l'Hérésie.",
+    "Aztèques : introduction des Guerres glorieuses.",
+    "Goths : avec le patch 1.0b, les Hommes d'armes coûtent 35 % moins cher. Introduction de Mobilisation rapide."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Hommes d'armes ont +2 d'attaque contre les bâtiments standard.",
+    "Incas : l'Homme d'armes est disponible."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Introduction du Brasier.",
+    "Vikings : avec le patch 4.8, les Chefs de tribu affectent les Hommes d'armes. Ils donnent aux Hommes d'armes +2 d'attaque contre les unités de chameaux."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vikings : avec le patch 5.7, les Chefs de tribu donnent aux Hommes d'armes +4 d'attaque contre les unités de chameaux.",
+    "Malais : Enrôlement de force supprime le coût en or des Hommes d'armes."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Pistage est gratuit.",
+    "Introduction du Ravitaillement.",
+    "Bulgares : avec la mise à jour 42848, les améliorations de la Forge qui profitent aux Hommes d'armes coûtent -50 % de nourriture.",
+    "Au départ, le bonus d'équipe donnait à la Forge un gain de 50 % de vitesse de travail. Avec la mise à jour 42848, il est passé à 80 %.",
+    "Goths : avec la mise à jour 36202, le bonus de coût est de 25 %/30 %/35 % à l'Âge féodal/Âge des châteaux/Âge impérial, et les dégâts bonus contre les bâtiments standard sont de +1/+2/+3 à l'Âge féodal/Âge des châteaux/Âge impérial. Les Goths perdent l'accès au Brasier.",
+    "Malais : Enrôlement de force transforme le coût en or des Hommes d'armes en coût supplémentaire en nourriture.",
+    "Portugais : avec la mise à jour 42848, les technologies qui profitent aux Hommes d'armes sont recherchées 30 % plus vite en tant que bonus de civilisation.",
+    "Teutons : avec la mise à jour 35584, les Hommes d'armes ont +1 d'armure de mêlée à l'Âge des châteaux/Âge impérial. Avec la mise à jour 36906, ils reçoivent encore +1 d'armure de mêlée à l'Âge impérial (soit +2 d'armure de mêlée au total à l'Âge impérial)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Siciliens : les Hommes d'armes résistent à 50 % des dégâts bonus. Avec la mise à jour 47820, Première croisade augmente la résistance à la conversion des Hommes d'armes."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 54480, le coût de la recherche du Fantassin à épée longue a été réduit à 150 de nourriture, 65 d'or.",
+    "Vikings : avec la mise à jour 56005, les Hommes d'armes ont +20 % de PV."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Siciliens : avec la mise à jour 66692, les Hommes d'armes ne résistent qu'à 33 % des dégâts bonus.",
+    "Portugais : avec la mise à jour 73855, les technologies qui profitent aux Hommes d'armes sont recherchées 25 % plus vite en tant que bonus d'équipe.",
+    "Avec la mise à jour 81058 :",
+    "L'amélioration Fantassin à épée longue prend 40 secondes à rechercher.",
+    "Introduction des Jaques."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935 :",
+    "Le Ravitaillement est supprimé.",
+    "Les Hommes d'armes ont 0,96 de vitesse et coûtent 50 de nourriture, 20 d'or.",
+    "Celtes : les Hommes d'armes se déplacent 10 %/15 %/20 % plus vite à l'Âge féodal/Âge des châteaux/Âge impérial.",
+    "Goths : les Hommes d'armes coûtent 20 %/25 %/30 % moins cher à l'Âge féodal/Âge des châteaux/Âge impérial."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Siciliens : avec la mise à jour 153015, les Hommes d'armes résistent à 40 % des dégâts bonus."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Incas : avec la mise à jour 169123, ils perdent l'accès à l'Homme d'armes."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 169123, les dégâts bonus de l'Homme d'armes contre l'infanterie de choc passent de +2 à +3."
+   ]
+  }
+ ],
+ "trivia": [
+  "Avant The Last Chieftains, l'Homme d'armes est l'une des deux seules formes améliorées d'unités militaires (l'autre étant la Galère de guerre) à être disponible pour toutes les civilisations.",
+  "L'équivalent de l'unité dans Chronicles est l'Homme à masse.",
+  "La lignée du Milicien est la seule lignée d'unités du jeu comptant plus de trois améliorations.",
+  "Le nom « Homme d'armes » est inexact : historiquement, un homme d'armes était un soldat (noble ou non) du haut Moyen Âge à la Renaissance, généralement bien versé dans le maniement des armes et servant comme cavalier lourd entièrement armuré. Un terme plus correct serait Fantassin à épée.",
+  "L'Elmetto, non noble, lourdement armuré et monté, d'Age of Empires III représente plus fidèlement les hommes d'armes historiques.",
+  "Les Malais sont la seule civilisation dont la lignée du Milicien (hormis le Champion) est constituée d'unités bon marché (une fois Enrôlement de force recherché).",
+  "Dans la version alpha, ce sont des unités bon marché, ne coûtant que de la nourriture."
+ ]
+}

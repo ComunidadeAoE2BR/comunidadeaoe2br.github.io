@@ -1,0 +1,124 @@
+{
+ "tipo": "unidade",
+ "titulo": "Light Cavalry (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Light_Cavalry_(Age_of_Empires_II)",
+ "visao": [
+  "Die Leichte Kavallerie ist eine leichte Kavallerieeinheit in Age of Empires II, die im Stall vom Berittenen Späher aus verbessert werden kann, sobald die Ritterzeit erreicht ist.",
+  "Sie ist eine schnelle Einheit mit Widerstand gegen Bekehrung, die sich hervorragend zum Ausschalten von Mönchen und Belagerungswaffen eignet und gut gegen Bogenschützen ist. Ihre Kampffähigkeiten gegen andere Nahkampfeinheiten wie schwere Kavallerieeinheiten, Kamele oder Infanterie sind jedoch stark eingeschränkt.",
+  "Leichte Kavallerie kostet nur Nahrung in der Herstellung, was sie zu einer brauchbaren Alternative macht, wenn dem Spieler andere Ressourcen fehlen. Die gesamte Linie des Berittenen Spähers hat dieselbe Sichtweite. Alle erhalten bei jedem Zeitalterwechsel +2 Sichtweite, insgesamt also 10 Sichtweite in der Imperialzeit. Jede Leichte Kavallerie hat eine besondere, ein- und ausschaltbare Fähigkeit zur automatischen Erkundung. Leichte Kavallerie kann außerdem keine scheuen jagdbaren Tiere wie Rehe angreifen, was vor einem Update[Wann?] nur eine Einschränkung des Berittenen Spähers zu Spielbeginn war.",
+  "Die Leichte Kavallerie hat eine außergewöhnlich hohe Sichtweite und Bewegungsgeschwindigkeit sowie solide Stichfestigkeit, aber schwache Kampffähigkeiten. Gegen Gruppen von Belagerungswaffen, Elite-Plänklern oder Mönchen haben sie die nötige Geschwindigkeit und den nötigen Angriff, um Gruppen zu überrennen und zu töten, wobei man Kämpfe mit Nahkampfeinheiten vermeiden sollte.",
+  "Als Upgrade hat die Leichte Kavallerie +15 Trefferpunkte, +2 Angriff und +4 Anti-Mönch-Angriff, was für ihre geringen Kosten sehr wertvoll ist.",
+  "In der Ritterzeit wird die Leichte Kavallerie dank der viel besseren Werte des Ritters im Allgemeinen übertroffen. Wenn Gold wertvoller wird, ist die Leichte Kavallerie wegen ihrer geringen Kosten jedoch als Überfalleinheit nützlich."
+ ],
+ "historia": [
+  "Als die Armeen des Mittelalters größer wurden und weiter entfernte Feldzüge führten, wuchs die Bedeutung der Aufklärung. Viele Zivilisationen entwickelten dafür leichte Kavallerie als Verbesserung der Späherkavallerie. Leichte Kavallerie war besser ausgebildet und besser für den Kampf ausgerüstet. In der Schlacht konnte sie eingesetzt werden, um feindliche Infanterie zu bedrängen oder anzugreifen oder um die eigenen Ritter bei einem Angriff zu unterstützen. Leichte Kavallerie trug nur Teilrüstung und einen Schild und kämpfte meist mit einem Speer. Zivilisationen, die sich keine umfangreiche Rüstung für Krieger leisten konnten, etwa barbarische Gruppen aus dem Osten, stellten große Kontingente leichter Kavallerie ins Feld."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Leichte Kavallerie wird von Pferdehaltung doppelt beeinflusst (1,1 ∗ 1,1 = 1,21 Bewegungsgeschwindigkeitsmultiplikator) – direkt als Einheit und indirekt als Teil der Einheitenklasse Kavallerie. Berittene Späher gehören zur Einheitenklasse Späher und werden daher nur einmal von Pferdehaltung beeinflusst (direkt als Einheit).",
+    "Leichte Kavallerie hat eine Bekehrungsresistenzstufe von 3 (was die Bekehrungschance vom Standardwert 25 % auf 8 % senkt)."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Leichte Kavallerie hat eine Bekehrungsresistenzstufe von 8 (was die Bekehrungschance vom Standardwert 25 % auf 3 % senkt).",
+    "Leichte Kavallerie erhält einen Angriffsbonus von +10 gegen Mönche.",
+    "Pferdehaltung beeinflusst Leichte Kavallerie nur einmal (1,1 Bewegungsgeschwindigkeitsmultiplikator).",
+    "Upgrade Husar eingeführt.",
+    "Zuchtauswahl eingeführt.",
+    "Ketzerei eingeführt.",
+    "Franken: Leichte Kavallerie ist generisch."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Franken: Rittertum eingeführt.",
+    "Ungarn: Leichte Kavallerie ist 10 % billiger.",
+    "Inder: Leichte Kavallerie ist generisch."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Berber: Anfangs war Leichte Kavallerie ab der Ritterzeit 20 % billiger. Mit Patch 4.8 wurde der Bonus auf 15 %/20 % in der Ritterzeit bzw. Imperialzeit gestaffelt.",
+    "Franken: Leichte Kavallerie profitiert vom Zivilisationsbonus und hat +20 % TP."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmanen: Anfangs gab Manipur-Kavallerie Leichter Kavallerie +6 Angriff gegen alle Gebäude. Mit Patch 5.3 wird der Bonus gleichmäßig auf die beiden Gebäudeklassen (Gebäude und normale Gebäude) verteilt.",
+    "Ungarn: Mit Patch 5.5 ist Leichte Kavallerie 15 % billiger."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgaren: Mit Update 42848 kosten Upgrades der Schmiede, die Leichter Kavallerie zugutekommen, -50 % Nahrung.",
+    "Bulgaren (Team-Bonus): Anfangs arbeiten Schmieden 50 % schneller. Mit Update 42848 arbeiten Schmieden 80 % schneller.",
+    "Birmanen: Mit Update 37650 gibt Manipur-Kavallerie Leichter Kavallerie +6 Angriff gegen normale Gebäude und keinen Schaden gegen alle Gebäude.",
+    "Kumanen: Anfangs bewegt sich Leichte Kavallerie 10 % schneller. Mit Update 34055 wurde der Bonus auf 10 %/15 % in der Ritterzeit bzw. Imperialzeit gestaffelt, und die Kumanen verloren den Zugang zu Pferdehaltung.",
+    "Inder: Mit Update 42848 hat Leichte Kavallerie in der Ritterzeit bzw. Imperialzeit +1/+2 Stichrüstung. Die Inder verlieren den Zugang zu Plattenpanzer für Pferde.",
+    "Litauer: Anfangs erhielt Leichte Kavallerie +1 Angriff für jede stationierte Reliquie, bis zu +5. Mit Update 34055 betrifft dieser Bonus Leichte Kavallerie nicht mehr. Das Upgrade Husar ist verfügbar.",
+    "Portugiesen: Mit Update 42848 werden Technologien 30 % schneller erforscht.",
+    "Tataren: Anfangs gab die Erforschung von Seidenrüstung Leichter Kavallerie +0 Nahkampf-/+1 Stichrüstung. Mit Update 42848 gibt die Erforschung von Seidenrüstung Leichter Kavallerie +1 Nahkampf-/+1 Stichrüstung.",
+    "Türken: Mit Update 42848 hat Leichte Kavallerie +1 Stichrüstung."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sizilianer: Leichte Kavallerie widersteht 50 % Bonusschaden."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Das Upgrade Flügelhusar wird eingeführt.",
+    "Litauer: Das Upgrade Husar wird durch das stärkere Upgrade Flügelhusar ersetzt.",
+    "Mit Update 56005 hat Leichte Kavallerie die normale Bekehrungsresistenz (Stufe 0), braucht aber mindestens +4 Sekunden zur Bekehrung.",
+    "Birmanen: Mit Update 56005 gibt Manipur-Kavallerie Leichter Kavallerie +5 Angriff gegen Bogenschützen, während der Angriffsbonus gegen normale Gebäude entfällt."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjara: Anfangs hatten berittene Einheiten +50 % Bonusschaden, sodass ihre Leichte Kavallerie zusätzlich +5 Angriff gegen Mönche hatte. Mit Update 66692 wurde der Bonus auf +40 % verringert, sodass ihre Leichte Kavallerie zusätzlich +4 Angriff gegen Mönche hat. Mit Update 73855 wurde der Bonus in der Ritterzeit auf +30 % verringert, sodass der zusätzliche Bonus in diesem Zeitalter auf +3 sank.",
+    "Sizilianer: Mit Update 66692 widersteht Leichte Kavallerie 33 % Bonusschaden.",
+    "Bengalen: Mit Update 81058 erhält Leichte Kavallerie +2 Angriff gegen Plänkler."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Perser: Mit Update 95810 erhält Leichte Kavallerie 5 Gold für jede getötete Militäreinheit. Mit Update 99311 wird dieser Bonus entfernt.",
+    "Mit Update 99311:",
+    "Der Modifikator der Bekehrungszeit der Leichten Kavallerie wurde im Einklang mit anderen Änderungen zur Bekehrungszeit auf +3 min/+1 max geändert, damit sie ihre Bekehrungszeitspanne von 8 bis 10 Sekunden behält.",
+    "Leichte Kavallerie erhält eine Bekehrungsresistenzstufe von 2 (was die Bekehrungschance vom Standardwert 38 % auf 19 % senkt)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Polen: Mit Update 125283 kostet das Upgrade Flügelhusar -50 % Nahrung."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sizilianer: Mit Update 153015 widersteht Leichte Kavallerie 40 % Bonusschaden."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mit 14 Angriff liegt die malische Leichte Kavallerie mit Farimba gleichauf mit dem Ungarischen Elite-Husaren mit Heeresreform beim zweithöchsten Angriff aller billigen Einheiten, nur hinter dem malaiischen Zweihandschwertkämpfer mit Zwangsrekrutierung (mit 16 Angriff).",
+  "Sein Symbol zeigt ihn mit dem Schwert in der linken Hand, während er es im Spiel in der rechten Hand hält.",
+  "Die Leichte Kavallerie ist die erste von nur vier Einheiten, die sich in zwei verschiedene Einheiten verbessern lassen, nämlich zum Husaren oder zum Flügelhusaren. Die einzigen anderen Einheiten, die sich in zwei verschiedene Einheiten verbessern lassen, sind der Langschwertkämpfer, der Chevalier und das Feuerschiff.",
+  "Die Leichte Kavallerie ist die einzige Einheit, die sich langsamer bewegt als ihr Vorgänger (1,5 gegenüber 1,55 beim Berittenen Späher).",
+  "In der frühen Entwicklung hatte der Berittene Späher kein Upgrade, sondern eine eigenständige Einheit namens Lanzenkavallerie konnte ebenfalls im Stall ausgebildet werden. Die Einheit sollte den normannischen Rittern ähneln, wie sie auf dem Teppich von Bayeux dargestellt sind. Ihr Modell wurde in der Alpha-Version schließlich der Leichten Kavallerie gegeben, während die Lanzenkavallerie gestrichen wurde, auch wenn sie mit dem Sprite des Kamelreiters in den Spieldateien verblieben ist. Im E3-Szenario von 1998 beginnt der Spieler mit mehreren Lanzenkavalleristen."
+ ]
+}

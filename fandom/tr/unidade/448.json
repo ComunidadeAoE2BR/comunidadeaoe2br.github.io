@@ -1,0 +1,120 @@
+{
+ "tipo": "unidade",
+ "titulo": "Scout Cavalry (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Scout_Cavalry_(Age_of_Empires_II)",
+ "visao": [
+  "Gözcü Süvari, Age of Empires II içinde yer alan ve Ahır'da eğitilebilen bir hafif süvari birimidir. Amerikalı olmayan bir medeniyetle (Gurjaralar hariç) oynanan standart bir oyunda oyuncu bir Gözcü Süvari ile başlar.",
+  "Saldırısı zayıftır ancak hızlıdır ve Feodal Çağ'dan itibaren düşman Köylülerine ve Okçulara karşı etkilidir. Dönüştürülmeye karşı doğuştan direnci ve Keşişlere karşı +6 saldırı bonusu vardır. Başlangıçtaki Gözcü Süvari, Yerinde Dur birim duruşuyla başlar. Tüm Gözcü Süvariler, açılıp kapatılabilen özel bir Otomatik Keşif yeteneğine sahiptir. Gözcü Süvari ayrıca Geyik gibi ürkek avlanabilir hayvanlara saldıramaz; bir güncellemeden önce[Ne zaman?] bu kısıtlama yalnızca başlangıçtaki Gözcü Süvari için geçerliydi.",
+  "Karanlık Çağ'da Gözcü Süvariler, etkili bir savaş birimi olacak kadar güçlü saldırıları olmadığı için esas olarak keşif birimi olarak kullanılır. Buna Koyun ve diğer güdülebilir hayvanların toplanması ile yakındaki Yemiş Çalıları, ormanlar, avlanabilir hayvanlar, Altın Madenleri ve Taş Madenleri gibi kaynakların bulunması da dahildir. Ayrıca su haritalarında Rıhtım kurmak için iyi bir yer belirlemekte de kullanılmalıdırlar. Daha sonra düşmanın yerini, düşman kaynaklarını ve Kalıntıları bulmak için haritanın diğer bölgelerini keşfetmelidirler.",
+  "Ancak Feodal Çağ araştırıldığında Gözcü Süvariler otomatik olarak yükseltilir ve +2 saldırı, +2 Görüş Alanı ve +0,35 hareket hızı kazanır. Ardından genellikle düşman Köylülerini rahatsız etmek için kullanılırlar. Litvanyalılar (fazladan yiyecek), Macarlar (daha ucuz maliyet ve bedava saldırı yükseltmeleri) ve Moğollar (daha hızlı toplayan avcılar, Gözcü Süvari hattı için ekstra görüş ve ekstra can puanı) gibi medeniyetler Gözcü baskınında başarılıdır. Hareket kabiliyeti sayesinde Kale Çağı'ndan biraz sonrasına kadar bile işe yarayabilir; ancak Mızraklı Askerlerin gelişi ve kısa süre sonra Kundaklı Yaycılara yükseltilecek, yeterince kalabalık olduklarında onları kolayca indirebilen, sürekli artan Okçu sayısı Gözcülerin giderek daha yetersiz kalmasına neden olur.",
+  "Kale Çağı'nda Ahırlar genellikle aynı eğitim süresine sahip çok daha güçlü birimler olan Şövalyeleri eğitmek için kullanılır. Ancak üst sıralardaki oyunlarda, Keşişlere karşı koyabildikleri için Gözcü Süvariler erken Kale Çağı'nda sıkça kullanılır. Düşmanın güvenle hızlıca çağ atlayabildiği Arena ve benzeri kapalı haritalarda Keşiş-Kuşatma baskınları yaygındır; buna yalnızca Gözcü Süvari hattı ve Öncü Kartal hattı etkili şekilde karşılık verebilir. Hafif Süvari yükseltmesi, Amerikalı olmayan tüm medeniyetlerde (Tötonlar hariç) mevcuttur ve yukarıdaki rolleri yerine getirmek için, ayrıca Hafif Süvarinin geç oyunda çöp birim olarak Gözcü Süvariden daha faydalı olması nedeniyle edinilmeye değerdir."
+ ],
+ "historia": [
+  "Keşif için hızlı at birimlerinin önemi eski çağlarda öğrenilmiş ve Orta Çağ'a taşınmıştı. Ağır şövalyeler etrafında kurulan Orta Çağ orduları bile, yürüyüşteki ordunun gözü olarak hareket edecek hafif zırhlı bir gözcü süvari gücü bulundururdu. Gözcü süvariler dayanıklılık ve hız için yetiştirilmiş atlar kullanırdı. Düşman hareketleri hakkında bilgi toplamak için ordunun çok ilerisine ve kanatlarına açılırlardı. Az zırh ve hafif silah kuşandıkları için savaşta daha az işe yararlardı. Ancak bir düşman yenilip bozguna uğradığında çok faydalıydılar. O zaman gözcü süvariler kaçan hayatta kalanları kovalamakta, teçhizatı, arabaları ve esirleri ele geçirmekte etkiliydi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Gözcü Süvarilerin dönüştürülme direnci seviyesi 3'tür (bu, dönüştürülme şansını standart %25'ten %8'e düşürür).",
+    "Gözcü Süvarilerin saldırısı her zaman 3'tür."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Gözcü Süvarilerin dönüştürülme direnci seviyesi 8'dir (bu, dönüştürülme şansını standart %25'ten %3'e düşürür).",
+    "Gözcü Süvariler Keşişlere karşı +6 saldırı bonusu alır.",
+    "1.0b yamasıyla Gözcü Süvariler Feodal Çağ'a ulaşıldığında otomatik olarak +2 saldırı kazanır.",
+    "Dalalet eklendi.",
+    "Nesil eklendi.",
+    "Franklar: Gözcü Süvariler standarttır."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Franklar: Şövalyelik eklendi.",
+    "Macarlar: Gözcü Süvariler %10 daha ucuzdur.",
+    "Hintliler: Gözcü Süvariler standarttır."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Berberiler: Başlangıçta Gözcü Süvariler Kale Çağı'ndan itibaren %20 daha ucuzdu. 4.8 yamasıyla bonus, Kale/İmparatorluk Çağı'nda %15/%20 olacak şekilde kademelendirildi.",
+    "Franklar: Gözcü Süvariler medeniyet bonusundan yararlanır ve +%20 can puanına sahiptir."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmanlar: Başlangıçta Manipur Süvarisi, Gözcü Süvarilere Tüm Binalara karşı +6 saldırı veriyordu. 5.3 yamasıyla bonus, iki bina sınıfına (bina ve Standart Binalar) eşit olarak dağıtıldı.",
+    "Macarlar: 5.5 yamasıyla Gözcü Süvariler %15 daha ucuzdur."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgarlar: 42848 güncellemesiyle Gözcü Süvarilere fayda sağlayan Demirci teknolojilerinin maliyeti -%50 yiyecektir.",
+    "Başlangıçta takım bonusu Demircilerin %50 daha hızlı çalışmasıydı. 42848 güncellemesiyle Demirciler %80 daha hızlı çalışır.",
+    "Birmanlar: 37650 güncellemesiyle Manipur Süvarisi, Gözcü Süvarilere Standart Binalara karşı +6 saldırı verir ve Tüm Binalara karşı hasar vermez.",
+    "Kumanlar: Başlangıçta Gözcü Süvariler %10 daha hızlı hareket ediyordu. 34055 güncellemesiyle bonus, Feodal/Kale/İmparatorluk Çağı'nda %5/%10/%15 olacak şekilde kademelendirildi ve Kumanlar Hayvancılık erişimini kaybetti.",
+    "Franklar: Süvari +%20 can puanı bonusu yalnızca Feodal Çağ'dan itibaren mevcuttur, bu yüzden Gözcü Süvariler Karanlık Çağ'da normal can puanı alır.",
+    "35584 güncellemesiyle Otomatik Keşif yeteneği eklendi ve yalnızca başlangıçtaki gözcü birimine açıldı.",
+    "Hintliler: 42848 güncellemesiyle Gözcü Süvarilerin Kale/İmparatorluk Çağı'nda +1/+2 delici zırhı vardır. Hintliler Plaka Donatmalı Zırh erişimini kaybeder.",
+    "Litvanyalılar: Başlangıçta Gözcü Süvariler garnizondaki her Kalıntı için +1 saldırı kazanıyordu ve bu en fazla +5'e kadar çıkıyordu. 34055 güncellemesiyle bu bonus artık Gözcü Süvarileri etkilemez.",
+    "Portekizliler: 42848 güncellemesiyle Gözcü Süvarilere fayda sağlayan teknolojiler, bir medeniyet bonusu olarak %30 daha hızlı araştırılır.",
+    "Tötonlar: 36906 güncellemesiyle Ahır birimleri Kale/İmparatorluk Çağı'nda +1/+2 yakın dövüş zırhı alır.",
+    "Türkler: 42848 güncellemesiyle Gözcü Süvarilerin +1 delici zırhı vardır."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilyalılar: Gözcü Süvariler %50 bonus hasara direnir."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle Gözcü Süvariler standart dönüştürülme direncine (seviye 0) sahiptir, ancak dönüştürülmeleri en az +4 saniye sürer.",
+    "Birmanlar: 56005 güncellemesiyle Manipur Süvarisi, Gözcü Süvarilere Okçulara karşı +5 saldırı verirken Standart Binalara karşı saldırı bonusunu kaybeder."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjaralar: Başlangıçta atlı birimlerin +%50 bonus hasarı vardı, bu yüzden Gözcü Süvarilerinin Keşişlere karşı ek +3 saldırısı vardı. 66692 güncellemesiyle bonus +%40'a düşürüldü, böylece Gözcü Süvarilerinin Keşişlere karşı ek +2 saldırısı vardır. 73855 güncellemesiyle bonus Feodal/Kale Çağı'nda +%20/+%30'a düşürüldü, bu yüzden Feodal Çağ'daki ek bonus Keşişlere karşı +1 saldırıya düşürüldü.",
+    "Sicilyalılar: 66692 güncellemesiyle Gözcü Süvariler %33 bonus hasara direnir.",
+    "Portekizliler: 73855 güncellemesiyle Gözcü Süvarilere fayda sağlayan teknolojiler, bir takım bonusu olarak %25 daha hızlı araştırılır.",
+    "Bengalliler: 81058 güncellemesiyle Gözcü Süvariler Akıncılara karşı +2 saldırı alır."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persler: 95810 güncellemesiyle Gözcü Süvariler öldürdükleri her askeri birim için 5 altın alır. 99311 güncellemesiyle bu bonus kaldırıldı.",
+    "99311 güncellemesiyle:",
+    "Gözcü Süvarinin dönüştürülme süresi değiştiricisi, dönüştürülme süresiyle ilgili diğer değişikliklere uygun olarak +3 en az/+1 en fazla olarak değiştirildi; böylece 8 ila 10 saniyelik dönüştürülme süresi aralığını korurlar.",
+    "Gözcü Süvariler 2 seviyesinde bir dönüştürülme direnci kazanır (bu, dönüştürülme şansını standart %38'den %19'a düşürür)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Polonyalılar: 125283 güncellemesiyle Gözcü Süvari hattı yükseltmelerinin maliyeti -%50 yiyecektir."
+   ]
+  }
+ ],
+ "trivia": [
+  "Feodal Çağ'a ulaşıldığında Gözcü Süvari +0,35 hız kazanır; bu da onu oyundaki ikinci en hızlı kara birimi yapar ve halefleri olan Hafif Süvari ve Hüssardan bile hızlıdır. Ondan daha hızlı olan tek kara birimi Shrivamsha Atlısı'dır.",
+  "İmparatorluk Çağı'ndaki Kuman Gözcü Süvarisi, 1,7825 hızla oyundaki en hızlı kara birimidir.",
+  "Simgesinde kılıcı sol elinde tutarken görünür, oyunda ise sağ elinde tutar.",
+  "İmparatorluk Çağı'nda tam yükseltilmiş Töton Gözcü Süvarisi, 5 yakın dövüş zırhıyla tüm çöp birimler arasında en yüksek yakın dövüş zırhına sahip olmakta Töton Teberli Piyadesiyle berabere kalır.",
+  "The Age of Kings kılavuzunda yükseltmeler listesi, Gözcü Süvarinin Metalurji'den etkilendiğini söyler. Ancak Age of Empires II içinde böyle bir teknoloji yoktur. Ya alfa ya da beta sürümünden kesilmiş bir teknolojiydi ya da geliştiriciler kılavuzu yazarken dikkatsiz davranıp bunu Age of Empires'taki aynı adlı teknolojiyle karıştırdı.",
+  "34055 güncellemesinden önce Litvanya Gözcü Süvarisi, garnizondaki her Kalıntı için +1 saldırı kazanıyordu ve bu en fazla +5'e kadar çıkıyordu.",
+  "Saldırı sesleri Köylününkiyle aynıdır.",
+  "İnanç ve İlk Haçlı Seferi teknolojileri araştırılmış ve Töton müttefiki olan Sicilya Gözcü Süvari hattı, dönüştürülmesi en zor birimdir."
+ ]
+}

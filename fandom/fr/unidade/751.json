@@ -1,0 +1,108 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Scout (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Scout_(Age_of_Empires_II)",
+ "visao": [
+  "L'Éclaireur aigle est une unité d'infanterie de reconnaissance d'Age of Empires II HD: The Forgotten, qui peut être entraînée aux Casernes dès l'Âge féodal. C'est une unité régionale, disponible uniquement pour les Aztèques et les Mayas.",
+  "Lors de son introduction, il a repris l'ancien design du Guerrier aigle, tandis que le Guerrier aigle et son équivalent d'élite ont reçu un nouveau design.",
+  "La lignée de l'Aigle remplace la cavalerie pour les civilisations amérindiennes. L'Éclaireur aigle (Guerrier aigle dans The Conquerors) est donc leur unité de reconnaissance. L'Éclaireur aigle de départ commence en posture Tenir la position. Tous les Éclaireurs aigles disposent d'une capacité spéciale d'exploration automatique, que l'on peut activer ou désactiver. Les Éclaireurs aigles ne peuvent pas non plus attaquer le gibier craintif comme les cerfs, ce qui, avant une mise à jour[Quand ?], n'était une restriction que pour l'Éclaireur aigle de départ.",
+  "Les Éclaireurs aigles se déplacent vite, ont un long champ de vision, une résistance à la conversion et un bonus d'attaque contre les Moines. Ils ont aussi un bonus d'attaque contre les armes de siège et un petit bonus anti-cavalerie (à l'Âge des châteaux) ; cependant, presque toutes les autres unités d'infanterie infligent des dégâts bonus aux Éclaireurs aigles. En somme, ils aident à compenser l'absence de cavalerie chez les Aztèques et les Mayas.",
+  "Lors de son introduction dans The Forgotten, l'Éclaireur aigle n'était disponible qu'à l'Âge des châteaux. Cela a été changé dans The African Kingdoms pour offrir aux civilisations amérindiennes un substitut à la Cavalerie d'éclairage à l'Âge féodal.",
+  "À l'Âge sombre, les Éclaireurs aigles se déplacent légèrement plus lentement mais ont plus de vision que la Cavalerie d'éclairage (hors alliés des Mongols) et les Éclaireurs de chamellerie. En combinant les deux, les Éclaireurs aigles sont les meilleurs éclaireurs de l'Âge sombre. Ils ont aussi de très bonnes statistiques de combat, battant les deux autres éclaireurs et les Villageois, si nécessaire. C'est l'une des raisons pour lesquelles les civilisations amérindiennes sont considérées comme excellentes à l'Âge sombre et au début de l'Âge féodal.",
+  "À l'Âge féodal, l'Éclaireur aigle ne gagne pas d'avantage au combat, contrairement à la Cavalerie d'éclairage, mais reçoit +3 de champ de vision au total. Il est nettement plus lent que la Cavalerie d'éclairage, mais il est bien plus difficile à contrer, car il n'a pas d'unité contre bon marché ou facile à produire. Pour limiter cela, les Éclaireurs aigles sont entraînés très lentement. Par conséquent, pour réaliser une ruée d'aigles, le joueur aura besoin d'au moins deux Casernes. Cela semble beaucoup, mais cela coûte autant qu'une Caserne et une Écurie, que le joueur qui fait une ruée d'éclaireurs construira de toute façon (sauf Khmers et Coumans).",
+  "Comme les civilisations amérindiennes ont des Éclaireurs aigles à la place de la Cavalerie d'éclairage, l'exploration de la carte est différente pour elles, car les Éclaireurs aigles sont plus lents mais ont un vaste champ de vision. Comme pour toutes les autres unités d'infanterie, rechercher les Écuyers est important, et Pistage est recherché gratuitement à l'Âge féodal, ce qui améliore encore la reconnaissance.",
+  "L'amélioration vers le Guerrier aigle, bien que bon marché, n'offre qu'une faible amélioration (+5 PV, +1 d'armure perforante, +0,05 de vitesse et +1 d'attaque contre toutes les unités montées). Elle devrait donc être repoussée au profit de l'entraînement de troupes et de la recherche de technologies plus largement utiles, comme les Écuyers ou la Cotte mailles chaînée.",
+  "Dans The Forgotten, les Éclaireurs aigles ne pouvaient être entraînés qu'à partir de l'Âge des châteaux ; il fallait donc être prudent en reconnaissance ou au combat pour ne pas le perdre.",
+  "Faute de contres à l'Âge féodal, l'Éclaireur aigle met 50 secondes à être entraîné. Une fois l'Âge des châteaux atteint, le temps d'entraînement passe à 35 secondes. L'Éclaireur aigle reçoit aussi un gain d'attaque de base de +3, ainsi que +2 d'attaque bonus contre la cavalerie et +1 d'attaque bonus contre les unités de chameaux et les navires."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Éclaireurs aigles deviennent disponibles à l'Âge des châteaux, où ils sont entraînés en 32 secondes.",
+    "L'amélioration vers le Guerrier aigle coûte 300 de nourriture, 200 d'or.",
+    "Les Éclaireurs aigles coûtent 20 de nourriture, 50 d'or.",
+    "Les Éclaireurs aigles ont un niveau de résistance à la conversion de 8 (ce qui réduit les chances de conversion de 25 % standard à 3 %).",
+    "Les Éclaireurs aigles gagnent +1 d'attaque contre les navires en atteignant l'Âge des châteaux.",
+    "Incas :",
+    "L'Éclaireur aigle est disponible.",
+    "Coursiers donne aux Éclaireurs aigles +10 % de vitesse de déplacement."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Les Éclaireurs aigles deviennent disponibles à l'Âge féodal, où ils sont entraînés en 60 secondes (à l'Âge des châteaux, ils sont toujours entraînés en 32 secondes).",
+    "L'amélioration vers le Guerrier aigle coûte 200 de nourriture, 200 d'or.",
+    "Incas : Coursiers donne +1 d'armure de mêlée / +2 d'armure perforante au lieu de +10 % de vitesse de déplacement."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le patch 5.8 :",
+    "Les Éclaireurs aigles sont entraînés en 35 secondes à partir de l'Âge des châteaux.",
+    "La classe d'armure Navire de pêche est séparée de la classe d'armure des navires. Les Éclaireurs aigles ont le même bonus contre la nouvelle classe d'armure que pour la classe d'armure des navires."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Les Éclaireurs aigles ont -1 de champ de vision et de rayon de recherche à l'Âge sombre uniquement."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005, les Éclaireurs aigles ont la résistance à la conversion standard (niveau 0), mais leur conversion prend au minimum +4 secondes de plus."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, les Éclaireurs aigles coûtent 25 de nourriture, 50 d'or."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 99311 :",
+    "Le modificateur de temps de conversion de l'Éclaireur aigle passe à +3 min/+1 max, en cohérence avec les autres changements liés au temps de conversion, ce qui lui garantit de conserver une fourchette de 8 à 10 secondes de temps de conversion.",
+    "Les Éclaireurs aigles gagnent un niveau de résistance à la conversion de 2 (ce qui réduit les chances de conversion de 38 % standard à 19 %)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les Éclaireurs aigles sont entraînés en 50 secondes à l'Âge féodal."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286, les Éclaireurs aigles coûtent 20 de nourriture, 50 d'or."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123 :",
+    "Incas : ils perdent l'accès à l'Éclaireur aigle.",
+    "La classe d'armure Navire de pêche devient redondante et les Éclaireurs aigles n'ont plus aucun bonus contre elle."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, le temps d'entraînement de l'Éclaireur aigle à l'Âge féodal passe de 50 secondes à 46 secondes."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bien qu'introduit dans The Forgotten, l'Éclaireur aigle apparaît avec une icône de The Conquerors dans l'éditeur de scénarios.",
+  "C'est parce qu'il s'agit du Guerrier aigle d'origine de The Conquerors. Il a été renommé, et le Guerrier aigle et le Guerrier aigle d'élite de The Forgotten ont été créés avec de nouvelles entrées d'unités.",
+  "Les Éclaireurs aigles ne gagnent pas l'attaque accrue de l'Âge des châteaux lorsqu'on joue avec l'option d'arbre technologique complet ou avec une civilisation non amérindienne (via l'éditeur de scénarios).",
+  "Dans la société aztèque, les Guerriers aigles étaient des soldats de haut rang, pas des éclaireurs. Ceux qui servaient réellement aux missions de reconnaissance s'appelaient quimichtin (« souris »)."
+ ]
+}

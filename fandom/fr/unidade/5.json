@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hand Cannoneer",
+ "url": "https://ageofempires.fandom.com/wiki/Hand_Cannoneer",
+ "visao": [
+  "Le Canonnier à main est une unité à poudre d'Age of Empires II qui peut être entraînée au Camp de tir à l'arc dès l'Âge impérial, une fois la Chimie recherchée. Il possède une attaque puissante, mais peu de points de vie et une faible précision à distance.",
+  "Les Canonniers à main ont une attaque puissante, mais une cadence de tir lente, et leurs projectiles partent dans des directions aléatoires (dans un cône autour de la trajectoire menant à leur cible) : leur précision à longue portée est donc médiocre. Ils infligent +10 de dégâts bonus contre l'infanterie (sauf le Condottière) et encore +1 contre les Lanciers, et leur manque de précision pose moins de problème contre la cavalerie, plus imposante, ce qui les rend redoutables à courte portée. Bien manœuvrés, les Canonniers à main peuvent aussi venir à bout des armes de siège avec beaucoup d'efficacité, mais les Onagres restent une menace pour eux en raison de leur portée.",
+  "Les Canonniers à main sont considérés comme des archers (même s'ils utilisent des armes à feu) pour les bonus d'attaque : les Tirailleurs d'élite, les Ghulams et les Huskarls ont donc des bonus d'attaque contre eux, et les Huskarls bénéficient en plus d'un fort bonus défensif contre leurs dégâts perforants. Ce sont bien sûr aussi des unités à poudre, ce qui donne des bonus d'attaque contre eux aux Condottières et aux Hussards ailés. Étant des unités à pied avec peu de points de vie, ils sont aussi vulnérables aux Mangonneaux et aux Scorpions, et ils se comportent mal face aux tours et aux Châteaux. Le coût en nourriture des Canonniers à main les rend aussi délicats à employer : il faut des situations ou des ouvertures particulières pour les utiliser à bon escient, comme une stratégie d'Âge impérial rapide (sur les cartes fermées).",
+  "En général, comparés aux Arbalétriers lourds, les Canonniers à main sont meilleurs contre les cibles à forte armure perforante, tandis que les Arbalétriers lourds sont meilleurs contre les cibles à plus faible armure perforante."
+ ],
+ "historia": [
+  "Après la mise au point des canons, de petites armes à poudre manœuvrées à la main ont commencé à apparaître en Europe au XIVe siècle. Ces premières armes à feu étaient de petits tubes de fer montés sur un fût en bois. Elles étaient imprécises et lentes à charger. Au début du XVe siècle, le canon à main fut rendu plus petit, la crosse fut remaniée pour pouvoir être appuyée contre la poitrine, et un mécanisme fut ajouté pour introduire la mèche à combustion lente dans la chambre. Cette arme n'était efficace qu'en salves à courte distance. Au milieu du XVe siècle fut mise au point la première arme à feu reconnaissable comme moderne, l'arquebuse. Elle employait un mécanisme à rouet pour mettre la mèche lente en contact avec un bassinet de poudre relié à la chambre par un tube. Les balles de plomb et de fonte tirées par l'arquebuse étaient mortelles. Les armes à feu du Moyen Âge avaient une portée et une cadence de tir inférieures à celles des meilleurs arcs et arbalètes. Elles s'améliorèrent toutefois peu à peu et devinrent de plus en plus populaires, malgré leur coût élevé. Elles devinrent des symboles de statut. Les grands seigneurs se lancèrent dans une course aux armements, cherchant à aligner plus d'armes à feu, et de conception plus moderne, que leurs rivaux."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Le Canon à main doit être recherché pour pouvoir entraîner des Canonniers à main.",
+    "Les Canonniers à main ont une précision de 55 %.",
+    "Les Canonniers à main ont un bonus d'attaque de +8 contre l'infanterie.",
+    "Les Canonniers à main ont 35 PV et une vitesse de projectile de 5,5.",
+    "Turcs : les Canonniers à main ont +50 % de points de vie."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Le Canon à main a été retiré du jeu, et les Canonniers à main deviennent disponibles dès que la Chimie est recherchée.",
+    "Les Canonniers à main ont une précision de 65 %.",
+    "Les Canonniers à main ont un bonus d'attaque de +10 contre l'infanterie.",
+    "Avec le patch 1.0b, les Canonniers à main reçoivent un bonus d'attaque de +1 contre les Lanciers.",
+    "Introduction de l'Hérésie.",
+    "Turcs : les Canonniers à main ont +25 % de points de vie."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Shatagni donne +1 de portée aux Canonniers à main.",
+    "Italiens : les Canonniers à main coûtent 15 % moins cher."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italiens : avec le patch 4.8, les Canonniers à main coûtent 20 % moins cher.",
+    "Portugais : les Canonniers à main coûtent -15 % d'or."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgares : au départ, le bonus d'équipe donnait à la Forge un gain de 50 % de vitesse de travail. Avec la mise à jour 42848, il est passé à 80 %.",
+    "Coréens : avec la mise à jour 42848, les technologies d'armure des archers sont gratuites.",
+    "Portugais : avec la mise à jour 39284, les Canonniers à main coûtent -20 % d'or.",
+    "De plus, avec la mise à jour 42848, toutes les technologies sont recherchées 30 % plus vite en tant que bonus de civilisation."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 50292, les Canonniers à main ont une précision de 75 % et une dispersion d'attaque de 0,5 (contre 0,75)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 51737, les Canonniers à main ont 40 PV et une vitesse de projectile de 7,5."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Shatagni donne +2 de portée aux Canonniers à main.",
+    "Portugais : avec la mise à jour 73855, toutes les technologies sont recherchées 25 % plus vite en tant que bonus d'équipe."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Italiens : avec la mise à jour 141935, Pirotechnia a été ajoutée ; elle donne 90 % de précision et 15 % de dégâts de transpercement aux Canonniers à main."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bien que les Chinois aient été la première civilisation à inventer le canon à main, ils n'ont pas accès aux Canonniers à main. C'est très probablement pour des raisons d'équilibrage. Leur technologie Propulsion et, depuis The Three Kingdoms, l'accès à des unités à poudre régionales comme le Lancier de feu et le Chariotfusée, donnent le parfum des débuts de la poudre.",
+  "Dans le scénario Into China, l'IA des Jin était programmée pour entraîner des Canonniers à main, ce qui indique que les Chinois y avaient accès pendant le développement. De plus, les Ming de la version Definitive Edition du scénario The Final Fortress ont accès au Canonnier à main via des déclencheurs.",
+  "Les Goths ont accès aux Canonniers à main, alors que leur civilisation était en déclin au VIIIe siècle apr. J.-C. et s'était éteinte bien avant l'invention des armes à poudre en Chine. C'est très probablement pour des raisons d'équilibrage.",
+  "On peut aussi y voir une justification dans l'existence des Goths de Crimée, qui ne furent conquis par l'Empire ottoman qu'au XVe siècle. Cependant, le lien entre les Goths de Crimée et les Goths de l'Europe de l'Âge sombre est débattu.",
+  "Avant The Forgotten, et aussi entre le patch 4.8 de The African Kingdoms et la sortie de Lords of the West, les Francs étaient la seule civilisation à ne pas avoir des Canonniers à main entièrement améliorés, faute d'Arm. d'archer à chaînes. Dans The Forgotten, les Indiens n'avaient pas non plus l'Arm. d'archer à chaînes, bien que leurs Canonniers à main gagnent +1 de portée grâce à Shatagni, et avant le patch 4.8, les Berbères en étaient aussi privés. Avec la sortie de Lords of the West, les Bourguignons n'ont pas non plus l'Arm. d'archer à chaînes, mais leurs Canonniers à main ont plus d'attaque grâce à leur bonus de civilisation. Avec la sortie de Dynasties of India, les Gurjaras sont la troisième civilisation à Canonniers à main sans Arm. d'archer à chaînes, mais ils ont les Kshatriya pour réduire leur coût en nourriture. Et avec la sortie de The Mountain Royals, les Géorgiens sont la quatrième à en manquer, mais leurs Canonniers à main subissent moins de dégâts lorsqu'ils combattent sur les collines grâce à leur bonus de civilisation.",
+  "Pendant la bêta, les Bulgares avaient accès aux Canonniers à main. On voit aussi des Canonniers à main dans l'armée sicilienne de la bande-annonce d'annonce de l'extension Lords of the West, ce qui indique qu'ils les ont eus à un moment avant la sortie.",
+  "Le style architectural du Moyen-Orient (utilisé par les Sarrasins, les Perses, les Berbères et les Turcs) est le seul où toutes les civilisations ont des Canonniers à main.",
+  "Les Canonniers à main étaient à l'origine une unité impopulaire, car ils étaient à la fois plus fragiles et plus chers que l'Arbalétrier lourd, avec une précision trop faible pour tirer parti de leurs dégâts plus élevés. L'unité a été nettement améliorée lors de mises à jour ultérieures (points de vie, précision et vitesse de projectile augmentés).",
+  "Aucune des civilisations de The Three Kingdoms n'a accès au Canonnier à main, bien que deux d'entre elles aient accès à d'autres unités à poudre.",
+  "The Last Chieftains et The Viking Sagas n'ont pas non plus introduit de nouvelle civilisation à Canonniers à main. Toutefois, dans ces cas, les nouvelles civilisations n'ont aucune unité à poudre (bien que les Mapuche aient accès à la Tour de Bombarde, qui possède la classe d'armure des unités à poudre)."
+ ]
+}

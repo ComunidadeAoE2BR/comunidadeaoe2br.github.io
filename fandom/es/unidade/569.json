@@ -1,0 +1,85 @@
+{
+ "tipo": "unidade",
+ "titulo": "Paladin",
+ "url": "https://ageofempires.fandom.com/wiki/Paladin",
+ "visao": [
+  "El Paladín es una unidad de caballería pesada de Age of Empires II que se puede mejorar desde el Caballero para entrenarse en el Establo en la Edad Imperial. Como la mayoría de las demás unidades de caballería, los Paladines son fuertes y ágiles. Son una de las unidades más fuertes y duraderas del juego, pero tienen un coste de mejora y un coste por unidad elevados.",
+  "Los Paladines son algunas de las unidades más fuertes y, aunque no baratas, más eficaces, y un grupo grande puede destruir con facilidad cualquier pueblo o ejército mal preparado. En combate uno contra uno, los Paladines pueden abatir a Alabarderos, pero pierden por un amplio margen en rentabilidad de coste; y pierden contra los Jinetes de camello pesados tanto en rentabilidad de población como de coste. Los Paladines son vulnerables a los Monjes enemigos por su alto coste de oro.",
+  "Las armas de asedio son ineficaces contra los Paladines en la mayoría de las situaciones, pero si se usan con cautela, los Onagros pueden infligir una gran cantidad de daño. Sin embargo, si se usan contra infantería normal, arqueros, unidades de asedio y pueblos desprevenidos, los Paladines dominan el campo. Aun así, los Paladines siempre deben usarse con cautela, ya que los fallos en la ejecución de estas unidades pueden resultar muy costosos.",
+  "Los Paladines son notablemente superiores a los Caballeros genéricos, con +40 puntos de vida, +2 de ataque cuerpo a cuerpo (aunque atacan algo más despacio) y +1 de armadura perforante. Contra arqueros, en particular, el aumento de durabilidad se agradece mucho. Sin embargo, el enorme coste de la mejora (1.300 de comida, 750 de oro) implica que investigarla es una inversión enorme, y solo debería investigarse si el Paladín va a ser la columna vertebral del ejército.",
+  "A pesar de carecer de Pureza de sangre, los Francos tienen algunos de los Paladines más fuertes del juego gracias a su bonificación de civilización, que les otorga +20% de PV (nótese que carecen de Pureza de sangre, por lo que acaban con +12 puntos de vida), lo que les da un útil aumento de durabilidad. También tienen el Paladín más fácil de producir en masa y de mejorar una vez investigado Código caballeresco, que aumenta el ritmo de trabajo de los Establos un 40%.",
+  "Los Hunos tienen el segundo tiempo de entrenamiento y mejora más rápido como resultado de su bonificación de equipo, que hace que sus Establos trabajen un 20% más rápido, lo que los afecta desde el inicio de la partida, mientras que el Código caballeresco necesita un Castillo y recursos adicionales para ser eficaz.",
+  "A pesar de carecer de Ganadería, los Cumanos tienen el Paladín más rápido del juego, debido a que su bonificación de civilización les otorga +15% de velocidad de movimiento, lo que les permite dar caza a los enemigos y desengancharse de los combates con facilidad, además de ser extremadamente útil para asaltar y perturbar la economía enemiga.",
+  "Los Teutones también carecen de Ganadería, pero tienen el Paladín más adecuado para el combate cuerpo a cuerpo prolongado, gracias a su bonificación de civilización que otorga +2 de armadura, lo que les permite sobrevivir un golpe más de los Alabarderos y resistir contra unidades de poco ataque como los Húsares. La bonificación de equipo también los hace más resistentes a la conversión.",
+  "Los Lituanos tienen el potencial de mayor daño para sus Paladines al recoger cuatro Reliquias, ya que cada Reliquia recogida aumenta su ataque en uno. Sin embargo, como carecen de Alto horno, serían solo +2 sobre las civilizaciones normales, ya que las dos primeras Reliquias compensan la falta de dicha tecnología. Con cuatro Reliquias recogidas, igualan en un duelo a los Paladines teutones, que tienen +2/0 de armadura, a la vez que tienen mayor velocidad de movimiento. Sin embargo, no recoger Reliquias no debería verse como un problema, ya que los Lituanos tienen otra unidad de caballería pesada que destaca en el combate cuerpo a cuerpo, mientras que los Paladines pueden encargarse de los arqueros.",
+  "Los Borgoñeses también carecen de Pureza de sangre, pero como su mejora es un 50% más barata, tienen la aparición más rápida del Paladín. Además, la mejora a Caballero está disponible en la Edad de los Castillos, lo que significa menos tiempo para mejorar, ya que la mayoría de los jugadores la mejorarán durante la Edad de los Castillos. La mejora a Caballero también es más barata. Y a diferencia de las otras civilizaciones con Paladines fuertes, los Borgoñeses pueden usarlos en 1 contra 1 con más facilidad. En partidas por equipos, sus Paladines son muy poderosos al principio de la Edad Imperial, pero se debilitan cuando los oponentes terminan la mejora.",
+  "La siguiente tabla enumera solo las civilizaciones que tienen Paladines mejores que los genéricos. Los Magiares y los Españoles tienen Paladines genéricos. Los Borgoñeses, los Bizantinos y los Celtas tienen Paladines por debajo de la media, sin ningún atributo mejor que los genéricos."
+ ],
+ "historia": [
+  "Los caballeros combatientes por excelencia eran los paladines, la flor y nata de la clase de los caballeros. Los paladines eran los campeones de sus señores y de sus órdenes de caballería. Estos hombres pertenecían a la clase social más alta y eran guerreros de élite. A menudo formaban la guardia personal de un gran rey y juraban proteger su vida con la suya propia."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Se introduce Herejía.",
+    "Se introduce Pureza de sangre."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Francos: Se introduce Código caballeresco."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Lituanos: Inicialmente, la bonificación de Reliquias tenía un máximo de +5 de ataque y tenían acceso a Alto horno. Con la actualización 34055, la bonificación de Reliquias se redujo a un máximo de +4.",
+    "Cumanos: Inicialmente, sus Paladines se movían un 10% más rápido y tenían acceso a la Ganadería. Con la actualización 34055, aumentó a un 15,76% más rápido, pero perdieron el acceso a la Ganadería.",
+    "Teutones: Con la actualización 36906, los Paladines obtienen +2 de armadura cuerpo a cuerpo.",
+    "Búlgaros: Originalmente tienen acceso al Paladín. Con la actualización 36906, ya no tienen acceso."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Lituanos: Con la actualización 51737, pierden el acceso a Alto horno."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persas: Con la actualización 95810, pierden el acceso a los Paladines, que se sustituyen por los Savars."
+   ]
+  }
+ ],
+ "trivia": [
+  "El coste de la mejora del Paladín, de 1.300 de comida y 750 de oro, es el tercero más exigente en comida del juego (solo los Elefantes de guerra y los Onagros necesitan más).",
+  "El Paladín del juego está inspirado en los Doce Pares de Carlomagno, versión novelada.",
+  "El título latino original palatinus (oficial de palacio) evolucionó en el título medieval de conde palatino. Un nombre más correcto y abarcador para estos jinetes pesados cuerpo a cuerpo del juego sería Caballero alodial / Chevalier alodial (un caballero / chevalier que posee sus propias tierras, en lugar de tener un feudo concedido por un noble de mayor rango; por tanto, no debe renta ni servicio a nadie).",
+  "Los caballeros alodiales estuvieron presentes en el reino inglés medieval (incluido Gales, conquistado y anexionado desde 1283), por lo que es históricamente inexacto (aunque comprensible desde el punto de vista del equilibrio) que los Britanos carezcan de Paladines.",
+  "Todas las civilizaciones que tienen acceso al Paladín también tienen acceso al Alabardero.",
+  "Los Francos en el parche 1.0 son la única excepción a esta regla. Desde entonces no ha habido ninguna civilización así.",
+  "El Paladín tiene una velocidad de ataque más lenta (1,9) en comparación con sus predecesores (1,8) debido a un cambio en una alfa de The Age of Kings, cuando las unidades de la línea del Caballero tenían una velocidad de ataque de 2. Esto se modificó, pero la velocidad de ataque de los Paladines no se cambió.",
+  "Antes de la Definitive Edition, la línea del Caballero era una de las cuatro unidades del juego sin ninguna bonificación de ataque innata (las otras eran la Milicia, el Boyardo y el Barco tortuga).",
+  "En varios momentos, el Paladín ha sido la unidad no regional más exclusiva del juego.",
+  "Antes de The African Kingdoms, ese título lo tenía el Onagro de asedio. Con su lanzamiento, el Paladín pasó a ser la unidad más exclusiva del juego, sustituyendo al Onagro de asedio, al estar disponible solo para ocho civilizaciones distintas.",
+  "Con la actualización 36906, el Paladín recuperó el título de unidad más exclusiva del juego hasta que salió Lords of the West y restableció el empate.",
+  "Después de que los Sicilianos obtuvieran acceso al Onagro de asedio, el Paladín recuperó el título. Con Lords of the West, el Paladín empató con el Jinete de camello pesado como la unidad más exclusiva del juego, al estar disponible solo para once civilizaciones.",
+  "Esto cambió de nuevo con el lanzamiento de Dynasties of India, cuando la nueva civilización de los Gurjara tuvo acceso al Jinete de camello pesado y no al Paladín.",
+  "Desde The Mountain Royals, el Paladín está disponible solo para diez civilizaciones.",
+  "Todas las civilizaciones que tienen acceso al Paladín tienen conexiones europeas. Por ello, los Paladines son una unidad seudorregional de las civilizaciones europeas (ya que normalmente las demás civilizaciones tienen otras unidades regionales).",
+  "A pesar de ser una civilización de Asia Central, los Cumanos se asentaron en Europa en el siglo XIII, más concretamente en Hungría y Bulgaria.",
+  "A pesar de tener su origen en Asia, los Hunos, que tienen arquitectura de Europa Central, llegaron a Europa como invasores, donde formaron su imperio.",
+  "Antes de The Mountain Royals, los Persas eran la única excepción a esta regla. Con la expansión, los Persas vieron sustituida su mejora a Paladín por el Savar, una mejora única del Caballero, porque los desarrolladores sintieron que el Paladín tenía un estilo demasiado europeo.",
+  "Antes de la actualización 34055, el Paladín lituano alcanzaba 23 de ataque con las cinco Reliquias y era capaz de matar a todos los Alabarderos en tres golpes. Solo los Piqueros vikingos eran capaces de sobrevivir al cuarto golpe.",
+  "Un Paladín teutón completamente mejorado empata con el Jinete de camello pesado gurjara en la tercera mayor armadura cuerpo a cuerpo de las unidades del Establo, después de la Caballería de Hei Guang de los Wei y su versión mejorada (10), así como en la quinta mayor armadura cuerpo a cuerpo de toda la caballería (7), por detrás del Monaspa de élite (8), la Caballería de Hei Guang y su mejora (10) y el Boyardo de élite (11).",
+  "En la Definitive Edition, las monturas del Caballero y del Paladín tienen patas peludas, algo característico de los caballos de trabajo/de tiro. Sin embargo, los caballos de guerra medievales más fuertes, los destreros, se dibujaban con poco pelo en la parte baja de las patas.",
+  "Se planeó que The Last Khans fuera una expansión de Paladines (o, más en general, centrada en la caballería pesada)[Cita requerida].",
+  "Con la actualización 36906, los Búlgaros se convirtieron en la primera civilización del juego que perdió el acceso al Paladín. Sin embargo, conservaron su identidad de caballería pesada al recibir Estribos para beneficiar a su línea del Caballero a cambio. En todo momento siguen teniendo el Konnik, que también es una unidad de caballería pesada.",
+  "Los Tártaros eran la única civilización introducida en The Last Khans que originalmente carecía de acceso al Paladín. Sin embargo, lo compensaban con su unidad única, el Keshik, que originalmente tenía estadísticas que rivalizaban con el Paladín, y le faltaban 30 puntos de vida y 1 de armadura cuerpo a cuerpo hasta la actualización 34055. Con esta actualización, pasó a ser la única civilización de la expansión que no se centra en la caballería pesada, sino en los Arqueros a caballo.",
+  "Entre las únicas tres civilizaciones con todas las tecnologías económicas disponibles, dos de ellas (los Borgoñeses y los Bizantinos) tienen acceso al Paladín, mientras que la otra (los Persas) tiene acceso al Savar.",
+  "Las únicas expansiones en las que se introdujeron civilizaciones con acceso al Paladín fueron The Conquerors, The Forgotten, The Last Khans y Lords of the West."
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "tipo": "unidade",
+ "titulo": "Militia (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Militia_(Age_of_Empires_II)",
+ "visao": [
+  "Der Milizsoldat ist eine Infanterieeinheit in Age of Empires II, die in der Kaserne ausgebildet werden kann. Er ist die erste ausbildbare Militäreinheit und die einzige, die in der Dunklen Zeit verfügbar ist. Er steht allen Zivilisationen zur Verfügung außer den südamerikanischen Zivilisationen (Inka, Mapuche, Muisca und Tupi), die stattdessen den Champi-Späher haben.",
+  "Der Hauptzweck des Milizsoldaten, praktisch sein einziger, ist ein Rush in der Dunklen Zeit (Drush). Dabei wird schnell eine kleine Gruppe Milizsoldaten ausgebildet und in die gegnerische Basis geschickt, um zu belästigen, die Wirtschaftsaktivitäten zu stören und oft frühes Mauernbauen zu verhindern. Das Töten von Dorfbewohnern hat keine Priorität. Der eigene Späher dient dazu, fliehende Dorfbewohner mit wenig TP abzufangen, damit die Milizsoldaten versuchen können, sie zu töten. Angesichts der extrem schwachen Stadtverteidigung in der Dunklen Zeit ist diese Taktik sehr praktikabel, wenn der Spieler die Gegner überraschen kann. Gegnerische Dorfbewohner können dennoch angreifen, werden aber ohne Webstuhl von den Milizsoldaten des Spielers sehr schnell niedergemäht. Dennoch ist Vorsicht ratsam, denn gegnerische Dorfbewohner mit Webstuhl können ihre Angreifer möglicherweise besiegen, wenn sie den ersten Schlag landen oder sich im Dorfzentrum stationieren.",
+  "Üblicherweise besteht das Ziel eines Drush darin, das Mauernbauen des Gegners zu stören und/oder dem Spieler zusätzliche Zeit zum Mauernbauen zu verschaffen. Im ersten Fall setzen die Spieler ihren Drush mit einer schnellen Feudalzeit fort und holen sich die Aufrüstung zum Schwertkämpfer, die hilft, Dorfbewohner, Späher und Mauern schneller zu töten. Für infanterielastige Zivilisationen wie die Kelten, Draviden, Japaner oder Malier ist ein Schwertkämpfer-Rush eine starke Strategie, da ihre Infanterieboni zum Tragen kommen. Auch die Bulgaren führen einen Schwertkämpfer-Rush durch, allerdings unbeabsichtigt, da ihre Milizsoldaten kostenlos aufgerüstet werden. Meist folgen auf einen Schwertkämpfer-Rush Bogenschützen, da Schwertkämpfer einen Späher-Rush kontern und ebenfalls das Mauernbauen verhindern. Der zweite Fall ist ein eher passiver Ansatz, bei dem auf den Drush das Mauernbauen und eine schnelle Ritterzeit für Kraft- oder einzigartige Einheiten folgt. Diese Strategie ist bei den Azteken, Bulgaren, Goten oder Portugiesen üblich.",
+  "Das heißt jedoch, dass Milizsoldaten, obwohl sie Infanterie sind, gegen Gebäude und aufgerüstete Einheiten extrem unwirksam sind. Milizsoldaten ohne richtige Planung in Massen auszubilden, ist im Allgemeinen eine Verschwendung wertvoller Ressourcen, die besser in den Aufbau der Wirtschaft und den Aufstieg in die Feudalzeit fließen. Alles in allem sind Milizsoldaten schwach und sterben sehr leicht, bieten aber frühe Offensivkraft."
+ ],
+ "historia": [
+  "Die Milizsoldaten waren örtliche Bauern und Arbeiter, die in Notzeiten zum Militärdienst einberufen wurden. Diese zeitweiligen Soldaten waren meist mit zweitklassigen Waffen und Rüstungen ausgestattet. Wenn die Notlage vorüber war, kehrten sie zu ihren gewöhnlichen Tätigkeiten zurück. Miliz-Aushebungen wurden oft als Truppen der zweiten Reihe eingesetzt, wenn große Herren ihre Vasallen für einen Feldzug versammelten. Die Miliz stand für weniger anspruchsvolle Kämpfe und andere Aufgaben zur Unterstützung der Hauptarmee zur Verfügung. Der Engländer Harold Godwinson hielt 1066 bei Hastings nur mit seinen Vasallen die Stellung. Hätte er sich zurückgezogen und die angelsächsische Miliz, bekannt als Fyrd, aufgeboten, hätte er nach Ansicht einiger Historiker sein Königreich nicht an Wilhelm den Eroberer verloren. Während eines Großteils der Dunklen Zeit gab es im Westen nur kleine Berufsarmeen. Von starken Anführern und ihren wenigen Gefolgsleuten geführte Milizen trugen einen Großteil der Kämpfe der Dunklen Zeit aus."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Milizsoldaten haben 0 Durchschlagsrüstung und kosten 60 Nahrung, 20 Gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Milizsoldaten haben 1 Durchschlagsrüstung."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Inka: Der Milizsoldat ist verfügbar."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Malaien: Zwangsrekrutierung entfernt die Goldkosten der Milizsoldaten."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Versorgung eingeführt.",
+    "Malaien: Zwangsrekrutierung ändert die Goldkosten der Milizsoldaten in zusätzliche Nahrungskosten."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 wird Gambesons eingeführt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 wird Versorgung entfernt, und Milizsoldaten kosten 50 Nahrung, 20 Gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inka: Mit Update 169123 verlieren sie den Zugang zum Milizsoldaten."
+   ]
+  }
+ ],
+ "trivia": [
+  "Obwohl Milizsoldaten zur Schwertkämpfer-Linie gehören, tragen sie eindeutig eine Art Keule, wodurch sie dem Keulenkämpfer aus Age of Empires sehr ähnlich sehen. Der Keulenkämpfer benutzt jedoch eine Holzkeule mit eingelassenen Knochen und hat optisch keine Rüstung. Der Milizsoldat benutzt eine Eisenkeule und trägt optisch eine Lederrüstung.",
+  "Vor der Definitive Edition ist der Milizsoldat eine von vier Militäreinheiten ohne angeborenen Angriffsbonus gegen irgendetwas (die anderen sind der Bojar, das Schildkrötenschiff und die Ritter-Linie).",
+  "Das Äquivalent der Einheit in Chronicles ist der Levy.",
+  "Die Milizsoldat-Linie ist die einzige Einheitenlinie im Spiel mit mehr als drei Stufen.",
+  "Der Milizsoldat ist die einzige Militäreinheit und eine von nur zwei Landeinheiten (neben dem Dorfbewohner), die in der Dunklen Zeit verfügbar sind."
+ ]
+}

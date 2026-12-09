@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hand Cannoneer",
+ "url": "https://ageofempires.fandom.com/wiki/Hand_Cannoneer",
+ "visao": [
+  "El Artillero manual es una unidad de pólvora de Age of Empires II que se puede entrenar en la Galería de tiro con arco al llegar a la Edad Imperial y haber investigado Química. Tiene un ataque potente, pero pocos puntos de vida y poca precisión a distancia.",
+  "Los Artilleros manuales tienen un ataque potente, pero una cadencia de disparo lenta, y sus disparos salen en direcciones aleatorias (dentro de una proximidad radial al vector que lleva a su objetivo), por lo que su precisión a larga distancia es mala. Infligen +10 de daño adicional contra infantería (salvo el Condotiero) y otro +1 contra Lanceros, y su precisión es menos problema contra la caballería, más grande, lo que los hace letales a corta distancia. Si se los maniobra bien, los Artilleros manuales también pueden abatir armas de asedio con gran eficacia, pero los Onagros aún pueden suponer una amenaza para ellos por su alcance.",
+  "Los Artilleros manuales se consideran arqueros (aunque usen armas de fuego) a efectos de las bonificaciones de ataque, por lo que los Hostigadores de élite, los Ghulams y los Huscarles tienen bonificaciones de ataque contra ellos, y los Huscarles además tienen una gran bonificación defensiva contra su daño perforante. Por supuesto, también son unidades de pólvora, lo que da bonificaciones de ataque contra ellos a los Condotieros y a los Húsares alados. Al ser unidades a pie con pocos puntos de vida, también son vulnerables a las Manganas y a los Escorpiones, y rinden mal contra torres y Castillos. El coste en comida de los Artilleros manuales también los hace extraños de manejar, por lo que hacen falta situaciones o estrategias especiales para usarlos de forma adecuada, como una estrategia de Edad Imperial rápida (en mapas cerrados).",
+  "En general, en comparación con los Arbalesteros, los Artilleros manuales son mejores contra objetivos con alta armadura perforante, mientras que los Arbalesteros son mejores contra objetivos con menor armadura perforante."
+ ],
+ "historia": [
+  "Tras el desarrollo de los cañones, en el siglo XIV empezaron a aparecer en Europa pequeñas armas de pólvora manejadas a mano. Estas primeras armas de fuego eran pequeños tubos de hierro montados sobre una culata de madera. Eran imprecisas y lentas de cargar. A principios del siglo XV se hizo más pequeño el cañón manual, se rediseñó la culata para poder apoyarla contra el pecho y se añadió un mecanismo para introducir en la recámara la mecha de combustión lenta. Esta arma solo era eficaz en andanadas a corta distancia. A mediados del siglo XV se desarrolló la primera arma de fuego reconociblemente moderna, el arcabuz. Este empleaba un mecanismo de rueda para poner la mecha lenta en contacto con una cazoleta de pólvora conectada por un tubo a la recámara. Las balas de plomo y de hierro fundido disparadas con el arcabuz eran letales. Las armas de fuego de la Edad Media tenían un alcance y una cadencia de disparo inferiores a los de los mejores arcos y ballestas. Sin embargo, las armas de fuego mejoraron poco a poco y se hicieron cada vez más populares, a pesar de su alto coste. Se convirtieron en símbolos de estatus. Los señores importantes se enzarzaron en una carrera armamentística, tratando de desplegar más armas de fuego y de diseño más moderno que sus competidores."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Hay que investigar Cañón manual para poder entrenar Artilleros manuales.",
+    "Los Artilleros manuales tienen una precisión del 55%.",
+    "Los Artilleros manuales tienen una bonificación de ataque de +8 contra infantería.",
+    "Los Artilleros manuales tienen 35 PV y una velocidad de proyectil de 5,5.",
+    "Turcos: Los Artilleros manuales tienen +50% de puntos de vida."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Se eliminó Cañón manual del juego, y los Artilleros manuales están disponibles en cuanto se investiga Química.",
+    "Los Artilleros manuales tienen una precisión del 65%.",
+    "Los Artilleros manuales tienen una bonificación de ataque de +10 contra infantería.",
+    "Con el parche 1.0b, los Artilleros manuales reciben una bonificación de ataque de +1 contra Lanceros.",
+    "Se introduce Herejía.",
+    "Turcos: Los Artilleros manuales tienen +25% de puntos de vida."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Shatagni da +1 de alcance a los Artilleros manuales.",
+    "Italianos: Los Artilleros manuales son un 15% más baratos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italianos: Con el parche 4.8, los Artilleros manuales son un 20% más baratos.",
+    "Portugueses: Los Artilleros manuales cuestan un 15% menos de oro."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Búlgaros: Inicialmente, la bonificación de equipo daba a la Herrería un aumento del 50% en su ritmo de trabajo. Con la actualización 42848, esto se cambió a un aumento del 80%.",
+    "Coreanos: Con la actualización 42848, las tecnologías de armadura de arqueros son gratuitas.",
+    "Portugueses: Con la actualización 39284, los Artilleros manuales cuestan un 20% menos de oro.",
+    "Además, con la actualización 42848, todas las tecnologías se investigan un 30% más rápido como bonificación de civilización."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Con la actualización 50292, los Artilleros manuales tienen una precisión del 75% y una dispersión de ataque de 0,5 (desde 0,75)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 51737, los Artilleros manuales tienen 40 PV y una velocidad de proyectil de 7,5."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Shatagni da +2 de alcance a los Artilleros manuales.",
+    "Portugueses: Con la actualización 73855, todas las tecnologías se investigan un 25% más rápido como bonificación de equipo."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Italianos: Con la actualización 141935, se añadió Pirotecnia, que da un 90% de precisión y un 15% de daño de atravesamiento a los Artilleros manuales."
+   ]
+  }
+ ],
+ "trivia": [
+  "A pesar de que los Chinos fueron la primera civilización en inventar el cañón manual, no tienen acceso a los Artilleros manuales. Lo más probable es que sea por razones de equilibrio. Su tecnología Cohetería y, desde The Three Kingdoms, el acceso a unidades de pólvora regionales como el Lancero incendiario y el Carro de cohetes, aportan el sabor de la pólvora temprana.",
+  "En el escenario Into China, la IA Jin estaba programada para entrenar Artilleros manuales, lo que indica que los Chinos tenían acceso a ellos durante el desarrollo. Además, los Ming de la versión Definitive Edition del escenario The Final Fortress tienen acceso al Artillero manual mediante disparadores.",
+  "Los Godos tienen acceso a los Artilleros manuales, a pesar de que su civilización estaba en declive en el siglo VIII d. C. y había menguado mucho antes de que se inventaran las armas de pólvora en China. Lo más probable es que sea por razones de equilibrio.",
+  "Como alternativa, se puede justificar con la existencia de los godos de Crimea, que solo fueron conquistados por el Imperio otomano en el siglo XV. Sin embargo, la conexión entre los godos de Crimea y los godos de la Alta Edad Media europea es objeto de debate.",
+  "Antes de The Forgotten, y también entre el parche 4.8 de The African Kingdoms y el lanzamiento de Lords of the West, los Francos eran la única civilización que no tenía Artilleros manuales completamente mejorados, por carecer de Arm. anillos para arqueros. En The Forgotten, los Indios también carecían de Arm. anillos para arqueros, aunque sus Artilleros manuales obtenían +1 de alcance de Shatagni, y antes del parche 4.8 los Bereberes también carecían de Arm. anillos para arqueros. Con el lanzamiento de Lords of the West, los Borgoñeses también carecen de Arm. anillos para arqueros, pero sus Artilleros manuales tienen más ataque gracias a su bonificación de civilización. Con el lanzamiento de Dynasties of India, los Gurjara son la tercera civilización de Artilleros manuales que carece de Arm. anillos para arqueros, pero tienen Chatrias para reducir su coste de comida. Y con el lanzamiento de The Mountain Royals, los Georgianos son la cuarta que carece de Arm. anillos para arqueros, pero sus Artilleros manuales reciben menos daño al luchar en colinas gracias a su bonificación de civilización.",
+  "Durante la beta, los Búlgaros tenían acceso a los Artilleros manuales. También se ven Artilleros manuales en el ejército siciliano en el tráiler de anuncio de la expansión Lords of the West, lo que indica que los tuvieron en algún momento antes del lanzamiento.",
+  "El conjunto de arquitectura de Oriente Medio (usado por los Sarracenos, los Persas, los Bereberes y los Turcos) es el único en el que todas las civilizaciones tienen Artilleros manuales.",
+  "Los Artilleros manuales eran originalmente una unidad poco popular porque eran a la vez más frágiles y más caros que el Arbalestero, y su precisión era demasiado baja para aprovechar su mayor daño. La unidad mejoró considerablemente en actualizaciones posteriores (con aumentos de puntos de vida, precisión y velocidad de proyectil).",
+  "Ninguna de las civilizaciones de The Three Kingdoms tiene acceso al Artillero manual, a pesar de que dos de ellas tienen acceso a otras unidades de pólvora.",
+  "The Last Chieftains y The Viking Sagas tampoco introdujeron ninguna civilización nueva con Artillero manual. Sin embargo, en esos casos las nuevas civilizaciones no tienen acceso a unidades de pólvora de ningún tipo (aunque los Mapuches sí tienen acceso a la Torre de bombardeo, que tiene la clase de armadura de las unidades de pólvora)."
+ ]
+}

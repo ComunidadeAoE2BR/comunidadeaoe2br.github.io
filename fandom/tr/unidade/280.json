@@ -1,0 +1,104 @@
+{
+ "tipo": "unidade",
+ "titulo": "Mangonel (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Mangonel_(Age_of_Empires_II)",
+ "visao": [
+  "Mancınık, Age of Empires II'de Kale Çağı'ndan itibaren Kuşatma Atölyesi'nde eğitilebilen menzilli bir kuşatma birimidir. Esas olarak büyük düşman gruplarına karşı kullanılır. Yüksek saldırısı ve alan hasarı onu, özellikle okçulara ve yavaş hareket eden birimlere karşı güçlü bir birim yapar. Patlama saldırısı olan menzilli bir birim olarak dost ateşine de neden olur. Başlıca dezavantajları düşük mermi hızı, minimum menzili ve patlamasına yakalanan dost birimlere zarar verme eğilimidir.",
+  "Mancınık, Çinliler, Curçenler, Hıtaylar ve Koreliler dışındaki tüm medeniyetler tarafından kullanılabilir; bu medeniyetler bunun yerine Roket Arabası hattına sahiptir.",
+  "Mancınıklar çoğu durumda başka birimlerle eşleştirilmelidir. Düşman süvarilerine karşı savunmasız oldukları için erken Kale Çağı kuşatma hamlelerinde sıklıkla Mızraklı Asker ya da Keşişlerle, açık haritalarda ise düşman okçularına karşı okçularla birlikte hareket ederler. Aynı zamanda önemli bir savunma birimidir. Güçlü saldırıları çoğu düşman birim grubu için yıkıcı olabilir, ancak dost ateşini önlemek için savaşta onları izlemek tavsiye edilir. Oyuncu düşman birliklerinin hareketini tahmin edebiliyorsa zemine saldırı komutunu kullanmak Mancınıklar için faydalıdır.",
+  "Mancınıklar sıklıkla menzilli birimlerle eşleştirilir, çünkü bunların Mancınık saldırısından yanlışlıkla vurulma olasılığı daha düşüktür. Mancınıklar ayrıca binalara hasar verebilir; okçular genellikle bunda zorlanır.",
+  "Özellikle Arena haritasında yaygın bir taktik, hızla Kale Çağı'na geçip Mancınıkları Keşişlerle eşleştirmektir; çünkü birbirlerinin başlıca zayıflıklarını kapatırlar. Mancınıklar, Keşişler'i aksi hâlde hızla öldürebilecek Kundaklı Yaycı gibi menzilli birimlere karşı harikadır; Keşişler ise Mancınıklar'ın belası olan Şövalye'leri (yeterince az sayıdalarsa) dönüştürebilir. Ancak bu strateji yoğun mikro yönetim gerektirir ve dönüştürmeye direnen, Keşişler'e karşı saldırı bonusu olan ve Mancınıklar'a hızla yetişebilen Hafif Süvari ve Kartal Savaşçı'ya karşı biraz savunmasızdır. Kartal Savaşçı, Mancınıklar'a karşı da saldırı bonusu olduğundan ve daha az yiyecek yoğun olduğundan özellikle etkilidir.",
+  "Kutsallık ve Kurtarılma'ya sahip düşman Keşişleri de Mancınıklar için bir başka tehdittir. -1 hasar cezası nedeniyle bir Mancınık, tüm ikincil mermileri ona hasar verse bile, Mancınık yüksek zeminde avantaja sahip olmadıkça tam canlı Kutsallık'lı bir Keşiş'i tek atışta öldüremez.",
+  "Mancınıklar, çok sayıdaki okçuyla başa çıkmak için mükemmel bir yoldur ve rakip okçu savaşlarında öne geçtiğinde dengeleyici görevi görür. Bu durumda iyi bir Mancınık atışı savaşın gidişatını değiştirebilir. Buna karşılık Mancınıklar, delici saldırıları Mancınık'ın delici zırhından çok daha yüksek olduğu için Konkistador, Yeniçeri ve Arambai'ye karşı zorlanır. Bu durumlarda birden fazla Mancınık kullanmak ya da bunun yerine Elit Akıncı kullanmak tavsiye edilir. Mancınıklar menzilde Şehir Merkezi'ni geçer ve binalara kayda değer hasar verir; bu da rakip üzerinde baskı kurmada onları harika yapar.",
+  "Üst düzey oyunlarda okçu savaşlarında Mancınık'ın başlıca karşıtı başka bir Mancınık'tır; ancak iyi mikro yönetilen okçular, kısayol tuşlarıyla kanat dizilişinde \"bölünerek\" onları alt edebilir.",
+  "Mancınık Avantajları",
+  "Mancınık'ın temel saldırısı çok daha büyüktür ve etki alanı genellikle onun Akrep'ten daha fazla düşmana vurmasını sağlar.",
+  "Atış başına üstün hasarına ek olarak Mancınıklar hem binalara hem kuşatma silahlarına karşı daha büyük bonus hasara sahiptir.",
+  "Mancınıkların yakın dövüş hasarı vermesi, onları oyundaki Akrep dahil diğer tüm kuşatma birimlerine karşı çok etkili kılar (çünkü kuşatma birimlerinin delici zırhı yüksek, yakın dövüş zırhı düşüktür). Aynı zamanda Akrep'in delici hasarı, kuşatma birimlerini yıkmada onu çok etkisiz yapar.",
+  "Mancınık'ın, Akrep için mevcut tek yükseltmeden çok daha fazla güç kazandıran iki yükseltmesi vardır. Yükseltmeler Mancınık'ın saldırısını ve canını belirgin biçimde artırır, menzilini de +1 yükseltir. Aynısı, yükseltmesinden yalnızca hafif bir can ve saldırı artışı alan Ağır Akrep için geçerli değildir.",
+  "Akrepler zemine saldırı yapamaz; bu da onları çevik bir birime karşı mikro yönetmeyi zorlaştırır. Buna karşılık akıllıca yönetilen bir Mancınık hızlı hareket eden birimlere isabet ettirebilir.",
+  "Mancınıkların hiçbir saldırı gecikmesi yoktur; Akreplerin belirgin bir saldırı gecikmesi vardır.",
+  "Mancınıkların, özellikle yükseltilmiş sürümlerinin, can puanı daha fazladır.",
+  "Akrep Avantajları",
+  "Akrepler dost birimlere zarar vermez, Mancınıklar verir.",
+  "Mancınıklar neredeyse her savaş boyunca dikkatli kontrol gerektirir, aksi hâlde oyuncunun birliklerine ağır hasar verme olasılıkları yüksektir. Buna karşılık Akrepler çok az mikro yönetimle bile etkili olabilir.",
+  "Akrepler Mancınıklar'ın yaklaşık yarısı kadar tutar (Akrepler toplamda 150 kaynağa mal olurken Mancınık 295'e mal olur; ancak ikincisi daha az altın yoğundur).",
+  "Akrepler, Mancınıklar'dan neredeyse iki kat hızlı saldırır.",
+  "Akrepler Mancınıklar'dan biraz daha hızlı hareket eder; 0,65 hızları Mancınık'ın 0,6'sına karşılık gelir. İkisi de çok yavaş olsa da bu, yeniden konumlanmada Akrep'i biraz daha iyi yapar.",
+  "Akreplerin menzili (7) yükseltilmiş Mancınıklar'dan (8) kısa olsa da Akrep mermileri azami menzillerinin 3 kare ötesine kadar hareket etmeye devam eder; bu da 10 kare uzaktaki birimlere (Kuşatma Mühendisleri ile 11) isabet etmelerini sağlar. Akrep atışlarının hedeflerine Mancınık atışlarından daha hızlı ulaşması ile birleşince bu, Akrep atışlarından kaçmayı zorlaştırır. Bu, özellikle vur-kaç taktikleri uygulayan menzilli birimlere karşı geçerlidir; çünkü bu birimler Akrep atışlarından düz geriye doğru çekilemez, oysa Mancınık atışlarından bunu yaparak kaçarlar.",
+  "Ağır Akrep yükseltmesi altına mal olmaz (1.000 yiyecek, 1.100 odun) ve Ağır Mancınık (800 yiyecek, 500 altın) ile Kuşatma Mancınığı (1.450 yiyecek, 1.000 altın) yükseltmelerinin toplam maliyetinden çok daha ucuzdur."
+ ],
+ "historia": [
+  "Mancınık, genellikle tahkim edilmiş bir mevziye yönelik kuşatma saldırısında taş ve diğer mermileri fırlatmak için kullanılan antik katapultun geliştirilmiş hâliydi. Mancınık genellikle doğrudan hedefe ateş ederdi; fırlatma kolu dikey olduğunda onu durduran bir çubuk kullanılırdı. Bu, mermiyi doğrudan ileri fırlatırdı. Mancınıklar tek bir büyük taş ya da bir sepet küçük taş atmak için kullanılırdı. Çoğu zaman kullanım yerinde monte edilirlerdi, ancak daha kolay taşınmaları için tekerlekli çerçeveler üzerinde de yapılırlardı.",
+  "Resmî tarih bölümü açıkça yanlıştır; çünkü mancınık, karşı ağırlıklı katapultun öncülü olan çekmeli katapultun başka bir adıdır. Bölüm metni yalnızca bir katapultu tanımlamaktadır."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Mancınıklar 0,5 hızla hareket eder.",
+    "Mermiler 2,9 kare/sn hızla hareket eder. Kimya olmadan ikincil mermiler 3,0 hızla hareket eder.",
+    "Birincil ve ikincil mermilerin yayı sırasıyla 0,6 ve 0,4'tür.",
+    "Mancınıklar kuşatma silahlarına karşı saldırı bonusu vermez.",
+    "İkincil mermiler doğrudan saldırırken minimum hasarı verir; bu nedenle zemine saldırı kullanıldığında onlardan hiçbir hasar verilmez."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Mancınıklar 0,6 hızla hareket eder.",
+    "Mancınıklar kuşatma silahlarına karşı +12 bonus hasar verir.",
+    "Kimya olmadan ve Kimya ile mermiler sırasıyla 3,5 ve 2,9 kare/sn hızla hareket eder.",
+    "Tüm mermilerin yayı sırasıyla 0,4'tür.",
+    "Mancınıklar dost birimlere zarar verebilecekse otomatik saldırı yapmaz.",
+    "Dalalet eklendi.",
+    "Keltler: Kelt Gazabı eklendi. Mancınıklara +%50 can puanı verir.",
+    "Moğollar: Tatbikat eklendi.",
+    "Koreliler: Shinkichon başlangıçta Mancınıklara +2 menzil verir. 1.0b yamasıyla etki +1'e düşürüldü.",
+    "Koreliler (takım bonusu): Mancınıkların menzili +1'dir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Tüm mermiler 3,5 kare/sn hızla hareket eder.",
+    "Keltler: Kelt Gazabı Mancınıklara +%40 can puanı verir.",
+    "Tötonlar: Zırhlı Araç eklendi.",
+    "Koreliler (takım bonusu): Mancınıkların minimum menzili 1 azaltıldı (+1 menzil yerine)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Koreliler (takım bonusu): Mancınıkların minimum menzili 2 azaltıldı.",
+    "Bulgarlar: 42848 güncellemesiyle Ağır Mancınık'a yükseltme yiyecek maliyeti %50 azaldı.",
+    "Portekizliler: 42848 güncellemesiyle Mancınıklara fayda sağlayan teknolojiler %30 daha hızlı araştırılır."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Mancınıklar artık binalara benzer şekilde zırh yok sayan saldırılara dirençlidir.",
+    "Sarazenler: Karşı Ağırlıklar eklendi.",
+    "Portekizliler: 73855 güncellemesiyle Mancınıklara fayda sağlayan teknolojiler onlar ve müttefikleri için %25 daha hızlı araştırılır."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle:",
+    "Mancınıklar Keşişlere karşı -1 hasar verir.",
+    "Çinliler ve Koreliler: Mancınık hattına erişimlerini kaybeder."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle ikincil mermiler, tıpkı normal saldırı modunda olduğu gibi zemine saldırı kullanıldığında bile ayrı ayrı minimum hasar verir."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mancınık tasarımı yanlıştır; çünkü gerçek hayattaki tasarımı esasen küçük bir Katapult'tu. Bu birim için daha doğru bir ad \"Katapult\" ya da \"Hafif Ağır Mancınık\" olurdu; 141935 güncellemesiyle eklenen Mancınık ise daha doğru biçimde \"Mancınık\" olarak adlandırılabilirdi."
+ ]
+}

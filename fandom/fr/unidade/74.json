@@ -1,0 +1,72 @@
+{
+ "tipo": "unidade",
+ "titulo": "Militia (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Militia_(Age_of_Empires_II)",
+ "visao": [
+  "Le Milicien est une unité d'infanterie d'Age of Empires II qui peut être entraînée aux Casernes. C'est la première unité militaire entraînable et la seule disponible à l'Âge sombre. Elle est disponible pour toutes les civilisations sauf les civilisations d'Amérique du Sud (Incas, Mapuche, Muisca et Tupi), qui ont à la place l'Éclaireur Champi.",
+  "L'utilité principale du Milicien, et en gros la seule, est la ruée de l'Âge sombre (Drush), qui consiste à entraîner rapidement et à envoyer un petit groupe de Miliciens dans la base ennemie pour la harceler, perturber ses activités économiques et souvent empêcher la construction précoce de murs. Tuer des Villageois n'est pas une priorité. L'éclaireur du joueur sert à bloquer les Villageois en fuite à faible PV pour que les Miliciens essaient de les tuer. Vu les capacités défensives extrêmement médiocres des villes à l'Âge sombre, cette tactique est très viable si le joueur parvient à surprendre ses adversaires. Les Villageois ennemis peuvent quand même attaquer, mais sans le Métier à tisser ils seront très vite abattus par les Miliciens du joueur. La prudence reste toutefois de mise, car des Villageois ennemis avec le Métier à tisser peuvent parvenir à vaincre leurs agresseurs s'ils portent le premier coup ou en se mettant en garnison dans le Forum.",
+  "Généralement, le but d'un drush est de perturber la construction de murs ennemie et/ou de gagner du temps supplémentaire pour que le joueur construise les siens. Dans le premier cas, les joueurs enchaînent leur drush avec un Âge féodal rapide et prennent l'amélioration Homme d'armes, qui aide à tuer plus vite les Villageois, les éclaireurs et les murs. Pour les civilisations axées sur l'infanterie comme les Celtes, les Dravidiens, les Japonais ou les Maliens, la ruée d'Hommes d'armes est une stratégie puissante, car leurs bonus d'infanterie s'activent. Les Bulgares font aussi une ruée d'Hommes d'armes, mais involontairement, puisque leurs Miliciens sont améliorés gratuitement. Habituellement, une ruée d'Hommes d'armes est suivie d'Archers, car les Hommes d'armes contrent une ruée d'éclaireurs et empêchent aussi la construction de murs. Le second cas est une approche un peu plus passive où le drush est suivi de la construction de murs et d'un Âge des châteaux rapide pour obtenir de la puissance ou des unités uniques. Cette stratégie est courante avec les Aztèques, les Bulgares, les Goths ou les Portugais.",
+  "Cela dit, les Miliciens, bien qu'étant de l'infanterie, sont extrêmement inefficaces contre les bâtiments et les unités améliorées. Produire des Miliciens en masse sans planification adéquate est généralement un gaspillage de ressources précieuses, qui seraient mieux employées à développer l'économie et à passer à l'Âge féodal. Au final, les Miliciens sont faibles et meurent très facilement, mais ils offrent une offensive précoce."
+ ],
+ "historia": [
+  "Les paysans et ouvriers locaux appelés au service militaire en cas d'urgence formaient la milice. Ces soldats temporaires étaient généralement équipés d'armes et d'armures de second ordre. Ils retournaient à leurs occupations habituelles une fois l'urgence passée. Les levées de milice servaient souvent de troupes de seconde ligne lorsque les grands seigneurs rassemblaient leurs vassaux pour une campagne. La milice était disponible pour des combats moins exigeants et d'autres tâches en soutien de l'armée principale. Harold Godwinson d'Angleterre tint sa position en 1066 à Hastings avec ses seuls vassaux. S'il s'était replié et avait appelé la milice anglo-saxonne, connue sous le nom de fyrd, certains historiens pensent qu'il n'aurait pas perdu son royaume face à Guillaume le Conquérant. Pendant une grande partie de l'Âge sombre, il n'y avait à l'ouest que de petites armées professionnelles. Des milices menées par de forts chefs et leurs quelques fidèles assuraient l'essentiel des combats de l'Âge sombre."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Miliciens ont 0 d'armure perforante et coûtent 60 de nourriture, 20 d'or."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Miliciens ont 1 d'armure perforante."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Incas : le Milicien est disponible."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Malais : Enrôlement de force supprime le coût en or du Milicien."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Introduction du Ravitaillement.",
+    "Malais : Enrôlement de force transforme le coût en or du Milicien en coût supplémentaire en nourriture."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, introduction des Jaques."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, le Ravitaillement est supprimé et les Miliciens coûtent 50 de nourriture, 20 d'or."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Incas : avec la mise à jour 169123, ils perdent l'accès au Milicien."
+   ]
+  }
+ ],
+ "trivia": [
+  "Bien que le Milicien appartienne à la lignée des fantassins à épée, il porte clairement une sorte de massue, ce qui lui donne un aspect très semblable au Massier d'Age of Empires. Cependant, le Massier utilise une massue en bois incrustée d'os et n'a visuellement aucune armure. Le Milicien utilise une massue en fer et porte visuellement une armure de cuir.",
+  "Avant la Definitive Edition, le Milicien est l'une des quatre unités militaires sans aucun bonus d'attaque inné contre quoi que ce soit (les autres étant le Boyard, le Navire tortue et la lignée du Chevalier).",
+  "L'équivalent de l'unité dans Chronicles est la Levée.",
+  "La lignée du Milicien est la seule lignée d'unités du jeu comptant plus de trois étapes.",
+  "Le Milicien est la seule unité militaire, et l'une des deux seules unités terrestres (avec le Villageois), disponible à l'Âge sombre."
+ ]
+}

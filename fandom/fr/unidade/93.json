@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Spearman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Spearman_(Age_of_Empires_II)",
+ "visao": [
+  "Le Lancier est une unité d'infanterie d'Age of Empires II qui peut être formée aux Casernes (et aussi aux Donjons normands pour les Siciliens) une fois l'Âge féodal atteint. C'est un bon contre précoce à la cavalerie, mais il est faible contre pratiquement tout le reste. Non amélioré, le Lancier est l'une des deux seules unités militaires (l'autre étant le Tirailleur) à perdre franchement face à un Villageois avec Métier à tisser. Comme leur formation ne nécessite pas d'or, les Lanciers sont considérés comme des unités bon marché.",
+  "Les Lanciers sont très peu chers et se produisent facilement en masse, ce qui leur permet de submerger la cavalerie ennemie. Ils sont utiles pour empêcher les premières charges de Cavalerie d'éclairage, mais peinent contre la cavalerie de l'Âge des châteaux comme les Chevaliers ou les Chameliers. Les joueurs utilisent généralement cette unité pour défendre leur base contre les raids de cavalerie. Comme leurs statistiques sont médiocres et qu'ils souffrent de la malheureuse combinaison d'une faible vitesse de déplacement et d'une absence de portée, il ne faut pas les utiliser pour des raids."
+ ],
+ "historia": [
+  "L'infanterie moyenne des armées médiévales était souvent constituée de lanciers portant une demi-armure, généralement un casque et une protection du haut du corps. Au fil du Moyen Âge, le rôle du lancier prit de l'importance. Les armées apprirent à employer de grandes formations de lanciers pour contrer les charges de cavalerie lourde, car les chevaux ne chargeaient pas à fond contre un mur hérissé de pointes de lance. Les lanciers étaient plus efficaces lorsqu'ils imitaient la phalange grecque antique, un bloc dense d'hommes capable de tendre plusieurs pointes de lance dans une direction choisie. À mesure que les villes gagnaient en importance vers la fin de la période, elles alignaient de grands contingents de lanciers entraînés. Ils étaient très efficaces au combat pour le coût de leur équipement et de leur entraînement. Les lanciers étaient à l'origine déployés en posture défensive, mais les meilleures armées de lanciers, comme celles des Suisses, des Écossais et des Flamands, apprirent à manœuvrer et à passer à l'offensive."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Lanciers n'infligent pas de dégâts bonus contre les navires.",
+    "Les Lanciers reçoivent les dégâts bonus anti-infanterie standard.",
+    "L'amélioration Piquier prend 45 secondes et coûte 215 nourriture, 90 or."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les unités de chameliers ayant été déplacées dans la classe d'armure des navires (depuis la classe d'armure de la cavalerie), les Lanciers reçoivent +7 de bonus d'attaque contre cette classe. Leur bonus d'attaque contre les chameaux passe donc de +15 à +7, et leur bonus d'attaque contre les navires passe de 0 à +7.",
+    "Les Lanciers reçoivent une attaque anti-Lanciers des structures défensives et des archers.",
+    "Tous les archers à pied infligent +2 de bonus d'attaque contre eux.",
+    "Les Archers de cavalerie (lourds) et les Mangudaïs (d'élite) infligent +1 de bonus d'attaque contre eux.",
+    "Les tours et les Châteaux (flèches principales uniquement) infligent +2 de bonus d'attaque contre eux.",
+    "Avec le patch 1.0b, toutes les unités du Camp de tir à l'arc infligent +1 de bonus d'attaque supplémentaire contre eux.",
+    "Avec le patch 1.0b, les Archers de cavalerie (lourds) et les Mangudaïs (d'élite) avec Tactiques parthes infligent +4 et +2 de bonus d'attaque supplémentaires contre eux."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Les Lanciers ont +9 d'attaque contre les chameaux et les navires."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le patch 5.7, les Lanciers infligent +12 de dégâts contre les unités de chameliers.",
+    "Avec le patch 5.8, la classe d'armure du Navire de pêche est séparée de la classe d'armure des navires. Les Lanciers ont le même bonus contre la nouvelle classe d'armure que pour la classe d'armure des navires."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Lituaniens : au départ, Boucliers rectangulaires accordait +1 d'armure perforante. Avec la mise à jour 36906, elle accorde +2 d'armure perforante."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Siciliens : avec la mise à jour 81058, les Donjons normands peuvent aussi former des Lanciers.",
+    "Avec la mise à jour 81058, l'amélioration Piquier coûte 160 nourriture, 90 or et prend 35 secondes à rechercher."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Siciliens : avec la mise à jour 153015, les Donjons normands peuvent améliorer les Lanciers en Piquiers."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, la classe d'armure du Navire de pêche devient redondante et les Lanciers n'ont plus aucun bonus contre elle."
+   ]
+  }
+ ],
+ "trivia": [
+  "Les unités de la lignée du Lancier sont les deuxièmes unités militaires les moins chères, à égalité avec la lignée du Tirailleur, ne coûtant que 60 ressources et aucun or, derrière seulement le Guerrier à karambit (qui coûte 40 ressources mais n'est pas une unité bon marché).",
+  "Les unités de la lignée du Lancier sont les seules unités bon marché, et aussi les seules unités d'infanterie courantes, qui n'ont aucune armure perforante de base.",
+  "Les Lanciers infligent des dégâts bonus à l'unité de triche Saboteur (depuis The Conquerors), car elle appartient à la même classe d'armure que les navires.",
+  "Les Lanciers et les Piquiers utilisent la même animation d'attaque que les Hoplites, les Phalangites, les Centurions et les Villageois à partir de l'âge du bronze dans Age of Empires.",
+  "Bien que les Turcs ne puissent pas améliorer les Lanciers en Piquiers, leurs Lanciers entièrement améliorés peuvent vaincre les Piquiers maliens."
+ ]
+}

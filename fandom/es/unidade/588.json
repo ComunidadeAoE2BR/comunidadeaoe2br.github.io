@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Siege Onager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Siege_Onager_(Age_of_Empires_II)",
+ "visao": [
+  "El Onagro de asedio es un arma de asedio a distancia de Age of Empires II que se puede mejorar desde el Onagro en el Taller de asedio en la Edad Imperial. Se usa sobre todo contra grandes grupos de enemigos. Su alto ataque y su daño en área lo convierten en una unidad poderosa, especialmente contra grupos densos de arqueros y unidades de movimiento lento. Como unidad a distancia con ataque explosivo, también causa fuego amigo. Sus principales inconvenientes son su baja velocidad de movimiento y de proyectil, su alcance mínimo, su alto coste y su tendencia a dañar a las unidades aliadas atrapadas en su explosión.",
+  "Los Onagros de asedio son posiblemente el arma de asedio más poderosa a la hora de matar otras unidades. Son devastadores contra arqueros y unidades de movimiento lento, y destacan aplastando otras armas de asedio, pero no pueden defenderse de la mayoría de las unidades cuerpo a cuerpo. Por ello, deben estar protegidos en la mayoría de las situaciones. Los Onagros de asedio se combinan a menudo con Alabarderos, ya que estos pueden servir de amortiguador contra unidades cuerpo a cuerpo e infligir un daño considerable a la caballería. Esa combinación es especialmente destacada con los Búlgaros, los Celtas, los Etíopes, los Eslavos y los Teutones, ya que todos tienen una bonificación de civilización o una tecnología única que beneficia la fuerza de ambos. También se pueden usar arqueros, porque las propias unidades cuerpo a cuerpo del jugador suelen estar en peligro por los Onagros de asedio, pero los arqueros no cubren adecuadamente a la caballería, la principal debilidad del Onagro de asedio.",
+  "La mejora a Onagro de asedio viene con +10 puntos de vida, +20 de ataque, +15 de ataque contra edificios y +0,25 de radio de explosión. Como el Onagro de asedio es una de las mejoras más caras del juego (pero también una de las más poderosas), el jugador debe sopesar con cuidado si vale la pena en una partida 1 contra 1, pero sin duda puede cambiar el rumbo de una partida con unos pocos buenos disparos en la situación adecuada. En comparación con el Onagro, el Onagro de asedio tiene más vida, más daño y más armadura perforante, pero, quizá más importante, tiene un mayor radio de explosión, lo que hace sus disparos más difíciles de esquivar y capaces de alcanzar más objetivos.",
+  "Mejorar a Onagro de asedio ayuda hasta cierto punto a igualar el terreno de juego frente a una de las principales debilidades de la línea de la Mangana, el Cañón de asedio. La razón es que el Onagro de asedio necesita dos ataques de un Cañón de asedio para ser abatido, pero puede matar a un Cañón de asedio de un solo disparo completo, mientras que con el Onagro estándar ocurre al revés. Sin embargo, sigue en pie el gran inconveniente de su alcance mucho menor en comparación con el Cañón de asedio, de modo que, con igual habilidad de microgestión y números, los Cañones de asedio seguirían saliendo ganando. Otro punto a considerar son los recursos invertidos: aunque la mejora inicial a Onagro de asedio es muy cara, los Cañones de asedio solo requieren Química (que también es útil para otras unidades a distancia), pero los propios Onagros de asedio son más baratos que los Cañones de asedio, de modo que en pequeñas cantidades el Cañón de asedio es más barato, pero cuanto mayor es la producción, más se iguala, hasta que el coste de los Cañones de asedio llega a superar el de los Onagros de asedio.",
+  "Los Onagros de asedio pueden talar árboles, lo que los hace valiosos en mapas con grandes áreas de bosque como Black Forest, al permitir al jugador atacar desde detrás de un bosque.",
+  "La mayoría de las civilizaciones con Onagros de asedio tienen Ingenieros de asedio, además de alguna bonificación para sus Onagros de asedio. Las únicas excepciones en cuanto a Ingenieros de asedio son los Malíes, los Cumanos y los Dravídicos. Los Búlgaros tampoco tienen bonificaciones para sus Onagros de asedio, pero investigan las mejoras a Onagro y a Onagro de asedio con un 50% menos de comida, lo que significa que tienen los Onagros de asedio de aparición más rápida del juego.",
+  "En cuanto a las demás civilizaciones y sus bonificaciones:"
+ ],
+ "historia": [
+  "El onagro de asedio era la mayor mejora de la línea de armas onagro. Tenía el mayor alcance e infligía el mayor daño."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Onagros de asedio se mueven a una velocidad de 0,5.",
+    "Los proyectiles se mueven a 2,9 casillas/s. Los proyectiles secundarios sin Química se mueven a 3,0.",
+    "Los proyectiles primarios y secundarios tienen un arco de 0,6 y 0,4 respectivamente.",
+    "Los Onagros de asedio no infligen bonificación de ataque contra armas de asedio.",
+    "Los proyectiles secundarios infligen el daño mínimo al atacar directamente, de modo que no causan ningún daño al usar atacar suelo."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Onagros de asedio se mueven a una velocidad de 0,6.",
+    "Los Onagros de asedio infligen +12 de daño adicional contra armas de asedio.",
+    "Los proyectiles sin y con Química se mueven a 3,5 y 2,9 casillas/s respectivamente.",
+    "Todos los proyectiles tienen un arco de 0,4 respectivamente.",
+    "Los Onagros de asedio no atacan automáticamente si pueden dañar a unidades aliadas.",
+    "Coreanos:",
+    "Shinkichon daba inicialmente +2 de alcance a los Onagros de asedio. Con el parche 1.0b, el efecto se redujo a +1.",
+    "Bonificación de equipo: Los Onagros de asedio tienen +1 de alcance."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Todos los proyectiles se mueven a 3,5 casillas/s.",
+    "Coreanos (bonificación de equipo): El alcance mínimo de los Onagros de asedio se reduce en 1 (queda en 2)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Coreanos (bonificación de equipo): El alcance mínimo de los Onagros de asedio se reduce en 2 (queda en 1)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilianos: Inicialmente, no pueden entrenar Onagro de asedio. Con la actualización 47820, obtienen acceso al Onagro de asedio."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Los Onagros de asedio tienen +75 de ataque contra la clase de armadura Asedio pesado."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sarracenos: Se introduce Contrapesos."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "El ataque del Onagro de asedio contra asedio pesado se reduce a +50."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Coreanos: Con la actualización 141935, pierden el acceso a la línea de la Mangana."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015, los proyectiles secundarios infligen daño mínimo individualmente incluso al usar atacar suelo, igual que en el modo de ataque normal."
+   ]
+  }
+ ],
+ "trivia": [
+  "En el antiguo Imperio romano, los onagros se diseñaron para usarse contra ciudades poco fortificadas y ejércitos masivos, y por ello la mejora de este, que armó al onagro con placas de metal, se construía con el doble de tamaño y podía disparar rocas medianas e incluso grandes para debilitar muros a los que los arietes no podían acceder.",
+  "Sin embargo, ni los Bizantinos (Imperio romano de Oriente) ni los Romanos (Imperio romano de Occidente) tienen acceso al Onagro de asedio, a pesar de ser la continuación del Imperio romano.",
+  "En la época medieval, las manganas y los lanzapiedras se usaban en los asedios, ya que resultaban más útiles contra grandes muros fortificados.",
+  "El coste total de mejorar las Manganas a Onagros de asedio es de 2.250 de comida y 1.500 de oro, lo que convierte a las Manganas en las unidades más caras de mejorar.",
+  "A pesar de la descripción dada en el manual para el Onagro de asedio, este no tiene ningún alcance adicional sobre el Onagro.",
+  "A pesar de la descripción del juego anterior a la Definitive Edition, a saber, \"se usa para atacar a una pequeña masa de unidades\", la unidad mejora a medida que el ejército enemigo aumenta en número.",
+  "Antes de que se lanzara The African Kingdoms, el Onagro de asedio era la unidad más exclusiva del juego, es decir, ninguna otra unidad estaba disponible para menos civilizaciones distintas. Con la introducción de The African Kingdoms, sin embargo, ese título pasó al Paladín. Con el lanzamiento de la Definitive Edition, no obstante, el Onagro de asedio empata con el Paladín como la unidad más exclusiva del juego. Con la actualización 36906, el Paladín volvió a ganar ese título. Con la introducción de los Borgoñeses, vuelven a empatar. Con el acceso de los Sicilianos al Onagro de asedio en la actualización 47820, el Paladín ha vuelto a ganar el título.",
+  "Casualmente, las cuatro civilizaciones que tienen acceso al Onagro de asedio en The Age of Kings se pueden jugar en las campañas.",
+  "Ninguna de las civilizaciones de Rise of the Rajas tiene acceso al Onagro de asedio, lo que significa que ninguna de las civilizaciones del Sudeste Asiático tiene acceso a él. Además, ninguna de las civilizaciones introducidas en Dawn of the Dukes ni en The Three Kingdoms tiene acceso.",
+  "En el lanzamiento de Lords of the West, ninguna de las dos civilizaciones de Lords of the West tenía acceso al Onagro de asedio tampoco. Sin embargo, los Sicilianos tienen acceso a él desde la actualización 47820.",
+  "Ambas civilizaciones africanas tienen acceso al Onagro de asedio.",
+  "Durante el desarrollo, la línea de la Mangana podía atacar el suelo para destruir todos los recursos, como comentó Sandy Petersen. La función se eliminó para la mayoría de los recursos, pero no para los árboles, para hacer las partidas de Black Forest \"menos aburridas\".",
+  "No se sabe con certeza cuándo se cambió la línea de la Mangana para poder apuntar directamente a los árboles en lugar de atacar solo el suelo bajo ellos.",
+  "Los Dravídicos son la única civilización con Onagro de asedio que tiene una bonificación para ellos, pero no tiene Ingenieros de asedio."
+ ]
+}

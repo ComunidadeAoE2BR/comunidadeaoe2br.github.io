@@ -1,0 +1,122 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Cavalry Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Cavalry_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "Der Schwere berittene Bogenschütze ist eine berittene Bogenschützeneinheit in Age of Empires II, die am Schießstand aus dem Berittenen Bogenschützen aufgewertet werden kann, sobald die Imperialzeit erreicht ist.",
+  "Für die Kitan steht die Aufwertung in der Ritterzeit zur Verfügung.",
+  "Viele europäische Zivilisationen haben den Schweren Berittenen Armbrustsch. als Alternative und Ersatz.",
+  "Schwere berittene Bogenschützen einzusetzen ist teuer, da sie in großer Zahl stark sind, nicht einzeln. Dank ihrer Bewegungsgeschwindigkeit können sie Einheiten per Hit-and-Run bekämpfen, und sie sind auch im Nahkampf sehr widerstandsfähig. Elite-Plänkler und Onager sind jedoch verheerend gegen berittene Bogenschützen. Auch Schwere Kamelreiter sind großartig gegen berittene Bogenschützen, da sie schneller sind und Bonusschaden gegen alle berittenen Einheiten verursachen, sofern sie nicht per Mikromanagement ausgeschaltet werden. Hellebardiere können Schwere berittene Bogenschützen theoretisch bewältigen, in der Praxis werden sie jedoch meist getötet, bevor sie angreifen können, selbst ohne Mikromanagement.",
+  "Im Vergleich zu ihrem Vorgänger hat der Schwere berittene Bogenschütze +10 Trefferpunkte, +1 Angriff, +2 Angriff gegen Speerkämpfer, +1 Nahkampfrüstung, +30 % Treffsicherheit und -7 Sekunden Ausbildungszeit (+26 % schnellere Ausbildung). Das macht ihn zu einer wichtigen Aufwertung im Kampf gegen gegnerische Einheiten der Linie des Speerkämpfers. Die erhöhte Grund-Treffsicherheit ist besonders für Zivilisationen ohne Daumenring (der ihre Treffsicherheit auf 100 % anhebt) wichtig oder wenn Schwere berittene Bogenschützen vor der Erforschung des Daumenrings eingesetzt werden. Die Georgier und Khmer profitieren am meisten, da Erstere andere herausragende Boni haben und Letztere ansonsten vollständig aufwertbare Berittene Bogenschützen besitzen.",
+  "Ihre Rüstung wird über die Linie des Bogenschützen aufgewertet, doch bezüglich des erhaltenen Bonusschadens zählen sie sowohl als Bogenschützen als auch als Kavallerie. Zusätzlich zählen sie außerdem zu einer besonderen Klasse „Berittene Bogenschützen“, gegen die Elite-Plänkler und Kamelbogenschützen zusätzlichen Bonusschaden verursachen.",
+  "Die beliebteste Kombination mit Schweren berittenen Bogenschützen ist die mit Husaren, die für mehrere Zivilisationen die bevorzugte Zusammenstellung ist. Da Schwere berittene Bogenschützen Holz und Gold kosten, kann die Nahrung in Husaren investiert werden, die als Nahkampfunterstützung für die Armee aus Schweren berittenen Bogenschützen eine bewegliche und zugleich verheerende Streitmacht bilden können. Als Ersatz für den Husaren können schwere Kavallerieeinheiten eingesetzt werden, wenn genug Gold verfügbar ist. Das ist jedoch ungewöhnlich, da beide Einheiten beträchtliche Goldkosten haben."
+ ],
+ "historia": [
+  "Berittene Bogenschützen konnten bei Geschick und richtigem Einsatz eine verheerende Streitmacht sein, waren aber ebenso anfällig für Bogenbeschuss wie ihre Gegner. Eine Neuerung, die sie weniger verwundbar machen sollte, bestand darin, sie mit Helmen und Brustpanzern auszustatten. So entstand der schwere berittene Bogenschütze, der weniger wendig war als seine ungepanzerten Gegenstücke, aber im Kampf weniger Verluste erlitt. Die Byzantiner setzten schwere berittene Bogenschützen ausgiebig in den Gefechten mit Reitern aus Persien und den großen Ebenen nördlich von ihnen ein."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Schwere berittene Bogenschützen kosten 40 Holz, 70 Gold.",
+    "Schwere berittene Bogenschützen bewegen sich mit einer Geschwindigkeit von 1,43.",
+    "Schwere berittene Bogenschützen werden in 34 Sekunden ausgebildet.",
+    "Schwere berittene Bogenschützen haben 50 % Grund-Treffsicherheit.",
+    "Schwere berittene Bogenschützen erhalten den üblichen Angriffsbonus gegen Bogenschützen von Elite-Plänklern.",
+    "Sie steht den Briten, Kelten, Chinesen und Franken zur Verfügung.",
+    "Sarazenen: Schwere berittene Bogenschützen haben +4 Angriffsbonus gegen Standardgebäude."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Schwere berittene Bogenschützen bewegen sich mit einer Geschwindigkeit von 1,4.",
+    "Schwere berittene Bogenschützen werden in 27 Sekunden ausgebildet.",
+    "Schwere berittene Bogenschützen verursachen einen Angriffsbonus von +1 gegen Speerkämpfer. Mit Patch 1.0b wird er auf +2 erhöht.",
+    "Berittene Bogenschützen erhalten von Elite-Plänklern einen Angriffsbonus gegen Berittene Bogenschützen (+2).",
+    "Parthisches Manöver wird eingeführt. Mit Patch 1.0b gibt es Schweren berittenen Bogenschützen außerdem +4 Angriffsbonus gegen Speerkämpfer.",
+    "Hunnen: Schwere berittene Bogenschützen sind 30 % günstiger.",
+    "Spanier: Sie können Schwere berittene Bogenschützen ausbilden."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Schwere berittene Bogenschützen kosten 40 Holz, 65 Gold.",
+    "Hunnen: Schwere berittene Bogenschützen sind 25 % günstiger."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Schwere berittene Bogenschützen kosten 40 Holz, 60 Gold.",
+    "Hunnen: Schwere berittene Bogenschützen sind 20 % günstiger."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamesen: Anfangs haben Schwere berittene Bogenschützen +15 %/+20 % Trefferpunkte in der Ritter-/Imperialzeit. Mit Patch 5.8 haben sie +20 % Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Sarazenen: Schwere berittene Bogenschützen haben +3 Angriffsbonus gegen Standardgebäude."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 44725 wurde die Dauer der Angriffsanimation Schwerer berittener Bogenschützen von 1,3 auf 1,15 gesenkt, wodurch die Angriffsverzögerung um 13 % sinkt. Mit Update 50292 wurde die Dauer der Angriffsanimation Schwerer berittener Bogenschützen von 1,15 auf 1,17 erhöht, wodurch die Angriffsverzögerung um 1,7 % steigt.",
+    "Sarazenen: Mit Update 44725 erhalten Schwere berittene Bogenschützen keinen Bonusangriff gegen Standardgebäude mehr."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polen: Sie können Schwere berittene Bogenschützen ausbilden."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 73855 wurde der Angriffsbonus Schwerer berittener Bogenschützen gegen Speerkämpfer auf +4 erhöht und die Wirkung von Parthischem Manöver gegen sie auf +2 gesenkt."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Ungarn (neuer Teambonus): Mit Update 87863 werden Schwere berittene Bogenschützen 25 % schneller erzeugt.",
+    "Mit Update 93001 haben Schwere berittene Bogenschützen 80 % Grund-Treffsicherheit."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Japaner: Mit Update 95810 erhielten sie einen neuen Bonus: Schwere berittene Bogenschützen haben +2 Angriff gegen Bogenschützen. Seit Update 99311 schließt dieser Bonus Plänkler aus.",
+    "Perser: Mit Update 95810 bringt das Töten von Militäreinheiten mit einem Schweren berittenen Bogenschützen 5 Gold pro Einheit. Mit Update 99311 wird dieser Bonus entfernt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 werden Schwere berittene Bogenschützen in 30 Sekunden ausgebildet."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Sie wird aus den Technologiebäumen der Briten, Kelten, Franken, Polen und Spanier entfernt und durch den Schweren Berittenen Armbrustsch. ersetzt.",
+    "Chinesen: Sie wird aus dem Technologiebaum entfernt.",
+    "Vietnamesen: Schwere berittene Bogenschützen haben keine erhöhten Trefferpunkte mehr."
+   ]
+  }
+ ],
+ "trivia": [
+  "Alle in The Last Khans eingeführten neuen Zivilisationen haben Zugang zu Schweren berittenen Bogenschützen.",
+  "Keine der beiden in Lords of the West eingeführten Zivilisationen hat Zugang zum Schweren berittenen Bogenschützen.",
+  "Der tatarische Schwere berittene Bogenschütze liegt mit insgesamt 6 gleichauf mit dem Elite-Ratha und dem gurjarischen Elite-Elefantenbogenschützen bei der zweithöchsten Nahkampfrüstung aller Bogenschützeneinheiten im Spiel.",
+  "Alle Zivilisationen mit den Architektursets Afrikas, des Nahen Ostens und Zentralasiens haben Zugang zum Schweren berittenen Bogenschützen."
+ ]
+}

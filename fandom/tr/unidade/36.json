@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Bombard Cannon",
+ "url": "https://ageofempires.fandom.com/wiki/Bombard_Cannon",
+ "visao": [
+  "Bombardıman Topu, Age of Empires II'de Kimya araştırıldıktan sonra İmparatorluk Çağı'nda Kuşatma Atölyesi'nde eğitilebilen, uzun menzilli bir barutlu kuşatma silahıdır.",
+  "Bohemyalıların bu birim için eşsiz bir geliştirmesi vardır: Obüs.",
+  "Bombardıman Topu çok güçlü ve çok yönlüdür. Tüm sıradan menzilli binaların menzilini aşar ve ham hasar bakımından en iyi bina karşıtı kuşatma silahı olmasa da bu rolde etkili olacak kadar ateş gücüne sahiptir. Bombardıman Topları, Akrepler ve Ağır Mancınıklar gibi kuşatma birimlerine karşı güçlü bir karşı birimdir ve herhangi bir hasardan kaçınacak kadar uzakta olmaları şartıyla çoğu birime karşı etkili biçimde kullanılabilir. Katapultlara karşı da harika bir karşı birimdir, ancak vurulmamak için onlarla uğraşırken hareket halinde olmalıdır. Mancınıklar gibi Bombardıman Topları da dost birimlere sıçrama hasarı verir ve dikkatle kullanılmalıdır.",
+  "En büyük dezavantajları inanılmaz pahalı olmalarıdır: 225 odun, 225 altın. Ayrıca çok yavaştırlar ve dayanıklılıkları yetersizdir; bu yüzden saldırıya uğradıklarında hızla çökerler. Yalnızca yüksek maliyet yüzünden değil, 56 saniyelik eğitim süresi yüzünden de kitlesel üretmek zordur. Neyse ki az sayıda olsalar bile bir ordunun binalara ve kuşatmaya karşı etkili desteği olabilirler.",
+  "Bombardıman Topu ve Katapult, en uzun menzile sahip olup oyundaki en pahalı kuşatma silahları arasındadır. Bombardıman Topu, Katapultun gerektirdiği paketleme ve açma işlemlerini gerektirmediği için Katapulttan daha manevra kabiliyetlidir. Ancak Katapultlar biraz daha ucuzdur; Bombardıman Toplarından -25 odun, -25 altın daha az maliyetlidir ve yalnızca bazı medeniyetlerde bulunan ve Kimya gerektiren Bombardıman Toplarının aksine her medeniyette mevcuttur (bunun yerine Mancınıkları olan Shu, Wei ve Wu hariç). Katapultlar ayrıca özellikle menzilli saldırganlara karşı daha dayanıklıdır ve ağaçları yok etmek için kullanılabilir.",
+  "Saldırıları karşılaştırıldığında Bombardıman Topları daha isabetlidir ve birimlere sıçrama hasarı verir, ancak menzilleri daha kısadır ve dost birimlere hasar verebilir. Hedeflerine Katapultlardan belirgin biçimde daha az hasar verirler, ancak daha hızlı ve çok daha hızlı mermilerle ateş ederler.",
+  "Genel olarak Bombardıman Topları hem binalara hem birimlere karşı etkili oldukları için çok yönlülük bakımından Katapultlardan üstündür, ancak düşman binalarını yıkmak söz konusu olduğunda, özellikle Kimya'nın araştırılması 100 saniye sürdüğü için erken İmparatorluk Çağı'nda, Katapultun daha geniş menzili ve saldırısı rakipsizdir.",
+  "Birkaç medeniyetin Bombardıman Topları için bonusları olduğunu, bunun da karşılaştırmayı onlar için daha iyi hale getirdiğini unutmayın. İtalyanlar ve Portekizliler indirim alır, Türkler daha iyi dayanıklılık, menzil ve ücretsiz Kimya alır, Burgonyalılar ekstra saldırı alır ve Bohemyalılar Obüs geliştirmesini alır."
+ ],
+ "historia": [
+  "Barut, on üçüncü yüzyılda Çin'den Avrupa'ya ulaştı ve ilkel toplar ilk olarak on dördüncü yüzyılda ortaya çıktı. Bombardıman topları büyük, hantal ve ateşlenmesi tehlikeliydi; çünkü silahlar patlamaya meyilliydi ve barutun kalitesi dengesizdi. Esas olarak kurulup sabit bir hedefe ateşlenecek zamanın bulunduğu kuşatmalarda kullanılıyordu. On beşinci yüzyıla gelindiğinde taş veya demir gülle atan bombardıman topları kaleleri eskitiyordu. Toplar, güllelerini yüksek hızla doğrudan duvarın alt bölümlerine atarak dikey taş duvarları hızla yıkabiliyordu. Avrupalı paralı askerlerin kullandığı dev bombardıman topları, 1453'te sonunda Konstantinopolis'i ele geçiren Türk saldırısında etkili oldu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Bombardıman Topları eğitilmeden önce Bombardıman Topu teknolojisi araştırılmalıdır.",
+    "Bombardıman Topları 50 can puanına sahiptir.",
+    "Bombardıman Topları Tüm Binalara karşı +120 ve kuşatma silahlarına karşı 0 saldırı bonusu verir.",
+    "Bombardıman Topları %92 isabete sahiptir."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Bombardıman Topu teknolojisi oyundan kaldırıldı ve Bombardıman Topları Kimya araştırılır araştırılmaz kullanılabilir hale gelir.",
+    "Bombardıman Topları 80 can puanına sahiptir.",
+    "Bombardıman Topları kuşatma silahlarına karşı +20 saldırı bonusu verir.",
+    "1.0b yamasıyla Bombardıman Topları Tüm Binalara karşı +200 saldırı bonusu verir.",
+    "Bombardıman Toplarının mermileri daha hızlıdır."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Portekizliler: Arkebüz, Bombardıman Toplarının mermi hızını +0,5 artırır."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Portekizliler: Arkebüz'ün barutlu birimler üzerindeki etkisi daha küçüktür, hız değiştiricisi %75 azaltıldı. 5.3 yamasıyla Bombardıman Topları için hız değiştiricisi kaldırıldı. 5.7 yamasıyla Bombardıman Topları için hız değiştiricisi saniyede +0,2 karedir.",
+    "5.8 yamasıyla Balıkçı Gemisi zırh sınıfı gemi zırh sınıfından ayrıldı. Bombardıman Topları yeni zırh sınıfına karşı gemi zırh sınıfındakiyle aynı bonusa sahiptir."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bombardıman Topları %100 isabete sahiptir (yani patlama hasarı her zaman verilir).",
+    "Kmerler: 36906 güncellemesiyle Bombardıman Topu artık mevcut değildir."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Bohemyalılar: Obüs, Bombardıman Topu için eşsiz geliştirme olarak eklendi. Geliştirme 950 yiyecek, 750 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Dravidler: Çıkışta Bombardıman Topuna erişimleri yoktu. 66692 güncellemesiyle birime erişim kazanırlar.",
+    "81058 güncellemesiyle Bombardıman Topları -%33 odun maliyetindedir.",
+    "Bohemyalılar: 78174 güncellemesiyle Obüs geliştirmesi 1.100 yiyecek, 800 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Balıkçı Gemisi zırh sınıfı gereksiz hale getirildi ve Bombardıman Topunun buna karşı artık hiçbir bonusu yoktur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Gerçek hayatta topu Çinliler icat etmiş olsa da oyundaki medeniyetleri denge amacıyla ona erişemez.",
+  "Into China senaryosunda Moğollar, Çinli Mühendislerden Bombardıman Topları ele geçirebilir ve Jin için yapay zekâ betiği, Çinli olmalarına rağmen onlara top inşa etmelerini söyler; bu, medeniyetin geliştirme sırasında bunlara erişimi olduğunu ima eder.",
+  "Oyun kılavuzunda anlatılan tarih yanlıştır. Şimdiye kadar keşfedilen en eski metal top eseri Çin'de bulunmuştur ve 1298 yılına tarihlenir.",
+  "Altın ve odun bakımından Bombardıman Topu, Lou Chuan'dan (250 odun, 225 altın) sonra oyundaki ikinci en pahalı birimdir.",
+  "Kuşatma Kulesi en pahalı olduğunda The African Kingdoms'ta da ikinci en pahalı birimdi. Kuşatma Kulesi Rise of the Rajas'ta daha ucuz hale getirildi.",
+  "The African Kingdoms çıkmadan önce Bombardıman Topu, Kuşatma Atölyesi'nde üretilen geliştirmesi olmayan tek kuşatma silahıydı. The African Kingdoms'ta Kuşatma Kulesi eklendi.",
+  "Çıkışta The African Kingdoms ve Rise of the Rajas ile eklenen tüm yeni medeniyetler Bombardıman Topuna erişebiliyordu. Ancak Kmerler 36906 güncellemesinde Bombardıman Topuna erişimi kaybetti ve böylece erişimi kaybeden tek medeniyet oldular.",
+  "Dawn of the Dukes ile eklenen her iki medeniyet de Bombardıman Topuna erişebilir.",
+  "Orta Asya medeniyetlerinin hiçbiri Bombardıman Topuna erişemez.",
+  "The Mountain Royals ile eklenen iki medeniyetin hiçbiri Bombardıman Topuna erişemez.",
+  "Bombardıman Topu, hareketli ve menzilli bir bina karşıtı birim olan yalnızca iki kara kuşatma biriminden biridir (diğeri Mancınıktır). Hareketli ve menzilli olması onu aynı zamanda kuşatma karşıtı yapar; menzili daha uzun olduğu için bu rolü Ağır Mancınıklardan daha iyi yerine getirir. Bu üç özellik, Keltler, Moğollar ve Sarazenler gibi medeniyetlerle kitlesel Kuşatma Mancınığı ve Koreliler ile kitlesel Ağır Roket Arabalarıyla da elde edilebilir.",
+  "Zırhlı Araç ve Kelt Gazabı (ikincisi 153015 güncellemesinden beri) dışında eşsiz teknolojiler ve çoğu medeniyet bonusu ya Koçbaşları-Mancınıklar-Akrepleri, Katapultları ya da Bombardıman Toplarını (ve diğer barutlu kuşatma silahlarını) etkiler. Zırhlı Araç ve Kelt Gazabı, tüm kuşatma silahlarını etkileyen tek eşsiz teknolojilerdir.",
+  "Teorik olarak Bombardıman Topları Tatbikat, Slav kuşatma indirimi vb. etkilerden etkilenir (bunların hiçbiri Katapultları etkilemez).",
+  "Torsiyon Makineleri Koçbaşlarını-Mancınıkları-Akrepleri ve Bombardıman Toplarını etkiler, ancak Katapultları etkilemez.",
+  "Keltlerin daha hızlı ateş etme bonusu da her türlü kuşatma silahını etkiler, ancak Keltlerin Bombardıman Topu yoktur. Bu, hem Koçbaşlarını-Mancınıkları-Akrepleri hem de Katapultları etkileyen tek kuşatmaya özel medeniyet bonusu yapar.",
+  "Danimarka teknolojisi Kuzeyli Öfkesi de tüm kuşatma silahlarını etkiler, ancak Danimarkalıların Bombardıman Topuna erişimi yoktur."
+ ]
+}

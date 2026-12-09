@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Spearman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Spearman_(Age_of_Empires_II)",
+ "visao": [
+  "El Lancero es una unidad de infantería de Age of Empires II que se puede entrenar en los Cuarteles (y también en las Torres del homenaje para los Sicilianos) una vez alcanzada la Edad Feudal. Son un buen contraataque temprano contra la caballería, pero débiles contra prácticamente todo lo demás. Si no se mejora, un Lancero es una de las solo dos unidades militares (la otra es el Hostigador) que pierden sin remedio contra un Aldeano con Telar. Como no hace falta oro para entrenarlos, los Lanceros se consideran unidades basura.",
+  "Los Lanceros son muy baratos y se producen fácilmente en masa, lo que les permite abrumar a la caballería enemiga. Son útiles para frenar las cargas tempranas de Caballería de exploración, pero sufren contra la caballería de la Edad de los Castillos, como los Caballeros o los Jinetes de camello. Los jugadores suelen usar esta unidad para defender su base de las incursiones de caballería. Como sus estadísticas son mediocres y sufren la desafortunada combinación de poca velocidad de movimiento y ningún alcance, no deben usarse para hostigar."
+ ],
+ "historia": [
+  "La infantería media de los ejércitos medievales eran a menudo lanceros con media armadura, normalmente un yelmo y una protección en la parte superior del cuerpo. A medida que avanzaba la Edad Media, el papel del lancero cobró más importancia. Los ejércitos aprendieron a emplear grandes formaciones de lanceros para contrarrestar los ataques de la caballería pesada, porque los caballos no cargaban a fondo contra un muro erizado de puntas de lanza. Los lanceros eran más eficaces cuando imitaban la falange de la antigua Grecia, una caja densa de hombres que podían extender varias puntas de lanza en una dirección elegida. A medida que las ciudades ganaron importancia hacia el final del período, desplegaron grandes contingentes de lanceros entrenados. Eran muy eficaces en la batalla por el coste de su equipo y su entrenamiento. Los lanceros se desplegaban originalmente en postura defensiva, pero los mejores ejércitos de lanceros, como los suizos, los escoceses y los flamencos, aprendieron a maniobrar y a tomar la ofensiva."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Lanceros no infligen daño adicional contra barcos.",
+    "Los Lanceros reciben el daño adicional anti infantería estándar.",
+    "La mejora a Piquero tarda 45 segundos y cuesta 215 de comida y 90 de oro."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Como las unidades de camello se pasaron a la clase de armadura de barcos (desde la clase de armadura de caballería), los Lanceros reciben +7 de bonus de ataque contra esta clase. Por tanto, su bonus de ataque contra camellos se reduce de +15 a +7, y su bonus de ataque contra barcos aumenta de 0 a +7.",
+    "Los Lanceros reciben ataque anti Lanceros de las estructuras defensivas y los arqueros.",
+    "Todos los arqueros a pie infligen +2 de bonus de ataque contra ellos.",
+    "Los Arqueros a caballo (pesados) y los Mangudai (de élite) infligen +1 de bonus de ataque contra ellos.",
+    "Las Torres y los Castillos (solo las flechas principales) infligen +2 de bonus de ataque contra ellos.",
+    "Con el parche 1.0b, todas las unidades de la Galería de tiro con arco infligen +1 adicional de bonus de ataque contra ellos.",
+    "Con el parche 1.0b, los Arqueros a caballo (pesados) y los Mangudai (de élite) con Tácticas de los partias infligen +4 y +2 adicionales de bonus de ataque contra ellos."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Lanceros tienen +9 de ataque contra camellos y barcos."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Con el parche 5.7, los Lanceros infligen +12 de daño contra unidades de camello.",
+    "Con el parche 5.8, la clase de armadura Pesquero se separa de la clase de armadura de barcos. Los Lanceros tienen el mismo bonus contra la nueva clase de armadura que contra la clase de armadura de barcos."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Lituanos: al principio, Escudos rectangulares otorgaba +1 de armadura perforante. Con la actualización 36906, otorga +2 de armadura perforante."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilianos: con la actualización 81058, las Torres del homenaje también pueden entrenar Lanceros.",
+    "Con la actualización 81058, la mejora a Piquero cuesta 160 de comida y 90 de oro y tarda 35 segundos en investigarse."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilianos: con la actualización 153015, las Torres del homenaje pueden mejorar Lanceros a Piqueros."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, la clase de armadura Pesquero se vuelve redundante y los Lanceros ya no tienen ningún bonus contra ella."
+   ]
+  }
+ ],
+ "trivia": [
+  "Las unidades de la línea del Lancero son las segundas más baratas de todas las unidades militares, empatadas con la línea del Hostigador, con un coste de solo 60 recursos y nada de oro, solo por detrás del Recluta con karambit (que cuesta 40 recursos pero no es una unidad basura).",
+  "Las unidades de la línea del Lancero son las únicas unidades basura, y también las únicas unidades de infantería comunes, que no tienen ninguna armadura perforante base.",
+  "Los Lanceros infligen daño adicional contra la unidad de trucos Saboteador (desde The Conquerors) porque está en la misma clase de armadura que los barcos.",
+  "Los Lanceros y los Piqueros usan la misma animación de ataque que los Hoplitas, los Falangistas, los Centuriones y los Aldeanos de la Edad del Bronce en adelante en Age of Empires.",
+  "Aunque los Turcos no pueden mejorar los Lanceros a Piqueros, sus Lanceros totalmente mejorados pueden derrotar a los Piqueros malíes."
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "tipo": "unidade",
+ "titulo": "Plumed Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Plumed_Archer",
+ "visao": [
+  "Der Federpfeilschütze ist die einzigartige Einheit der Maya in Age of Empires II: The Conquerors. Er ist ein schneller, gut gepanzerter Fußbogenschütze. Seine vergleichsweise hohen Basiskosten werden durch den Zivilisationsbonus der Maya gesenkt, wodurch er zu einem der kosteneffizientesten Bogenschützen wird.",
+  "Federpfeilschützen können in der Imperialzeit zu Elite-Federpfeilschützen aufgerüstet werden.",
+  "Im Vergleich zu den meisten Bogenschützen haben Federpfeilschützen in der Ritterzeit eine geringere Reichweite und in der Imperialzeit einen geringeren Angriff, aber viel mehr Trefferpunkte und eine höhere Bewegungsgeschwindigkeit, genug, um sogar mit manchen Kavallerieeinheiten mitzuhalten. Dadurch können sie Hit-and-Run-Taktiken anwenden und ersetzen für die Zivilisation der Maya effektiv den Berittenen Bogenschützen. Federpfeilschützen sind wegen ihres Angriffsbonus gegen Infanterie gegen die meisten Infanterieeinheiten im Spiel wirksam. Zudem können sie dank ihrer hohen Geschwindigkeit und Trefferpunkte mit gegnerischer Kavallerie und Belagerungswaffen viel besser umgehen als die normale Bogenschützen-Linie, auch wenn ihr geringerer Angriff im Vergleich zum Arbalestenschützen sie gegen Paladine weniger wirksam macht.",
+  "In manchen Situationen können sie mit den Adlerkriegern kombiniert werden, da beide Einheiten eine ähnliche Geschwindigkeit haben. Wie andere Fußbogenschützen sind sie anfällig für Belagerungswaffen, besonders Onager, wenn auch in geringerem Maß, da ihre 65 TP zwei Onager-Schüsse aushalten (Belagerungsonager töten sie aber weiterhin mit einer Ladung), und ihre Geschwindigkeit das Ausweichen vor gegnerischen Belagerungsangriffen deutlich erleichtert. Rattanschützen können Federpfeilschützen mühelos besiegen, obwohl die Federpfeilschützen selbst eine passable Durchschlagsrüstung haben. Auch Elite-Plänkler und Ginete sind kosteneffizient gegen Federpfeilschützen und ideale Einheiten, um sie gegen diese massenhaft aufzustellen. Kompositbogenschützen können ihnen wegen des Angriffs, der Durchschlagsrüstung ignoriert, gefährlich werden, doch die geringeren Kosten und die bessere Reichweite der Elite-Federpfeilschützen können einen solchen Nachteil ausgleichen."
+ ],
+ "historia": [
+  "Die Ureinwohner Mittelamerikas hatten den Bogen entwickelt und setzten ihn im Kampf ein. Ihre Bogentechnologie war jedoch im Vergleich zum asiatischen Kompositbogen oder zum englischen Langbogen nicht weit fortgeschritten. Bogenschützen konnte befohlen werden, zu verwunden, wenn die Gefangennahme von Feinden wichtiger war als das Töten. Wie alle anderen Krieger der Maya trugen Bogenschützen unverwechselbare Kostüme, damit die Befehlshaber ihre Truppen unterscheiden und die richtige Gruppe dort einsetzen konnten, wo sie gebraucht wurde. Der Status der Bogenschützen war im Vergleich zu anderen Kriegerrängen niedrig, sodass Männer von niedrigerem Stand und geringerer Fertigkeit in ihre Reihen eintraten. Männer von Rang und Ehrgeiz schlossen sich den Reihen der Adlerkrieger an, wo sie die Gelegenheit hatten, Gefangene zu machen. Die besser ausgebildeten und erfahreneren Bogenschützen wurden zu Elite-Federpfeilschützen. Sie waren besonders wichtig, wenn ein absoluter Sieg erforderlich war, denn sie konnten Feinde schnell töten und die Moral der feindlichen Armee unter einem Hagel gut gezielter Pfeile brechen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Federpfeilschützen kosten 46 Holz, 46 Gold.",
+    "Die Aufrüstung zum Elite-Federpfeilschützen kostet 500 Nahrung, 1.000 Holz."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Federpfeilschützen kosten 50 Holz, 50 Gold.",
+    "Die Aufrüstung zum Elite-Federpfeilschützen kostet 700 Nahrung, 1.000 Holz."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Mit Update 34055 kosten Federpfeilschützen 55 Holz, 55 Gold."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mit nur 5 hat der Federpfeilschütze den viertniedrigsten Basisangriff unter den einzigartigen Burg-Einheiten, hinter dem Chakramwerfer mit 3 sowie dem Kiptschak und dem Schwarzholz-Bogenschützen mit 4.",
+  "Der Federpfeilschütze war die erste einzigartige Burg-Einheit, deren Elite-Aufrüstung kein Gold kostet. Seit der Veröffentlichung der Definitive Edition gilt dies auch für den Kiptschak und den Ratha.",
+  "Die einzigartige Einheit der Maya könnte passend Holkan heißen (wörtlich \"Kopf [der] Schlange\" > \"Krieger\"). Die Holkans dienten unter dem obersten Militärhauptmann der Maya und wurden nur während Feldzügen von ihm oder einer Stadt der Maya bezahlt (Christensen 2014:34).",
+  "Die Federpfeilschützen-Linie ist der schnellste Fußbogenschütze im Spiel.",
+  "Der Elite-Federpfeilschütze hat die meisten TP unter den Fußbogenschützen, und der Nicht-Elite-Federpfeilschütze hat die zweitmeisten, gleichauf mit dem Genueser Elite-Armbrustschützen und dem Elite-Chu Ko Nu.",
+  "Der Federpfeilschütze ist anhand der reinen Werte die am schnellsten angreifende Bogenschützen-Einheit im Spiel. Unter Berücksichtigung der Zivilisationsboni wird er zur fünftschnellsten angreifenden Bogenschützen-Einheit (davor liegen die Elefantenbogenschützen-Linie der Draviden, die Linie der Berittenen Bogenschützen der Mongolen, die Mangudai-Linie und die Bogenschützen-Linie der Äthiopier).",
+  "Der Federpfeilschütze, der Genueser Armbrustschütze und der Kompositbogenschützen haben nach ihren Elite-Aufrüstungen keine sichtbare Angriffserhöhung (auch wenn die Angriffsboni der ersten beiden Einheiten bei der Aufrüstung steigen).",
+  "Der Federpfeilschütze ist beim Basispreis der teuerste Fußbogenschütze im Spiel (bei Gold, Holz und dem Gesamtwert).",
+  "Bei der Veröffentlichung gehörten Federpfeilschützen wegen ihrer niedrigen Kosten zu den besten Bogenschützen-Einheiten. Zwar waren Armbrustschützen für die Maya billiger und hatten mehr Reichweite, doch die schnellere Bewegung und die höheren Trefferpunkte des Federpfeilschützen glichen das mehr als aus. Zusammen mit der starken Wirtschaft der Maya und ihrem Mauerrabatt wurde ein Fast Castle mit anschließenden Federpfeilschützen zur Standardstrategie der Maya und trug zu ihrem dominanten Ruf bei. Nach der Definitive Edition galten Federpfeilschützen als so teuer, dass die normale Bogenschützen-Linie der Maya die bessere Eröffnung ist.",
+  "Federpfeilschützen werden wegen ihrer hohen Geschwindigkeit und Trefferpunkte allgemein als der indianische Berittene Bogenschütze bezeichnet. Sie greifen jedoch schneller an als die meisten berittenen Bogenschützen, haben aber einen geringeren Angriff gegen Kavallerie. Durch den Angriffsbonus gegen Infanterie sind sie gegen Infanterie der Linie der Berittenen Bogenschützen ebenbürtig, und die zusätzliche Durchschlagsrüstung macht sie gegen Bogenschützen der Linie der Berittenen Bogenschützen ebenbürtig."
+ ]
+}

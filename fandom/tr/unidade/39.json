@@ -1,0 +1,134 @@
+{
+ "tipo": "unidade",
+ "titulo": "Cavalry Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Cavalry_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "Okçu Süvari, Age of Empires II'de Kale Çağı'na ulaşıldığında Okçuluk Binası'nda eğitilebilen atlı bir okçu birimidir. Yüksek hızı ve menzilli saldırısı onu mükemmel bir rahatsız edici, vur-kaç birimi ve piyade birimlerine karşı iyi bir karşı birim yapar. Yeterli mikro yönetimle küçük bir Okçu Süvari birliği koca yaya asker birliklerini yok edebilir. Ancak yüksek saldırı gecikmeleri onları bir miktar engeller. Zırhları okçu hattı üzerinden geliştirilir, ancak onlara karşı saldırı bonusu bakımından Okçu Süvari, Okçu ve Süvari olarak sayılırlar.",
+  "Okçu Süvariler oyundaki en iyi rahatsız edicilerden biridir. Okçu Süvarilerle saldırırken oyuncu, düşman hedeflerden mesafeyi korumak için onları her zaman doğru biçimde mikro yönetmelidir. Bu birimleri kullanan taktikler çok kaynak gerektirir; çünkü bu birimler büyük sayılarda kullanılırsa çok daha iyi çalışır. Okçu Süvariler, çoğu piyade gibi yavaş hareket eden yakın dövüş birimleriyle başa çıkmanın mükemmel bir yoludur. Ayrıca her yönden çok sağlam istatistiklere sahiptirler, bu yüzden savaşa yakalandıklarında bile iyi performans gösterirler.",
+  "Ancak Okçu Süvarilerin etkili olması için birçok teknolojinin araştırılması gerekir; bu da zayıf kalmadan makul bir sürede bir grup çıkarmanın zor olduğu anlamına gelir. Ayrıca Okçu Süvarilerin genellikle menzilde geçemediği Elit Akıncılar tarafından çok maliyet etkin biçimde karşılanırlar; çünkü bunlar Okçu Süvarilerin hasarını emebilir ve onlara ağır bonus hasar verir. Mancınıklar ve Akrepler de mermilerinden kaçınmazlarsa bir Okçu Süvari grubu için yıkıcı olabilir; koçbaşları veya Zırhlı Filler ise onlara karşı çok etkili bir hasar süngeri olarak kullanılabilir.",
+  "Çeşitli eşsiz birimler Okçu Süvarilere karşı güçlüdür; ister onlara bonus hasar vererek (ör. Develi Okçular) ister Okçu Süvarilerin başa çıkamayacağı kadar delici zırha sahip olarak (ör. Savaş Vagonları). Huskarl'lar, Ghulam'lar ve Kartal Savaşçılar, yüksek delici zırhları, bonus hasarları ve onları yakalayacak (veya en azından Okçu Süvarilerin onları etkili biçimde oyalayamayacağı kadar) yeterli hıza sahip olmaları nedeniyle Okçu Süvarilere karşı çok ölümcüldür. Shrivamsha Atlıları da Gurjaralar için çok etkili bir karşı birimdir; bonus hasar vermemelerine veya yüksek delici zırha sahip olmamalarına rağmen Shrivamsha Atlılarının rakipsiz hareket hızı ve mermilerden kaçınma mekaniği onları Okçu Süvariler için tehditkâr bir düşman yapar."
+ ],
+ "historia": [
+  "Atlara binmiş okçular antik çağlarda Asya'nın büyük ovalarında ortaya çıktı ve Orta Çağ boyunca bu bölgenin ordularının büyük kısmını oluşturmaya devam etti. Asya'nın, Orta Doğu'nun ve Avrupa'nın büyük bölümünü fetheden Moğol orduları ağırlıklı olarak okçu süvarilerden oluşuyordu. Dönemleri için ateş gücü ve hızın eşsiz bir birleşimiydiler. Hemen her türlü araziyi hızla aşabilir, beklenmedik biçimde vurabilir ve ağır süvari veya piyade birlikleri tepki veremeden gerekirse çekilebilirlerdi. Moğollar özellikle vur, kaç ve pusu kurma taktiklerinde ustalaştı; düşman tamamen moralini yitirene kadar el ele dövüşten kaçındılar. Okçu süvariler geniş manevra alanı olan açık arazide en etkiliydi. Açlığa mahkûm edilemeyen ve el ele saldırı gerektiren müstahkem mevzilere karşı en az etkiliydiler."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Okçu Süvariler 40 odun, 70 altına mal olur.",
+    "Okçu Süvariler 1,43 hızla hareket eder.",
+    "Okçu Süvarilerin menzili 3'tür.",
+    "Okçu Süvariler, Elit Akıncılardan standart okçu karşıtı saldırı bonusu alır.",
+    "Sarazenler: Okçu Süvarilerin standart binalara karşı +4 saldırı bonusu vardır.",
+    "Britonlar, Keltler, Franklar, Tötonlar ve Vikingler için mevcuttur."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Okçu Süvariler 1,4 hızla hareket eder.",
+    "Okçu Süvariler Mızraklı Adamlara karşı +1 saldırı bonusu verir. 1.0b yamasıyla bu +2'ye çıkarıldı.",
+    "Okçu Süvariler, Elit Akıncılardan ekstra Okçu Süvari karşıtı saldırı (+2) alır.",
+    "Nesil eklendi.",
+    "Zihgir eklendi.",
+    "Dalalet eklendi.",
+    "Parthialı Taktikleri eklendi. 1.0b yamasıyla Okçu Süvarilere ayrıca Mızraklı Adamlara karşı +4 saldırı bonusu verir.",
+    "Hunlar: Okçu Süvariler Kale/İmparatorluk Çağı'nda %25/%30 daha ucuzdur.",
+    "İspanyollar: Okçu Süvari eğitebilirler.",
+    "1.0b yamasıyla Okçu Süvarilerin menzili 4'tür."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Okçu Süvariler 40 odun, 65 altına mal olur.",
+    "Hunlar: Okçu Süvariler Kale/İmparatorluk Çağı'nda %15/%25 daha ucuzdur.",
+    "İtalyanlar: Okçu Süvari eğitebilirler.",
+    "Macarlar: Eğimli Yay eklendi. Okçu Süvarilere +1 menzil verir.",
+    "Türkler: Sipahi eklendi."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Okçu Süvariler 40 odun, 60 altına mal olur.",
+    "Franklar: Okçu Süvarilerin %20 daha fazla can puanı vardır.",
+    "Hunlar: Okçu Süvariler Kale/İmparatorluk Çağı'nda %10/%20 daha ucuzdur.",
+    "Portekizliler: Okçu Süvari eğitebilirler. Okçu Süvariler -%15 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Macarlar: 5.5 yamasıyla Eğimli Yay, Okçu Süvarilere +1 menzil ve saldırı verir.",
+    "Vietnamlılar: Başlangıçta Okçu Süvarilerin Kale/İmparatorluk Çağı'nda +%15/+%20 can puanı vardır. 5.8 yamasıyla +%20 CP'leri vardır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Bulgarlar: Başlangıçta takım bonusu Demirci'ye %50 çalışma hızı artışı veriyordu. 42848 güncellemesiyle bu %80 çalışma hızı artışına değiştirildi.",
+    "Ayrıca 42848 güncellemesiyle Okçu Süvarilere fayda sağlayan Demirci teknolojileri -%50 yiyeceğe mal olur.",
+    "Kumanlar: Başlangıçta Okçu Süvariler %10 daha hızlı hareket ediyordu. 34055 güncellemesiyle bonus Kale/İmparatorluk Çağı'nda %10/%15 olarak kademelendirildi ve Kumanlar Hayvancılık'a erişimi kaybetti.",
+    "Koreliler: Okçu Süvariler -%15 odun maliyetindedir. 39284 güncellemesiyle -%20 odun maliyetindedir.",
+    "Ayrıca 42848 güncellemesiyle Okçu zırh teknolojileri ücretsizdir.",
+    "Portekizliler: 39284 güncellemesiyle Okçu Süvariler -%20 altına mal olur. 42848 güncellemesiyle Okçu Süvarilere fayda sağlayan teknolojiler, medeniyet bonusu olarak %30 daha hızlı araştırılır.",
+    "Sarazenler: Başlangıçta Okçu Süvarilerin standart binalara karşı +3 saldırı bonusu vardır. 34055 güncellemesiyle Okçu Süvarilerin Kale/İmparatorluk Çağı'nda standart binalara karşı +2/+3 saldırı bonusu vardır."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Burgonyalılar: Okçu Süvari eğitebilirler.",
+    "Sicilyalılar: Okçu Süvari eğitebilirler.",
+    "44725 güncellemesiyle Okçu Süvarilerin saldırı animasyonu süresi 1,3'ten 1,15'e düşürüldü; bu, genel saldırı gecikmesini %11,5 azalttı.",
+    "50292 güncellemesiyle Okçu Süvarilerin saldırı animasyonu süresi 1,15'ten 1,17'ye çıkarıldı.",
+    "Sarazenler: 44725 güncellemesiyle Okçu Süvariler artık standart binalara karşı bonus saldırı kazanmaz."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polonyalılar: Okçu Süvari eğitebilirler."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "73855 güncellemesiyle:",
+    "Okçu Süvariler için Parthialı Taktikleri'nin Mızraklı Adamlara karşı bonus hasarı +2'ye düşürüldü.",
+    "Portekizliler: Okçu Süvarilere fayda sağlayan teknolojiler, takım bonusu olarak %25 daha hızlı araştırılır."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle:",
+    "Macar takım bonusu, yaya okçulara +2 Görüş Alanı'ndan Okçu Süvarilerin %25 daha hızlı eğitilmesine değiştirildi.",
+    "Çinliler: Okçu Süvarilere fayda sağlayan teknolojiler Feodal/Kale/İmparatorluk Çağı'nda %5/%10/%15 daha ucuzdur.",
+    "Koreliler: Okçu Süvariler -%50 odun maliyetindedir."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Japonlar: 95810 güncellemesiyle yeni bir bonus aldılar: Okçu Süvarilerin okçulara karşı +2 saldırısı vardır. 99311 güncellemesinden beri bu bonus Akıncıları kapsamaz.",
+    "Persler: 95810 güncellemesiyle bir Okçu Süvariyle askeri birimleri öldürmek birim başına 5 altın sağlar. 99311 güncellemesiyle bu bonus kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Okçu Süvari eğitim süresi 34 saniyeden 37 saniyeye çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Britonların, Burgonyalıların, Keltlerin, Frankların, İtalyanların, Polonyalıların, Portekizlilerin, Sicilyalıların, İspanyolların, Tötonların ve Vikinglerin teknoloji ağacından kaldırıldı; yerini Atlı Okçu aldı.",
+    "Vietnamlılar: Okçu Süvarilerinin artık artırılmış can puanı yoktur."
+   ]
+  }
+ ],
+ "trivia": []
+}

@@ -1,0 +1,93 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Scorpion (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Scorpion_(Age_of_Empires_II)",
+ "visao": [
+  "El Escorpión pesado es un arma de asedio ligera de Age of Empires II que se puede mejorar desde el Escorpión en el Taller de asedio al llegar a la Edad Imperial. El Escorpión pesado dispara grandes virotes parecidos a flechas. Es eficaz contra grupos de unidades enemigas, ya que los virotes dañan a varias unidades en línea recta. A diferencia de la línea de la Mangana, no dañan a las unidades aliadas. Esto puede marcar toda la diferencia en una batalla campal a corta distancia.",
+  "Los Escorpiones pesados se mueven despacio, tienen una cadencia de disparo lenta y un alcance mínimo de 2. Por ello son eficaces contra unidades más lentas como la infantería, los arqueros y los Monjes, contra los que sus virotes, de movimiento más lento, alcanzan la máxima eficacia. Los Escorpiones pesados rinden mal contra los Incursores azules, los Guerreros águila de élite, los Huscarles y la caballería, que pueden esquivar sus proyectiles y cerrar la distancia rápidamente. Los Escorpiones pesados, como la mayoría de las unidades de asedio, deben estar bien protegidos, ya que su baja velocidad los hace muy vulnerables a los ataques. A menudo se combinan con Alabarderos para hacer frente a la caballería enemiga. Esta combinación es especialmente destacada con los Búlgaros, los Celtas, los Chinos, los Etíopes, los Jemeres, los Eslavos y los Teutones, ya que todos tienen una bonificación de civilización o una tecnología única que beneficia la fuerza de ambos.",
+  "La mejora a Escorpión pesado otorga +20 puntos de vida, +4 de ataque y +1 de armadura cuerpo a cuerpo y perforante. Su coste económico y su gran efecto la convierten en una mejora obligatoria cuando se usan Escorpiones en número significativo.",
+  "Usados en gran número, los Escorpiones pesados pueden ser bastante devastadores. Un grupo de tamaño medio de Escorpiones pesados puede destruir ejércitos enteros de infantería y arqueros en un abrir y cerrar de ojos, e incluso resistir bien contra la caballería en número suficiente. Sin embargo, los Escorpiones pesados siempre son vulnerables a ataques de mayor alcance, como los de los Cañones de asedio. Si se los maniobra bien, los Arqueros a caballo, en especial los Mangudai, pueden hacer frente a los Escorpiones pesados con eficacia. Los Onagros también son muy eficaces contra los Escorpiones pesados.",
+  "Como los Escorpiones pesados completamente mejorados tienen el mismo alcance que los Arbalesteros completamente mejorados, normalmente es prudente optar por la unidad más barata y fácil de producir en masa de la Galería de tiro con arco. Sin embargo, las civilizaciones que carecen de Brazal o de Arbalesteros (como los Celtas, los Francos, los Eslavos y los Teutones) pueden obtener mayores beneficios del Escorpión pesado."
+ ],
+ "historia": [
+  "El escorpión pesado era una versión mejorada del Escorpión. El escorpión pesado constaba de un arco y un armazón más pesados, y podía disparar proyectiles más grandes."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Los Escorpiones pesados tienen 50 puntos de vida, 5 de alcance, 7 de campo de visión, un alcance mínimo de 1, 0 de armadura cuerpo a cuerpo, 7 de armadura perforante y un retraso de ataque de 0.",
+    "Los Escorpiones pesados tienen un ataque perforante base de 16, +8 de daño adicional contra elefantes, +4 contra edificios y ningún daño adicional contra infantería.",
+    "Los Escorpiones pesados se benefician de Emplumado de flechas, Flecha de punzón y Brazal, y ganan en total +3 de ataque, alcance y campo de visión de las tres tecnologías.",
+    "Química da +2 de ataque a los Escorpiones pesados.",
+    "Los Escorpiones pesados no se benefician de Balística.",
+    "Britanos: No pueden construir Escorpiones pesados."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Los Escorpiones pesados tienen 7 de alcance, 9 de campo de visión, un alcance mínimo de 2 y un retraso de ataque de 0,21 segundos.",
+    "Los Escorpiones pesados no se benefician de Emplumado de flechas, Flecha de punzón ni Brazal.",
+    "Los Escorpiones pesados infligen 0 de ataque cuerpo a cuerpo además de su ataque perforante.",
+    "Química da +1 de ataque a los Escorpiones pesados."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Britanos: Se añade el Escorpión pesado al árbol tecnológico."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Se aumentó el tamaño del proyectil del Escorpión pesado: 0,025 → 0,1 casillas (corrige su falta de daño de atravesamiento)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Etíopes: Con la actualización 36906, el tamaño de colisión del proyectil del Escorpión pesado con Mecanismos de torsión aumentó de 0,3 a 0,5 casillas. Con la actualización 42848, se redujo a 0,4 casillas."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 61321, los Escorpiones pesados tienen 8 de armadura perforante.",
+    "Con la actualización 61321, los Escorpiones pesados son resistentes a los ataques que ignoran la armadura, de forma similar a los edificios."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Romanos: Los Escorpiones pesados se benefician de Balística.",
+    "Con la actualización 87863, los Escorpiones pesados tienen 55 puntos de vida."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 111772, los Escorpiones pesados tienen 60 puntos de vida y 1 de armadura cuerpo a cuerpo.",
+    "Con la actualización 125283, todos los Escorpiones pesados se benefician de Balística."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, los Escorpiones pesados tienen un ataque perforante base de 14, +10 de daño adicional contra elefantes, +2 de daño adicional contra infantería y +6 de daño adicional contra edificios."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Escorpión pesado en The Age of Kings hace un sonido de \"zumbido\" al disparar su proyectil, sonido que comparte con el Galeón. En The Conquerors y posteriores, el sonido ya no se produce y hace el mismo sonido que el Escorpión normal, porque falta el archivo en los archivos de The Conquerors.",
+  "En The Age of Kings, los Japoneses, los Mongoles y los Vikingos tenían los Escorpiones pesados de mayor alcance por tener tanto Brazal como Ingenieros de asedio.",
+  "Empataban con los Britanos y los Sarracenos en tener los Escorpiones de mayor alcance.",
+  "El manual de Age of Empires II decía que el Escorpión pesado era eficaz contra la caballería en masa y las fortificaciones, aunque durante la partida rinde exactamente al contrario, ya que los Escorpiones son demasiado lentos para infligir un daño significativo a las tropas montadas, y los edificios reciben muy poco daño de ellos, incluso desplegados en grupos considerables.",
+  "Curiosamente, los Escorpiones pesados tienen un valor de daño cuerpo a cuerpo de 0, lo que significa que los arietes y las Torres de asedio reciben daño adicional de ellos por tener -3 y -2 de armadura cuerpo a cuerpo, respectivamente. Además, los Escorpiones pesados también tienen una bonificación de ataque contra arietes.",
+  "El Escorpión pesado se basa en la manuballista real (también conocida como cheiroballista), que era una mejora del scorpio existente, más portátil y menos pesada en recursos, a menudo montada sobre un carro para mayor maniobrabilidad como carroballista.",
+  "Si el proyectil aterriza después de que el Escorpión pesado haya sido destruido, puede talar árboles por un error.",
+  "Durante la mayor parte de la Edad Media, el scorpio solo lo usaron en realidad los bizantinos. Sin embargo, los europeos usaron el similar espringal, el único artefacto de artillería de torsión que seguía usándose ampliamente en la Edad Media. Los espringales aparecen como unidad en Age of Empires IV, con una función similar a la de los Escorpiones de Age of Empires II.",
+  "Los Bizantinos, a pesar de ser la única civilización que realmente usó el scorpio durante la mayor parte de la Edad Media (hasta las Cruzadas, cuando regresó), no tienen acceso al Escorpión pesado."
+ ]
+}

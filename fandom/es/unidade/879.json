@@ -1,0 +1,100 @@
+{
+ "tipo": "unidade",
+ "titulo": "Kamayuk",
+ "url": "https://ageofempires.fandom.com/wiki/Kamayuk",
+ "visao": [
+  "El Kamayuk es la primera unidad única de los Incas en Age of Empires II HD: The Forgotten; la otra es el Hondero. Es una unidad de infantería anticaballería que lleva una lanza muy larga.",
+  "Los Kamayuk se pueden mejorar a Kamayuk de élite en la Edad Imperial.",
+  "Los Kamayuk son más eficaces en grandes grupos, ya que tienen un alcance de uno, lo que les permite atacar desde detrás de otros. Gracias a ello, pueden enfrentarse a las unidades cuerpo a cuerpo con eficacia, pues no tienen que rodearse unos a otros para atacar. Su alcance les permite atacar a través de las murallas, lo que los hace buenos para defender o atacar en zonas amuralladas. Esto también significa que pueden ser una gran defensa contra los arietes enemigos.",
+  "Su rápida velocidad de entrenamiento y los Castillos más baratos de los Incas hacen que sea fácil producirlos en masa.",
+  "Tienen un buen bonus de ataque contra unidades montadas. Igual que los Piqueros, los Kamayuk obtienen un bonus de ataque adicional contra unidades de tipo elefante, como el Elefante de combate. A diferencia de los Piqueros, los Kamayuk se defienden decentemente contra otra infantería en grupos suficientemente grandes por su mayor cadencia de disparo y su ataque base considerablemente mayor. Además, su alcance de 1 significa que, en gran número, pueden infligir bajas sorprendentes a la infantería enemiga. Aun así, deben usarse con Honderos, que pueden ocuparse de infantería especializada como el Guerrero jaguar o el Caballero teutónico, mientras que los Kamayuk pueden segar hordas de caballería y seguir siendo razonablemente buenos contra infantería genérica como los Campeones. También se pueden incluir Guerreros champi (o Guerreros águila en las partidas anteriores a The Last Chieftains) para proteger a los Kamayuk de los arqueros y las armas de asedio, que pueden causarles mucho daño pese a su armadura perforante de los Escudos de tela. Los Artilleros manuales diezmarán a los Kamayuk y también pueden con los Guerreros champi o Guerreros águila de los Incas. Unidades de asedio como el Onagro de asedio y el Escorpión pesado también serán muy eficaces contra los Kamayuk por su tendencia a agruparse. Por último, las Catafractas dominarán a los Kamayuk por su resistencia a los ataques anticaballería, su daño adicional contra infantería y su daño por arrollamiento.",
+  "Un dilema habitual para los jugadores incas es si usar Alabarderos o Kamayuk; esto dependerá de la disponibilidad de recursos. Si hay oro que gastar, el Kamayuk debe ser siempre la unidad anticaballería preferida; si no hay suficiente oro, el jugador puede mezclar algunos Alabarderos, que son más baratos que el Kamayuk, más caro y más eficaz.",
+  "A pesar de que la descripción oficial dice que la unidad es débil contra arqueros, tiene +1 de armadura perforante y +10 puntos de vida sobre los Campeones, y algo más de velocidad, lo que hace que los arqueros a pie sean una amenaza mucho menor. A modo de comparación, los Kamayuk de élite con Escudos de tela tienen la misma capacidad de supervivencia que los Martillos de guerra (que se consideran resistentes a los arqueros a pie), pero se mueven un 11,1% más rápido, con el resto de mejoras iguales. Aun así, los arqueros montados siguen funcionando contra los Kamayuk, a pesar de que estos tienen un bonus de ataque contra ellos."
+ ],
+ "historia": [
+  "En un ejército inca, un kamayuq era un oficial al mando de soldados de menor rango, como honderos o arqueros. Los kamayuks inferiores tocaban trompetas de caracola o tambores, y tenían designaciones antes de sus títulos, como Choru o Pachac. A los kamayuks de mayor rango se los llamaba simplemente Kamayuks."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Los Kamayuk tienen una velocidad de movimiento de 0,95 y 0 de armadura perforante.",
+    "Los Kamayuk cuestan 60 de comida y 30 de oro.",
+    "Correos da +10% de velocidad de movimiento a los Kamayuk.",
+    "La mejora a Kamayuk de élite cuesta 1.000 de comida y 600 de oro.",
+    "Los Kamayuk no de élite tienen 60 puntos de vida y 0 de armadura cuerpo a cuerpo.",
+    "Los Kamayuk de élite tienen +1 de bonus de ataque contra la clase de armadura Mameluco (por extrapolación)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Correos ahora otorga +1 de armadura cuerpo a cuerpo y +2 de armadura perforante en lugar de +10% de velocidad de movimiento.",
+    "Se cambia el aspecto de los Kamayuk.",
+    "La mejora a Kamayuk de élite cuesta 900 de comida y 500 de oro.",
+    "Se introduce Incendiarismo.",
+    "Los Kamayuk (de élite) tienen +4 (+6) de ataque contra unidades de camello.",
+    "Con el parche 4.8, los Kamayuk tienen una velocidad de movimiento de 1.",
+    "Con el parche 4.8, los Kamayuk tienen +20 de bonus de ataque contra unidades de elefante."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Con el parche 5.7, los Kamayuk (de élite) tienen ahora +6 (+10) de ataque contra unidades de camello."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Se elimina Rastreo; ahora toda la infantería recibe en su lugar +2 de línea de visión desde la Edad Feudal.",
+    "Correos pasa a llamarse Escudos de tela."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Con la actualización 56005, los Kamayuk no de élite tienen 70 puntos de vida y 1 de armadura cuerpo a cuerpo."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058:",
+    "Los Kamayuk tienen un coste base de 65 de comida y 30 de oro.",
+    "Los Kamayuk cuestan un 25%/30% menos de comida en la Edad de los Castillos/Edad Imperial como bonus de civilización."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 99311:",
+    "Los Kamayuk tienen un coste base de 60 de comida y 30 de oro.",
+    "Los Kamayuk cuestan un 20%/25% menos de comida en la Edad de los Castillos/Edad Imperial."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 153015, los Kamayuk de élite pierden su bonus de ataque de +1 contra la clase de armadura Mameluco."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123:",
+    "Los Kamayuk de élite tienen 1 de armadura perforante.",
+    "Los Kamayuk cuestan un 15%/20% menos de comida en la Edad de los Castillos/Edad Imperial.",
+    "Escudos de tela otorga +1 de armadura cuerpo a cuerpo y +1 de armadura perforante.",
+    "Con la actualización 177723:",
+    "Los Kamayuk tienen un coste base de 70 de comida y 30 de oro.",
+    "Los Kamayuk cuestan un 25%/30% menos de comida en la Edad de los Castillos/Edad Imperial."
+   ]
+  }
+ ],
+ "trivia": [
+  "Los Kamayuk son una de las solo cinco unidades de infantería que no reciben un bonus de ataque contra Guerreros águila; las otras son el Condotiero, la Milicia, el Konnik desmontado y otros Águilas.",
+  "El Kamayuk, la Guardiana gbeto, el Lanzador de hachas y el Lanzador de chakrams son las únicas unidades de infantería que infligen daño cuerpo a cuerpo a distancia. Sin embargo, a diferencia de las demás, el Kamayuk no usa ningún proyectil.",
+  "El diseño anterior a la actualización del Kamayuk se basa en una ilustración de Johnny Shumate, que a su vez es una reinterpretación de una imagen del libro The Conquistadores (Osprey)."
+ ]
+}

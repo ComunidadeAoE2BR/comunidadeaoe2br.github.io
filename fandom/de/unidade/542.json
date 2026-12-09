@@ -1,0 +1,93 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Scorpion (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Scorpion_(Age_of_Empires_II)",
+ "visao": [
+  "Der Schwere Skorpion ist eine leichte Belagerungswaffe in Age of Empires II, die in der Waffenschmiede vom Skorpion aus verbessert werden kann, sobald die Imperialzeit erreicht ist. Der Schwere Skorpion verschießt große pfeilartige Bolzen. Er ist wirksam gegen Gruppen feindlicher Einheiten, da die Bolzen mehreren Einheiten in einer geraden Linie Schaden zufügen. Anders als die Linie der Mange verletzt er keine eigenen Einheiten. Das kann in einer erbitterten Schlacht auf engem Raum den Unterschied machen.",
+  "Schwere Skorpione bewegen sich langsam, haben eine niedrige Feuerrate und eine Mindestreichweite von 2. Deshalb sind sie wirksam gegen langsamere Einheiten wie Infanterie, Bogenschützen und Mönche, bei denen ihre langsamer fliegenden Bolzen die maximale Effizienz haben. Schwere Skorpione schlagen sich schlecht gegen Freischärler, Elite-Adlerkrieger, Huskarls und Kavallerie, die ihren Geschossen ausweichen und die Lücke schnell schließen können. Schwere Skorpione sollten wie die meisten Belagerungseinheiten gut geschützt werden, da ihre geringe Geschwindigkeit sie sehr anfällig für Angriffe macht. Sie werden oft mit Hellebardieren kombiniert, um feindliche Kavallerie abzuwehren. Diese Kombination ist besonders bei den Bulgaren, Kelten, Chinesen, Äthiopiern, Khmer, Slawen und Teutonen verbreitet, da sie alle entweder einen Zivilisationsbonus oder eine einzigartige Technologie haben, die die Stärke beider fördert.",
+  "Das Upgrade zum Schweren Skorpion gewährt +20 Trefferpunkte, +4 Angriff und +1 Nahkampf- und Stichrüstung. Die günstigen Kosten und die große Wirkung des Upgrades machen es zu einer Pflichtwahl, wenn Skorpione in nennenswerter Zahl eingesetzt werden.",
+  "In großer Zahl eingesetzt, können Schwere Skorpione ziemlich verheerend sein. Eine mittelgroße Gruppe Schwerer Skorpione kann im Handumdrehen ganze Armeen aus Infanterie und Bogenschützen vernichten und sich in ausreichender Zahl sogar gut gegen Kavallerie behaupten. Schwere Skorpione sind jedoch stets anfällig für Angriffe mit größerer Reichweite, etwa von Belagerungskanonen. Bei richtigem Manövrieren können Berittene Bogenschützen, besonders Mangudai, Schwere Skorpione effizient ausschalten. Onager sind gegen Schwere Skorpione ebenfalls sehr wirksam.",
+  "Da voll verbesserte Schwere Skorpione dieselbe Reichweite haben wie voll verbesserte Arbalestenschützen, ist es meist klug, auf die billigere und leichter in Massen herzustellende Einheit des Schießstands zu setzen. Zivilisationen ohne Armschutz oder Arbalestenschützen (wie die Kelten, Franken, Slawen und Teutonen) können vom Schweren Skorpion jedoch größeren Nutzen ziehen."
+ ],
+ "historia": [
+  "Der Schwere Skorpion war eine verbesserte Version des Skorpions. Der Schwere Skorpion bestand aus einem schwereren Bogen und Rahmen und konnte größere Geschosse abfeuern."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Schwere Skorpione haben 50 Trefferpunkte, 5 Reichweite, 7 Sichtweite, eine Mindestreichweite von 1, 0 Nahkampfrüstung, 7 Stichrüstung und eine Angriffsverzögerung von 0.",
+    "Schwere Skorpione haben einen Grund-Stichangriff von 16, +8 Bonusschaden gegen Elefanten, +4 gegen Gebäude und keinen Bonusschaden gegen Infanterie.",
+    "Schwere Skorpione profitieren von Befiederung, Bodkinpfeil und Armschutz und erhalten insgesamt +3 Angriff, Reichweite und Sichtweite aus allen drei Technologien.",
+    "Chemie gibt Schweren Skorpionen +2 Angriff.",
+    "Schwere Skorpione profitieren nicht von Ballistik.",
+    "Briten: Können keine Schweren Skorpione bauen."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Schwere Skorpione haben 7 Reichweite, 9 Sichtweite, eine Mindestreichweite von 2 und eine Angriffsverzögerung von 0,21 Sekunden.",
+    "Schwere Skorpione profitieren nicht von Befiederung, Bodkinpfeil oder Armschutz.",
+    "Schwere Skorpione verursachen zusätzlich zu ihrem Stichangriff 0 Nahkampfangriff.",
+    "Chemie gibt Schweren Skorpionen +1 Angriff."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Briten: Schwerer Skorpion wurde dem Technologiebaum hinzugefügt."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Die Geschossgröße des Schweren Skorpions wurde erhöht: 0,025 → 0,1 Feld (behebt das Fehlen des Durchschlagsschadens)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Äthiopier: Mit Update 36906 wurde die Kollisionsgröße der Geschosse des Schweren Skorpions durch Torsionsgeschütze von 0,3 auf 0,5 Felder erhöht. Mit Update 42848 wurde sie auf 0,4 Felder verringert."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 haben Schwere Skorpione 8 Stichrüstung.",
+    "Mit Update 61321 sind Schwere Skorpione ähnlich wie Gebäude resistent gegen rüstungsignorierende Angriffe."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Römer: Schwere Skorpione profitieren von Ballistik.",
+    "Mit Update 87863 haben Schwere Skorpione 55 Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 111772 haben Schwere Skorpione 60 Trefferpunkte und 1 Nahkampfrüstung.",
+    "Mit Update 125283 profitieren alle Schweren Skorpione von Ballistik."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 haben Schwere Skorpione einen Grund-Stichangriff von 14, +10 Bonusschaden gegen Elefanten, +2 Bonusschaden gegen Infanterie und +6 Bonusschaden gegen Gebäude."
+   ]
+  }
+ ],
+ "trivia": [
+  "Der Schwere Skorpion in The Age of Kings macht beim Abfeuern seines Geschosses ein „Wusch“-Geräusch, das er sich mit der Galeone teilt. In The Conquerors und danach tritt das Geräusch nicht mehr auf, und er macht dasselbe Geräusch wie der normale Skorpion, weil die Datei in den Dateien von The Conquerors fehlt.",
+  "In The Age of Kings hatten die Japaner, Mongolen und Wikinger die Schweren Skorpione mit der größten Reichweite, da sie sowohl Armschutz als auch Belagerungsingenieure haben.",
+  "Sie waren gleichauf mit den Briten und Sarazenen bei den Skorpionen mit der größten Reichweite.",
+  "Im Handbuch von Age of Empires II hieß es, der Schwere Skorpion sei wirksam gegen massierte Kavallerie und Befestigungen, doch im Spiel verhält er sich genau umgekehrt, da Skorpione zu langsam sind, um berittenen Truppen nennenswerten Schaden zuzufügen, und Gebäude selbst bei größeren Gruppen sehr wenig Schaden von ihnen nehmen.",
+  "Interessanterweise haben Schwere Skorpione einen Nahkampfschadenswert von 0, was bedeutet, dass Rammböcke und Belagerungstürme zusätzlichen Schaden von ihnen nehmen, da sie -3 bzw. -2 Nahkampfrüstung haben. Darüber hinaus haben Schwere Skorpione auch einen Angriffsbonus gegen Rammböcke.",
+  "Der Schwere Skorpion basiert auf der realen Manuballista (auch Cheiroballista genannt), die eine Verbesserung des bestehenden Scorpio war, tragbarer und weniger ressourcenintensiv, oft auf einen Wagen montiert für mehr Beweglichkeit als Carroballista.",
+  "Landet das Geschoss, nachdem der Schwere Skorpion zerstört wurde, kann es wegen eines Fehlers Bäume fällen.",
+  "Während des größten Teils des Mittelalters wurde der Scorpio tatsächlich nur von den Byzantinern verwendet. Die Europäer benutzten jedoch das ähnliche Springald, das einzige torsionsbetriebene Artilleriegerät, das im Mittelalter noch weit verbreitet war. Springalds erscheinen in Age of Empires IV als Einheit mit einer ähnlichen Rolle wie die Skorpione in Age of Empires II.",
+  "Die Byzantiner, obwohl sie die einzige Zivilisation waren, die den Scorpio während des Großteils des Mittelalters tatsächlich benutzte (bis zu den Kreuzzügen, wo er ein Comeback erlebte), haben keinen Zugang zum Schweren Skorpion."
+ ]
+}

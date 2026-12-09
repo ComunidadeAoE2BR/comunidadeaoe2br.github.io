@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Onager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Onager_(Age_of_Empires_II)",
+ "visao": [
+  "Der Onager ist eine Fernkampf-Belagerungseinheit in Age of Empires II, die in der Waffenschmiede von der Mange aus verbessert werden kann, sobald die Imperialzeit erreicht ist. Er wird vor allem gegen große Gruppen von Feinden eingesetzt. Sein hoher Angriff und sein Flächenschaden machen ihn zu einer starken Einheit, besonders gegen Bogenschützen und langsame Einheiten. Als Fernkampfeinheit mit Explosionsangriff verursacht er auch Eigenbeschuss. Seine größten Nachteile sind seine Geschossgeschwindigkeit, die Mindestreichweite und die Neigung, eigene Einheiten zu verletzen, die in seine Explosion geraten.",
+  "Onager sind verheerend gegen Bogenschützen und langsame Einheiten, können sich aber gegen die meisten Nahkampfeinheiten nicht verteidigen. Daher müssen sie in den meisten Situationen bewacht werden. Oft werden Bogenschützen eingesetzt, da die eigenen Nahkampfeinheiten von den eigenen Onagern verletzt werden können, wenn man nicht aufpasst. Aber Bogenschützen decken die Hauptschwäche des Onagers, nämlich Kavallerie, nicht ausreichend ab. Deshalb werden Onager auch oft mit Hellebardieren oder Mönchen kombiniert.",
+  "Das Upgrade zum Onager ist mit 800 Nahrung, 500 Gold ziemlich teuer, gewährt aber +15 Angriff, +10 Anti-Gebäude-Angriff, +1 Reichweite, +2 Stichrüstung, +0,25 Explosionsradius und +10 Trefferpunkte. Seit The Forgotten können Onager Bäume fällen, was sie auf Karten mit großen Waldflächen wie Black Forest wertvoll macht, da der Spieler so von hinter einem Wald angreifen kann. Er ist optisch an seinem dickeren, verstärkten Aussehen erkennbar. Insgesamt ist es ein lohnendes Upgrade, wenn mehrere Mangen eingesetzt werden."
+ ],
+ "historia": [
+  "Der Onager war eine Verbesserung der Mange; er war größer, stärker und schleuderte eine schwerere Last über eine größere Entfernung.",
+  "In Wirklichkeit wurde der Onager lange vor der Mange von den alten Römern erfunden. Dem Onager wird zugeschrieben, das erste Torsionsfeder- bzw. Petraria-Arcatinus-Katapult zu sein, da alle Katapulte davor Ballisten und/oder Skorpione genannt werden.",
+  "Das Wort Onager leitet sich vom griechischen onagros ab, was „Wildesel“ bedeutet. Er wurde nach dem berühmt unzähmbaren Onager oder Asiatischen Wildesel (Equus hemionus) benannt, weil man sagte, die Maschine schleudere Steine so hart, wie das Tier austritt."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Onager haben 50 Nahkampfangriff, 7 Stichrüstung und bewegen sich mit einer Geschwindigkeit von 0,5.",
+    "Geschosse bewegen sich mit 2,9 Feldern/s. Sekundärgeschosse ohne Chemie bewegen sich mit 3,0.",
+    "Primär- und Sekundärgeschosse haben einen Bogen von 0,6 bzw. 0,4.",
+    "Onager verursachen keinen Angriffsbonus gegen Belagerungswaffen.",
+    "Onager können keine Bäume fällen.",
+    "Sekundärgeschosse verursachen bei direktem Angriff den Mindestschaden, sodass sie beim Angriff auf den Boden keinen Schaden verursachen."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Onager bewegen sich mit einer Geschwindigkeit von 0,6.",
+    "Onager verursachen +12 Bonusschaden gegen Belagerungswaffen.",
+    "Geschosse ohne bzw. mit Chemie bewegen sich mit 3,5 bzw. 2,9 Feldern/s.",
+    "Alle Geschosse haben jeweils einen Bogen von 0,4.",
+    "Onager greifen nicht automatisch an, wenn dabei eigene Einheiten verletzt werden könnten.",
+    "Koreaner: Shinkichon gibt Onagern anfangs +2 Reichweite. Mit Patch 1.0b wurde der Effekt auf +1 verringert.",
+    "Koreaner (Team-Bonus): Onager haben +1 Reichweite."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Onager können Bäume fällen.",
+    "Alle Geschosse bewegen sich mit 3,5 Feldern/s.",
+    "Koreaner (Team-Bonus): Die Mindestreichweite der Onager wird um 1 verringert (auf 2)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Koreaner (Team-Bonus): Die Mindestreichweite der Onager wird um 2 verringert (auf 1)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sarazenen: Gegengewichte eingeführt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Chinesen und Koreaner: Mit Update 141935 verlieren sie den Zugang zur Linie der Mange."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015 verursachen die Sekundärgeschosse auch beim Angriff auf den Boden einzeln den Mindestschaden, genau wie im normalen Angriffsmodus."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 haben Onager 55 Nahkampfangriff und 8 Stichrüstung."
+   ]
+  }
+ ],
+ "trivia": []
+}

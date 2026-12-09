@@ -1,0 +1,83 @@
+{
+ "tipo": "unidade",
+ "titulo": "Throwing Axeman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Throwing_Axeman_(Age_of_Empires_II)",
+ "visao": [
+  "Der Axtwerfer ist die Einzigartige Einheit der Franken in Age of Empires II: The Age of Kings. Er ist eine Infanterieeinheit mit einem Nahkampfangriff aus der Distanz.",
+  "Axtwerfer können in der Imperialzeit zu Elite-Axtwerfern aufgewertet werden.",
+  "Der Axtwerfer verursacht Nahkampfschaden auf Distanz. Das bedeutet, dass er sich bei den Kontern ähnlich wie normale Infanterie verhält, aber eine Rolle in der hinteren Reihe ähnlich wie Bogenschützen einnehmen kann. Das ist besonders für die Franken mit ihren erbärmlichen Armbrustschützen nützlich. Im Vergleich zum Handkanonier sind sie deutlich günstiger und schlagen sich im Kampf ähnlich gut. Dass sie Nahkampfschaden verursachen, ist vorteilhaft, da weniger Einheiten eine besonders hohe Nahkampfrüstung im Vergleich zur Durchschlagsrüstung haben.",
+  "Sie verursachen für eine Fernkampfeinheit hohen Schaden, besonders gegen Gebäude, und können mehr Treffer einstecken als der durchschnittliche Bogenschütze. Ihre unterlegene Reichweite bedeutet jedoch, dass Axtwerfer anfällig gegen andere Fernkampfeinheiten sind. Axtwerfer können Belagerungswaffen dank ihres Nahkampfschadens leicht töten, solange sie nicht getroffen werden und die Distanz überbrücken können. Schwere Kavallerieeinheiten wie Paladine sind ebenfalls recht effektiv gegen sie.",
+  "Da die Franken auf ihre Paladine angewiesen sind, ist der Einsatz von Axtwerfern gegen Kavalleriekonter wie Kamelreiter und Hellebardiere eine vielversprechende Taktik, da beide Einheiten eine geringe Nahkampfrüstung haben. Zusammen mit Paladinen können sie gegenseitig ihre Schwächen abdecken.",
+  "Es ist nicht ratsam, zu versuchen, Nahkampfeinheiten mit Axtwerfern zu umkreisen, da sie eine lange Angriffsverzögerung haben."
+ ],
+ "historia": [
+  "Die Franken haben ihren Namen von der Axt, die in alter Zeit ihre bevorzugte Waffe war. Sie benutzten die Axt bis in die Dunkle Zeit weiter, und ihre Krieger waren besonders für ihre Fähigkeit bekannt, diese Axt in der Schlacht zu werfen. Die Axt war gut ausbalanciert und konnte von einem starken Mann ein gutes Stück weit geschleudert werden. Die Franken trugen mehrere Äxte in die Schlacht und behielten eine für den Nahkampf zurück. Beim Vorrücken konnten sie zuvor geworfene Äxte aufsammeln, um ihren Vorrat an Wurfgeschossen aufzufüllen. Axtwerfer waren besonders gut gegen leichte Truppen mit wenig Rüstung. Das Mitführen von Äxten war auch nützlich, um Befestigungen niederzureißen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Axtwerfer haben 50 (60 beim Elite) Trefferpunkte.",
+    "Axtwerfer bewegen sich mit einer Geschwindigkeit von 0,9.",
+    "(Elite-)Axtwerfer haben 3 (4) Reichweite.",
+    "Axtwerfer werden in 17 Sekunden ausgebildet.",
+    "Nicht-Elite-Axtwerfer haben eine Angriffsverzögerung von 1,23.",
+    "Die Aufwertung zum Elite-Axtwerfer kostet 1.000 Nahrung, 850 Gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Ketzerei wird eingeführt.",
+    "Bartaxt wird eingeführt. Sie ist eine Einzigartige Technologie der Imperialzeit, kostet 400 Nahrung, 400 Gold und gibt +1 Reichweite."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Nicht-Elite-Axtwerfer haben eine Angriffsverzögerung von 1.",
+    "Die Aufwertung zum Elite-Axtwerfer kostet 1.000 Nahrung, 750 Gold."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Axtwerfer bewegen sich mit einer Geschwindigkeit von 1.",
+    "Brandstiftung wird eingeführt.",
+    "Mit Patch 4.8 haben Axtwerfer 60 (70 beim Elite) TP."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Fährtenlesen wird entfernt; stattdessen erhält jetzt alle Infanterie ab der Feudalzeit +2 Sichtweite."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 47820 ist Bartaxt eine Einzigartige Technologie der Ritterzeit und kostet 300 Nahrung, 300 Gold."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 153015:",
+    "Axtwerfer werden in 13 Sekunden ausgebildet.",
+    "Die Aufwertung zum Elite-Axtwerfer kostet 850 Nahrung, 550 Gold.",
+    "Bartaxt gibt +2 Reichweite."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Bartaxt wird entfernt, und (Elite-)Axtwerfer haben 5 (6) Reichweite."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Wurfaxt wurde zur Zeit von Saladin, Barbarossa, den Großherzögen und Jeanne d'Arc nicht mehr von den Franken benutzt.",
+  "In Wirklichkeit hieß die Francisca so, weil sie von den Franken benutzt wurde (deren Name „Speer“ bedeutet, verwandt mit kirchenslawisch prǫžь, „Stange“), nicht umgekehrt.",
+  "In der Realität hatte die Francisca nur eine Klinge und war viel kleiner und leichter; ihre durchschnittliche Länge betrug 17 Zoll (~43 cm) und sie wog etwa 1,3 lb (~0,6 kg). Jeder fränkische Krieger trug nur eine, zusammen mit einem Schwert und einem Schild."
+ ]
+}

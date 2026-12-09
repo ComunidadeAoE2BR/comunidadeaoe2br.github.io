@@ -1,0 +1,119 @@
+{
+ "tipo": "unidade",
+ "titulo": "Scorpion (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Scorpion_(Age_of_Empires_II)",
+ "visao": [
+  "Akrep, Age of Empires II'de Kuşatma Atölyesi'nde eğitilebilen hafif bir kuşatma silahıdır. Akrep, iri ok benzeri sivri oklar fırlatır. Oklar düz bir hat üzerindeki birden fazla birime hasar verdiği için düşman birim gruplarına karşı etkilidir; ancak yalnızca hedef alınan birim tam hasarı alır, vurulan diğer tüm birimler hasarın yarısını alır. Mancınıklar'ın aksine dost birimlere zarar vermezler. Bu, yakın mesafeli açık bir savaşta bütün farkı yaratabilir.",
+  "Shu, Akrep'i olmayan tek medeniyettir; onun yerine yaylım ateşi saldırısı olan atlı bir kuşatma birimi olan Savaş Arabası'na sahiptir.",
+  "Akrepler İmparatorluk Çağı'nda Ağır Akrep'e yükseltilebilir.",
+  "Akrepler daha yavaş ve can puanı düşük birimlere karşı etkilidir, ancak genellikle büyük gruplar hâlinde kullanılmaları gerekir. Yaya okçular buna başlıca istisnadır; bunlara karşı tek bir Akrep bile taktiksel avantaja sahiptir. Piyadeler ve okçular, daha yavaş hareket eden oklarının azami verimle etkili olduğu birimlerdir. Akrepler, füzelerinden kaçabilen ve/veya aradaki mesafeyi hızla kapatabilen Kartal Savaşçı, Çivit Baskıncısı ve süvarilere karşı, ayrıca Akrep oklarına direnebilen daha yüksek delici zırha sahip Huskarl, Ghulam ve Kartal Savaşçı'ya karşı daha kötü performans gösterir. Çoğu kuşatma birimi gibi Akrepler de iyi korunmalıdır, çünkü yavaş hızları onları saldırıya açık kılar. Düşman süvarileriyle başa çıkmak için sıklıkla Mızraklı Asker ile eşleştirilirler. Bu kombinasyon, her iki birim için de bonusları olan Keltler ve Slavlar'da sıkça görülür. Ayrıca Mızraklı Asker'in aksine diğer birimlere karşı da yardımcı olabilen ve onları süvarilere karşı korumaya yardım eden Cenevizli Kundaklı Yaycı ile de eşleştirilebilirler.",
+  "Doğru kullanıldığında Akrepler oldukça yıkıcı olabilir. Orta büyüklükte bir Akrep grubu koca piyade ve okçu ordularını kırıp geçirebilir, yeterli sayıda olduğunda süvarilere karşı bile dayanabilir. Akreplerin karşıtı genellikle Mancınık'tır. Kmerler'in (ve müttefiklerinin) Akrepleri, menzilde Mancınıklar'ı geçtikleri için onlara karşı daha az savunmasızdır. Akrepler ayrıca Bombardıman Topu ve Uzun Yay Okçusu gibi daha uzun menzilli birimlere karşı da savunmasızdır.",
+  "Akrepler, Mancınık'ın yakın dövüş hasarının aksine delici hasar verir.",
+  "Akrepler düz bir hat boyunca hasar verir, Mancınıklar ise tek, küçük bir alana saldırır. Bir birim grubuna verilen toplam hasar miktarı büyük oranda dizilişe ve düşmanın mikro yönetimine bağlı olacaktır.",
+  "Mancınık'ın temel saldırısı çok daha büyüktür ve etki alanı genellikle onun Akrep'ten daha fazla düşmana vurmasını sağlar.",
+  "Atış başına üstün hasarına ek olarak Mancınıklar hem binalara hem kuşatma silahlarına karşı daha büyük bonus hasara sahiptir.",
+  "Mancınıkların yakın dövüş hasarı vermesi, onları oyundaki Akrep dahil diğer tüm kuşatma birimlerine karşı çok etkili kılar (çünkü kuşatma birimlerinin delici zırhı yüksek, yakın dövüş zırhı düşüktür). Aynı zamanda Akrep'in delici hasarı, kuşatma birimlerini yıkmada onu çok etkisiz yapar.",
+  "Mancınık'ın, Akrep için mevcut tek yükseltmeden çok daha fazla güç kazandıran iki yükseltmesi vardır. Yükseltmeler Mancınık'ın saldırısını ve canını belirgin biçimde artırır, menzilini de +1 yükseltir. Aynısı, yükseltmesinden yalnızca hafif bir can ve saldırı artışı alan Ağır Akrep için geçerli değildir.",
+  "Mancınıklar zemine saldırabilir; akıllıca yönetilen bir Mancınık hızlı hareket eden birimlere isabet ettirebilir.",
+  "Mancınıkların saldırı gecikmesi yoktur; Akreplerin belirgin bir saldırı gecikmesi vardır.",
+  "Mancınıkların, özellikle yükseltilmiş sürümlerinin, can puanı daha fazladır.",
+  "Mancınıklar'ın çalışmaya başlaması için herhangi bir teknolojiye ihtiyaç yoktur.",
+  "Akrepler dost birimlere zarar vermez, Mancınıklar verir.",
+  "Mancınıklar neredeyse her savaş boyunca dikkatli kontrol gerektirir, aksi hâlde oyuncunun kendi birliklerine ağır hasar verme olasılıkları yüksektir. Buna karşılık Akrepler çok az mikro yönetimle bile etkili olabilir. Bu nedenle Akreplerin yeni başlayan oyuncular için Mancınıklar'dan daha uygun olduğu söylenebilir.",
+  "Akrepler Mancınıklar'ın yaklaşık yarısı kadar tutar (Akrepler toplamda 150 kaynağa mal olurken Mancınık 295'e mal olur; ancak ikincisi daha az altın yoğundur).",
+  "Akrepler tam potansiyellerine ulaşmak için Balistik'e ihtiyaç duyar; bundan sonra hareketli hedefleri takip edebilir ve kullanımları çok daha kolay hâle gelir.",
+  "Akrepler, Mancınıklar'dan neredeyse iki kat hızlı saldırır.",
+  "Akrepler Mancınıklar'dan biraz daha hızlı hareket eder (0,65'e karşı 0,6 hız); bu da yeniden konumlanmada onları biraz daha iyi yapar.",
+  "Akreplerin menzili (7) yükseltilmiş Mancınıklar'dan (8) kısa olsa da Akrep mermileri azami menzillerinin 3 kare ötesine kadar hareket etmeye devam eder; bu da 10 kare uzaktaki birimlere (Kuşatma Mühendisleri ile 11) isabet etmelerini sağlar. Akrep atışlarının hedeflerine Mancınık atışlarından daha hızlı ulaşması ile birleşince bu, Akrep atışlarından kaçmayı zorlaştırır. Bu, özellikle vur-kaç taktikleri uygulayan menzilli birimlere karşı geçerlidir; çünkü bu birimler Akrep atışlarından düz geriye doğru çekilemez, oysa Mancınık atışlarından bunu yaparak kaçarlar.",
+  "Ağır Akrep yükseltmesi altına mal olmaz (800 yiyecek, 750 odun) ve Ağır Mancınık (800 yiyecek, 500 altın) ile Kuşatma Mancınığı (1.450 yiyecek, 1.000 altın) yükseltmelerinin toplam maliyetinden çok daha ucuzdur.",
+  "Akreplerin bir fazladan delici zırhı vardır (ancak Mancınık'ın her yükseltmesi +1 delici zırh kazandırır).",
+  "Akreplerin minimum menzili 2, Mancınıklar'ınki ise 3'tür. Bu, birimin hayatta kalma kabiliyetini etkiler."
+ ],
+ "historia": [
+  "Akrep, iri ok benzeri sivri oklar, küçük taşlar ya da demir toplar atan hafif bir topçu silahını temsil eder. Bu silahlar çeşitli boyutlarda gelir ve büyük arbaletlere benzerdi. Akrepler üç ayaklı sehpalara ya da daha sağlam tahta çerçevelere monte edilebilirdi. Esas olarak kuşatma saldırılarında kullanılırlardı, ancak bir savaş alanında sabit bir konuma da yerleştirilebilirlerdi. Kitlesel düşman birliklerine, özellikle süvarilere ve tahkimatlara karşı faydalıydılar."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Akreplerin menzili 5, Görüş Alanı 7, minimum menzili 1, delici zırhı 6 ve saldırı gecikmesi 0'dır.",
+    "Akreplerin temel delici saldırısı 12'dir; fil birimlerine karşı +6, binalara karşı +1 bonus hasar verir, piyadelere karşı bonus hasarı yoktur.",
+    "Akrepler Tüyler, Keskin Ok ve Kol Zırhı'ndan yararlanır; üç teknolojiyle birlikte toplamda +3 saldırı, menzil ve Görüş Alanı kazanır.",
+    "Kimya, Akreplere +2 saldırı verir.",
+    "Akrepler Balistik'ten yararlanmaz.",
+    "Ağır Akrep yükseltmesi 1.000 yiyecek, 1.100 odun tutar."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Akreplerin menzili 7, Görüş Alanı 9, minimum menzili 2 ve saldırı gecikmesi 0,21 saniyedir.",
+    "Akrepler Tüyler, Keskin Ok ya da Kol Zırhı'ndan yararlanmaz.",
+    "Akrepler delici saldırılarına ek olarak 0 yakın dövüş hasarı verir.",
+    "Kimya, Akreplere +1 saldırı verir.",
+    "Dalalet eklendi."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Akreplerin delici zırhı 7'dir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Akrep mermisinin boyutu artırıldı: 0,025 → 0,1 kare (içinden geçerek hasar vermeme sorununu giderir)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgarlar: 42848 güncellemesiyle Ağır Akrep'e yükseltme yiyecek maliyeti %50 azaldı.",
+    "Etiyopyalılar: 36906 güncellemesiyle Torsiyon Makineleri'nin Akrep mermisi çarpışma boyutu 0,3'ten 0,5 kareye çıkarıldı. 42848 güncellemesiyle 0,4 kareye düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Akrepler artık binalara benzer şekilde zırh yok sayan saldırılara dirençlidir.",
+    "81058 güncellemesiyle Ağır Akrep yükseltmesi 800 yiyecek, 900 odun tutar."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Romalılar: Akrepler Balistik'ten yararlanır."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "111772 güncellemesiyle Ağır Akrep yükseltmesi 800 yiyecek, 750 odun tutar.",
+    "125283 güncellemesiyle tüm Akrepler Balistik'ten yararlanır."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Akreplerin temel delici saldırısı 11'dir; fil birimlerine karşı +7, piyadelere karşı +1, binalara karşı +3 bonus hasar verir. Akreplerin binalara karşı +3 saldırısı olduğundan Kuşatma Mühendisleri'nin artırılmış saldırı artışından yararlanırlar: +3, +3,6'ya çıkar ve +4'e yuvarlanır (önceden +2, +2,4'e çıkıyor ve +2'ye yuvarlanıyordu)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Romalılar: 153015 güncellemesiyle Akrepler daha az altına mal olur medeniyet bonusu %60'tan %50'ye düşürüldü."
+   ]
+  }
+ ],
+ "trivia": [
+  "Akrep'in modeli aslında balista olarak bilinen silaha dayanır. Akrepler savunma için tahkimatlara yerleştirilen sabit silahlardı; balistalar ise hareketliydi, çoğu zaman daha büyüktü ve sahada saldırı için kullanılırdı.",
+  "Age of Empires II kılavuzunda Akrep'in kitlesel süvarilere ve tahkimatlara karşı etkili olduğu söylenir; ancak oyun sırasında tam tersi performans gösterir, çünkü Akrepler atlı birliklere önemli hasar vermek için fazla yavaştır ve binalar, hatta kalabalık gruplar hâlinde sahaya sürülseler bile onlardan çok az hasar alır.",
+  "İlginç biçimde Akreplerin yakın dövüş hasar değeri 0'dır; bu da Koçbaşı ve Kuşatma Kulesi'nin negatif yakın dövüş zırhı nedeniyle onlardan ekstra hasar aldığı anlamına gelir. Üstüne Akreplerin Koçbaşlarına karşı saldırı bonusu da vardır.",
+  "Oyunun bazı alfa sürümlerinde Akrepler, orijinal Age of Empires'ın Balista sprite'ı kullanılarak saldırırken Bombardıman Topu gibi personel tarafından kullanılıyordu.",
+  "Akrep yok edildikten sonra mermi yere inerse bir hata nedeniyle ağaçları kesebilir.",
+  "Akrep, gerçek dünyadaki scorpio'ya dayanır ve lojistik yönleri de dahil bunu yansıtır; hantal, pahalı ve kuşatma silahından çok nişancı rolüyle sınırlıdır.",
+  "Orta Çağ'ın büyük bölümünde scorpio aslında yalnızca Bizanslılar tarafından kullanılıyordu. Ancak Avrupalılar, Orta Çağ'da hâlâ yaygın biçimde kullanılan tek burulmalı topçu aracı olan benzer springald'ı kullandı. Springald, Age of Empires IV'te Age of Empires II'nin Akrepleriyle benzer role sahip bir birim olarak yer alır.",
+  "Orta Çağ'ın büyük bölümünde (Haçlı Seferleri'ndeki geri dönüşüne kadar) scorpio'yu gerçekten kullanan tek medeniyet olmalarına rağmen Bizanslılar Ağır Akrep'e erişemez."
+ ]
+}

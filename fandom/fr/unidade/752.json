@@ -1,0 +1,96 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Eagle Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Eagle_Warrior",
+ "visao": [
+  "Le Guerrier aigle d'élite est une unité d'infanterie d'Age of Empires II: The Conquerors, qui s'obtient en améliorant le Guerrier aigle aux Casernes dès l'Âge impérial. Le Guerrier aigle d'élite est le dernier niveau de la lignée de l'Aigle. C'est une unité régionale, disponible uniquement pour les Aztèques et les Mayas.",
+  "La lignée de l'Aigle remplace la cavalerie pour leurs civilisations. Tous les Guerriers aigles d'élite disposent d'une capacité spéciale d'exploration automatique, que l'on peut activer ou désactiver. Les Guerriers aigles d'élite ne peuvent pas non plus attaquer le gibier craintif comme les cerfs, ce qui, avant une mise à jour[Quand ?], n'était une restriction que pour l'Éclaireur aigle de départ.",
+  "Les Guerriers aigles d'élite se déplacent vite et ont un long champ de vision, une résistance à la conversion et des bonus d'attaque contre les Moines, les armes de siège et les unités montées. Cependant, presque toutes les autres unités d'infanterie infligent des dégâts bonus aux Guerriers aigles d'élite. En somme, ils aident à compenser l'absence de cavalerie chez les Aztèques et les Mayas. Si l'on compare le Guerrier aigle d'élite au Champion, ils finissent avec la même attaque contre la cavalerie grâce au bonus d'attaque du premier. Ils sont donc meilleurs contre la cavalerie qu'on ne pourrait le penser en regardant leurs statistiques de base, mais ne sont pas un contre à la cavalerie lourde. En revanche, les utiliser contre la cavalerie légère est viable.",
+  "Par rapport au Guerrier aigle, l'amélioration d'élite donne +2 d'attaque, +2 de dégâts supplémentaires contre les Moines et les armes de siège, +5 points de vie, -15 secondes de temps de création, +1 d'armure perforante et +0,15 de vitesse de déplacement. L'amélioration est moyennement chère, mais l'attaque supplémentaire est très importante vu la faiblesse de celle du Guerrier aigle, et les deux civilisations utiliseront ces unités au point de toutes vouloir la rechercher.",
+  "Les deux civilisations mésoaméricaines ont un gain distinctif pour les Guerriers aigles, issu de l'une de leurs technologies uniques. Pour cette raison, elles peuvent utiliser les Guerriers aigles d'élite de manière différente.",
+  "La technologie Guerres glorieuses des Aztèques apporte +4 d'attaque, ce qui en fait de meilleurs pillards, capables d'abattre un Villageois ennemi en seulement trois coups. À cause de leur faiblesse face aux autres fantassins, ils sont parfois associés au destructeur d'infanterie des Aztèques, le Guerrier jaguar, ou aux Arbalétriers lourds si des Arbalétriers ont été utilisés à l'Âge des châteaux. Les Guerriers aigles aztèques (et l'autre infanterie) sont spécialisés contre les autres unités de mêlée.",
+  "La technologie unique maya Holcans apporte +40 points de vie exclusivement à la lignée de l'Éclaireur aigle, les rendant plus résistants et donc précieux dans les batailles rangées. Les associer à des Archers à plumes fonctionne bien, car l'Archer à plumes est un contre aux unités d'infanterie qui peuvent mettre le Guerrier aigle en danger. De plus, l'Archer à plumes a un niveau de vitesse similaire, ce qui signifie que les deux unités fonctionnent très bien ensemble. Les Mayas ont les Guerriers aigles d'élite les plus polyvalents et sont généralement considérés comme les meilleurs."
+ ],
+ "historia": [
+  "Les Aztèques prisaient les talents de combat, et les soldats gagnaient en statut dans la société par leurs distinctions au combat et leur promotion de rang. L'un des rangs supérieurs était celui de Guerrier aigle. Ces combattants portaient de grandes coiffes colorées en plumes d'aigle et des costumes qui rehaussaient leur allure martiale. Légèrement armurés et peu encombrés, ils pouvaient se déplacer rapidement. Ils étaient les troupes rapides et légères des armées aztèques, fondant promptement sur leurs ennemis. Ils se révélèrent toutefois très désavantagés au combat face aux Européens portant des armures d'acier et utilisant des armes d'acier. Les meilleurs Guerriers aigles étaient promus au rang d'élite. C'étaient les champions des formations de Guerriers aigles, qui menaient les tentatives pour neutraliser et capturer les ennemis."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Guerriers aigles d'élite coûtent 20 de nourriture, 50 d'or.",
+    "Les Guerriers aigles d'élite ont un niveau de résistance à la conversion de 8 (ce qui réduit les chances de conversion de 25 % standard à 3 %).",
+    "Les Guerriers aigles d'élite ont +2 d'attaque contre les navires."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Nouvel aspect pour les Guerriers aigles d'élite.",
+    "Les Guerriers aigles d'élite ont +2 d'attaque contre les unités de chameaux.",
+    "Incas :",
+    "Le Guerrier aigle d'élite est disponible.",
+    "Coursiers donne aux Guerriers aigles d'élite +10 % de vitesse de déplacement."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Incas : Coursiers donne +1/+2 d'armure au lieu de +10 % de vitesse de déplacement."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le patch 5.7, les Guerriers aigles d'élite ont +3 d'attaque contre les unités de chameaux.",
+    "Avec le patch 5.8, la classe d'armure Navire de pêche est séparée de la classe d'armure des navires. Les Guerriers aigles d'élite ont le même bonus contre la nouvelle classe d'armure que pour la classe d'armure des navires."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Incas : Coursiers est renommé Boucliers en tissu."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 56005, les Guerriers aigles d'élite ont la résistance à la conversion standard (niveau 0), mais leur conversion prend au minimum +4 secondes de plus."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, les Guerriers aigles d'élite coûtent 25 de nourriture, 50 d'or."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 99311 :",
+    "Le modificateur de temps de conversion du Guerrier aigle d'élite passe à +3 min/+1 max, en cohérence avec les autres changements liés au temps de conversion, ce qui lui garantit de conserver une fourchette de 8 à 10 secondes de temps de conversion.",
+    "Les Guerriers aigles d'élite gagnent un niveau de résistance à la conversion de 2 (ce qui réduit les chances de conversion de 38 % standard à 19 %)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286, les Guerriers aigles d'élite coûtent 20 de nourriture, 50 d'or."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123 :",
+    "Incas : ils perdent l'accès au Guerrier aigle d'élite.",
+    "La classe d'armure Navire de pêche devient redondante et les Guerriers aigles d'élite n'ont plus aucun bonus contre elle."
+   ]
+  }
+ ],
+ "trivia": [
+  "La lignée de l'Éclaireur aigle était la seule à partager sa classe d'armure éponyme Guerrier aigle avant la mise à jour 141935 (lorsqu'elle a été rejointe par la lignée du Lancier de feu puis par le Fantassin à jian, et que la classe d'armure a été renommée Infanterie de choc).",
+  "Avec 1,3 de vitesse (1,43 avec les Écuyers), les Guerriers aigles d'élite sont l'infanterie la plus rapide du jeu.",
+  "Dans The Forgotten, Coursiers donnait aux unités Aigle +10 % de vitesse : les Guerriers aigles d'élite incas entièrement améliorés avaient donc une vitesse de 1,573, plus rapide que la plupart des unités de cavalerie.",
+  "Le bouclier de l'unité, ainsi que celui de son amélioration d'élite, s'inspire d'un dessin de bouclier aztèque représenté à plusieurs reprises dans le Codex Mendoza (1541)."
+ ]
+}

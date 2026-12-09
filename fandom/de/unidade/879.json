@@ -1,0 +1,100 @@
+{
+ "tipo": "unidade",
+ "titulo": "Kamayuk",
+ "url": "https://ageofempires.fandom.com/wiki/Kamayuk",
+ "visao": [
+  "Der Kamayuk ist die erste einzigartige Einheit der Inka in Age of Empires II HD: The Forgotten, die andere ist der Schleuderer. Er ist eine Anti-Kavallerie-Infanterieeinheit, die einen sehr langen Speer trägt.",
+  "Kamayuks können in der Imperialzeit zu Elite-Kamayuks aufgerüstet werden.",
+  "Kamayuks sind in großen Gruppen am wirksamsten, da sie eine Reichweite von eins haben und so hintereinander angreifen können. Dadurch können sie Nahkampfeinheiten wirksam bekämpfen, da sie nicht umeinander herumlaufen müssen, um anzugreifen. Ihre Reichweite erlaubt es ihnen, durch Mauern hindurch anzugreifen, was sie gut für die Verteidigung oder den Angriff in ummauerten Gebieten macht. Das bedeutet auch, dass sie eine großartige Verteidigung gegen gegnerische Rammböcke sein können.",
+  "Ihre schnelle Ausbildungsgeschwindigkeit und die billigeren Burgen der Inka machen sie leicht massierbar.",
+  "Sie haben einen guten Angriffsbonus gegen berittene Einheiten. Wie Pikeniere erhalten Kamayuks einen zusätzlichen Angriffsbonus gegen Einheiten vom Elefantentyp wie den Elefantenreiter. Anders als Pikeniere schlagen sich Kamayuks in ausreichend großen Gruppen dank ihrer höheren Feuerrate und ihres erheblich höheren Grundangriffs ordentlich gegen andere Infanterie. Zudem bedeutet ihre Reichweite von 1, dass sie in großer Zahl überraschende Verluste unter der gegnerischen Infanterie anrichten können. Dennoch sollten sie zusammen mit Schleuderern eingesetzt werden, die mit spezialisierter Infanterie wie dem Jaguarkrieger oder dem Deutschritter fertigwerden, während Kamayuks Kavalleriehorden niedermähen können und trotzdem gegen allgemeine Infanterie wie Elitekämpfer recht gut sind. Champi-Krieger (oder Adlerkrieger in Spielen vor The Last Chieftains) können ebenfalls eingebunden werden, um die Kamayuks vor Bogenschützen und Belagerungswaffen zu schützen, die ihnen trotz ihrer Fernkampfrüstung durch Stoffschilde schweren Schaden zufügen können. Handkanoniere dezimieren Kamayuks und werden auch mit den Champi-Kriegern/Adlerkriegern der Inka fertig. Belagerungseinheiten wie der Belagerungsonager und der Schwere Skorpion erweisen sich ebenfalls als äußerst wirksam gegen Kamayuks, weil diese dazu neigen, sich zusammenzuballen. Schließlich dominieren Kataphrakten die Kamayuks wegen ihrer Resistenz gegen Anti-Kavallerie-Angriffe, ihres Bonusschadens gegen Infanterie und ihres Trampelschadens.",
+  "Ein häufiges Dilemma für Inka-Spieler ist, ob sie Hellebardiere oder Kamayuks einsetzen sollen; das hängt von der Ressourcenverfügbarkeit ab. Wenn Gold zur Verfügung steht, sollte der Kamayuk stets die bevorzugte Konter-Einheit gegen Kavallerie sein; reicht das Gold nicht aus, kann der Spieler einige Hellebardiere beimischen, die billiger sind als der teurere und wirksamere Kamayuk.",
+  "Obwohl die offizielle Beschreibung besagt, die Einheit sei schwach gegen Bogenschützen, hat sie +1 Fernkampfrüstung und +10 Trefferpunkte gegenüber Elitekämpfern sowie etwas mehr Geschwindigkeit, was Bogenschützen zu Fuß zu einer viel geringeren Bedrohung macht. Zum Vergleich: Elite-Kamayuks mit Stoffschilden haben dieselbe Überlebensfähigkeit wie Obuchs (die als resistent gegen Bogenschützen zu Fuß gelten), bewegen sich aber 11,1 % schneller, wenn alle anderen Verbesserungen gleich sind. Dennoch funktionieren berittene Bogenschützen weiterhin gegen Kamayuks, obwohl Letztere einen Angriffsbonus gegen Erstere haben."
+ ],
+ "historia": [
+  "In einem Inka-Heer war ein Kamayuq ein Offizier, der für niedere Soldaten wie Schleuderer oder Bogenschützen zuständig war. Niedere Kamayuks bliesen Muscheltrompeten oder schlugen Trommeln und hatten vor ihren Titeln Bezeichnungen wie Choru oder Pachac. Die ranghöchsten Kamayuks hießen einfach Kamayuks."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Kamayuks haben eine Bewegungsgeschwindigkeit von 0,95 und 0 Fernkampfrüstung.",
+    "Kamayuks kosten 60 Nahrung, 30 Gold.",
+    "Kuriere gibt Kamayuks +10 % Bewegungsgeschwindigkeit.",
+    "Die Verbesserung zum Elite-Kamayuk kostet 1.000 Nahrung, 600 Gold.",
+    "Kamayuks ohne Elite-Stufe haben 60 Trefferpunkte und 0 Nahkampfrüstung.",
+    "Elite-Kamayuks haben +1 Bonusangriff gegen die Rüstungsklasse Mameluck (durch Extrapolation)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Kuriere gewährt nun +1 Nahkampf-/+2 Fernkampfrüstung statt +10 % Bewegungsgeschwindigkeit.",
+    "Kamayuks haben ein neues Aussehen.",
+    "Die Verbesserung zum Elite-Kamayuk kostet 900 Nahrung, 500 Gold.",
+    "Brandstiftung wurde eingeführt.",
+    "(Elite-)Kamayuks haben +4 (+6) Angriff gegen Kameleinheiten.",
+    "Mit dem Patch 4.8 haben Kamayuks eine Bewegungsgeschwindigkeit von 1.",
+    "Mit dem Patch 4.8 haben Kamayuks +20 Bonusangriff gegen Elefanteneinheiten."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Mit dem Patch 5.7 haben (Elite-)Kamayuks nun +6 (+10) Angriff gegen Kameleinheiten."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Fährtenlesen wurde entfernt; stattdessen erhält jede Infanterie ab der Feudalzeit +2 Sichtweite.",
+    "Kuriere wurde in Stoffschilde umbenannt."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit dem Update 56005 haben Kamayuks ohne Elite-Stufe 70 Trefferpunkte und 1 Nahkampfrüstung."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit dem Update 81058:",
+    "Kamayuks haben Grundkosten von 65 Nahrung, 30 Gold.",
+    "Kamayuks kosten als Zivilisationsbonus in der Ritterzeit/Imperialzeit -25 %/-30 % Nahrung."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit dem Update 99311:",
+    "Kamayuks haben Grundkosten von 60 Nahrung, 30 Gold.",
+    "Kamayuks kosten in der Ritterzeit/Imperialzeit -20 %/-25 % Nahrung."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit dem Update 153015 verloren Elite-Kamayuks ihren Angriffsbonus von +1 gegen die Rüstungsklasse Mameluck."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit dem Update 169123:",
+    "Elite-Kamayuks haben 1 Fernkampfrüstung.",
+    "Kamayuks kosten in der Ritterzeit/Imperialzeit -15 %/-20 % Nahrung.",
+    "Stoffschilde gewährt +1 Nahkampf-/+1 Fernkampfrüstung.",
+    "Mit dem Update 177723:",
+    "Kamayuks haben Grundkosten von 70 Nahrung, 30 Gold.",
+    "Kamayuks kosten in der Ritterzeit/Imperialzeit -25 %/-30 % Nahrung."
+   ]
+  }
+ ],
+ "trivia": [
+  "Kamayuks sind eine von nur fünf Infanterieeinheiten, die keinen Angriffsbonus gegen Adlerkrieger erhalten; die anderen sind der Condottiere, der Milizsoldat, der Abgesessene Konnik und andere Adler.",
+  "Der Kamayuk, der Gbeto, der Axtwerfer und der Chakramwerfer sind die einzigen Infanterieeinheiten, die Nahkampfschaden auf Distanz verursachen. Anders als die anderen verwendet der Kamayuk jedoch keine Projektile.",
+  "Das Design des Kamayuk vor der Aktualisierung beruht auf einer Illustration von Johnny Shumate, die ihrerseits eine Neuinterpretation einer Darstellung aus dem Osprey-Buch über die Konquistadoren (The Conquistadores) ist."
+ ]
+}

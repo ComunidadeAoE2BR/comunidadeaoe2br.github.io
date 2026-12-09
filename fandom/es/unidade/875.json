@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Elephant Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Elephant_Archer",
+ "visao": [
+  "El Arquero en elefante de élite es un arquero montado pesado en Age of Empires II HD: The Forgotten. Tiene poca velocidad pero puntos de vida muy altos, y está disponible en la Galería de tiro con arco en la Edad Imperial. Es la mejora del Arquero en elefante.",
+  "Originalmente, los Arqueros en elefante (de élite) eran la unidad única del Castillo de los Indios. En Dynasties of India pierden ese estatus y pasan a ser una unidad regional de los Bengalíes, los Dravídicos y los Gurjara (pero no de los Indostanos).",
+  "Lento y resistente, el Arquero en elefante de élite es la unidad de arquero más dura del juego. Pero esa resistencia tiene un precio: es la unidad de arquero más cara del juego, teniendo en cuenta los bonus de civilización. A cambio de ese coste no ofrece una mayor capacidad ofensiva, con el mismo ataque y la misma cadencia básica de disparo que el Arquero de caballería pesada. Un ejército de Arqueros en elefante de élite tendrá muchos más puntos de vida, pero solo una fracción del poder ofensivo de un ejército de unidades de arqueros estándar de igual coste. Sin embargo, la fuerza de esta unidad reside en su eficiencia de población más que en su rentabilidad.",
+  "En comparación con su predecesor, el Arquero en elefante de élite tiene +50 (+21,7%) puntos de vida, +1 de ataque y +15% de precisión, lo que lo convierte en una mejora muy importante.",
+  "Como las demás unidades de elefantes, los Arqueros en elefante de élite son muy vulnerables a los Alabarderos y a los Monjes. Al ser también un arquero montado, son muy vulnerables a los Hostigadores de élite. Además, los Camellos llameantes causan daño adicional, hasta un total de 200 de daño contra unidades de elefante, y por eso son sencillamente letales para los grupos compactos de Arqueros en elefante de élite.",
+  "Aunque son vulnerables a esas unidades que los contrarrestan, sobreviven mucho mejor que otras unidades de arqueros frente al resto de unidades. Mientras que la mayoría de los arqueros a pie y montados mueren con el Onagro en uno y dos disparos, respectivamente, los Arqueros en elefante de élite pueden aguantar cinco y sobrevivir por los pelos. Su enorme tamaño también hace que los Onagros golpeen a pocas unidades a la vez. Aunque el ejemplo del Onagro es un caso extremo, su resistencia a los ataques es, en cualquier caso, mucho mayor que la de la mayoría de los arqueros. Además de sus puntos de vida, tienen de forma natural 2 de armadura perforante, lo que los hace más fuertes contra arqueros. En comparación con los elefantes cuerpo a cuerpo, cuyos mayores contraataques son los Monjes, el Arquero en elefante de élite al menos tiene una oportunidad de pelear, a diferencia de los elefantes cuerpo a cuerpo, que son convertidos antes de llegar a los Monjes.",
+  "Los altos puntos de vida del Arquero en elefante de élite indican que debe usarse como esponja de daño, igual que el Elefante de guerra. Sin embargo, al ser a distancia, la mayoría de las veces estarán en la retaguardia de las formaciones. Esto se puede evitar usando unidades con aún más alcance. Aunque los Ballesteros cumplen ese criterio, no es práctico usar dos unidades que cumplen el mismo papel. Buenos ejemplos son los Monjes y las armas de asedio a distancia. Este era un problema de diseño para los Indios, ya que tenían tres unidades que cumplían el papel de apoyo a distancia, es decir, los Arqueros en elefante de élite, los Arqueros de caballería pesada y los Artilleros manuales, y cualquier combinación de ellas no lograba mucho más de lo que lograrían por sí solas.",
+  "Cada civilización que tiene acceso al Arquero en elefante de élite tiene bonus y tecnologías únicas que pueden hacer que su uso sea algo distinto. Sin embargo, como ninguna de estas civilizaciones tiene Tácticas de los partias, se ignorarán.",
+  "Los Arqueros en elefante de élite bengalíes se especializan en la defensa: reciben un 25% menos de daño adicional y tienen resistencia a la conversión, además de todas las tecnologías relevantes de la Herrería y del Establo. Esto los convierte en una opción muy eficiente, ya que les permite resistir a los Alabarderos y a los Monjes (en algunos casos incluso derrotarlos, si esas unidades que los contrarrestan se despliegan en cantidades similares).",
+  "Su tecnología única Paiks aumenta su cadencia de disparo un 20%, lo que compensa de sobra el aumento de cadencia de la Dactilera, de la que carecen. Siguen limitados a un 85% de precisión, lo cual es manejable. Aunque aún pueden cumplir un papel defensivo y ser razonablemente eficaces en masa en la fase avanzada de la partida, siguen siendo vulnerables a los Hostigadores de élite por el enorme daño adicional que reciben, lo que puede limitar su uso total.",
+  "Los Arqueros en elefante de élite dravídicos son los más potentes en ataque de los tres. No tienen acceso a la Pureza de sangre, lo que los hace comparativamente vulnerables ante el daño cuerpo a cuerpo. Sin embargo, se defienden mejor de los ataques a distancia que los Gurjara, que no tienen Arm. anillos para arqueros.",
+  "Con todas las tecnologías de ataque, más su bonus de civilización que hace que los Arqueros en elefante de élite disparen un 25% más rápido, son los arqueros que disparan más rápido del juego, superando ligeramente incluso a los arqueros montados mongoles. Esto los convierte en la opción más razonable como grueso de un ejército, en lugar de como esponja de daño, e incluso son más rentables que los Arbalesteros contra algunas unidades de alta armadura. Mejor aún, regeneran 30 puntos de vida por minuto tras investigar Cuerpo de médicos, lo que compensa más o menos la falta de Pureza de sangre y puede convertirlos en una opción sumamente eficiente a largo plazo, si se los protege.",
+  "Los Arqueros en elefante de élite gurjara son los más fáciles de desplegar de los tres, ya que empiezan con una velocidad de creación un 25% mayor gracias a su bonus de equipo y pueden costar un 25% menos de comida con su tecnología Chatrias.",
+  "Sin embargo, sus opciones de mejora en la Edad Imperial los hacen muy distintos de los Arqueros en elefante de élite de las otras dos civilizaciones. En primer lugar, carecen de Arm. anillos para arqueros, pero tienen la tecnología Guardas fronterizos, que aumenta +4 la armadura cuerpo a cuerpo de sus Arqueros en elefante (y Jinetes de camello pesado), para un total de +3 sobre los demás Arqueros en elefante de élite, y es mucho más cara. Por tanto, son relativamente más débiles contra arqueros pero más resistentes contra unidades cuerpo a cuerpo, sobre todo contra los Húsares. Además, tienen acceso a la Herejía pero no a la Fe.",
+  "Aunque los Arqueros en elefante de élite gurjara tienen varios bonus potentes, su fase final de partida en general pobre, su gran inversión en tecnologías y la presencia de la unidad Jinete shrivamsha de élite (que cumple en general el mismo papel antiarqueros) hacen que esta sea una unidad especialmente de nicho y difícil de justificar.",
+  "Ataque perforante - 7+4",
+  "Alcance - 4+3",
+  "Bonus de ataque - ninguno",
+  "Velocidad - 0,99"
+ ],
+ "historia": [
+  "Las gentes de la civilización preíndica del Indo fueron las primeras en domesticar elefantes, hace aproximadamente 4.000 años en el valle del Indo, con fines agrícolas. Más tarde, los recién llegados de habla índica desde las estepas introdujeron los caballos y se familiarizaron con los elefantes domesticados. La primera aplicación militar de los elefantes data de alrededor del 1100 a. C. y se menciona en varios himnos sánscritos. Los elefantes de guerra se usaban para cargar y pisotear directamente a las tropas enemigas, o para llevar arqueros y lanzadores de lanzas que podían atacar desde arriba. La mera altura y masa del elefante ofrecían una protección considerable a sus jinetes."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "El Arquero en elefante de élite es la unidad única de los Indios, que no tienen acceso a Arm. anillos para arqueros.",
+    "Los Arqueros en elefante de élite cuestan 110 de comida y 80 de oro.",
+    "La mejora a Arquero en elefante de élite cuesta 1.200 de comida y 800 de oro y tarda 60 segundos.",
+    "Los Arqueros en elefante de élite tienen 350 puntos de vida, 4 de armadura perforante, -2 de armadura contra Arqueros y 0 contra Arqueros a caballo, un tiempo de recarga de 2,5, una velocidad de movimiento de 0,8, 100% de precisión y un tiempo de entrenamiento de 25 segundos."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Los Indios obtienen acceso a Arm. anillos para arqueros.",
+    "Los Arqueros en elefante de élite cuestan 100 de comida y 80 de oro.",
+    "La mejora a Arquero en elefante de élite cuesta 1.000 de comida y 800 de oro.",
+    "Los Arqueros en elefante de élite tienen 330 puntos de vida y 3 de armadura perforante."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Con el parche 5.8, los Arqueros en elefante de élite tienen 0 de armadura contra Arqueros y -2 contra Arqueros a caballo."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Con la actualización 37650, los Arqueros en elefante de élite cuestan 100 de comida y 70 de oro, y su tiempo de recarga se reduce a 2,0."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Los Arqueros en elefante de élite dejan de ser una unidad única y pasan a estar disponibles en la Galería de tiro con arco para los Bengalíes, los Dravídicos y los Gurjara (pero no para los Indostanos).",
+    "Los Arqueros en elefante de élite cuestan 90 de comida y 70 de oro, tienen 280 puntos de vida, 2 de armadura perforante, 85% de precisión, una velocidad de movimiento de 0,9, un tiempo de entrenamiento de 34 segundos, -7 de armadura contra Arqueros a caballo y ningún bonus de ataque, y investigar Arquero en elefante de élite tarda 80 segundos.",
+    "Con la actualización 66692, los Arqueros en elefante de élite tienen -4 de armadura contra Arqueros a caballo y cuestan 80 de comida y 70 de oro.",
+    "Con la actualización 81058, los Arqueros en elefante de élite se entrenan en 32 segundos."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935, los Arqueros en elefante de élite cuestan 60 de comida y 80 de oro."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 188329:",
+    "El coste del Arquero en elefante de élite aumenta a 70 de comida y 80 de oro.",
+    "Los puntos de vida del Arquero en elefante de élite se reducen a 270."
+   ]
+  }
+ ],
+ "trivia": [
+  "El Arquero en elefante es la primera unidad de Age of Empires II que pierde su estatus de unidad única; la segunda es el Hondero.",
+  "En la versión mod Forgotten Empires y en la versión comercial The Forgotten, hasta el parche 3.4, el Arquero en elefante estaba representado por un Arquero arco compuesto de Age of Empires montado sobre un Elefante de guerra. El Arquero en elefante se rediseñó en el parche 3.5. Se hicieron nuevos rediseños en el parche 3.6.",
+  "Desde el parche 3.6, los Arqueros en elefante tienen a los lados un símbolo en forma de rueda. El símbolo se conoce como Dharmachakra (lit.: \"rueda de la ley\") y simboliza el cambio espiritual en el budismo.",
+  "Tras la actualización 37650 de la Definitive Edition, asomarán cabezas de elefante por los Barcos de transporte cargados con 10 Arqueros en elefante de élite u otras unidades de elefante.",
+  "Cada vez que el Arquero en elefante ataca, las flechas salen disparadas de la cabeza del elefante en lugar del arco del jinete.",
+  "Los jugadores solían considerar al Arquero en elefante una de las peores unidades únicas del juego. Esto se debía sobre todo a sus usos muy situacionales, su coste bastante alto y la cantidad de debilidades que tenía por la gran cantidad de clases de armadura. Los cambios de Dynasties of India buscaban hacerlo más viable, ya que se crea en la Galería de tiro con arco, se mueve algo más rápido y cuesta menos comida. La unidad ha sido debilitada en consecuencia, pero ahora es más fácil de usar.",
+  "Además, el Arquero en elefante de élite recibió -5 adicional de armadura contra Arqueros a caballo, lo que significa que recibe +7 de ataque adicional de los Hostigadores, los Escaramuzadores zenete y los Arqueros en camello. Este daño adicional extra se redujo a +4 en la actualización 66692.",
+  "Antes de Dynasties of India, los Hostigadores no de élite no recibían el bonus de ataque de +2 previsto contra los Arqueros en elefante de élite por un error, al no tener la clase de armadura de ataque correspondiente.",
+  "El uso de un arquero sobre un elefante de guerra se remonta a la época cartaginesa como contramedida contra la caballería; por eso, un elefante de guerra sigue pudiendo atacar al enemigo a corta distancia. La falta de ataque cuerpo a cuerpo del Arquero en elefante de élite se debe a las limitaciones del motor del juego.",
+  "En la beta, los Arqueros en elefante tenían la misma armadura perforante que ahora, y las Tácticas de los partias no afectaban a su ataque contra Piqueros.",
+  "Ninguna civilización con acceso a los Arqueros en elefante de élite puede mejorarlos del todo, ya que las tres carecen de Tácticas de los partias y de al menos otra tecnología. Los Gurjara carecen de Arm. anillos para arqueros, los Dravídicos carecen de Pureza de sangre y los Bengalíes carecen de Dactilera. Sin embargo, el Arquero en elefante de élite bengalí puede considerarse el más cercano a uno totalmente mejorado gracias a Paiks, que compensa la falta de cadencia de disparo de la Dactilera."
+ ]
+}

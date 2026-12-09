@@ -18,7 +18,8 @@ def _limpa(nome, lang):
     nome = re.sub(r"-\s*<br>\s*(?=[a-zà-ÿ])", "", nome)
     nome = re.sub(r"-\s*<br>\s*", "-", nome)
     if lang == "de":
-        nome = re.sub(r"\s*<br>\s*(?=[a-zäöüß])(?!für\b|f\.)", "", nome)
+        nome = re.sub(r"(?<!\bder)(?<!\bdie)(?<!\bdas)(?<!\bdes)(?<!\bdem)(?<!\bden)(?<!\bvon)(?<!\bmit)"
+                      r"\s*<br>\s*(?=[a-zäöüß])(?!für\b|f\.|(?:der|die|das|des|dem|den|von|mit|und|zu)\b)", "", nome)   # "der<br>weißen" fica separado
     nome = re.sub(r"\s*<br>\s*", "" if lang.startswith("zh") else " ", nome)
     nome = re.sub(r"<[^>]+>", "", nome)
     nome = re.sub(r"\s+", "" if lang.startswith("zh") else " ", nome).strip()

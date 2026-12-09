@@ -1,0 +1,78 @@
+{
+ "tipo": "unidade",
+ "titulo": "Janissary (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Janissary_(Age_of_Empires_II)",
+ "visao": [
+  "Yeniçeri, Age of Empires II: The Age of Kings içinde Türklerin özel birimidir. Geniş menzile ve iyi yakın dövüş zırhına sahip bir barut birimidir.",
+  "Yeniçeriler İmparatorluk Çağı'nda Elit Yeniçerilere yükseltilebilir.",
+  "İlgili bir birim olan Kraliyet Yeniçerisi yalnızca Senaryo Düzenleyicisi'nde mevcuttur. Can puanı dışında Elit Yeniçeri ile tamamen aynı özelliklere sahiptir.",
+  "Elit Yeniçeriler Tüfekçilere benzer oynanır, ancak üstün istatistiklere sahiptirler; Kale Çağı Yeniçerileri de bu anlayışa iyi bir öncüdür. Kırılgandırlar ancak yıkıcı bir saldırıya sahiptirler. Gruplar halinde, çok yakın olan düşman birimlerini öldürecek ya da ağır yaralayacak bir yaylım ateşi gönderebilirler. Özellikle piyadelere karşı güçlüdürler, ancak Tüfekçiler Yeniçerilerin sahip olduğunun üstüne piyadelere karşı +10 saldırı bonusuna sahip olduğundan piyadelere karşı daha üstündür. Okçulara ve süvarilere karşı bazı zayıflıkları vardır; çünkü okçuların menzilli saldırısı ve süvarilerin hızı onlara avantaj sağlar. Ancak çok sayıda olduklarında Yeniçeriler, çok fazla hasar vermeden önce onları öldürebilir.",
+  "Kale Çağı'ndaki Yeniçeriler yüksek saldırılarıyla güçlü olabilir. Yeterli sayıda ve yeterli süre verildiğinde bir Kule Merkezini yıkabilirler. Bununla birlikte Kalelerin ya da kulelerin menzilini aşamazlar ve onları saldırgan kullanmak fazla ilerleyip Elit Akıncılar ya da Şövalyeler tarafından yakalanıp yanlış konumda kalma riskine yol açabilir. Ayrıca bir Mancınık atışı isabet ederse Yeniçerilere yıkıcı hasar verir. Barut birimleri olarak binalara karşı iyidirler, çünkü delici saldırıları binaların delici zırhını dengelemeye yeter.",
+  "Arena'da Kale bırakıp Yeniçeri çıkarmak çok popüler bir stratejidir. Bir Kalenin desteği olmasa bile Yeniçerileri durdurmak çok zahmetlidir; çünkü Kale Çağı kuşatma silahlarına çok kolay karşılık verirler, karşıdaki yaya okçulara ise iki üç Mancınığın desteğiyle karşılık verilebilir; bu da Kale Çağı'ndaki en güçlü bileşimlerden biridir.",
+  "Yakın mesafede Yeniçeriler düşük can puanları nedeniyle kolayca öldürülebilir, ancak yoğun bir Yeniçeri formasyonuna yakından saldıran her birim de savunmasızdır. Ağır Mancınıklar ve Ağır Akrepler (ikincisi yalnızca Kuşatma Mühendisleri ile) gibi İmparatorluk Çağı kuşatma silahları, sıçrama hasarlarıyla onlar için tehdittir. Ancak dikkatli olmak gerekir, çünkü Türkler kuşatma silahlarına, İmparatorluk Çağı'na ulaşılır ulaşılmaz açılan Bombardıman Toplarıyla karşılık verebilir. Okçular ve atlı okçular da bir sorundur; çünkü Yeniçerinin düşük isabetinden, düşük delici zırhından ve yüksek yeniden yükleme süresinden yararlanabilirler. Ancak bu zayıflıklar, yalnızca bedava yükseltmeler almakla kalmayıp ek delici zırh da kazanan Türk Hafif Süvarisi ile kapatılabilir. Yeniçerilerin can puanı düşük olduğundan ve Okçular gibi bonus hasar aldıklarından, Elit Akıncılar onlara karşı maliyet açısından verimlidir. Huskarllar sayıca kolayca Yeniçerilere üstün gelebilir ve saldırı bonuslarından yararlanabilir, ancak daha yüksek saldırıları nedeniyle Yeniçeriler daha iyi sonuç verebilir. Ghulamlar, Condottierolar, Konalar ve Kanatlı Hüssarlar da saldırı bonusları ve hızlı hareket hızları nedeniyle, bazı durumlarda sıçrama hasarlarından da yararlanarak tehdit oluşturur. Shrivamsha Atlıları, mermileri emebilen kalkanları nedeniyle kötü şöhretli bir tehdittir; Yeniçerilerin saldırı hızı da kalkanlarının yeniden dolmasına izin verecek kadar düşüktür."
+ ],
+ "historia": [
+  "Türk ordularının en iyi birimlerinden bazıları yeniçerilerdi. Bunlar çocuk yaşta esir alınıp İslam altında fanatik savaşçılar olarak yetiştirilen kölelerdi. Ayırt edici beyaz başlıklar giyer ve savaşa müzik eşliğinde yürürlerdi. Çeşitli silahlarla, bu silahlar Orta Doğu'ya ulaştığında ilk ateşli silahlar da dahil, yaya olarak savaşırlardı. Askerlik tüm hayatlarıydı ve yeteneklerinden büyük gurur duyarlardı. İstanbul'a yapılan başarılı saldırıya ve Malta ile Viyana'ya yönelik başarısız Türk saldırılarına öncülük ettiler."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "(Elit) Yeniçerilerin 15 (18) saldırısı vardır.",
+    "(Elit) Yeniçerilerin menzili 8'dir.",
+    "Elit olmayan Yeniçerilerin piyadelere karşı +4 saldırı bonusu vardır; Elit Yeniçerilerin ise piyadelere karşı +8 saldırısı ve Tüm Binalara karşı +3 saldırısı vardır.",
+    "(Elit) Yeniçerilerin isabeti %55'tir.",
+    "Medeniyet bonusu: Barut birimleri +%50 can puanına sahiptir.",
+    "Bir hata olarak, Elit Yeniçeriler Türklerin takım bonusundan etkilenmez.",
+    "(Elit) Yeniçerilerin mermi hızı 5,5'tir."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "(Elit) Yeniçerilerin 17 (22) saldırısı vardır.",
+    "(Elit) Yeniçeriler piyadelere ve binalara karşı saldırı bonuslarını kaybeder.",
+    "(Elit) Yeniçerilerin isabeti %50'dir.",
+    "Medeniyet bonusu: Barut birimleri +%25 can puanına sahiptir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Elit Yeniçeriler takım bonusundan etkilenir."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "42848 güncellemesiyle Elit Yeniçerilerin isabeti %65'tir."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "51737 güncellemesiyle (Elit) Yeniçerilerin mermi hızı 7,5'tir."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle elit olmayan Yeniçerilerin menzili 7'dir."
+   ]
+  }
+ ],
+ "trivia": [
+  "Yeniçeriler aslında benzersiz Tüfekçiler değil, ağır yaya okçular olarak tasarlanmıştı. Bu, Age of Empires II'nin ortaçağ dönemindeki tarihî Türklerle daha uyumlu olurdu. Yeniçeriler ayrıca benzersiz Tüfekçilere yükseltilebiliyordu; benzersiz bir okçu birimi zaten mevcut olduğu için bu daha sonra değiştirildi.",
+  "Yeniçeriler tarihsel olarak yalnızca Osmanlı Türklerine özgüydü; oyundaki Türkler ise Selçuklu Türklerini de temsil eder.",
+  "Yeniçerinin başlangıçta, kraliyet varyantının kullandığı şapkalı tasarımı kullanması planlanmıştı. Ancak bu değiştirildi; değişikliğin nedeni, “test edenlerin ve Ensemble Studios çalışanlarının Yeniçerinin bir 'Ku Klux Klan' üyesine benzediğini söylemesiydi”.",
+  "Bunun kalıntıları, “ayırt edici beyaz başlık”tan söz eden açıklamasında ve ayrıca The Age of Kings kılavuzundaki simgesinde ve Definitive Edition'dan önce William Wallace kampanyasının başında oynatılan, birimi şapkalı gösteren öğretici sinematikte görülebilir.",
+  "Daha üst rütbeli ve daha sonraki bir döneme ait bir Yeniçerinin tarihsel olarak daha doğru kıyafeti, 141935 güncellemesiyle Elit Yeniçeri için yeni bir şapkayla birlikte nihayet uygulandı.",
+  "4.8 yamasından önce Elit Yeniçeri, sıfır kare gecikmeli üç özel birimden biriydi; diğerleri Elit Mangudai ve Elit Memlukti. 4.8 yamasıyla bu sıfır kare gecikmeyi yalnızca Elit Yeniçeri korur.",
+  "On Elit Yeniçeri Töton Bombardıman Kulesi'ne girerse kule bir yerine üç gülle atar.",
+  "Yeniçeri Ocağı'nın Avrupa'daki ilk modern daimi ordu olduğuna inanılır.",
+  "Yeniçeriler, dünyanın en eski olan Osmanlı askerî müzik topluluklarının (Mehterler) çekirdeğini oluşturdu. Uygulamaları, Batı askerî yürüyüş bandolarına ve Mozart ile Beethoven gibi Klasik dönem bestecilerine ilham verdi.",
+  "Oyundaki Yeniçeri sakallıdır ve bu anakronizmdir. Yeniçerilerin sakal bırakmasına ancak 16. yüzyılın sonlarında, Age of Empires II zaman çizelgesinin ötesinde, Age of Empires III zaman çizelgesine girilirken izin verildi; geç Orta Çağ'daki ilk Yeniçerilerin sakal bırakması yasaktı.",
+  "Açıklama Yeniçerilerin asgari menzili olmayan Tüfekçiler olduğunu doğru biçimde belirtse de hiçbir Tüfekçi birimin (yaya ya da atlı) asgari menzili yoktur. Age of Kings'in alfa sürümlerinde Tüfekçilerin asgari menzili vardı. Açıklama tuhaftır, çünkü tüm açıklamalar Definitive Edition için yeniden yazıldı ve bu bölüm orijinal açıklamada yoktu.",
+  "Açıklama, Definitive Edition'daki bir güncellemede değiştirilerek herhangi bir asgari menzile yapılan atıf kaldırıldı."
+ ]
+}

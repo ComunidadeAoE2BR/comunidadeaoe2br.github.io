@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hand Cannoneer",
+ "url": "https://ageofempires.fandom.com/wiki/Hand_Cannoneer",
+ "visao": [
+  "Der Handkanonier ist eine Schießpulvereinheit in Age of Empires II, die im Schießstand ausgebildet werden kann, sobald die Imperialzeit erreicht und Chemie erforscht ist. Er hat einen starken Angriff, aber wenige Trefferpunkte und auf Entfernung geringe Genauigkeit.",
+  "Handkanoniere haben einen starken Angriff, aber eine niedrige Feuerrate, und ihre Schüsse fliegen in zufällige Richtungen (im radialen Umkreis des Vektors zu ihrem Ziel), sodass ihre Genauigkeit auf große Entfernung schlecht ist. Sie verursachen +10 Bonusschaden gegen Infanterie (außer den Condottiere) und weitere +1 gegen Speerkämpfer, und ihre Ungenauigkeit ist bei der größeren Kavallerie weniger problematisch, sodass sie auf kurze Distanz tödlich sind. Bei richtigem Manövrieren können Handkanoniere auch sehr effizient Belagerungswaffen ausschalten, aber Onager können ihnen wegen ihrer Reichweite weiterhin gefährlich werden.",
+  "Handkanoniere gelten für Angriffsboni als Bogenschützen (obwohl sie Feuerwaffen benutzen), sodass Elite-Plänkler, Ghulams und Huskarls Angriffsboni gegen sie haben und Huskarls außerdem einen hohen Verteidigungsbonus gegen ihren Stichschaden haben. Sie sind natürlich auch Schießpulvereinheiten, was Condottiere und Flügelhusaren ebenfalls Angriffsboni gegen sie gibt. Als Fußeinheiten mit wenigen Trefferpunkten sind sie zudem anfällig für Mangen und Skorpione und schlagen sich schlecht gegen Türme und Burgen. Auch die Nahrungskosten der Handkanoniere machen sie unhandlich im Einsatz, sodass besondere Situationen oder Aufbauten nötig sind, um sie angemessen einzusetzen, etwa eine Fast-Imperial-Strategie (auf geschlossenen Karten).",
+  "Im Allgemeinen sind Handkanoniere im Vergleich zu Arbalestenschützen besser gegen Ziele mit hoher Stichrüstung, während Arbalestenschützen gegen Ziele mit niedrigerer Stichrüstung besser sind."
+ ],
+ "historia": [
+  "Nach der Entwicklung der Kanonen tauchten im vierzehnten Jahrhundert in Europa kleine, von Hand bediente Schießpulverwaffen auf. Diese frühen Feuerwaffen waren kleine Eisenrohre auf einem Holzschaft. Sie waren ungenau und langsam zu laden. Im frühen fünfzehnten Jahrhundert wurde die Handkanone verkleinert, der Schaft so umgestaltet, dass man sie an die Brust halten konnte, und ein Mechanismus hinzugefügt, um die langsam brennende Lunte in die Kammer einzuführen. Diese Waffe war nur in Salven auf kurze Distanz wirksam. Mitte des fünfzehnten Jahrhunderts wurde die erste erkennbar moderne Feuerwaffe entwickelt, die Arkebuse. Sie verwendete ein Radschloss, um die langsame Lunte mit einer Pulverpfanne in Kontakt zu bringen, die über ein Rohr mit der Kammer verbunden war. Aus der Arkebuse abgefeuerte Blei- und Gusseisenkugeln waren tödlich. Feuerwaffen des Mittelalters hatten im Vergleich zu den besten Bögen und Armbrüsten eine unterlegene Reichweite und Feuerrate. Feuerwaffen verbesserten sich jedoch allmählich und wurden trotz ihrer hohen Kosten immer beliebter. Sie wurden zu Statussymbolen. Bedeutende Herren lieferten sich ein Wettrüsten und versuchten, mehr Feuerwaffen von moderneren Bauarten ins Feld zu führen als ihre Konkurrenten."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Handkanone muss erforscht werden, um Handkanoniere ausbilden zu können.",
+    "Handkanoniere haben eine Genauigkeit von 55 %.",
+    "Handkanoniere haben einen Angriffsbonus von +8 gegen Infanterie.",
+    "Handkanoniere haben 35 TP und eine Geschossgeschwindigkeit von 5,5.",
+    "Türken: Handkanoniere haben +50 % Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Handkanone wurde aus dem Spiel entfernt, und Handkanoniere sind verfügbar, sobald Chemie erforscht ist.",
+    "Handkanoniere haben eine Genauigkeit von 65 %.",
+    "Handkanoniere haben einen Angriffsbonus von +10 gegen Infanterie.",
+    "Mit Patch 1.0b erhalten Handkanoniere einen Angriffsbonus von +1 gegen Speerkämpfer.",
+    "Ketzerei eingeführt.",
+    "Türken: Handkanoniere haben +25 % Trefferpunkte."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Shatagni gibt Handkanonieren +1 Reichweite.",
+    "Italiener: Handkanoniere sind 15 % billiger."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Italiener: Mit Patch 4.8 sind Handkanoniere 20 % billiger.",
+    "Portugiesen: Handkanoniere kosten -15 % Gold."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgaren: Anfangs gab der Team-Bonus der Schmiede 50 % mehr Arbeitsgeschwindigkeit. Mit Update 42848 wurde dies auf 80 % mehr Arbeitsgeschwindigkeit geändert.",
+    "Koreaner: Mit Update 42848 sind Rüstungstechnologien für Bogenschützen kostenlos.",
+    "Portugiesen: Mit Update 39284 kosten Handkanoniere -20 % Gold.",
+    "Außerdem werden mit Update 42848 alle Technologien als Zivilisationsbonus 30 % schneller erforscht."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 50292 haben Handkanoniere eine Genauigkeit von 75 % und eine Angriffsstreuung von 0,5 (zuvor 0,75)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 51737 haben Handkanoniere 40 TP und eine Geschossgeschwindigkeit von 7,5."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Shatagni gibt Handkanonieren +2 Reichweite.",
+    "Portugiesen: Mit Update 73855 werden alle Technologien als Team-Bonus 25 % schneller erforscht."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Italiener: Mit Update 141935 wurde Pirotechnologien hinzugefügt, das Handkanonieren 90 % Genauigkeit und 15 % Durchschlagsschaden gibt."
+   ]
+  }
+ ],
+ "trivia": [
+  "Obwohl die Chinesen die erste Zivilisation waren, die die Handkanone erfand, haben sie keinen Zugang zu Handkanonieren. Das geschieht höchstwahrscheinlich aus Balancegründen. Ihre Technologie Raketentechnik und, seit The Three Kingdoms, der Zugang zu regionalen Schießpulvereinheiten wie dem Feuerlanzenreiter und dem Raketenkarren verleihen ihnen das Flair des frühen Schießpulvers.",
+  "Im Szenario Into China war die KI der Jin so geskriptet, dass sie Handkanoniere ausbildete, was darauf hindeutet, dass die Chinesen während der Entwicklung Zugang zu ihnen hatten. Außerdem haben die Ming in der Definitive-Edition-Version des Szenarios The Final Fortress durch Trigger Zugang zum Handkanonier.",
+  "Die Goten haben Zugang zu Handkanonieren, obwohl ihre Zivilisation im 8. Jahrhundert n. Chr. im Niedergang war und schon lange vor der Erfindung der Schießpulverwaffen in China verblasst war. Das geschieht höchstwahrscheinlich aus Balancegründen.",
+  "Alternativ lässt sich dies durch die Existenz der Krimgoten rechtfertigen, die erst im 15. Jahrhundert vom Osmanischen Reich erobert wurden. Der Zusammenhang zwischen den Krimgoten und den Goten der europäischen Dunklen Zeitalter ist jedoch umstritten.",
+  "Vor The Forgotten, und auch zwischen Patch 4.8 von The African Kingdoms und der Veröffentlichung von Lords of the West, waren die Franken die einzige Zivilisation ohne voll verbesserte Handkanoniere, da ihnen Kettenhemd für Bogenschützen fehlte. In The Forgotten fehlte auch den Indern Kettenhemd für Bogenschützen, obwohl ihre Handkanoniere durch Shatagni +1 Reichweite erhielten, und vor Patch 4.8 fehlte es auch den Berbern. Mit der Veröffentlichung von Lords of the West fehlt auch den Burgundern Kettenhemd für Bogenschützen, doch ihre Handkanoniere haben wegen ihres Zivilisationsbonus mehr Angriff. Mit der Veröffentlichung von Dynasties of India sind die Gurjara die dritte Handkanonier-Zivilisation ohne Kettenhemd für Bogenschützen, haben aber Kshatriyas, um ihre Nahrungskosten zu senken. Und mit der Veröffentlichung von The Mountain Royals sind die Georgier die vierte ohne Kettenhemd für Bogenschützen, aber ihre Handkanoniere erleiden dank ihres Zivilisationsbonus weniger Schaden, wenn sie auf Hügeln kämpfen.",
+  "In der Beta hatten die Bulgaren Zugang zu Handkanonieren. Handkanoniere sind auch in der sizilianischen Armee im Ankündigungstrailer der Erweiterung Lords of the West zu sehen, was darauf hindeutet, dass sie sie irgendwann vor der Veröffentlichung hatten.",
+  "Das nahöstliche Architekturset (verwendet von Sarazenen, Persern, Berbern und Türken) ist das einzige, bei dem alle Zivilisationen Handkanoniere haben.",
+  "Handkanoniere waren ursprünglich eine unbeliebte Einheit, da sie sowohl zerbrechlicher als auch teurer waren als der Arbalestenschütze, während ihre Genauigkeit zu gering war, um ihren höheren Schaden auszunutzen. Die Einheit wurde in späteren Updates erheblich verbessert (Trefferpunkte, Genauigkeit und Geschossgeschwindigkeit wurden alle erhöht).",
+  "Keine der Zivilisationen von The Three Kingdoms hat Zugang zum Handkanonier, obwohl zwei von ihnen Zugang zu anderen Schießpulvereinheiten haben.",
+  "The Last Chieftains und The Viking Sagas führten ebenfalls keine neuen Handkanonier-Zivilisationen ein. In diesen Fällen haben die neuen Zivilisationen jedoch keinerlei Zugang zu Schießpulvereinheiten (wobei die Mapuche Zugang zum Kanonenturm haben, der die Rüstungsklasse der Schießpulvereinheiten hat)."
+ ]
+}

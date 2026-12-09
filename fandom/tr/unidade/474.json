@@ -1,0 +1,122 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Cavalry Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Cavalry_Archer_(Age_of_Empires_II)",
+ "visao": [
+  "Ağır Okçu Süvari, Age of Empires II içinde yer alan bir atlı okçu birimidir; İmparatorluk Çağı'na ulaşıldığında Okçuluk Binası'nda Okçu Süvari'den yükseltilebilir.",
+  "Hıtaylar için yükseltme Kale Çağı'nda mevcuttur.",
+  "Birçok Avrupa medeniyetinde alternatif ve yerine geçen birim olarak Ağır Atlı Okçu bulunur.",
+  "Ağır Okçu Süvari kullanmak pahalıdır; çünkü onlar tek başına değil, büyük sayılarda güçlüdür. Hareket hızları sayesinde birimlere karşı vur-kaç yapabilirler ve çatışmaya girildiğinde de yüksek dayanıklılığa sahiptirler. Ancak Elit Akıncılar ve Ağır Mancınıklar atlı okçulara karşı yıkıcıdır. Ağır Deve Binicileri de daha hızlı oldukları ve tüm atlı birimlere karşı bonus hasar verdikleri için, mikro yönetimle durdurulmadıkları sürece atlı okçulara karşı çok iyidir. Teberli Piyadeler teoride Ağır Okçu Süvarilerle başa çıkabilir, ancak pratikte mikro yönetim olmasa bile genellikle saldırmadan önce öldürülürler.",
+  "Selefine kıyasla Ağır Okçu Süvari +10 can puanı, +1 saldırı, +2 Mızraklı Adamlara karşı saldırı, +1 yakın dövüş zırhı, +%30 isabet ve -7 saniye eğitim süresine (%26 daha hızlı eğitim) sahiptir. Bu da onu düşman Mızraklı Adam hattı birimleriyle karşılaşırken önemli bir yükseltme yapar. Temel isabetteki artış, özellikle Zihgir'i olmayan (isabetlerini %100'e çıkaran) medeniyetler için ya da Ağır Okçu Süvariler Zihgir araştırılmadan önce kullanılıyorsa önemlidir. Gürcistanlılar ve Kmerler en büyük yararlanıcılardır; çünkü Gürcistanlıların başka öne çıkan bonusları vardır, Kmerlerin ise Okçu Süvarileri aksi halde tam yükseltilebilir.",
+  "Zırhları okçu hattı üzerinden yükseltilir, ancak aldıkları bonus hasar açısından hem okçu hem süvari sayılırlar. Ayrıca Elit Akıncıların ve Develi Okçuların ek bonus hasar verdiği özel bir “okçu süvari” sınıfında da sayılırlar.",
+  "Ağır Okçu Süvarileri içeren en popüler eşleşme Hüssarlarladır; bu, birçok medeniyet için tercih edilen kombinasyondur. Ağır Okçu Süvariler odun ve altına mal olduğundan yiyecek Hüssarlara yatırılabilir; Hüssarlar, Ağır Okçu Süvari ordusuna yakın dövüş desteği vererek hareketli ama yıkıcı bir güç oluşturabilir. Hüssarın yerine, yeterli altın varsa ağır süvari birimleri kullanılabilir. Ancak her iki birimin de hatırı sayılır altın maliyeti olduğu için bu pek yaygın değildir."
+ ],
+ "historia": [
+  "Okçu süvariler, becerikli ve doğru kullanıldığında yıkıcı bir güç olabilirdi, ancak düşmanları kadar ok ateşine karşı da savunmasızdılar. Onları daha az savunmasız kılmak için tasarlanan yeniliklerden biri, onlara miğfer ve göğüs zırhı vermekti. Bu, zırhsız emsallerinden daha az çevik ancak daha az kayıpla çatışmaya girebilen ağır okçu süvariyi ortaya çıkardı. Bizanslılar, İran'dan ve kuzeylerindeki büyük ovalardan gelen atlılarla çatışmalarda ağır okçu süvarileri yaygın biçimde kullandı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Ağır Okçu Süvarilerin maliyeti 40 odun, 70 altındır.",
+    "Ağır Okçu Süvariler 1,43 hızla hareket eder.",
+    "Ağır Okçu Süvariler 34 saniyede eğitilir.",
+    "Ağır Okçu Süvarilerin temel isabeti %50'dir.",
+    "Ağır Okçu Süvariler, Elit Akıncılardan standart Okçulara karşı saldırı bonusu alır.",
+    "Britonlar, Keltler, Çinliler ve Franklar tarafından kullanılabilir.",
+    "Sarazenler: Ağır Okçu Süvarilerin standart binalara karşı +4 saldırı bonusu vardır."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Ağır Okçu Süvariler 1,4 hızla hareket eder.",
+    "Ağır Okçu Süvariler 27 saniyede eğitilir.",
+    "Ağır Okçu Süvariler, Mızraklı Adamlara karşı +1 saldırı bonusu verir. 1.0b yamasıyla bu +2'ye çıkarıldı.",
+    "Okçu Süvariler, Elit Akıncılardan Okçu Süvarilere karşı saldırı bonusu (+2) alır.",
+    "Parthialı Taktikleri eklendi. 1.0b yamasıyla Ağır Okçu Süvarilere Mızraklı Adamlara karşı +4 saldırı bonusu da verir.",
+    "Hunlar: Ağır Okçu Süvariler %30 daha ucuzdur.",
+    "İspanyollar: Ağır Okçu Süvari eğitebilirler."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Ağır Okçu Süvarilerin maliyeti 40 odun, 65 altındır.",
+    "Hunlar: Ağır Okçu Süvariler %25 daha ucuzdur."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Ağır Okçu Süvarilerin maliyeti 40 odun, 60 altındır.",
+    "Hunlar: Ağır Okçu Süvariler %20 daha ucuzdur."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vietnamlılar: Başlangıçta Ağır Okçu Süvarilerin Kale/İmparatorluk Çağı'nda +%15/+%20 can puanı vardı. 5.8 yamasıyla +%20 can puanına sahiptirler."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Sarazenler: Ağır Okçu Süvarilerin standart binalara karşı +3 saldırı bonusu vardır."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "44725 güncellemesiyle Ağır Okçu Süvarilerin saldırı animasyonu süresi 1,3'ten 1,15'e düşürüldü ve saldırı gecikmesi %13 azaldı. 50292 güncellemesiyle Ağır Okçu Süvarilerin saldırı animasyonu süresi 1,15'ten 1,17'ye çıkarıldı ve saldırı gecikmesi %1,7 arttı.",
+    "Sarazenler: 44725 güncellemesiyle Ağır Okçu Süvariler artık standart binalara karşı bonus saldırı kazanmaz."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polonyalılar: Ağır Okçu Süvari eğitebilirler."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "73855 güncellemesiyle Ağır Okçu Süvarilerin Mızraklı Adamlara karşı saldırı bonusu +4'e çıkarıldı ve Parthialı Taktikleri'nin onlara karşı etkisi +2'ye düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Macarlar (yeni takım bonusu): 87863 güncellemesiyle Ağır Okçu Süvariler %25 daha hızlı oluşturulur.",
+    "93001 güncellemesiyle Ağır Okçu Süvarilerin temel isabeti %80'dir."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Japonlar: 95810 güncellemesiyle yeni bir bonus aldılar: Ağır Okçu Süvarilerin okçulara karşı +2 saldırısı vardır. 99311 güncellemesinden beri bu bonus Akıncıları kapsamaz.",
+    "Persler: 95810 güncellemesiyle bir Ağır Okçu Süvari ile askeri birim öldürmek birim başına 5 altın sağlar. 99311 güncellemesiyle bu bonus kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Ağır Okçu Süvariler 30 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Britonların, Keltlerin, Frankların, Polonyalıların ve İspanyolların teknoloji ağaçlarından kaldırıldı; yerine Ağır Atlı Okçu geldi.",
+    "Çinliler: Teknoloji ağacından kaldırıldı.",
+    "Vietnamlılar: Ağır Okçu Süvarilerin artık artırılmış can puanı yoktur."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Last Khans ile gelen yeni medeniyetlerin hepsinin Ağır Okçu Süvariye erişimi vardır.",
+  "Lords of the West ile gelen iki medeniyetin hiçbirinin Ağır Okçu Süvariye erişimi yoktur.",
+  "Tatar Ağır Okçu Süvarisi, toplam 6 ile oyundaki tüm okçu birimleri arasındaki ikinci en yüksek yakın dövüş zırhı konusunda Elit Ratha ve Gurjara Elit Filli Okçusu ile berabere kalır.",
+  "Afrika, Orta Doğu ve Orta Asya mimari setine sahip tüm medeniyetlerin Ağır Okçu Süvariye erişimi vardır."
+ ]
+}

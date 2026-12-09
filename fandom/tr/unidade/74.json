@@ -1,0 +1,72 @@
+{
+ "tipo": "unidade",
+ "titulo": "Militia (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Militia_(Age_of_Empires_II)",
+ "visao": [
+  "Milis, Age of Empires II'de Kışla'da üretilebilen bir piyade birimidir. Üretilebilen ilk askeri birimdir ve Karanlık Çağ'da üretilebilen tek birimdir. Bunun yerine Champi Öncüsü'ne sahip olan Güney Amerika medeniyetleri (İnkalar, Mapuçe, Muisca ve Tupi) dışındaki tüm medeniyetlerde bulunur.",
+  "Milisin asıl ve temelde tek kullanım alanı Karanlık Çağ akınıdır (Drush); bu akın, küçük bir Milis grubunu hızla üretip düşman üssüne göndererek onları rahatsız etmeyi, ekonomik faaliyetlerini bozmayı ve çoğu zaman erken sur örülmesini engellemeyi içerir. Köylüleri öldürmek öncelik değildir. Oyuncunun gözcüsü, kaçan düşük can puanlı Köylüleri Milisin öldürmeye çalışması için engellemekte kullanılır. Karanlık Çağ'ın son derece zayıf şehir savunma kabiliyeti göz önüne alındığında, oyuncu rakiplerine baskın yapabilirse bu taktik çok uygulanabilirdir. Düşman Köylüleri yine de saldırabilir, ama Dokuma Tezgahı olmadan oyuncunun Milisi tarafından çok hızlı biçimde devrilirler. Yine de dikkatli olmak akıllıca olur, çünkü Dokuma Tezgahı olan düşman Köylüleri ilk vuruşu yapmayı başarırlarsa ya da Şehir Merkezi'ne sığınırlarsa saldırganları yenebilir.",
+  "Genellikle bir drush'ın amacı düşmanın sur örmesini bozmak ve/veya oyuncuya sur örmek için ek zaman kazandırmaktır. İlk durumda oyuncular drush'ın ardından hızlı Feodal Çağ'a geçer ve Köylüleri, gözcüleri ve surları daha hızlı öldürmeye yarayan Silahşor geliştirmesini alır. Keltler, Dravidler, Japonlar veya Malililer gibi piyade odaklı medeniyetler için Silahşor akını, piyade bonusları devreye girdiği için güçlü bir stratejidir. Bulgarlar da Silahşor akını yapar, ama istemeden; çünkü Milisleri ücretsiz geliştirilir. Silahşorlar gözcü akınına karşılık verip sur örülmesini de engellediği için genellikle Silahşor akınının ardından Okçular gelir. İkinci durum biraz daha pasif bir yaklaşımdır: drush'ın ardından sur örülür ve güç veya özel birimler için hızlı Kale Çağı'na geçilir. Bu strateji Aztekler, Bulgarlar, Gotlar veya Portekizliler'de yaygındır.",
+  "Bununla birlikte Milis, piyade olmasına rağmen yapılara ve geliştirilmiş birimlere karşı son derece etkisizdir. Düzgün plan yapmadan Milis yığmak genellikle değerli kaynakları israf etmektir; bu kaynaklar ekonomiyi geliştirmeye ve Feodal Çağ'a ilerlemeye odaklanarak daha iyi harcanır. Kısacası Milis zayıftır ve çok kolay ölür, ama erken saldırı sağlar."
+ ],
+ "historia": [
+  "Yerel köylüler ve işçiler, acil durumlarda askerlik görevine çağrılarak milisi oluştururdu. Bu geçici askerler genellikle ikinci sınıf silah ve zırhlarla donatılırdı. Acil durum geçtiğinde normal mesleklerine dönerlerdi. Büyük lordlar vasallarını sefer için topladığında milis birlikleri çoğu zaman ikinci hat birlikleri olarak kullanılırdı. Milis, ana orduyu destekleyen daha az zorlu çatışmalar ve diğer görevler için hazırdı. İngiltere'den Harold Godwinson 1066'da Hastings'te yalnızca vasallarıyla yerinde durdu. Geri çekilip furd olarak bilinen Anglo-Sakson milisini çağırsaydı, bazı tarihçilere göre krallığını Fatih William'a kaptırmazdı. Karanlık Çağlar'ın büyük bölümünde Batı'da yalnızca küçük profesyonel ordular vardı. Güçlü liderlerin komuta ettiği milisler ve onların birkaç adamı, Karanlık Çağ savaşlarının büyük kısmını yürüttü."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Milisin delici zırhı 0'dır ve 60 yiyecek, 20 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Milisin 1 delici zırhı vardır."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "İnkalar: Milis kullanılabilir."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Malaylar: Zorla Askere Alma, Milisin altın maliyetini kaldırır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Erzaklar eklendi.",
+    "Malaylar: Zorla Askere Alma, Milisin altın maliyetini ek yiyecek maliyetine çevirir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle Gambesonlar eklendi."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Erzaklar kaldırıldı ve Milis 50 yiyecek, 20 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "İnkalar: 169123 güncellemesiyle Milise erişimlerini kaybeder."
+   ]
+  }
+ ],
+ "trivia": [
+  "Milis kılıçlı hattına ait olsa da açıkça bir tür sopa taşır; bu da görünümünü Age of Empires'taki Sopalı'ya çok benzetir. Ancak Sopalı, içine kemikler gömülü ahşap bir sopa kullanır ve görsel olarak zırhı yoktur. Milis ise demir bir sopa kullanır ve görsel olarak deri zırhı vardır.",
+  "Definitive Edition'dan önce Milis, hiçbir şeye karşı doğuştan saldırı bonusu olmayan dört askeri birimden biriydi (diğerleri Boyar, Kaplumbağa Gemi ve Şövalye hattıdır).",
+  "Birimin Chronicles karşılığı Levy'dir.",
+  "Milis hattı, oyunda üçten fazla aşaması olan tek birim hattıdır.",
+  "Milis, Karanlık Çağ'da bulunan tek askeri birim ve (Köylü ile birlikte) yalnızca iki kara biriminden biridir."
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Eagle Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Eagle_Warrior",
+ "visao": [
+  "Der Elite-Adlerkrieger ist eine Infanterieeinheit in Age of Empires II: The Conquerors, die in der Kaserne vom Adlerkrieger aufgerüstet werden kann, sobald die Imperialzeit erreicht ist. Der Elite-Adlerkrieger ist die letzte Stufe der Adler-Linie. Er ist eine regionale Einheit, die nur den Azteken und Maya zur Verfügung steht.",
+  "Die Adler-Linie ersetzt bei ihren Zivilisationen die Kavallerie. Alle Elite-Adlerkrieger haben eine besondere, umschaltbare Fähigkeit Automatisches Erkunden. Elite-Adlerkrieger können außerdem keine scheuen jagdbaren Tiere wie Rotwild angreifen, was vor einem Update[Wann?] nur eine Einschränkung des Adlerspähers zu Spielbeginn war.",
+  "Elite-Adlerkrieger bewegen sich schnell und haben eine große Sichtweite, Bekehrungswiderstand und Angriffsboni gegen Mönche, Belagerungswaffen und berittene Einheiten. Fast jede andere Infanterieeinheit verursacht jedoch Bonusschaden gegen Elite-Adlerkrieger. Im Wesentlichen helfen sie, den Mangel der Azteken und Maya an Kavallerie auszugleichen. Vergleicht man den Elite-Adlerkrieger mit dem Elitekämpfer, kommen beide wegen des Angriffsbonus des Ersteren auf denselben Angriff gegen Kavallerie. Sie sind daher gegen Kavallerie besser, als ihre Basiswerte auf den ersten Blick vermuten lassen, aber kein Konter gegen schwere Kavallerie. Dagegen ist ihr Einsatz gegen leichte Kavallerie praktikabel.",
+  "Im Vergleich zum Adlerkrieger gibt die Elite-Aufrüstung +2 Angriff, +2 zusätzlichen Schaden gegen Mönche und Belagerungswaffen, +5 Trefferpunkte, -15 Sekunden Ausbildungszeit, +1 Durchschlagsrüstung und +0,15 Bewegungsgeschwindigkeit. Die Aufrüstung ist mäßig teuer, aber der zusätzliche Angriff ist angesichts des niedrigen Angriffs des Adlerkriegers sehr wichtig, und beide Zivilisationen setzen die Einheiten so stark ein, dass sie sie alle erforschen wollen.",
+  "Beide mesoamerikanischen Zivilisationen haben einen besonderen Buff für Adlerkrieger, der von einer ihrer einzigartigen Technologien stammt. Deshalb können beide Zivilisationen Elite-Adlerkrieger unterschiedlich einsetzen.",
+  "Die aztekische Technologie Blumenkriege gibt +4 Angriff, wodurch sie bessere Plünderer sind und einen gegnerischen Dorfbewohner mit nur drei Treffern niederstrecken. Wegen ihrer Schwäche gegen andere Infanterie werden sie manchmal mit dem Infanteriezerstörer der Azteken, dem Jaguarkrieger, oder mit Arbalestenschützen kombiniert, wenn in der Ritterzeit Armbrustschützen eingesetzt wurden. Die aztekischen Adlerkrieger (und andere Infanterie) sind auf den Kampf gegen andere Nahkampfeinheiten spezialisiert.",
+  "Die einzigartige Technologie der Maya, Holcans, gibt ausschließlich der Adlerspäher-Linie +40 Trefferpunkte, wodurch sie widerstandsfähiger und damit in offenen Feldschlachten wertvoll wird. Die Kombination mit Federpfeilschützen funktioniert gut, da der Federpfeilschütze ein Konter gegen Infanterieeinheiten ist, die den Adlerkrieger in Gefahr bringen können. Außerdem liegt der Federpfeilschütze in einer ähnlichen Geschwindigkeitsklasse, sodass die beiden Einheiten sehr gut zusammenarbeiten. Die Maya haben die vielseitigsten Elite-Adlerkrieger und gelten allgemein als die besten."
+ ],
+ "historia": [
+  "Die Azteken schätzten Kampffähigkeiten hoch, und Soldaten erlangten durch Auszeichnung im Kampf und Beförderung im Rang ein höheres Ansehen in der Gesellschaft. Einer der höheren Ränge war der des Adlerkriegers. Diese Kämpfer trugen prächtige, bunte Kopfschmuckstücke aus Adlerfedern und Kostüme, die ihre militärische Haltung unterstrichen. Da sie leicht gepanzert und unbelastet waren, konnten sie sich schnell bewegen. Sie waren die schnellen, leichten Truppen der aztekischen Armeen und stürzten sich rasch auf Feinde. Im Kampf gegen Europäer in Stahlrüstung mit Stahlwaffen erwiesen sie sich jedoch als stark im Nachteil. Die besten Adlerkrieger wurden in den Elitestatus befördert. Dies waren die Kämpfer der Adlerkrieger-Formationen, die die Versuche anführten, Feinde kampfunfähig zu machen und gefangen zu nehmen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Elite-Adlerkrieger kosten 20 Nahrung, 50 Gold.",
+    "Elite-Adlerkrieger haben eine Bekehrungswiderstandsstufe von 8 (wodurch die Bekehrungschance vom Standardwert 25% auf 3% sinkt).",
+    "Elite-Adlerkrieger haben +2 Angriff gegen Schiffe."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Elite-Adlerkrieger erhalten ein neues Aussehen.",
+    "Elite-Adlerkrieger haben +2 Angriff gegen Kameleinheiten.",
+    "Inka:",
+    "Der Elite-Adlerkrieger ist verfügbar.",
+    "Kuriere gibt Elite-Adlerkriegern +10% Bewegungsgeschwindigkeit."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Inka: Kuriere gibt +1/+2 Rüstung statt +10% Bewegungsgeschwindigkeit."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Mit Patch 5.7 haben Elite-Adlerkrieger +3 Angriff gegen Kameleinheiten.",
+    "Mit Patch 5.8 wird die Rüstungsklasse Fischkutter von der Rüstungsklasse Schiff getrennt. Elite-Adlerkrieger haben gegen die neue Rüstungsklasse denselben Bonus wie gegen die Rüstungsklasse Schiff."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Inka: Kuriere in Stoffschilde umbenannt."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 56005 haben Elite-Adlerkrieger den Standard-Bekehrungswiderstand (Stufe 0), brauchen aber mindestens +4 Sekunden zur Bekehrung."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 kosten Elite-Adlerkrieger 25 Nahrung, 50 Gold."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311:",
+    "Der Modifikator der Bekehrungszeit des Elite-Adlerkriegers wurde im Einklang mit anderen Änderungen der Bekehrungszeit auf +3 min/+1 max geändert, sodass sie die Bekehrungszeitspanne von 8 bis 10 Sekunden behalten.",
+    "Elite-Adlerkrieger erhalten eine Bekehrungswiderstandsstufe von 2 (wodurch die Bekehrungschance vom Standardwert 38% auf 19% sinkt)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit Update 162286 kosten Elite-Adlerkrieger 20 Nahrung, 50 Gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123:",
+    "Inka: Sie verlieren den Zugang zum Elite-Adlerkrieger.",
+    "Die Rüstungsklasse Fischkutter wird überflüssig, und Elite-Adlerkrieger haben keinen Bonus mehr gegen sie."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Adlerspäher-Linie teilte sich vor Update 141935 ausschließlich die nach dem Adlerkrieger benannte Rüstungsklasse Adlerkrieger (als die Feuerlanzenreiter-Linie und später der Jian-Schwertkämpfer hinzukamen und die Rüstungsklasse in Schockinfanterie umbenannt wurde).",
+  "Mit 1,3 Geschwindigkeit (1,43 mit Knappen) sind Elite-Adlerkrieger die sich am schnellsten bewegende Infanterie im Spiel.",
+  "In The Forgotten gab Kuriere Adlereinheiten +10% Geschwindigkeit, sodass voll aufgerüstete inkaische Elite-Adlerkrieger eine Geschwindigkeit von 1,573 hatten und damit schneller waren als die meisten Kavallerieeinheiten.",
+  "Der Schild der Einheit sowie ihrer Elite-Aufrüstung ist einem aztekischen Schilddesign nachempfunden, das im Codex Mendoza (1541) mehrfach abgebildet ist."
+ ]
+}

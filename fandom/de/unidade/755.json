@@ -1,0 +1,65 @@
+{
+ "tipo": "unidade",
+ "titulo": "Tarkan",
+ "url": "https://ageofempires.fandom.com/wiki/Tarkan",
+ "visao": [
+  "Der Tarkan ist die einzigartige Einheit der Hunnen in Age of Empires II: The Conquerors. Er ist eine Kavallerieeinheit mit hoher Durchschlagsrüstung und einem Angriffsbonus gegen Gebäude.",
+  "Tarkans können in der Imperialzeit zu Elite-Tarkans aufgerüstet werden.",
+  "Im Kampf lassen sich Tarkans am besten als mittlere Kavallerie einordnen, eine Art Mittelweg zwischen Leichter Kavallerie und Rittern, wenn man Kosten, Trefferpunkte, Rüstung und Angriff betrachtet. Die eigentliche Spezialität des Tarkans ist das Zerstören von Gebäuden; er ist eher ein beweglicher Stadtzerstörer als ein Nahkampfspezialist wie der Elitekämpfer, der Hellebardier oder der Paladin. Dank ihrer hohen Durchschlagsrüstung und Trefferpunkte sind Tarkans daher wirksam gegen die meisten Fernkampfeinheiten, Leichte Kavallerie und Gebäude. Gegen Infanterie, schwere Kavallerie und Kamelreiter sind Tarkans unterlegen.",
+  "Tarkans sollten für schnelle Plünderzüge und Hit-and-Run-Angriffe auf Gebäude, Städte und vorgeschobene Lager eingesetzt werden. Sie können Verteidigungsgebäude relativ leicht niederreißen und sind in der Lage, in einem Gegenangriff mit Bogenschützen fertigzuwerden. Tarkans sind auch bei der Verteidigung der eigenen Basis nützlich, wenn der Gegner massenhaft Belagerungswaffen schickt. Tarkans sollten daher wegen ihrer Neigung zu Hit-and-Run-Angriffen sowohl offensiv als auch defensiv als Plünderer eingesetzt werden.",
+  "Da die Hunnen Paladine haben, sollten Tarkans ihre Hauptrolle erfüllen, nämlich Gebäude zu zerstören. Weil sie jedoch 1 Durchschlagsrüstung mehr haben und nur 10 Trefferpunkte weniger als der Paladin, können sie auch gegen Bogenschützen-Zivilisationen eingesetzt werden, auch wenn sie Bogenschützen nicht so schnell töten wie Paladine. Genueser Armbrustschützen dagegen zerreißen Tarkans wegen ihres Bonusschadens gegen Kavallerie."
+ ],
+ "historia": [
+  "Der Gebrauch des Steigbügels durch die Hunnen verschaffte ihnen einen technologischen Vorteil gegenüber anderen Armeen, als sie im 3. Jahrhundert nach Westen vorrückten. Sie konnten sich in ihren Steigbügeln aufrichten und mit einer Lanze auf ein Ziel zustürmen. Dank des Steigbügels übertrug die Spitze der Lanze beim Aufprall die Kraft von Mann und Pferd in Bewegung zusammen. Mit seltenen Ausnahmen (besonders der Kavallerie der Gefährten Alexanders) waren Reiter zuvor kaum wirksam mit Lanze oder Speer gewesen. Das Auftreten Tausender barbarischer Reiter, die Speere so wirksam einsetzten, erzwang am Ende der Antike einen dramatischen Wandel in der Kriegsführung. Die römischen Legionen mussten der Kavallerie zur Unterstützung ihrer Legionen mehr Gewicht geben und schließlich barbarische Reiter als Söldner anwerben. Helden der hunnischen und später mongolischen Armeen waren als Tarkans bekannt. Die besten der leichten hunnischen Reiter waren Elite-Tarkan-Krieger. Sie ritten hart, schlugen überraschend zu und konnten sich ebenso schnell zurückziehen, wenn die Lage ungünstig war. Die Beweglichkeit der Elite-Tarkan-Krieger machte sie zu verheerenden Plünderern, doch ihr Status als leichte Kavallerie brachte sie im Nahkampf gegen schwer gepanzerte Reiter in Nachteil.",
+  "Entgegen der Behauptung im offiziellen Geschichtsabschnitt gibt es keinerlei Belege, weder literarisch, bildlich noch archäologisch, dass die Hunnen Steigbügel verwendeten."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Nicht-Elite-Tarkans haben 90 TP und 7 Angriff.",
+    "Tarkans haben 2 Durchschlagsrüstung (3 für Elite).",
+    "Tarkans haben eine Feuerrate von 2,1.",
+    "Tarkans haben 1,35 Geschwindigkeit."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Nicht-Elite-Tarkans haben 100 TP und 8 Angriff.",
+    "Die Technologie Marodeure eingeführt. Sie kostet 500 Nahrung, 200 Gold."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Marodeure kosten 300 Holz, 200 Gold.",
+    "Mit Patch 4.8 haben Tarkans 3 Durchschlagsrüstung (4 für Elite)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311 haben Tarkans 1,4 Geschwindigkeit."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 haben Tarkans eine Feuerrate von 1,9."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mit einer Feuerrate von 2,1 war der Tarkan vor Update 34055 die langsamste angreifende Nahkampf-Kavallerie im Spiel. Derzeit sind Konniks mit einer Feuerrate von 2,4 langsamer (die durch die Erforschung von Steigbügeln verbessert werden kann).",
+  "Tarkan stammt vom türkischen tarqān \"Handwerker, Schmied < steuerbefreite Person\" (vgl. mongolisch darqan). Es ähnelt einem anderen Wort, Tarkhan/Darqan, das als Titel bei türkischen, mongolischen und sogar iranischen Steppennomaden verwendet wurde.",
+  "Möglicherweise vom sogdischen tarxant, vgl. ossetisch tærxon \"Streit, Prozess\" < protoindogermanisch telkʷ- \"sprechen\".",
+  "Alexander Vovin verknüpft tarxa:n stattdessen mit altchinesisch *dar-ɦwa 單于 (> Mandarin chányú), gedeutet als jenisseischer Titel mit der Bedeutung \"nördlicher Herrscher\" (vgl. Ket tɨl \"Unterlauf des Jenissei, Norden\" und qɨj \"Kopf, Prinz\"; das letztere Element verknüpft Vovin auch mit Khan).",
+  "Historisch ist dieser Titel bei den europäischen Hunnen nicht belegt. Chinesische Quellen erwähnten 悒達太汗 Yida Taihan, den Tarkhan beziehungsweise die Tarkhane der Hephthaliten, die Prokopios als \"Weiße Hunnen\" bezeichnete.",
+  "Der Titel wurde auch von den Göktürken und dem Bulgarischen Khanat verwendet. In allen Quellen wurde dem Titel \"Tarkan\" ein weiteres Morphem vorangestellt, wie \"boila-tarkan\" (griech. βουλίας ταρκάνος) oder \"bori-tarkan\" (griech. Βοριτα(ρ)κάνωι).",
+  "Vor der Definitive Edition wurden in der Burg und im Stall ausgebildete Tarkans nicht zusammen ausgewählt; das heißt, ein Doppelklick auf einen von ihnen wählte die im anderen Gebäude ausgebildeten Einheiten nicht mit aus. In der Definitive Edition können alle Tarkans per Doppelklick gemeinsam ausgewählt werden.",
+  "Vor der Definitive Edition erzeugten angreifende Tarkans ein Geräusch, das allgemein als \"Bumm\" bekannt war und im Remaster viel leiser gemacht wurde. Das Angriffsgeräusch wurde mit Update 153015 durch ein neues, lauteres \"Bumm\" ersetzt.",
+  "Vor der Definitive Edition konnten im Szenario The Boiling Lake der Montezuma-Kampagne erbeutete spanische Pferde für die Azteken in Tarkans verwandelt werden, um jene Azteken darzustellen, die Pferde erbeuteten und reiten lernten. Diese Rolle wurde seither vom Tarkan an die passendere neue Einheit, den Xolotl Warrior, abgegeben.",
+  "Das Modell des Elite-Tarkans verwendet einen Helm mit Federbüschen auf beiden Seiten, was ein Merkmal der Tracht transoxanischer Türken wie der Göktürken war, auch wenn Bücher wie The Khazars (Osprey) und Warriors of Eurasia (Montvert) dieselbe Tracht auch bei den Hunnen darstellen. Das konkrete Modell im Spiel scheint eine Kombination aus Darstellungen aus Attila and the Nomad Hordes und The Armies of Islam 7th–11th Centuries zu sein."
+ ]
+}

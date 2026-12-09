@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Halberdier (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Halberdier_(Age_of_Empires_II)",
+ "visao": [
+  "Teberli Piyade, Age of Empires II: The Conquerors'ta İmparatorluk Çağı'na ulaşıldığında Kışla'da, Donjon'da (yalnızca Sicilyalılarda bulunur) ve Yerleşim'de (yalnızca Mapuçelerde) Mızraklı Asker'den geliştirilebilen bir piyade birimidir.",
+  "Teberli Piyadeler süvari dışındaki tüm birimlere karşı zayıftır, ancak nüfus başına oyundaki en ucuz askeri birimlerden biri olarak bunu telafi eder. Ayrıca eğitilmeleri için altın gerekmez, bu da onları değersiz (trash) birimler yapar.",
+  "Selefleri Mızraklı Askerler gibi Teberli Piyadelerin de temel amacı süvari birimlerine karşı koymaktır. Geliştirme onlara Süvarilere karşı +10, Deve Birimlerine karşı +8 ve fil birimlerine karşı toplam +13 ek bonus hasar verir. Bu, geliştirmeyi neredeyse her zaman değerli kılar; ancak geliştirmenin yüksek maliyeti, düşmanın ne kadar süvari kullandığına bağlı olarak gerekçelendirmeyi zorlaştırabilir. Süvarilere karşı 32'lik saldırı bonusları o kadar büyüktür ki iki Teberli Piyade bir Paladin'i bile yere indirebilir. Ancak selefleri gibi savaşı zorlayamama özelliklerini korurlar; bu yüzden yalnızca aksi halde süvarilere karşı tökezleyecek diğer birimleri savunmak için uygundurlar. Kuşatma birimleriyle eşleştirilip onları yakın dövüş süvari saldırılarından koruyabilirler. Geç İmparatorluk Çağı'nda çok daha değerli hale gelirler; çünkü o zamanlarda altın genellikle çok azalır ve çoğu kez değersiz birim savaşlarına yol açar. Orada Teberli Piyadeler Hüssarlara karşı avantaj sağlar.",
+  "Teberli Piyadelerin etkili olması için kitlesel üretilmesi gerekir, ancak Zırhlı Atlılar dahil tüm süvari birimlerine karşı maliyet etkindirler. Okçu Süvariler gibi menzilli süvariler ise doğru mikro yönetimle onların üstesinden gelebilir. Teberli Piyadeler, çok düşük temel hasarları ve piyadelere karşı bonus hasarlarının olmaması nedeniyle diğer tüm piyadelere karşı kötü performans gösterir. Okçular, özellikle kitlesel olduklarında, onları kısa sürede temizler; çünkü yalnızca düşük delici zırhları ve can puanları değil, okçulardan Mızraklı Adam karşıtı hasar almaları da sebeptir."
+ ],
+ "historia": [
+  "Teber, Orta Çağ'da zırhlı adamlara, özellikle atlılara karşı kullanılmak üzere icat edilen bir pike silahıydı. Altı fit uzunluğunda bir sapın önünde balta başı, tepesinde mızrak ucu ve arkasında ince bir sivri uçtan oluşuyordu. Mızrak süvarileri savuşturmak için kullanılırdı. İnce arka uç, zırhlı bir adamın üzerine indirilerek en sağlam zırhı bile delebilirdi. İki elle indirilen balta başı zırhı, kolları ve miğferleri kesebilirdi. Teberi kullanmak askeri kısa bir an için savunmasız bırakırdı; bu yüzden korunma için yanında başka adamlarla birlikte bir düzende kullanılması en iyisiydi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Teberli Piyade, Mızraklı Asker'in geliştirmesi olarak eklendi.",
+    "Teberli Piyadelerin gemilere karşı +16 saldırı bonusu vardır.",
+    "1.0b yamasıyla tüm Okçuluk Binası birimleri Mızraklı Adamlara karşı ek +1 saldırı bonusu verir.",
+    "Başlangıçta Parthialı Taktikleri yalnızca atlı okçuların zırhını artırıyordu. 1.0b yamasıyla Parthialı Taktikleri'ne sahip (Ağır) Okçu Süvariler ve (Elit) Mangudai, Teberli Piyadelere karşı sırasıyla ek +4 ve +2 saldırı bonusu verir.",
+    "Franklar: Başlangıçta Teberli Piyade eğitemiyordu. 1.0b yamasıyla teknoloji ağaçlarına eklendi.",
+    "Sarazenler: Teberli Piyadelerin Memluklara karşı +21 saldırısı vardır; bunun nedeni, birincisinin Süvarilere karşı +32 saldırısı ve ikincisinin +11 süvari zırhına sahip olmasıdır. Bu, gemilere ve deve birimlerine karşı bonus hasara ek olarak gelir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Teberli Piyadelerin gemilere karşı +17 saldırı bonusu vardır."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Malililer: Başlangıçta Teberli Piyade eğitebiliyordu. 4.8 yamasıyla teknoloji ağaçlarından kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.7 yamasıyla Teberli Piyadelerin deve birimlerine karşı +26 saldırı bonusu vardır.",
+    "5.8 yamasıyla:",
+    "Balıkçı Gemisi zırh sınıfı gemi zırh sınıfından ayrıldı. Teberli Piyadelerin yeni zırh sınıfına karşı bonusu, gemi zırh sınıfına karşı olanla aynıdır.",
+    "Sarazenler: Memluklerin süvari zırh sınıfı yerine bir Memluk zırh sınıfı konularak Süvarilere karşı saldırı bonusu +16'ya düşürüldü. Bu, deve birimlerine karşı bonus hasara ek olarak gelir."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "İz Sürme kaldırıldı; tüm piyadeler Feodal Çağ'a ulaşıldığında +2 Görüş Alanı alır.",
+    "Sarazenler: Teberli Piyadelerin Memluklara karşı +11 saldırı bonusu vardır.",
+    "Tatarlar: Başlangıçta Teberli Piyade eğitemiyordu. 35584 güncellemesiyle teknoloji ağaçlarına eklendi."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Hindistanlılar: Başlangıçta Teberli Piyade eğitebiliyordu. 66692 güncellemesiyle teknoloji ağaçlarından kaldırıldı.",
+    "Sicilyalılar: 81058 güncellemesiyle Donjon'lar artık Teberli Piyade eğitebilir."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sarazenler: 153015 güncellemesiyle Teberli Piyadelerin Memluklara karşı +7 saldırı bonusu vardır."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Balıkçı Gemisi zırh sınıfı gereksiz hale getirildi ve Teberli Piyadelerin buna karşı artık hiçbir bonusu yoktur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mızraklı Adam hattı birimleri, yalnızca 60 kaynağa mal olan ve altın gerektirmeyen, Akıncı hattıyla birlikte tüm askeri birimler arasında ikinci en ucuz birimdir; yalnızca Karambit Savaşçısı'nın (40 kaynağa mal olur ancak değersiz bir birim değildir) gerisindedir.",
+  "Mızraklı Adam hattı birimleri, hiçbir temel delici zırhı olmayan tek değersiz (trash) birimler ve aynı zamanda tek sıradan piyade birimleridir.",
+  "The Age of Kings'in bir alfa sürümündeki Teberli Piyade altına mal oluyordu ve \"Halberdman\" olarak biliniyordu.",
+  "Teberli Piyadeler, 0 temel zırhı olan birimlere (Kurt Ornlu gibi) karşı toplam 129 (Kundakçılıkla 131) bonus hasar verir.",
+  "Birman Teberli Piyadesi, tüm değersiz birimler arasında en yüksek dördüncü saldırıda (13 saldırıyla) Polonya Kanatlı Hüssarı ile berabere kalır; Farimba'lı Malili Hafif Süvari (14 saldırı), Corvinia Ordusu'na sahip Elit Macar Huszar (15 saldırı) ve Zorla Askere Alma'ya sahip Malay Çift El Kılıçlısı (16 saldırı) onu geçer.",
+  "Töton Teberli Piyadeler, Töton Gözcü Süvarilerle birlikte, 5 yakın dövüş zırhıyla değersiz birimler arasında en yüksek yakın dövüş zırhına sahiptir.",
+  "Franklar ve Tatarlar, çıkış sonrası güncellemelerde Teberli Piyadeye erişim kazanan tek medeniyetlerdir.",
+  "1.0 yamasında Franklar, Teberli Piyadesi olmayan tek Paladin medeniyetiydi. O zamandan beri böyle bir medeniyet olmadı.",
+  "35584 güncellemesinden beri Tatarlar Teberli Piyadelere erişebilir; bu da onu The Last Khans'ta eklenen tüm medeniyetler için mevcut kılar.",
+  "Malililer ve Hindistanlılar, sonraki güncellemelerde Teberli Piyadeye erişimi kaybeden tek medeniyetlerdir.",
+  "Ağır Deve Binicilerine doğrudan bonusları veya eşsiz teknolojileri olan medeniyetlerin çoğu (yani Hıtaylar, Malililer, Sarazenler, Gurjaralar, Berberiler ve Hindistanlılar) Teberli Piyadelere erişemez. Bizanslılar ve Etiyopyalılar tek istisnadır; esas olarak Ağır Deve Binicileri için Nesil'leri ve başka önemli Demirci teknolojileri eksik olduğu için (birincisi için Maden Eritme Ocağı, ikincisi için Plaka Donatmalı Zırh).",
+  "Başlangıçta Malililer de muharebe gücünü artıran bir bonus ve eşsiz teknolojiyle hem Teberli Piyadelere hem Ağır Deve Binicilerine erişebiliyordu. Bu kaldırıldı; çünkü ekstra delici zırhlı Teberli Piyadeler Akıncıları çok daha az etkili kılıyordu, ayrıca baskında fazla güçlüydü ve ekstra saldırılı Malili Ağır Deve Binicisi'ni gölgede bırakıyordu; ayrıca Teberli Piyadeler ve Metal Koçbaşlarıyla erken İmparatorluk Çağı atakları ve Şampiyonlar ile Teberli Piyadelerden oluşan etkili karşı birimi olmayan ordular gibi başka denge sorunları da vardı. Malililer 4.8 yamasıyla Teberli Piyade geliştirmesini kaybetti.",
+  "Hintliler ve daha sonra, ilk baştan beri Hindistanlılar, hem Teberli Piyadelere hem de güçlü Deve Binicilerine erişimi olan tek medeniyetlerdi; bu da iki son derece etkili süvari karşıtı birimleri olduğu için medeniyetin dengesine yönelik bir miktar eleştiri getirdi. Sonunda 66692 güncellemesiyle Hindistanlılar Teberli Piyade geliştirmesini kaybetti.",
+  "Aztekler, İtalyanlar, Muisca, Polonyalılar ve Vikingler, ne Teberli Piyadesi ne de Ağır Deve Binicisi olan tek beş medeniyettir. Bunlar arasında Polonyalılar, süvari karşıtı bir eşsiz birimi veya sıradan olandan daha güçlü bir Mızraklı Askeri de olmayan tek medeniyettir; ancak Obuch, zırh sıyırma özelliği ve ucuz maliyeti sayesinde çoğu süvariye karşı koyacak kadar güçlüdür.",
+  "Aztek İmparatorluk Çağı eşsiz teknolojisi piyadelerine +4 saldırı verir. Ayrıca Jaguar Savaşçı, daha güçlü süvari birimleriyle maliyet etkin biçimde çatışacak kadar yüksek saldırıya sahiptir.",
+  "İtalyan eşsiz birimlerinden biri olan (Elit) Cenevizli Kundaklı Yaycı, süvarilere karşı +5 (+7) saldırıya sahiptir.",
+  "Muisca eşsiz birimlerinden biri olan (Elit) Tapınak Nöbetçisi, süvarilere karşı +5 (+8) saldırıya sahiptir.",
+  "Viking Kale Çağı eşsiz teknolojisi piyadelerine süvarilere karşı ek +5 saldırı verir.",
+  "Tatarlar, Zincirli Örme Zırh ve Plaka Örme Zırh'tan yoksun oldukları için en kötü Teberli Piyadelere sahiptir. Ancak Yanan Develeri, özellikle fillere karşı bunu bir ölçüde telafi eder.",
+  "The Three Kingdoms'tan beri Persler, hem tam geliştirilmiş Teberli Piyadelere hem de Ağır Deve Binicilerine sahip tek medeniyettir. Daha önce bu ayrıcalık Çinlilerde de vardı."
+ ]
+}

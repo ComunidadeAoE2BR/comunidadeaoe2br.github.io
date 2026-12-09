@@ -1,0 +1,170 @@
+{
+ "tipo": "unidade",
+ "titulo": "Villager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Villager_(Age_of_Empires_II)",
+ "visao": [
+  "Köylü, Age of Empires II oyununda Şehir Merkezi'nde eğitilebilen bir ekonomi birimidir. Köylüler her uygarlığın ekonomisinin bel kemiğidir; kaynak toplama ve bina inşa etme gibi kilit görevleri yerine getirirler.",
+  "Hem erkek hem de kadın olabilen tek ekonomi birimi olan yeni oluşturulmuş bir Köylü'ye cinsiyet, Şehir Merkezi'nde rastgele atanır. Çinliler ve Mayalar (sırasıyla altı ve dört Köylü ile başlar) dışındaki tüm uygarlıklar standart bir oyuna üç Köylü ile başlar.",
+  "Köylüler ekonominin bel kemiği olduğundan, Köylü sayısı nüfus sınırının %50'sine (standart kurallarda 100) ulaşana kadar Köylü üretilmesi yaygın olarak önerilir; ancak ekonomik patlama stratejilerinde %65'e (standart kurallarda 130) kadar çıkıldığı sıkça görülür.",
+  "Ekonominin bel kemiği olarak Köylüleri kurtarmak önemlidir. Yakın dövüş birimleri tarafından saldırıya uğradıklarında oyuncular, vurulmaktan kaçınmak için Köylülerin etrafına hızla bina temelleri atabilir. Köylülere menzilli birimler saldırırken geri çekilmek veya yakındaki bir binaya sığınmak önerilir. Şehir Merkezleri ayrıca, 23 karo içindeki tüm Köylülerin en yakın sığınağa sığınmasını sağlayan bir Şehir Çanı işlevine sahiptir. Şehir Çanı'na tekrar basmak Köylüleri o binadan işe geri döndürür. Hepsi İşe Dönsün komutuna basmak, sığınmış Köylüleri hem o binadan hem de yakındaki binalardan işe geri gönderir.",
+  "Köylülerin iki özel komutu vardır: Teslim Et ve Sığınak Ara. Teslim Et, Köylü'ye taşıdığı kaynakları en yakın geçerli teslim noktasına bırakıp hemen işe dönme görevini verir. Bu, özellikle yapılış sırası kaynakların zorla teslim edilmesini gerektiriyorsa oyunun başını kolaylaştırır. Sığınak Ara, Şehir Çanı gibi davranır ancak yalnızca seçilen Köylüler için geçerlidir.",
+  "Savaş koşullarında etkisiz olsalar ve saldırıya uğradıklarında görevlerini bıraksalar da, bir ordunun arkasında konumlandırıldıklarında hasar görmüş mekanik kuşatma silahlarını ve gemileri onarmalarını ya da orduyu güçlendirmek için askerî binalar inşa etmelerini sağlayarak birkaçı faydalı olabilir. Üstünlük'e sahip İspanyol Köylüleri savaş istatistiklerinde güçlü bir artış alır; bu da onları erken İmparatorluk Çağı'nda savaş için kullanılabilir kılar.",
+  "Köylülerin sığınma ateş gücü 2,5'tir; yani her Köylü, sığındığı binanın saldırısına 2,5 puan ekler. Binanın ateş gücünün her katını geçtiğinde bir ok daha eklenir. Örneğin Gözcü Kulesi'nin de ateş gücü 2,5'tir (her 2 saniyede bir saldıran 5 delici saldırı); yani içine sığınan her Köylü bir ok ekler. İç Kale'nin ateş gücü 4'tür (her 2 saniyede bir saldıran 8 delici saldırı); yani bir, iki, üç, dört ve beş Köylü eklemek 0,625, 1,25, 1,875, 2,5 ve 3,125 ok ekleyebilir; bunlar gerçekte eklenen ok sayısını bulmak için aşağı yuvarlanır ve 0, 1, 1, 2 ve 3 olur.",
+  "141935 güncellemesinden beri, tüm binaların saldırısını artıran teknolojileri araştırmak Köylülerin sığınma ateş gücünü de aynı miktarda artırır; böylece Köylüleri sığındırmanın orantısız kazanç sağlamaması garanti edilir. Bu, özellikle Köylülerin başlıca sığınma yeri olan ve aynı zamanda Köylü'nün sığınma ateş gücüyle aynı ateş gücüne sahip olan, böylece her Köylü için bir ek ok sağlayan Şehir Merkezleri ve Güçlendirilmiş Kiliselere Köylü sığındırırken yararlıdır."
+ ],
+ "historia": [
+  "Orta Çağ'da insanların büyük çoğunluğu, yiyeceği toplayan ve işin büyük kısmını yapan köylüler, serfler ve sıradan köy halkıydı. Topluluğun zenginliğini ve gücünü elinde tutan nispeten küçük bir din adamları ve soylular sınıfını geçindiriyorlardı. Köylünün ve serfin hayatı zordu, ancak feodalizm, işçilerin ürünlerinin daha fazlasını ellerinde tutmasına izin veren toplumsal sistemlere yerini bırakırken iyileşti. Birçok köylü büyüyen şehirlerin orta sınıfına geçti. Çiftliklerde kalanlar ise uzmanlaşma ve tarımdaki birçok teknolojik gelişme sayesinde üretimlerinin ve servetlerinin arttığını gördü."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Köylülerin Taş Savunmaya karşı +3 saldırısı vardır.",
+    "Moğollar: Avcılar %50 daha hızlı çalışır.",
+    "Türkler: Altın Madencileri %15 daha hızlı çalışır.",
+    "Gotlar: Köylülerin Kuşatma Silahlarına karşı +6 saldırısı vardır. Köylülerin Yabani Domuzlara, Fillere ve Gergedanlara karşı +5 saldırısı vardır.",
+    "Köylüler sığındıklarında binalara 2,5 puan hasar ekler. Bu değer artırılamaz."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Köylülerin taş savunmaya karşı +6 saldırısı vardır.",
+    "Dalalet eklendi.",
+    "Aztekler: Köylüler +5 kaynak taşır.",
+    "Gotlar: Köylüler Kuşatma Silahlarına karşı saldırı bonusunu kaybeder.",
+    "Koreliler: Başlangıçta Köylülerin +2 Görüş Hattı vardır. 1.0b yamasıyla Köylülerin +3 Görüş Hattı vardır.",
+    "Mayalar: Doğal kaynaklar %20 daha uzun dayanır."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Köylüler koçbaşlarının içine sığınabilir.",
+    "Franklar: Yem Toplayıcılar %25 daha hızlı çalışır.",
+    "İnkalar: Köylüler Demirci teknolojilerinden etkilenir.",
+    "Hindistanlılar: Köylüler Karanlık Çağ'da, Feodal Çağ'da, Kale Çağı'nda ve İmparatorluk Çağı'nda sırasıyla %5/%10/%15/%20 daha ucuzdur. Balıkçılar %15 daha hızlı çalışır ve +15 yiyecek taşır.",
+    "Koreliler: Köylüler tahkimatları %33 daha hızlı inşa eder.",
+    "Mayalar: Doğal kaynaklar %15 daha uzun dayanır.",
+    "Slavlar: Çiftçiler %15 daha hızlı çalışır."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Hindistanlılar: Köylüler Karanlık Çağ'da, Feodal Çağ'da, Kale Çağı'nda ve İmparatorluk Çağı'nda sırasıyla %10/%15/%20/%25 daha ucuzdur.",
+    "Türkler: Altın Madencileri %20 daha hızlı çalışır."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Koreliler: 5.8 yamasıyla kuleler %5 daha hızlı inşa edilir."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Koreliler: Köylüler artık tahkimatları daha hızlı inşa etmez.",
+    "Persler: Çıkışta Karanlık Çağ'da Köylüler %5 daha hızlı üretilir ve Karanlık Çağ'da Dokuma Tezgahı %5 daha hızlı araştırılır. 36906 güncellemesiyle her iki değişiklik de geri alındı.",
+    "Slavlar: Çiftçiler %10 daha hızlı çalışır.",
+    "Kmerler: 34699 güncellemesiyle Çiftçilerin artık yiyeceklerini teslim etmesi gerekmez, yiyecek otomatik olarak oyuncunun stokuna eklenir. Bu bonus Tam Teknoloji Ağacı oyunlarında da geçerlidir. 35584 güncellemesiyle bonus artık Tam Teknoloji Ağacı oyunlarında geçerli değildir. 36906 güncellemesiyle çiftçiler %3 daha yavaş çalışır. 42848 güncellemesiyle çiftçiler %5 daha yavaş çalışır.",
+    "Vietnamlılar: 35584 güncellemesiyle Köylülerin çalışma hızına ve taşıma kapasitesine fayda sağlayan teknolojiler odun maliyeti taşımaz.",
+    "Moğollar: 35584 güncellemesiyle Avcılar %40 daha hızlı çalışır.",
+    "36906 güncellemesiyle Balıkçılar yiyeceklerini Rıhtımlara bırakabilir.",
+    "Hindistanlılar: 36906 güncellemesiyle Balıkçılar %15 yerine %10 daha hızlı çalışır ve artık +15 yiyecek taşımaz.",
+    "37650 güncellemesiyle erkek ve kadın Köylüler aynı saldırı animasyon süresine, 1,275 saniyeye sahiptir (sırasıyla 1,05 ve 1,5 saniyeden ayarlandı).",
+    "Aztekler: 42848 güncellemesiyle Köylüler +3 kaynak taşır.",
+    "Portekizliler: 42848 güncellemesiyle Köylülere fayda sağlayan teknolojiler, uygarlık bonusu olarak %30 daha hızlı araştırılır."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Franklar: Yem Toplayıcılar %15 daha hızlı çalışır.",
+    "Burgonyalılar: Başlangıçta ekonomi teknolojileri normal kaynaklara mal oluyordu. 47820 güncellemesiyle -%50 yiyecek tutar.",
+    "İnkalar: 47820 güncellemesiyle Köylüler yalnızca Kale Çağı'ndan itibaren Demirci teknolojilerinden etkilenir."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Polonyalılar: Taş Madencileri her taş başına 0,5 altın sızıntısı üretir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Burgonyalılar: 66692 güncellemesiyle ekonomi teknolojileri -%40 yiyecek tutar. 78174 güncellemesiyle ekonomi teknolojileri -%33 yiyecek tutar.",
+    "Polonyalılar: 73855 güncellemesiyle Taş Madencileri her taş başına 0,33 altın sızıntısı üretir.",
+    "Portekizliler: 73855 güncellemesiyle Yem Toplayıcılar her yiyecek başına 0,33 odun sızıntısı üretir. Takım bonusu olarak Köylülere fayda sağlayan teknolojiler %25 daha hızlı araştırılır ve bu, ilgili uygarlık bonusunun yerini alır.",
+    "Hindistanlılar: Başlangıçta Köylüler Karanlık Çağ'da, Feodal Çağ'da, Kale Çağı'nda ve İmparatorluk Çağı'nda sırasıyla -%10/15/20/25 tutuyordu. 78174 güncellemesiyle Köylüler Karanlık Çağ'da, Feodal Çağ'da, Kale Çağı'nda ve İmparatorluk Çağı'nda sırasıyla -%5/10/15/20 tutar.",
+    "Berberiler: 81058 güncellemesiyle Köylü hareket hızı bonusu Karanlık Çağ'da %5 ve Feodal Çağ'dan itibaren %10 olarak ayarlandı.",
+    "81058 güncellemesiyle Lağımcı araştırması artık Koçbaşlarına karşı +3 bonus hasar da ekler.",
+    "Malililer: 81058 güncellemesiyle Altın Madenlerinin %30 daha uzun dayanması bonusu, Köylülerin %15 daha fazla altın teslim etmesine çevrildi."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Malililer: 87863 güncellemesiyle Altın Madencilerinin daha fazla altın teslim etme bonusu %15'ten %10'a düşürüldü.",
+    "93001 güncellemesiyle Köylüler Ağır Kuşatma zırh sınıfına karşı +6 saldırı kazanır."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Slavlar: 95810 güncellemesiyle Çiftçiler %15 daha hızlı çalışır.",
+    "Persler: 95810 güncellemesiyle Köylüler Karanlık Çağ'da %5 daha hızlı üretilir ve Dokuma Tezgahı Karanlık Çağ'da %5 daha hızlı araştırılır.",
+    "Hindistanlılar: 99311 güncellemesiyle Köylüler Karanlık Çağ'da, Feodal Çağ'da, Kale Çağı'nda ve İmparatorluk Çağı'nda sırasıyla -%8/-%13/-%18/-%23 tutar.",
+    "99311 güncellemesiyle Dindarlık eklendi."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Teslim Et ve Sığınak Ara komutları eklendi ve Köylü'nün komut paneline konuldu."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "İstiridye toplayan bir Köylü'ye İstiridye Toplayıcısı denir.",
+    "128442 güncellemesiyle Antik Çağ Modu onay kutusu kullanılabilir. Bu etkinleştirilirse rastgele haritalarda İstiridyeler ortaya çıkabilir. İstiridyeler Köylüler tarafından toplanabilir ve Rıhtımlara ya da Maden Kamplarına teslim edilebilir.",
+    "141935 güncellemesiyle Köylüler sığındıklarında binalara 2,5 puan hasar ekler. Bu değer Tüyler teknoloji hattı, Kimya ve Svan Kuleleri araştırılarak artar.",
+    "Koreliler: 141935 güncellemesiyle ekstra Görüş Hattı uygarlık bonusu takım bonusuna dönüştürüldü."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Gotlar: 153015 güncellemesiyle Köylülerin artık Yabani Domuzlara, Fillere ve Gergedanlara karşı +5 saldırısı yoktur."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Türkler: 162286 güncellemesiyle Altın madencileri daha hızlı çalışır uygarlık bonusu %20'den %25'e çıkarıldı.",
+    "Shu: 162286 güncellemesiyle Oduncuların odunun yanı sıra yiyecek üretmesi uygarlık bonusu %9'dan %7'ye düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "İstiridye toplayan bir Köylü'ye İnci Avcısı denir."
+   ]
+  }
+ ],
+ "trivia": [
+  "Köylü'nün varsayılan durumu, adının yalnızca Köylü olduğu durumdur; bu yalnızca bir Köylü ilk üretildiğinde (bir göreve toplanma noktası belirlenmeden) ve bir düşmana ya da avlanamayan bir hayvana saldırırken görülür. Köylüler saldırırken kaynak toplamadığından ve başka bir şey yapmaları görevlendirilirse farklı bir duruma geçeceğinden, bu durum genellikle önemsizdir. Bu durum, yukarıdaki bölümde açıklanan 60'lık bir çalışma hızı gösterir.",
+  "Tilkilere görevlendirilen Köylüler de yalnızca Köylü olarak adlandırılır. Tilkilere avlanan hayvanlardaki gibi yay ve okla değil, yakın dövüş saldırısıyla saldırırlar; ancak tilkiden altın toplarken yine Köylü olarak adlandırılmaya devam ederken, avlanan hayvanlardan toplarken kullanılan yay ve ok modeline geçerler.",
+  "İnşaatçının çalışma hızı, Köylü çalışırken kaç inşaat saniyesinin geçtiğini gösterir. Varsayılan olarak hız 1'dir (dakikada 60). Çarklı Vinç gibi teknolojiler bunu 1,2'ye (dakikada 72) değiştirir. İspanyollar için hız 1,3'tür (dakikada 78).",
+  "Köylüler, oyunda hem erkek hem de kadın olabilen tek birimdi. Ancak Lords of the West ile bu özel özellik Flaman Milis ile paylaşıldı.",
+  "Köylü, iki veya daha fazla farklı tasarıma sahip yalnızca dört eğitilebilir kara biriminden biridir; diğerleri Keşiş, Ticaret Arabası ve Flaman Milis'tir.",
+  "Erkek ve kadın Köylüler savaşırken veya toplama yaparken farklı silahlar kullanır. Erkek Köylüler hançer, kadın Köylüler ise bıçak kullanır. Erkek Köylüler Definitive Edition'da makhaira kılıcı kullanır.",
+  "Kadın Köylü, oyundaki yalnızca dört normal kadın birimden biridir; diğerleri Gbeto, kadın Flaman Milis ve Güney Amerika Keşişi'dir.",
+  "Yalnızca 25 temel can puanıyla Köylü, tüm birimlerin en zayıfıdır.",
+  "81058 güncellemesinden beri ayarlarda Oyun sekmesi altına yeni bir seçenek eklendi; oyuncu burada \"Idle Pointers\" seçeneğini etkinleştirebilir, bu seçenek boştaki Köylülerin sprite'larını üstlerine gözü alan bir ünlem işareti ekleyerek değiştirir. Bu, devam eden oyunlarda açılıp kapatılabilir. Buna benzer grafik değişiklikleri bundan önce yalnızca kullanıcı yapımı modlar olarak mevcuttu.",
+  "107882 güncellemesinden beri \"grab your pitchforks\" hile kodu oyuncunun tüm Köylülerini Flaman Milis'e, \"flemish reformation\" hile kodu ise tüm Köylülerini Keşişlere dönüştürür."
+ ]
+}

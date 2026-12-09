@@ -1,0 +1,84 @@
+{
+ "tipo": "unidade",
+ "titulo": "Petard (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Petard_(Age_of_Empires_II)",
+ "visao": [
+  "Der Petardier ist eine Belagerungseinheit in Age of Empires II: The Conquerors, die in der Burg und im Krepost ausgebildet werden kann. Petardiere sind schneller als die meisten Belagerungseinheiten und explodieren beim Aufprall auf ihr Ziel, wobei sie an Mauern, Gebäuden und Belagerungswaffen verheerenden Schaden anrichten können.",
+  "Petardiere sind am wirksamsten, um Gebäude und manchmal feindliche Belagerungswaffen schnell auszuschalten. Obwohl Petardiere, wie es ihre Hauptangriffsart nahelegt (sie explodieren nämlich), Explosionsschaden verursachen, tun sie dies in einem sehr kleinen Bereich – demselben Bereich wie ein Kataphrakt mit Logistik oder ein Kriegselefant. Fernkampfeinheiten sind eine Gefahr für sie, da sie Petardiere leicht töten können, ohne Schaden zu erleiden.",
+  "Ein guter Einsatz für Petardiere ist, in der Ritterzeit wichtige feindliche Gebäude oder Belagerungseinheiten in der Nähe der eigenen Burgen zu neutralisieren. Sie sind auch eine ausgezeichnete Wahl, um schnell Mauern zu durchbrechen, wobei zwei genügen, um ein Stück Steinwall zu zerstören. Gegen Gebäude sind sie jedoch nicht kosteneffizient, besonders im Vergleich zu anderen Belagerungseinheiten. Manchmal werden sie im Spielmodus Sudden Death eingesetzt, um schnell das Start-Dorfzentrum auszuschalten, oder in Regicide, um den Stationierungsort des Königs zu zerstören und ihn für Einheiten freizulegen, die ihn töten können.",
+  "Beim Einsatz (besonders gegen Burgen) ist es wichtig, sie versetzt aufzustellen. So erleiden sie weniger Schaden durch die Pfeilsalven, da jede Salve nur einen Petardier trifft."
+ ],
+ "historia": [
+  "Die Hauptverwendung von Schießpulver im Mittelalter war als Treibmittel in Feuerwaffen und Kanonen, aber schließlich fand es auch als Sprengstoff Verwendung. Sprengladungen, Petarden genannt, konnten eingesetzt werden, um Burgtore und andere Hindernisse zu beschädigen oder zu sprengen. Das Wort Petarde kommt von einem französischen Wort für das Entweichen von Darmwinden. In sehr gefährlichen Situationen trug ein gepanzerter Mann die Petarde zum Angriffspunkt und zündete die Lunte. Wenn die Lunte versagte oder die Ladung aus irgendeinem Grund vorzeitig losging, wurde der Bombenleger „von seiner eigenen Petarde in die Luft gehoben“, was eine Redewendung erklärt, die noch heute gebraucht wird, wenn ein Plan oder eine Operation nach hinten losgeht."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Petardiere kosten 80 Nahrung, 20 Gold.",
+    "Azteken: Petardiere werden 18 % schneller hergestellt."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Petardiere kosten 65 Nahrung, 20 Gold."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Portugiesen: Petardiere kosten -15 % Gold."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Azteken: Mit Update 37650 werden Petardiere 11 % schneller hergestellt.",
+    "Portugiesen: Mit Update 39284 kosten Petardiere -20 % Gold. Mit Update 42848 werden Technologien, die Petardieren zugutekommen, 30 % schneller erforscht."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sizilianer: Erster Kreuzzug eingeführt. Mit Update 47820 macht Erster Kreuzzug Petardiere widerstandsfähiger gegen Bekehrung."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Portugiesen: Mit Update 73855 werden Technologien, die Petardieren zugutekommen, als Team-Bonus 25 % schneller erforscht.",
+    "Inka: Mit Update 81058 kosten Petardiere in der Ritterzeit bzw. Imperialzeit -25 %/-30 % Nahrung."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311 erhöht Belagerungsingenieure den Bonusschaden der Petardiere gegen die Rüstungsklassen Burgen sowie Mauern und Tore.",
+    "Inka: Mit Update 99311 kosten Petardiere in der Ritterzeit bzw. Imperialzeit -20 %/-25 % Nahrung."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Azteken: Mit Update 125283 werden Petardiere 15 % schneller hergestellt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Bulgaren: Mit Update 162286 können Petardiere auch im Krepost ausgebildet werden."
+   ]
+  }
+ ],
+ "trivia": [
+  "Petardiere und Saboteure verwenden keine Angriffs-Sprachausgaben.",
+  "Das Modell des Petardiers existierte bereits vor seiner Veröffentlichung in Form des Modells des Saboteurs.",
+  "Der Petardier ist die einzige Militäreinheit ohne jegliche Rüstungsklasse. Daher erleidet er keinen Bonusschaden.",
+  "Wenn ein Petardier benutzt wird, um ein Gebäude oder eine Einheit zu sprengen, zählt er in den Spielerstatistiken nicht als verlorene Einheit.",
+  "Der Petardier ist die ausbildbare Einheit mit dem höchsten Bonusschaden.",
+  "Der Petardier ist meist anachronistisch: Selbstmordangriffe sind in der mittelalterlichen Geschichte zwar nicht völlig unbekannt, aber der Einsatz von Schießpulver bei Selbstmordangriffen liegt zeitlich nach dem größten Teil des vom Spiel abgedeckten Zeitraums.",
+  "Der Anachronismus wird in Szenarien, die vor dem Aufkommen von Schießpulver spielen, noch krasser, wenn Petardiere dort routinemäßig verfügbar bleiben. Eine weitere Schießpulvereinheit, die in solchen Szenarien oft vorkommt, ist das Kanonenschiff, da es vor Return of Rome das einzige Belagerungsschiff mit großer Reichweite war. In der Definitive Edition wurde diese Einheit seitdem, wo es passt, oft durch die Dromone oder die Katapultgaleone ersetzt.",
+  "Die meisten Religionen (besonders das Christentum, und besonders im Mittelalter) verbieten Selbstmord streng und verwehren denen, die ihn begehen, den Eintritt in den Himmel, und damals wurde er allgemein ernst genommen. Vielleicht konnte die Kirche Ausnahmen für Akte der Selbstaufopferung im Krieg machen, aber der Einsatz von „Kamikaze“ in europäischen Ländern wäre ein seltenes Ereignis gewesen. Ein solcher Schritt war jedoch für Sünder möglich, die, obwohl sie ohnehin keine Aussicht auf den Himmel hatten, davon träumten, durch Opfer irdische Buße zu erlangen."
+ ]
+}

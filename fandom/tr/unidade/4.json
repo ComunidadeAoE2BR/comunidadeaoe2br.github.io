@@ -1,0 +1,88 @@
+{
+ "tipo": "unidade",
+ "titulo": "Archer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Archer_(Age_of_Empires_II)",
+ "visao": [
+  "Okçu, Age of Empires II'de Okçuluk Binası'nda eğitilebilen bir yaya okçu birimidir. Saldırısı, can puanı ve zırhı düşük olsa da bunu, eşdeğer geliştirmelerle çoğu düşman piyadesini kolayca yok edebilen menzilli saldırısıyla telafi eder.",
+  "Okçular, menzilli saldırıları sayesinde Feodal Çağ'da son derece usta baskın birimleridir. Bununla Silahşorlar veya Mızraklı Adamlar gibi düşman piyadelerini kolayca avlayabilir ve Köylülerini rahatsız ederek düşmanın ekonomisini bozabilirler. Ancak tüm binalara, Gözcü Süvarilere ve Akıncılara karşı son derece etkisizdirler. Okçular genellikle Feodal Çağ baskın birimi olarak tercih edilir; çünkü Köylülere karşı en etkili Feodal Çağ birimidir (menzilleri sayesinde hızlı öldürmeye imkân tanır ve küçük hızlı Surları etkisiz kılarlar) ve yiyeceğe mal olmazlar; bu da oyuncunun Kale Çağı'na geçiş için yiyecek biriktirmesine izin verir. Ancak Silahşorlara veya Gözcü Süvarilere göre daha fazla yatırım ve daha yüksek sayı gerektirdiklerinden, çoğu medeniyet Feodal Çağ'ın erken aşamalarında bu son birimlerle açılış yapar.",
+  "Okçuların Feodal Çağ karşı birimleri (Gözcüler ve Akıncılar) oldukça yiyecek yoğundur; hazırlıklı değilse savunan oyuncunun Kale Çağı'na geçişini önemli ölçüde geciktirir. Orta büyüklükten büyük okçu grupları, iki tarafta da Şövalye bulunmadığı için son derece iyi erken rahatsız etme askerleridir. Oyunun ortasında hâlâ etkili olabilirler, ancak yalnızca Şövalyelerin değil, Akreplerin ve Mancınıkların da devreye girmesiyle güçleri hızla azalır. Kule baskını gibi pek çok erken baskın stratejisi, Okçularla desteklendiğinde daha başarılı olabilir; çünkü saldıran Kulelerin içine yerleşip atılan ok sayısını artırabilirler.",
+  "Menzilli saldırıları erken bir baskına karşı savunma yaparken de faydalı olabilir. Gözcü Kuleleri'nin içine yerleştirildiklerinde veya bir Surun arkasına konduklarında çok etkili olabilirler."
+ ],
+ "historia": [
+  "Yay, Roma'nın çöküşünden sonra da önemli bir askeri silah olarak kaldı; ancak yoğun ormanlarla kaplı Avrupa bölgelerinde daha az önemliydi. Okçular uzaktan, surların veya diğer siperlerin arkasından ve pusudan savaşabilirdi. Piyadelerin yapabildiği gibi düşmandan fiziksel olarak toprak alamadıkları için saldırıdaki savaşta genellikle belirleyici olmazlardı. Esas olarak savunma birlikleri olarak ve ordular el ele çarpışmaya girdiği belirleyici ana kadar düşman düzenlerini bozan hafif birlikler olarak hareket ederlerdi. Ok yağmurları çarpışmadan önce düşmana kayıp verdirip savaş ruhunu tüketebilirse, dost birliklerin düşmanın iradesini kırma ve zafer kazanma şansı daha yüksek olurdu. Okçular bir kaleyi hem savunurken hem de saldırırken çok faydalıydı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Okçular 27 saniyede eğitilir.",
+    "Kundaklı Yaycı geliştirmesi 125 yiyecek, 75 altına mal olur.",
+    "Okçuların Mızraklı Adamlara karşı özel bir saldırı bonusu yoktur."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Okçular 35 saniyede eğitilir.",
+    "Okçular Mızraklı Adamlara karşı +2 saldırı bonusu alır. 1.0b yamasıyla bu +3'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "İtalyanlar: Pavise Okçuları etkilemez.",
+    "Maya: Obsidyen Oklar eklendi. Okçulara Standart Binalara karşı +4 saldırı verir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "İtalyanlar: Pavise Okçuları etkiler.",
+    "Maya: Obsidyen Oklar, Okçulara Standart Binalara karşı +6 saldırı verir. 4.8 yamasıyla Okçular ayrıca Taş Savunmaya karşı +6 saldırı kazanır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Persler: Kamandaran eklendi; Okçuları 50 oduna mal eder. 34699 güncellemesiyle Kamandaran, Okçuları 60 oduna mal eder."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maya: Obsidyen Oklar kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "66692 güncellemesiyle Kundaklı Yaycı geliştirmesi 175 yiyecek, 125 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "125283 güncellemesiyle Kundaklı Yaycı geliştirmesi 175 yiyecek, 100 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "İtalyanlar: 141935 güncellemesiyle Pavise kaldırıldı ve etkisi artık bir medeniyet bonusudur."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "162286 güncellemesiyle Kamandaran, Okçuları 50 oduna mal eder."
+   ]
+  }
+ ],
+ "trivia": [
+  "Odun bakımından Okçu hattı birimleri, oyundaki en ucuz okçulardır.",
+  "30 can puanıyla Okçu, Akıncı ve Karambit Savaşçısı ile birlikte tüm askeri birimler arasında en az can puanına sahiptir; Köylü, daha az can puanı olan tek eğitilebilir birimdir (Dokuma Tezgahı olmadan 25).",
+  "Okçu hattı birimleri, hiçbir temel yakın dövüş veya delici zırhı olmayan tek sıradan okçu birimleridir.",
+  "Age of Empires II'nin çıkış öncesi sürümlerinde Okçular ve Kundaklı Yaycılar iki ayrı hattı oluşturuyordu. Okçular; ucuz, hızlı ateş eden, isabetsiz ve zayıf değersiz (trash) birimlerdi ve Okçu'nun kendisinden ve Karma Okçu'dan oluşuyordu. Kundaklı Yaycılar pahalıydı, odun ve altına mal oluyordu, daha yavaş ateş ediyordu, daha isabetliydi ve yüksek hasar çıktısı veriyordu.",
+  "Gerçek hayatta bir okçunun eğitimi, bir kundaklı yaycınınkinden daha fazla zaman ve kaynak tüketir."
+ ]
+}

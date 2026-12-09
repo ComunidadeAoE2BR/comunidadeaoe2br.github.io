@@ -1,0 +1,98 @@
+{
+ "tipo": "unidade",
+ "titulo": "Two-Handed Swordsman",
+ "url": "https://ageofempires.fandom.com/wiki/Two-Handed_Swordsman",
+ "visao": [
+  "Çift El Kılıçlısı, Age of Empires II içinde yer alan bir piyade birimidir; İmparatorluk Çağı'na ulaşıldığında Kışla'da Uzun Kılıçlı'dan yükseltilebilir. Milis hattının dördüncü kademe yükseltmesidir.",
+  "Bir yükseltme olarak Çift El Kılıçlısı, +3 saldırısıyla ve özellikle maliyetine göre iyidir. Ancak Şampiyon yükseltmesi, Çift El Kılıçlısı yükseltmesi araştırılır araştırılmaz açıldığı için Çift El Kılıçlıları pek sık görülmez. Yine de Şampiyon yükseltmesinin gereksiz olduğu erken İmparatorluk Çağı'nda, Teberli Piyade-şahmerdan baskınlarına ya da tam atağa geçen Kartal Savaşçılara karşı kullanılırlar (ikincisi için bazen Nesil'li Süvari tercih edilse de). Malaylar ve Bulgarlar tarafından kitleler halinde kullanılabilirler.",
+  "Malay durumu özellikle ilginçtir; çünkü İmparatorluk Çağı özel teknolojileri Zorla Askere Alma, Çift El Kılıçlısı dahil Milis hattının altın maliyetini yiyecek maliyetine çevirir. Bu da bu birimlerden oluşan bir sürüyü, diğer çöp birimleri (Teberli Piyadeler, Hüssarlar ve Elit Akıncılar) kolayca yendikleri geç oyun “çöp savaşlarında” uygulanabilir bir taktik haline getirir. Açıkça söylemek gerekirse, Milis hattının maliyetini +20 yiyecek, -20 altın olarak değiştirir.",
+  "Bulgarların Çift El Kılıçlıları da oldukça etkilidir; çünkü tüm Milis hattı yükseltmelerini bedavaya alırlar ve Bagainler araştırılırsa ek +5 yakın dövüş zırhı kazanırlar. Bu da onlara hem erken hem geç İmparatorluk Çağı'nda avantaj sağlar."
+ ],
+ "historia": [
+  "Zırhlar geliştikçe silahlar da gelişti. Çift el kılıcı, bir adamın yalnızca bir kolun değil iki kolun gücüyle savurmasına izin veren bir yenilikti. Uzun ve ağır bir kılıçtı ve güçlü, iyi eğitilmiş bir adam gerektiriyordu. Çift el kılıçlısı, göğüs göğüse savaşta heybetli bir rakipti. Çift el kılıçlıları kalkan kullanmaz, rakibin kalkanını ve zırhını aşmak için saldırılarının gücüne güvenirlerdi. Daha az vursalar da her savuruş, savunanın zırhı ve silahları ne olursa olsun ölümcül bir darbe olma potansiyeline sahipti."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Çift El Kılıçlılarının 11 saldırısı, 0/0 zırhı ve 0,9 hızı vardır; maliyetleri 60 yiyecek, 20 altındır.",
+    "Çift El Kılıçlılarının Standart Binalara karşı +3 saldırısı vardır.",
+    "Çift El Kılıçlısı yükseltmesinin araştırma süresi 75 saniyedir."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Çift El Kılıçlılarının şok piyadelerine karşı +6 saldırısı vardır.",
+    "Çift El Kılıçlılarının 0/1 zırhı vardır."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Çift El Kılıçlılarının 12 saldırısı vardır.",
+    "Çift El Kılıçlılarının standart binalara karşı +4 saldırısı vardır.",
+    "Çift El Kılıçlılarının şok piyadelerine karşı +8 saldırısı vardır.",
+    "İnkalar: Çift El Kılıçlısı mevcuttur."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Malaylar: Zorla Askere Alma, Çift El Kılıçlılarının altın maliyetini kaldırır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Erzaklar eklendi.",
+    "Bulgarlar: Başlangıçta Bagainler Çift El Kılıçlılarına +3 zırh veriyordu. 34055 güncellemesiyle +5 zırh verir.",
+    "Malaylar: Zorla Askere Alma, Çift El Kılıçlılarının altın maliyetini ek yiyecek maliyetine çevirir."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "54480 güncellemesiyle Çift El Kılıçlılarının 1/1 zırhı vardır."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle:",
+    "Çift El Kılıçlılarının araştırma süresi 60 saniyeye düşürüldü.",
+    "Gambesonlar eklendi. Önce Erzakların araştırılmasını gerektirir."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle:",
+    "Erzaklar kaldırıldı.",
+    "Gambesonlar herhangi bir ön koşul gerektirmez.",
+    "Çift El Kılıçlılarının 65 can puanı, 0,96 hızı vardır; maliyetleri 50 yiyecek, 20 altındır.",
+    "Şampiyona yükseltmek 70 saniye sürer ve 650 yiyecek, 350 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "İnkalar: 169123 güncellemesiyle Çift El Kılıçlısı erişimini kaybederler."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Çift El Kılıçlılarının şok piyadelerine karşı +9 saldırısı vardır."
+   ]
+  }
+ ],
+ "trivia": [
+  "Milis hattı, oyunda üçten fazla aşamaya sahip olan tek birim hattıdır.",
+  "Malaylar, Zorla Askere Alma araştırıldığında Milis hattını (Şampiyon hariç) çöp birim olarak kullanan tek medeniyettir.",
+  "Zorla Askere Alma'lı tam yükseltilmiş bir Malay Çift El Kılıçlısı 16 saldırı alır; bu, tüm çöp birimler arasındaki en yüksek değerdir.",
+  "Milis hattındaki tüm birimlerin koruyucu eldivenleri vardır, Çift El Kılıçlısı hariç.",
+  "Çift El Kılıçlısı yükseltmesi, birimin savunma istatistiklerini iyileştirmeyen tek yükseltmedir. Yükseltmenin tek iyileştirmesi, hem temel yakın dövüş hem saldırı bonuslarındaki artan saldırıdır.",
+  "Tam yükseltilmiş bir Bulgar Çift El Kılıçlısı 9 yakın dövüş zırhı alır; bu, tüm piyade birimleri arasındaki ikinci en yüksek ve tüm kara birimleri arasındaki dördüncü en yüksek yakın dövüş zırhıdır. Yalnızca Ming Guang Zırhı'lı Wei (Ağır) Hei Guang Süvarisi (10 yakın dövüş zırhı), Elit Boyar (11 yakın dövüş zırhı) ve Elit Töton Şövalyesi (13 yakın dövüş zırhı) tarafından geçilir."
+ ]
+}

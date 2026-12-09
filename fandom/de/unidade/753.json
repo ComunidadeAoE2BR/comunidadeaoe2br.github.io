@@ -1,0 +1,103 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Warrior (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Warrior_(Age_of_Empires_II)",
+ "visao": [
+  "Der Adlerkrieger ist eine Infanterie-Späher-Einheit in Age of Empires II: The Conquerors, die in der Kaserne vom Adlerspäher aufgerüstet werden kann, sobald die Ritterzeit erreicht ist. Er ist eine regionale Einheit, die nur den Azteken und Maya zur Verfügung steht.",
+  "Adlerkrieger ersetzen bei den indianischen Zivilisationen die Kavallerie. Folglich starten die Azteken und Maya in The Conquerors das Spiel mit einem Adlerkrieger als Späher. Seit The Forgotten müssen sie von ihrem neu eingeführten Vorgänger, dem Adlerspäher, aufgerüstet werden. Dadurch ersetzt der Adlerspäher den Adlerkrieger als Erkundungseinheit zu Spielbeginn für die Indianer. Alle Adlerkrieger haben eine besondere, umschaltbare Fähigkeit Automatisches Erkunden. Adlerkrieger können außerdem keine scheuen jagdbaren Tiere wie Rotwild angreifen, was vor einem Update[Wann?] nur eine Einschränkung des Adlerspähers zu Spielbeginn war.",
+  "Adlerkrieger bewegen sich schnell, haben eine große Sichtweite, erhöhten Bekehrungswiderstand und einen Angriffsbonus gegen Mönche. Sie haben außerdem einen Angriffsbonus gegen Belagerungswaffen und einen kleinen Bonus gegen Kavallerie. Fast jede andere Infanterieeinheit verursacht jedoch Bonusschaden gegen Adlerkrieger. Im Wesentlichen helfen sie, den Mangel der Azteken und Maya an Kavallerie auszugleichen.",
+  "Im Vergleich zum Adlerspäher hat der Adlerkrieger +1 Durchschlagsrüstung und etwas mehr Trefferpunkte, zu einem vernünftigen Preis, was ihn zu einer nützlichen, aber nicht entscheidenden Aufrüstung macht.",
+  "In der Ritterzeit haben die Azteken von den beiden Zivilisationen mit Zugang zu ihnen eine um 15% schnellere Ausbildung, während der Adlerkrieger der Maya Standard ist. Beide Zivilisationen werden sie jedoch in ansehnlichem Maß einsetzen, auch wenn die Federpfeilschützen der Maya als Plündereinheit Konkurrenz machen."
+ ],
+ "historia": [
+  "Die Azteken schätzten Kampffähigkeiten hoch, und Soldaten erlangten durch Auszeichnung im Kampf und Beförderung im Rang ein höheres Ansehen in der Gesellschaft. Einer der höheren Ränge war der des Adlerkriegers. Diese Kämpfer trugen prächtige, bunte Kopfschmuckstücke aus Adlerfedern und Kostüme, die ihre militärische Haltung unterstrichen. Da sie leicht gepanzert und unbelastet waren, konnten sie sich schnell bewegen. Sie waren die schnellen, leichten Truppen der aztekischen Armeen und stürzten sich rasch auf Feinde. Im Kampf gegen Europäer in Stahlrüstung mit Stahlwaffen erwiesen sie sich jedoch als stark im Nachteil. Die besten Adlerkrieger wurden in den Elitestatus befördert. Dies waren die Kämpfer der Adlerkrieger-Formationen, die die Versuche anführten, Feinde kampfunfähig zu machen und gefangen zu nehmen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Der Adlerkrieger ist die Erkundungseinheit zu Spielbeginn für die indianischen Zivilisationen und kostet 20 Nahrung, 50 Gold.",
+    "Adlerkrieger haben vor der Ritterzeit 4 Nahkampfangriff und seit der Ritterzeit 7 Nahkampfangriff, 50 Trefferpunkte, 2 Durchschlagsrüstung, brauchen 35 Sekunden zur Ausbildung, bewegen sich mit einer Geschwindigkeit von 1,1 und haben mit Erreichen der Ritterzeit einen Angriffsbonus von +2 gegen Kavallerie.",
+    "Adlerkrieger haben eine Bekehrungswiderstandsstufe von 8 (wodurch die Bekehrungschance vom Standardwert 25% auf 3% sinkt)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Der Adlerkrieger erhält einen Vorgänger, den Adlerspäher, und verliert dadurch seinen Status als Erkundungseinheit zu Spielbeginn.",
+    "Da Adlerkrieger ab der Ritterzeit verfügbar sind, haben sie immer 7 Nahkampfangriff.",
+    "Adlerkrieger haben 55 Trefferpunkte, 3 Durchschlagsrüstung, werden in 32 Sekunden ausgebildet und haben immer einen Angriffsbonus von +3 gegen Kavallerie sowie +1 gegen Kameleinheiten und Schiffe.",
+    "Die Aufrüstung zum Adlerkrieger kostet 300 Nahrung, 200 Gold.",
+    "Adlerkrieger erhalten ein neues Aussehen.",
+    "Inka:",
+    "Der Adlerkrieger ist verfügbar.",
+    "Kuriere gibt Adlerkriegern +10% Bewegungsgeschwindigkeit."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Die Aufrüstung zum Adlerkrieger kostet 200 Nahrung, 200 Gold.",
+    "Die Geschwindigkeit des Adlerkriegers wurde von 1,1 auf 1,2 geändert.",
+    "Inka: Kuriere gibt +1 Nahkampf-/+2 Durchschlagsrüstung statt +10% Bewegungsgeschwindigkeit."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Mit Patch 5.7:",
+    "Adlerkrieger bewegen sich mit einer Geschwindigkeit von 1,15.",
+    "Die Ausbildungszeit der Adlerkrieger wurde auf 35 Sekunden zurückgesetzt.",
+    "Adlerkrieger haben +2 Angriff gegen Kameleinheiten.",
+    "Mit Patch 5.8 wird die Rüstungsklasse Fischkutter von der Rüstungsklasse Schiff getrennt. Adlerkrieger haben gegen die neue Rüstungsklasse denselben Bonus wie gegen die Rüstungsklasse Schiff."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Inka: Kuriere in Stoffschilde umbenannt."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 56005 haben Adlerkrieger den Standard-Bekehrungswiderstand (Stufe 0), brauchen aber mindestens +4 Sekunden zur Bekehrung."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 kosten Adlerkrieger 25 Nahrung, 50 Gold."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 99311:",
+    "Der Modifikator der Bekehrungszeit des Adlerkriegers wurde im Einklang mit anderen Änderungen der Bekehrungszeit auf +3 min/+1 max geändert, sodass sie die Bekehrungszeitspanne von 8 bis 10 Sekunden behalten.",
+    "Adlerkrieger erhalten eine Bekehrungswiderstandsstufe von 2 (wodurch die Bekehrungschance vom Standardwert 38% auf 19% sinkt)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit Update 162286 kosten Adlerkrieger 20 Nahrung, 50 Gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123:",
+    "Inka: Sie verlieren den Zugang zum Adlerkrieger.",
+    "Die Rüstungsklasse Fischkutter wird überflüssig, und Adlerkrieger haben keinen Bonus mehr gegen sie."
+   ]
+  }
+ ],
+ "trivia": [
+  "Wegen eines aktuellen Fehlers ist der Adlerkrieger im ursprünglichen Spieldatensatz von Age of Empires II: HD Edition nicht verfügbar. Er wird durch den Adlerspäher aus den Erweiterungen ersetzt, obwohl die Einheit im Originalspiel nicht existiert. Er kann in der Imperialzeit direkt zum Elite-Adlerkrieger aufgerüstet werden.",
+  "Das liegt daran, dass die Adler-Linie während der Entwicklung von Age of Empires II: Forgotten Empires Adlerkrieger → Schwerer Adlerkrieger (neu) → Elite-Adlerkrieger lautete. Die Nomenklatur wurde in Adlerspäher → Adlerkrieger → Elite-Adlerkrieger geändert, was zu Verwirrung um den Namen Adlerkrieger führte, die sogar im ursprünglichen Spieldatensatz der HD Edition auftritt.",
+  "Der Schild der Einheit sowie ihrer Elite-Aufrüstung ist einem aztekischen Schilddesign nachempfunden, das im Codex Mendoza (1541) mehrfach abgebildet ist.",
+  "Die historischen Adlerkrieger gab es nur in der aztekischen Zivilisation, und sie standen im Rang gleich mit den Jaguarkriegern; beide zusammen waren als cuāuhocēlōtl bekannt, von cuāuh- \"Adler\" und ocēlō- \"Jaguar\". Adlerkrieger und Jaguarkrieger unterschieden sich nur in ihrer Tracht und ihren religiösen Funktionen; ihre militärischen Funktionen waren exakt dieselben. Die Entsprechungen der Adlerkrieger im Spiel wurden zu Spähern und Fußsoldaten \"degradiert\", die in allen indianischen Kasernen (seit The Last Chieftains in mesoamerikanischen Kasernen) ausgebildet werden können, wahrscheinlich, um diesen Zivilisationen Zugang zu allgemeinen Ersatzeinheiten für Kavallerie zu geben.",
+  "Auf dem Sonnentor der Tiwanaku-Zivilisation (deren Erben die Inka sind) wird der Gott Wiracocha jedoch mit zwei \"Vogelmenschen\" gezeigt: Einer ist der Chasqui, der \"Bote\", während der andere den erobernden \"Kondorkrieger\" darstellte. Seit The Last Chieftains haben die Inka keinen Zugang mehr zum Adlerkrieger."
+ ]
+}

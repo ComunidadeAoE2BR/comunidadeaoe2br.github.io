@@ -1,0 +1,87 @@
+{
+ "tipo": "unidade",
+ "titulo": "Skirmisher (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Skirmisher_(Age_of_Empires_II)",
+ "visao": [
+  "Le Tirailleur est une unité d'archer à pied anti-archers d'Age of Empires II, qui peut être entraînée au Camp de tir à l'arc. Les Tirailleurs sont semblables au Frondeur d'Age of Empires.",
+  "Les Tirailleurs sont très faibles face à tout, sauf les archers et les lanciers. Avec une attaque faible et lente, ainsi qu'une portée minimale, ils n'infligent presque aucun dégât à l'infanterie et à la cavalerie. Cependant, leur bonus d'attaque contre les archers peut les rendre précieux contre tout adversaire qui utilise des archers, surtout si les bonus de civilisation du joueur profitent à l'infanterie ou à la cavalerie lourde. Leur rôle anti-archers est grandement aidé par leur impressionnante armure perforante de base, qui peut fortement réduire les dégâts des attaques perforantes ennemies.",
+  "À moins d'être créés pour riposter à des archers ennemis, les Tirailleurs font de piètres soutiens à distance. Il faut donc éviter d'entraîner des Tirailleurs, sauf si les adversaires misent massivement sur les archers.",
+  "Comme les Tirailleurs ne coûtent pas d'or, ils sont considérés comme des unités bon marché et deviennent donc particulièrement importants en fin de partie, quand l'or se raréfie et que les joueurs doivent compter sur une économie de bois et de nourriture. Cependant, grâce à leur faible coût et à leur temps de construction court, il est possible (dans certaines circonstances) de submerger l'adversaire par le simple nombre.",
+  "Bien que les Tirailleurs infligent des dégâts bonus aux Lanciers, ces derniers peuvent exploiter leur portée minimale. En petit nombre, les Lanciers peuvent vaincre les Tirailleurs, mais en grands groupes, ce sont les Tirailleurs qui gagneront."
+ ],
+ "historia": [
+  "De nombreuses armées du Moyen Âge employaient des tirailleurs légèrement armés en soutien de la force de combat principale composée d'hommes en armure. Ils pouvaient être difficiles à contrôler et de peu de valeur sur le champ de bataille, mais certaines armées les utilisaient efficacement. Les tirailleurs étaient déployés devant la ligne de bataille principale et engageaient l'ennemi à l'arc, à la fronde et au javelot. L'objectif était de désorganiser la force ennemie et de causer des pertes avant le choc des lignes principales. Les tirailleurs se retiraient ensuite sur le côté de la bataille principale et harcelaient l'ennemi autant que possible. Ils pouvaient aussi être utiles à la poursuite d'un ennemi battu, car ils se déplaçaient plus vite que des hommes en armure. Pris dans une bataille contre des hommes d'armes, en revanche, ils ne pouvaient pas tenir et étaient vite mis en déroute.",
+  "Les tirailleurs étaient des fantassins, voire des cavaliers, employés en avant ou aux côtés d'un corps de troupes amies bien plus important, placés en ligne d'escarmouche pour harceler l'ennemi ou protéger leurs propres troupes d'attaques similaires de l'adversaire. Ils étaient généralement légèrement armurés afin de se déplacer vite sur le champ de bataille, et avaient souvent des armes à feu à plus longue portée. Dans les batailles plus anciennes, les tirailleurs étaient souvent la populace que l'on jetait sur le champ de bataille au début de l'affrontement avant d'être submergée par la cavalerie des deux camps. Avec l'évolution de la guerre, toutefois, les tirailleurs devinrent une ressource précieuse, harcelant les armées en fuite et s'emparant du butin."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Les Tirailleurs n'ont pas de bonus d'attaque spécial contre les Lanciers, les Archers de cavalerie et les Mamelouks.",
+    "L'amélioration Tirailleur d'élite coûte 250 de bois, 160 d'or."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Les Tirailleurs reçoivent un bonus d'attaque de +2 contre les Lanciers. Avec le patch 1.0b, il a été porté à +3."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Italiens : Pavois accorde +1 d'armure de mêlée / +1 d'armure perforante aux Tirailleurs."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Avec le patch 4.8, l'amélioration Tirailleur d'élite coûte 200 de bois, 100 d'or.",
+    "Éthiopiens : au départ, tous les archers à pied tiraient 15 % plus vite. Avec le patch 4.8, les Tirailleurs n'ont plus de cadence de tir accrue.",
+    "Italiens : avec le patch 4.8, Pavois n'affecte plus les Tirailleurs."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Le coût de l'amélioration Tirailleur d'élite passe à 230 de bois, 130 d'or.",
+    "Lituaniens : au départ, Boucliers rectangulaires accordait +1 d'armure perforante. Avec la mise à jour 36906, il accorde +2 d'armure perforante."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mayas : Javeliniers à hul'che est introduit pour remplacer Flèches d'obsidienne ; Javeliniers à hul'che améliore les Tirailleurs en leur faisant lancer un second projectile."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Les Tirailleurs infligent désormais 0 d'attaque bonus contre les Archers de cavalerie, ce qui entraîne des dégâts supplémentaires contre les unités ayant des valeurs négatives d'armure d'Archer de cavalerie, comme les Éléphants archers.",
+    "Incas :",
+    "Avec la mise à jour 61321, le nouveau bonus d'équipe donne +2 de champ de vision aux Tirailleurs.",
+    "Avec la mise à jour 81058, le bonus d'équipe est remplacé.",
+    "Avec la mise à jour 81058, les Tirailleurs reçoivent une nouvelle classe d'armure éponyme, Tirailleurs."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, le temps d'entraînement du Tirailleur passe de 22 secondes à 26 secondes."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les Tirailleurs gagnent +2 d'attaque bonus contre les Mamelouks."
+   ]
+  }
+ ],
+ "trivia": [
+  "Les Tirailleurs sont la troisième unité militaire la moins chère, à égalité avec la lignée du Lancier, ne coûtant que 60 ressources et aucun or, derrière seulement le Milicien flamand et le Guerrier à karambit (qui coûtent respectivement 55 et 40 ressources, mais ne sont pas des unités bon marché).",
+  "Avec 2, le Tirailleur a l'attaque de base la plus faible de toutes les unités terrestres, avec le Bélier.",
+  "Avec 30, le Tirailleur a aussi le deuxième plus petit nombre de points de vie de toutes les unités militaires, après les 20 de l'Archer Bois noir et à égalité avec l'Archer et le Guerrier à karambit.",
+  "Les tirailleurs médiévaux étaient généralement armés d'arbalètes et d'arcs longs. Un nom plus juste pour l'unité serait « Javelinier ».",
+  "Depuis The Last Chieftains, toutes les civilisations amérindiennes sauf les Muisca et les Tupi ont une technologie unique de l'Âge des châteaux qui améliore la force de combat des Tirailleurs."
+ ]
+}

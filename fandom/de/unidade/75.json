@@ -1,0 +1,129 @@
+{
+ "tipo": "unidade",
+ "titulo": "Man-at-Arms (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Man-at-Arms_(Age_of_Empires_II)",
+ "visao": [
+  "Der Schwertkämpfer ist eine Infanterieeinheit in Age of Empires II, die in der Kaserne ausgebildet werden kann, sobald die Feudalzeit erreicht ist. Er hat in der Feudalzeit einen starken Vorteil gegen die meisten Einheiten und ist daher eine wirksame Einheit, um die Wirtschaft des Gegners zu stören. Er steht allen Zivilisationen zur Verfügung, die den Milizsoldaten haben. Daher ist er für die südamerikanischen Zivilisationen, nämlich Inka, Mapuche, Muisca und Tupi, nicht verfügbar, die stattdessen den Champi-Läufer haben.",
+  "Als Militäreinheit füllt der Schwertkämpfer eine ähnliche Nische wie der Milizsoldat und hat genug Angriff, um gelegentlich als Plünderer zu dienen. Bei den Werten ist er dem Milizsoldaten beim Belästigen von Dorfbewohnern und beim Niederreißen von Basen dank +2 Angriff (eine Steigerung um 50%) überlegen, ob er in der Praxis effizient ist, hängt aber weitgehend vom Entwicklungsstand des Gegners ab. Dennoch ist die Aufrüstung billig genug, um sich fast immer zu lohnen, besonders gegen Adlerspäher oder Gebäude. Da er langsam ist, ist er besonders schwach gegen Bogenschützen. Außerdem ist er gegen Berittene Späher zwar einigermaßen wirksam, aber anfällig dafür, umzingelt zu werden, und stirbt sehr leicht, wenn er in der Unterzahl ist.",
+  "Schwertkämpfer funktionieren am besten in Kombination mit zusätzlichen Unterstützungstruppen. Eine gute Zusammensetzung für einen Plündertrupp besteht aus etwa einem Dutzend Schwertkämpfern, einigen Plänklern zum Kontern gegnerischer Bogenschützen und optional einigen Speerkämpfern, falls der Gegner viele Berittene Späher einsetzt (zum Beispiel beim Spiel gegen Franken). Da Mordlöcher in der Feudalzeit nicht verfügbar sind, kann man ihre Schwäche gegenüber Türmen umgehen, indem man im Zickzack zu den Fundamenten der Bauwerke läuft, wo die Türme die Einheiten nicht anvisieren können. Wenn möglich, kann man mit mehreren eigenen daruntergemischten Bogenschützen noch deutlich bessere Plünderergebnisse erzielen.",
+  "Schwertkämpfer sollten beim Übergang zur Ritterzeit so schnell wie möglich aufgerüstet werden, da der stark erweiterte Technologiebaum des Gegners ihm viele wirksame Konter an die Hand gibt."
+ ],
+ "historia": [
+  "Männer, die eine Waffenausbildung erhalten hatten und im Kampf eine Art Rüstung trugen, wurden als Schwertkämpfer bezeichnet (im Original men-at-arms). Per Definition waren alle Ritter Schwertkämpfer, aber nicht alle Schwertkämpfer waren Ritter. Zur Klasse der Schwertkämpfer gehörten auch berufsmäßige Kämpfer ohne Adelstitel, sogenannte Sergeanten, und Ritter in Ausbildung, sogenannte Knappen. Die Armeen der Lehnsherren teilten sich in zwei deutlich getrennte Gruppen, die Schwertkämpfer aller Klassen und die Bauernmiliz. Die ausgebildeten Kämpfer stellten die Hauptkampfkraft der Armee. Schwertkämpfer zu Fuß kämpften mit Schwertern. Dies war eine wirksame Waffe und half, die Schwertkämpfer von Soldaten niedrigeren sozialen Standes wie Speerkämpfern, Plänklern und Schützen zu unterscheiden. Schwertkämpfer trugen Rüstungen, meist von Kopf bis Fuß, und waren hochgradig ausgebildet. Sie waren besonders wirksam gegen Speerkämpfer, wenn sie unter die Speerspitzen gelangen konnten. Unter bestimmten Bedingungen, etwa bei Burgsturmangriffen, kämpften sie an der Seite abgesessener Ritter. Während des Hundertjährigen Krieges kämpften die Engländer oft abgesessen, weil die französischen Ritter ihnen meist weit überlegen waren. Auf dem offenen Schlachtfeld war ein Schwertkämpfer gegenüber einem berittenen Ritter stark im Nachteil. Ritter hielten eine Schar von Schwertkämpfern als Gefolgsleute, um die lokale Ordnung im örtlichen Lehen aufrechtzuerhalten und den Ritter zu begleiten, wenn er zum Militärdienst gerufen wurde."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Schwertkämpfer haben +1 Angriff gegen normale Gebäude, 0 Durchschlagsrüstung und 0,9 Geschwindigkeit und kosten 60 Nahrung, 20 Gold.",
+    "Die Aufrüstung zum Langschwertkämpfer kostet 200 Nahrung, 65 Gold und dauert 45 Sekunden in der Erforschung.",
+    "Kelten: Schwertkämpfer bewegen sich 15% schneller.",
+    "Goten: Schwertkämpfer sind in der Feudalzeit/Ritterzeit/Imperialzeit 10%/15%/25% billiger und haben +1 zusätzlichen Angriff gegen normale Gebäude.",
+    "Wikinger: Schwertkämpfer haben in der Feudalzeit/Ritterzeit/Imperialzeit +10%/+15%/+20% TP."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Schwertkämpfer haben 1 Durchschlagsrüstung.",
+    "Ketzerei eingeführt.",
+    "Azteken: Blumenkriege eingeführt.",
+    "Goten: Mit Patch 1.0b sind Schwertkämpfer 35% billiger. Mobilität eingeführt."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Schwertkämpfer haben +2 Angriff gegen normale Gebäude.",
+    "Inka: Der Schwertkämpfer ist verfügbar."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Brandstiftung eingeführt.",
+    "Wikinger: Mit Patch 4.8 betrifft Stammesführer Schwertkämpfer. Es gibt Schwertkämpfern +2 Angriff gegen Kameleinheiten."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Wikinger: Mit Patch 5.7 gibt Stammesführer Schwertkämpfern +4 Angriff gegen Kameleinheiten.",
+    "Malaien: Zwangsrekrutierung entfernt die Goldkosten der Schwertkämpfer."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Fährtenlesen ist kostenlos.",
+    "Versorgung eingeführt.",
+    "Bulgaren: Mit Update 42848 kosten Schmiede-Aufrüstungen, die Schwertkämpfern zugutekommen, -50% Nahrung.",
+    "Ursprünglich gab der Teambonus der Schmiede eine Arbeitsgeschwindigkeitssteigerung von 50%. Mit Update 42848 wurde dies auf eine Steigerung von 80% geändert.",
+    "Goten: Mit Update 36202 beträgt der Kostenbonus 25%/30%/35% in der Feudalzeit/Ritterzeit/Imperialzeit, und der Bonusschaden gegen normale Gebäude beträgt +1/+2/+3 in der Feudalzeit/Ritterzeit/Imperialzeit. Die Goten verlieren den Zugang zu Brandstiftung.",
+    "Malaien: Zwangsrekrutierung ändert die Goldkosten der Schwertkämpfer in zusätzliche Nahrungskosten.",
+    "Portugiesen: Mit Update 42848 werden Technologien, die Schwertkämpfern zugutekommen, als Zivilisationsbonus 30% schneller erforscht.",
+    "Teutonen: Mit Update 35584 haben Schwertkämpfer in der Ritterzeit/Imperialzeit +1 Nahkampfrüstung. Mit Update 36906 erhalten sie in der Imperialzeit weitere +1 Nahkampfrüstung (insgesamt +2 Nahkampfrüstung in der Imperialzeit)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sizilianer: Schwertkämpfer widerstehen 50% Bonusschaden. Mit Update 47820 erhöht Erster Kreuzzug den Bekehrungswiderstand der Schwertkämpfer."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Mit Update 54480 wurden die Kosten der Erforschung des Langschwertkämpfers auf 150 Nahrung, 65 Gold gesenkt.",
+    "Wikinger: Mit Update 56005 haben Schwertkämpfer +20% TP."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sizilianer: Mit Update 66692 widerstehen Schwertkämpfer nur 33% Bonusschaden.",
+    "Portugiesen: Mit Update 73855 werden Technologien, die Schwertkämpfern zugutekommen, als Teambonus 25% schneller erforscht.",
+    "Mit Update 81058:",
+    "Die Erforschung der Aufrüstung zum Langschwertkämpfer dauert 40 Sekunden.",
+    "Gambesons wird eingeführt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935:",
+    "Versorgung wird entfernt.",
+    "Schwertkämpfer haben 0,96 Geschwindigkeit und kosten 50 Nahrung, 20 Gold.",
+    "Kelten: Schwertkämpfer bewegen sich in der Feudalzeit/Ritterzeit/Imperialzeit 10%/15%/20% schneller.",
+    "Goten: Schwertkämpfer sind in der Feudalzeit/Ritterzeit/Imperialzeit 20%/25%/30% billiger."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sizilianer: Mit Update 153015 widerstehen Schwertkämpfer 40% Bonusschaden."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inka: Mit Update 169123 verlieren sie den Zugang zum Schwertkämpfer."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 169123 wurde der Bonusschaden des Schwertkämpfers gegen Schockinfanterie von +2 auf +3 erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Vor The Last Chieftains ist der Schwertkämpfer eine von nur zwei aufgerüsteten Formen von Militäreinheiten (die andere ist die Kriegsgaleere), die allen Zivilisationen zur Verfügung stehen.",
+  "Das Äquivalent der Einheit in Chronicles ist der Maceman.",
+  "Die Milizsoldat-Linie ist die einzige Einheitenlinie im Spiel mit mehr als drei Aufrüstungen.",
+  "Die Bezeichnung \"Man-at-Arms\" ist ungenau: In der Geschichte war ein Man-at-Arms ein Soldat (adlig oder nicht adlig) vom Hochmittelalter bis zur Renaissance, der in der Regel im Umgang mit Waffen bewandert war und als voll gepanzerter schwerer Reiter diente. Ein zutreffenderer Begriff wäre Schwertkämpfer.",
+  "Der nicht adlige, schwer gepanzerte, berittene Elmetto in Age of Empires III stellt die historischen Men-at-Arms genauer dar.",
+  "Die Malaien sind die einzige Zivilisation, bei der die Milizsoldat-Linie (außer dem Elitekämpfer) Wegwerfeinheiten sind (sobald Zwangsrekrutierung erforscht ist).",
+  "In der Alpha-Version sind sie Wegwerfeinheiten und kosten nur Nahrung."
+ ]
+}
