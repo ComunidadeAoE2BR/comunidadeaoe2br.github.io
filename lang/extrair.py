@@ -34,10 +34,15 @@ m = re.search(r'name="description" content="(.*?)"', html); textos["__descricao"
 pg = ler("batalha.html"); P().feed(pg[pg.index("<body"):])
 m = re.search(r"<title>(.*?)</title>", pg); textos["__titulo_batalha"] = m.group(1)
 m = re.search(r'name="description" content="(.*?)"', pg); textos["__descricao_batalha"] = m.group(1)
+pg = ler("jogador.html"); P().feed(pg[pg.index("<body"):])
+m = re.search(r"<title>(.*?)</title>", pg); textos["__titulo_jogador"] = m.group(1)
+m = re.search(r'name="description" content="(.*?)"', pg); textos["__descricao_jogador"] = m.group(1)
 
-app = ler("app.js") + ler("reel.js") + ler("i18n.js") + ler("calc/calc.js") + ler("batalha/batalha.js")
+app = ler("app.js") + ler("reel.js") + ler("i18n.js") + ler("calc/calc.js") + ler("batalha/batalha.js") + ler("jogador.js")
 for m in re.finditer(r'\bt\(\s*"((?:[^"\\]|\\.)*)"', app): textos[json.loads('"' + m.group(1) + '"')] = "app"
 textos["Todas"] = "app"
+jg = ler("jogador.js"); jg = jg[jg.index("const MODO"):jg.index("const modo")]
+for m in re.finditer(r':\s*"([^"]+)"', jg): textos[m.group(1)] = "app"
 cfg = ler("config.js")
 for m in re.finditer(r'(?:nome|valor): "([^"]+)"', cfg[cfg.index("coach:"):]): textos[m.group(1)] = "coach"
 
