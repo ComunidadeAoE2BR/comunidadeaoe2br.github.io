@@ -49,7 +49,27 @@ def pendentes(lg):
     return out
 
 
+def _vivo(pid):
+    r = subprocess.run(["tasklist", "/FI", "PID eq %s" % pid], capture_output=True, text=True)
+    return str(pid) in r.stdout
+
+
 def um_idioma(lg, tam):
+    """Um processo por idioma: trava em fandom/_cache/lote-<idioma>.lock (com o PID; trava de processo morto é ignorada)."""
+    trava = os.path.join(AQUI, "_cache", "lote-%s.lock" % lg)
+    if os.path.exists(trava):
+        pid = open(trava).read().strip()
+        if pid and pid != str(os.getpid()) and _vivo(pid):
+            log(lg, "já tem outro processo nesse idioma (PID %s): pulo" % pid); return 0
+    open(trava, "w").write(str(os.getpid()))
+    try:
+        return _um_idioma(lg, tam)
+    finally:
+        try: os.remove(trava)
+        except OSError: pass
+
+
+def _um_idioma(lg, tam):
     rodada = 0
     while True:
         pend = pendentes(lg)
