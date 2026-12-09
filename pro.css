@@ -643,8 +643,10 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
 .calc-unid-grade .cu-add { padding: 3px 9px 3px 3px; gap: 6px; background: var(--sup); }
 .calc-unid-grade .cu-add .iu { width: 30px; height: 30px; border-radius: 6px; }
 /* produção maior */
-.calc { grid-template-columns: minmax(0, 1fr) 440px; }
-.calc-dir .calc-lista { max-height: 72vh; }
+@media (min-width: 961px) {
+  .calc { grid-template-columns: minmax(0, 1fr) 440px; }
+  .calc-dir .calc-lista { max-height: 72vh; }
+}
 .calc-dir .calc-unid { padding: 16px; }
 .calc-dir .calc-unid .cu-top .iu { width: 58px; height: 58px; }
 .calc-dir .cu-nome b { font-size: 17px; }
@@ -655,4 +657,4 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
 .calc-dir .cu-ald { font-size: 15px; }
 .calc-dir .cu-ald b { font-size: 26px; }
 .calc-dir .iu-ald { width: 32px; height: 32px; }
-@media (max-width: 1100px) { .calc { grid-template-columns: minmax(0, 1fr) 400px; } }
+@media (min-width: 961px) and (max-width: 1100px) { .calc { grid-template-columns: minmax(0, 1fr) 400px; } }
