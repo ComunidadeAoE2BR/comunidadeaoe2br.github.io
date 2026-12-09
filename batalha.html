@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simulador de batalha · AoE2 BR</title>
+<meta name="description" content="Simulador de batalha do Age of Empires II: monta dois exércitos, escolhe a era, a civ e as melhorias e vê quem ganha, com replay da luta.">
+<meta name="theme-color" content="#0d0e12">
+<script>(function(){try{var t=localStorage.getItem("tema");}catch(e){}if(t!=="claro"&&t!=="escuro")t=matchMedia("(prefers-color-scheme: light)").matches?"claro":"escuro";document.documentElement.dataset.tema=t;})();</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<script src="i18n.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="pro.css">
+</head>
+<body data-pagina="batalha">
+
+<header class="topo">
+  <a class="marca" href="index.html"><img src="img/jogo/icone-aoe2.png" alt=""><span>AoE2 BR<small>comunidade brasileira de Age of Empires II</small></span></a>
+  <div class="topo-dir">
+  <nav>
+    <a href="index.html">← Início</a>
+    <a href="index.html#ranking">Ranking</a>
+    <a href="index.html#builds">Builds</a>
+    <a href="aldeoes.html">Aldeões</a>
+    <a href="batalha.html" aria-current="page">Batalha</a>
+  </nav>
+  <div id="idioma" class="idioma"></div>
+  <button class="tema-bt" id="tema-bt" type="button" aria-label="Trocar entre tema escuro e claro" title="Tema escuro / claro"><span class="lua">☾</span><span class="sol">☀</span></button>
+  </div>
+</header>
+
+<main>
+<section id="simulador" class="bloco pagina-calc">
+  <div class="calc-capa bt-capa">
+    <p class="olho">Simulador de batalha · Age of Empires II</p>
+    <h1>Quem ganha essa luta?</h1>
+    <p class="nota">Monta os dois exércitos, escolhe a era, a civ e as melhorias. O simulador faz 10 lutas com os stats do jogo e mostra quem ganha, quanto sobra e quanto custou.</p>
+  </div>
+  <div id="batalha" class="batalha"></div>
+</section>
+<section class="bloco">
+  <div class="cta-faixa">
+    <p><strong>Quer saber quantos aldeões pra manter esse exército?</strong> A calculadora mostra quantos em cada recurso.</p>
+    <a class="btn btn-ouro" href="aldeoes.html">Abrir a calculadora</a>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <img class="rodape-logo" src="img/logo-aoe2.webp" alt="Age of Empires II">
+  <p class="miudo">Stats, melhorias e bônus: dados do jogo (aoe2techtree). Motor de batalha próprio do site.<br>
+  Projeto de fãs, feito pela comunidade. Age of Empires é marca da Microsoft; sem vínculo oficial.</p>
+</footer>
+
+<script>traduzirPagina();</script>
+<script src="batalha/dados.js"></script>
+<script src="batalha/motor.js"></script>
+<script src="batalha/batalha.js"></script>
+<script src="reel.js"></script>
+</body>
+</html>

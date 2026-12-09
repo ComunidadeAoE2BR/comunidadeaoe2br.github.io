@@ -661,3 +661,105 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
 
 /* clã: membro que só joga ranked de time */
 .so-time { font-size: .68em; opacity: .65; margin-left: 4px; text-transform: uppercase; letter-spacing: .04em; }
+
+/* ================= simulador de batalha (batalha.html) ================= */
+.bt-capa { background: linear-gradient(90deg, rgba(8,9,12,.95) 0%, rgba(8,9,12,.82) 55%, rgba(8,9,12,.5) 100%), url("img/jogo/capa.webp") center 60% / cover no-repeat; }
+.batalha { margin-top: 22px; }
+.bt-eras { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid var(--linha); border-radius: 999px; background: var(--sup); }
+.bt-eras button { cursor: pointer; border: 0; background: none; color: var(--tx2); font: 600 13.5px Inter, system-ui, sans-serif; padding: 8px 16px; border-radius: 999px; }
+.bt-eras button.ativo { background: var(--ac); color: var(--ac-tx); }
+.bt-nota-era { margin: 10px 0 18px; }
+.bt-frente { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 14px; align-items: stretch; }
+.bt-vs { display: grid; place-items: center; }
+.bt-vs span { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; font-weight: 800; letter-spacing: .04em; color: var(--ac);
+  border: 1px solid rgba(212,176,106,.45); background: radial-gradient(circle, rgba(212,176,106,.14), transparent 70%); }
+.bt-ex { position: relative; padding: 18px; border-radius: 16px; background: var(--sup); border: 1px solid var(--linha); box-shadow: inset 0 3px 0 var(--cor); }
+.bt-ex h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; font-size: 15px; }
+.bt-ponto { width: 10px; height: 10px; border-radius: 50%; background: var(--cor); box-shadow: 0 0 10px var(--cor); }
+.bt-civ { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.bt-civ .esc { width: 34px; height: 34px; object-fit: contain; }
+.esc-vazio { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; background: var(--sup2); color: var(--tx3); }
+.bt-civ select { flex: 1; min-width: 0; padding: 9px 10px; border-radius: 10px; border: 1px solid var(--linha2); background: var(--campo); color: var(--tx); font: 500 14px Inter, system-ui, sans-serif; }
+.bt-item { display: flex; align-items: center; gap: 10px; padding: 8px; margin-bottom: 8px; border-radius: 12px; background: var(--sup2); border: 1px solid var(--linha); }
+.bt-unid { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; cursor: pointer; border: 0; background: none; color: var(--tx); text-align: left; padding: 0; font: inherit; }
+.bt-unid .iu { width: 46px; height: 46px; border-radius: 10px; border: 1px solid var(--cor); flex: none; }
+.bt-unid b { display: block; font-size: 14.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bt-unid small { color: var(--tx3); font-size: 12px; }
+.bt-qtd { display: flex; align-items: center; border: 1px solid var(--linha2); border-radius: 10px; overflow: hidden; flex: none; }
+.bt-qtd button { width: 32px; height: 36px; border: 0; background: var(--sup); color: var(--tx); font-size: 18px; cursor: pointer; }
+.bt-qtd input { width: 44px; height: 36px; border: 0; text-align: center; background: var(--campo); color: var(--tx); font: 700 15px Inter, system-ui, sans-serif; -moz-appearance: textfield; }
+.bt-qtd input::-webkit-inner-spin-button { -webkit-appearance: none; }
+.bt-tira { border: 0; background: none; color: var(--tx3); font-size: 20px; cursor: pointer; padding: 0 4px; }
+.bt-acoes { display: flex; flex-wrap: wrap; gap: 8px; }
+.bt-acoes .btn { margin: 0; padding: 7px 12px; font-size: 13px; }
+.bt-custo { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; font-size: 13px; color: var(--tx2); }
+.bt-custo > span:first-child { margin-right: auto; }
+.bt-r { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; color: var(--tx); }
+.bt-r .ri { width: 18px; height: 18px; }
+.bt-mel { margin-top: 10px; border-top: 1px solid var(--linha); padding-top: 10px; }
+.bt-mel summary { cursor: pointer; font-size: 13.5px; color: var(--tx2); }
+.bt-mel summary b { color: var(--tx); }
+.bt-mel-lista { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.bt-mel-lista label { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--linha2); color: var(--tx3); cursor: pointer; }
+.bt-mel-lista label.on { color: var(--tx); border-color: var(--cor); background: color-mix(in srgb, var(--cor) 12%, transparent); }
+.bt-mel-lista input { margin: 0; accent-color: var(--cor); }
+.bt-lutar { display: flex; justify-content: center; margin: 22px 0 6px; }
+.btn-grande { font-size: 17px; padding: 14px 40px; border-radius: 14px; }
+.bt-res { margin-top: 22px; }
+.bt-ver { padding: 16px 18px; border-radius: 14px; border: 1px solid var(--cor); background: color-mix(in srgb, var(--cor) 10%, var(--sup)); display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: baseline; }
+.bt-ver b { font-size: 19px; }
+.bt-ver span { color: var(--tx2); font-size: 13.5px; }
+.bt-runs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 14px 0; }
+.bt-runs button { width: 34px; height: 34px; border-radius: 9px; cursor: pointer; font-weight: 700; color: var(--tx); background: var(--sup); border: 1px solid var(--linha2); box-shadow: inset 0 -3px 0 var(--cor); }
+.bt-runs button.ativo { outline: 2px solid var(--ac); outline-offset: 1px; }
+.bt-runs small { color: var(--tx3); margin-left: 6px; }
+.bt-arena { border-radius: 16px; overflow: hidden; border: 1px solid var(--linha); background: #1c2416; }
+.bt-arena canvas { display: block; width: 100%; height: clamp(240px, 46vw, 460px); --chao: #1d2617; }
+.bt-play { display: flex; align-items: center; gap: 8px; padding: 8px 10px; background: var(--sup); border-top: 1px solid var(--linha); }
+.bt-play input[type=range] { flex: 1; min-width: 60px; accent-color: var(--ac); }
+.bt-play button { cursor: pointer; border: 1px solid var(--linha2); background: var(--sup2); color: var(--tx); border-radius: 8px; padding: 5px 9px; font: 600 12.5px Inter, system-ui, sans-serif; }
+.bt-play button.ativo { background: var(--ac); color: var(--ac-tx); border-color: var(--ac); }
+.bt-tempo { font-size: 12.5px; color: var(--tx2); min-width: 66px; text-align: right; }
+.bt-res-grade { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 18px; margin-top: 18px; }
+.bt-res-grade h4, .bt-duelos h4 { margin: 16px 0 8px; font-size: 14px; color: var(--tx2); font-weight: 600; }
+.bt-tab td:first-child { color: var(--tx2); }
+.bt-tab td small { color: var(--tx3); }
+.bt-graf { width: 100%; height: 150px; display: block; background: var(--sup); border: 1px solid var(--linha); border-radius: 12px; }
+.bt-graf .eixo { stroke: var(--linha2); }
+.bt-graf-leg { display: flex; justify-content: space-between; font-size: 12px; color: var(--tx3); margin-top: 4px; }
+.bt-duelos { display: flex; flex-direction: column; gap: 10px; }
+.bt-du { display: flex; gap: 12px; padding: 12px; border-radius: 12px; background: var(--sup); border: 1px solid var(--linha); border-left: 3px solid var(--cor); }
+.bt-du .iu { width: 52px; height: 52px; border-radius: 10px; flex: none; }
+.bt-du div { display: flex; flex-direction: column; gap: 3px; font-size: 13.5px; }
+.bt-du b { font-size: 15px; }
+.bt-aviso { margin-top: 18px; padding: 12px 16px; border-radius: 12px; border: 1px solid var(--linha); background: var(--sup); font-size: 13.5px; color: var(--tx2); }
+.bt-aviso summary { cursor: pointer; color: var(--tx); font-weight: 600; }
+/* modelo B: barra de força no lugar do replay */
+.bt-forca { padding: 16px 18px; border-radius: 16px; background: var(--sup); border: 1px solid var(--linha); }
+.bt-forca-barra { display: flex; height: 18px; border-radius: 999px; overflow: hidden; background: var(--sup2); }
+.bt-forca-barra i { display: block; height: 100%; transition: width .4s ease; }
+.bt-forca-txt { display: flex; justify-content: space-between; gap: 10px; margin-top: 10px; font-size: 13.5px; font-weight: 600; text-align: center; }
+.bt-forca-txt b { font-size: 16px; color: var(--tx); }
+body[data-modelo="b"] .bt-res-grade { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+/* escolher unidade */
+.bt-modal { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; padding: 16px; background: rgba(0,0,0,.6); backdrop-filter: blur(3px); }
+.bt-caixa { width: min(760px, 100%); max-height: 86vh; display: flex; flex-direction: column; border-radius: 16px; background: var(--bg); border: 1px solid var(--linha2); box-shadow: var(--sombra); }
+.bt-caixa-topo { display: flex; gap: 8px; padding: 12px; border-bottom: 1px solid var(--linha); }
+.bt-caixa-topo input { flex: 1; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--linha2); background: var(--campo); color: var(--tx); font: 500 15px Inter, system-ui, sans-serif; }
+.bt-fechar { width: 40px; border: 1px solid var(--linha2); border-radius: 10px; background: var(--sup); color: var(--tx); font-size: 20px; cursor: pointer; }
+.bt-grade { overflow: auto; padding: 4px 12px 14px; }
+.bt-grupo h4 { margin: 12px 0 8px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--tx3); }
+.bt-grupo > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+.bt-grupo button { display: flex; align-items: center; gap: 8px; padding: 6px; border-radius: 10px; border: 1px solid var(--linha); background: var(--sup); color: var(--tx); cursor: pointer; text-align: left; font: 500 13px Inter, system-ui, sans-serif; }
+.bt-grupo button:hover { border-color: var(--ac); }
+.bt-grupo .iu { width: 36px; height: 36px; border-radius: 8px; flex: none; }
+@media (max-width: 960px) {
+  .bt-frente { grid-template-columns: minmax(0, 1fr); }
+  .bt-vs span { width: 44px; height: 44px; margin: -6px 0; }
+  .bt-res-grade, body[data-modelo="b"] .bt-res-grade { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 420px) {
+  .bt-ex { padding: 14px; }
+  .bt-unid .iu { width: 40px; height: 40px; }
+  .bt-runs button { width: 30px; height: 30px; }
+}
