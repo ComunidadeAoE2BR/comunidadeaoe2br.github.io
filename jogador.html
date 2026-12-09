@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jogador · AoE2 BR</title>
+<meta name="description" content="Perfil do jogador no AoE2 BR: rating, partidas de hoje, histórico com mapa, civ e adversários, e o replay de cada partida pra baixar.">
+<meta name="theme-color" content="#0d0e12">
+<script>(function(){try{var t=localStorage.getItem("tema");}catch(e){}if(t!=="claro"&&t!=="escuro")t=matchMedia("(prefers-color-scheme: light)").matches?"claro":"escuro";document.documentElement.dataset.tema=t;})();</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<script src="i18n.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="pro.css">
+</head>
+<body data-pagina="jogador">
+
+<header class="topo">
+  <a class="marca" href="index.html"><img src="img/jogo/icone-aoe2.png" alt=""><span>AoE2 BR<small>comunidade brasileira de Age of Empires II</small></span></a>
+  <div class="topo-dir">
+  <nav>
+    <a href="index.html">← Início</a>
+    <a href="index.html#ranking">Ranking</a>
+    <a href="index.html#builds">Builds</a>
+    <a href="aldeoes.html">Aldeões</a>
+    <a href="batalha.html">Batalha</a>
+  </nav>
+  <div id="idioma" class="idioma"></div>
+  <button class="tema-bt" id="tema-bt" type="button" aria-label="Trocar entre tema escuro e claro" title="Tema escuro / claro"><span class="lua">☾</span><span class="sol">☀</span></button>
+  </div>
+</header>
+
+<main>
+<section id="jogador" class="bloco pagina-calc">
+  <div id="jg" class="jg"><p class="nota">Carregando…</p></div>
+</section>
+</main>
+
+<footer class="rodape">
+  <img class="rodape-logo" src="img/logo-aoe2.webp" alt="Age of Empires II">
+  <p class="miudo">Partidas: aoe2companion · replays: servidor oficial do jogo (Age of Empires).<br>
+  Projeto de fãs, feito pela comunidade. Age of Empires é marca da Microsoft; sem vínculo oficial.</p>
+</footer>
+
+<script>traduzirPagina();</script>
+<script src="config.js"></script>
+<script src="jogador.js"></script>
+<script src="reel.js"></script>
+</body>
+</html>

@@ -8,7 +8,7 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const hora = () => new Date().toLocaleTimeString(window.LOCALE || "pt-BR", { hour: "2-digit", minute: "2-digit" });
   const nf = (n) => Number(n).toLocaleString(window.LOCALE || "pt-BR");
-  const perfil = (id) => `https://www.aoe2companion.com/profile/${id}`;
+  const perfil = (id) => `jogador.html?id=${id}`;   // perfil do jogador dentro do site (partidas e replays)
   const visivel = () => document.visibilityState === "visible";
 
   async function pegar(url) {
@@ -219,7 +219,7 @@
     return `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms">
       <td class="pos ${cls}">${pos}</td>
       <td class="col-var">${htmlVar(v.pos)}</td>
-      <td class="jogador">${avatar(p.profileId, p.name)}${flag}<a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a> ${streak}</td>
+      <td class="jogador">${avatar(p.profileId, p.name)}${flag}<a href="${perfil(p.profileId)}">${esc(p.name)}</a> ${streak}</td>
       <td>${cla}</td>
       <td class="rating">${p.rating}</td>
       <td class="col-var hide-sm">${htmlVar(v.elo, "elo")}</td>
@@ -259,7 +259,7 @@
     $("#podio").innerHTML = ordem.map((p, i) => {
       const lugar = qual === "mundo" ? p.rank : p.rankCountry;
       const img = avatares[i] ? `<img src="${esc(avatares[i])}" alt="" loading="lazy">` : `<span class="ini">${esc(p.name.slice(0, 2))}</span>`;
-      return `<div class="degrau p${lugar}"><a href="${perfil(p.profileId)}" target="_blank" rel="noopener">
+      return `<div class="degrau p${lugar}"><a href="${perfil(p.profileId)}">
         ${lugar === 1 ? '<span class="coroa">👑</span>' : ""}${img}
         <span class="nome">${qual === "mundo" ? bandeira(p.country) + " " : ""}${esc(p.name)}</span><span class="r">${p.rating}</span><br><span class="lugar">${qual === "mundo" ? t("{n}º do mundo", { n: lugar }) : t("{n}º do Brasil", { n: lugar })}</span></a></div>`;
     }).join("");
@@ -381,7 +381,7 @@
   function htmlJog(p) {
     const civ = p.civImageUrl ? `<img src="${esc(p.civImageUrl)}" alt="${esc(p.civName)}" title="${esc(p.civName)}" loading="lazy">` : "";
     const foto = p.avatarHash && p.avatarHash !== PADRAO ? `<img class="av" src="https://avatars.akamai.steamstatic.com/${esc(p.avatarHash)}_medium.jpg" alt="" loading="lazy">` : avatar(p.profileId, p.name).replace(' data-pid="' + p.profileId + '"', "");
-    return `<div class="jog ${p.country === "br" ? "br" : ""}">${civ}${foto}<span class="n">${bandeira(p.country)} <a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a></span><span class="rt">${p.rating ?? ""}</span></div>`;
+    return `<div class="jog ${p.country === "br" ? "br" : ""}">${civ}${foto}<span class="n">${bandeira(p.country)} <a href="${perfil(p.profileId)}">${esc(p.name)}</a></span><span class="rt">${p.rating ?? ""}</span></div>`;
   }
   function desenharJogando() {
     const lista = partidas.filter((m) => modoDe(m) === modo);
@@ -562,7 +562,7 @@
     if (c && c.fixo) {
       box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)}${c.cidade ? " · " + esc(c.cidade) : ""} · ${t("clã da comunidade")}</span></h3>
         <p>${t("Joga mais em time e no lobby, por isso não entra na contagem do ranked 1v1. Membros:")}</p>
-        <ul class="membros-fixos">${c.lista.map(([id, n]) => `<li>${avatar(id, n)}<a href="${perfil(id)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("")}</ul>`;
+        <ul class="membros-fixos">${c.lista.map(([id, n]) => `<li>${avatar(id, n)}<a href="${perfil(id)}">${esc(n)}</a></li>`).join("")}</ul>`;
       carregarAvatares();
       if (!silencioso) box.scrollIntoView({ block: "nearest", behavior: "smooth" });
       return;
@@ -575,13 +575,13 @@
     box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)} · ${lista ? t("{a} ativos de {n} membros", { a: c.membros.length, n: lista.length }) : t("{a} ativos de {n} no ranking", { a: c.membros.length, n: c.todos })} · ${t("média {m}", { m: c.media })}</span></h3>
       <div class="tabela-wrap"><table class="tabela"><thead><tr><th>BR</th><th>${t("Jogador")}</th><th>Rating</th><th class="hide-sm">${t("Pico")}</th><th class="hide-sm">${t("V / D")}</th><th class="hide-sm">${t("Última")}</th></tr></thead><tbody>
       ${c.membros.map((e, i) => { const p = e.p; return p ? `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms"><td class="pos">${p.rankCountry}</td>
-        <td class="jogador">${avatar(p.profileId, p.name)}<a href="${perfil(p.profileId)}" target="_blank" rel="noopener">${esc(p.name)}</a></td>
+        <td class="jogador">${avatar(p.profileId, p.name)}<a href="${perfil(p.profileId)}">${esc(p.name)}</a></td>
         <td class="rating">${p.rating}</td><td class="hide-sm">${p.maxRating ?? ""}</td>
         <td class="hide-sm">${p.wins} / ${p.losses}</td><td class="hide-sm">${quando(p.lastMatchTime)}</td></tr>` : `<tr style="animation-delay:${Math.min(i, 30) * 18}ms"><td class="pos">–</td>
-        <td class="jogador">${avatar(e.profileId, e.name)}<a href="${perfil(e.profileId)}" target="_blank" rel="noopener">${esc(e.name)}</a></td>
+        <td class="jogador">${avatar(e.profileId, e.name)}<a href="${perfil(e.profileId)}">${esc(e.name)}</a></td>
         <td class="rating">${e.rt} <small class="so-time">${t("time")}</small></td><td class="hide-sm"></td>
         <td class="hide-sm"></td><td class="hide-sm">${quando(e.t)}</td></tr>`; }).join("")}
-      </tbody></table></div>${outros.length ? `<p class="outros-membros"><b>Demais membros:</b> ${outros.map(([id, n]) => `<a href="${perfil(id)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" · ")}</p>` : ""}`;
+      </tbody></table></div>${outros.length ? `<p class="outros-membros"><b>Demais membros:</b> ${outros.map(([id, n]) => `<a href="${perfil(id)}">${esc(n)}</a>`).join(" · ")}</p>` : ""}`;
     carregarAvatares();
     if (!silencioso) box.scrollIntoView({ block: "nearest", behavior: "smooth" });
   }
