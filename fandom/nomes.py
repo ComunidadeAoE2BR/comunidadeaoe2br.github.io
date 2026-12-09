@@ -5,7 +5,7 @@ oficiais(idioma) -> {nome_en: nome_no_idioma}
 achados(texto_en, tabela) -> nomes EN presentes no texto (o mais longo primeiro, sensível a maiúscula, palavra inteira)
 Rodar: python fandom/nomes.py  -> grava fandom/nomes-<idioma>.json (tabela pro co-capitão e pras páginas)
 """
-import os, io, json, re, functools
+import os, io, json, re, functools, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 DATA = "C:/wikillm/raw/data/aoe2techtree/data.json"
@@ -129,7 +129,18 @@ def glossario(textos_en, idioma):
     return dict(sorted(g.items()))
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and sys.argv[1:2] == ["glossario"]:
+    # python fandom/nomes.py glossario <idioma> civ/franks unidade/38 ...  -> glossário (JSON) só desses arquivos
+    lg, quais = sys.argv[2], sys.argv[3:]
+    textos = []
+    for q in quais:
+        d = json.load(io.open(os.path.join(AQUI, "en", q + ".json"), encoding="utf-8"))
+        for k, v in d.items():
+            if k in ("tipo", "titulo", "url"): continue
+            for x in v: textos += x["itens"] if isinstance(x, dict) else [x]
+    sys.stdout.reconfigure(encoding="utf-8")
+    print(json.dumps(glossario(textos, lg), ensure_ascii=False, indent=0))
+elif __name__ == "__main__":
     for lg in IDIOMAS:
         with io.open(os.path.join(AQUI, "nomes-%s.json" % lg), "w", encoding="utf-8", newline="\n") as f:
             t = oficiais(lg)

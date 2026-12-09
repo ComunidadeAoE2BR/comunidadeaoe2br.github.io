@@ -94,7 +94,35 @@ def _um_idioma(lg, tam):
         conferir.main([lg])                       # atualiza disponivel.json do idioma inteiro
 
 
+def pacotes(lg, max_chars):
+    """Pendentes do idioma em pacotes de até max_chars de inglês (pra dividir entre tradutores)."""
+    out, atual, n = [], [], 0
+    for q in pendentes(lg):
+        t = os.path.getsize(os.path.join(AQUI, "en", q + ".json"))
+        if atual and n + t > max_chars: out.append(atual); atual, n = [], 0
+        atual.append(q); n += t
+    if atual: out.append(atual)
+    return out
+
+
+def marcar(lg):
+    """Registra no estado o hash do en de cada tradução que passa no conferidor; atualiza disponivel.json."""
+    e, ruins, n = estado(lg), set(traduzir.reprovados(lg)), 0
+    for q in todos():
+        if os.path.exists(os.path.join(AQUI, lg, q + ".json")) and q not in ruins and e.get(q) != hash_en(q):
+            e[q] = hash_en(q); n += 1
+    grava_estado(lg, e)
+    conferir.main([lg])
+    return n
+
+
 def main(argv):
+    if argv[:1] == ["--pacotes"]:          # python fandom/lote.py --pacotes pt 150000
+        print(json.dumps(pacotes(argv[1], int(argv[2]))))
+        return 0
+    if argv[:1] == ["--marcar"]:           # python fandom/lote.py --marcar pt   (depois que outro tradutor gravou)
+        for lg in argv[1].split(","): log(lg, "marcados", marcar(lg), "| pendentes", len(pendentes(lg)))
+        return 0
     tam = 20
     if "--lote" in argv:
         i = argv.index("--lote"); tam = int(argv[i + 1]); del argv[i:i + 2]
