@@ -1,0 +1,114 @@
+"""Nomes oficiais do jogo (civs, unidades, prédios, techs) em cada idioma do site.
+Fonte: aoe2techtree (data.json + locales em batalha/_cache/). Chave do texto: LanguageNameId + 9000 (unidade e prédio)
+ou + 10000 (tech); civ = texto entre 10200 e 10400 cujo inglês é o nome da civ.
+oficiais(idioma) -> {nome_en: nome_no_idioma}
+achados(texto_en, tabela) -> nomes EN presentes no texto (o mais longo primeiro, sensível a maiúscula, palavra inteira)
+Rodar: python fandom/nomes.py  -> grava fandom/nomes-<idioma>.json (tabela pro co-capitão e pras páginas)
+"""
+import os, io, json, re, functools
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+DATA = "C:/wikillm/raw/data/aoe2techtree/data.json"
+LOC = os.path.join(AQUI, "..", "batalha", "_cache")
+IDIOMAS = ["pt", "en", "es", "de", "fr", "tr", "zh", "zh-tw"]
+COD = {"pt": "br", "en": "en", "es": "es", "de": "de", "fr": "fr", "tr": "tr", "zh": "zh", "zh-tw": "tw"}
+
+
+def _limpa(nome, lang):
+    nome = re.sub(r"-\s*<br>\s*(?=[a-zà-ÿ])", "", nome)
+    nome = re.sub(r"-\s*<br>\s*", "-", nome)
+    if lang == "de":
+        nome = re.sub(r"\s*<br>\s*(?=[a-zäöüß])(?!für\b|f\.)", "", nome)
+    nome = re.sub(r"\s*<br>\s*", "" if lang.startswith("zh") else " ", nome)
+    nome = re.sub(r"<[^>]+>", "", nome)
+    return re.sub(r"\s+", "" if lang.startswith("zh") else " ", nome).strip()
+
+
+@functools.lru_cache(None)
+def _ids():
+    D = json.load(io.open(DATA, encoding="utf-8"))
+    civs = set(D["civs"])
+    out = []                                    # (chave do texto, tipo)
+    en = json.load(io.open(os.path.join(LOC, "en.json"), encoding="utf-8"))
+    for k, v in en.items():
+        if 10200 <= int(k) < 10400 and v in civs: out.append((k, "civ"))
+    out += [(k, "era") for k in D["age_names"]["base"]]                 # Dark Age ... Imperial Age
+    for tipo, soma in (("Unit", 9000), ("Building", 9000), ("Tech", 10000)):
+        for x in D["data"][tipo].values():
+            if x.get("LanguageNameId"): out.append((str(x["LanguageNameId"] + soma), tipo))
+    return out
+
+
+@functools.lru_cache(None)
+def oficiais(idioma):
+    en = json.load(io.open(os.path.join(LOC, "en.json"), encoding="utf-8"))
+    st = json.load(io.open(os.path.join(LOC, COD[idioma] + ".json"), encoding="utf-8"))
+    t = {}
+    for k, _tipo in _ids():
+        a, b = en.get(k), st.get(k)
+        if not a or not b: continue
+        a, b = _limpa(a, "en"), _limpa(b, idioma)
+        if len(a) < 3 or a in t: continue
+        t[a] = b
+    return t
+
+
+def por_extenso(nome_en, tabela):
+    """Nome oficial pra usar no texto corrido. O jogo abrevia alguns ("Lançador de M. de Elite"): aí vale o nome
+    da unidade base ("Elite Throwing Axeman" -> "Lançador de Machado"); sem base, None (não se cobra)."""
+    of = tabela.get(nome_en)
+    if not of or "." not in of: return of
+    if nome_en.startswith("Elite ") and nome_en[6:] in tabela and "." not in tabela[nome_en[6:]]:
+        return tabela[nome_en[6:]]
+    return None
+
+
+def nome_texto(nome_en, tabela):
+    """Nome pra mostrar (página e glossário do co-capitão): o oficial, mas sem a abreviação do botão do jogo.
+    "Elite Throwing Axeman" em pt: "Lançador de M. de Elite" -> "Lançador de Machado de Elite" (o "de Elite"
+    sai do par Skirmisher/Elite Skirmisher do mesmo idioma)."""
+    of = tabela.get(nome_en)
+    if not of or "." not in of: return of
+    base = por_extenso(nome_en, tabela)
+    a, b = tabela.get("Skirmisher"), tabela.get("Elite Skirmisher")
+    if base and nome_en.startswith("Elite ") and a and b and a in b:
+        return b.replace(a, base, 1)
+    return of
+
+
+def _padrao(tabela):
+    var = {}
+    for n in tabela:
+        var[n] = n
+        if n.endswith("man"): var[n[:-3] + "men"] = n          # Throwing Axemen
+        if n.endswith("y") and not n.endswith("ey"): var[n[:-1] + "ies"] = n   # Light Cavalries
+    formas = sorted(var, key=len, reverse=True)
+    return var, re.compile(r"(?<![\w-])(" + "|".join(re.escape(n) for n in formas) + r")(?:s|es)?(?![\w-])")
+
+
+_cache_pad = {}
+def achados(texto, tabela):
+    """Nomes EN no texto, na ordem; o mais longo ganha (Teutonic Knight não conta Knight). Aceita plural."""
+    p = _cache_pad.get(id(tabela))
+    if p is None: p = _cache_pad[id(tabela)] = _padrao(tabela)
+    var, rx = p
+    return [var[m.group(1)] for m in rx.finditer(texto)]
+
+
+def glossario(textos_en, idioma):
+    """{nome EN: nome oficial por extenso} dos nomes que aparecem nos textos (o mesmo que o conferidor cobra)."""
+    te, tab = oficiais("en"), oficiais(idioma)
+    g = {}
+    for t in textos_en:
+        for n in achados(t, te):
+            of = nome_texto(n, tab)
+            if of: g[n] = of
+    return dict(sorted(g.items()))
+
+
+if __name__ == "__main__":
+    for lg in IDIOMAS:
+        with io.open(os.path.join(AQUI, "nomes-%s.json" % lg), "w", encoding="utf-8", newline="\n") as f:
+            t = oficiais(lg)
+            json.dump({k: nome_texto(k, t) for k in sorted(t)}, f, ensure_ascii=False, indent=0)
+    print("ok", {lg: len(oficiais(lg)) for lg in IDIOMAS})
