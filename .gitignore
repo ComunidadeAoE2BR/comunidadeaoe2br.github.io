@@ -3,3 +3,6 @@ __pycache__/
 .previa/
 batalha/_cache/
 fandom/_cache/
+fandom/disponivel.lock
+fandom/disponivel.json.tmp
+fandom/lote-*.log

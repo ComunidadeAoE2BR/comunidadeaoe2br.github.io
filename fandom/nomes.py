@@ -43,14 +43,37 @@ def _ids():
 def oficiais(idioma):
     en = json.load(io.open(os.path.join(LOC, "en.json"), encoding="utf-8"))
     st = json.load(io.open(os.path.join(LOC, COD[idioma] + ".json"), encoding="utf-8"))
-    t = {}
+    t, abrev = {}, []
     for k, _tipo in _ids():
         a, b = en.get(k), st.get(k)
         if not a or not b: continue
         a, b = _limpa(a, "en"), _limpa(b, idioma)
         if len(a) < 3 or a in t: continue
-        t[a] = b
+        m = re.match(r"^(E|H)\. (.+)$", a)           # o próprio inglês do botão vem abreviado: "H. Mounted Crossbowman"
+        if m: abrev.append((m.group(1), m.group(2), b))
+        else: t[a] = b
+    # "Elite X" / "Heavy X" por extenso, no padrão do idioma (tirado de Skirmisher e Camel Rider)
+    padrao = {"E": ("Elite ", "Skirmisher", "Elite Skirmisher"), "H": ("Heavy ", "Camel Rider", "Heavy Camel Rider")}
+    for letra, base, b in abrev:
+        pre, x, y = padrao[letra]
+        nome = pre + base
+        if nome in t: continue
+        if base in t and t.get(x) and t.get(y) and t[x] in t[y]:
+            t[nome] = t[y].replace(t[x], t[base], 1)
+        else:
+            t[nome] = b
+    # unidades cujo LanguageNameId não segue a regra (Ratha): acha pelo texto em inglês
+    for nome in _unidades_simulador():
+        if nome in t: continue
+        k = next((k for k, v in en.items() if 14000 <= int(k) < 15000 and _limpa(v, "en") == nome), None)
+        if k and st.get(k): t[nome] = _limpa(st[k], idioma)
     return t
+
+
+@functools.lru_cache(None)
+def _unidades_simulador():
+    s = io.open(os.path.join(AQUI, "..", "batalha", "dados.js"), encoding="utf-8").read()
+    return [u["n"] for u in json.loads(s[s.index("{"):s.rindex("}") + 1])["unidades"].values()]
 
 
 def por_extenso(nome_en, tabela):

@@ -40,6 +40,13 @@ for d, nome in ((f, "Franks"), (k, "Knight")):
         for marca in ("[1]", "{{", "}}", "<", " ", "​", "�", "[edit]", "Description"):
             ok(marca not in t, "%s: %r em %r" % (nome, marca, t[:80]))
         ok(t == t.strip() and t, "%s: texto vazio/espaços %r" % (nome, t[:40]))
+# nada que aponte pra galeria/imagens da Fandom (a página não mostra)
+import re
+for d, nome in ((f, "Franks"), (k, "Knight")):
+    for t in textos(d):
+        ok(not re.search(r"galler|render|such as this|pictured", t, re.I), "%s: cita galeria/imagem: %r" % (nome, t[:120]))
+ok(any("polearms" in t for t in k["trivia"]), "Knight: tirou a curiosidade inteira em vez da frase")
+ok(any("Carolingian cross" in t for t in f["trivia"]), "Franks: tirou a curiosidade inteira")
 ok(f["url"] == "https://ageofempires.fandom.com/wiki/Franks", f["url"])
 
 if falhas:

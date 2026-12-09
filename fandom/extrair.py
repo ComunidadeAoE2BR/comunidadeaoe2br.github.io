@@ -32,6 +32,18 @@ def limpa(s):
     return s.strip()
 
 
+def sem_galeria(s):
+    """Tira o que aponta pra galeria/imagens da Fandom, que a página não mostra; o resto da frase fica.
+    "(a render of the Knight is seen in the gallery below)" sai inteiro; "etc. as depicted in gallery" perde a
+    referência; "imitating graphic art such as this and this" (links pra imagens) sai até o ponto."""
+    s = re.sub(r",?\s*(?:as )?(?:depicted|shown|seen|pictured) (?:in|on) (?:the )?gallery(?: below| above)?", "", s, flags=re.I)
+    s = re.sub(r"\s*\([^()]*\b(?:gallery|render|pictured|screenshot)\b[^()]*\)", "", s, flags=re.I)
+    s = re.sub(r",[^,.]*\bsuch as this(?: and this)?(?=\.)", "", s, flags=re.I)
+    frases = re.split(r"(?<=[.!?])\s+", s)
+    frases = [f for f in frases if not re.search(r"\bgaller(?:y|ies)\b|\bpictured\b", f, re.I)]
+    return limpa(" ".join(frases))
+
+
 # subárvores que não viram texto
 def _pula(tag, a):
     cl = set((a.get("class") or "").split())
@@ -149,23 +161,44 @@ def secoes(html_txt, tipo, titulo=""):
             if papel in ("p", "citacao", "li"): d["historia"].append(txt)
         elif h2 == "Trivia":
             if papel in ("li", "p"): d["trivia"].append(txt)
+    for k in ("visao", "historia", "trivia"):
+        d[k] = [x for x in map(sem_galeria, d[k]) if x]
+    for c in d["changelog"]:
+        c["itens"] = [x for x in map(sem_galeria, c["itens"]) if x]
     if tipo != "civ": del d["bonus"]
     return d
 
 
 def extrai_tudo():
+    """Regrava fandom/en/ a partir do cache. Várias unidades na mesma página da Fandom (Knight/Elite..., redirecionadas):
+    só uma vira arquivo (a de nome igual ao título, senão a de id menor) e as outras vão pra fandom/alias.json
+    {"unidade/<id>": "unidade/<id da página>"}, que a página segue."""
     tit = json.load(io.open(os.path.join(AQUI, "titulos.json"), encoding="utf-8"))
-    n = 0
+    s = io.open(os.path.join(AQUI, "..", "batalha", "dados.js"), encoding="utf-8").read()
+    nomes_u = {k: u["n"] for k, u in json.loads(s[s.index("{"):s.rindex("}") + 1])["unidades"].items()}
+    n, alias = 0, {}
     for tipo, mapa in (("civ", tit["civ"]), ("unidade", tit["unidade"])):
         os.makedirs(os.path.join(AQUI, "en", tipo), exist_ok=True)
+        por_titulo = {}
         for chave, titulo in mapa.items():
-            arq = arquivo_cache(titulo or "")
-            if not titulo or not os.path.exists(arq): continue
+            if titulo: por_titulo.setdefault(titulo, []).append(chave)
+        for titulo, chaves in por_titulo.items():
+            base = titulo.replace(" (Age of Empires II)", "")
+            chaves.sort(key=lambda c: (nomes_u.get(c) != base, int(c) if c.isdigit() else 0, c))
+            chave = chaves[0]
+            for outra in chaves[1:]:
+                alias["%s/%s" % (tipo, outra)] = "%s/%s" % (tipo, chave)
+                velho = os.path.join(AQUI, "en", tipo, outra + ".json")
+                if os.path.exists(velho): os.remove(velho)
+            arq = arquivo_cache(titulo)
+            if not os.path.exists(arq): continue
             h = json.load(io.open(arq, encoding="utf-8"))["parse"]["text"]["*"]
             d = secoes(h, tipo, titulo)
             with io.open(os.path.join(AQUI, "en", tipo, chave + ".json"), "w", encoding="utf-8", newline="\n") as f:
                 json.dump(d, f, ensure_ascii=False, indent=1)
             n += 1
+    with io.open(os.path.join(AQUI, "alias.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(dict(sorted(alias.items())), f, ensure_ascii=False, indent=1)
     return n
 
 

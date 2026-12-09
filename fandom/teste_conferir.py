@@ -59,6 +59,15 @@ ok(conferir._acha("骑士", "游侠", True) is None, "zh: achou nome que não es
 ok(conferir._acha("Franklar", "Frank uygarlık simgesi", False) is not None, "tr: Frank (adjetivo de Franklar) não aceito")
 ok(conferir._acha("İmparatorluk Çağı", "Kale Çağı'nda 15%/25% daha ucuz", False) is None, "tr: Kale Çağı passou por İmparatorluk Çağı")
 
+# toda unidade do simulador tem nome em todos os idiomas, sem abreviação do botão do jogo
+B = json.loads((lambda s: s[s.index("{"):s.rindex("}") + 1])(io.open(os.path.join(AQUI, "..", "batalha", "dados.js"), encoding="utf-8").read()))
+for lg in nomes.IDIOMAS:
+    t = nomes.oficiais(lg)
+    sem = [u["n"] for u in B["unidades"].values() if u["n"] not in t]
+    ok(not sem, "%s sem nome: %r" % (lg, sem))
+ok(pt.get("Heavy Mounted Crossbowman", "").startswith("Besteiro Montado") and not pt.get("Heavy Mounted Crossbowman", "").endswith("."), "pt HMC: %r" % pt.get("Heavy Mounted Crossbowman"))
+ok(pt.get("Elite Composite Bowman") == "Arqueiro de Arco Composto de Elite", "pt ECB: %r" % pt.get("Elite Composite Bowman"))
+
 # CLI: cópia do en em en passa (sai 0)
 r = subprocess.run([sys.executable, os.path.join(AQUI, "conferir.py"), "en"], capture_output=True, text=True, encoding="utf-8")
 ok(r.returncode == 0, "conferir.py en saiu %d: %s" % (r.returncode, r.stdout[-300:]))

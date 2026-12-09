@@ -22,10 +22,10 @@
   async function json(url) { const r = await fetch(url); if (!r.ok) throw new Error(r.status); return r.json(); }
   // texto da Fandom no idioma da página; sem ele, o inglês (com aviso); sem os dois, null
   // (fandom/disponivel.json lista só o que passou no conferidor: nada de pedir arquivo que não existe)
-  let DISP = {};
+  let DISP = {}, ALIAS = {};   // alias.json: unidade de elite que usa a página da base na wiki
   const tem = (lg, k) => (DISP[lg] || []).includes(k);
   async function texto(tipo, x) {
-    const k = `${tipo}/${x}`;
+    const k = ALIAS[`${tipo}/${x}`] || `${tipo}/${x}`;
     for (const lg of L === "en" ? ["en"] : [L, "en"]) {
       if (tem(lg, k)) try { return { d: await json(`fandom/${lg}/${k}.json`), ingles: lg !== L }; } catch {}
     }
@@ -125,7 +125,7 @@
   }
 
   async function iniciar() {
-    [NOMES, DISP] = await Promise.all([json(`fandom/nomes-${L}.json`).catch(() => ({})), json("fandom/disponivel.json").catch(() => ({}))]);
+    [NOMES, DISP, ALIAS] = await Promise.all([`fandom/nomes-${L}.json`, "fandom/disponivel.json", "fandom/alias.json"].map((u) => json(u).catch(() => ({}))));
     const c = CIVS.find((x) => x.toLowerCase() === (q.get("c") || "").toLowerCase());
     const u = q.get("u");
     if (pg === "civ" && c) return paginaCiv(c);

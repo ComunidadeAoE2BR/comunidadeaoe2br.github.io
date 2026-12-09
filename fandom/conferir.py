@@ -9,7 +9,7 @@ Sai 0 só se todos passarem. Regras, por arquivo:
 - zh/zh-tw: sem espaço entre caracteres chineses; zh-tw não pode ser cópia do zh.
 Grava fandom/disponivel.json: aprovado entra, reprovado sai (a página só mostra o que está lá).
 """
-import os, sys, io, json, re, glob, unicodedata
+import os, sys, io, json, re, glob, unicodedata, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nomes
 
@@ -143,9 +143,22 @@ def main(argv):
             for x in p: print("   -", x)
         else:
             print("ok", rel); lista.add(tipo + "/" + nome[:-5])
-    disp[idioma] = sorted(lista)
-    with io.open(os.path.join(AQUI, "disponivel.json"), "w", encoding="utf-8", newline="\n") as f:
-        json.dump(dict(sorted(disp.items())), f, ensure_ascii=False, indent=1)
+    # vários idiomas rodam em paralelo: relê e grava só a linha deste idioma, com trava
+    trava = os.path.join(AQUI, "disponivel.lock")
+    for _ in range(600):
+        try: fd = os.open(trava, os.O_CREAT | os.O_EXCL); break
+        except FileExistsError: time.sleep(0.1)
+    else: fd = None                                    # trava esquecida há 60 s: segue
+    try:
+        disp = _disponivel(); disp[idioma] = sorted(lista)
+        tmp = os.path.join(AQUI, "disponivel.json.tmp")
+        with io.open(tmp, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(dict(sorted(disp.items())), f, ensure_ascii=False, indent=1)
+        os.replace(tmp, os.path.join(AQUI, "disponivel.json"))
+    finally:
+        if fd is not None: os.close(fd)
+        try: os.remove(trava)
+        except OSError: pass
     print("%d de %d arquivos passaram" % (len(arqs) - ruins, len(arqs)))
     return 1 if ruins else 0
 
