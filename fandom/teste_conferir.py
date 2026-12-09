@@ -79,6 +79,12 @@ _tab_en = nomes.oficiais("en"); _tab = nomes.oficiais("pt")
 ok(not conferir._item("Added in Knights of the Mediterranean.", "Adicionado em Knights of the Mediterranean.", "pt", "x", _tab_en, _tab), "titulo DLC")
 ok(conferir._item("Knights are strong.", "Os guerreiros são fortes.", "pt", "x", _tab_en, _tab), "titulo DLC")
 
+# turco: plural de composto com possessivo; House = dinastia
+ok(conferir._acha("Harp Fili", "Harp Filleri güçlüdür", False) is not None, "tr Harp Filleri")
+ok(conferir._acha("Bombardıman Topu", "Bombardıman Topları atar", False) is not None, "tr Topları")
+ok(conferir._acha("Harp Fili", "Harp gemisi", False) is None, "tr Harp gemisi negativo")
+ok(not conferir._item("Ruled by the House of Bagratuni.", "Bagratuni Hanedanı tarafından yönetildi.", "tr", "x", _tab_en, nomes.oficiais("tr")), "House of X")
+
 if falhas:
     print("FALHOU:"); [print(" -", x) for x in falhas]; sys.exit(1)
 print("PASS")

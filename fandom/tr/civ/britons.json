@@ -1,0 +1,107 @@
+{
+ "tipo": "civ",
+ "titulo": "Britons",
+ "url": "https://ageofempires.fandom.com/wiki/Britons",
+ "visao": [
+  "Britonlar, Age of Empires II'de Yüksek ile Geç Orta Çağ boyunca İngilizleri, Galleri ve Anglo-Normanları temsil eden, uzun menzilli yaya okçulara odaklanan bir Batı Avrupa medeniyetidir.",
+  "Torunları günümüzün İngiliz ve Gal ulusları olarak devam eder. İskoç ve İrlanda uluslarıyla (Keltlerin torunları) birlikte, Age of Empires III'te Britanya medeniyeti olarak yer alan birleşik bir krallık oluşturdular. Ayrıca Age of Empires IV'te İngilizler olarak görünürler. İngilizlerin erken Orta Çağ atalarını ise Age of Empires II'de The Viking Sagas genişlemesinden itibaren Saksonlar temsil eder.",
+  "Britonların ana üstünlükleri menzilli birimleridir; tartışmasız en iyi yaya okçulara sahiptirler. Yalnızca daha hızlı eğitilmekle kalmaz, ek menzile de sahiptirler; bu da onlara, özellikle iyi mikro yönetimle, Akıncılar ve Mancınıklar gibi karşıtlarına normalden çok daha güvenli biçimde saldırma imkânı verir. Daha sonra, okçularının (özel birimleri Uzun Yay Okçusu dahil) fazladan menzili, Zihgir'leri olmamasına rağmen geç oyun okçu birimlerine yaklaşmayı kötü bir üne kavuşturacak kadar zorlaştırır. Okçularına büyük yardım sağlayan Savaş Kurdu Katapultları, %100 isabet ve patlama hasarı nedeniyle tehlikelidir. Piyadeleri tamamen geliştirilebilir ve okçularını süvarilere karşı korumaya yardımcı olabilir. Donanmaları, Elit Toplu Kalyon dışında tam bir teknoloji ağacıyla sağlamdır. Savunma yapıları iyidir ve ekonomileri, erkenden çoban bonusu ve daha sonra daha ucuz Şehir Merkezleri sayesinde sağlamdır. Son olarak Briton Manastırı ortalamadır; Kurtarılma dahil üç teknoloji eksiktir.",
+  "Britonların bazı eksikleri vardır. Atlı birimleri çok zayıftır; Nesil ya da herhangi bir geç oyun geliştirmesi yoktur. Bu, takım bonuslarıyla biraz daha hızlı eğitilmelerine rağmen Zihgir'den de yoksun olan Atlı Okçularının potansiyelini zedeler. Katapultları harika olsa da Bombardıman Topu, Şahmerdan ve Kuşatma Mancınığı olmadığından Kuşatma Atölyesi birimleri sıradandır. Bu eksikler nedeniyle, daha uzun menzilli okçuları dışında, düşman Akıncılarına ve kuşatmasına karşı çözümleri Katapultlarla ya da piyadelerle sınırlıdır; ikisinin de hız sorunları vardır.",
+  "Genel olarak Britonların güçlü ve sade bir oyun planı vardır; bu da onları düşük seviyelerde harika bir seçim yapar."
+ ],
+ "bonus": [
+  "#uu",
+  "Uzun Yay Okçusu: Uzun menzilli yaya okçu.",
+  "#ut",
+  "Levazımcı: Yaya okçular +1 menzil, kuleler +2 saldırı.",
+  "Savaş Kurdu: Katapultlar patlama hasarı ve birimlere karşı %100 isabet kazanır.",
+  "#cb",
+  "Şehir Merkezleri Kale Çağı'ndan itibaren -%50 odun maliyetindedir.",
+  "Yaya okçular (Akıncılar hariç) Kale/İmparatorluk Çağı'nda +1/+2 menzile sahiptir.",
+  "Çobanlar %25 daha hızlı çalışır.",
+  "#tb",
+  "Okçuluk Binaları %10 daha hızlı çalışır."
+ ],
+ "historia": [
+  "Roma lejyonlarının 400 civarında Galya'ya (günümüz Fransa'sı) çekilmesinin ardından Britanya Adaları, neredeyse hiç yazılı kayıt bırakmayan ve birkaç yüzyıl süren çok karanlık bir döneme girdi. 400 yıllık Roma yönetimi altında var olan Romalı-Britanya kültürü, barbarların amansız istilaları ve göçleri altında ortadan kayboldu. Keltler İrlanda'dan geldi (Scotti adlı bir kabile ana adanın kuzey kısmına İskoçya adını verdi). Saksonlar ve Anglolar Almanya'dan, Frizyalılar günümüz Hollanda'sından, Jutlar da günümüz Danimarka'sından geldi. 600'e gelindiğinde Anglolar ve Saksonlar günümüz İngiltere'sinin çoğunu kontrol ediyordu. 800'e gelindiğinde yalnızca günümüz Galler'i, İskoçya ve Batı Cornwall büyük ölçüde Keltlerin elinde kalmıştı.",
+  "Yeni sakinlere Anglo-Saksonlar (Anglolar ve Saksonlardan) deniyordu. Anglolar yeni kültüre adını verdi (England, Angle-land'den gelir) ve beraberlerinde getirdikleri Cermen dili olan İngilizce, yerli Keltçenin ve daha önce getirilmiş Latincenin yerini aldı. Sonraki istilalara ve hatta daha sonraki bir tarihteki tam bir askeri fethe rağmen, en büyük Britanya adasının güney ve doğu kısımları o zamandan beri İngiltere (halkı ve dili de İngiliz) olarak anılmıştır. 865'te İngiltere'nin göreli barışı yeni bir istilayla paramparça oldu. Fransa'yı ve Almanya'yı yağmalayan Danimarkalı Vikingler büyük bir ordu kurup dikkatlerini İngilizlere çevirdi. 10 yıl içinde Anglo-Saksonların çoğu krallığı düştü ya da teslim oldu. Yalnızca \"Büyük\" olarak anılan tek İngiliz hükümdarı olan Alfred önderliğindeki Batı Saksonlar (günümüz Wessex'i) direndi. İngiltere, neredeyse 200 yıl boyunca Vikingler, Batı Saksonlar ve birkaç başka İngiliz krallığı arasında bölünmüş kaldı. Vikinglerin yarısına Danelaw (\"Danimarka hukuku altında\") deniyordu. Vikingler barışçıl kalmaları karşılığında Danegeld (\"Danimarkalının altını\") adı verilen büyük bir ödeme topladı. Danimarkalılar Hristiyan oldu ve giderek daha yerleşik hâle geldi. Zamanla İngilizler Danimarkalılara karşı döndü ve 954'te York'un son Viking kralı öldürüldü. İngiltere ilk kez Wessex'ten bir İngiliz kralının altında birleşti. 1066'da Witan (\"kralın konseyi\"), tacı Wessex Kontu'nun oğlu Harold'a teklif etti. Başkaları da tahtta hak iddia ediyordu: Norveç Kralı Harald Hardrada (\"sert hükümdar\" anlamına gelir) ve Normandiya Dükü William. Norveçli önce York yakınlarına çıkarma yaptı, ancak Stamford Köprüsü Muharebesi'nde Harold tarafından yenildi. Zaferin hemen ardından Harold, William ile Hastings'te karşılaşmak için ordusunu zorunlu yürüyüşle güneye götürdü. Muharebe bütün gün ileri geri gitti, ancak akşama doğru Harold gözüne isabet eden bir okla ölümcül şekilde yaralandı. Sonraki iki yıl boyunca artık \"Fatih\" olan William, İngiltere'yi fethini pekiştirdi. Orta Çağ'ın geri kalanında William'ın halefleri, Fransa'daki toprak varlıklarını genişletmek ya da savunmak için giriştikleri bir dizi çatışma ve savaşta kendilerini ve ülkelerini büyük ölçüde tükettiler. İngiltere ile Fransa arasındaki Yüz Yıl Savaşları, 1337'den 1453'e uzanan kesintili bir çatışmaydı. Savaş, aile içi evlilikler sayesinde bir İngiliz kralının Fransa tahtı üzerindeki hak iddiasıyla tetiklenmişti. Savaş aynı zamanda kârlı yün ticaretinin denetimi ve Fransa'nın İskoçya'nın bağımsızlığına verdiği destek yüzünden de yürütüldü. Savaşın ilk kısmında, genellikle İngiliz uzun yay okçularının süslü zırhlı Fransız şövalyelerinin kalabalıklarını uzun menzilden biçmesi sayesinde, olası görünmeyen ama kesin bir dizi İngiliz zaferi yaşandı. Ancak İngilizler savaşı sonuca bağlayamadı ve Fransızlar toparlandı. İlahi bir rehberliğe sahip olduğunu söyleyen köylü kızı Jeanne d'Arc'tan ilham alan Fransızlar karşı saldırıya geçti ve savaşı 1453'te Bordeaux'nun ele geçirilmesiyle bitirdi. İngilizlere anakarada yalnızca Calais kaldı (o da uzun süre değil)."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "(Elit) Uzun Yay Okçuları 19 saniyede eğitilir.",
+    "Takım bonusu: Okçuluk Binaları %20 daha hızlı çalışır."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "(Elit) Uzun Yay Okçularının Mızraklı Adamlara karşı +2 saldırı bonusu vardır.",
+    "Levazımcı eklendi, İmparatorluk Çağı'nda erişilebilir ve yalnızca kulelerin birincil okunu etkiler."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Toplu Kalyon teknoloji ağacına eklendi.",
+    "Ağır Akrep teknoloji ağacına eklendi.",
+    "Levazımcı Kale Çağı'nda erişilebilir.",
+    "Savaş Kurdu eklendi.",
+    "(Elit) Uzun Yay Okçuları 18 saniyede eğitilir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "4.8 yamasıyla Levazımcı kulelerin ikincil oklarını da etkiler."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Savaş Kurdu maliyeti arttı (500 odun, 250 altın → 800 odun, 400 altın).",
+    "Dünya Harikası, Aachen Katedrali'nden Chichester Katedrali'ne değiştirildi."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "66692 güncellemesiyle Britonlar Çarklı Vinç'e erişim kazanır.",
+    "81058 güncellemesiyle:",
+    "Takım bonusu: Okçuluk Binaları %10 daha hızlı çalışır.",
+    "Şehir Merkezi maliyet indiriminin onarım maliyetini düşürmemesi sorunu düzeltildi."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle Britonlar Gambesonlar'a erişim kazanır."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle (Ağır) Atlı Okçulara ve Arbalet Gücü'ne erişim kazanırlar, (Ağır) Okçu Süvarilere erişimi kaybederler."
+   ]
+  }
+ ],
+ "trivia": [
+  "Definitive Edition'daki Britonlar medeniyet simgesi, sonunda İngiltere'nin Kraliyet armasına dönüşen Anjuvin Hanedanı'nın armasına dayanır.",
+  "Definitive Edition'daki arayüz görseli Lancaster'ın Kırmızı Gülü'nü gösterir.",
+  "\"Britonlar\" ve \"Britanyalı\" ifadelerinin kullanımı tarihsel olarak yanlıştır; çünkü Orta Çağ'da böyle bir Britanya ulusu yoktu. Oyunda İskoçya Keltler tarafından temsil edildiğinden, doğru terim \"İngilizler\" olurdu.",
+  "Tarihsel olarak \"Britonlar\", Britanya'nın yerlisi olan, Kelt dilleriyle tanımlanan Cornwall ve Galler kültürel gruplarına işaret ediyordu.",
+  "Definitive Edition'da bu yanlış adlandırmalar kısmen düzeltildi: kampanya hizipleri için kullanılan \"Britanyalı\" sıfatı \"İngiliz\" olarak değiştirildi, ancak medeniyetin kendisi hâlâ \"Britonlar\" olarak anılıyor.",
+  "The Conquerors'ta Britonlar, 9 veya daha az medeniyetin erişebildiği özel olmayan hiçbir birime/teknolojiye erişimi olmayan tek medeniyettir.",
+  "Definitive Edition öncesinde Briton Dünya Harikası'nın görünümü, bilinmeyen nedenlerle aslında günümüz Almanya'sındaki bir simge yapı olan Aachen Katedrali'ne dayanıyordu.",
+  "Briton Kalesi (eskiden Batı Avrupa), İngiltere'nin Sussex kentindeki Bodiam Kalesi'ne benzer.",
+  "Senaryo Editörü'nde bulunan şu kahramanlar Britonlardan (İngilizlerden) esinlenmiştir: Bad Neighbor, Friar Tuck, God's Own Sling, Richard the Lionheart, Robin Hood, Sheriff of Nottingham, Sir John Fastolf, The Black Prince, Henry V, Henry II, Little John, Richard de Clare, Edward Longshanks, Gilbert de Clare ve Savaş Kurdu Katapultu.",
+  "Britonların tarihsel olarak İskoçya ve İrlanda'daki savaşlarında önemli rol oynayan ustaca at yetiştiriciliğiyle bilindiği söylenir, ancak Paladin'e ve Nesil'e erişimleri yoktur. Aynı zamanda hem Hüssar'dan hem de Paladin'den yoksun tek Batı Avrupa medeniyetidir.",
+  "Bu muhtemelen oyun dengesi amacıyla, güçlü okçu medeniyet bonuslarına, özel birimlerine ve tamamen geliştirilebilir Kışla birimlerine karşı net bir zayıflık yaratmak içindir.",
+  "Tarihsel olarak daha köklü bir açıklama, oyundaki Britonların özellikle Yüz Yıl Savaşları'ndaki İngiliz ordularını temsil etmesi olabilir: bu ordular çoğu zaman az süvari kullanır ya da hiç kullanmazdı; ağırlıklı olarak daha az sayıda ağır piyadenin (yani atından inmiş silahşörlerin) koruduğu geniş bir uzun yay okçusu kitlesinden oluşurdu ve bu, Britonların oyunda genellikle sahaya sürdüğü birliklerle tutarlıdır.",
+  "Altıncı Barbarossa senaryosu ve Britonların müttefik olarak göründüğü bazı Edward Longshanks senaryoları dışında, diğer kampanyalardaki Briton hizipleri neredeyse her zaman düşmandır.",
+  "Grand Dukes kampanyasında bile başlangıçta asla müttefik değildirler.",
+  "Britonlar, takım oyunlarında kanat için en popüler medeniyetlerden biridir; çoğunlukla takım bonuslarının bir başka öne çıkan okçu medeniyetiyle son derece güçlü olması nedeniyle. Bu yüzden takım bonusu sonunda 81058 güncellemesinde daha az bunaltıcı hale getirildi.",
+  "Britonlar, sade medeniyet bonusları, güçlü erken oyun ekonomik bonusları ve mikro yapması daha kolay, daha uzun menzilli okçuları nedeniyle yeni oyuncular tarafından okçu baskınlarını öğrenmek için sıkça seçilir. Menzile odaklı, oynaması kolay ve güçlü ekonomili bir medeniyet olma özelliği, Age of Empires III ve Age of Empires IV'teki karşılıkları olan sırasıyla Britanyalılar ve İngilizlerle de ortaktır."
+ ]
+}

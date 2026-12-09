@@ -1,0 +1,117 @@
+{
+ "tipo": "civ",
+ "titulo": "Aztecs (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Aztecs_(Age_of_Empires_II)",
+ "visao": [
+  "Aztekler, Age of Empires II: The Conquerors ile oyuna eklenen, günümüz Meksika'sındaki aynı adlı imparatorluğa dayanan bir Yerli Amerikan medeniyetidir. Piyadelere ve Keşişlere odaklanırlar.",
+  "Aztekler'in en büyük gücü, askeri birimleri rakiplerinden daha hızlı üretebilmeleridir. Bu kısmen tüm askeri binalardaki daha hızlı üretim hızı sayesinde, ama aynı zamanda ekonomileri sayesindedir. Azteklerin ekonomisi oyundaki en güçlülerden biridir ve özellikle çıkış döneminde öyleydi. Köylüleri +3 kaynak taşır; bu da, özellikle çiftçilik sırasında, toplama hızlarına her yönden sağlam bir destek verir. %33 daha hızlı Kalıntı altın üretimi geç oyun için harika bir bonustur. Başlangıçtaki fazladan 50 altın, onları Milis baskınları için en güçlü medeniyetlerden biri yapar. Hem ekonomileri hem de askeri üretim artışları, onları güçlü baskın kapasitesine sahip saldırgan bir medeniyet yapar.",
+  "Aztekler oyundaki en güçlü piyade seçeneklerinden bazılarına sahiptir. Kartal Savaşçılarına erişimlerine ek olarak, Süs Savaşları tüm Aztek piyadelerine +4 saldırı verir; bu da yakın dövüşlerde onlara üstünlük sağlar. Özel birim Jaguar Savaşçı, bonus saldırısı sayesinde piyadelere karşı çok etkili bir karşılıktır. Atlatl, Akıncılarına fazladan +1 saldırı ve +1 menzil verir, ancak son zırh geliştirmesi eksiktir. Aztekler, Şahmerdan, Kuşatma Mancınığı ve Kuşatma Mühendisleri ile kuşatma silahları alanında güçlüdür. Keşişleri oyundaki en iyileridir: tüm dini teknolojilere erişirler ve araştırılan her biri ile birikerek +5 can puanı kazanırlar; tamamen geliştirildiklerinde sonunda canavarca 100 can puanına ulaşırlar, ancak bazı teknolojiler çok pahalıdır (özellikle İnanç ve Dalalet).",
+  "Bir Yerli Amerikan medeniyeti olduklarından Ahır'a (Xolotl Savaşçısı dışındaki tüm Ahır birimlerine de), Okçu Süvarilere (ve alternatiflerine) ve barut birimlerine hiçbir erişimleri yoktur. Teberli Piyade'nin olmaması, düşman ağır süvarilerine karşı Keşişlerine bağımlı oldukları anlamına gelir. Yaya okçuları Azteklerin ekonomisinden yararlansa da Zihgir ve Zincirli Okçu Zırh'ın olmaması genel olarak onu zayıflatır. Donanmaları da Kalyon'dan yoksun olduğu için zayıftır. The Last Chieftains öncesinde Toplu Kalyon'un olmaması donanmalarını düşman tahkimatlarını rahatsız etme yeteneğinden mahrum bırakıyordu, ancak bu artık Mancınık Kalyonlar sayesinde hafifletilmiştir. Savunma yapıları ortalamanın altındadır; tüm bina can puanı teknolojilerinden ve İç Kale'den yoksundurlar.",
+  "Genel olarak Aztekler, güçlü askeri üretim ile güçlü seçeneklerin birleşimi sayesinde hem açık hem de kapalı haritalarda harikadır."
+ ],
+ "bonus": [
+  "#uu",
+  "Jaguar Savaşçı: Piyadelere karşı etkili piyade",
+  "#ut",
+  "Atlatl: Akıncılar +1 saldırı ve menzil.",
+  "Süs Savaşları: Piyadeler +4 saldırı.",
+  "#cb",
+  "Oyuna bir Öncü Kartal ile başlanır.",
+  "Köylüler +3 ek kaynak taşır.",
+  "Tüm askeri birimler %15 daha hızlı üretilir.",
+  "Keşişler, araştırılan her Manastır teknolojisi için 5 CP kazanır.",
+  "+50 altınla başlanır.",
+  "#tb",
+  "Kalıntılar +%33 altın üretir."
+ ],
+ "historia": [
+  "Meksika'nın nüfusu kalabalık ve tarımca zengin merkezi vadisinin siyasi kontrolü, 1100'den sonra karışıklığa düştü. Giderek daha fazla güç kazanan Aztekler, muhtemelen vadiye göç etmiş ve büyük merkezi gölün kıyısındaki küçük bir kasabayı işgal etmiş kuzeyli bir kabileydi. Savaşçıların becerilerine her şeyin üstünde değer veren bir toplumdu ve bu vurgu onlara bölgedeki rakip kabilelere karşı üstünlük sağladı. 15. yüzyılın sonunda Aztekler, rakiplerinden haraç toplayan askeri bir imparatorluk olarak tüm orta Meksika'yı kontrol ediyordu.",
+  "Aztek kültürü kendinden önce gelenlerin tecrübesinden yararlandı ve yeni olarak çok az şey icat etti. Çok büyük bir nüfusu besleyen gelişmiş bir tarımları vardı. Görkemli tasarımlara sahip devasa yapılar inşa ettiler ve birçok sanatta gelişme gösterdiler. Usta metal işçileriydiler, ancak demirleri yoktu. Uygun bir koşum hayvanı bulunmadığından tekerleği hareket amacıyla hiç kullanmadılar. Aztek kültürünün ayırt edici özelliklerinden biri kurban verme eğilimiydi. Aztek mitleri, Güneş'in her gün doğabilmesi için güç kazanması amacıyla ona insan kanı verilmesini şart koşuyordu. İnsan kurbanları büyük çapta gerçekleştiriliyordu; tek bir günde birkaç bin kişi kurban edilmesi nadir değildi. Kurbanların başları sıklıkla kesilir ya da derileri yüzülürdü ve kalpler canlı kurbanlardan çıkarılırdı. Kurban törenleri güneşe yakın olmak için yüksek piramitlerin tepesinde yapılırdı ve kan basamaklardan aşağı akardı. Aztek ekonomisi esas olarak mısıra dayansa da halk, ekinlerin düzenli olarak kurban kanı sunulmasına bağlı olduğuna inanırdı. Kurban adaylarına duyulan bitmeyen talep, Azteklerin uydu şehirler üzerindeki gevşek kontrole göz yummasına yol açtı; çünkü sık görülen isyanlar yeni kurbanlar yakalama fırsatları sunuyordu. Barış zamanlarında, tamamen cesaret ve savaşçı becerisi yarışmaları olarak ve kurban yakalamak amacıyla \"süs savaşları\" düzenlenirdi. Öldürmek yerine sakat bırakmak ve sersemletmek için tahta sopalarla savaşılırdı. Öldürmek için savaşıldığında ise sopalara obsidyen bıçaklar yerleştirilirdi. Büyük tarımlarına ve sanatlarına rağmen Aztekler, geriye dönüp bakıldığında çöküşte olan bir toplum gibi görünmektedir. Önemli bir teknolojiyi ya da din veya siyaset kuramına dair fikirleri sonraki kuşaklara aktarmadılar. Medeniyetleri, 16. yüzyılın başında İspanyolların gelişiyle aniden sona erdi. İlk tüccarların taşıdığı Avrupa hastalıklarıyla zaten harap olmuş durumdaki Aztekler, çelik silahlarla, ateşli silahlarla donanmış ve birkaç at üzerinde ilerleyen küçük bir İspanyol ordusuna yenildi. Azteklerin zalimliği, İspanyolların Meksika'daki Aztek olmayan halklar arasından müttefik bulmasını kolaylaştırarak çöküşlerine katkıda bulundu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Standart Jaguar Savaşçılarının 50 can puanı vardır.",
+    "(Elit) Jaguar Savaşçılarının 10 (12) saldırısı, +10 piyade karşıtı bonusu ve 0 temel delici zırhı vardır.",
+    "1.0b yamasıyla yeni bir medeniyet bonusu kazanırlar: Dokuma Tezgahı bedavadır."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Bedava Dokuma Tezgahı kaldırıldı, bunun yerine baştan +50 altınla başlanır.",
+    "Artık bir Kartal Savaşçı yerine bir Öncü Kartal ile başlanır.",
+    "Jaguar Savaşçılarının temel delici zırhı arttı (0 → 1).",
+    "Elit Jaguar Savaşçılarının piyade karşıtı bonusu arttı (+10 → +11).",
+    "(Elit) Jaguar Savaşçılarının temel delici zırhı arttı (0 → 1)"
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "4.8 yamasıyla İmha Salı ve İmha Gemisi teknoloji ağacına eklendi.",
+    "4.8 yamasıyla daha hızlı üretim bonusu artık Keşişlere uygulanmaz ve Genitour'lara doğru şekilde fayda sağlar."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "37650 güncellemesiyle askeri birim üretim hızı bonusu azaldı (%18 → %11).",
+    "42848 güncellemesiyle:",
+    "Köylülerin taşıdığı ek kaynak kapasitesi azaldı (+5 → +3).",
+    "Jaguar Savaşçıları daha hızlı eğitilir (20 → 12 saniye)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle Standart Jaguar Savaşçılarının can puanı arttı (50 → 65)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle:",
+    "(Elit) Jaguar Savaşçılarının temel delici zırhı arttı (1 → 2).",
+    "Fazladan 50 başlangıç altını yalnızca ilk Şehir Merkezi tamamlandıktan sonra alınır."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle Dindarlık eklendi; bu teknoloji Keşişlerin can puanını da artırır (95 → 100)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "125283 güncellemesiyle askeri birimlerin daha hızlı üretilmesi medeniyet bonusu %11'den %15'e çıktı."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle:",
+    "(Elit) Jaguar Savaşçılarının 15 (19) saldırısı ve +5 (+6) piyade karşıtı bonusu vardır.",
+    "Jaguar Savaşçısı, öldürdüğü her birim için saldırısını 1 artıran bir yetenek kazanır; bu artış 4 birime kadar sürer."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Aztekler Mancınık Kalyonlara erişim kazanır."
+   ]
+  }
+ ],
+ "trivia": [
+  "Aztekler ayrıca Age of Empires III: The WarChiefs'te oynanabilir bir medeniyet olarak ve Age of Mythology: Retold - Obsidian Mirror'da Aztek panteonu olarak yer alır.",
+  "Aztek medeniyetinin simgesi, Codex Mendoza'da (1541) birkaç kez tasvir edilen ve Definitive Edition öncesinde Jaguar Savaşçısı'nın kalkan tasarımı olan bir Aztek kalkan tasarımından örnek alınmıştır.",
+  "Definitive Edition'daki arayüz görseli Aztek güneş taşını gösterir. Önceki çizim de aynı eseri tasvir eder, ancak baş kısmına yakınlaşır.",
+  "Jaguar Savaşçıları Definitive Edition'da farklı bir kalkan taşır; bu kalkan Kartal Savaşçısınınkine benzer bir tasarıma sahiptir, ancak arka plan ön plan yerine oyuncunun renginde olur. Bu iki tasarım da Codex Mendoza'da yer alır.",
+  "Jaguar Savaşçısı'nın özgün kalkan tasarımını Xolotl Savaşçısı ve kahraman Itzcoatl taşır.",
+  "Kuşatma silahlarının varlığı tarihsel olarak yersizdir, ancak tasarımcıların sınırlı zamanı ve diğer kaynakları nedeniyle bilerek bırakılmıştır.",
+  "Aztekler yıllarca, erken oyunda büyük bir askeri üstünlükle çok esnek olmalarını sağlayan önemli erken oyun bonusları nedeniyle hem Arabia hem de Arena'da, ayrıca birçok diğer kara haritasında en güçlü medeniyetlerden biriydi; bu durum onları rekabetçi sahnedeki çoğu turnuvada sıkça seçilen ya da seçim aşamasında yasaklanan bir medeniyet de yaptı. Bu, muhtemelen askeri birimlerin daha hızlı üretilmesi bonusunun, bedava Dokuma Tezgahı'nın +50 altına çevrilmesinin (böylece fazladan Köylü üstünlüğünün kaldırılmasının) ve Köylülerin taşıdığı ek kaynakların kırpılmasının nedenini açıklar. Bununla birlikte özel birimleri Jaguar Savaşçısı, en az kullanılan özel birimler arasındaydı; bu da 42848 güncellemesinde getirilen büyük eğitim süresi düşüşünü ve sonraki güncellemelerde elit olmayan Jaguar Savaşçılarının can puanının ve delici zırhının artırılmasını açıklar.",
+  "Senaryo Editörü'nde bulunan şu kahramanlar Aztekler'den esinlenmiştir: Cuauhtemoc ve Itzcoatl."
+ ]
+}

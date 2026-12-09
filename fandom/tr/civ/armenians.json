@@ -1,0 +1,79 @@
+{
+ "tipo": "civ",
+ "titulo": "Armenians",
+ "url": "https://ageofempires.fandom.com/wiki/Armenians",
+ "visao": [
+  "Ermeniler, Bagratlı Ermenistanı ve Kilikya Ermenistanı'na dayanan, Age of Empires II: Definitive Edition - The Mountain Royals ile oyuna eklenen bir Akdeniz medeniyetidir.",
+  "Ermeniler bir piyade ve deniz medeniyeti olarak sınıflandırılır. Bölgesel birimler hariç tüm Kışla teknolojilerine ve birimlerine sahiptirler. Ayrıca Mızraklı Adam hattı dışındaki piyadelerin can puanını artıran, İmparatorluk Çağı'na ait özel bir teknolojileri vardır. Bunlara ek olarak, hem piyade birimi hem de Keşiş olarak işlev gören (müttefik birimleri iyileştiren ve Kalıntıları toplayan) Savaşçı Rahip'e sahiptirler; bu sayede Ermeniler Kalıntıları nispeten kolay elde edebilir. Bunun yanında tüm Güçlendirilmiş Kilise (özel Manastır) teknolojilerine de sahiptirler. Donanma tarafında Hızlı Ateş Gemisi yoktur, ancak Kadırga hattı ve Dromonlar fazladan bir mermi atar. Birincisinde etki ihmal edilebilir düzeydedir ve yalnızca +1 hasar verir, ikincisinde ise (tüm mermiler eşit hasar verdiği için) hasar çıktısını %20 artırır. Kilikya Filosu araştırıldığında İmha Gemilerinin patlama yarıçapı da artar, Dromonlar ile Kadırga hattının menzili de uzar. Bu iki özellik birleşince, Ermeni Dromonlarının binalara karşı davranışı, Ermenilerde bulunmayan Kuşatma Mühendisleri'ne sahip sıradan bir Dromon'a benzer; birimlere karşı ise daha iyidir. Dikkat çekici bir nokta da, İtalyan müttefikten gelen Silahşor ve Condottieri hariç, Kışla birimlerine bir Çağ önce erişmeleridir. Kale'den çıkan özel birimleri Karma Okçu'nun temel isabeti %100'dür ve gemiler ile kuşatma birimleri dışında delici zırhı yok sayar. Erken oyun ekonomileri de sağlamdır: Katır Arabaları hem daha ucuzdur hem de onlardan araştırılan teknolojiler (yani odunculuk ve madencilik geliştirmeleri) %40 daha etkilidir. Orta oyun ekonomileri, ilk Güçlendirilmiş Kiliselerini inşa ederek daha da güçlendirilebilir; bu kilise onlara bedava bir Kalıntı verir.",
+  "Piyadeleri, yaya okçuları, donanmaları ve Keşişleri dışında Ermeniler diğer alanlarda zayıftır. Okçuluk Binası'nda Tüfekçi yoktur ve Okçu Süvarileri, Ağır Okçu Süvari geliştirmesi, Parthialı Taktikleri ve Zihgir eksik olduğu için neredeyse kullanılamaz durumdadır. Tüfekçinin olmaması büyük bir sorun değildir, çünkü piyadelere karşı Karma Okçuları, Arbaletçileri ya da üstün piyadelerini kullanabilirler. Zihgir'in olmaması Arbaletçilerini ve Karma Okçularını köstekler, ancak bunun yalnızca küçük bir aksaklık olduğu düşünülmelidir. Kale Çağı'nda Nesil'e sahip olsalar da İmparatorluk Çağı süvarileri zayıftır; Hüssar, Paladin ve Plaka Donatmalı Zırh eksiktir. Kuşatma silahları etkileyici değildir; Bombardıman Topu, Kuşatma Mancınığı ve Kuşatma Mühendisleri yoktur. Savunmaları biraz yamalıdır: İç Kale, Ok Yarıkları ve Mimarlık yoktur, ancak en azından Bombardıman Kulesi ve Tahta Perde'yi alırlar.",
+  "Sonuç olarak Ermeniler, erken ve orta oyundaki iyi ekonomileri sayesinde önlerinde çeşitli uygulanabilir stratejiler bulur: (gelişmiş Kışla birimleriyle desteklenen) bir piyade baskınına ya da (Karma Okçu kullanarak) bir okçu baskınına gidebilir, hatta birinden diğerine geçiş yapabilirler. Güçlendirilmiş Kilise'deki tüm teknolojilere sahip oldukları için Keşiş baskını da yapabilirler, hatta Kale Çağı'nda ciddiye alınacak bir Şövalye baskını bile gerçekleştirebilirler. İyi Rıhtım teknolojileri ve bonusları sayesinde su ve melez haritalarda güçlü bir medeniyettirler; erken oyun ekonomileri ve piyade baskınları sayesinde açık haritalarda da sağlam bir medeniyettirler. Ancak zayıf kuşatma silahları ve geç oyun süvarileri, özellikle Kara Orman gibi kapalı haritalarda sorun olabilir. Karma Okçu ve piyadelerden oluşan ordu bileşimleri de, Kuşatma Mancınığı ve Şahmerdan kullanan düşman bileşimlerine karşı nispeten savunmasızdır."
+ ],
+ "bonus": [
+  "#uu",
+  "Karma Okçu: Zırhı yok sayan yaya okçu.",
+  "Savaşçı Rahip: Savaşabilen, Kalıntı taşıyabilen ve müttefik birimleri iyileştirebilen dini piyade.",
+  "#ut",
+  "Kilikya Filosu: İmha Gemileri +%20 patlama yarıçapı; Kadırga hattı ve Dromonlar +1 menzil.",
+  "Casuslar: Piyadeler (Mızraklı Adam hattı hariç) +30 can puanı, Savaşçı Rahipler +%100 iyileştirme hızı.",
+  "#cb",
+  "Katır Arabaları %25 daha ucuz. Katır Arabaları, Kereste Kampı ve Maden Kampı'nın yerini alır.",
+  "Katır Arabası teknolojileri %40 daha etkilidir.",
+  "Güçlendirilmiş Kiliseler Manastırların yerini alır ve inşa edilen ilk kilise bedava bir Kalıntı alır.",
+  "Uzun Kılıçlı ve üstü ile Mızraklı Adam hattı bir Çağ önce erişilebilir.",
+  "Kadırga hattı ve Dromonlar birer ek mermi atar; bu mermiler sırasıyla 1 saldırı ve ilan edilen saldırı kadar hasar verir.",
+  "#tb",
+  "Piyadeler +2 Görüş Alanı."
+ ],
+ "historia": [
+  "Orta Çağ'ın başlangıcında, tarihi neredeyse bin yıl öncesine uzanan bir devlet olan Ermenistan, iki devin çatışmasının ortasında kalmıştı. Doğu Roma İmparatorluğu ile Sasani Pers İmparatorluğu arasındaki düşmanlıklar alevlenmişti ve her ikisi de kuzey sınırlarındaki istilaları caydırmak için Ermenistan'ı çoğu zaman bir tampon devlet olarak kurmaya çalışıyordu. Roma'nın gücü azaldıkça Persler üstünlüğü ele geçirdi, ancak baskıcı hâkimiyetleri (özellikle Zerdüştlüğü yaymak amacıyla Ermeni Hristiyanlara yaptıkları zulüm) sürekli gerilimlere yol açtı. Bu gerilimler, Ermeni ulusal efsanelerinde yaşamaya devam eden soylu Vardan Mamikonyan'ın vatanını savunurken öldüğü Avarayr Muharebesi'nde (451) doruk noktasına ulaştı. Yakın Doğu, 7. yüzyılda yükselen Arap Halifeliği'nin orduları Levant'a aktığında sonsuza dek değişti. Artan iç krizler ve sürekli çatışmalarla zayıflayan Pers ve Bizans (Doğu Roma'nın Orta Çağ'daki hâli), Arap istilalarına karşı koyamadı; birincisi tamamen çöktü, ikincisi ise Levant ve Afrika'daki topraklarının çoğunu kaybetti. Daha önce iki gücün de göz diktiği Ermenistan, bu kez yeni Emevi Halifeliği'nin orduları tarafından fethedildi. Ancak tarih tekerrür etti: yabancı bir gücün baskıcı yönetimi bir kez daha şiddetli isyanlara yol açtı. Abbasi Halifeliği Emevi Halifeliği'nin yerini aldıktan sonra Ermenistan giderek daha fazla özerkliğe doğru kaydı. 9. yüzyılın sonlarına gelindiğinde güç dengesi bir kez daha değişmişti. Yeniden canlanan Bizans, sınır boyunca Abbasi gücünü zayıflatmış ve Ermenistan'a yabancı egemenlikten kurtulma fırsatı sunmuştu. Bagratuni ailesinden I. Aşot (9. yüzyıl), kurnazca Bizanslılarla ittifak kurdu ve Ermenistan'ın dört yüzyıl sonraki ilk kralı oldu. Yeni doğan Ermeni krallığı tehlikeli bir konumda kalmaya devam etti ve Halifeliğin vasalları tarafından birkaç kez istila edildi; ancak 10. yüzyıl boyunca kârlı ticaret yollarının yeniden canlanmasından ve güçlü komşularının siyasi talihinden yararlanarak giderek istikrar kazandı. 11. yüzyılda ise Bizanslılar Ermenistan'ı tamamen kendi topraklarına katmaya çalışınca sorunlar yeniden baş gösterdi. Aynı zamanda Selçuklu Türklerinin büyük istilaları Orta Doğu'yu sarstı, güç dengesini baştan aşağı yeniden tanımladı ve bölgenin büyük bölümünü harap etti. Selçuklu akınları Ermenistan'ı paramparça ederken, Bizans artakalan parçaları gevşek de olsa kendi bünyesine kattı. Bu gelişmeler, çok sayıda Ermeni'nin Güneydoğu Anadolu'daki Kilikya'ya kitlesel göç etmesine yol açtı; burada Bizans İmparatorluğu'nun çeperinde yeni bir devlet kurdular. Önemli bir nokta olarak, bu göçebe istilaları Ermenileri, büyük atlı kuvvetlere karşı bir çare olarak ordularına karma yaylı okçu birlikleri katmaya da yöneltti. Kilikya Ermenistanı başlangıçta tehlikeli bir konumdaydı, ancak Haçlı Seferleri binlerce Avrupalı askeri Selçuklulara ve Filistin ile Levant'taki komşu İslam devletlerine saldırmaya yönlendirince bu durum hızla değişti. Ermeni-Kilikyalılar Haçlılarla ittifak kurdu ve ortak düşmanlarına karşı onlarla birlikte birkaç kez savaştı. Bizans 12. yüzyılda bölge üzerinde yeniden planlar yaptı, ancak Büyük II. Toros'un önderliğinde Ermeni-Kilikyalılar galip geldi. 13. yüzyıldaki Moğol istilaları bölgedeki birçok devletin ölüm çanını çalarken, Kilikya Ermenistanı akıllıca Moğollarla ittifak kurdu, ancak sonra yükselen Mısır ve Suriye Memlük Sultanlığı'na karşı mücadele etti. Yıpranmış krallık için son damla, Timur'un 1400'deki istilası oldu; bu istila onu, gelecekteki yükselen süper güçlerin arasına sıkışmış küçük bir siyasi birime indirdi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Çıkışta Dromonlar, 5 olan genel mermi sayısını atıyordu. 99311 güncellemesiyle, Kadırga hattında olduğu gibi bir ek mermi atarlar.",
+    "Çıkışta Katır Arabası teknolojileri %25 daha etkiliydi. 99311 güncellemesiyle %40 daha etkilidirler.",
+    "Çıkışta Kilikya Filosu, İmha Gemilerinin patlama yarıçapını %33 artırıyordu. 99311 güncellemesiyle artış %20'dir.",
+    "Ermeniler Tersane İşçisi'ne erişebilir ve Şahmerdan'a erişemez.",
+    "Elit Karma Okçu 45 can puanına sahiptir."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "111772 güncellemesiyle Ermeniler Tersane İşçisi'ne erişimi kaybeder."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "177723 güncellemesiyle:",
+    "Ermeniler Şahmerdan'a erişim kazanır.",
+    "Elit Karma Okçu 50 can puanına sahiptir."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Ermeniler Çarklı Vinç'e erişim kazanır."
+   ]
+  }
+ ],
+ "trivia": [
+  "Medeniyet simgesi, adını aldığı hanedanın ailesi olan ve yaklaşık 885-1045 yılları arasında Ermenistan'ı yöneten Bagratuni Hanedanı'nın armasına dayanır.",
+  "Arayüz görseli, Ermenistan'ın eski bir ulusal ve kültürel sembolü olan Arevakhach'tır (Güneş Haçı).",
+  "Ermeni Dünya Harikası, Ermenistan'ın Vagharşapat kentindeki Eçmiadzin Katedrali'dir. Modeli, yapının Orta Çağ'dan sonra tamamlanan sonraki bir yeniden inşasına dayanır.",
+  "Ermeni Kalesi, Yılankale Hisarı'dır (güncel Türkçe adı; Ermenice: Levonkla).",
+  "Ermeniler, Rise of the Rajas'ta Vietnamlılar eklendiğinden beri özel birimi yaya okçu olan ilk medeniyettir.",
+  "Ermeniler, sıradan bir birime diğer medeniyetlerden daha erken erişen beş medeniyetten biridir; diğer dördü sırasıyla Süvari, Metal Koçbaşı/Koçbaşı, Tüfekçi ve Ağır Okçu Süvari birimleriyle Burgonyalılar, Kumanlar, Bohemyalılar ve Hıtaylar'dır. Ermeniler söz konusu olduğunda, Milis ve Mızraklı Adam hatlarının geliştirmelerine bir Çağ önce (Feodal Çağ'dan itibaren) erişirler.",
+  "Bu aynı zamanda Ermenilerin Karanlık Çağ'da birden fazla türde askeri birim eğitebilen tek medeniyet olduğu anlamına gelir.",
+  "Ermeniler, Tatarlarla birlikte, İç Kale'ye sahip olmadan Bombardıman Kulesi inşa edebilen yalnızca iki medeniyetten biridir.",
+  "Dromon barut birimi sayılmazsa, Ermeniler hiçbir barut birimi eğitemeyen ama Bombardıman Kulesi inşa edebilen tek medeniyettir.",
+  "Senaryo Editörü'nde bulunan şu kahramanlar Ermenilerden esinlenmiştir: Ivane, Mleh, Stephan, Thoros ve Zakare.",
+  "Ermeniler, Orta Çağ Ermeni mimarisinin farklı olmasına rağmen Akdeniz mimari setini kullanır.",
+  "Age of Empires için Return of Rome'da Ermeniler bir medeniyet olarak yer almadığından, Trajan kampanyasının dördüncü senaryosunda onların yerine Pers medeniyeti kullanılmıştır. Pers medeniyeti, Orta Çağ'daki Bizans etkisinin aksine, Ermenistan üzerindeki antik çağdaki Pers etkisini yansıtır.",
+  "Tarihsel olarak Ermeniler, antik çağdan beri atlı okçuluk ve ağır süvari kullanımlarıyla tanınırdı; Ermeni krallıkları Sasani İmparatorluğu'na seçkin birlikler olarak süvari bile sağlamıştır. Ermeniler Orta Çağ'da da menzilli ve vurucu süvari kullanmayı sürdürdü; bu süvariler vatanlarını Selçuklu Türklerine ve Abbasi Hanedanı'na karşı savunmada kritik bir rol oynadı ve Kilikya Ermenistanı Frank Haçlılarından ağır süvari taktiklerini ve teçhizatını benimsedi. Buna rağmen Ermeni Okçu Süvarileri ve süvarileri zayıftır; hemen her alanda önemli teknolojiler eksiktir.",
+  "Baktriya devesi kuzey Kafkasya'ya özgü olmasına ve Ermeniler tarihsel olarak onu hem askeri hem de günlük amaçlarla kullanmasına rağmen, Ermeniler Deve Binicisi'ne erişemez.",
+  "Ermenistan denize kıyısı olmayan bir ülke olsa da, tarihsel olarak Kilikya Ermenistanı'nın Akdeniz'de Haçlılar tarafından kiralanan bir filosu vardı. Bu, donanmalarının ortalamanın üzerinde olmasını açıklayabilir. Bizans İmparatorluğu ile bağlantıları nedeniyle Dromonlara da erişebilirler."
+ ]
+}

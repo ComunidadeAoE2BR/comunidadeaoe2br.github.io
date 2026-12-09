@@ -43,6 +43,13 @@ def _acha(oficial, texto, zh):
     partes = [re.escape(w[:max(4, len(w) - (3 if len(w) >= 7 else 2))] if len(w) > 4 else w) for w in re.split(r"[\s-]+", o) if w]
     m = re.search(r"\w*[\s-]+".join(partes), t)
     if m: return _apaga(texto, m.start(), m.end())
+    # turco: composto com possessivo no fim (Harp Fili -> Harp Filleri, Bombardıman Topu -> Bombardıman Topları)
+    ws = [w for w in re.split(r"[\s-]+", o) if w]
+    if len(ws) >= 2 and re.search(r"s?[ıiuü]$", ws[-1]):
+        raiz = re.sub(r"s?[ıiuü]$", "", ws[-1])
+        if len(raiz) >= 3:
+            m = re.search(r"\w*[\s-]+".join(partes[:-1] + [re.escape(raiz)]), t)
+            if m: return _apaga(texto, m.start(), m.end())
     return None
 
 
@@ -51,7 +58,8 @@ TITULOS = re.compile(r"Knights of the Mediterranean|The Last Chieftains|The Last
                      r"The Conquerors|The Age of Kings|The Forgotten|Rise of the Rajas|Lords of the West|"
                      r"Dawn of the Dukes|Dynasties of India|Return of Rome|The Mountain Royals|"
                      r"Victors and Vanquished|The Three Kingdoms|The Viking Sagas|Battle for Greece|"
-                     r"Chronicles: [A-Z][\w ]+|Definitive Edition|HD Edition")
+                     r"Chronicles: [A-Z][\w ]+|Definitive Edition|HD Edition|"
+                     r"House of [A-Z]\w+|House [A-Z]\w+|Royal House")   # House = dinastia, não a construção
 
 
 def _item(en, tr, idioma, onde, tab_en, tab):
