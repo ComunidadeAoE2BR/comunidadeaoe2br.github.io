@@ -578,5 +578,13 @@ window.I18N = {
 "Nada aqui gasta {r}": "Nothing here costs {r}",
 "Ajuda pouco: não muda a conta": "Helps a little: doesn't change the count",
 "Grátis · {civ}": "Free · {civ}",
-"Grátis pros {civ}: vem sozinha quando a era chega": "Free for {civ}: comes by itself when the age arrives"
+"Grátis pros {civ}: vem sozinha quando a era chega": "Free for {civ}: comes by itself when the age arrives",
+"Custo": "Cost",
+"Produção": "Production",
+"segundos cada": "seconds each",
+"Aldeões pra produzir sem parar": "Villagers to produce non-stop",
+"na comida": "on food",
+"na madeira": "on wood",
+"no ouro": "on gold",
+"na pedra": "on stone"
 };

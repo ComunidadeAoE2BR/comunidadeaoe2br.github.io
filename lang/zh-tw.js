@@ -597,5 +597,13 @@ window.I18N = {
 "Nada aqui gasta {r}": "這裡沒有東西花費{r}",
 "Ajuda pouco: não muda a conta": "作用很小：不改變結果",
 "Grátis · {civ}": "免費 · {civ}",
-"Grátis pros {civ}: vem sozinha quando a era chega": "{civ} 免費：到達該時代時自動獲得"
+"Grátis pros {civ}: vem sozinha quando a era chega": "{civ} 免費：到達該時代時自動獲得",
+"Custo": "花費",
+"Produção": "生產",
+"segundos cada": "秒/個",
+"Aldeões pra produzir sem parar": "不停生產所需村民",
+"na comida": "採食物",
+"na madeira": "採木材",
+"no ouro": "採黃金",
+"na pedra": "採石頭"
 };

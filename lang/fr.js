@@ -580,5 +580,13 @@ window.I18N = {
 "Nada aqui gasta {r}": "Rien ici ne coûte de {r}",
 "Ajuda pouco: não muda a conta": "Aide un peu : ne change pas le calcul",
 "Grátis · {civ}": "Gratuit · {civ}",
-"Grátis pros {civ}: vem sozinha quando a era chega": "Gratuit pour {civ} : arrive tout seul avec l'âge"
+"Grátis pros {civ}: vem sozinha quando a era chega": "Gratuit pour {civ} : arrive tout seul avec l'âge",
+"Custo": "Coût",
+"Produção": "Production",
+"segundos cada": "secondes chacun",
+"Aldeões pra produzir sem parar": "Villageois pour produire sans arrêt",
+"na comida": "à la nourriture",
+"na madeira": "au bois",
+"no ouro": "à l'or",
+"na pedra": "à la pierre"
 };

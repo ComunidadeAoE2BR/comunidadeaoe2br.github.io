@@ -130,6 +130,10 @@
       grupos[p].map((u) => `<button type="button" class="cu-add" data-u="${u}" data-p="${esc(p)}" title="${esc(C.unidades[u].n)}">${icU(u)}<span>${esc(C.unidades[u].n)}</span></button>`).join("")}</div></div>`).join("");
   }
 
+  const minus = (n) => (["de", "zh", "zh-tw"].includes(LG) ? n : n.toLowerCase());
+  const NA = { f: t("na comida"), w: t("na madeira"), g: t("no ouro"), s: t("na pedra") };
+  const icAld = `<img class="iu-ald" src="calc/img/u/83.webp" alt="">`;
+
   function desenharMel(atual) {
     const nomeRes = Object.fromEntries(RES.map(([k, , , n]) => [k, n]));
     $("#calc-mel").innerHTML = GRUPOS.map(([gid, rk, rot, ids]) => `<div class="mel-grupo"><div class="mel-rot">${ri({ w: "wood", f: "food", g: "gold", s: "stone" }[rk])}<span>${rot}</span></div><div class="mel-itens">${
@@ -166,13 +170,15 @@
       const parte = RES.filter(([k]) => u[k]).map(([k, , ic]) => {
         const v = (u[k] / (tx[k] * u.tt)) * it.q;
         if (ok) soma[k] += v;
-        return `<span>${ic} ${nf(v)}</span>`;
+        return `<span class="cu-ald">${icAld}<b>${Math.ceil(v - 1e-9)}</b> ${NA[k]}</span>`;
       }).join("");
-      const custo = RES.filter(([k]) => u[k]).map(([k, , ic]) => `${ic} ${u[k]}`).join(" ");
+      const custo = RES.filter(([k]) => u[k]).map(([k, , ic, nome]) => `<span class="cu-val">${ic}<b>${u[k]}</b> ${minus(nome)}</span>`).join("");
       return `<div class="calc-unid${ok ? "" : " fora"}">
         <div class="cu-top">${icU(it.u)}<div class="cu-nome"><b>${esc(u.n)}</b><small>${icB(it.p)} ${esc(it.p)}</small></div><button class="cu-x" data-i="${i}" aria-label="${esc(t("Remover"))}">×</button></div>
-        <small class="cu-custo">${custo} · ${u.tt} s</small>
-        ${ok ? `<div class="cu-parte">${parte}</div>` : `<div class="cu-parte">${t("Essa civ não tem nessa era")}</div>`}
+        <div class="cu-linha"><span class="cu-rot">${t("Custo")}</span><div class="cu-vals">${custo}</div></div>
+        <div class="cu-linha"><span class="cu-rot">${t("Produção")}</span><div class="cu-vals"><span class="cu-val"><i class="cu-relogio">⏱</i><b>${u.tt}</b> ${t("segundos cada")}</span></div></div>
+        <div class="cu-linha cu-meta"><span class="cu-rot">${t("Aldeões pra produzir sem parar")}</span>
+          ${ok ? `<div class="cu-vals">${parte}</div>` : `<div class="cu-vals">${t("Essa civ não tem nessa era")}</div>`}</div>
         <div class="ct"><button data-i="${i}" data-d="-1">−</button><span>${t("{n} prédio(s)", { n: it.q })}</span><button data-i="${i}" data-d="1">+</button></div>
       </div>`;
     }).join("") || `<p class="nota">${t("Adicione uma unidade pra ver a conta.")}</p>`;

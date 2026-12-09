@@ -596,5 +596,13 @@ window.I18N = {
 "Nada aqui gasta {r}": "Burada hiçbir şey {r} harcamıyor",
 "Ajuda pouco: não muda a conta": "Az yardım eder: hesabı değiştirmez",
 "Grátis · {civ}": "Bedava · {civ}",
-"Grátis pros {civ}: vem sozinha quando a era chega": "{civ} için bedava: çağa gelince kendiliğinden gelir"
+"Grátis pros {civ}: vem sozinha quando a era chega": "{civ} için bedava: çağa gelince kendiliğinden gelir",
+"Custo": "Maliyet",
+"Produção": "Üretim",
+"segundos cada": "saniye her biri",
+"Aldeões pra produzir sem parar": "Durmadan üretmek için köylü",
+"na comida": "yiyecekte",
+"na madeira": "odunda",
+"no ouro": "altında",
+"na pedra": "taşta"
 };

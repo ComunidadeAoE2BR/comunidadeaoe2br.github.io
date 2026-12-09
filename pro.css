@@ -616,3 +616,16 @@ button.carta { font: inherit; text-align: left; cursor: pointer; width: 100%; }
 .mel.gratis .mel-ck { background: var(--up); border-color: var(--up); color: #fff; }
 .mel-gratis { justify-self: start; font-style: normal; font-size: 10.5px; font-weight: 750; letter-spacing: .04em; text-transform: uppercase;
   padding: 1px 6px; border-radius: 5px; background: var(--up-suave); color: var(--up); }
+/* cartão de produção: custo / produção / aldeões, cada um com rótulo */
+.cu-linha { display: grid; gap: 4px; margin-top: 10px; }
+.cu-rot { font-size: 10.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--tx3); }
+.cu-vals { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; color: var(--tx2); }
+.cu-val { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px 3px 5px; border-radius: 8px; background: var(--sup2); border: 1px solid var(--linha); }
+.cu-val b { color: var(--tx); font-weight: 700; }
+.cu-relogio { font-style: normal; font-size: 14px; width: 18px; text-align: center; }
+.cu-meta { padding: 8px 10px 10px; border-radius: 10px; background: var(--ac-suave); border: 1px solid var(--canto); }
+.cu-meta .cu-rot { color: var(--ac); }
+.cu-ald { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; color: var(--tx); }
+.cu-ald b { font-size: 20px; font-weight: 800; color: var(--ac); }
+.iu-ald { width: 26px; height: 26px; border-radius: 6px; }
+.calc-unid .ct { margin-top: 10px; }
