@@ -1,0 +1,49 @@
+{
+ "tipo": "civ",
+ "titulo": "Danes (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Danes_(Age_of_Empires_II)",
+ "visao": [
+  "Los Daneses son una civilización del norte de Europa introducida en Age of Empires II: Definitive Edition - The Viking Sagas. Se basan en el Reino de Dinamarca medieval. Se centran en la infantería y las armas de asedio.",
+  "El Reino de Dinamarca-Noruega aparece como los Daneses en Age of Empires III: Definitive Edition - The Baltic Powers. Los Daneses también aparecen como civilización exclusiva de campaña en Age of Empires IV."
+ ],
+ "bonus": [
+  "#uu",
+  "Vikingo de Jomsborg: infantería resistente que lanza una antorcha al atacar edificios y barcos enemigos.",
+  "#ut",
+  "Hamask: la infantería gana +1 de ataque por cada 10 % de puntos de vida perdidos.",
+  "Furia Nórdica: la línea de Mangana y los Galeones con catapulta +1 de alcance; las armas de asedio y los barcos de guerra de asedio +40 % de ataque contra edificios.",
+  "#cb",
+  "Los Aldeanos y los Pesqueros dejan +5 % de comida.",
+  "Las unidades y los edificios saquean el 25 % del coste del objetivo al destruir edificios enemigos.",
+  "Las tecnologías de los Cuarteles y del Taller de asedio cuestan -66 % de oro.",
+  "Las Guardias varegas y los Drakkares se mueven un 10 % más rápido.",
+  "#tb",
+  "Las unidades de asedio terrestres, excepto los Granaderos, +2 de línea de visión."
+ ],
+ "historia": [
+  "Las pruebas indican que los daneses han habitado la actual Dinamarca desde al menos el 3000 a. C., tras migrar allí después de la Edad de Hielo y vivir allí durante las Edades del Bronce y del Hierro. Para cuando la incursión de 793 d. C. en Lindisfarne inauguró la Era vikinga, los daneses se habían establecido como una potencia importante en las regiones del Báltico y del mar del Norte. Los hallazgos arqueológicos medievales demuestran hasta dónde viajaron los daneses y lo excepcionalmente móviles que eran. El tesoro de Terslev, por ejemplo, contenía monedas de Persia y del mundo árabe. Los daneses comerciaban habitualmente con pieles de animales y ámbar por toda Europa y más allá a cambio de bienes de lujo como textiles, joyas y plata. Sin embargo, los daneses no eran solo comerciantes, sino también saqueadores que expoliaron buena parte de la Europa costera y que en ocasiones también establecieron sus propios asentamientos. Durante la primera mitad del siglo IX, los vikingos daneses saquearon Irlanda, Inglaterra y la costa de la Europa continental. Su primer gran enfrentamiento militar fuera de estas incursiones llegó en 865 d. C., cuando el Gran Ejército Pagano, dirigido por Halfdan Ragnarsson, Ivar el Deshuesado y Ubbe Ragnarsson, desembarcó en Inglaterra. Esta horda arrasó la Inglaterra altomedieval y acabó estableciendo un reino conocido como el Danelaw. A pesar de los choques violentos periódicos entre sajones y daneses, como la matanza del día de San Brictio en 1002 d. C., el territorio perduró bajo diversos gobernantes hasta la conquista normanda a finales del siglo XI. Gobernantes poderosos llevaron a los daneses a la fama eterna. Uno de ellos, Canuto el Grande (r. 1016-1035 d. C.), extendió la hegemonía danesa por las actuales Dinamarca, Noruega, Suecia e Inglaterra. El hijo de Canuto, Harold Harefoot, y su nieto Harthaknut también ocuparon el trono inglés hasta que Harthaknut murió en 1042 d. C. Otros reyes daneses notables son Gorm el Viejo (r. 936-958 d. C.), que erigió las piedras rúnicas de Jelling; su hijo Harald Diente Azul (r. 958-986 d. C.), que convirtió Dinamarca al cristianismo; y Svend Barba Bifurcada (r. 986-1014 d. C.), el padre de Canuto el Grande, que llegó a ser brevemente rey de Inglaterra antes de su muerte. Los daneses eran guerreros hábiles que disfrutaron de un éxito duradero saqueando y asentándose por las regiones del Báltico y del mar del Norte. Eran particularmente conocidos por su infantería, que empuñaba escudos redondos y lanzas, y luchaba en disciplinados muros de escudos para abrumar a sus enemigos. Los daneses también usaban espadas, hachas y arcos y flechas en la batalla. Además, el rey danés Harald Diente Azul estableció en el siglo X d. C. una legendaria orden mercenaria: los vikingos de Jomsborg. La saga islandesa Jómsvíkinga del siglo XIII describe a los vikingos de Jomsborg como una banda exclusiva y muy unida de guerreros profesionales de entre 18 y 50 años. Repartían todo su botín a partes iguales, se juraban hermandad de sangre y vengaban en consecuencia a los camaradas caídos. En conjunto, los daneses fueron una fuerza medieval a tener en cuenta. Como guerreros, saqueadores, colonos y gobernantes, dejaron una huella significativa en el mundo vikingo y más allá."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "En el lanzamiento, la bonificación de civilización no otorgaba recursos al destruir murallas y puertas, y los cimientos otorgaban la misma cantidad de recursos que los edificios completados.",
+    "Con la actualización 188329, las murallas y las puertas otorgan recursos al ser destruidas, como otros edificios, y los cimientos otorgan el 25 % de los recursos que su propietario no recuperaría al eliminarlos, en lugar del 25 % del coste total."
+   ]
+  }
+ ],
+ "trivia": [
+  "La imagen de la interfaz de usuario muestra un colgante de Mjölnir, el martillo de Thor.",
+  "La Maravilla danesa es un serbal, que representa los bosques sagrados germánicos.",
+  "En el sitio web de Age of Empires se describe oficialmente como Yggdrasil, el árbol del mundo de la mitología nórdica, aunque esta identificación fue contradicha por el artista.",
+  "Los Daneses son una de las solo cuatro civilizaciones cuya Maravilla no se basa en un monumento real (las otras son los Mongoles, los Mapuches y los Tupís).",
+  "El Castillo danés se inspira en elementos de las fortificaciones de Danevirke, Trelleborg y Jomsborg.",
+  "Los Daneses, junto con los Varegos, son las primeras civilizaciones en tener acceso a todas las tecnologías de la Herrería desde que los Bereberes y los Portugueses se introdujeron en The African Kingdoms. Esto los convierte en las primeras civilizaciones introducidas en la Definitive Edition con esta característica.",
+  "Si se considera que el doble efecto de las tecnologías de ataque cuerpo a cuerpo de los Kitán anula su falta de Alto horno, ocupan conjuntamente el segundo lugar entre este tipo de civilizaciones en la Definitive Edition.",
+  "Junto con los Sarracenos, son la única civilización con acceso a Caballeros que no puede mejorarlos a Caballero (Cavalier).",
+  "Los Daneses son la tercera civilización que carece tanto de Fe como de Herejía, después de los Tártaros y los Yurchen.",
+  "También son la segunda civilización, después de los Mongoles, que carece de todas las tecnologías económicas de la Edad Imperial.",
+  "El tema del juego de los Daneses contiene un motivo del tema del menú de The Viking Sagas.",
+  "La bandera de punto de reunión única de los Daneses es el Dannebrog, documentado desde el siglo XIV y que se cree que fue introducido en la batalla de Lindanise de 1219."
+ ]
+}

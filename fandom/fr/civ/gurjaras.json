@@ -1,0 +1,82 @@
+{
+ "tipo": "civ",
+ "titulo": "Gurjaras",
+ "url": "https://ageofempires.fandom.com/wiki/Gurjaras",
+ "visao": [
+  "Les Gurjaras sont une civilisation d'Asie du Sud/indienne introduite dans Age of Empires II: Definitive Edition - Dynasties of India. Ils représentent les peuples gurjar de la région médiévale du Gurjaradesha, des dynasties comme les Gurjara-Pratihara, les Chahamana et les Rajputs médiévaux. Dans le jeu, ils misent sur la cavalerie légère et les chameaux. Les Gurjaras sont l'une des civilisations les plus complexes sur le plan mécanique.",
+  "Les Gurjaras misent sur les unités montées, car leurs deux technologies uniques, leur bonus d'équipe et l'un de leurs bonus de civilisation visent à encourager la formation d'unités montées. Ils n'ont pas le Haut fourneau, mais leurs unités montées infligent plus de dégâts bonus grâce à leur bonus de civilisation. Ils peuvent former les Pillards Shrivamsha à l'Écurie, une cavalerie rapide capable d'esquiver les attaques à distance, ce qui aide non seulement contre les archers et les unités à poudre, mais aussi contre les engins de siège. La technologie unique de l'Âge des châteaux est l'un des meilleurs effets économico-militaires du jeu, car elle réduit de 25 % le coût en nourriture de toutes les unités militaires, ce qui, pris isolément, équivaut à +33,3 % de nourriture. La technologie unique de l'Âge impérial donne plus de résistance à leurs Éléphants archers et à leurs Chameliers, qui sont aussi créés plus vite grâce à leur bonus d'équipe. Leurs engins de siège sont un peu au-dessus de la moyenne, car leurs Éléphants de siège sont les plus rapides pour démolir les bâtiments, et ils ont aussi accès aux Canons à bombarde. Cependant, l'absence d'Experts de siège limite la viabilité des Onagres et des Scorpions lourds. Leurs unités à pied sont très insuffisantes, car ils ont l'une des Casernes les plus faibles, sans Champions, sans Écuyers, et même sans Piquiers. Leurs archers sont au mieux moyens, sans Arm. d'archer à chaînes ni Arbalétrier lourd, ce qui rend leurs archers vulnérables aux unités à distance ennemies. Ils n'ont donc que les Canonniers à main et les Lanceurs de chakrams comme fantassins viables en fin de partie. Leur marine et leurs Moines sont fiables en début de partie, mais l'absence de quelques technologies essentielles en fin de partie les rend médiocres. Leurs défenses sont quelconques, car ils n'ont ni Meurtrières ni Tours de Bombarde. Leur économie est globalement bonne avec une bonne gestion, surtout en début de partie, car ils ont plus de buissons de baies à récolter et la possibilité de garnir les animaux d'élevage pour générer automatiquement de la nourriture. Leurs Navires de pêche seront relativement plus en sécurité en cas d'attaque, car ils peuvent se garnir dans leurs propres Ports. Cependant, leurs bonus ne portent que sur la nourriture, et leur économie de fin de partie est pauvre, faute de Scie à deux hommes et de Guildes."
+ ],
+ "bonus": [
+  "#uu",
+  "Lanceur de chakrams : infanterie légère avec une attaque de mêlée à distance et des dégâts traversants.",
+  "Pillards Shrivamsha : cavalerie légère capable d'esquiver les attaques de projectiles.",
+  "Éclaireur de chamellerie : précurseur unique du Chamelier.",
+  "#ut",
+  "Kshatriya : les unités militaires coûtent -25 % de nourriture.",
+  "Gardesfrontières : les Chameliers et les Éléphants archers ont +4 d'armure de mêlée.",
+  "#cb",
+  "La partie commence avec un Éclaireur de chamellerie.",
+  "Commence avec 2 buissons de cueillette de 175 de nourriture chacun sous le Forum.",
+  "Les Moulins peuvent être garnis d'animaux d'élevage pour produire de la nourriture.",
+  "Les unités montées infligent +20 %/+30 %/+40 % de dégâts bonus respectivement à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial.",
+  "#tb",
+  "Les unités de chameaux et d'éléphants sont créées 25 % plus vite."
+ ],
+ "historia": [
+  "Après l'effondrement de l'Empire gupta au sixième siècle apr. J.-C., ses anciennes possessions se fragmentèrent en un patchwork d'États successeurs dirigés par divers chefs et dynasties. Au huitième siècle, un roi nommé Nagabhata prit le commandement de la région, inaugurant la dynastie Pratihara, aussi connue sous le nom de Gurjara-Pratihara d'après la région que gouvernaient les rois Pratihara. Les Pratihara participèrent de façon marquante à la rivalité du triangle de Kannauj, combattant les Rashtrakuta et les Pala du Bengale pour le contrôle de Kannauj et des terres environnantes. Un monarque particulièrement remarquable, Mihira Bhoja, étendit le royaume Pratihara à tout le Gujarat et au-delà. Diverses sources décrivent ses talents de souverain et l'immensité de ses armées, faisant spécifiquement référence à une force de cavalerie montant des chevaux shrivamsha, une race réputée pour ses niveaux d'élite de vitesse, d'endurance et d'agilité. Les rois Pratihara durent aussi faire face à des invasions musulmanes de plus en plus importantes par-delà l'Hindou Kouch. Bien qu'ils aient d'abord réussi à les repousser, le royaume Pratihara souffrit d'un processus d'usure causé par ces divers conflits et s'affaiblit considérablement avec le temps. Le glas de la dynastie sonna au début du onzième siècle, quand les armées de Mahmoud de Ghazni mirent Kannauj à sac, chassant la famille régnante Pratihara. Les Pratihara n'étaient pas les seuls acteurs notables du nord-ouest de l'Inde à cette époque. Les Chandela (IXe-XIIIe siècles), les Paramara (IXe-XIVe siècles), les Solanki (Xe-XIIIe siècles) et les Soomro du Sind (XIe-XIVe siècles) figuraient aussi dans la lutte de pouvoir pour cette région fertile. Ces États et plusieurs autres contribuèrent à une immense variété culturelle, linguistique et religieuse dans cette partie du monde. Leurs différences engendraient parfois des rivalités, mais cette remarquable diversité était plus souvent l'emblème d'un transfert et d'une convergence culturels, les conflits étant principalement d'ordre politique. Au douzième siècle, une grande partie du nord et du nord-ouest de l'Inde passa sous l'hégémonie de Prithviraj Chauhan d'Ajmer, un puissant souverain du Rajputana. Prithviraj, dont l'histoire survit principalement dans l'épopée Prithviraj Raso, écrasa la révolte d'un parent, soumit plusieurs États voisins et épousa Sanyogita, la fille de son rival Jayachandra. Cette union eut des conséquences désastreuses, car un conseiller jaloux conspira avec Jayachandra pour renverser Prithviraj en invitant les armées zélées de Muhammad de Ghor à envahir. Bien que Prithviraj ait d'abord repoussé les vagues d'envahisseurs ghorides, il fut tué et son royaume succomba alors à la conquête. Le successeur de Muhammad de Ghor, Qutb al-Din Aibak, fonda ensuite le sultanat de Delhi en 1206. Le sultanat de Delhi s'étendit trop, ce qui conduisit plusieurs régions à s'en détacher aux quatorzième et quinzième siècles. Trois puissances de premier plan à cette époque furent les sultanats du Gujarat et du Malwa, et les Sisodia du Mewar, qui conservèrent tous leur pouvoir jusqu'à l'essor de l'Empire moghol. Tandis que le Gujarat et le Malwa tombaient aux mains des Moghols au seizième siècle, le Mewar survécut un peu plus longtemps grâce aux efforts de son valeureux souverain, Maharana Pratap, qui mena les Moghols à l'impasse. Ses successeurs reprirent le combat, mais après de nouvelles impasses militaires, ils négocièrent un accord, conservant leur autonomie tout en reconnaissant la suprématie moghole."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Comme bonus de civilisation, les Ports gurjaras peuvent être garnis de jusqu'à 10 Navires de pêche alliés. Les Ports garnis ne tirent pas de flèches.",
+    "À l'origine, les unités montées ont +50 % de dégâts bonus. Avec la mise à jour 66692, elles ont +40 % de dégâts bonus. Avec la mise à jour 73855, les unités montées infligent +20 %/+30 %/+40 % de dégâts bonus respectivement à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial. Avec la mise à jour 78174, des erreurs d'arrondi sur les attaques ont été corrigées.",
+    "À la sortie, les Pillards Shrivamsha (d'élite) pouvaient esquiver 5 (7) projectiles en 15 secondes. Avec la mise à jour 66692, ils peuvent esquiver 5 (7) projectiles en 20 secondes. En correction de bogue, les Pillards Shrivamsha (d'élite) peuvent désormais esquiver les dégâts d'explosion proches des projectiles.",
+    "À la sortie, l'amélioration Pillards Shrivamsha d'élite coûtait 800 de nourriture et 600 d'or. Avec la mise à jour 66692, elle coûte 850 de nourriture et 500 d'or.",
+    "Avec la mise à jour 66692, la génération de nourriture par les animaux d'élevage garnis utilise une formule logarithmique au lieu d'une formule linéaire.",
+    "À l'origine, les Lanceurs de chakrams avaient 50 % de dégâts traversants comme les autres unités. Avec la mise à jour 73855, cela est passé à 100 %.",
+    "À l'origine, les Lanceurs de chakrams (d'élite) avaient 5 (6) d'attaque. Avec la mise à jour 73855, cela a été réduit à 3 (4).",
+    "Avec la mise à jour 73855, les Lanceurs de chakrams d'élite ont +1 d'attaque contre l'infanterie. Avec la mise à jour 78174, ils reçoivent le +1 prévu contre les Condottieri.",
+    "Avec la mise à jour 73855, les Pillards Shrivamsha ne peuvent plus bloquer les dégâts de zone des unités proches.",
+    "À l'origine, les Kshatriya coûtaient 200 de nourriture et 400 d'or. Avec la mise à jour 81058, les Kshatriya coûtent 500 de nourriture et 450 d'or.",
+    "À la sortie, les Pillards Shrivamsha (d'élite) coûtaient 70 de nourriture et 20 d'or. Avec la mise à jour 81058, ils coûtent 70 de nourriture et 30 d'or.",
+    "À la sortie, les Pillards Shrivamsha (d'élite) avaient un temps de rechargement de 1,75. Avec la mise à jour 81058, ils ont un temps de rechargement de 2 (1,9)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, la nourriture du bonus de civilisation des buissons de cueillette de départ passe de 125 à 175 chacun."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, toutes les civilisations peuvent garnir des Navires de pêche dans les Ports, ce qui ajoute des flèches au Port, et le bonus de civilisation des Ports pouvant être garnis de Navires de pêche est reformulé en : les Ports ont +5 de capacité de garnison (nombre total inchangé). Les Navires de pêche supplémentaires n'ajoutent pas de flèches supplémentaires."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, le bonus de civilisation des Ports à +5 de capacité de garnison est retiré."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation gurjara est un dhal (bouclier) indien avec la roue du Dharma hindoue peinte au milieu. Avant la sortie, l'icône avait un Om écrit en écriture devanagari au lieu de la roue du Dharma. Les deux symboles faisaient partie de l'icône de la civilisation indienne avant Dynasties of India.",
+  "Le dhal (bouclier) indien est porté par l'une des unités uniques des Gurjaras, les Pillards Shrivamsha.",
+  "L'image de l'interface gurjara s'inspire d'une statue des dieux Shiva et Parvati du neuvième au début du dixième siècle, de la dynastie Gurjara-Pratihara de Kannauj.",
+  "Le modèle de la Merveille gurjara s'inspire du temple de Somnath reconstruit à l'époque moderne. Le modèle du temple d'origine, détruit par Mahmoud de Ghazni au onzième siècle, n'est pas entièrement connu.",
+  "Les Gurjaras sont la seule civilisation à recevoir une campagne déjà utilisée par une autre civilisation.",
+  "Les Gurjaras sont la deuxième civilisation à n'avoir aucune amélioration pour leur lignée de Lanciers (la première étant les Turcs). Ils sont aussi la seule civilisation à avoir accès aux Hussards et aux Lignes de sang, mais pas au Haut fourneau.",
+  "Les Gurjaras semblent conçus pour des joueurs expérimentés, familiers de plusieurs mécaniques de jeu de Star Wars Galactic Battlegrounds et de Starcraft. Star Wars Galactic Battlegrounds a été conçu par Ensemble Studios et utilise le même moteur de jeu qu'Age of Empires II.",
+  "La possibilité de garnir des animaux d'élevage dans les Moulins pour obtenir un filet de nourriture infinie ressemble au bâtiment Animal Nursery de Star Wars Galactic Battlegrounds.",
+  "La capacité des Pillards Shrivamsha à « esquiver » les projectiles ressemble à la mécanique de « bouclier » des unités de Star Wars Galactic Battlegrounds et des unités protoss de Starcraft.",
+  "Les Gurjaras sont la seule civilisation qui a accès aux Éléphants archers mais pas aux Éléphants de combat. Les Gurjaras sont aussi la deuxième civilisation à avoir à la fois une unité d'éléphant et l'Hérésie, après les Malais.",
+  "Les Gurjaras sont la seule civilisation à avoir accès à des unités d'éléphant mais pas à la Foi.",
+  "Les Gurjaras sont la seule civilisation à avoir accès à trois unités uniques (bien que seules deux soient disponibles simultanément), la deuxième avec une unité unique disponible à l'Âge féodal (après les Siciliens), et la seule dont l'unité de départ d'éclaireur est une unité unique.",
+  "Les Gurjaras sont la seule civilisation sans aucune unité entièrement améliorée. Cela est compensé par leurs technologies et bonus uniques, et aussi par le fait que leurs unités uniques ont besoin de moins de technologies pour atteindre leur plein potentiel (car l'équilibrage des unités uniques est distinct de celui des unités communes : par exemple, quand les Lituaniens ont perdu le Haut fourneau, leurs Leiciai ont reçu de l'attaque en plus, ce qui était un buff pour l'unité et un nerf pour l'infanterie et la cavalerie génériques des Lituaniens).",
+  "Le bonus d'équipe des Gurjaras est le plus restreint en nombre de civilisations : seules 18 autres civilisations ont accès aux unités de chameaux, aux unités d'éléphants, ou aux deux.",
+  "Les héros suivants, disponibles dans l'éditeur de scénarios, ont pour thème les Gurjaras : Chand Bardai, Prithvi, Prithviraj, Sanyogita et Mihira Bhoja."
+ ]
+}

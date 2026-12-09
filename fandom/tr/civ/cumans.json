@@ -1,0 +1,114 @@
+{
+ "tipo": "civ",
+ "titulo": "Cumans",
+ "url": "https://ageofempires.fandom.com/wiki/Cumans",
+ "visao": [
+  "Kumanlar, Age of Empires II: Definitive Edition ile oyuna eklenen, Kıpçaklar, Hazarlar, Peçenekler ve Kazaklarla oluşturdukları konfederasyona dayanan bir Orta Asya medeniyetidir. Süvarilere odaklanırlar.",
+  "Oyunda Kumanlar, Hunlar'a benzer biçimde erken oyunda baskı uygulayabilen, baskın odaklı bir süvari medeniyetidir. Benzersiz özelliklerinden biri, Feodal Çağ'da Koçbaşı ve Kale Çağı'nda Metal Koçbaşı üretebilmeleridir; bu da onlara üslere baskı uygulamada bir avantaj sağlar. Okçuluk Binaları ve Ahırları da indirimlidir, bu da saldırganlıkta onlara bir avantaj verir. Güçlü baskın potansiyellerine rağmen Kumanlar, Feodal Çağ'da ikinci bir Şehir Merkezi inşa edebilme yetenekleri sayesinde ekonomi odaklı bir strateji de seçebilir. Bu nedenle Kumanlar, nadir görülen bir çift ekonomi bonusuna sahiptir ve oyuncular Feodal Çağ'da ya baskın yapabildiği ya da ekonomi geliştirebildiği için bu bonuslar birbirini dışlar. Çit Surlarının +%33 can puanı artışı buna yardımcı olur; erken saldırganlığa karşı kendilerini daha iyi korumalarına olanak tanır ve Taş Sur eksikliklerini telafi eder. Erken Kuşatma Atölyesi, hem Kale Çağı'na hem de İmparatorluk Çağı'na geçmek için gereken iki bina şartının karşılanmasına sayılır; bu yüzden oyuncu Kale Çağı'na geçmek için bir Demirci ve bir Kuşatma Atölyesi, ardından İmparatorluk Çağı'na geçmek için bir Manastır veya Üniversite inşa edebilir.",
+  "Kumanlar Bozkır Mızraklısı'na erişebilir, ayrıca tam geliştirilmiş Hüssarlara ve Paladinlere sahiptir. Özel Bozkır Hayvancılığı teknolojileri hafif süvari birimlerinin üretim hızına %100 katkı sağlar. Ayrıca atlı birimleri Feodal/Kale/İmparatorluk Çağı'nda %5/%10/%15 daha hızlı hareket eder. İlginç biçimde, Ağır Deve Binicisi'ne erişemeyen tek Deve Binicisi medeniyetidir. Kıpçak, özellikle delici zırhı çok düşük birimlere karşı iyi bir hasar çıktısı olan ucuz bir atlı okçudur. Piyadeleri de fena değildir; Erzak ve Gambesonlar dışındaki tüm piyade geliştirmeleri mevcuttur.",
+  "Ancak Kumanlar'ın birkaç büyük zayıflığı vardır. Hiçbir barutlu birimleri yoktur. Ekonomileri ne kadar iyi olsa da açık haritalarda doğrudan ekonomi kurmaya giderse oyuncu erken oyun baskısına karşı savunmasız kalabilir. Yaya okçuları geç oyunda oldukça zayıftır; Kol Zırhı ve Arbaletçi eksikliğinin yanında Tüfekçi de yoktur. Gemileri oyundaki en kötüler arasındadır, çünkü Ağır İmha Gemisi'ne, Kol Zırhı'na, Kuru Havuz'a ve Tersane İşçisi'ne erişimleri yoktur. The Last Chieftains'ten önce Toplu Kalyon'un olmaması, donanmalarını düşman tahkimatlarını rahatsız etme yeteneğinden de yoksun bırakıyordu, ancak bu artık Mancınık Kalyonları sayesinde hafifletilmiştir. Erken oyundaki savunmaları iyi olsa da Taş Sur, Nöbetçi Kulesi ve Mimarlık gibi kilit savunma teknolojileri olmadan Kumanlar Kale Çağı'ndan itibaren ciddi şekilde geriler. Keşişleri zayıftır; Kurtarılma, Blok Baskı, Aydınlanma ve Teokrasi eksiktir. Kuşatmaları geç oyunda oldukça etkisizdir; Kuşatma Mancınığı ve Şahmerdan vardır, ama Kuşatma Mühendisleri, Bombardıman Topları ve Ağır Akrepler yoktur.",
+  "Genel olarak Kumanlar hem açık hem kapalı haritalarda göreceli olarak esnektir, ancak medeniyetin alışılmadık doğası nedeniyle Kumanlar, ikinci Şehir Merkezi ile Feodal Çağ'a ait build order'larını uygulayabilen orta düzeyde deneyimli oyuncular için tasarlanmıştır. Erken oyunda birçok saldırı, ekonomi ve savunma seçeneğine sahiptirler, ancak teknoloji ağaçları onları ilerleyen aşamalarda yarı yolda bırakabilir."
+ ],
+ "bonus": [
+  "#uu",
+  "Kıpçak: Ucuz, çoklu atış yapan atlı okçu.",
+  "#ut",
+  "Bozkır Hayvancılığı: Gözcü Süvari hattı, Bozkır Mızraklıları ve Okçu Süvariler %100 daha hızlı eğitilir.",
+  "Kuman Paralı Askerleri: Takım üyeleri her Kale başına 5 bedava Elit Kıpçak oluşturabilir.",
+  "#cb",
+  "Feodal Çağ'da ikinci bir Şehir Merkezi inşa edilebilir.",
+  "Okçuluk Binaları ve Ahırlar -75 odun maliyetindedir.",
+  "Kuşatma Atölyesi ve Koçbaşı Feodal Çağ'da mevcuttur; Metal Koçbaşı geliştirmesi Kale Çağı'nda mevcuttur.",
+  "Atlı birimler Feodal/Kale/İmparatorluk Çağı'nda %5/%10/%15 daha hızlı hareket eder.",
+  "#tb",
+  "Çit Surlarının can puanı +%33'tür."
+ ],
+ "historia": [
+  "Kumanlar, kökenleri Sarı Nehir'in doğusuna dayanan Türk göçebelerdi. Savaşan Hıtay kabileleri tarafından anavatanlarından çıkarıldıktan sonra onuncu yüzyılda batıya göç ettiler. Kumanlar sonunda Kazak bozkırlarına ulaştı ve burada başka bir Türk kabilesi olan Kıpçaklarla ittifak kurdu. İki grup kısa sürede tek bir grupta birleşti ve birlikte on ikinci ve on üçüncü yüzyıllarda bugünkü Bulgaristan ile Kazakistan arasındaki geniş toprakların hâkimi oldular. Güçlü bir merkezi hükümetle yönetilen bir imparatorluk yerine Kuman-Kıpçak konfederasyonu, akrabalığa ve askeri güce dayalı iktidar uygulayan bağımsız kabilelerin gevşek bir birliğiydi. Askeri güç ağırlıklı olarak hafif okçu süvarilerden ve ağır zırhlı mızraklılardan oluşuyordu, ancak mancınıklar ve balistalar da düzenli olarak kullanılırdı. Kumanlar Kiev Rusya'sına, Balkanlar'a ve Harezm İmparatorluğu'na birkaç sefer düzenledi. En ünlüsü, kabile reisi Boniak (hd. yaklaşık 1091-1107) Bizans imparatoruna Levounion'da bir Peçenek istilasını püskürtmesinde yardım etti, Kiev yakınlarındaki birkaç manastırı yağmaladı ve Macar kralı Coloman'ı yendi; hepsi birkaç yıl içinde. Ancak Kumanlar, çevre devletlerdeki nüfuzlarını genişletmek için evlilik ve askerlik hizmeti gibi daha diplomatik taktikler de kullandı. Örneğin kabile reisi Seyhan, kızı Elizabeth'i Macaristan Kralı V. István ile evlendirdi. Bulgaristan'da Kuman süvarilerinin yardımı, 1185'te Bizanslılara karşı çıkan isyanın başarısı için çok önemliydi. Sonuç olarak İkinci Bulgar İmparatorluğu (1186-1396) kurulduğunda bazı Kuman liderlerine soyluluk unvanı verildi. Kumanlar karşılaştıkları birçok medeniyetten unsurlar özümsemiş olsa da Kuman-Kıpçak kültürü uzun süre göçebe yaşam tarzına sadık kaldı. Ekonomileri hayvancılığa ve ticarete dayanıyordu. Yalnızca bir azınlık demircilik veya derecilik gibi yarı yerleşik faaliyetlerle uğraşırdı. Toplum aile etrafında yapılanmıştı. Akraba ailelerle birlikte bir klan olarak yaşar ve hareket ederlerdi. Kumanlar atalarının ruhlarına, Balbal adı verilen taştan veya ahşaptan insan biçimli heykeller aracılığıyla tapardı. Şamanizm uygulayıcıları olarak hayvan ruhlarına da inanırlardı. Özellikle köpek ve kurt kutsal sayılırdı. Örneğin kabile reisi Boniak, savaştan önceki gece kurtlarla birlikte uluyarak Macar kralıyla savaşmak için koşulların uygun olduğuna karar verdi. On üçüncü yüzyılın başlarında Moğol ve Tatar orduları Kuman-Kıpçak konfederasyonunu fethetti. Han Kotyan, Rus'larla ittifak kurarak direniş örgütlemeye çalıştı, ancak 1223'te Kalka Nehri'nde büyük bir yenilgiye uğradı. Birçok Kuman daha sonra komşu devletlere kaçtı ve orada zamanla yerel nüfuslara karıştı. Ancak başkaları esir alınıp köle olarak satıldı. Mısır Sultanı el-Salih Eyyub (hd. 1240-1249) birçok Kuman-Kıpçak satın aldı ve onları yüksek eğitimli köle savaşçılar olan Memlükler olarak askere aldı. 1250'ye gelindiğinde Memlükler askeri güçlerini kullanarak Mısır'da iktidarı ele geçirdi ve böylece Memlük Sultanlığı'nı (1250-1517) kurdu. Bir yüzyıldan fazla bir süre boyunca bu güçlü imparatorluğun sultanı Kuman-Kıpçak kökenli olacaktı."
+ ],
+ "changelog": [
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "34055 güncellemesiyle:",
+    "Hayvancılık teknoloji ağacından çıkarıldı ve süvari hızı bonusu kademelendirildi (+%10 (hepsi) → %5 (Feodal)/%10 Kale/%15 İmparatorluk Çağı).",
+    "(Elit) Kıpçakların can puanı azaldı (45 (Elit olmayan)/50 (Elit) → 40/45) ve atış hızı arttı (1,8 → 2,2).",
+    "Elit Kıpçakların ikincil ok sayısı azaldı (3 → 2).",
+    "Feodal Çağ Şehir Merkezi inşa süresi arttı (225 → 270 saniye).",
+    "36202 güncellemesiyle:",
+    "Kurtarılma teknoloji ağacından çıkarıldı.",
+    "Koçbaşı/Kuşatma Atölyesi'ne erken erişim sağlayan medeniyet bonusu artık Kale Çağı'nda Metal Koçbaşı'nı da mevcut kılar.",
+    "(Elit) Kıpçaklar +1 fazladan ok atar (1 (Elit olmayan)/2 (Elit) → 2/3 ikincil ok).",
+    "Bozkır Hayvancılığı artık Bozkır Mızraklıları için de geçerlidir.",
+    "Bozkır Hayvancılığı'nın etkisi azaltıldı (%400 → %100 daha hızlı üretim).",
+    "37650 güncellemesiyle Erzak teknoloji ağacından çıkarıldı.",
+    "42848 güncellemesiyle (Elit) Kıpçakların atış gecikmesi arttı (0,0 → 0,5 saniye)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "47820 güncellemesiyle Çit Surlarının ekstra can puanı azaltıldı (+%50 → +%33)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Yeni bir medeniyet bonusu olarak Ahırlar ve Okçuluk Binaları -100 odun maliyetindedir.",
+    "56005 güncellemesiyle Ahırlar ve Okçuluk Binaları üzerindeki indirim azaltıldı (-100 odun → -75 odun)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Kuman Paralı Askerleri artık yenilendi: müttefik Kale başına 5 bedava Elit Kıpçak sağlar. Paralı Asker Kıpçaklar artık müttefikler için mevcut olmak üzere İmparatorluk Çağı'nı gerektirmez ve Paralı Asker Kıpçak eğitim süresi artık 12 saniyedir."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle Kuman yapay zeka oyuncuları artık doğru lider adlarını kullanır."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Kumanlar Mancınık Kalyonlara erişim kazanır."
+   ]
+  }
+ ],
+ "trivia": [
+  "Kumanlar'ın medeniyet simgesi, Kuman-Kıpçak savaşçılarının taktığı maskelere dayanır (ancak bu popüler modern ilişkilendirmenin özellikle sağlam bir tarihsel temeli yoktur).",
+  "Maske tasarımı oldukça yaygındı; benzer tasarımlı maskeleri Sasani, Selevkos, Klasik ve Geç Roma, 15. yüzyıl Pers süvarileri ve onları Tibet'e de tanıtan Moğollar da takıyordu.",
+  "Elit Bozkır Mızraklıları da benzer bir maske takar.",
+  "Arayüz görseli, bir Kuman kurgan steli resmidir.",
+  "Kumanlar, Deve Binicisi'ne erişen ama onları Ağır Deve Binicisi'ne geliştiremeyen tek medeniyettir.",
+  "Kumanlar, serideki bir çağ erken ek Şehir Merkezi inşa edebilen tek medeniyetlerden biridir. Diğerleri Age of Mythology: The Titans'taki Atlantisliler ve Age of Empires III'teki Portekizliler'dir.",
+  "Definitive Edition'dan önce bile Kumanlar The Forgotten'da, Dracula'nın kampanyasında \"Kuman Paralı Askeri\" olarak yeniden adlandırılan Mangudailer olarak yer aldı.",
+  "Kumanlar, Gotlar ile birlikte Taş Sur inşa edemeyen tek medeniyetlerdir.",
+  "Kumanlar, Dravidler ve Malililer ile birlikte Kuşatma Mancınığı'na erişen ama Kuşatma Mühendisleri'nden yoksun olan tek medeniyetlerdir.",
+  "İslam tarihçileri, Doğu Asya'daki anavatanlarından Moğolca konuşan Qay tarafından, onların da Hıtay kuzenleri tarafından kovulması sonucu zorla çıkarılmış Qun adlı bir halktan söz etti. Qun muhtemelen Kumanlar'ın öncülleriydi (çünkü Macarlar Kumanlar'ın etnik adını Kun olarak kaydetti).",
+  "Kumanlar'ın Dünya Harikası (Sarkel Kalesi) tarihsel olarak başka bir Türk halkı olan Hazarlar tarafından inşa edilmişti. Dünya Harikası, Hunlar'ın dünya harikası (harap Konstantin Takı) gibi oyunda harap göründüğü için bu, oyundaki Kumanlar'ın Hunlar'ın ele geçirilmiş Orta Avrupa binalarında yaşaması gibi, yalnızca Persleşmiş Orta Asya binalarını ele geçirip içinde yaşadığına işaret eder. Dünya Harikası'nın önüne yerleştirilen Kuman çadırları ayrıca Yurt olarak da bulunur.",
+  "Gerçekten de Kuman-Kıpçaklar tarihsel olarak Türk-Fars kültürel geleneği bakımından zengin bir bölge olan Harezm'e ulaştı.",
+  "Kuman yapay zeka oyuncuları arasında Hazar ve Peçenek hükümdarları da bulunur; bu, Kumanlar'ın yalnızca Kuman-Kıpçak konfederasyonunu/Kumanya'yı değil, tarihsel olarak Pontus-Hazar bozkırını işgal eden diğer Türk halklarını da temsil ettiğini gösteriyor olabilir.",
+  "141935 güncellemesinden önce, Tatarlar ile aynı mimari seti paylaştıkları için Kumanlar'ın Manastırı bir camiydi. Tarihlerinin başlarında Hazarlar, Peçenekler ve Kuman-Kıpçaklar Müslüman değil, Tengri'ye tapan putperestlerdi. Bu halklar ancak daha sonraki bir dönemde İbrahimi dinlere geçti. Sonuç olarak Hazar, Peçenek ve Kuman-Kıpçak toplumları dinsel açıdan çoğulcuydu. Daha sonra Kumanlar başka etnik gruplar (Macarlar, Bulgarlar, Slavlar, Kıpçaklar, Tatarlar, Araplar vb.) içinde tamamen özümsendi; bu yüzden Kumanlar'ın torunları hem Hristiyanlığı hem de İslam'ı uygular. Hazarların yönetici elitleri Yahudiliği benimsedi.",
+  "Bu, (eskiden) Bizanslılar ve Etiyopyalılar ile paylaştıkları bir tuhaflıktı; onlar da Müslüman medeniyetlerle mimari stilini paylaştıkları için Manastırları cami olan Hristiyanlardı. Bizanslılar'ın mimari stili, tarihsel dinlerini daha iyi yansıtmak için Definitive Edition'da Akdeniz stiline değiştirildi ve Etiyopyalılar 141935 güncellemesinde özel bir Manastır aldı.",
+  "Erken beta sürümlerinde Kumanlar Feodal Çağ'da birden fazla Şehir Merkezi inşa edebiliyordu ve artırılmış inşa süresi yoktu; bu da çok daha hızlı inşa edildikleri anlamına geliyordu. Ayrıca süvari hızı bonusu oyunun başından itibaren geçerliydi, Kale Çağı özel teknolojileri Bozkır Hayvancılığı yalnızca Gözcü Süvari hattını etkiliyordu, Deve Binicileri tamamen yoktu ve Toplu Kalyonları, Taş Surları ve Güçlendirilmiş Surları ile Kuşatma Mühendisleri'ne erişimleri vardı.",
+  "Aztekler ile birlikte, İmparatorluk Çağı Kuşatma Atölyesi birim hatları \"S\" harfiyle başlar (Kuşatma Mancınığı, Şahmerdan, Akrep, Kuşatma Kulesi).",
+  "Kumanlar'ın süvari birimlerine güçlü odaklanması ve zayıf savunmaları, Age of Empires III: The WarChiefs'teki Lakota'ya ve Hunlar'a benzetilebilir. Kumanlar ve Hunlar, savunması yetersiz olup erken oyun baskınını ve saldırganlığı teşvik eden süvari odaklı medeniyetlerdir. Her iki medeniyetin de iki ucu keskin kılıç sayılan ve yalnızca baskın stratejisini teşvik etmek için kullanılan ekonomik bonusları vardır (Kumanlar örneğinde, Feodal Çağ'da ikinci bir Şehir Merkezi inşa etme yetenekleri başlangıçta baskınları için askeri birim üretimine yardımcı olmak üzere tasarlanmıştı; bu, Dawn of the Dukes çıktığında daha ucuz Ahırlar ve Okçuluk Binaları şeklindeki yeni bir medeniyet bonusuyla daha da vurgulandı). Her iki medeniyetin de barutlu birimleri yoktur ve geç oyun donanmaları berbattır.",
+  "Macarlar, Hunlar ve Kumanlar; sırasıyla hafif süvari, ağır süvari ve menzilli süvariye odaklanan, makul ölçüde benzer Bozkır medeniyetleridir ve üçünün de tam geliştirilmiş Hüssarları ve Paladinleri vardır. Üç medeniyetin her birinin hafif süvari, ağır süvari ve menzilli süvari kategorilerinden birinde özel birimi vardır.",
+  "Senaryo Düzenleyicisi'nde bulunan şu kahramanlar Kumanlar temalıdır: Cuman Chief, Girgen Khan ve Kotyan Khan. Ayrıca Özbekleri temsil edecek başka bir medeniyet olmadığı için Şeybani Han kampanyalarda Kumanlar olarak görünür.",
+  "Kumanlar, çoğu göçebe kabile gibi hafif süvarilerle doluydu. Oyunda Paladin'e erişebilirler. Olası bir neden, Macaristan, Eflak, Sırbistan, Bulgaristan, Kiev Rusya'sı gibi çeşitli Doğu Avrupa ülkelerine ve Gürcistan Krallığı'na göç ettiklerinde yerleştikleri kültüre entegre olmaları, bu krallıkların çoğunun da ağır süvari kullanmasıdır. Ayrıca Tamar'ın ilk senaryosundaki bir ipucunda Gürcistan'ın Kumanlar için bir anavatan olduğu belirtilir.",
+  "Karşılıklı bir selam olarak, Kumanlar'ın en çok entegre olduğu oyundaki medeniyetlerin Paralı Asker Kıpçakları için en az bir bonusu vardır.",
+  "The Mountain Royals'tan itibaren Kumanlar, Paladin'e erişen tek Asya medeniyetidir.",
+  "Çıkışında Birmanlar gibi Kumanlar da çıktıklarında kara haritalarındaki en güçlü medeniyetti. Bozkır Mızraklıları medeniyet bonuslarıyla daha hızlı hareket ediyordu ve Hayvancılık'ı da aldıkları için düşmanları kovalamak daha kolaydı. Özel birimleri de daha hızlı ateş ediyor ve daha iyi can puanına sahipti, yeni bir Şehir Merkezi inşa etmek de daha hızlıydı. Feodal Çağ koçbaşıları ayrıca bir hata sonucu ezme hasarına sahipti. Bu, çıkışta çok daha güçlü olan Bozkır Mızraklısı ile birleşince onları denge açısından çok eleştirilen ve çoğu eşleşmede yaygın biçimde kaçınılan bir medeniyet haline getirdi. İronik biçimde Kumanlar şimdi en düşük kazanma oranına sahip medeniyetlerden biridir. Muhtemelen çift Şehir Merkezi için herhangi bir savunmadan yoksun oldukları, dolayısıyla Hızlı Kale taktiğine karşı çok zorlanacakları, ama ekonomi geliştirme yetenekleri nedeniyle yine de kapalı haritalarda en iyi seçimlerden biri oldukları için. Çift Şehir Merkezi taktiği için koruma sağlamak üzere bir güncellemede daha ucuz Okçuluk Binaları ve Ahırlar verildi; bu, yeni Şehir Merkezi için odun tasarrufu sağlarken bu genişlemeyi savunacak askeri birimler üretmeye hizmet edecek. Güncellemedeki Bozkır Mızraklısı güçlendirmesi onları Kumanlar için daha cazip hale getirdi.",
+  "Hafif zırhlı süvariler için hareket hızı bonusu Moğollar için daha uygundur. Modern tarihçiler, 13. yüzyıl Moğol ordusunun günde 100 mile kadar yol aldığını ve Kuman-Kıpçak konfederasyonları dahil çağdaş her orduyu geride bıraktığını belirtir.",
+  "Ancak hareket hızı bonusu, Moğollardan başarıyla kaçmalarını içeren Kuman kampanyası ışığında haklı görülebilir.",
+  "Kumanlar hem en kötü savunma yapılarına hem de en kötü donanmaya sahiptir; bu da onları saldırgan olmaya zorlar ve su haritalarında seçilmemelidir.",
+  "Göçebe haritasındaki Ani Ölüm modunda Kumanlar, ek Şehir Merkezi kısıtlamasını aşarak Feodal Çağ'dan itibaren ikinci bir Şehir Merkezi inşa edebilir.",
+  "Kumanlar, Burgonyalılar, Bohemyalılar, Ermeniler ve Hıtaylar, genel bir birime diğer tüm medeniyetlerden daha erken erişen tek medeniyetlerdir (sırasıyla Koçbaşı/Metal Koçbaşı, Süvari, Tüfekçi, Silahşor dışındaki genel piyade birimleri ve Ağır Okçu Süvari).",
+  "Askeri birim seslendirme diyalogları, Age of Empires III: Definitive Edition'daki Tatar Okçusu yerli birimi için kullanılır; bunun nedeni muhtemelen Tatar halkının Age of Empires III zaman diliminde kullandığı dilin soyu tükenmiş Çağatayca yerine Kıpçak dillerinden türemiş olmasıdır.",
+  "141935 güncellemesinden itibaren Kumanlar'a özgü yol noktası bayrağı bir tug sancağıdır.",
+  "Hunlar'ın bayrağı ve Moğollar'ın arayüz görseli de tug sancaklarıdır."
+ ]
+}

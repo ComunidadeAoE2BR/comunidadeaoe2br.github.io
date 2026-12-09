@@ -1,0 +1,112 @@
+{
+ "tipo": "unidade",
+ "titulo": "Organ Gun (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Organ_Gun_(Age_of_Empires_II)",
+ "visao": [
+  "O Rabadoquim é a primeira unidade única dos Portugueses em Age of Empires II HD: The African Kingdoms. É uma arma de cerco de pólvora que dispara uma saraivada de balas. Como todas as outras unidades únicas de pólvora, os Rabadoquins não exigem Química para serem treinados.",
+  "Os Rabadoquins podem ser melhorados para Rabadoquins de Elite na Idade Imperial.",
+  "Nota: esta seção foi escrita para os Rabadoquins desde a atualização 81058.",
+  "Os Rabadoquins disparam muitas balas fracas em uma única saraivada, em um jato em forma de cone, e cada uma delas tende a atingir uma unidade diferente. Como cada um de seus projéteis é afetado pela armadura de perfuração inimiga, eles se saem muito bem contra unidades com pouca armadura de perfuração, mas sua eficácia cai drasticamente contra unidades com alta armadura de perfuração ou com melhorias de armadura de perfuração (como as tecnologias da Ferraria, Perpontes, Escudos de Tecido etc.). Eles também vão mal contra construções, que naturalmente têm alta armadura de perfuração. Por isso, devem ser usados contra massas de unidades a pé. Seus projéteis mais fracos têm bônus de ataque contra Infantaria e Escaramuçadores, para ajudar a anular a armadura de perfuração moderada destes últimos.",
+  "É recomendável sempre proteger os Rabadoquins, pois seu alcance mínimo e sua baixa cadência de tiro os deixam vulneráveis a ataques corpo a corpo e de armas de cerco. Disparar por trás de unidades e construções aliadas pode impedir que os inimigos que se aproximam explorem o alcance mínimo do Rabadoquim. Alabardeiros e Canhoneiros de Mão combinam bem com Rabadoquins e podem protegê-los com eficácia de ataques corpo a corpo. Eles também são vulneráveis a unidades de cerco, especialmente Canhões e Onagros de Cerco, embora o Rabadoquim de Elite mal sobreviva a um golpe de um Onagro comum. Além disso, apesar de terem um bônus de ataque contra aríetes, eles causam apenas um de dano por projétil, já que o bônus de ataque apenas muda a dinâmica do dano mínimo para um de dano real (o que só ajuda ao atacar aríetes ladeira abaixo). Assim, são uma má escolha contra eles, enquanto os aríetes podem causar dano devastador a um Rabadoquim, se receberem ordem de atacá-lo.",
+  "Os Rabadoquins e as Carroças Hussitas disparam vários projéteis que causam dano a unidades diferentes",
+  "As linhas da Manganela e do Canhão disparam um único projétil de alto dano, que causa dano em área a várias unidades apanhadas no raio da explosão (os projéteis secundários da linha da Manganela são em grande parte cosméticos)",
+  "Escorpiões e Elefantes Balista disparam projéteis que causam dano de atravessamento a várias unidades na direção do projétil"
+ ],
+ "historia": [
+  "Um rabadoquim, mais conhecido como ribauldequin ou rabauld, era uma arma de salva da era renascentista, com muitos canos de ferro de pequeno calibre dispostos em paralelo sobre uma plataforma de madeira, usada nos séculos XIV e XV. Quando a arma disparava em salva, criava uma chuva de projéteis de ferro, servindo principalmente como arma antipessoal. O nome “rabadoquim” (em inglês, “organ gun”, arma de órgão) se referia à semelhança da artilharia com um órgão de tubos, um conhecido instrumento musical.",
+  "O primeiro ribauldequin conhecido foi usado pelo exército de Eduardo III da Inglaterra em 1339, na França, durante a Guerra dos Cem Anos. Ribaults de nove canos foram usados por Milão e outros participantes das Guerras Italianas (1494-1559)."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Os Rabadoquins sem Elite têm 60 pontos de vida, 9 de Linha de Visão e são treinados em 21 segundos.",
+    "Os Rabadoquins de Elite não têm ataque bônus contra Todas as Construções.",
+    "Os Rabadoquins (de Elite) não têm alcance mínimo, têm +1 de ataque bônus contra Infantaria, não têm ataque bônus contra Escaramuçadores e têm 5,5 de velocidade de projétil.",
+    "Inicialmente, os Rabadoquins não se beneficiam do bônus de equipe dos Turcos. Com o patch 4.8, os Rabadoquins são afetados pelo bônus de equipe dos Turcos."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Os Rabadoquins têm 1 de alcance mínimo e perdem o ataque bônus contra Infantaria.",
+    "Com o patch 5.7, o dano dos projéteis secundários dos Rabadoquins aumentou (1 → 2) ao acertar."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Com a atualização 39284, o desconto em ouro dos Portugueses aumentou, diminuindo o custo do Rabadoquim (60 de ouro → 56 de ouro).",
+    "Com a atualização 42848, como novo bônus de civilização, as tecnologias que beneficiam os Rabadoquins são pesquisadas 30% mais rápido."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 47820, os projéteis secundários que erram causam 100% (2) de dano, o mesmo que os projéteis secundários que acertam."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 51737, os Rabadoquins têm 7,5 de velocidade de projétil."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 73855, as tecnologias que beneficiam os Rabadoquins são pesquisadas 25% mais rápido (antes 30%).",
+    "Com a atualização 81058, os Rabadoquins são reformulados:",
+    "Os projéteis primários causam 16 (20 de Elite) → 7 (9) de dano. Os projéteis secundários, que causavam 2 de dano, são removidos.",
+    "Eles disparam mais projéteis, 5 (5) → 6 (7).",
+    "Precisão reduzida de 50% → 0%",
+    "Dispersão reduzida de 0,75 → 0,25.",
+    "Eles causam +1 de ataque bônus contra Infantaria (exceto Condotiero).",
+    "A melhoria de Elite causa +1 de ataque bônus contra Todas as Construções.",
+    "Com o hotfix 82587, os Rabadoquins recebem várias correções:",
+    "Os projéteis secundários dos Rabadoquins foram removidos, tornando todos os projéteis primários. Isso garantiu que todos os projéteis recebessem bônus/penalidades de terreno elevado e que os Rabadoquins de Elite convertidos causassem o dano pretendido, em vez do dano dos Rabadoquins não melhorados.",
+    "Os projéteis que erram causam 100%.",
+    "Eles disparam menos projéteis, 6 (7) → 5 (6).",
+    "A dispersão é 0,6.",
+    "Eles causam +1 de ataque contra Escaramuçadores.",
+    "Corrigidos problemas que impediam seus projéteis de se dispersarem corretamente e faziam com que passassem entre as unidades sem acertá-las."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 99311, o Rabadoquim (de Elite) tem 6 (8) de ataque e +2 de ataque bônus contra Infantaria (exceto Condotiero) e Escaramuçadores."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 125283, os Rabadoquins sem Elite são treinados em 25 segundos."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, os Rabadoquins sem Elite têm 50 pontos de vida."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015, os Rabadoquins sem Elite têm 8 de Linha de Visão."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, o tempo de treinamento do Rabadoquim aumentou de 25 segundos para 28 segundos (o de Elite não mudou)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Antes da atualização 81058, de todas as unidades de cerco capazes de atacar, o Rabadoquim era a única sem ataque bônus contra Todas as Construções.",
+  "Ele compensava a falta do ataque bônus com seus vários projéteis, que causavam 2 de dano cada um, independentemente da armadura da unidade ou de erros.",
+  "O Rabadoquim também é uma das unidades únicas dos Portugueses em Age of Empires III. Lá, ele aparece como substituto do Falconete, e não como unidade de cerco.",
+  "O Rabadoquim, junto com a Torre de Bombardeio, o Lou Chuan (ao atacar unidades) e a Biga de Guerra, são as únicas unidades que disparam vários projéteis sem usar o conceito de projéteis secundários. Como resultado, todos os projéteis são afetados igualmente por bônus/penalidades de terreno elevado e por melhorias."
+ ]
+}

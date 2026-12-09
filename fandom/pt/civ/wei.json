@@ -1,0 +1,62 @@
+{
+ "tipo": "civ",
+ "titulo": "Wei",
+ "url": "https://ageofempires.fandom.com/wiki/Wei",
+ "visao": [
+  "Wei é uma civilização do Leste Asiático introduzida em Age of Empires II: Definitive Edition - The Three Kingdoms, baseada no reino de Cao Wei durante o período dos Três Reinos e no Wei Tuoba Xianbei das dinastias do Norte e do Sul."
+ ],
+ "bonus": [
+  "#uu",
+  "Cavalaria Tigre: cavalaria pesada que ganha pontos de vida e ataque à medida que derrota unidades inimigas",
+  "Invasor Xianbei: arqueiro montado que dispara várias flechas periodicamente",
+  "Cao Cao (herói): herói de cavalaria com limite de construção de 1 que aumenta a velocidade de ataque das unidades próximas",
+  "#ut",
+  "Tuntian: os soldados produzem comida passivamente.",
+  "Armadura de Ming Guang: unidades montadas +4 de armadura corpo a corpo.",
+  "#cb",
+  "Recebem um Aldeão grátis para cada tecnologia econômica pesquisada",
+  "Cavalaria Hei Guang e Invasor Xianbei +20%/30% de pontos de vida na Idade dos Castelos/Idade Imperial",
+  "Manganelas e Lou Chuans custam -25%",
+  "#tb",
+  "Unidades de cavalaria +2 de ataque contra armas de cerco"
+ ],
+ "historia": [
+  "Embora não tenha sido oficialmente o primeiro imperador de Wei, o senhor da guerra Cao Cao é geralmente aceito como o fundador do Reino de Wei. Ele ganhou fama durante a Rebelião dos Turbantes Amarelos, em 184 d.C., e lutou contra Dong Zhuo em 190 d.C. ao lado de figuras como Liu Bei, Yuan Shao e Sun Jian. Depois da morte de Dong Zhuo, a ambição implacável de Cao Cao tornou-se mais evidente para seus antigos aliados: ele lançou um ataque cruel contra Tao Qian e a Província de Xu, sob o pretexto de que Tao Qian teria participado da morte do pai de Cao Cao. Essa campanha resultou na morte de milhares de civis. Em 196 d.C., ele tomou o imperador fantoche e se nomeou Primeiro-Ministro de Han, assumindo na prática o controle do império Han. Depois de subjugar vários outros senhores da guerra, Cao Cao começou a expandir seu território para o norte, contra seu antigo aliado Yuan Shao. Ele o derrotou na batalha de Guan Du, às margens do Rio Amarelo. Depois da derrota de Yuan Shao, seus filhos, que viviam brigando, não conseguiram se unir contra a ameaça de Cao Cao: Cao Cao conseguiu tomar todos os territórios do norte controlados pela família Yuan em cerca de sete anos, unificando o norte da China. A conquista do norte por Cao Cao lhe deu acesso a uma poderosa cavalaria: uma de suas unidades mais famosas era a estimada Cavalaria Tigre, uma unidade de cavalaria pesada que servia como sua guarda pessoal. A subjugação das tribos do norte também lhe permitiu absorver soldados dos exércitos que conquistou, como os invasores da tribo Xianbei, que ele derrotou na batalha da Montanha do Lobo Branco, em 207 d.C. Com seu exército reforçado, Cao Cao então se voltou para o sul e enfrentou Liu Bei e Sun Quan em Chi Bi (a Batalha dos Penhascos Vermelhos), em 208 d.C., onde foi derrotado por causa de sua marinha mais fraca e de uma doença em seu acampamento. Ele nunca conseguiu conquistar nada ao sul do Rio Yangtzé, mas foi nomeado Rei de Wei pelo imperador Xian em 216 d.C. Cao Cao não era famoso apenas por sua destreza militar: ele também era um poeta habilidoso e construiu o famoso Terraço do Pássaro de Bronze em 210 d.C., na cidade de Ye. O terraço era usado como espaço para recitar poesia e honrar as realizações de Cao Cao. Seus filhos e sucessores continuaram a tradição de grande talento poético. Depois da morte de Cao Cao, em 220 d.C., o Império Wei foi oficialmente fundado por seu filho e sucessor Cao Pi, depois que o imperador Xian “cedeu” o trono a ele. Cao Pi reinou como imperador por apenas seis anos, até sua morte em 226 d.C. — foi sucedido por seu filho Cao Rui, que governou até 239 d.C. Seu filho adotivo Cao Fang foi nomeado sucessor; no entanto, tinha apenas sete anos, então foram nomeados dois regentes para ele: Cao Shuang e Sima Yi. Sima Yi havia trabalhado por muito tempo para a família Cao e era popular entre o exército e os militares. Em 249 d.C., ele prendeu Cao Fang e assassinou Cao Shuang. Essa ação pôs fim à dinastia Wei na prática: houve uma série de imperadores fantoches controlados por Sima Yi e seus descendentes até 266 d.C., quando Sima Yan, neto de Sima Yi, forçou Cao Huan a abdicar do trono. Sima Yan então estabeleceu a Dinastia Jin, que durou até 420 d.C."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "No lançamento, eles recebem um Aldeão grátis para cada tecnologia pesquisada no Moinho, no Campo Madeireiro e no Campo de Mineração. Com a atualização 153015, recebem um Aldeão grátis para cada tecnologia econômica pesquisada.",
+    "Wei não tem acesso a Mineração Sub. de Ouro.",
+    "Com a atualização 147949:",
+    "O ataque do Invasor Xianbei aumentou de 4 → 5. O ataque de investida agora também dispara o projétil principal com 5 de dano, além dos 5 projéteis existentes com 1 de dano cada, e o ataque de investida agora é devidamente afetado por Táticas Partas.",
+    "A geração de comida de Tuntian por soldado aumentou de 1,2 de comida/minuto → 1,8 de comida/minuto, e o custo foi ajustado de 250 de comida, 300 de ouro → 250 de comida, 300 de madeira.",
+    "Ganham acesso a Mineração Sub. de Ouro.",
+    "No lançamento, o Invasor Xianbei e a Cavalaria Hei Guang (Pesada) tinham +15% de pontos de vida na Idade dos Castelos. Com a atualização 153015, isso aumentou para +20%. Além disso, o bônus da Idade Imperial para o Invasor Xianbei aumentou de +30% para +31,75%, para garantir que os pontos de vida na Idade Imperial não diminuíssem de 40 para 39 por causa da mudança na Idade dos Castelos.",
+    "Os Invasores Xianbei custam 60 de madeira, 25 de ouro e são treinados em 26 segundos.",
+    "A Cavalaria Tigre (de Elite) tem 115 (130) pontos de vida e é treinada em 15 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, os Invasores Xianbei custam 65 de madeira, 25 de ouro e são treinados em 29 segundos.",
+    "Com a atualização 177723, a Cavalaria Tigre (de Elite) tem 110 (125) pontos de vida e é treinada em 18 segundos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, os Invasores Xianbei custam 65 de madeira, 35 de ouro."
+   ]
+  }
+ ],
+ "trivia": [
+  "O ícone/brasão da civilização de Wei apresenta a cor azul, que é a associação comum com a facção Wei na franquia Dynasty Warriors.",
+  "O emblema da interface do usuário de Wei mostra uma Fênix Chinesa (fenghuang), que costuma ser vista nos padrões tradicionais de vigas de telhado chineses.",
+  "O Castelo de Wei se baseia em uma reconstrução moderna do Terraço do Pássaro de Bronze em Yecheng.",
+  "A Maravilha de Wei é anacrônica em relação ao período dos Três Reinos, pois o Pagode de Songyue foi construído por volta de 523 d.C. durante a dinastia Wei do Norte, governada pelo povo nômade xianbei, e não pelo reino de Cao Wei, liderado pelos chineses han.",
+  "Wei é a terceira civilização de Age of Empires II a ter uma Maravilha anacrônica para o período em que se baseia (as outras são os Eslavos e os Indianos, antes de o Gol Gumbaz ser substituído)."
+ ]
+}

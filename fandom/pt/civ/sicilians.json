@@ -1,0 +1,123 @@
+{
+ "tipo": "civ",
+ "titulo": "Sicilians",
+ "url": "https://ageofempires.fandom.com/wiki/Sicilians",
+ "visao": [
+  "Os Sicilianos são uma civilização do Mediterrâneo introduzida em Age of Empires II: Definitive Edition - Lords of the West. Representam os ítalo-normandos, descendentes dos Normandos (que por sua vez descendem dos Vikings), que estabeleceram seu próprio Estado nas ilhas da Sicília, no sul da Itália, e de Malta. A influência de franceses, bizantinos, latinos ocidentais e árabes moldaria sua cultura por muitos anos, apesar de manterem a cultura e as tradições normandas. Os Sicilianos floresceram como o Reino da Sicília (com capital em Palermo). Focam em infantaria e cavalaria.",
+  "Os Sicilianos são uma civilização de infantaria e cavalaria. Seu bônus de civilização distintivo é que suas unidades militares terrestres recebem -40% de dano bônus, o que significa que podem permanecer vivas um pouco mais contra os counters, tornando-os uma civilização ideal para estratégias de ataque rápido. No entanto, os Sicilianos podem optar tanto por estratégias de defesa quanto de crescimento, graças à economia sólida e a um estilo de jogo defensivo único. Os Sicilianos não têm acesso à linha genérica da Torre de Vigia, mas podem construir sua própria torre única, o Donjon, que pode treinar sua unidade única, o Sargento, e a linha do Lanceiro, permitindo versatilidade tanto para estratégias de ataque rápido quanto de defesa. Além disso, podem construir Castelos 50% mais rápido, o que lhes permite montar suas defesas do meio da partida ou partir para uma estratégia de Castelo avançado. A infantaria pode ser totalmente melhorada, e a unidade única de infantaria, o Sargento, pode construir Donjons, que por sua vez podem treinar mais Sargentos. Embora o Estábulo não tenha Hussardos nem Paladinos, a cavalaria deles é mais resistente a unidades counter, e suas duas tecnologias únicas, Primeira Cruzada e Hauberk, dão à linha do Cavaleiro mais resistência à conversão e mais armadura, respectivamente (a primeira compensa a falta da Heresia). A economia também é sólida, pois as Fazendas são não só mais eficientes em madeira, graças às melhorias que fornecem comida adicional, como também eles constroem seus Centros da Cidade 100% mais rápido, sendo a Serra de Dois Homens a única tecnologia econômica que lhes falta. As armas de cerco também são fortes, e o Canhão é a única arma de cerco ausente da árvore tecnológica. A marinha também é excelente, faltando apenas o Galeão Canhoneiro de Elite.",
+  "Os Sicilianos também têm várias fraquezas notáveis. Não têm o Anel de Arqueria, a Armadura Ar. de Anéis, os Canhoneiros de Mão nem as Táticas Partas, o que deixa seus arqueiros mais fracos que os de muitas civilizações, apesar de terem Arbalesteiros e de receberem menos dano bônus dos Escaramuçadores inimigos, embora seus Besteiros Montados sejam, de resto, totalmente melhorados. Os Monges são fracos, pois faltam quase metade das tecnologias do Mosteiro, o que os torna quase inutilizáveis. Embora tenham defesas muito sólidas graças ao Donjon e possam construir Castelos mais rápido que a maioria das civilizações, a falta da Arquitetura e da Muralha Fortificada significa que seus Castelos e muralhas não serão tão fortes no fim da partida (embora os Sicilianos ainda tenham os Cadafalsos, dos quais o Donjon também se beneficia). Apesar de serem uma civilização muito forte em ataques rápidos e de terem Fidalgos muito resistentes no início da Idade Imperial, o fim da partida é o ponto fraco deles, pela falta de uma unidade “de poder” forte, como o Paladino, o Canhoneiro de Mão, o Arqueiro Montado Pesado e o Canhão, sendo o Onagro de Cerco genérico totalmente melhorado a única unidade confiável do fim da partida para apoiar a infantaria e a cavalaria. Eles têm uma economia sólida no geral, mas que não rende bem no início da partida.",
+  "No geral, os Sicilianos são muito únicos entre as civilizações por causa das defesas únicas com o Donjon e da unidade única, o Sargento, que pode ser treinado tanto em Donjons quanto em Castelos e pode construir Donjons adicionais. São únicos entre muitas civilizações do Mediterrâneo, pois não têm unidades de pólvora nem tecnologias importantes para os Monges, mas dão mais foco à infantaria e à cavalaria. Os Sicilianos são relativamente flexíveis em diferentes mapas, podendo ser uma escolha sólida em mapas abertos como Arabia, graças às unidades que recebem menos dano bônus e às estratégias de ataque rápido com Donjons, e também em mapas fechados, como Black Forest e Arena, graças ao estilo defensivo e a uma economia muito sólida."
+ ],
+ "bonus": [
+  "#uu",
+  "Sargento: Unidade de infantaria fortemente blindada que também pode construir Donjons. Está disponível a partir da Idade Feudal e é melhorada de graça ao chegar à Idade dos Castelos.",
+  "#ut",
+  "Primeira Cruzada: Cada Centro da Cidade (até 5) gera uma única vez um grupo de 5 Sargentos; também aumenta a resistência à conversão (+4/+4 de intervalos mínimo/máximo de conversão, efeito idêntico ao da Fé).",
+  "Hauberk: A linha do Cavaleiro +1/+2 de armadura.",
+  "#cb",
+  "Começam com +100 de pedra.",
+  "Fortificações construídas 50% mais rápido, Centros da Cidade construídos 100% mais rápido.",
+  "Unidades militares terrestres (exceto armas de cerco) recebem 40% menos dano bônus.",
+  "As melhorias da Fazenda fornecem +125% de comida adicional.",
+  "#tb",
+  "Navios de Transporte têm +5 de Linha de Visão e custam -50%."
+ ],
+ "historia": [
+  "Quando o Império Romano do Ocidente sucumbiu à instabilidade interna e à pressão de ameaças externas no século V d.C., até seu núcleo foi dominado; a Itália e a Sicília caíram sucessivamente nas mãos dos Vândalos e depois dos Ostrogodos. Pouco depois, o imperador Justiniano (482-565), do Império Bizantino, lançou uma série de campanhas, lideradas principalmente por seus generais Belisário e Narses, para reconquistar o território perdido. O conflito resultante, conhecido como Guerra Gótica (535-554), terminou em vitória bizantina, mas devastou de forma irreparável a maior parte da Itália. Pouco depois da morte de Justiniano, os Lombardos inundaram a Itália, tomando a maior parte da península, embora os Bizantinos tenham mantido a Sicília e a parte sul da Itália. Essas regiões permaneceriam em mãos bizantinas pelos séculos seguintes, mas eram constantemente ameaçadas por invasões e ataques piratas vindos do sul, à medida que os califados islâmicos expandiam suas esferas de influência pelo norte da África e pelo Mediterrâneo. A conquista plena ocorreu no século IX, de forma mais duradoura na Sicília do que na Itália. Na Apúlia, o Emirado de Bari foi retomado por forças carolíngias e bizantinas em 871, embora várias baías da região ainda tenham o nome de Covo dei Saracini, “Enseada dos Sarracenos”, testemunho de seu legado e da atividade pirata contínua. Em 965, a Sicília estava inteiramente nas mãos de emires islâmicos. Reformas econômicas e uma administração estável e pacífica sob o domínio islâmico levaram a um período de prosperidade, mas o expansionismo bizantino no início do século XI levou a novos conflitos com os Lombardos na Itália e com os emires islâmicos na Sicília. O vácuo de poder resultante atraiu um novo invasor: os Normandos. Recrutados originalmente para a região como mercenários, esses aventureiros intrépidos e guerreiros temíveis viram na Itália a oportunidade de construir um futuro mais promissor e lucrativo do que o que encontrariam como nobres menores ou cavaleiros sem terras na Normandia. Duas famílias normandas em particular, os Drengots e os Hautevilles, emigraram e se estabeleceram na Itália com o tempo. Um desses homens, Roberto de Hauteville (1015-1085), conhecido por seus contemporâneos como Guiscard, “a Raposa”, chegou à Itália à frente de um pequeno bando de seguidores por volta de 1047. Em 1059, governava grande parte da Apúlia e da Calábria como duque e, pouco depois, ele e seu irmão Rogério Bosso iniciaram a campanha para conquistar a Sicília. Enquanto Roberto era um guerreiro astuto, Rogério era um estadista igualmente perspicaz, capaz de navegar pelos complexos cenários políticos e administrativos que enfrentava. Logo, Rogério conquistava a Sicília enquanto Guiscard cuidava de novas campanhas contra os Bizantinos na Itália e na Grécia, tomando Bari em 1071 e, junto com sua esposa Sikelgaita e seu filho Boemundo de Taranto, destroçando um exército bizantino perto de Dirráquio em 1081. Quando hordas de cavaleiros europeus e suas comitivas afluíram para o leste após o chamado do papa Urbano II para a Cruzada, Boemundo e seu sobrinho Tancredo tomaram a cruz e se juntaram à força cruzada. Depois de organizar com sucesso a captura e a posterior defesa de Antioquia contra os turcos seljúcidas, Boemundo estabeleceu-se como governante da cidade, enquanto Tancredo seguiu para Jerusalém. Embora a maioria dos cruzados fosse notoriamente violenta e brutal, Tancredo conquistou a reputação de guerreiro astuto, porém nobre, que se esforçava para evitar o massacre de civis inocentes e de outros não combatentes durante a rápida conquista cruzada de Jerusalém, da Palestina e de partes da Síria. Os ítalo-normandos, como são hoje conhecidos os conquistadores e governantes da Itália normanda e da Sicília, tiveram sucesso no campo de batalha por sua disposição feroz, sua vigorosa tradição militar, sua afinidade com táticas e o uso da astúcia, e sua velocidade avassaladora. Nesses aspectos, assemelhavam-se sobretudo a seus antepassados vikings e francos, mas, ao se estabelecerem na Itália e na Sicília, adotaram costumes culturais e normas de governo locais. Esse sincretismo, aliado a um tratamento cada vez mais tolerante das populações e dos grupos religiosos locais, criou uma cultura única e vibrante e lançou as bases de um Estado bem-sucedido. Os ítalo-normandos também eram construtores impressionantes: protegeram suas terras com formidáveis donjons (torres de menagem) enquanto construíam palácios suntuosos e catedrais imponentes. Nenhum governante exemplificou melhor esse conjunto de qualidades e origens do que Rogério II da Sicília (1095-1154), que enfrentou rebeliões internas e invasões externas para unir toda a Itália normanda e a Sicília sob uma única coroa e transformar seu reino em uma potência econômica. Ao nomear cortesãos e funcionários de origens diversas e patrocinar a arte e a cultura continentais, gregas e árabes, Rogério criou um Estado verdadeiramente cosmopolita. Seus sucessores, porém, foram menos competentes, e sua má gestão do reino permitiu que ele caísse depois nas esferas de influência alemã, francesa, espanhola e bizantina, sob as quais declinou rapidamente e acabou sendo consumido."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Castelos são construídos 100% mais rápido.",
+    "Os Sicilianos têm -50% de dano bônus (resistência) para unidades militares terrestres.",
+    "Sargentos de Donjon são criados em 20 segundos.",
+    "Sargentos custam 60 de comida e 35 de ouro.",
+    "Bônus de equipe: Navios de Transporte têm +5 de capacidade de carga e +10 de armadura de navios.",
+    "Inicialmente, todos os Centros da Cidade eram construídos 100% mais rápido. A correção rápida 45185 removeu o bônus de velocidade de construção do primeiro Centro da Cidade em mapas de estilo Nômade.",
+    "Inicialmente, a resistência a dano bônus se aplicava a todas as unidades militares terrestres. Com a correção rápida 45185, a resistência a dano bônus não se aplica a unidades de cerco.",
+    "Primeira Cruzada: Inicialmente, cada um dos até 5 Centros da Cidade gerava 10 Sargentos. Com a correção rápida 45185, geram apenas 7 Sargentos.",
+    "Inicialmente, não podiam pesquisar o Onagro de Cerco. Com a atualização 47820, ele foi adicionado à árvore tecnológica.",
+    "Donjons não podem ser construídos na Idade das Trevas."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a atualização 51737, a tecnologia única da Idade Imperial Scutage (cada membro da equipe recebe ouro por unidades militares possuídas) foi substituída pelo Hauberk (linha do Cavaleiro +1/+2 de armadura; custa 500 de comida e 400 de ouro).",
+    "Com a atualização 51737, o bônus de equipe foi substituído pelo primeiro Navio de Transporte ser gratuito e criado instantaneamente.",
+    "Com a atualização 51737, os Sicilianos começam com +100 de pedra.",
+    "Com a atualização 54480, o bônus de equipe mudou para Navios de Transporte ganharem +5 de Linha de Visão e custarem -50%."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 61321, Sargentos de Donjon são treinados em 16 segundos na Idade Feudal. A partir da Idade dos Castelos, Sargentos (de Elite) de Donjon são treinados em 12 segundos, igualando o tempo de treinamento dos Sargentos (de Elite) treinados em Castelos.",
+    "Com a atualização 61321, o Hauberk custa 700 de comida e 600 de ouro.",
+    "Com a atualização 66692, os Sicilianos têm -33% de dano bônus (resistência) para unidades militares terrestres.",
+    "Com a atualização 66692, eles perdem o acesso ao Guindaste de Esteira.",
+    "Com a atualização 81058, Castelos são construídos 50% mais rápido, o bônus de comida das melhorias da Fazenda é de 125%, Donjons são afetados pelos Cadafalsos, podem treinar a linha do Lanceiro e valem como pré-requisito para Campos de Arqueiros e Estábulos, a Primeira Cruzada custa 400 de comida e 300 de ouro e gera 5 Sargentos por Centro da Cidade, Sargentos têm 50 pontos de vida na Idade Feudal e 65 na Idade dos Castelos, sua melhoria para Elite custa 800 de comida e 675 de ouro, e eles constroem/consertam 25% mais devagar na Idade Feudal. Os Sicilianos recebem os Perpontes, e o bônus de 100 de pedra é recebido após a conclusão do primeiro Centro da Cidade.",
+    "Com a atualização 93001, Sargentos custam 50 de comida e 35 de ouro."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 111772,",
+    "O bônus de civilização de Castelos construídos 50% e Centros da Cidade construídos 100% mais rápido mudou para fortificações construídas 50% e Centros da Cidade construídos 100% mais rápido.",
+    "O tempo base de construção do Donjon aumentou de 90 segundos para 125 segundos (83 segundos após o bônus de civilização).",
+    "O custo do Donjon diminuiu de 75 de madeira e 175 de pedra para 50 de madeira e 175 de pedra."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935:",
+    "Donjons podem ser construídos na Idade das Trevas.",
+    "Velocidade de movimento do Sargento (de Elite) aumentada de 0,9 → 0,95.",
+    "Armadura do Sargento aumentada de 2/2 na Idade Feudal e 3/3 na Idade dos Castelos → 2/1 na Idade Feudal e 4/2 na Idade dos Castelos.",
+    "Armadura do Sargento de Elite aumentada de 4/4 → 6/3."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015:",
+    "O bônus de civilização de soldados receberem menos dano bônus aumentou de 33% → 40%",
+    "Sargento (de Elite): Custo reduzido de 60 de comida e 25 de ouro → 55 de comida e 25 de ouro.",
+    "Donjon:",
+    "Agora pode pesquisar a melhoria para Sargento de Elite.",
+    "Agora pode pesquisar as melhorias para Piqueiro e Alabardeiro."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, os Sicilianos ganham acesso a Besteiros Montados (Pesados) e aos Cranequins, e perdem o acesso a Arqueiros Montados."
+   ]
+  }
+ ],
+ "trivia": [
+  "O ícone dos Sicilianos é um escudo em forma de pipa com as armas da família normanda Hauteville, que unificou o sul da Itália e a Sicília nos séculos XI e XII. O mesmo escudo é carregado pela unidade única siciliana, o Sargento.",
+  "A imagem da interface do usuário é a arte em mosaico do Salão do Rei Rogério II da Sicília, no Palazzo dei Normanni (século XII), em Palermo.",
+  "Os Sicilianos são a única civilização que não tem a linha convencional de torres (sem Torres de Vigia, Torres de Guarda nem Torre de Menagem) nem Torres de Bombardeio. A torre que têm no lugar, o Donjon, melhora seus atributos conforme avança pelas Eras. Essa mecânica é semelhante ao bônus de melhoria gratuita de torres dos Coreanos.",
+  "Tanto o design único de Castelo dos Sicilianos quanto o prédio especial Donjon têm escudos decorativos com a cruz de Malta, um símbolo associado às ordens de cruzados e à ilha de Malta, localizada perto da Sicília.",
+  "Quando foram anunciadas inicialmente, as unidades militares terrestres sicilianas absorviam apenas 33% do dano bônus recebido (que depois foi restaurado de 50% na atualização 66692), as melhorias da Fazenda davam apenas +1 de capacidade de carga aos fazendeiros e a tecnologia única da Idade dos Castelos, Primeira Cruzada, gerava apenas grupos de 7 Sargentos, o que acabou sendo o nerf feito na correção rápida 45185, reduzindo de 10.",
+  "No trailer de anúncio da expansão, alguns Canhões e Canhoneiros de Mão aparecem lutando no exército siciliano, o que pode indicar que tinham ambos antes do lançamento. Provavelmente foram removidos da árvore tecnológica por motivos de equilíbrio de jogo.",
+  "Os seguintes heróis disponíveis no Editor de Cenários têm tema dos Sicilianos: Boemundo, Roberto Guiscard e Rogério Bosso.",
+  "No lançamento, o efeito da Primeira Cruzada de gerar grupos de 10 Sargentos e o dano bônus recebido reduzido, que também valia para armas de cerco, foram muito criticados porque o efeito enorme era recompensador demais para o jogador. Apesar disso, os Sicilianos são vistos como uma civilização muito fraca, sobretudo na Idade Imperial, por causa da árvore tecnológica muito limitada. Por isso ganharam acesso ao Onagro de Cerco, além de um novo efeito permanente da Primeira Cruzada, os atributos do Sargento foram melhorados um pouco e os Donjons passaram a custar menos pedra a partir da atualização 47820. Mas a taxa de vitórias deles ainda está abaixo da média e a melhoria de sua posição de vitória não é muito significativa. O principal motivo é que não têm vantagem na Idade das Trevas, e o bônus deles leva muito tempo para fazer efeito. Assim, são muito vulneráveis até a metade da Idade Feudal. Com Dawn of the Dukes, passam a começar com pedra adicional, o que ajuda a Idade Feudal deles, permitindo escolhas viáveis entre o ataque rápido com Donjon e um novo Centro da Cidade (já que podem construir um Donjon e um Centro da Cidade sem coletar pedra). A substituição do Scutage pelo Hauberk também lhes dá um novo ponto forte em partidas um contra um, com Fidalgos altamente duráveis. Alguns jogadores criticaram a tecnologia como desequilibrada, já que logo chegam a 8 de armadura perfurante, dificultando o counter de unidades comuns no início da Idade Imperial. A resistência a dano bônus dos Sicilianos acabou voltando ao valor pré-lançamento de 33%, tornando os Sicilianos impopulares de novo.",
+  "Devido à grande quantidade de mecânicas complexas que podem surgir em partidas difíceis contra os Sicilianos com certas civilizações (Primeira Cruzada, resistência a dano bônus, Castelos e Centros da Cidade construídos 100% mais rápido, o bônus de equipe que foi alterado duas vezes — em uma dessas mudanças era um Navio de Transporte gratuito e instantâneo, considerado injusto em mapas aquáticos), os Sicilianos são hoje conhecidos como a civilização mais difícil de projetar e equilibrar corretamente. Isso também explica por que, na atualização 81058, as melhorias da Fazenda passaram a dar 125% a mais de comida em vez de 100%, o bônus de construção 100% mais rápida foi reduzido para 50% nos Castelos, os Sargentos da Primeira Cruzada foram reduzidos para 5 e a pesquisa ficou mais barata, os Sargentos tiveram os pontos de vida melhorados e a melhoria para Elite ficou mais barata, os Donjons passaram a poder treinar Lanceiros, a ser afetados pelos Cadafalsos e a ser pré-requisito para Estábulos e Campos de Arqueiros, além de receberem os Perpontes. Os Sicilianos agora jogam mais na direção de uma civilização de infantaria.",
+  "Isso também faz dos Sicilianos, junto com os Incas, uma das duas únicas civilizações a ter o bônus de equipe alterado duas vezes.",
+  "Mesmo depois de muitos ajustes nos Sargentos e nos Donjons, restaurando também um pouco da resistência a ataque bônus, os Sicilianos ainda são uma das civilizações menos escolhidas em torneios, pois lhes falta uma direção militar clara. A tática de ataque rápido com Sargentos e Donjons não é tão eficaz quanto em partidas de nível baixo.",
+  "Apesar de não terem a Heresia, os Sicilianos têm a maior resistência contra conversão, graças à tecnologia única, a Primeira Cruzada, que lhes dá o mesmo efeito da Fé. Além disso, eles têm acesso à Fé. Isso pode ser ainda mais forte se se aliarem aos Teutões.",
+  "O bônus que aumenta a velocidade de construção de fortificações, adicionado na atualização 111772, pertencia antes aos Coreanos, que o receberam em The Forgotten e o perderam na Definitive Edition.",
+  "Os Maltês, uma civilização baseada no sul da Itália introduzida em Age of Empires III: Definitive Edition - Knights of the Mediterranean, compartilham muitas semelhanças com os Sicilianos:",
+  "Enfatizam um estilo de jogo defensivo único, com Canhões Fixos, Depósitos e Comanderias, diferente de muitas civilizações europeias em Age of Empires III.",
+  "Enfatizam unidades de infantaria duráveis, como a infantaria siciliana (não só duas de suas unidades únicas de infantaria são mais duráveis que as equivalentes europeias, como uma de suas unidades únicas, a Sentinela, pode construir Postos Avançados de forma semelhante a como os Sargentos constroem Donjons).",
+  "Duas de suas Cartas da Cidade Natal, Torres De Redin e Suprimento Siciliano, são semelhantes à função do Donjon e ao bônus de Fazenda, respectivamente, já que a primeira permite treinar suas unidades de infantaria em Postos Avançados, enquanto a segunda aumenta a eficiência de seus Moinhos.",
+  "Quanto ao tema, tanto os Sicilianos quanto os Maltês são retratados como uma civilização multiétnica e multicultural baseada no sul da Itália.",
+  "A bandeira de ponto de referência única dos Sicilianos, desde a atualização 141935, é a bandeira do Reino da Sicília.",
+  "É uma Senyera, como a bandeira dos Espanhóis."
+ ]
+}

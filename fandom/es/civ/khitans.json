@@ -1,0 +1,69 @@
+{
+ "tipo": "civ",
+ "titulo": "Khitans",
+ "url": "https://ageofempires.fandom.com/wiki/Khitans",
+ "visao": [
+  "Los Kitán son una civilización de Asia oriental introducida en Age of Empires II: Definitive Edition - The Three Kingdoms. Se basan en la dinastía Liao y en el Kara Kitai, antepasados del pueblo daur, pero también en los tanguts (como se ve en su modelo de Castillo, en su unidad única Trebuchet montado y en el hecho de que la civilización kitán se use para representar a los tanguts en el escenario Into China)."
+ ],
+ "bonus": [
+  "#uu",
+  "Liao Dao: Infantería pesada que causa daño por sangrado",
+  "Trebuchet montado: Unidad de asedio de caballería cuyos ataques dejan fuego ardiendo en el suelo",
+  "#ut",
+  "Armadura laminada: La infantería y los hostigadores devuelven al atacante el 25 % del daño cuerpo a cuerpo.",
+  "Caballería ordo: La caballería cuerpo a cuerpo regenera el 150 % de sus puntos de vida por minuto en combate.",
+  "#cb",
+  "Los efectos de Forja y Fundición de hierro se duplican.",
+  "Los Hostigadores, Escaramuzadores zenete y las líneas de Lancero y de Caballería de exploración se entrenan y mejoran un 15 % más rápido.",
+  "La mejora a Arquero de caballería pesada está disponible en la Edad de los Castillos y cuesta un 50 % menos.",
+  "#tb",
+  "Las unidades de infantería tienen +2 de ataque contra arqueros."
+ ],
+ "historia": [
+  "Los kitán eran un pueblo pastoril y nómada que vivía en la vertiente oriental de los montes Khingan, entre Mongolia y el noreste de China. Muy dependiente de la cría de ganado y de caballos, la economía kitán estaba ligada intrínsecamente a su forma de vida pastoril. La capacidad de los kitán para criar caballos de forma eficaz en las estepas resultaría esencial para el establecimiento de la dinastía Liao (907-1125 d. C.), ya que su excelente caballería les daba ventaja en el campo de batalla frente a sus enemigos. Sus ejércitos principales estaban formados por caballería ordo: soldados fuertemente blindados que combatían con lanza, arco, espada y maza. A cada soldado ordo se le asignaba un forrajeador y un asistente, que apoyaban al miembro de élite y también luchaban en la batalla. Los Liao también empezaron poco a poco a aprovechar la tecnología de la pólvora, que adoptaron de los chinos. La dinastía Liao fue fundada por Abaoji Yelü, un brillante líder militar que aprovechó la decadencia de la dinastía china Tang para apoderarse de territorios al sur, entre ellos la actual Pekín. En lugar de limitarse a saquear esos territorios, el kan (el «Gran Kan») Abaoji pretendía gobernarlos: es famoso por haber establecido un gobierno en dos partes con dos capitales para controlar tanto sus territorios chinos del sur como las tierras kitán del norte. Cabe destacar que Abaoji sintetizó la identidad kitán tradicional con las instituciones y prácticas chinas. El pueblo kitán recibió esa medida con una resistencia considerable, pero resultó abrumadoramente eficaz para controlar tanto a los kitán como a sus súbditos chinos. Los kitán también crearon una escritura basada en los caracteres chinos, que resultó esencial para la administración de un imperio. Aunque al principio practicaban una religión chamánica, los kitán también adoptaron el budismo. Construyeron muchas hermosas pagodas por todo su reino, y muchas siguen en pie hoy: un ejemplo famoso es la Pagoda de Yingxian, la estructura de madera de varios pisos más antigua y más alta del mundo. La sociedad kitán dio algunas mujeres líderes excepcionales. Tras la muerte de Abaoji en el 926 d. C., la costumbre dictaba que su viuda fuera enterrada con él en la tumba imperial. La emperatriz viuda, Yingtian, dijo la célebre frase: «No me niego a seguir bajo tierra al emperador fallecido. Pero mis hijos son jóvenes y el país no tiene gobernante. No puedo ir». En su lugar, Yingtian se cortó una mano, que fue enterrada con Abaoji. Después gobernó con éxito como regente durante las dos décadas siguientes, hasta que perdió el poder a manos de su nieto. Tras el ascenso de la dinastía Song en el 960 d. C., los kitán conservaron sus territorios chinos gracias a su destreza militar y obligaron a los chinos a pedir la paz en el 1004 d. C. Los chinos pagaron la paz con seda y plata, pero con el tiempo se cansaron de esa relación con la dinastía Liao. En el norte, otro grupo también se alzó contra los Liao: los yurchen. Dirigidos por el desafiante Wanyan Aguda, los ejércitos yurchen conquistaron Manchuria y formaron una alianza con la dinastía Song hacia el 1120 d. C. Cinco años después, ese pacto dio fruto cuando por fin cayó la dinastía Liao. Sin embargo, no fue el final definitivo de los Liao: un pequeño grupo de miembros de la realeza y sus seguidores se desplazó hacia el oeste para establecer la dinastía Liao Occidental (Kara Kitai), que duró casi un siglo (1120-1218 d. C.)."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Originalmente, las líneas de Hostigador, Lancero y Caballería de exploración se entrenaban y mejoraban un 25 % más rápido.",
+    "Los Pastizales cuestan 100 de madera y se construyen en 18 segundos. Los animales de los Pastizales proporcionan 105 de comida.",
+    "Con la actualización 147949:",
+    "Se elimina el bonus de civilización de +10 % adicional de comida generada por Pastores y Ganaderos.",
+    "Aumenta la distancia que recorren los Ganaderos en los Pastizales.",
+    "Se ajusta la velocidad de recolección de los Ganaderos, de modo que el ingreso total se reduce de +12 % → +7 % en comparación con los Aldeanos agricultores genéricos sin mejoras."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, el Pastizal recibió los siguientes cambios:",
+    "El coste aumenta a 110 de madera.",
+    "La comida de los animales aumenta a 115 de comida.",
+    "El tiempo de construcción aumenta a 22 segundos."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123,",
+    "La velocidad de recolección de los Ganaderos se reduce un 4 %.",
+    "El bonus de civilización de entrenar y mejorar más rápido las líneas de Hostigador, Lancero y Caballería de exploración se reduce de 25 % → 15 %."
+   ]
+  }
+ ],
+ "trivia": [
+  "El icono de civilización de los Kitán parece basarse en el Pájaro Bermellón.",
+  "El emblema de la interfaz de usuario se basa en la corona de dragón de los Liao.",
+  "Los Kitán son la única civilización con Lancero estepario que carece de Pureza de sangre. También son la segunda civilización con acceso a los Arqueros de caballería pesada y a las Tácticas de los partias sin Pureza de sangre (la primera fueron los Japoneses en The Conquerors) y la primera en la Definitive Edition con esta configuración de árbol tecnológico.",
+  "Los Kitán son la única civilización cuyos bonus de Caballería de exploración no se trasladan a su Lancero estepario ni a su Arquero a caballo. En este caso, la línea de Caballería de exploración kitán se entrena y mejora un 15 % más rápido y su mejora a Arquero de caballería pesada está disponible una Edad antes y con un 50 % de descuento, mientras que la línea de Lancero estepario no tiene ningún bonus. En cambio, la Caballería ordo afecta a las líneas de Caballería de exploración y de Lancero estepario, pero no a la de Arquero a caballo.",
+  "Los Kitán tienen prácticamente una Herrería completa. Son la primera civilización con este rasgo desde los Bereberes y los Portugueses en The African Kingdoms.",
+  "La civilización kitán incorpora elementos de los tanguts, como su unidad de asedio única (basada en el regimiento Boxi (泼喜, 潑喜), cuyos soldados usaban camellos equipados con catapultas en miniatura o largas hondas de asta en el lomo) y el diseño de su Castillo (basado en las fortificaciones de la ciudad Xi Xia de Khara-Khoto). Además, los Kitán se usan como civilización sustituta de los tanguts en el escenario Into China. Esto ha generado polémica, pues los kitán y los tanguts tienen lenguas y culturas muy distintas: los primeros se asocian estrechamente con los mongoles, mientras que los segundos a veces se asocian con los tibetanos.",
+  "Históricamente, los kitán y los tanguts fueron rivales por el poder en Asia Central y a menudo lucharon entre sí por la influencia y el control regionales. Al mismo tiempo, ambos pueblos formaron alianzas temporales cuando se enfrentaron a potencias mayores, como la dinastía yurchen Jin y la dinastía china Song.",
+  "Aunque los Kitán representan a los tanguts en el juego, la dinastía Xi Xia, gobernada por los tanguts, sigue estando representada por los Chinos en los escenarios Temujin e Into China, posiblemente para reflejar la sinización del pueblo tangut y la adopción de un estilo de vida más sedentario. En cambio, la civilización kitán se usa para representar a los tanguts en Into China, posiblemente para reflejar sus raíces nómadas de la estepa.",
+  "Al igual que el tema musical de la civilización mongola, el tema kitán utiliza el khel khuur (xomus) junto con algo de vocalización y shigshuur (sonajero de chamán).",
+  "Son la única civilización introducida en The Three Kingdoms con acceso a unidades de camello y la única con acceso a Galeones artillados en lugar de Lou Chuans.",
+  "Los Kitán son una de las cinco civilizaciones que tienen acceso a una unidad genérica antes que las demás: las otras son los Cumanos, los Borgoñeses, los Armenios y los Bohemios (Ariete/Ariete cubierto, Caballero, infantería genérica salvo el Hombre de armas, y Artillero manual, respectivamente).",
+  "Los Yurchen y los Kitán comparten similitudes tanto en la jugabilidad como en los temas. Históricamente, ambos eran pueblos ecuestres del norte de China que formaron sus propias «dinastías de conquista», la Jin y la Liao respectivamente. A menudo lucharon entre sí y contra la dinastía Song, y acabaron siendo conquistados por los mongoles. Los chinos veían a ambos pueblos como civilizaciones de «nómadas de la estepa» (aunque los yurchen eran más bien agricultores sedentarios). En el juego, ambas civilizaciones tienen bonus económicos relacionados con el ganado (Pastores y Ganaderos que generan un 10 % más de comida y Pastizales para los Kitán, la carne que no se pudre para los Yurchen), tienen bonus y tecnologías únicas que afectan a sus Lanceros esteparios, Arqueros a caballo y Caballería ligera (unidades montadas que atacan un 20 % más rápido para los Yurchen; acceso a la mejora a Arquero de caballería pesada una Edad antes y a la Caballería ordo para los Lanceros esteparios y la caballería ligera para los Kitán), tienen armas de asedio muy potentes (Trebuchet montado para los Kitán; Ingenieros de asedio disponibles en la Edad de los Castillos, tecnologías de asedio que cuestan menos madera y unidades que reciben menos daño del fuego amigo para los Yurchen) y tienen acceso a unidades de pólvora regionales (es decir, el Lancero incendiario y el Carro de cohetes) para reflejar que adoptaron la pólvora de los chinos. Ambos tienen Monjes de nivel medio a flojo. La única diferencia significativa es que los Yurchen tienen mejores defensas pero una infantería deslucida, mientras que los Kitán son lo contrario."
+ ]
+}

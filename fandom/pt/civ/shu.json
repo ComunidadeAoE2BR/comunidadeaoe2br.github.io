@@ -1,0 +1,60 @@
+{
+ "tipo": "civ",
+ "titulo": "Shu",
+ "url": "https://ageofempires.fandom.com/wiki/Shu",
+ "visao": [
+  "Shu é uma civilização do Leste Asiático introduzida em Age of Empires II: Definitive Edition - The Three Kingdoms, baseada no reino de Shu Han durante o período dos Três Reinos."
+ ],
+ "bonus": [
+  "#uu",
+  "Guarda da Pluma Branca: Infantaria cujo ataque reduz a velocidade dos inimigos",
+  "Biga de Guerra: Unidade de cerco de cavalaria com dois modos de ataque, que substitui a linha do Escorpião",
+  "Liu Bei (herói): Herói de infantaria com limite de construção de 1 que cura unidades próximas",
+  "#ut",
+  "Formação de Serpente Enrolada: A linha do Lanceiro e as Guardas da Pluma Branca ganham pontos de vida adicionais quando estão perto umas das outras.",
+  "Cartucho de Virotes: A linha do Arqueiro, as Bigas de Guerra e os Lou Chuans disparam projéteis adicionais.",
+  "#cb",
+  "Lenhadores geram 0,7 de comida a cada 10 de madeira.",
+  "As tecnologias de unidades de arqueria no Campo de Arqueiros e na Ferraria custam -25%",
+  "Todas as unidades de cerco terrestres e os Lou Chuans se movem +10/15% mais rápido na Idade dos Castelos/Idade Imperial",
+  "#tb",
+  "Unidades de arqueiros a pé, exceto Escaramuçadores, +2 de Linha de Visão"
+ ],
+ "historia": [
+  "Enquanto senhores da guerra disputavam o domínio em toda a China, um homem estava empenhado em restabelecer a outrora grandiosa dinastia Han: Liu Bei. Apesar de ser um parente distante do imperador Jing de Han, Liu Bei tinha origens humildes. Seu pai morreu quando ele era jovem, e para sustentar a família Liu Bei ajudava a mãe a fazer sandálias de palha. Logo se tornou um jovem formidável e, ao saber da Rebelião dos Turbantes Amarelos em 184 d.C., ficou ansioso para lutar pelo império. Tornou-se irmão juramentado de outros dois homens, Guan Yu e Zhang Fei, no lendário “Juramento do Jardim dos Pêssegos”. Os três permaneceram dedicados uns aos outros por toda a vida, servindo primeiro como voluntários contra os Turbantes Amarelos. Foi durante essa rebelião que Liu Bei fez nome pela primeira vez: foi nomeado magistrado assistente em Pingyuan em reconhecimento a seus feitos. Liu Bei serviu sob diversos senhores da guerra, entre eles Gongsun Zan, Tao Qian e Liu Biao, durante o turbulento período entre o fim da Rebelião dos Turbantes Amarelos e a fundação dos Três Reinos. Após a morte de Tao Qian, o governador deixou a Liu Bei seu título de Governador de Xu. Ele então entrou em conflito com Yuan Shu, o que levou a uma aliança com o infame senhor da guerra Cao Cao, homem que controlava o imperador fantoche. Liu Bei e Cao Cao também lutaram juntos contra o notoriamente volúvel Lü Bu, que já fora aliado de Liu Bei. Liu Bei acabou se voltando contra Cao Cao e, em 200 d.C., Cao Cao atacou Liu Bei e seus companheiros, forçando Liu Bei a recorrer a Liu Biao em busca de proteção. Enquanto estava com Liu Biao, Liu Bei conheceu e formou uma aliança com o famoso estrategista militar Zhuge Liang. Zhuge Liang, que se tornou uma figura lendária, recebeu o crédito por inventar uma besta que dispara várias flechas ao mesmo tempo, além de escrever o Bazhentu (八陣圖), ou Formação de Batalha dos Oito Elementos, um texto que descreve a importância da interação entre bigas, bestas, cavalaria e infantaria em batalha. Liu Biao morreu em 208 d.C., deixando Liu Bei em uma posição insegura: para escapar da ira de Cao Cao, ele fugiu para o sul e buscou uma aliança com Sun Quan. Os dois derrotaram Cao Cao com sucesso em Chi Bi (a Batalha dos Penhascos Vermelhos) naquele mesmo ano, em grande parte graças à estratégia de Zhuge Liang e Zhou Yu. Liu Bei então se casou com a irmã de Sun Quan e tornou-se Governador da província de Jing. Alguns anos depois, Liu Bei capturou com sucesso a província de Yi de Liu Zhang e de repente passou a controlar uma grande porção de território: ele havia “tomado emprestada” parte da província de Jing de Sun Quan em 210 d.C. e agora se recusava a devolvê-la. Após conquistar Hanzhong, Liu Bei se proclamou oficialmente Rei de Hanzhong em 219 d.C. Agora governante de uma vasta extensão de território na atual província de Sichuan, Liu Bei se proclamou imperador em 221 d.C., em resposta à deposição do imperador Xian por Cao Pi no ano anterior. Convencido de que o imperador Xian havia sido assassinado por Cao Pi, Liu Bei afirmou que pretendia restabelecer o império Han. Estabeleceu a capital de Shu Han em Chengdu. Apesar de ter fundado um império, Liu Bei não desfrutou de paz alguma: Sun Quan e os exércitos de Wu haviam retomado a província de Jing e matado Guan Yu, irmão juramentado de Liu Bei. Protegido por sua Guarda da Pluma Branca, uma unidade de infantaria de elite, Liu Bei lutou contra o reino de Wu em 221 d.C., mas acabou derrotado. Liu Bei morreu em 223 d.C., de doença, deixando seu conselheiro de maior confiança, Zhuge Liang, como regente de seu herdeiro Liu Shan. Zhuge Liang governou até sua morte, em 234 d.C.: a regência passou então para Jiang Wan até 246 d.C., quando Liu Shan finalmente assumiu como imperador pleno. Liu Shan nunca conseguiu estar à altura da reputação do pai e entregou Chengdu aos Wei em 263 d.C., encerrando o breve império de Shu Han."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "No lançamento, as Bigas de Guerra tinham velocidade de 0,8 e tempo de recarga de 8. Com a atualização 147949, a velocidade da Biga de Guerra foi aumentada para 0,9 e o tempo de recarga foi reduzido para 6,5.",
+    "No lançamento, as Bigas de Guerra custavam 50 de comida e 90 de ouro. Com a atualização 153015, passaram a custar 65 de comida e 90 de ouro.",
+    "Inicialmente, a taxa de geração de comida dos Lenhadores era de 10% da madeira coletada. Com a atualização 153015, foi reduzida para 9% da madeira coletada."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Com a atualização 162286, o bônus de civilização de os Lenhadores gerarem comida além de madeira foi reduzido de 9% para 7%."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, Shu ganha acesso ao Guindaste de Esteira."
+   ]
+  }
+ ],
+ "trivia": [
+  "O ícone/brasão da civilização de Shu e a cor do jogador na campanha de Shu é o verde, a associação comum à facção de Shu na franquia Dynasty Warriors. O ícone traz o caractere chinês “Han” (漢). “Han” era como a dinastia se referia a si mesma na época, enquanto “Shu” é um exônimo dado por gerações posteriores, como no caso do Império Bizantino.",
+  "O emblema da interface do usuário de Shu retrata um dragão de jade do período dos Reinos Combatentes.",
+  "Shu é a única civilização sem acesso à Forja de Ferro, além de ser a única civilização com acesso à Cavalaria Hei Guang sem ter a Linhagem, o que resulta em uma cavalaria geralmente fraca.",
+  "Historicamente, após a Batalha de Yiling, Shu Han havia esgotado grande parte da cavalaria veterana do norte de Liu Bei e teve pouco sucesso em repor suas perdas, sem conseguir obter cavalos suficientes, em qualidade ou quantidade, para compensar pelo resto de sua existência.",
+  "Shu é a primeira civilização classificada como civilização de arqueiros desde Rise of the Rajas e a segunda civilização introduzida na Definitive Edition a ter Arbalesteiros totalmente melhoráveis.",
+  "Shu é a terceira versão de uma civilização chinesa a ter acesso a uma unidade de biga (as outras são os Shang e sua contraparte de Tale of the Dragon).",
+  "O acesso de Shu a bigas é anacrônico e geograficamente impreciso. Embora bigas fossem usadas durante o período dos Três Reinos, seu uso se limitava em grande parte ao transporte e a postos de comando, já que a guerra de bigas foi sendo abandonada em favor da cavalaria de ataque e de arqueiros montados ainda durante o período dos Reinos Combatentes. Além disso, a geografia montanhosa e cortada por rios da região é pouco adequada à guerra de bigas.",
+  "O Castelo de Shu é baseado no wubao, uma mansão semelhante a um castelo construída desde o período da dinastia Han até o período das Dinastias do Norte e do Sul para resistir a invasões bárbaras.",
+  "Antes da atualização 144358, o nome da civilização era traduzido como “Kingdom of Shu” na versão oficial em francês, sendo a única civilização nessa versão de idioma com mais de uma palavra no nome.",
+  "Apesar de o reino ter sido historicamente sem acesso ao mar, Shu tem uma marinha muito potente, com todas as unidades e melhorias disponíveis, exceto o Navio de Fogo Veloz. Isso se justifica do ponto de vista geográfico e histórico, já que as atuais províncias de Yunnan e Sichuan têm muitos rios importantes que cortavam as províncias e são mais adequados a diversos navios de guerra medievais (um desses rios é o Yangtzé, onde Liu Bei participou da Batalha dos Penhascos Vermelhos, na qual uma aliança com Sun Quan derrotou de forma decisiva as forças de Cao Cao)."
+ ]
+}

@@ -67,7 +67,31 @@ def oficiais(idioma):
         if nome in t: continue
         k = next((k for k, v in en.items() if 14000 <= int(k) < 15000 and _limpa(v, "en") == nome), None)
         if k and st.get(k): t[nome] = _limpa(st[k], idioma)
+    # techs que o aoe2techtree não traz (únicas, regionais: Zealotry, Supplies...): textos do jogo instalado, 7000-7999
+    jen, jst = _jogo("en"), _jogo(COD[idioma])
+    for k, a in jen.items():
+        if not (7000 <= k < 8000) or not jst.get(k): continue
+        a, b = _limpa(a, "en"), _limpa(jst[k], idioma)
+        if len(a) < 4 or a in t or a.startswith("Enable ") or "." in a or "(" in a: continue
+        if a in ("Ally", "Enemy", "Neutral", "Free Cartography", "Town Center Spawn", "Vietnamese Vision") \
+                or a.startswith(("Resources last", "Technology Placeholder")): continue   # textos internos, não nomes
+        t[a] = b
     return t
+
+
+JOGO = "C:/Program Files (x86)/Steam/steamapps/common/AoE2DE/resources/%s/strings/key-value/key-value-strings-utf8.txt"
+
+
+@functools.lru_cache(None)
+def _jogo(cod):
+    """Textos do jogo instalado (só leitura; não vai pro repositório). Sem o jogo: {} (fica só o aoe2techtree)."""
+    a = JOGO % cod
+    if not os.path.exists(a): return {}
+    out = {}
+    for linha in io.open(a, encoding="utf-8-sig"):
+        m = re.match(r'^(\d+)\s+"(.*)"\s*$', linha)
+        if m: out[int(m.group(1))] = m.group(2)
+    return out
 
 
 @functools.lru_cache(None)

@@ -1,0 +1,81 @@
+{
+ "tipo": "civ",
+ "titulo": "Georgians",
+ "url": "https://ageofempires.fandom.com/wiki/Georgians",
+ "visao": [
+  "Die Georgier sind eine mediterrane Zivilisation, die in Age of Empires II: Definitive Edition - The Mountain Royals eingeführt wurde. Sie beruhen auf dem Königreich Georgien unter der Dynastie der Bagratiden, das im Kaukasus-Gebirge an der Grenze zwischen Osteuropa und Westasien lag.",
+  "Die Georgier gelten als defensive Kavallerie-Zivilisation, und viele ihrer Boni sind eher defensiver Natur, darunter ihr Zivilisationsbonus, dass berittene Einheiten langsam Trefferpunkte regenerieren. Ihre Einheiten und Gebäude erleiden beim Kampf von erhöhter Position -20 % Schaden (-40 % statt -25 %). Außerdem starten sie mit einem Maultierkarren, der den Georgiern einen kleinen Vorsprung in der Wirtschaft verschafft. Der Maultierkarren erfüllt eine der beiden Gebäudevoraussetzungen der Dunklen Zeit für den Aufstieg in die Feudalzeit. Ihre Wirtschaft im mittleren Spielverlauf lässt sich zusätzlich mit Befestigten Kirchen ankurbeln, die Dorfbewohnern in einem Quadrat von 21 Feldern +10 % Arbeitsgeschwindigkeit geben. Wie gesagt ist ihre Kavallerie solide, mit voll aufrüstbaren Chevaliers und Husaren, und ihre Spezialeinheit, die Monaspa, wird stärker, je mehr Monaspa oder Einheiten der Ritter-Linie sich in ihrer Nähe befinden. Hinzu kommt, dass ihre berittenen Einheiten dank ihrer Technologie der Imperialzeit weniger Bevölkerungsplatz belegen, sodass sie den Gegner zahlenmäßig übertreffen können. Ihre Verteidigung ist solide: Ihnen stehen alle defensiven Technologien außer Glühendes Geschoss und Kanonenturm zur Verfügung, und ihre einzigartige Technologie der Ritterzeit erhöht nicht nur den Angriff ihrer Burgen und Türme, sondern lässt ihre Türme auch durchschlagenden Schaden verursachen, ähnlich der Skorpion-Linie. Dank ihres Teamsbonus kostet es die Georgier außerdem weniger Ressourcen, Gebäude zu reparieren. Ihre Belagerungswaffen sind stark, denn sie haben alle wichtigen Belagerungsverbesserungen außer der Belagerungskanone, und ihre Infanterie hat alle Verbesserungen, die sie braucht. Auch ihre Mönche sind eine solide Option; mit Sühne und Illumination fehlen ihnen nur diese beiden Technologien.",
+  "Trotz ihrer Stärken haben die Georgier deutliche Schwächen. Ihr Schießstand ist mittelmäßig, da ihnen Arbalestenschützen, Daumenring und Kettenhemd f. Bogenschütz. fehlen, sodass ihre Handkanoniere und die nicht optimalen Schweren berittenen Bogenschützen mit Parthischem Manöver ihre einzigen verlässlichen Fernkampfeinheiten bleiben. Außerdem ist ihre Flotte schlicht furchtbar, da ihr auf ganzer Linie mehrere wichtige Technologien fehlen.",
+  "Insgesamt erfordern die Georgier wegen ihres ungewöhnlichen Starts ein hohes Können, sind aber in allen Phasen des Spiels eine beständige Zivilisation (einschließlich einer starken Deathball-Armee im späten Spiel aus Elite-Monaspa, Chevaliers, Belagerungswaffen und Haupttürmen mit Swanetischen Türmen) und lassen sich auf verschiedenen Kartentypen flexibel spielen, von offenen Karten wie Arabia bis zu geschlossenen Karten wie Black Forest und Arena. Dank der Trefferpunkt-Regeneration ihrer Kavallerie können sie auf einen Späher- und Ritter-Rush setzen oder dank ihrer Befestigten Kirchen und des kostenlosen Maultierkarrens zum Start auf eine defensive Wirtschaftsstrategie mit Turtle und Boom gehen."
+ ],
+ "bonus": [
+  "#uu",
+  "Monaspa: Kavallerie, die stärker wird, wenn sich andere Monaspa oder Einheiten der Ritter-Linie in der Nähe befinden.",
+  "#ut",
+  "Swanetische Türme: Verteidigungsbauwerke erhalten +2 Angriff. Türme verursachen durchschlagenden Schaden.",
+  "Aznaui-Kavallerie: Berittene Einheiten belegen 20 % weniger Bevölkerungsplatz.",
+  "#cb",
+  "Startet mit einem Maultierkarren. Maultierkarren ersetzen Holzfällerlager und Bergarbeiterlager.",
+  "Befestigte Kirchen ersetzen Klöster und geben Dorfbewohnern in einem Quadrat von 21 Feldern +10 % Arbeitsgeschwindigkeit.",
+  "Einheiten und Gebäude erleiden beim Kampf von erhöhter Position -20 % Schaden (-40 % statt -25 %).",
+  "Berittene Einheiten regenerieren in der Feudalzeit/Ritterzeit/Imperialzeit 2/8/14 Trefferpunkte pro Minute.",
+  "#tb",
+  "Das Reparieren von Gebäuden kostet -25 % Ressourcen."
+ ],
+ "historia": [
+  "Im frühen Mittelalter waren die Regionen südlich des Kaukasus-Gebirges unter zahlreichen Kleinkönigreichen aufgeteilt, die sich fremder Vorherrschaft vor allem dank ihrer geografischen Abgeschiedenheit entzogen. Obwohl das Byzantinische Reich gelegentlich versuchte, seinen Einfluss auf diese Herrschaften auszudehnen, gelangen keine nennenswerten dauerhaften Gewinne. Die ständige Bedrohung durch ausländische Invasionen setzte jedoch eine allmähliche Entwicklung hin zur Einheit in Gang. Im frühen 11. Jahrhundert gelang es Bagrat III. schließlich, diese zuvor zerstrittenen Staaten im Königreich Georgien zu vereinen. Trotz früherer Spannungen machten das junge georgische Königreich und das Byzantinische Reich gemeinsame Sache, als die seldschukischen Türken in die Regionen südlich des Kaukasus strömten und beide Reiche bedrohten. Zwar erlitten die Byzantiner 1071 bei Manzikert eine katastrophale Niederlage und gaben viele ihrer östlichen Besitzungen auf, doch das georgische Königreich hielt stand – wenn auch unter schweren Schäden durch die ständige Plünderung seiner Infrastruktur. Ein besonders bemerkenswerter Georgier in diesen Konflikten war Gregorios Pakurianos, ein Offizier, der in byzantinische Dienste trat, zum hochrangigen Befehlshaber aufstieg und schließlich mit der Leitung der meisten Balkanprovinzen des Reiches betraut wurde. Georgien erlebte im frühen 12. Jahrhundert unter David IV. dem Erbauer einen neuen Aufschwung; wie sein Beiname andeutet, reformierte er die Infrastruktur Georgiens und stellte einen Großteil seiner politischen Stabilität wieder her, während er gleichzeitig seine Militärmacht ausbaute. Diese Entwicklung setzte Georgiens erste regierende Königin fort, Tamar (1160-1213), die die Macht des Königreichs auf neue Höhen führte. Tamars Macht und Geschick waren so groß, dass sie ihr Reich in den späteren Jahren ihrer Herrschaft von einem kleinen, von seinen Nachbarn bedrohten Königreich zu einem Königsmacher verwandelt hatte, der kurz davor stand, an künftigen Kreuzzügen teilzunehmen. Das mittelalterliche Georgien blühte vor allem dank des Einfallsreichtums und der Widerstandskraft seines Volkes. Die Anpassung an die Berglandschaft erlaubte es den Georgiern, eine florierende und gut zu verteidigende Wirtschaft aufzubauen, die an einer der vielen Kreuzungen zwischen Reichen lag. Gewaltige Befestigungen – von Bergburgen bis zu den Türmen von Swanetien – schützten das Reich vor feindlichen Einfällen, während georgische Heere das Gelände zu ihrem Vorteil nutzten, um feindliche Angriffe abzuwehren und schlau zurückzuschlagen. Die georgischen Heere wurden von den Monaspa angeführt, einer Elitekavallerie, die dem herrschenden König oder der herrschenden Königin direkt diente. Schwer gepanzert, sorgfältig organisiert und gut ausgebildet, waren sie dafür bekannt, die vordere Linie des Feindes mit einem verheerenden Sturmangriff zu vernichten. Georgiens goldenes Zeitalter endete im 13. Jahrhundert abrupt, als aufeinanderfolgende Wellen von Mongolen in die Regionen rund um das Kaukasus-Gebirge hereinbrachen. Da die Georgier die Eindringlinge nicht aufhalten konnten, wurden sie unfreiwillig zu Vasallen der mongolischen Khanate. Obwohl sich das Reich unter Georg V. dem Glänzenden (1286-1346) kurz von dieser Knechtschaft erholte, folgte weiteres Unglück, als die Beulenpest über den größten Teil Europas und Asiens fegte und Millionen Menschenleben forderte. Einige Jahrzehnte später fluteten die Heere Timurs mehrfach durch Georgien und führten abscheuliche Feldzüge der Zerstörung und des Gemetzels durch. Das Königreich Georgien schleppte sich ins 15. Jahrhundert und brach schließlich unter den Invasionen der Turkmenen zusammen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Berittene Einheiten regenerieren in der Feudalzeit/Ritterzeit/Imperialzeit 5/10/15 Trefferpunkte pro Minute.",
+    "Befestigte Kirchen steigern die Arbeitsgeschwindigkeit von Dorfbewohnern im Umkreis von 8 Feldern.",
+    "Aznaui-Kavallerie: Kostet 750 Nahrung, 250 Gold und senkt die Bevölkerungskosten berittener Einheiten um 15 %.",
+    "Zur Veröffentlichung bedeutete ihr Teambonus, dass das Reparieren von Gebäuden -50 % Ressourcen kostet. Mit Update 99311 kostet es -25 % Ressourcen."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 107882:",
+    "Das Spiel beginnt nicht mehr mit einem Malus von -50 Nahrung.",
+    "Der Regenerationsbonus wurde auf 15 % Trefferpunkte pro Minute ab der Feudalzeit geändert.",
+    "Die Ausbildungszeit der (Elite-)Monaspa wurde von 11 Sekunden auf 14 Sekunden erhöht.",
+    "Die Anzahl benachbarter Einheiten, die für zusätzlichen Angriff der (Elite-)Monaspa nötig ist, wurde von 5 Einheiten auf 7 Einheiten erhöht.",
+    "Mit Update 111772 wurde der Regenerationsbonus von 15 % Trefferpunkten pro Minute ab der Feudalzeit auf 5/10/15 Trefferpunkte pro Minute in der Feudalzeit/Ritterzeit/Imperialzeit zurückgesetzt.",
+    "Mit Update 125283 wurden die Trefferpunkte der (Elite-)Monaspa von 75 (90) auf 70 (80) gesenkt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935 regenerieren berittene Einheiten in der Feudalzeit/Ritterzeit/Imperialzeit 2/8/14 Trefferpunkte pro Minute."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit Update 162286:",
+    "Aznaui-Kavallerie: Kostet 550 Nahrung, 250 Gold und senkt die Bevölkerungskosten berittener Einheiten um 20 %.",
+    "Befestigte Kirchen steigern die Arbeitsgeschwindigkeit von Dorfbewohnern im Umkreis von 9 Feldern."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol beruht auf dem Jerusalemer Kreuz, das sich in der heutigen Flagge Georgiens findet. Das Jerusalemer Kreuz erscheint auch auf dem Schild der georgischen Spezialeinheit, der Monaspa.",
+  "Das Bild in der Benutzeroberfläche zeigt den heiligen Mamas, der der Legende nach auf einem Löwen reitet.",
+  "Die georgische Burg beruht auf der Burg von Achalziche. Das Zivilisationssymbol ist außerdem auf Bannern an der Burg zu sehen.",
+  "Das georgische Weltwunder ist die Swetizchoweli-Kathedrale in Mzcheta, Georgien, die 1029 n. Chr. fertiggestellt wurde.",
+  "Laut dem Komponisten Vitalis Eirich hat ihn das georgische Volkslied Schawlego dazu inspiriert, das georgische Titellied zu komponieren.",
+  "Die Georgier sind nach den Malaien und den Bengalen die dritte Zivilisation mit Einheiten, die einen anderen Bevölkerungsplatz als 1 belegen.",
+  "Tamar ist der einzige Held im Szenario-Editor, der den Georgiern thematisch zugeordnet ist.",
+  "Die Georgier sind technisch gesehen seit The Age of Kings mit einem Teil ihrer Kultur im Spiel vertreten, denn das mitteleuropäische Kloster ist dem Kloster Gelati nachempfunden, einem georgischen Kloster, das David der Erbauer errichten ließ, ein berühmter König, der in der Schlacht von Didgori kämpfte. Auch Königin Tamar, im Mittelpunkt der georgischen Kampagne, wurde in Gelati gekrönt.",
+  "Die Georgier verwenden das mediterrane Architektur-Set, obwohl sich die mittelalterliche georgische Architektur davon unterscheidet.",
+  "Obwohl das Baktrische Kamel im Nordkaukasus heimisch ist, haben die Georgier keinen Zugriff auf den Kamelreiter.",
+  "Obwohl die Georgier historisch für den Einsatz schwerer Kavallerie bekannt waren, haben sie keinen Zugriff auf die Paladin-Verbesserung. Das dient dem Ausgleich ihrer Technologie der Imperialzeit und ihres Zivilisationsbonus der Trefferpunkt-Regeneration für ihre Kavallerie. Zudem soll ihre Spezialeinheit ihre schwere Kavallerie darstellen.",
+  "Die Georgier sind die einzige mediterrane Zivilisation mit Zugriff auf das Parthische Manöver. Sie sind auch die einzige mediterrane Zivilisation, der für ihre Flotte sowohl das Trockendock als auch der Schiffbauer fehlen.",
+  "Trotz des starken Einflusses des Byzantinischen Reiches auf die georgische Kultur im Mittelalter haben die Georgier Zugriff auf das Kanonenschiff statt auf die Dromone.",
+  "Die Georgier haben viele Gemeinsamkeiten mit den Burgundern und Litauern: Alle setzen stark auf Kavallerieeinheiten, deren Kavallerie-Spezialeinheiten auf je eigene Weise hohen Schaden verursachen (Monaspa durch ihre große Zahl, Coustilier durch ihre Sturmangriffe und Leitis durch ihren hohen Angriff, der Rüstung ignoriert) und weniger Gold kosten als Ritter, und alle haben gute Wirtschaftsboni, um ihre Wirtschaft in Gang zu bringen (die Georgier mit ihrem Bonus der Befestigten Kirche, die Burgunder mit früherem Zugriff auf Wirtschaftstechnologien zu geringeren Nahrungskosten und die Litauer mit der zusätzlichen Nahrung, die jedes Dorfzentrum bringt). Sie haben außerdem weitere starke Optionen, um ihre Kavallerie zu ergänzen (die Georgier mit ihren defensiven Boni, die Burgunder mit ihren besseren Schießpulvereinheiten und ihrer zweiten Spezialeinheit und die Litauer mit ihren Mönchen, Speerkämpfern und Plänklern). Der Unterschied ist, dass die Georgier die besseren Belagerungswaffen und Verteidigungsanlagen haben, während die Burgunder mehr wirtschaftliche Hilfe haben (mit den Burgundischen Weinbergen und ihrem Teambonus) und die Litauer die besseren „Trash-Einheiten“ (vor allem mit Flügelhusaren); alle haben eine bekannte Lücke bei mindestens einer ihrer Einheiten des Schießstands."
+ ]
+}

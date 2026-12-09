@@ -1,0 +1,124 @@
+{
+ "tipo": "civ",
+ "titulo": "Byzantines (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Byzantines_(Age_of_Empires_II)",
+ "visao": [
+  "Bizanslılar, Age of Empires II'de (Definitive Edition'dan önce Orta Doğu medeniyeti olarak) yer alan, adını aldığı imparatorluğa dayanan ve günümüzde Yunanistan ile Türkiye'nin bulunduğu coğrafyada kurulmuş bir Akdeniz Avrupa medeniyetidir. Savunmacı bir medeniyet olarak sınıflandırılırlar.",
+  "Yunanistan Osmanlı İmparatorluğu'nun eline geçmiş olsa da Bizans medeniyeti, Age of Empires III: Definitive Edition - Knights of the Mediterranean'da Fener Kraliyet Hanedanı ile temsil edilir; bu hanedan, Fenerliler'e (Bizans imparatorluk ve soylu ailelerinin ve İstanbul'un Fener semtindeki zengin Yunan tüccar ailelerinin doğrudan torunları) dayanır. Fenerli Bizans Mirası teknolojisi de binaların can puanını artırır; bu, Age of Empires II'deki Bizanslılar'ın kendi bina can puanı bonusuna benzer.",
+  "Bizanslılar ayrıca Age of Empires IV: The Sultans Ascend'de oynanabilir bir medeniyet olarak yer alır.",
+  "Bizanslılar'ın en büyük avantajı savunmalarıdır. Tüm binalarında fazladan can puanı vardır (Taşçılık ve Mimarlık eksik olduğu için surlar dışında fark o kadar büyük değildir), üstelik Deve Binicisi, Akıncı ve Mızraklı Adam hatlarında indirim alırlar. Bu da bir noktayı tutma konusunda onlara büyük bir yetenek kazandırır; tam geliştirilmiş Arbaletçileri ve çok güçlü özel birimleri Zırhlı Atlı da saldırıya geçmelerine olanak tanır. Tam teknoloji ağacı ve daha hızlı ateş eden Ateş Gemileri sayesinde suda daha da güçlüdürler. Daha ucuz İmparatorluk Çağı da unutulmamalıdır; güçlü bir sıçrama noktası sağlar. Kışla, Okçuluk Binası, Manastır ve ekonomi alanlarında geniş bir teknoloji ağacına sahiptirler.",
+  "Bizanslılar çok yönlüdür ama birkaç zayıflığı vardır. Birincisi, güçlü bir erken oyun bonusunun olmaması yavaş bir başlangıca yol açabilir ve geri kalan oyunda yetişmek için çoğunlukla savunmalarına güvenmek zorunda kalırlar. Parthialı Taktikleri'nin ve daha önemlisi Nesil'in eksik olması yüzünden Okçu Süvarileri de zayıftır. Ahırları yine de kullanılabilirdir; Nesil'leri ve Maden Eritme Ocağı'nın (ikincisi piyadelerinin saldırı gücünü de zayıflatır) olmamasına rağmen Hüssar'a, Paladin'e ve Ağır Deve Binicisi'ne erişebilirler ve develeri daha ucuzdur. Son olarak Kuşatma Mühendisleri, Kuşatma Mancınığı ve Ağır Akrep'ten yoksundurlar; bu da kuşatma kısmını oldukça zayıf bırakır, bu iki birim hattını kullanılamaz kılar ve diğer kuşatma birimlerinin işe yararlığını da kısıtlar (yine de Şahmerdan ve Bombardıman Topu'na erişebildikleri için kullanılabilirler).",
+  "Genel olarak, geniş teknoloji ağaçları ve çeşitli bonusları nedeniyle Bizanslılar çok oyunculu maçlarda tahmin edilmesi zor bir medeniyettir. Güçlü savunmaları harita kontrolünü sağlamakta işe yarar; ucuz Akıncıları, Deve Binicileri ve Mızraklı Adamları ile güçlü Zırhlı Atlıları da çoğu medeniyetin ordusuna karşı koyabilmelerini sağlar. Ateş Gemileri ve Dromonları onları hem su hem karışık haritalarda harika bir seçim yapar ve bu da onları genel olarak sağlam bir medeniyet kılar. Bizanslılar, hem saldırı hem savunma stratejileri için her kategoriden çok çeşitli birime dayanan çok yönlü bir medeniyettir; bu da onları yeni oyuncular için cazip kılar."
+ ],
+ "bonus": [
+  "#uu",
+  "Zırhlı Atlı: Piyadelere ve Deve Binicilerine karşı çarpışmada üstün olan ağır süvari.",
+  "#ut",
+  "Yunan Ateşi: Ateş Gemilerine +1 menzil; Dromonlara +0,2 patlama yarıçapı; Bombardıman Kulelerine +0,5 patlama yarıçapı verir [dost ateşi hasarı olmadan %25 etki].",
+  "Lojistika: Zırhlı Atlılar ve Vareg Muhafızları 0,5 karelik yarıçapta ezme hasarı kazanır (saf 5 hasar).",
+  "#cb",
+  "Binaların, Surların/Kapıların ve Tarlaların can puanı Karanlık/Feodal/Kale/İmparatorluk Çağı'nda +%10/+%20/+%30/+%40 olur.",
+  "Deve Binicisi, Akıncı ve Mızraklı Adam hatları %25 daha ucuzdur.",
+  "Ateş Gemileri ve Dromonlar %25 daha hızlı ateş eder.",
+  "İmparatorluk Çağı'na geçmek %33 daha ucuzdur.",
+  "Şehir Gözcüsü ve Şehir Devriyesi bedavadır.",
+  "#tb",
+  "Manastır birimleri %100 daha hızlı iyileştirir."
+ ],
+ "historia": [
+  "Bizanslılar adlarını, Karadeniz'i Ege Denizi'ne bağlayan stratejik su yolu Boğaziçi kıyısındaki antik bir şehir olan Byzantion'dan aldı. Roma İmparatoru Konstantin dördüncü yüzyılda bu şehrin adını Konstantinopolis olarak değiştirmiş ve onu imparatorluğunun kardeş başkenti yapmıştı. Roma İmparatorluğu'nun bu doğu parçası, batı yarısından bin yıl daha uzun yaşadı ve Avrupa'yı Perslerin, Arapların ve Türklerin doğudan gelen istilalarına karşı savundu. Bizanslılar, Konstantinopolis surlarla iyi korunduğu ve şehir deniz yoluyla iaşe edilebildiği için ayakta kaldı. Altıncı yüzyıldaki zirvelerinde Bizanslılar, İber Yarımadası (günümüzün İspanya ve Portekiz'i), Galya (günümüzün Fransa'sı) ve Britanya dışında özgün Roma İmparatorluğu topraklarının büyük bölümünü kapsıyordu. Bizanslılar ayrıca Suriye, Mısır ve Filistin'e de hükmediyordu, ancak yedinci yüzyılın ortasına gelindiğinde bunları Araplara kaybettiler. O tarihten sonra imparatorlukları ağırlıklı olarak Balkanlar'dan ve günümüz Türkiye'sinden oluştu.",
+  "İlk büyük Bizans imparatoru I. Iustinianos'tu (482-565). Hedefi eski Roma İmparatorluğu'nu yeniden kurmaktı ve bunda neredeyse başarılı oldu. Aracı, çağın en büyük komutanı Belisarius'tu; Belisarius imparatorluğun dört bir yanını dolaşarak doğuda Persleri, Kuzey Afrika'da Vandalları, İtalya'da Ostrogotları, Balkanlar'da ise Bulgarları ve Slavları yendi. Iustinianos askeri seferlerin yanı sıra güçlü bir hukuk ve idare sistemi kurarak ve Hristiyan Kilisesi'ni savunarak geleceğin temelini attı. Konstantinopolis, Asya, Avrupa, Karadeniz ve Ege Denizi arasındaki ticaret yollarının tam üzerinde yer aldığı için Bizans ekonomisi yüzyıllar boyunca Avrupa'nın en zengini oldu. Çin'den gelen İpek Yolu'nun önemli bir varış noktasıydı. Başlıca Bizans altın parası olan nomisma, 800 yıl boyunca Akdeniz'in dört bir yanında para standardı oldu. Konstantinopolis'in stratejik konumu zamanla İtalyan şehir devletlerinin kıskançlığını ve düşmanlığını çekti. Bizans İmparatorluğu'nun temel güçlerinden biri, Roma, Yunan, Got ve Orta Doğu savaş tecrübesinin en iyi unsurlarından yararlanan, genellikle üstün olan ordusuydu. Ordunun çekirdeğini, hafif piyade (okçular) ve ağır piyade (zırhlı kılıçlı askerler) tarafından desteklenen ağır süvari vuruş gücü oluşturuyordu. Ordu birliklere ayrılmış, taktik ve manevra eğitimi görmüştü. Subaylar askeri tarih ve kuram eğitimi alırdı. Çoğunlukla eğitimsiz savaşçı kitleleri karşısında sayıca az olsa da zeki taktikler ve iyi disiplin sayesinde üstün geldi. Ordu, düşman planları hakkında bilgi sağlayan ve saldırganlara rüşvet vermek ya da onları başka yöne çekmek için kullanılabilen bir casus ve gizli ajan ağıyla destekleniyordu. Bizans donanması ticaret deniz yollarını açık tuttu ve ikmal hatlarını serbest bıraktı; böylece şehir kuşatıldığında açlıkla teslim olmaya zorlanamazdı. Sekizinci yüzyılda Arapların kara ve deniz saldırısı, büyük oranda gizli bir silah olan Yunan Ateşi sayesinde püskürtüldü. Bileşimi artık bilinmeyen bu kimyasal silah, hortumla püskürtülebilen bir tür sıvı napalmdı. Arap donanması denizde Yunan Ateşi'yle perişan oldu. Yedinci ve sekizinci yüzyıllarda Araplar Mısır'ı, Orta Doğu'yu, Kuzey Afrika'yı ve İspanya'yı istila ederek bu bölgeleri kalıcı olarak Bizans denetiminden çıkardı. Türklerin 1071'deki Malazgirt zaferi, imparatorluğun en önemli tahıl, sığır, at ve asker kaynağı olan Anadolu'nun harap olmasına yol açtı. 1204'te Venedik Dojesi'nin önderliğindeki Haçlılar hileyle Konstantinopolis'i yağmalayıp işgal etti. On dördüncü yüzyılda Türkler Avrupa'ya geçerek Edirne'yi aldı ve Konstantinopolis'i atlayıp geçti. Balkanlar'a kalabalık sayılarda yerleştiler ve 1396'da Niğbolu'da büyük bir Haçlı ordusunu yendiler. Mayıs 1453'te Türk Sultanı II. Mehmed, ağır toplar yardımıyla zayıf savunulan Konstantinopolis'i ele geçirdi. Şehrin düşüşü Bizans İmparatorluğu'nun sonunu getirdi."
+ ],
+ "changelog": [
+  {
+   "dlc": "Age of Empires II",
+   "itens": [
+    "Başlangıçta Ateş Gemisi saldırı hızı bonusu +%20'ydi. Bir güncellemede[Ne zaman?] %25'e çıkarıldı.",
+    "Orta Doğu mimari setini kullanırlar.",
+    "Birimleri Ortaçağ Latincesi konuşur."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Takım bonusu: Keşişlerin iyileştirme hızı bonusu azaltıldı (%200 → %50 daha hızlı).",
+    "Zırhlı Atlılar daha hızlı eğitilir (23 → 20 saniye).",
+    "Zırhlı Atlıların atış hızı daha yüksektir (2,0 → 1,8 (standart)/1,7 (Elit)).",
+    "Zırhlı Atlıların süvarilere karşı bonus savunması arttı (0 → +12 (standart)/+16 (Elit)).",
+    "1.0b yamasıyla Bizanslılar yeni bir medeniyet bonusu aldı: Şehir Gözcüsü bedavadır ve anında araştırılır."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "4.8 yamasıyla Yunan Ateşi'nin altın maliyeti düşürüldü (450 altın → 300 altın)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Akdeniz mimari setini kullanırlar.",
+    "39284 güncellemesiyle Elit Zırhlı Atlı geliştirmesinin ve Lojistika'nın yiyecek maliyetleri düşürüldü:",
+    "Elit Zırhlı Atlı: 1.600 yiyecek → 1.200 yiyecek.",
+    "Lojistika: 1.000 yiyecek → 800 yiyecek."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "51737 güncellemesiyle Şehir Devriyesi bedavadır ve anında araştırılır.",
+    "Takım bonusu: 56005 güncellemesiyle Keşişlerin iyileştirme hızı bonusu arttı (%50 → %100 daha hızlı)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "66692 güncellemesiyle Bizanslılar Çarklı Vinç'e erişim kazandı.",
+    "81058 güncellemesiyle Yunan Ateşi artık ek olarak Bombardıman Kulelerine +5 patlama hasarı verir."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Dromon teknoloji ağacına eklendi.",
+    "Ateş Gemisi %25 saldırı hızı bonusu Dromon'a da uzatıldı.",
+    "(Elit) Toplu Kalyon teknoloji ağacından çıkarıldı.",
+    "87863 güncellemesiyle Yunan Ateşi artık Dromonlara da sıçrama hasarı ekler."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "125283 güncellemesiyle Ateş Gemisi hattının ve Dromonların daha hızlı saldıran medeniyet bonusu %25'ten %20'ye düşürüldü."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Ateş Gemisi hattının ve Dromonların daha hızlı saldıran medeniyet bonusu %20'den %25'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Vareg Muhafızı hattına erişim kazandılar.",
+    "(Elit) Zırhlı Atlıların piyadelere karşı saldırısı +9'dan (+12) +13'e (+18) değiştirildi.",
+    "Lojistika artık Vareg Muhafızı hattına da fayda sağlar ve +6 piyadeye karşı saldırı bonusu kaldırıldı.",
+    "Birimleri artık Ortaçağ Yunancası konuşur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Definitive Edition'daki Bizans medeniyeti simgesi, Zırhlı Atlı'nın kullandığı gibi bir uçurtma kalkanıdır. Üzerinde, 13. yüzyılın ortasından itibaren Palaiologos hanedanının amblemi olarak kullanılan dört harfli (tetragram) haç bulunur.",
+  "Definitive Edition'daki arayüz görselinde çift başlı bir Bizans kartalı gösterilir. Definitive Edition'dan önce görselde bir balıkçı ve bir balık vardı; bunlar Roma İmparatorluğu'nda ilk Hristiyan sembolleriydi ve Bizans İmparatorluğu'ndaki İkonoklazm döneminde de varlığını sürdürdü.",
+  "Definitive Edition'da Akdeniz mimari setine geçildikten sonra Bizanslılar, Deve Binicisi eğitebilen tek Avrupa mimarisine sahip medeniyettir.",
+  "Bizanslılar, Vareg Muhafızı hattına sahip olup aynı zamanda barutlu birimlere de erişebilen tek medeniyettir.",
+  "Bizanslılar ve Tötonlar, The Age Of Kings'te yer alan tek \"savunmacı\" medeniyetlerdi.",
+  "Belisarius ve Çar Konstantin, Senaryo Düzenleyicisi'nde bulunan ve Bizanslılar temalı tek kahramanlardır.",
+  "Bizanslılar'ın %33'lük İmparatorluk Çağı indirimi olması gerekenden yaklaşık 3 altın fazladır (800 altının 2/3'ü yaklaşık 533 altındır, gerçek maliyet ise 536 altındır).",
+  "Bizanslılar, Paladin'e erişen ama Nesil'e erişemeyen dört medeniyetten biridir (diğerleri Burgonyalılar, Keltler ve Franklar'dır; ancak Franklar'ın süvari birimlerine +%20 can puanı veren bir medeniyet bonusu vardır). Ayrıca Nesil olmadan Deve Binicisi'ne erişen üç medeniyetten biridir (diğer ikisi Etiyopyalılar ve Hıtaylar'dır; ancak Hıtaylar'ın İmparatorluk Çağı özel teknolojisi, Deve Binicilerinin çatışma sırasında can yenilemesine olanak tanır).",
+  "Roma İmparatorluğu'nun devamı olmalarına ve eski Batı Roma topraklarında kullanılmaz hale gelmiş olmalarına rağmen Akrep ve Ağır Mancınık kullanmalarına karşın, Kuşatma Mancınığı'na ya da Ağır Akrep'e erişemezler.",
+  "Bizanslılar'ın Okçu Süvarileri yetersiz olsa da tarihte Arap kabilelerini ve göçebeleri püskürtmek için atlı okçuluktan yararlandıkları bilinir; zırhlı atlılar da çoğunlukla hem yakın dövüş hem de menzilli savaş konusunda eğitilirdi. Bizanslılar Haçlı Seferleri sırasında turkopol adında kendi atlı okçu alaylarını bile kurdu.",
+  "Gerçek hayatta ağırlıklı olarak Yunanca konuşsalar da Bizanslılar oyunda The Viking Sagas'a kadar Yunanca seslendirme repliklerine sahip değildi. Tarihte Roma doğuyu fethettiğinde, halka Latinceyi dayatmak yerine mevcut yerel idari alışkanlıklar üzerinden yönetmeyi seçti. 7. yüzyılda İmparator Herakleios, Yunancayı resmen imparatorluğun idari dili yaptı ve doğu halkı için eskimiş olan eski Latince çerçevenin yerini aldı. Bu andan itibaren Yunanca; devletin, hukukun ve kültürün tek dili olarak işlev gördü ve Ortaçağ Doğu Roma İmparatorluğu'nun kimliğini pekiştirdi."
+ ]
+}

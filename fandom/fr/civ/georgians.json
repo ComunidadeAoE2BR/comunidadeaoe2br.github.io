@@ -1,0 +1,81 @@
+{
+ "tipo": "civ",
+ "titulo": "Georgians",
+ "url": "https://ageofempires.fandom.com/wiki/Georgians",
+ "visao": [
+  "Les Géorgiens sont une civilisation méditerranéenne introduite dans Age of Empires II: Definitive Edition - The Mountain Royals. Ils sont inspirés du royaume de Géorgie sous la dynastie des Bagration, situé dans les montagnes du Caucase, en Europe de l'Est et en Asie occidentale.",
+  "Les Géorgiens sont classés comme une civilisation défensive et de cavalerie, et beaucoup de leurs bonus sont de nature plutôt défensive, y compris leur bonus de civilisation selon lequel les unités montées régénèrent lentement leurs points de vie. Leurs unités et leurs bâtiments reçoivent -20 % de dégâts (-40 % au lieu de -25 %) quand ils combattent depuis une position surélevée. De plus, ils commencent avec une Charrette à mule, ce qui donne aux Géorgiens une petite avance économique. La Charrette à mule remplit l'une des deux conditions de bâtiments de l'Âge sombre pour passer à l'Âge féodal. Leur économie de milieu de partie peut encore être renforcée par les Églises fortifiées, qui donnent aux Villageois +10 % de vitesse de travail dans un carré de 21 cases. Comme on l'a dit, leur cavalerie est solide, avec des Cavaliers et des Hussards entièrement améliorables, et leur unité unique, le Monaspa, devient plus forte plus il y a de Monaspa ou d'unités de la lignée des Chevaliers autour de lui. De plus, leurs unités montées occupent moins de place de population grâce à leur technologie de l'Âge impérial, ce qui leur permet de submerger l'ennemi par le nombre. Leurs défenses sont solides : toutes les technologies défensives sont disponibles, sauf le Projectile en feu et la Tour de Bombarde, et leur technologie unique de l'Âge des châteaux augmente non seulement l'attaque de leurs Châteaux et de leurs tours, mais permet aussi à leurs tours d'infliger des dégâts traversants semblables à ceux de la lignée du Scorpion. De plus, réparer les bâtiments coûte moins de ressources aux Géorgiens grâce à leur bonus d'équipe. Leur siège est puissant, avec toutes les améliorations de siège importantes sauf le Canon à bombarde, et leur infanterie dispose de toutes les améliorations nécessaires. Leurs Moines sont aussi une option solide, l'Expiation et l'Illumination étant les seules technologies qui leur manquent.",
+  "Malgré leurs forces, les Géorgiens ont des faiblesses notables. Leur Camp de tir à l'arc est médiocre, sans Arbalétrier lourd, Bague de pouce ni Arm. d'archer à chaînes, ce qui ne leur laisse que les Canonniers à main et des Archers de cav. lourde peu optimaux avec les Tactiques parthes comme seules unités à distance fiables. De plus, leur marine est franchement terrible, avec plusieurs technologies clés manquantes un peu partout.",
+  "Dans l'ensemble, bien que les Géorgiens exigent un haut niveau de compétence à cause de leur départ inhabituel, ils sont une civilisation constante à tous les stades de la partie (y compris une puissante armée de fin de partie avec leurs Monaspa d'élite, leurs Cavaliers, leurs engins de siège et leurs Donjons avec Tours svanes) et flexibles sur différents types de cartes, des cartes ouvertes comme Arabie aux cartes fermées comme Forêt noire et Arène. Ils peuvent opter pour une stratégie de rush d'Éclaireurs et de Chevaliers grâce à la régénération de points de vie de leur cavalerie, ou pour une stratégie de tortue et de boom grâce à leurs Églises fortifiées et à leur Charrette à mule gratuite au départ."
+ ],
+ "bonus": [
+  "#uu",
+  "Monaspa : cavalerie qui devient plus forte quand d'autres Monaspa ou des unités de la lignée des Chevaliers se trouvent à proximité.",
+  "#ut",
+  "Tours svanes : les structures défensives reçoivent +2 d'attaque. Les tours infligent des dégâts traversants.",
+  "Cavalerie aznaurie : les unités montées occupent 20 % de place de population en moins.",
+  "#cb",
+  "La partie commence avec une Charrette à mule. Les Charrettes à mule remplacent les Camps de bûcherons et les Camps de mineurs.",
+  "Les Églises fortifiées remplacent les Monastères et donnent +10 % de vitesse de travail aux Villageois dans un carré de 21 cases.",
+  "Les unités et les bâtiments reçoivent -20 % de dégâts (-40 % au lieu de -25 %) quand ils combattent depuis une position surélevée.",
+  "Les unités montées régénèrent 2/8/14 points de vie par minute respectivement à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial.",
+  "#tb",
+  "La réparation des bâtiments coûte -25 % de ressources."
+ ],
+ "historia": [
+  "Au début de la période médiévale, les régions situées au sud du Caucase étaient divisées entre de nombreux petits royaumes qui échappaient à la domination étrangère en grande partie grâce à leur isolement géographique. Bien que l'Empire byzantin ait parfois tenté d'étendre son influence sur ces entités, aucun gain durable notable ne fut obtenu. Cependant, la menace constante d'une invasion étrangère catalysa un glissement graduel vers l'unité. Au début du onzième siècle, Bagrat III réussit enfin à rassembler ces États autrefois querelleurs dans le royaume de Géorgie. Malgré les tensions passées, le jeune royaume géorgien et l'Empire byzantin firent cause commune quand les Turcs seldjoukides se déversèrent dans les régions au sud du Caucase, menaçant les deux royaumes. Bien que les Byzantins aient subi une défaite catastrophique à Manzikert en 1071 et abandonné nombre de leurs possessions orientales, le royaume géorgien tint bon, quoique en subissant de lourds dégâts dus au pillage constant de ses infrastructures. Un acteur géorgien particulièrement notable de ces conflits fut Grigoris Bakourianos, un officier qui entra au service byzantin et devint un commandant de haut rang, finissant par être placé à la tête de la plupart des provinces balkaniques de l'Empire. La Géorgie connut un renouveau au début du douzième siècle sous David IV le Bâtisseur, qui, comme son surnom l'indique, réforma les infrastructures de la Géorgie et rétablit une grande partie de sa stabilité politique tout en accroissant sa puissance militaire. Cette tendance fut poursuivie par la première reine régnante de Géorgie, Tamar (1160-1213), qui porta la puissance du royaume à de nouveaux sommets. La puissance et l'aptitude de Tamar furent telles que, dans les dernières années de son règne, elle avait transformé son royaume, petit royaume menacé par ses voisins, en faiseur de rois sur le point de participer aux futures croisades. La Géorgie médiévale prospéra en grande partie grâce à l'ingéniosité et à la résilience de son peuple. L'adaptation au paysage montagneux permit au peuple géorgien de bâtir une économie prospère et défendable, située à l'un des nombreux carrefours entre empires. De redoutables fortifications, des châteaux de montagne aux tours de la Svanétie, protégeaient le royaume contre les incursions hostiles, tandis que les armées géorgiennes utilisaient le terrain à leur avantage pour parer les attaques ennemies et riposter astucieusement. Les armées géorgiennes étaient menées par les Monaspa, une force de cavalerie d'élite qui servait directement le roi ou la reine régnant. Lourdement blindés, méticuleusement organisés et bien entraînés, ils étaient connus pour anéantir une ligne de front ennemie par une charge de choc dévastatrice. L'âge d'or de la Géorgie prit fin brutalement au treizième siècle, quand des vagues successives de Mongols déferlèrent sur les régions entourant le Caucase. Incapables de repousser les envahisseurs, les Géorgiens furent réduits malgré eux au rang de vassaux des khanats mongols. Bien que le royaume se soit brièvement remis de cette servitude sous Georges V le Brillant (1286-1346), de nouveaux malheurs suivirent quand la peste bubonique balaya la majeure partie de l'Europe et de l'Asie, faisant des millions de morts. Quelques décennies plus tard, les armées de Tamerlan déferlèrent à plusieurs reprises sur la Géorgie, menant d'odieuses campagnes de destruction et de massacre. Boitant jusqu'au quinzième siècle, le royaume de Géorgie s'effondra finalement face aux invasions turkmènes."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Les unités montées régénèrent 5/10/15 points de vie par minute respectivement à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial.",
+    "Les Églises fortifiées augmentent la vitesse de travail des Villageois dans un rayon de 8 cases.",
+    "Cavalerie aznaurie : coûte 750 de nourriture et 250 d'or et réduit de 15 % le coût en population des unités montées.",
+    "À la sortie, leur bonus d'équipe fait que la réparation des bâtiments coûte -50 % de ressources. Avec la mise à jour 99311, elle coûte -25 % de ressources."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 107882 :",
+    "Ils ne commencent plus la partie avec un malus de -50 de nourriture.",
+    "Le bonus de régénération passe à 15 % de points de vie par minute, à partir de l'Âge féodal.",
+    "Le temps de formation du Monaspa (d'élite) passe de 11 secondes à 14 secondes.",
+    "Le nombre d'unités proches requis pour l'attaque supplémentaire du Monaspa (d'élite) passe de 5 unités à 7 unités.",
+    "Avec la mise à jour 111772, le bonus de régénération de 15 % de points de vie par minute à partir de l'Âge féodal revient à 5/10/15 points de vie par minute respectivement à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial.",
+    "Avec la mise à jour 125283, les points de vie du Monaspa (d'élite) passent de 75 (90) à 70 (80)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les unités montées régénèrent 2/8/14 points de vie par minute respectivement à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Avec la mise à jour 162286 :",
+    "Cavalerie aznaurie : coûte 550 de nourriture et 250 d'or et réduit de 20 % le coût en population des unités montées.",
+    "Les Églises fortifiées augmentent la vitesse de travail des Villageois dans un rayon de 9 cases."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation s'inspire de la croix de Jérusalem, qu'on trouve sur le drapeau moderne de la Géorgie. La croix de Jérusalem figure aussi sur le bouclier que porte l'unité unique géorgienne, le Monaspa.",
+  "L'image de l'interface représente saint Mamas chevauchant un lion, selon sa légende.",
+  "Le Château géorgien est inspiré du château d'Akhaltsikhe. L'icône de la civilisation figure aussi sur des bannières du Château.",
+  "La Merveille géorgienne est la cathédrale de Svetitskhoveli, située à Mtskheta, en Géorgie, achevée en 1029 apr. J.-C.",
+  "Selon le compositeur Vitalis Eirich, la chanson populaire géorgienne Shavlego l'a inspiré pour composer le thème musical des Géorgiens.",
+  "Les Géorgiens sont la troisième civilisation, après les Malais et les Bengalis, à avoir des unités qui occupent une place de population autre que 1.",
+  "Tamar est le seul héros disponible dans l'éditeur de scénarios ayant pour thème les Géorgiens.",
+  "Les Géorgiens ont techniquement une part de leur culture dans le jeu depuis The Age of Kings, car le Monastère d'Europe centrale est modelé sur le monastère de Gélati, un monastère géorgien bâti par David le Bâtisseur, un roi célèbre qui combattit à la bataille de Didgori. La reine Tamar, au cœur de la campagne géorgienne, fut aussi couronnée à Gélati.",
+  "Les Géorgiens utilisent le style d'architecture méditerranéen, bien que l'architecture géorgienne médiévale soit distincte.",
+  "Bien que le chameau de Bactriane soit originaire du Caucase du Nord, les Géorgiens n'ont pas accès au Chamelier.",
+  "Bien que les Géorgiens aient historiquement une réputation d'usage de la cavalerie lourde, ils n'ont pas accès à l'amélioration Paladin. Cela vise à équilibrer leur technologie de l'Âge impérial et leur bonus de civilisation de régénération de points de vie pour leur cavalerie. De plus, leur unité unique est censée représenter leur cavalerie lourde.",
+  "Les Géorgiens sont la seule civilisation méditerranéenne ayant accès aux Tactiques parthes. Ils sont aussi la seule civilisation méditerranéenne à n'avoir ni la Cale sèche ni le Chantier naval pour leur marine.",
+  "Malgré la forte influence de l'Empire byzantin sur la culture géorgienne à l'époque médiévale, les Géorgiens ont accès au Galion à canon plutôt qu'au Dromon.",
+  "Les Géorgiens ont beaucoup de points communs avec les Bourguignons et les Lituaniens, car tous mettent fortement l'accent sur les unités de cavalerie, avec des unités uniques de cavalerie spécialisées dans les gros dégâts, chacune à sa façon (les Monaspa infligent de gros dégâts par le nombre, les Coustilliers par leurs attaques de charge, et les Leiciai par leur forte attaque qui ignore l'armure), et coûtant moins d'or que les Chevaliers, ainsi que de bons coups de pouce économiques pour lancer leur boom (les Géorgiens avec leur bonus d'Église fortifiée, les Bourguignons avec un accès plus précoce aux technologies économiques à moindre coût en nourriture, et les Lituaniens avec la nourriture supplémentaire gagnée par chaque Forum). Ils ont aussi d'autres options puissantes pour compléter leur cavalerie (les Géorgiens avec leurs bonus défensifs, les Bourguignons avec leurs meilleures unités à poudre et leur seconde unité unique, et les Lituaniens avec leurs Moines, leurs Lanciers et leurs Tirailleurs), la différence étant que les Géorgiens ont de meilleurs engins de siège et de meilleures défenses, tandis que les Bourguignons ont plus d'aide économique (avec les Vignobles bourguignons et leur bonus d'équipe) et que les Lituaniens ont de meilleures « unités de masse » (surtout avec les Hussards ailés), tous ayant un trou notoire pour au moins une des unités de leur Camp de tir à l'arc."
+ ]
+}

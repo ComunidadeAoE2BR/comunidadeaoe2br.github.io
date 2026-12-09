@@ -1,0 +1,31 @@
+{
+ "tipo": "unidade",
+ "titulo": "Rattan Archer",
+ "url": "https://ageofempires.fandom.com/wiki/Rattan_Archer",
+ "visao": [
+  "O Arqueiro de Rattan é a primeira unidade única dos Vietnamitas em Age of Empires II HD: Rise of the Rajas. É um arqueiro a pé com armadura de perfuração altíssima.",
+  "Os Arqueiros de Rattan podem ser melhorados para Arqueiros de Rattan de Elite na Idade Imperial.",
+  "O Arqueiro de Rattan tem ótima armadura de perfuração, comparável à do Huscarl. Eles conseguem conter unidades à distância inimigas com segurança, mesmo sem ter bônus de ataque contra elas; até Escaramuçadores de Elite e Genitours podem ter dificuldade para matá-los (embora ainda tenham boa relação custo-benefício). Também resistem aos virotes de Escorpiões e às flechas de defesa básicas.",
+  "Têm ainda um bom ataque para um arqueiro, além de velocidade razoável: a segunda maior entre os arqueiros a pé, superada apenas pelo Arqueiro Plumado. Isso permite perseguir unidades de arqueiros em retirada, assim como recuar diante de Escaramuçadores em massa e armas de cerco. Também podem aproveitar a velocidade para atacar em busca de Aldeões, ajudados pela armadura, que lhes permite sobreviver às flechas de torres e do Centro da Cidade.",
+  "No entanto, são vulneráveis a qualquer unidade que consiga explorar suas fraquezas, em especial a falta de armadura corpo a corpo. Huscarls, infantaria rápida (principalmente Guerreiros Águia e Ghulams) e, claro, a cavalaria também podem despedaçá-los. Também são relativamente caros em madeira para uma unidade de arqueiro a pé, de modo que seu custo pode prejudicar a construção de edifícios, navios e armas de cerco. Rendem melhor quando escoltados por Elefantes de Batalha e por unidades de infantaria que possam absorver dano e atacar unidades corpo a corpo, respectivamente.",
+  "Vale notar que, ao contrário dos Besteiros na Idade dos Castelos, os Arqueiros de Rattan com Flecha Afiada causam de fato 2 de dano por tiro contra Manganelas, e a maior velocidade deles torna muito mais fácil desviar dos projéteis delas. Em compensação, têm 1 de alcance a menos que o Besteiro. Isso significa que, com bom microgerenciamento, os Arqueiros de Rattan têm boa chance de destruir o principal contra-ataque direto a arqueiros em massa no início da partida. No entanto, na Idade Imperial, vários Onagros ainda destroem rapidamente Arqueiros de Rattan em massa e servem como contra-ataque eficaz. Os Arqueiros de Arco Composto ignoram a armadura de perfuração do Arqueiro de Rattan e são um pouco mais baratos em madeira, mas a falta do Anel de Arqueria nos Armênios deixa o confronto a favor dos Arqueiros de Rattan, graças à maior cadência de tiro e ao melhor alcance do Arqueiro de Rattan de Elite. Os arqueiros a pé Tupi com Curare (especialmente os Arqueiros Tupi) podem sobrepujar rapidamente os Arqueiros de Rattan, por causa do dano de veneno, que se acumula e ignora a alta armadura de perfuração deles.",
+  "Apesar de a descrição oficial dizer que os Arqueiros de Rattan são fracos contra a cavalaria, eles são na verdade mais fortes que a linha do Arqueiro, com +1 de ataque e velocidade de movimento 14,6% maior. No entanto, considerando o custo total, os Arqueiros de Rattan se saem pior que a linha comum do Arqueiro contra a cavalaria. O atraso de ataque maior em comparação com a linha comum do Arqueiro também dificulta o bater e fugir contra unidades corpo a corpo velozes."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Inicialmente, os Arqueiros de Rattan tinham bônus de ataque de +1 contra infantaria. Com o patch 5.3, o bônus foi removido.",
+    "Inicialmente, os Arqueiros de Rattan (de Elite) tinham 35 (40) pontos de vida. Com o patch 5.8, passaram a ter 40 (45) pontos de vida."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872, os Arqueiros de Rattan (de Elite) têm 35 (40) pontos de vida base e também se beneficiam do bônus de civilização que dá +20% de pontos de vida."
+   ]
+  }
+ ],
+ "trivia": []
+}

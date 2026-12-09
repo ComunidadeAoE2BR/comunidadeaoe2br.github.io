@@ -1,0 +1,166 @@
+{
+ "tipo": "civ",
+ "titulo": "Koreans",
+ "url": "https://ageofempires.fandom.com/wiki/Koreans",
+ "visao": [
+  "Los Coreanos son una civilización de Asia oriental introducida en Age of Empires II: The Conquerors, basada en varios reinos medievales de la península de Corea (es decir, Silla Unificada, Goryeo y Joseon). Se centran en las torres y la armada.",
+  "Los Coreanos se comparan con su civilización predecesora, los Choson, de Age of Empires, ya que ambos tienen bonus para sus torres. La única diferencia significativa es que los bonus de civilización de los Choson ponen más énfasis en sus unidades de infantería, mientras que los Coreanos lo ponen en sus unidades a distancia.",
+  "Los Coreanos, junto con los Chinos, fueron reformados en la actualización 141935, con lo que se convirtieron en la tercera y la cuarta civilización en recibir una renovación. Al igual que los Chinos, los Coreanos fueron reformados para reflejar su propio desarrollo de la pólvora durante la dinastía Joseon a partir del químico Choi Mu-seon (incluido el desarrollo del Hwacha y la reformulación del funcionamiento del Barco tortuga).",
+  "Los Coreanos se centran en los barcos y las torres. Por ello, su armada es muy buena, con un 20 % de descuento en madera y todas las mejoras en sus Galeones y Barcos incendiarios rápidos. El Barco tortuga también puede ser útil, ya que tiene mucho poder y resistencia, comparables a los de tres Galeones. Sus arqueros a pie son estupendos, pues obtienen todas las mejoras posibles, con las mejoras de armadura de arquero gratuitas, además de recibir un 50 % de descuento en madera. Este descuento también se aplica a sus Alabarderos, lo que los hace especialmente útiles para actuar de parachoques. Su unidad única, la Carreta de guerra, es una unidad muy potente y voluminosa. También obtienen Onagros de asedio y Cañones de asedio, el primero de los cuales recibe +1 de alcance con Shinkichon.",
+  "Las estructuras defensivas son un punto fuerte de los Coreanos a pesar de la falta de Ladronera. Las torres obtienen todas las tecnologías, se mejoran a sí mismas gratis (aunque la Torre de bombardeo sigue requiriendo Química), y la tecnología única Eupseong da a la línea de torres estándar +2 de alcance, con lo que el alcance total llega a 13, suficiente para responder a los Cañones de asedio (salvo los turcos). Los Coreanos destacan por ser la única civilización con acceso a todas las tecnologías de la Universidad (e incluso obtienen gratis las mejoras de las torres). Además, como ya se ha mencionado, sus Hostigadores y Alabarderos tienen un 50 % de descuento en madera, lo que los hace mejores en defensa, sobre todo porque los primeros además reciben mejoras de armadura gratuitas.",
+  "Sin embargo, por muy fuertes que sean las unidades a distancia de los Coreanos, sus unidades que no son a distancia no destacan mucho. La falta de Alto horno perjudica tanto a la infantería como a la caballería, y aunque la primera aún puede funcionar bien como parachoques, la segunda está limitada aún más por la falta de Pureza de sangre y de Arm. placas de cab., y por lo general debe ignorarse. Esto se nota especialmente sin el Ariete de asedio. Además, a pesar de su gran destreza a distancia, la falta de Tácticas de los partias y de Pureza de sangre perjudica mucho a sus arqueros a caballo.",
+  "En el agua, los Coreanos carecen por completo de Buques de demolición, lo que es un gran obstáculo al enfrentarse a una armada de mayor tamaño (sobre todo las compuestas por Barcos incendiarios). Sus Monjes están por debajo del promedio, y la combinación de la falta de Herejía y de una Caballería ligera débil puede convertir a los Monjes enemigos en una amenaza. Por último, su economía es lenta, con un único bonus de +20 % de velocidad de recolección de piedra, y los Coreanos normalmente tendrán que apoyarse en sus defensas o en sus unidades a distancia con descuento para compensarlo.",
+  "En conjunto, los Coreanos son una gran civilización en mapas cerrados como Arena y Black Forest y en mapas de agua, gracias a su formidable composición de ejército en la fase final y a sus grandes bonus ofensivos. Sin embargo, su falta de bonus económicos y un árbol tecnológico limitado pueden perjudicarlos cuando se ven obligados a jugar de forma agresiva."
+ ],
+ "bonus": [
+  "#uu",
+  "Carreta de guerra: Arquero a caballo fuertemente blindado.",
+  "Barco tortuga: Barco fuertemente blindado que dispara balas de cañón.",
+  "#ut",
+  "Eupseong: La línea de Torre de guardia tiene +2 de alcance.",
+  "Shinkichon: Los Carros de cohetes y los Barcos tortuga tienen +1 de alcance y disparan cohetes adicionales.",
+  "#cb",
+  "Los Mineros de piedra trabajan un 20 % más rápido.",
+  "Las tecnologías de la línea de armadura de arquero acolchada, las mejoras de la línea de Torre de guardia y la tecnología de Torre de bombardeo son gratuitas (la Torre de bombardeo requiere Química).",
+  "Las unidades de arqueros e infantería cuestan un 50 % menos de madera.",
+  "Los barcos de guerra cuestan un 20 % menos de madera.",
+  "#tb",
+  "Los Aldeanos tienen +3 de campo de visión."
+ ],
+ "historia": [
+  "Cuando Europa cayó en su Alta Edad Media, Corea estaba dividida en tres reinos rivales: Koguryo al norte, Paekche al suroeste y Shilla al sureste. En alianza con China, Shilla conquistó los otros dos reinos en el siglo VII y luego expulsó a su antiguo aliado chino. Sin embargo, la autoridad central de Shilla se desintegró en los siglos VIII-IX, bajo la presión de los señores locales. Corea volvió a unificarse como Koryo en el siglo X y, después, recuperó territorio hasta alcanzar la frontera con China en el río Amnok en el 993. La nobleza civil fue apartada del poder por un golpe militar en 1170 y el gobierno militar duró entonces sesenta años.",
+  "Los mongoles invadieron en 1231, lo que dio inicio a una lucha de 30 años. Los mongoles a menudo se veían distraídos por sus guerras en China y otros lugares, pero al final reunieron la fuerza suficiente para que Koryo hiciera las paces con los invasores en 1258. Bajo los mongoles, los Koryo mantuvieron su cultura propia y se sintieron inspirados a demostrar su superioridad a sus conquistadores mediante un estallido de logros artísticos. La reforma agraria, el ascenso de una nueva burocracia, el declive del budismo y el auge del confucianismo hacia 1400 formaron parte de la creación de un nuevo reino, el Choson, que gobernaría Corea hasta el siglo XX. China influyó mucho en los Choson, tanto política como culturalmente. Corea se convirtió en un importante centro de saber, ayudada por la invención de los tipos móviles y de la técnica de impresión con bloques de madera hacia 1234. La mayor prueba para la dinastía Choson fue la invasión de ejércitos de samuráis de Japón en 1592, que supuestamente planeaban conquistar China. Aunque siete años de lucha dejaron devastada gran parte de la península coreana, los japoneses se vieron obligados a retirarse porque sus flotas no podían mantener abiertas las líneas marítimas de suministro y refuerzo hacia Japón. El gran almirante coreano Yi Sun-Shin derrotó a los japoneses en el mar. Una de las claves de las victorias navales coreanas fueron sus innovadores barcos tortuga, los primeros barcos blindados con cañones de la historia. Los japoneses no tenían respuesta para esas armas lentas pero poderosas."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Shinkichon cuesta 800 de madera, 500 de oro. Da +2 de alcance a la línea de Mangana.",
+    "Con el parche 1.0b:",
+    "Disminuye el alcance adicional de Shinkichon (+2 → +1).",
+    "Aumenta el coste de madera de las Carretas de guerra (80 de madera → 120 de madera).",
+    "Las Carretas de guerra (de élite) tienen -1 de alcance (5 (no de élite)/6 (de élite) → 4/5).",
+    "Aumenta el campo de visión adicional de los Aldeanos (+2 → +3).",
+    "Se actualizan los gráficos del Barco tortuga."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Nuevo bonus de civilización: las fortificaciones se construyen un 33 % más rápido.",
+    "Se introduce el Panokseon.",
+    "Disminuye el coste de los Barcos tortuga (200 de madera, 200 de oro → 180 de madera, 180 de oro).",
+    "Se reduce el tiempo de entrenamiento de las Carretas de guerra (25 → 21 segundos).",
+    "Disminuye el coste de madera de las Carretas de guerra (120 de madera → 110 de madera).",
+    "Bonus de equipo: la línea de Mangana tiene el alcance mínimo reducido en 1, en lugar de +1 de alcance."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Disminuye el coste del Panokseon (400 de comida, 400 de madera → 300 de comida, 300 de madera).",
+    "Los Barcos tortuga ya no requieren un Castillo.",
+    "Se añade la clase de armadura de Arqueros a caballo a las Carretas de guerra.",
+    "Con el parche 4.8, el bonus de fortificaciones construidas más rápido afecta correctamente a las Murallas fortificadas."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Con el parche 5.8, las torres se construyen un 5 % más rápido en lugar de un 33 % más rápido (el resto de fortificaciones no cambia)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "El bonus de «fortificaciones construidas más rápido» se sustituye por un nuevo bonus que da a todas las unidades militares que no sean de asedio un 15 % de descuento en madera.",
+    "Como resultado, disminuye el coste de madera de la Carreta de guerra y del Barco tortuga (110 de madera (Carreta de guerra)/180 de madera (Barco tortuga) → 94 de madera/153 de madera)",
+    "Aumenta la reducción del alcance mínimo del bonus de equipo (1 → 2).",
+    "Con la actualización 39284, aumenta la reducción de coste de las unidades militares (–15 % de madera → –20 % de madera). El coste de la Carreta de guerra y del Barco tortuga se ajusta a 92 de madera y 152 de madera, respectivamente, tras el descuento.",
+    "Con la actualización 42848:",
+    "El Panokseon se elimina del árbol tecnológico y se sustituye por Eupseong.",
+    "Las torres ya no tienen +1/+2 de alcance en la Edad de los Castillos/Imperial.",
+    "Aumenta la velocidad del Barco tortuga de élite (0,9 → 1,035).",
+    "Nuevo bonus de civilización: las mejoras de armadura de arquero son gratuitas."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Con la actualización 44725, se añade el Galeón artillado de élite a su árbol tecnológico."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 61321, aumenta el coste de madera de las Carretas de guerra (92 de madera → 100 de madera) (125 de madera sin el bonus de civilización).",
+    "Con la actualización 66692, disminuye la armadura de Arqueros a caballo de las Carretas de guerra (0 → -1).",
+    "Con la actualización 81058:",
+    "Aumenta el alcance del Barco tortuga de élite (6 → 7).",
+    "Se introduce Gambesones."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Con la actualización 87863:",
+    "El bonus de civilización de que las unidades militares (salvo las de asedio) cuesten -20 % de madera cambia a que los Arqueros y la Infantería cuesten -50 % de madera y los barcos de guerra cuesten -20 % de madera",
+    "El coste base de madera de la Carreta de guerra se ajusta a 200 de madera (sigue en 100 tras el descuento de madera)",
+    "Los Barcos tortuga se ven afectados por Ingenieros de asedio."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 125283,",
+    "El coste de la mejora a Barco tortuga de élite se reduce de 1.000 de comida, 800 de oro → 650 de comida, 500 de oro.",
+    "La velocidad de movimiento base del Barco tortuga (de élite) aumenta de 0,9 (1,035) → 1,05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Con la actualización 141935:",
+    "Obtienen acceso a los Lanceros incendiarios.",
+    "La línea de Mangana se sustituye por el Carro de cohetes.",
+    "El daño adicional contra edificios de la Carreta de guerra (de élite) se reduce de 5 → 2.",
+    "El ataque del Barco tortuga ha sido rediseñado:",
+    "Ahora dispara dos andanadas de cohetes entre sus disparos de cañón.",
+    "La velocidad de proyectil de sus cañones se reduce de 7,8 → 6.",
+    "Ya no se ven afectados por Balística.",
+    "La armadura perforante del Barco tortuga (de élite) aumenta de 5 (6) → 7 (8).",
+    "La armadura contra barcos del Barco tortuga de élite disminuye de +11 → +10, y su armadura contra barcos de guerra pesados disminuye de +1 → 0.",
+    "Shinkichon cuesta 1.100 de comida, 800 de oro. Otorga a los Carros de cohetes y a los Barcos tortuga +1 de alcance y la capacidad de disparar cohetes adicionales.",
+    "Se elimina el bonus de equipo de alcance mínimo reducido de las Manganas.",
+    "Que los Aldeanos tengan +3 de campo de visión: pasa de bonus de civilización a bonus de equipo."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872:",
+    "Los Coreanos pierden el acceso a Gambesones.",
+    "Los puntos de vida del Barco tortuga se reducen de 275 a 260."
+   ]
+  }
+ ],
+ "trivia": [
+  "El icono de civilización de los Coreanos se basa en el Taegeuk, la versión coreana del símbolo del yin-yang (Eoom-Yang). También lo usa la civilización Choson de Return of Rome.",
+  "Las imágenes de la interfaz de usuario, tanto en la Definitive Edition como antes de ella, son tigres dibujados en el estilo de arte popular coreano llamado Minhwa, concretamente en el género Jakhodo, que presenta un tigre y una urraca.",
+  "Antes de la Definitive Edition, los Coreanos eran la única civilización de Asia oriental que obtenía Cañones de asedio. Actualmente, los Yurchen y los Vietnamitas también pueden entrenar Cañones de asedio.",
+  "Antes de la Definitive Edition, los Coreanos eran la única civilización de Asia oriental con dos unidades únicas.",
+  "Desde el parche 4.8 (en el que se eliminó Aspillera en cruz del árbol tecnológico de los Portugueses), los Coreanos son la única civilización con acceso a todas las tecnologías de la Universidad.",
+  "Aunque no se los identifica como una civilización de pólvora, los Coreanos tienen un árbol tecnológico potente y además el más diverso en cuanto a la pólvora:",
+  "Los Coreanos son la única civilización con acceso a todas las unidades de pólvora no únicas desde la actualización 141935, y además pueden construir Torres de bombardeo.",
+  "Una de las unidades únicas de los Coreanos, el Barco tortuga, es una unidad de pólvora.",
+  "Todas estas unidades de pólvora y torres son totalmente mejorables, excepto la línea de Lancero incendiario (que carece de Alto horno y de Gambesones).",
+  "La tecnología única coreana de la Edad Imperial, Shinkichon, mejora aún más sus Carros de cohetes y Barcos tortuga, ambos unidades de pólvora.",
+  "El almirante Yi Sun-Shin es el único héroe disponible en el Editor de escenarios con temática coreana.",
+  "El bonus de alcance de torres de la tecnología Eupseong es un guiño a los predecesores de los Coreanos, los Choson.",
+  "Los nombres de los Coreanos son distintos en la traducción china, como 高丽/高麗 (Goryeo/Koryo, Gaoli), 韩国/韓國 (Hanguk, Hanguo) y 朝鲜/朝鮮 (Joseon/Choson, Chaoxian).",
+  "A partir de The Three Kingdoms, los Coreanos son la civilización con menos apariciones en las Campañas y Batallas históricas del juego. Sin contar su aparición jugable en uno de los desafíos de The Art of War, solo aparecen en Noryang Point, tanto como civilización del jugador como la de uno de sus aliados en ese escenario, y en Shimazu como enemigo.",
+  "Los estandartes de la Maravilla coreana dicen «세종» (sejong), en referencia al rey Sejong, que nació varios cientos de años después de la construcción del edificio. Además, al estar escritos en el alfabeto coreano, el Hangeul, son algo anacrónicos, porque durante la dinastía Joseon el sistema de escritura oficial era el Hanja (caracteres chinos).",
+  "Los Coreanos y los Yurchen son las dos civilizaciones que tienen un bonus directo que afecta a sus Arqueros a caballo sin acceso a las Tácticas de los partias (en su caso, sus Arqueros a caballo cuestan menos madera). Los Coreanos tienen los peores Arqueros de caballería pesada de los dos, ya que además carecen de Pureza de sangre, y sus Arqueros a caballo quedan superados por su propia unidad única.",
+  "Que los Arqueros a caballo de los Coreanos estén por debajo del promedio puede verse como una imprecisión histórica, ya que los coreanos no solo tenían tradición de tiro con arco a caballo, sino que el reino de Silla llegó a desplegar a los Hwarang (화랑), un grupo de jóvenes nobles de élite con fama de arqueros a caballo durante la época medieval."
+ ]
+}

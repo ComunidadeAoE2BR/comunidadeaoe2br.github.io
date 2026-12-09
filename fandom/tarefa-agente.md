@@ -36,3 +36,8 @@ passou depois de 3 tentativas, diga qual e por quê.
 Se ele reprovar uma flexão ou forma correta do nome oficial (sufixo, caso gramatical, plural), NÃO distorça a frase
 para passar: deixe a forma correta e informe na resposta final a página, o item e o motivo. O conferidor é ajustado
 centralmente.
+
+## Página que já existe no destino
+Se `fandom/<idioma>/<q>.json` já existe (tradução anterior reprovada ou interrompida), NÃO traduza de novo:
+rode o conferidor nela e corrija só o que ele apontar. Se o arquivo estiver incompleto ou não for JSON válido,
+aí sim traduza a página inteira.

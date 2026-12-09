@@ -1,0 +1,144 @@
+{
+ "tipo": "civ",
+ "titulo": "Chinese (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Chinese_(Age_of_Empires_II)",
+ "visao": [
+  "Çinliler, Age of Empires II'de bir Doğu Asya medeniyetidir. Shang, Zhou, Han ve aynı bölgede yaşamış diğer medeniyetlerin torunlarıdır. Tang, Song ve Ming gibi ortaçağ Çin hanedanlarına dayanırlar. Oyunda okçulara ve barutlu birimlere odaklanırlar.",
+  "Çinliler Age of Empires'ta Shang olarak yer alır ve bir medeniyet olarak sonraki oyunlarda da görünür (Age of Empires III: The Asian Dynasties, Age of Mythology: Tale of the Dragon ve Age of Empires IV); bu da Çinliler'i her Age of Empires oyununda bulunan tek oynanabilir medeniyet yapar. Çin medeniyetinin tüm gelecek versiyonlarında, Age of Empires II'deki Çinliler'in \"her şeyden biraz\" bir medeniyet olmaları ve çok karmaşık oynanış mekaniklerine sahip olmaları ortak özelliği korunur.",
+  "The Three Kingdoms öncesinde gelen 141935 güncellemesiyle Çinliler, Jin-Song savaşları sırasındaki barutun erken gelişmelerini ve yeniliklerini (Roket Arabası, Alev Mızraklı Süvari ve Lou Chuan gibi) temsil edecek şekilde yeniden tasarlandı; Çin kültür çevresinin etnik çeşitliliğini temsil etmek için de Curçenler ve Hıtaylar eklendi. Ayrıca Wei, Wu ve Shu medeniyetleri Çin'in Üç Krallık dönemindeki başlıca krallıkları temsil eder.",
+  "Çinliler, genel olarak inanılmaz bir teknoloji ağacına sahip çok yönlü bir medeniyettir. Yaya okçuları mevcut tüm geliştirmeleri alır, Okçu Süvarilerinde ise yalnızca Parthialı Taktikleri eksiktir. Özel birimleri Chu Ko Nu, fazladan okları sayesinde çok büyük bir hasar çıktısına sahiptir ve standart okçu karşıtı birimlere karşı nispeten etkilidir. Bir başka güçlü menzilli seçenek de Çin Akrebi'dir; çünkü Roketçilik ona +%25 saldırı verir. En güçlüleri olmasa da piyadeleri ve süvarileri, mevcut güçlü bir teknoloji ve geliştirme dizisiyle idare edecek düzeydedir.",
+  "Çinliler'in esnekliği esas olarak teknoloji indiriminden gelir; bu, oyun boyunca çok fazla kaynak tasarrufu sağlar ve onları teknoloji eğrisinin önünde tutar. Ayrıca oyuna 3 fazladan Köylü ile başlarlar, bu da bir süre devam eden büyük bir avantaj sağlar. Tarlalarında ayrıca +%10 yiyecek bulunur ve bu takım arkadaşlarıyla da paylaşılır. Donanmaları sağlamdır; yalnızca Toplu Kalyon eksiktir, ama Ejder Gemisi ve Lou Chuan'ı kazanırlar. Keşişleri ortalamadır; Kurtarılma eksiktir ama diğer tüm geliştirmeler vardır. Savunmaları özellikle iyidir; tek eksik Tahta Perde'dir, ayrıca Çin Seddi ve oldukça çeşitli bir karşı birim karışımı vardır.",
+  "Çinliler çok dengeli olsa da birkaç dikkate değer zayıflığı vardır. En belirgini, -200 yiyecek, -50 odunla başlamalarıdır. Bu, kaynakları elle bırakmaya zorlandıkları ve başlamak için ortalama bir medeniyetten daha fazla pratik ve mikro yönetim gerektirdikleri anlamına gelir. Oyuncu ne yaptığını bilse bile yine de kötü kaynak konumlarına veya rakiplerin yavaşlatmalarına karşı dikkatli olmalıdır. Kuşatma ağaçları vasattır; Kuşatma Mühendisleri'nden ve Bombardıman Topu'ndan yoksundurlar, ancak Ağır Roket Arabası, sıradan Kuşatma Mancınığı'ndan birimlere karşı daha etkilidir. Özellikle Bombardıman Topu'nun ve Kurtarılma'nın olmaması, düşman kuşatmasına karşı süvari seçeneklerini kullanmak zorunda kalmaları demektir.",
+  "Genel olarak Çinliler, orta ve geç oyun boyunca çok sayıda güçlü seçeneğe sahip dengeli bir medeniyettir. Zor başlangıçları nedeniyle çoğu medeniyetten daha yüksek bir öğrenme eğrisine sahip olsalar da pratik buna değer. Güçlü ekonomileri ve geniş seçenek yelpazeleri, çoğu medeniyete karşı koyabilen ama kendilerine karşı koymak zor olan bir güç merkezi olmalarını sağlar."
+ ],
+ "bonus": [
+  "#uu",
+  "Chu Ko Nu: Birden fazla ok atan yaya okçu.",
+  "Ejder Gemisi: Hızlı Ateş Gemisi'nin yerini alan, Ateş Gemisi'ne özel geliştirme.",
+  "#ut",
+  "Çin Seddi: Surların ve kulelerin can puanını +%30 artırır.",
+  "Roketçilik: Akrepler, Roket Arabaları, Lou Chuan'lar +%25 saldırı alır. Lou Chuan'lar birimlere karşı saldırılarında ok yerine roket atar ve bunlar alan etkili hasar verir.",
+  "#cb",
+  "Oyuna +3 Köylü ile ama -200 yiyecek, -50 odunla başlar.",
+  "Şehir Merkezleri 15 nüfus destekler (5 yerine) ve +7 Görüş Alanı'na sahiptir.",
+  "Teknolojiler Feodal/Kale/İmparatorluk Çağı'nda sırasıyla %5/%10/%15 daha ucuzdur.",
+  "Alev Kadırgası hattı ve Alev Mızraklı Süvariler Kale/İmparatorluk Çağı'nda sırasıyla %5/%10 daha hızlı hareket eder.",
+  "#tb",
+  "Tarlalar ve Otlaklar +%10 yiyecek içerir."
+ ],
+ "historia": [
+  "Çin, uzun bir iç savaş döneminin ardından MS 581'de Sui hanedanının kurucuları tarafından yeniden birleştirildi. Takip eden 1000 yılın büyük bölümünde Çin, dünyanın en büyük ve en gelişmiş medeniyetlerinden biriydi. Batı'dan coğrafi olarak yalıtılmış olması, Asya'nın büyük kısmında etkisini yayan benzersiz bir kültür geliştirmesine ve sürdürmesine imkan verdi. Bir imparator genellikle göğün oğlu olarak en yüksek yetkiye sahipti. Ancak doğal afetler veya diğer felaketler göklerin yetkisinin geri çekildiğinin kanıtı sayılır ve isyanı haklı çıkarabilirdi. Mandarinler, hükümetin çoğunu yerel, eyalet ve imparatorluk düzeyinde yürüten muhafazakar devlet memurlarıydı. Mandarinler konumlarını, ağırlıklı olarak Konfüçyüs'ün eserlerine dayanan ayrıntılı memuriyet sınavlarını geçerek kazanırdı.",
+  "T'ang hanedanı Çin'i 618'den 907'ye kadar yönetti. T'ang yönetimindeki Çin büyük, zengin ve güçlüydü. Geniş çaplı dış ticaret ve üst sınıf arasında sanata ilgi vardı. Matbaa ve barut icat edildi. Ancak T'ang yönetiminin son 100 yılı çalkantılı köylü isyanlarına ve imparatorluk sarayının sonlandıramadığı yerel askeri yöneticiler arasındaki savaşlara sahne oldu. 907 ile 960 arasındaki yıllar Beş Hanedan dönemi olarak bilinir. Kuzey Çin barbarların elindeydi, güney Çin ise rakip 10 devlete bölündü. Bunlardan birinden Zhao Kuang-ying adında bir ordu generali iktidarı ele geçirdi, güney devletlerini birleştirdi ve Song hanedanını kurdu. Torunları Çin'i 20 yıl içinde yeniden birleştirdi. Song hanedanı Çin'in en azından bir bölümünü 1279'a kadar yönetti. Bu da kültürel parlaklığın bir başka dönemiydi ve Çinliler'in manzara resminin büyük çağı sayılır. 2 milyondan fazla nüfuslu Chang An, Pekin ve Guang Zhou'nun nüfuslarına Avrupa'daki hiçbir şehir yaklaşamazdı; büyük bir denizaşırı ticaret de dahil olmak üzere ekonomik faaliyette çarpıcı bir iyileşme yaşandı. Nüfus ve şehirler büyüdü, gıda üretimi nüfustan daha hızlı arttı, parasal ekonomi gelişti ve sanayi üretimi yükseldi. Ancak Çin'in zenginliği düşmanları da çekti ve Moğollar 1206'da saldırılara başladı. 1279'a gelindiğinde Song Çini'nin fethini tamamlayıp başkenti Pekin'e taşıdılar. Song hanedanının çarpıcı ekonomik gelişimi, Moğol fetihleriyle ve bunların neden olduğu tahmini 30 milyon ölümle sona erdi. Moğol Yuan hanedanı Çin'i yeniden birleştirdi ve onu yeniden büyük bir askeri ve dünya gücü haline getirdi. Çin'in etkisi Asya'ya yayıldı. Hanoi üç kez ele geçirildi ve Birmanya'dan haraç alındı. Hindistan, Arabistan ve Basra Körfezi ile ticaret gelişti. Marco Polo bu dönemde Çin'i ziyaret etti. On dördüncü yüzyılda doğal afetler ve artan vergiler kırsal isyanlara yol açtı. Bir Budist keşiş, Pekin'deki imparatora karşı çıkan gizli bir cemiyet olan Kızıl Sarıklılar'ın liderlerinden biri oldu. İsyancılar 1356'da Nanjing'i ele geçirdi ve 12 yıl sonra Moğolları Pekin'den kovarak Ming hanedanını kurdu. Ming, başka bir kültürel çiçeklenmeye öncülük etti ve Ming'den daha uzun yaşayan ve yirminci yüzyıla kadar süren bir siyasi birlik kurdu. Ancak Ming katı bir muhafazakarlık ve içe kapanıklık dayattı; değişimi ve yeniliği caydırdı, yurt dışı seyahatini yasakladı ve İpek Yolu'nu kapattı. Ortaçağ Çin'inin en dikkat çekici yönlerinden bazıları, orada icat edilen ve çoğunlukla benzer bir teknolojinin Batı'da icat edilmesinden ya da Batı'ya aktarılmasından yüzyıllar önce geliştirilmiş teknolojilerdir. Önemli Çin icatları arasında pusula, el arabası, abaküs, at koşumu, üzengi, saat, demir döküm, çelik, kağıt, hareketli harf (baskı), kağıt para, barut ve kıç bodoslama dümeni vardı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Çinliler bir Okçu medeniyeti olarak tanımlanır.",
+    "Elit Chu Ko Nu'nun temel delici saldırısı 8'dir.",
+    "Elit Chu Ko Nu geliştirmesinin temel maliyeti 950 yiyecek, 950 altındır.",
+    "Çinliler Mancınık'a, Ağır Mancınık'a, Deve Binicisi'ne, Ağır Deve Binicisi'ne ve Toplu Kalyon'a erişebilir."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Artık oyuna –50 odunla başlarlar (standart başlangıç odunundan).",
+    "1.0b yamasıyla oyuna daha az yiyecekle başlarlar (–150 yiyecek → –200 yiyecek).",
+    "Şehir Merkezleri +5 nüfus alanı sağlar.",
+    "Ateş Gemileri daha fazla geliştirilemezdi (Hızlı Ateş Gemisi'ne).",
+    "Bir medeniyet bonusları vardır: İmha Gemilerinin can puanı +%50'dir.",
+    "Roketçiliğin temel maliyeti 750 odun, 750 altındır. Chu Ko Nu saldırısını +2, Akrep saldırısını +4 artırır."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Yeni medeniyet bonusu: Şehir Merkezleri +5 Görüş Alanı kazanır.",
+    "Elit olmayan Chu Ko Nu daha hızlı eğitilir (19 → 16 saniye)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "34699 güncellemesiyle:",
+    "Çinliler Blok Baskı'yı alır.",
+    "Üç fazladan Köylüleri ilk Şehir Merkezlerine bağlıdır, bu yüzden Göçebe tipi haritalarda Şehir Merkezi inşa edildiğinde belirirler. Önceden standart üç Köylü gibi başlangıçta oluşuyorlardı.",
+    "36202 güncellemesiyle Kurtarılma teknoloji ağacından çıkarıldı.",
+    "37650 güncellemesiyle Erzak teknoloji ağacından çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "51737 güncellemesiyle takım bonusu, Tarlalarda +%10 yiyecek olarak değiştirildi (sabit +45 yiyecekten)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle teknoloji bonusu %5 azaltıldı (%10 (Feodal Çağ)/%15 (Kale Çağı)/%20 (İmparatorluk Çağı) → %5/%10/%15 daha ucuz)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle Şehir Merkezleri +10 nüfus alanı ve +7 Görüş Alanı sağlar."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle medeniyetin birkaç yönü yeniden tasarlandı:",
+    "Çinliler bir Okçu ve Barutlu Birim medeniyeti olarak tanımlanır.",
+    "Çinliler, Ateş Gemisi için özel geliştirme olarak Ejder Gemisi'ni kazanır; daha önce Ateş Gemileri geliştirilemiyordu.",
+    "Yeni bölgesel birimler Roket Arabası, Alev Mızraklı Süvari ve Lou Chuan'a erişim kazanırlar.",
+    "Mancınık, Deve Binicisi ve Toplu Kalyon hatlarına erişimi kaybederler.",
+    "İmha Gemisi can puanı bonusunu kaybeder ve yeni bir medeniyet bonusu kazanırlar: Ateş Gemileri ve Alev Mızraklı Süvariler Kale/İmparatorluk Çağı'nda sırasıyla %5/%10 daha hızlı hareket eder.",
+    "Elit Chu Ko Nu'nun temel delici saldırısı 10'dur.",
+    "Elit Chu Ko Nu geliştirmesinin temel maliyeti 1.300 yiyecek, 1.300 altındır.",
+    "Roketçiliğin temel maliyeti 1.100 yiyecek, 900 altındır. Lou Chuan'ların, Roket Arabalarının ve Akreplerin saldırısını +%25 artırır ve Lou Chuan'ların düşman birimlerine roket atmasına olanak tanır."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle artık Ağır Okçu Süvari araştırıp eğitemezler."
+   ]
+  }
+ ],
+ "trivia": [
+  "Çinliler medeniyetinin simgesi, geleneksel Çin düğümüne (中国结; Zhongguo Jie) dayanır.",
+  "Aynı sembol, Çin'deki bir telekomünikasyon şirketi olan China Unicom'un (Çince: 中国联通 Zhongguo Liantong) logosu olarak kullanılır. Liantong (联通) terimi, Age of Empires IV'teki karşılığında olduğu gibi Çinli oyuncular arasında medeniyet için gayriresmi bir terim haline gelmiştir.",
+  "Çinliler'in arayüzü, göğün yetkisini elinde tutan imparatorun sembolü olan bir Çin ejderhasıdır (中国龙; Zhongguo Long).",
+  "Age of Empires'taki Shang dahil, Çinliler Age of Empires serisinin tüm oyunlarında yer alır; bu özelliği komşuları Japonlar ile paylaşırlar.",
+  "Oyunun Alfa geliştirme sürecinde Çinliler, Song Hanedanını yansıtmak için \"Sung\" olarak anılıyordu.",
+  "Çinliler ve Koreliler, The Three Kingdoms öncesinde 141935 güncellemesiyle yeniden tasarım aldı ve (Hintliler ile Persler'den sonra) yeniden tasarım alan üçüncü ve dördüncü medeniyet oldu.",
+  "Çinliler'in yeniden tasarımı, Age of Mythology: Retold - Immortal Pillars'taki karşılıklarının yeniden tasarımına benzer; çünkü yeniden tasarım yalnızca Üç Krallık dönemiyle ilgili bir genişleme için yapılmadı, Çinliler kendi dönemlerinin çeşitli askeri ve teknolojik yeniliklerini doğru biçimde yansıtacak şekilde yeniden tasarlandı. Bu durumda Çinliler, Song hanedanı döneminde barutun erken gelişimini doğru biçimde yansıtacak şekilde yeniden tasarlandı.",
+  "Oynanış amaçları doğrultusunda geliştiriciler, oyundaki Çinliler'e gerçek hayattaki Çinliler'in tarihsel olarak icat ettiği birçok teknolojiyi vermez:",
+  "Çinliler en çok gelişmiş tahkimat teknikleriyle, ağır surlu şehirleriyle (Çinli savunmacılara İkinci Dünya Savaşı'na kadar yardımcı olmuştu) ve mükemmel kuşatma mühendisleriyle ünlüydü. Çinli kuşatma mühendisleri Moğolların Pers ve Rusya'yı hızla fethetmesinde belirleyiciydi; yine de ironik biçimde Moğolların kuşatma silahları Çinliler'inkinden daha iyidir ve Çinliler Kuşatma Mühendisleri'ni bile alamaz. Bu, Orta Doğu'daki daha yeni kuşatma silahı gelişmelerinin Moğollar tarafından benimsenmesine, örneğin Kubilay Han'ın Xiangyang Muharebesi'nde Güney Song hanedanının direnişini başarıyla yıkmak için karşı ağırlıklı katapultlar inşa etmek üzere Arap kuşatma mühendisleri getirmesine gönderme olabilir.",
+  "Çinliler, Çin icadı olmalarına rağmen Bombardıman Topu'na ve Tüfekçi'ye erişemez. Bunun nedeni, Çinliler'in gevşek biçimde, barutun daha ilkel biçimlerde kullanıldığı Song hanedanına dayanmasıdır; top ve tüfeklerdeki gelişmelerin Çin'de yapıldığı sonraki hanedanlara (örn. Ming hanedanı) değil.",
+  "Teknoloji ağaçlarında Bombardıman Topu ve Tüfekçi'nin (ve 34699 güncellemesinden önce Blok Baskı'nın) olmaması, oyunda tasvir edilen medeniyetler için tarihsel doğruluk ve oynanış dengesi tartışılırken toplulukta sıkça mizah malzemesi olarak kullanılır.",
+  "Çinliler'in Alev Mızraklı Süvari ve Roket Arabası gibi barutlu birimleri, geç Tang ve Song hanedanları dönemindeki erken barutlu silahlardır. Bu birimler Tüfekçi ve Bombardıman Topu eksikliğini telafi eder.",
+  "Çinliler tarihsel olarak Savaşan Devletler döneminden beri atlı okçuluk geleneğine sahipti ve çoğunlukla Xiongnu ve Xianbei (ikincisi Moğolların atalarından biridir) gibi göçebe kabilelerden atlı okçuluk tekniklerini benimsedi. Çeşitli ortaçağ Çin hanedanları, çeşitli göçebe kabilelere (yani Tibetliler, doğu Türk kabileleri, Moğollar) veya yerleşik Curçenler'e karşı yüz yüze savaşmanın bir yolu olarak atlı okçuluğu benimsemeye devam etti; bazı imparatorluk sınavları, hükümette belirli askeri görevleri elde etmek için atlı okçulukta uzmanlık gerektiriyordu. Buna rağmen Çinliler Parthialı Taktikleri'ne erişemez (medeniyet bonusları sayesinde Okçu Süvarilerini geliştirmek daha ucuz olsa da).",
+  "185872 güncellemesiyle Çinliler Ağır Okçu Süvari'ye erişimi kaybetti. Çinliler, Okçu Süvarilere erişimini koruyup Ağır Okçu Süvarilere erişimi kaybeden ilk medeniyettir.",
+  "Çinliler'in klasik çağlardan beri atlı arbaletçi kullandığına dair kayıtlar olmasına rağmen, Çinliler Atlı Okçu yerine Okçu Süvarilere erişimi korur. Bu, Çin atlı arbaletçilerinin bozkır göçebelerine karşı daha elverişli bir arazide (yani güney Çin'in dağlık ve ormanlık bölgelerinde) savunma doktrini olarak kullanıldığını ve atlı arbaletçilerin kolayca tek elle kullanılabilen daha hafif arbaletler kullandığını yansıtıyor olabilir. Buna karşılık, Avrupa atlı arbaletçilerinin arbaletleri, açık savaş alanlarında ağır piyade ve süvarilerin zırhını delmek için tasarlanmış daha ağır bir çıkrık ve yükle yapılmıştı; bu da açık arazide savaşılan bozkır göçebelerine karşı daha az etkilidir.",
+  "Kahraman birimi Sun Quan, modeli Çinliler'in uygulamasını yansıtan tek elle kullanılan bir arbalet kullanan bir atlı arbaletçi birimidir.",
+  "Çin medeniyeti ortaçağ dönemindeki çeşitli Çin hanedanlarını temsil etmek üzere tasarlanmış olsa da oyundaki Çinliler, Çin içindeki Han olmayan çeşitli etnik grupları da temsil eder; bunların bazıları kendi \"fetih hanedanlarını\" (yani Moğol yönetimindeki Yuan hanedanı, Tangut Xi Xia, Hıtay Liao hanedanı, Curçen Jin Hanedanı) kurmuştu ve bunlar da \"Çin\" hanedanları sayılırdı. Bu, Çin medeniyetinin bir zamanlar Tangut ve Jin kültürlerini temsil eden şemsiye medeniyet olarak kullanıldığı Into China senaryosunda ve Çin medeniyetinin Shan halkını temsil etmek için kullanıldığı Bayinnaung kampanyasının ilk iki senaryosunda yansıtılır.",
+  "Curçenler ve Hıtaylar The Three Kingdoms için Çin'in etnik çeşitliliğini temsil etmek üzere eklendi, ancak Çin kültür çevresiyle sıkça ilişkilendirilen ve ortaçağda önemli bir bölgesel güç olan bir medeniyet olan Tibetliler (吐蕃, Tubo) dahil edilmedi. Forgotten Empires genişleme paketinin geliştirilmesi sırasında Tibetlilerin dahil edilebileceğini ima etti, ama sonunda Hintliler gibi daha tanınmış Asya medeniyetlerini tercih etti.",
+  "Ne Ensemble Studios ne de Forgotten Empires Tibetlilerin dışarıda bırakılma nedenini resmen açıkladı; ancak toplulukta, Microsoft'un hukuk ekibinin medeniyetin eklenmesini muhtemelen engellediği, bunun da muhtemelen Tibet üzerindeki Çin egemenlik iddialarıyla çelişecek Çinliler'in katı sansür yasalarından kaynaklandığı tahmin edilir.",
+  "Çeşitli hayran yapımı modlar (örn. Dharma Expansion ve Age of Realms) Tibetlileri hayran yapımı oynanabilir bir medeniyet olarak ekler.",
+  "Hıtaylar, Tibet medeniyetinin en yakın temsili olarak görülebilir; çünkü ilgili bir halk olan Tangutları da temsil ettikleri kabul edilir ve Tangut mimarisinin büyük bölümü (Hıtaylar için kullanılan Kale modeli dahil) tarihsel olarak Tibetlilerden etkilenmiş olup binalarında benzer badanalı taş duvarlar kullanır. Ayrıca Tibetliler ortaçağda tarihsel olarak göçebe çobanlardı ve orduları Bozkır Mızraklısı'na benzeyen ağır süvarilerden, ağır piyadelerden ve atlı okçulardan (Hıtaylar'ın bonuslarının bulunduğu birimler) oluşuyordu. Tibetliler lamel zırh kullanımlarıyla da biliniyordu.",
+  "Çin kültür çevresindeki bir başka Çin-Tibet halkı olan Tangutlar oyunda yer almaz. Bunun yerine kültürlerinin unsurları Hıtay medeniyetine dahil edilmiştir (bu, onlara özgü Kale modeli ve Taşınabilir Katapult ile ve Into China senaryosundaki Tangut grubunu Hıtaylar olarak değiştirmeyi öngören planlı bir güncellemeyle temsil edilir).",
+  "Hıtaylar Tangutları temsil etse de Tangut yönetimindeki Xi Xia hanedanı, Temujin ve Into China senaryolarında Çinliler tarafından temsil edilmeye devam eder; bu muhtemelen Tangut halkının ortaçağda Çinlileşmesini yansıtır.",
+  "Ortaçağda kendi krallıklarına (Dali Krallığı ve Nanzhao) sahip bir başka etnik grup olan Bai de yeni medeniyetler açıklanmadan önce Three Kingdoms'a dahil edilmesine dair hayran spekülasyonlarına rağmen oyuna eklenmedi. Ancak Shu krallığı, Bai halkının bulunduğu Yunnan eyaletini de kapsıyordu. Medeniyetten diğer Age of Empires oyunlarında da söz edilir (örn. Age of Empires IV'teki Dali Horses teknolojisi).",
+  "Senaryo Düzenleyicisi'nde bulunan eğitilemeyen şu kahramanlar Çinliler temalıdır: Su Dingfang ve Wang Tong. The Three Kingdoms'tan şu kahramanlar da bazıları aynı anda Shu, Wei veya Wu'ya ait olsa da Çinlidir: Cao Cao, Dong Zhuo, Emperor in a Litter, Guan Yu, Liu Bei, Liu Biao, Lü Bu, Sun Ce, Sun Quan, Sun Jian, White Tiger Yan, Yu Ji, Yuan Shao, Zhang Fei, Zhang Jue, Zhao Yun, Zhou Yu ve Zhuge Liang.",
+  "141935 güncellemesinden önce Çinliler, büyük olasılıkla Tang Hanedanı sırasında imparatorluklarını Orta Asya'ya genişlettiklerinde Baktriya develerinin ithal edilmesi nedeniyle Deve Binicisi'ne erişebiliyordu. Ancak Çinliler'in develeri savaşta kullanıp kullanmadığı bilinmemektedir; develer İpek Yolu tüccarları tarafından binilir ve ulaşım için kullanılırdı. Bu, Moğolların sahip olduğu özelliğe benzer.",
+  "Çinliler, Deve Binicisi'ne erişimi kaybeden tek medeniyettir; bu, The Three Kingdoms'ta gerçekleşti.",
+  "Çinliler, barutlu birim medeniyeti olarak etiketlenip Bombardıman Topu'ndan yoksun olan tek medeniyettir.",
+  "Çinliler ve Curçenler, barutlu birim medeniyeti olarak etiketlenip Tüfekçi'den yoksun olan tek medeniyetlerdir; ancak Curçenler karşılığında El Bombacısı'nı alır.",
+  "Çinliler'in Dünya Harikası, Senaryo Düzenleyicisi'nde ayrı bir bina olan Cennet Tapınağı olarak da bulunur; ana tapınağın üzerine kurulduğu basamaklı tabanı da içerdiği için Dünya Harikası'ndan daha büyüktür. Poyang Gölü tarihi savaşında inşa edilebilir bir bina olarak görünür.",
+  "Oyundaki Çinliler'in Kalesi'nin, her iki yanında bir kule bulunan bir ana kapısı vardır. Ancak tarihte, bu tür yan kuleler Avrupa'da yaygın olarak inşa edilirdi, Çin tahkimatları için ise nadirdi. Bunun yerine Çin kapıları, doğrudan kapının üstünde merkezi bir kapı kulesi ile inşa edilirdi. Örneğin Jiayu Geçidi, Juyong Geçidi, Zhengyang Kapısı vb. bakınız.",
+  "Tesadüfen, merkezi kapı kuleleri diğer Doğu Asya medeniyetlerinin (örn. Curçenler, Hıtaylar, Koreliler, Moğollar, Vietnamlılar vb.) oyun içi Kalelerinde her yerde bulunur."
+ ]
+}

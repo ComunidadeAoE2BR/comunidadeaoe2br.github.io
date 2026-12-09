@@ -1,0 +1,109 @@
+{
+ "tipo": "civ",
+ "titulo": "Celts",
+ "url": "https://ageofempires.fandom.com/wiki/Celts",
+ "visao": [
+  "Keltler, Age of Empires II: The Age of Kings'teki, ortaçağ İrlanda'sına ve İskoçya'sına dayanan bir Batı Avrupa medeniyetidir. Piyadelere ve kuşatma silahlarına odaklanırlar.",
+  "Torunları İskoç ve İrlanda milletleridir. Galler de bir Kelt milleti sayılır, ancak Kelt medeniyeti tarafından temsil edilmez. Bretonlar da Avrupa'da bir Kelt kabilesidir, ancak kültürleri ve dukalıkları geç Ortaçağ'da Fransa tarafından özümsenmiştir ve daha çok Franklar tarafından temsil edilir.",
+  "Galler ve İrlanda sırasıyla 1200'lerde ve 1500'lerde İngiliz milletinin (Britonlar'ın bir başka kısmi torunu) denetimine girdi; İskoç parlamentosu, bir İskoç kralının İngiliz tahtını miras aldığı bir dönemde, 1706'da diğer üçüyle birleşmek için oy kullandı ve Birleşik Krallık kuruldu. Birleşik Krallık, Age of Empires III'te İngiliz medeniyeti olarak yer alır. Keltler o şekilde yeniden görünmez, ama Morgan Black, Highlander, İrlandalı Tuğgeneral ve Stuart Hanedanı onların soyundan gelir. Keltler, Age of Empires IV: Raiders of the North'ta İskoçlar olarak yer alır.",
+  "Keltler'in çok iyi piyade birimleri vardır ve başlıca avantajları daha hızlı hareket etmeleridir. Bu özellikle Çivit Baskıncıları'nda belirgindir. Kuşatma Atölyesi hiçbir medeniyetinkinden aşağı değildir: ürettiği kuşatma birimleri daha hızlı saldırır (Katapultları da etkiler), daha hızlı inşa edilir ve Kelt Gazabı sayesinde daha fazla can puanına sahiptir. Medeniyetin savunması ortalamadır; iki geliştirme eksiktir (Bombardıman Kulesi'ne ek olarak Kol Zırhı ve Mimarlık), ancak Kale Çağı özel teknolojileri Sığınak biraz yardımcı olur. Verimli oduncular medeniyet bonusları (+%15) sayesinde erken ve orta oyunda güçlü bir ekonomileri vardır. Bu aynı zamanda geç oyuna kadar oldukça etkili bir donanmaya sahip oldukları anlamına gelir.",
+  "Güçlü yanları ne kadar büyükse zayıflıkları da o kadar büyüktür. Okçuları, her alanda önemli teknolojilerden yoksun olduğu için çok yetersizdir. Süvarileri en iyi ihtimalle vasattır; Hüssar'a ve Paladin'e erişebilseler de Nesil'leri ve Plaka Donatmalı Zırh'ları yoktur, bu da yoğun yatırım yapmadıkça süvarilerini çok zayıf kılar ve yatırım yapsalar bile en fazla ortalama kalırlar. Geç oyun donanmaları zayıftır; Kalyonları Kol Zırhı eksikliği yüzünden dezavantajlıdır, ayrıca Hızlı Ateş Gemisi ve Elit Toplu Kalyon da yoktur. Keşişleri en zayıflar arasındadır; on teknolojiden beşi eksiktir ve çoğu Keşiş kullanmak için kritiktir. Ucuz birimleri oldukça acınasıdır; Akıncıları ve Hüssarları zayıftır ve daha hızlı Teberli Piyadeleri bunu tam olarak telafi edemez.",
+  "Genel olarak Keltler'in teknoloji ağacı çok eksiktir ve oyun planı tahmin edilebilirdir, ancak güçlü yanlarına oynarlarsa piyade ordusu (genellikle Teberli Piyadeler ve Çivit Baskıncıları) ve kuşatma silahları (genellikle Şahmerdanlar ve Kuşatma Mancınıkları) herhangi bir orduyu yenmeye kolayca yeter. Okçuları ve süvarileri en iyi ihtimalle duruma bağlı olsa da güçlü ekonomileri, Kale Çağı'nda güçlü yanlarının dışında oynamalarına yardımcı olur."
+ ],
+ "bonus": [
+  "#uu",
+  "Çivit Baskıncısı: Hızlı hareket eden piyade birimi.",
+  "#ut",
+  "Sığınak: Kaleler ve kuleler %33 daha hızlı ateş eder; Kaleler müttefik piyade birimlerini 18 karelik bir alanda dakikada 30 can puanı iyileştirebilir.",
+  "Kelt Gazabı: Kuşatma Atölyesi birimlerine +%40 can puanı verir.",
+  "#cb",
+  "Piyade birimleri Karanlık/Feodal/Kale/İmparatorluk Çağı'nda %5/%10/%15/%20 daha hızlı hareket eder.",
+  "Oduncular %15 daha hızlı çalışır.",
+  "Kuşatma silahları %25 daha hızlı ateş eder.",
+  "Kelt olmayan güdülebilir hayvanlar, yanlarında hangi birimlerin olduğuna bakılmaksızın ele geçirilebilir.",
+  "#tb",
+  "Kuşatma Atölyeleri %20 daha hızlı çalışır."
+ ],
+ "historia": [
+  "Keltler (\"kelt\" diye okunur), Kuzey Avrupa'nın antik sakinleri ve 5000 yıl önce Stonehenge'in yapıcılarıydı. Iulius Caesar, Galya'yı fethi sırasında onlarla savaşmıştı. Romalılar sonunda Britanya'nın ve İber Yarımadası'nın büyük bölümünü de onlardan aldı. Antik Roma İmparatorluğu'nun sonunda Keltler yalnızca kuzeybatı Fransa'nın, İrlanda'nın, Galler'in ve İskoçya'nın bir kısmını elinde tutuyordu. Ortaçağ boyunca İskoçya üzerindeki hâkimiyetlerini pekiştirdiler ve İngiltere'nin daha büyük bir bölümünü almak için birkaç girişimde bulundular.",
+  "İrlandalılar erken Ortaçağ'da küçük gruplar halinde kaldı. 800'e gelindiğinde Leinster, Munster, Connaught ve Ulster adlı dört eyalet \"yüksek krallar\" önderliğinde güçlenmişti. Viking akınları 795'te başladı, ardından dokuzuncu yüzyılın ortasında Viking yerleşimleri kuruldu. Bunların en önemlisi Dublin'dekiydi. Brian Boru, 1000 civarında tüm İrlanda'nın ilk yüksek kralı oldu. 1014'te İrlandalılar Clontarf'ta Dublin Danimarkalılarını yendi, ancak Brian Boru öldürüldü. Scotti adlı bir İrlanda kabilesi erken Ortaçağ'da bugünkü güney İskoçya'yı işgal etti, kalıcı olarak yerleşti ve bu toprağa adını verdi. Güneydeki Romalıları rahatsız eden yerli Piktleri geri püskürtüp özümsediler. İskoç krallığı bugünkü şeklini on birinci yüzyılda aldı, ancak İngiliz müdahalesini üzerine çekti. İskoçlar buna Fransa ile \"auld (eski) ittifak\"la karşılık verdi ve bu ittifak sonraki yüzyıllar boyunca diplomasilerinin temeli oldu. İngiltere Kralı I. Edward (Longshanks ya da \"İskoçların çekici\") 1296'da İskoçya'yı ilhak etti. William Wallace (Braveheart) İskoçya'da bir isyana önderlik etti ve 1297'deki Stirling Köprüsü Muharebesi'nde fiilen bağımsızlığı kazandı. Ertesi yıl Falkirk'te yenilen Wallace, ihanete uğrayıp yakalanıncaya ve 1305'te idam edilinceye kadar gerilla savaşı yürüttü. Robert the Bruce, başlıca rakibini öldürdükten sonra kendini İskoçya kralı ilan etti. İngilizleri kovdu ve 1314'te Bannockburn Muharebesi'ni kazandı. İngiltere Kralı III. Edward 1328'de İskoçya'nın bağımsızlığını tanıdı, ancak İskoçlar ile İngilizler arasındaki savaş birkaç yüzyıl daha sürdü. İki ülkenin tacı, Ortaçağ çok geride kaldıktan sonra, 1603'te birleştirildi. Galler'de hiçbir prens ülkeyi birleştirecek kadar güçlü çıkmadı. On üçüncü yüzyılın sonlarında I. Edward, Galler'in en güçlü prensliklerinden biri olan Gwynedd'in yönetimini devraldı. Ardından Galler'de beş büyük kale inşa ederek ülkeyi fiilen İngiliz yönetimi altına soktu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Piyade birimleri Karanlık Çağ'dan itibaren %15 daha hızlı hareket eder.",
+    "Çivit Baskıncıları 65 yiyecek, 25 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Çivit Baskıncıları güçlendirildi:",
+    "Eğitim süresi kısaldı (16 → 10 saniye).",
+    "Temel delici zırhı arttı (0 → 1).",
+    "1.0b yamasıyla temel hareket hızı arttı (1,03 → 1,2).",
+    "Kelt Gazabı eklendi."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Sığınak eklendi.",
+    "Kelt Gazabı can puanı artışı azaltıldı (+%50 → +%40)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "42848 güncellemesiyle piyade birimleri Feodal Çağ'dan itibaren %15 daha hızlı hareket eder.",
+    "81058 güncellemesiyle:",
+    "Sığınak etkisi, kulelere ve kalelere %33 saldırı hızıdır. Ayrıca artık kalelerin yakınındaki müttefik piyadeleri dakikada 30 CP iyileştirir.",
+    "(Elit) Çivit Baskıncıları +5 can puanı (65 (standart)/80 (Elit) → 70/85) ve +1 saldırı (10 (standart)/13 (Elit) → 11/14) kazandı."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "95810 güncellemesiyle Zincirli Okçu Zırh araştırabilirler."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle:",
+    "Piyade birimleri Karanlık/Feodal/Kale/İmparatorluk Çağı'nda %5/%10/%15/%20 daha hızlı hareket eder.",
+    "Çivit Baskıncısı temel hareket hızı azaldı (1,2 → 1,17).",
+    "Çivit Baskıncısı maliyeti 70 yiyecek, 25 altına çıkarıldı.",
+    "Elit Çivit Baskıncısı temel saldırısı 15'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle:",
+    "(Ağır) Atlı Okçulara erişim kazandılar.",
+    "(Ağır) Okçu Süvarilere erişimi kaybettiler.",
+    "Çarklı Vinç'e erişimi kaybettiler."
+   ]
+  }
+ ],
+ "trivia": [
+  "Definitive Edition'daki Kelt medeniyeti simgesi, bir Kelt triskelionuna dayanır.",
+  "Definitive Edition'daki arayüz görselinde bir triquetra gösterilir.",
+  "The African Kingdoms genişleme paketi çıkana kadar Keltler, birim hızını artıran bir medeniyet bonusuna sahip tek medeniyetti.",
+  "Keltler, William Wallace kampanyasında oynanabildikleri için eğitim medeniyetidir.",
+  "Keltler, Paladin'e erişen ama Nesil'e erişemeyen dört medeniyetten biridir (diğer medeniyetler Bizanslılar, Burgonyalılar ve Franklar'dır; ancak Franklar'ın süvari CP'sini +%20 artıran bir medeniyet bonusu vardır).",
+  "Keltler'in Paladin'e erişimi tarihsel olarak yanlış sayılır, çünkü İrlanda ve İskoçya'daki Kelt orduları çoğu zaman İngilizlerin üstün süvarisi karşısında bunalmıştı.",
+  "The Mountain Royals'tan önce Keltler, İmparatorluk Çağı'nda yalnızca iki Demirci geliştirmesine sahip tek medeniyetti. Ancak bu genişleme paketinin çıkışıyla Zincirli Okçu Zırh'ı kazandılar.",
+  "Tarih bölümü onları Stonehenge'in yapıcıları olarak anıyor olsa da \"Kelt\" adı doğru kullanımıyla, dilleri Geç Tunç Çağı'ndan itibaren Avrupa'ya yayılan bir grup Hint-Avrupa halkını ifade eder. Age of Empires II'deki Keltler ağırlıklı olarak İskoçlara ve İrlandalılara dayandığı için daha uygun bir ad Galler olurdu.",
+  "Keltler, hem Kol Zırhı'ndan hem de Hızlı Ateş Gemisi'nden yoksun olan tek medeniyettir.",
+  "Senaryo Düzenleyicisi'nde bulunan şu kahramanlar Keltler temalıdır: Aethelfrith, Gawain, Kral Arthur, Mordred, William Wallace, Tristan, Dafydd ap Gruffydd ve Llywelyn ap Gruffydd.",
+  "Keltler'in iki yapay zeka oyuncusu Anglo-Sakson krallarıdır: Aethelfrith ve Athelred the Unready. Bernicia ve Wessex nüfusları hem Anglo-Sakson yerleşimcilerden hem de yerel Keltlerden oluşan bir azınlıktan meydana gelse de, ikincisi oyundaki Keltler'in konuştuğu Gael dillerinden Orta İrlandacadan farklı ama onunla akraba Britonik dilleri (Eski Galce gibi) konuşurdu. Ayrıca oyundaki Britonlar zaten Normanları ve Britonik Keltleri, The Viking Sagas'tan önce de Anglo-Sakson'ları temsil eder.",
+  "Birkaç yapay zeka oyuncusu adı da Galler'e veya antik Britanya önderlerine ve bir Bretanya Dükü'ne gönderme yapar; oysa Brytonik halklar oyunda çoğunlukla Britonlar tarafından temsil edilir ve oyundaki Keltler ağırlıklı olarak Gaellere dayanır.",
+  "42848 güncellemesiyle Karanlık Çağ'daki piyade hız bonusunun kaldırılması, ünlü Vietnamlı rekabetçi oyuncu Hoang \"Hoang\" Nguyen'in ekonomi pahasına Karanlık Çağ Milis baskını ve Kale Çağı saldırganlığıyla yaptığı alışılmadık oyundan kaynaklandı; Hoang bu stratejiyi özellikle Keltler'le kullanır. Bu değişiklik, Karanlık Çağ'da hiçbir medeniyetin askeri istatistik artışı bonusuna sahip olmaması ilkesiyle uyumluydu.",
+  "Kuşatmaya odaklanmalarına rağmen Keltler'in toplara sahip olmaması, topçu eksikliğinin Galli isyancıların İngilizlerin elindeki birkaç kilit kaleyi ele geçirmesini engellediği Glyndŵr İsyanı'na bir gönderme olarak okunabilir.",
+  "Tarihsel olarak antik Keltler kuşatma silahlarını kullanma veya üretme konusunda özellikle usta değildi; ancak İskoçlar (oyunda Keltler tarafından temsil edilir) savunma yapıları inşa etmekte ve piyade gerilla savaşı yürütmekte üstündü.",
+  "141935 güncellemesinden itibaren Keltler'e özgü yol noktası bayrağı İskoçya Kraliyet Sancağı'dır."
+ ]
+}

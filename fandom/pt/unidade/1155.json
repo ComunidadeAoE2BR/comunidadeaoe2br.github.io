@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Imperial Skirmisher",
+ "url": "https://ageofempires.fandom.com/wiki/Imperial_Skirmisher",
+ "visao": [
+  "O Escaramuçador Imperial é uma unidade de arqueiro a pé antiarqueiro de Age of Empires II HD: Rise of the Rajas. Pode ser melhorado de forma única pelos Vietnamitas e seus aliados a partir do Escaramuçador de Elite no Campo de Arqueiros ao chegar à Idade Imperial.",
+  "O Escaramuçador Imperial é uma unidade única compartilhada, ou seja, está disponível para qualquer jogador aliado dos Vietnamitas (exceto os Turcos, que não podem treinar Escaramuçadores de Elite) como bônus de equipe.",
+  "Os Escaramuçadores são muito fracos contra tudo, exceto arqueiros, algumas unidades de pólvora como Canhoneiros de Mão e Conquistadores e Piqueiros (até certo ponto). Com um ataque fraco e lento, além de um alcance mínimo, causam quase nenhum dano à infantaria e à cavalaria. Mesmo assim, o bônus de ataque contra arqueiros pode torná-los valiosos contra qualquer oponente que use arqueiros, principalmente se os bônus de civilização do jogador beneficiarem os Escaramuçadores.",
+  "Em comparação com o antecessor, os Escaramuçadores Imperiais têm +1 de ataque, +1 de armadura de perfuração, +1 de dano bônus contra arqueiros e +1 de dano bônus contra arqueiros montados. É um aumento notável contra Arbalesteiros, dos quais sofrem metade do dano e contra os quais causam cerca de 28,5% a mais de dano. Como os Escaramuçadores Imperiais não custam ouro, são unidades descartáveis, e por isso se tornam especialmente importantes no fim da partida, quando o ouro fica escasso. O Escaramuçador Imperial também tem +4 de bônus de ataque contra Piqueiros, permitindo que grupos deles eliminem rapidamente Piqueiros que se aproximam, mas o alcance mínimo e a baixa armadura corpo a corpo os deixam um tanto vulneráveis.",
+  "Como bônus de equipe dos Vietnamitas, os Escaramuçadores Imperiais só podem ser treinados se o jogador tiver um aliado vietnamita (do mesmo modo que os Condotieros e os Genitours são compartilhados com aliados) ou estiver jogando como os Vietnamitas. No entanto, ao contrário das outras unidades compartilhadas, ele precisa ser pesquisado para cada jogador aliado no Campo de Arqueiros. Também é uma unidade descartável, o que o torna menos útil em partidas em equipe que em partidas 1 contra 1. Como o Escaramuçador Imperial conta como unidade genérica, não é afetado pelo bônus de ataque dos Samurais.",
+  "Infelizmente, os Turcos não podem usar o Escaramuçador Imperial, porque ele é uma melhoria do Escaramuçador de Elite, ao qual os Turcos não têm acesso. Já as outras civilizações podem usar muito bem essas unidades, especialmente os Astecas, Bretões, Bizantinos, Dravidianos, Incas, Coreanos, Lituanos e Maias; os primeiros em particular, por terem Arbalesteiros um tanto fracos, enquanto os Escaramuçadores Imperiais reforçados com Atlatl são superiores à maioria dos arqueiros em vários aspectos, incluindo eficiência de custo, tempo de treinamento e bônus."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Em partidas em que a Idade Pós-Imperial é a Idade inicial, o Escaramuçador Imperial é pesquisado para os Turcos, já que a condição de pesquisa do Escaramuçador de Elite é ignorada.",
+    "Os Escaramuçadores Imperiais não têm bônus de ataque especial contra Lanceiros e Mamelucos."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Turcos: O Escaramuçador Imperial é desativado na árvore de tecnologias, o que impede totalmente sua pesquisa.",
+    "Lituanos: Com a atualização 36906, Escudos-Torre concede +2 de armadura de perfuração em vez de +1."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Maias: Com a atualização 44725, Lançadores de Dardos com Hul'che é introduzida para substituir Flechas de Obsidiana; Lançadores de Dardos com Hul'che melhora os Escaramuçadores Imperiais fazendo-os arremessar um segundo projétil."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Incas:",
+    "Com a atualização 61321, o novo bônus de equipe dá aos Escaramuçadores Imperiais +2 de Linha de Visão.",
+    "Com a atualização 81058, o bônus de equipe é substituído.",
+    "Com a atualização 81058, os Escaramuçadores Imperiais recebem uma nova classe de armadura de Escaramuçadores."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a atualização 95810, o ataque bônus do Escaramuçador Imperial contra Lanceiros aumentou de 3 para 4."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, o dano bônus do Escaramuçador Imperial contra a classe de armadura Mameluco aumentou de 0 para +3."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Escaramuçador Imperial lituano tem a maior armadura de perfuração de qualquer unidade não de cerco do jogo, num total de 11.",
+  "Os Escaramuçadores são as terceiras unidades militares mais baratas de todas, empatadas com a linha do Lanceiro, custando apenas 60 recursos e nenhum ouro, atrás apenas da Milícia Flamenga e do Guerreiro de Karambit (que custam 55 e 40 recursos, respectivamente, mas não são unidades descartáveis).",
+  "Com a atualização 44725, todas as civilizações nativo-americanas têm uma tecnologia única da Idade dos Castelos que beneficia a força de combate dos Escaramuçadores."
+ ]
+}

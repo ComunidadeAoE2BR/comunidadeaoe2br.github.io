@@ -1,0 +1,50 @@
+{
+ "tipo": "civ",
+ "titulo": "Tupi (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Tupi_(Age_of_Empires_II)",
+ "visao": [
+  "Os Tupi são uma civilização sul-americana introduzida com Age of Empires II: Definitive Edition - The Last Chieftains. Eles se baseiam nos povos tupis da América do Sul, um grande conjunto de tribos pré-colombianas que viviam principalmente na floresta amazônica e no litoral atlântico do Brasil. Seu foco são os arqueiros, mais especificamente os arqueiros a pé, e a infantaria.",
+  "Eles também aparecem em Age of Empires III como uma civilização menor."
+ ],
+ "bonus": [
+  "#uu",
+  "Arqueiro Tupi: soldado de ataque à distância barato, que é treinado em pares e custa 0,5 de população cada um",
+  "Guerreiro Ibirapema: infantaria pesada que causa dano em área à sua frente",
+  "#ut",
+  "Caciques: a linha do Campeão Explorador Terrestre e os Fundeiros atacam 25% mais rápido.",
+  "Curare: arqueiros a pé e fortificações causam dano de veneno.",
+  "#cb",
+  "Começam com +25 de cada recurso assim que o primeiro Centro da Cidade é construído.",
+  "Aldeões podem se abrigar em Povoados (máx. 5).",
+  "Unidades derrotadas, exceto navios e armas de cerco, devolvem 15% do seu custo.",
+  "As tecnologias do Campo de Arqueiros e do Quartel custam -50% de comida.",
+  "#tb",
+  "A linha da Torre de Vigia, as Torres de Bombardeio, os Krepost, os Donjon e os Castelos fornecem +10 de espaço de população."
+ ],
+ "historia": [
+  "“Tupi” é um termo genérico para várias tribos indígenas que habitavam o litoral brasileiro. Depois do contato com os colonos franceses e portugueses, as várias tribos formaram dois grandes grupos: os Temiminó (que incluíam a tribo dos Maracajás, liderada pelo famoso Araribóia) e os Tamoio (que incluíam a tribo dos Tupinambás, liderada pelo bastante infame Cunhambebe). Uma das principais fontes que temos sobre o povo tupi vem de Hans Staden, um explorador alemão que foi capturado e mantido como refém por Cunhambebe de 1552 d.C. a 1555 d.C. Depois de finalmente escapar e voltar à Europa, ele escreveu sobre a experiência de viver com os Tupi. Publicado em 1557, seu livro trazia dezenas de xilogravuras ilustrando o que ele viveu. Esse texto, junto com outras fontes primárias de missionários e exploradores portugueses, oferece informações valiosas sobre a cultura tupi. Os Tupi eram guerreiros excepcionalmente ferozes: os colonos portugueses comentavam que dois ou mais de seus homens teriam dificuldade para enfrentar um único soldado tupi. Os Tupi usavam duas armas principais: o arco e flecha e a ibirapema, uma clava de madeira exclusiva deles. Os arcos tupis eram geralmente feitos de madeira escura e eram maiores que os arcos europeus tradicionais. Às vezes eles faziam flechas flamejantes amarrando algodão à ponta da flecha, mergulhando-o em cera e depois acendendo-o. Também faziam flechas envenenadas usando espinhos de arraia como pontas. Enquanto os arcos tupis eram armas versáteis, usadas na guerra, na caça e na pesca, a ibirapema tinha um significado cerimonial. Era decorada com penas e tintas coloridas e usada nas execuções rituais de inimigos. Os Tupi também empregavam as ibirapemas em situações de combate corpo a corpo. Por viverem perto do oceano, os Tupi dependiam da vida marinha para se alimentar: pescavam e caçavam peixes-boi em canoas e coletavam caranguejos, camarões e outros mariscos nos manguezais. Além disso, praticavam a agricultura de corte e queima e cultivavam milho, feijão e abóbora. Embora não fossem muito conhecidos por sua arte, um objeto artístico que os Tupi valorizavam muito eram seus mantos rituais de penas, feitos com penas de guará-vermelho. Quando os colonos europeus chegaram, estavam interessados principalmente no pau-brasil como produto de exportação, usado para tingir tecidos. Tanto os franceses quanto os portugueses tentaram estabelecer uma base na Baía de Guanabara, perto do atual Rio de Janeiro, no final do século XVI. Os colonos europeus tiraram proveito das antigas rivalidades entre as tribos tupis, e cada lado convenceu algumas delas a lutar em seu nome. As tribos Temiminó lutaram com os portugueses, enquanto os Tamoio lutaram com os franceses. Várias batalhas se seguiram entre os dois grupos, incluindo a Batalha do Forte Coligny (1560 d.C.) e a Batalha das Canoas (1566 d.C.). O conflito culminou na Batalha pelo Rio de Janeiro, em 1567 d.C., vencida pelos portugueses e pelos Temiminó, em grande parte graças à liderança heroica do chefe temiminó Araribóia. Os portugueses então fundaram a cidade do Rio de Janeiro e concederam a Araribóia e ao povo temiminó uma grande porção de terra pelo papel que desempenharam no conflito."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Os Arqueiros Tupi que não são de Elite são treinados em 14 segundos.",
+    "Inicialmente, cada Arqueiro Tupi devolve 15% do seu custo em recursos quando é morto, resultando em um reembolso de 30% quando dois Arqueiros Tupi são mortos. Com a atualização 170934, cada Arqueiro Tupi devolve 7,5% do seu custo, resultando em um reembolso de 15% quando dois são mortos.",
+    "Com a atualização 177723, os Arqueiros Tupi que não são de Elite são treinados em 18 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "O ícone da civilização Tupi lembra os motivos artísticos guaranis de pintura facial.",
+  "A imagem da interface do usuário mostra um par de clavas ibirapema, a arma empunhada pelo Guerreiro Ibirapema.",
+  "O Castelo Tupi parece se basear em uma ilustração de Theodor de Bry de uma aldeia tupi típica do século XVI.",
+  "A Maravilha Tupi parece se basear nas Cataratas do Iguaçu, um famoso conjunto de grandes quedas d'água na fronteira entre Paraguai, Argentina e Brasil, considerado uma das Sete Maravilhas Naturais do Mundo.",
+  "Isso a tornaria a primeira Maravilha do jogo baseada principalmente em um marco natural, e não em uma construção.",
+  "A estrutura no topo pode ser uma oca ou maloca.",
+  "A escadaria pode se basear no Pico da Tijuca, que não faz parte do Iguaçu nem fica perto dele.",
+  "Os Tupi são uma de apenas quatro civilizações cuja Maravilha não se baseia em um monumento real (as outras são os Mongóis, os Mapuches e os Dinamarqueses).",
+  "A Maravilha Tupi também é a primeira Maravilha de Age of Empires II a ter um sprite animado além da animação de destruição. A Maravilha Asteca tem chamas animadas na Definitive Edition, mas elas são feitas com efeitos de partículas, e o sprite da própria Maravilha não é animado.",
+  "Vários dos nomes dos jogadores de IA dos Tupi se referem a tribos ou grupos de povos, e não a indivíduos. Além disso, um dos nomes de jogador é Cabelo de Velha, que viveu no século XVII, fora do período estabelecido pelas campanhas de Age of Empires II.",
+  "A bandeira de ponto de encontro exclusiva dos Tupi pode ser inspirada no enduape (um tipo de saia de penas). Ela também lembra um guarda-sol."
+ ]
+}

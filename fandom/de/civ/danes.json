@@ -1,0 +1,49 @@
+{
+ "tipo": "civ",
+ "titulo": "Danes (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Danes_(Age_of_Empires_II)",
+ "visao": [
+  "Die Dänen sind eine nordeuropäische Zivilisation, die in Age of Empires II: Definitive Edition - The Viking Sagas eingeführt wurde. Sie beruhen auf dem mittelalterlichen Königreich Dänemark. Ihr Schwerpunkt liegt auf Infanterie und Belagerungswaffen.",
+  "Das Königreich Dänemark-Norwegen tritt in Age of Empires III: Definitive Edition - The Baltic Powers als die Dänen auf. Die Dänen erscheinen außerdem als kampagnenexklusive Zivilisation in Age of Empires IV."
+ ],
+ "bonus": [
+  "#uu",
+  "Jomswikinger: Widerstandsfähige Infanterie, die beim Angriff auf feindliche Gebäude und Schiffe eine Fackel schleudert",
+  "#ut",
+  "Hamask: Infanterie erhält für je 10 % verlorene Trefferpunkte +1 Angriff.",
+  "Nordmannenzorn: Die Linie der Mange und Katapultgaleonen +1 Reichweite; Belagerungswaffen und Belagerungskriegsschiffe +40 % Angriff gegen Gebäude.",
+  "#cb",
+  "Dorfbewohner und Fischkutter liefern +5 % Nahrung ab.",
+  "Einheiten und Gebäude plündern 25 % der Kosten des Ziels, wenn sie feindliche Gebäude zerstören.",
+  "Technologien der Kaserne und der Waffenschmiede kosten -66 % Gold.",
+  "Die Warägergarde und Langschiffe bewegen sich 10 % schneller.",
+  "#tb",
+  "Landbelagerungseinheiten außer Grenadieren +2 Sichtweite"
+ ],
+ "historia": [
+  "Belege deuten darauf hin, dass die Dänen das heutige Dänemark seit mindestens 3.000 v. u. Z. bewohnen, nach der Eiszeit dorthin wanderten und dort durch die Bronze- und Eisenzeit lebten. Als der Überfall auf Lindisfarne im Jahr 793 u. Z. das Wikingerzeitalter einleitete, hatten sich die Dänen als bedeutende Macht im Ostsee- und Nordseeraum etabliert. Archäologische Funde aus dem Mittelalter zeigen, wie weit die Dänen reisten und wie außergewöhnlich mobil sie waren. Der Schatzfund von Terslev enthielt zum Beispiel Münzen aus Persien und der arabischen Welt. Die Dänen handelten häufig mit Tierfellen und Bernstein quer durch Europa und darüber hinaus im Austausch gegen Luxusgüter wie Textilien, Schmuck und Silber. Die Dänen waren jedoch nicht nur Händler, sondern auch Plünderer, die einen Großteil der europäischen Küsten ausraubten und gelegentlich auch eigene Siedlungen gründeten. In der ersten Hälfte des 9. Jahrhunderts überfielen dänische Wikinger Irland, England und die Küste des europäischen Festlands. Ihr erster großer militärischer Einsatz außerhalb dieser Überfälle kam im Jahr 865 u. Z., als das Große Heidnische Heer, angeführt von Halfdan Ragnarsson, Ivar dem Knochenlosen und Ubbe Ragnarsson, in England landete. Diese Horde fegte durch das frühmittelalterliche England und gründete schließlich ein Reich, das als Danelag bekannt ist. Trotz gelegentlicher gewaltsamer Zusammenstöße zwischen Sachsen und Dänen, wie dem Massaker am St.-Brictius-Tag im Jahr 1002 u. Z., bestand das Gebiet unter verschiedenen Herrschern bis zur normannischen Eroberung am Ende des 11. Jahrhunderts fort. Starke Herrscher führten die Dänen zu bleibendem Ruhm. Einer von ihnen, Knut der Große (reg. 1016-1035 u. Z.), dehnte die dänische Vorherrschaft über das heutige Dänemark, Norwegen, Schweden und England aus. Knuts Sohn Harald Hasenfuß und sein Enkel Hardiknut hielten ebenfalls den englischen Thron, bis Hardiknut 1042 u. Z. starb. Weitere bemerkenswerte dänische Könige sind Gorm der Alte (reg. 936-958 u. Z.), der die Jelling-Runensteine errichten ließ; sein Sohn Harald Blauzahn (reg. 958-986 u. Z.), der Dänemark zum Christentum bekehrte; und Sven Gabelbart (reg. 986-1014 u. Z.), der Vater Knuts des Großen, der vor seinem Tod kurzzeitig König von England wurde. Die Dänen waren geschickte Krieger, die lange Zeit erfolgreich im gesamten Ostsee- und Nordseeraum plünderten und siedelten. Besonders bekannt waren sie für ihre Infanterie, die Rundschilde und Speere führte und in disziplinierten Schildwällen kämpfte, um ihre Feinde zu überwältigen. Die Dänen nutzten in der Schlacht auch Schwerter, Äxte sowie Pfeil und Bogen. Außerdem gründete der dänische König Harald Blauzahn im 10. Jahrhundert u. Z. einen legendären Söldnerorden: die Jomswikinger. Die isländische Jómsvíkinga saga aus dem 13. Jahrhundert schildert die Jomswikinger als eine exklusive, eng verbundene Schar von Berufskriegern im Alter zwischen 18 und 50 Jahren. Sie teilten alle Beute gleichmäßig, schworen einander Blutsbrüderschaft und rächten gefallene Kameraden entsprechend. Insgesamt waren die Dänen eine mittelalterliche Macht, mit der zu rechnen war. Als Krieger, Plünderer, Siedler und Herrscher hinterließen sie eine bedeutende Spur in der Wikingerwelt und darüber hinaus."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Bei der Veröffentlichung gewährte der Zivilisationsbonus keine Ressourcen für das Zerstören von Mauern und Toren, und Fundamente gewährten die gleiche Menge an Ressourcen wie fertige Gebäude.",
+    "Mit Update 188329 gewähren Mauern und Tore beim Zerstören Ressourcen wie andere Gebäude, und Fundamente gewähren 25 % der Ressourcen, die ihr Besitzer beim Löschen nicht zurückerhalten würde, statt 25 % der Gesamtkosten."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Bild der Benutzeroberfläche zeigt einen Anhänger von Mjölnir, dem Hammer Thors.",
+  "Das dänische Weltwunder ist eine Eberesche und steht für germanische heilige Haine.",
+  "Auf der Age-of-Empires-Website wird es offiziell als Yggdrasil beschrieben, der Weltenbaum aus der nordischen Mythologie, doch diese Deutung wurde vom Künstler widerlegt.",
+  "Die Dänen sind eine von nur vier Zivilisationen, deren Weltwunder nicht auf einem realen Bauwerk beruht (die anderen sind die Mongolen, die Mapuche und die Tupi).",
+  "Die dänische Burg greift Elemente der Befestigungen Danewerk, Trelleborg und Jomsburg auf.",
+  "Die Dänen sind zusammen mit den Warägern die ersten Zivilisationen mit Zugang zu allen Technologien der Schmiede, seit die Berber und Portugiesen in The African Kingdoms eingeführt wurden. Damit sind sie die ersten in der Definitive Edition eingeführten Zivilisationen mit dieser Eigenschaft.",
+  "Wenn man den doppelten Effekt der Nahkampfangriffstechnologien der Kitan als Ausgleich für ihren fehlenden Schmelzofen betrachtet, sind sie in der Definitive Edition gemeinsam die zweiten derartigen Zivilisationen.",
+  "Zusammen mit den Sarazenen sind sie die einzige Zivilisation mit Zugang zu Rittern, die diese nicht zu Chevaliers verbessern kann.",
+  "Die Dänen sind nach den Tataren und den Jurchen die dritte Zivilisation, der sowohl Glauben als auch Ketzerei fehlen.",
+  "Sie sind außerdem nach den Mongolen die zweite Zivilisation, der alle Wirtschaftstechnologien der Imperialzeit fehlen.",
+  "Das Thema der Dänen im Spiel enthält ein Motiv aus dem Menüthema von The Viking Sagas.",
+  "Die einzigartige dänische Wegpunktflagge ist der Dannebrog, der seit dem 14. Jahrhundert belegt ist und von dem man glaubt, dass er in der Schlacht von Lyndanisse 1219 eingeführt wurde."
+ ]
+}
