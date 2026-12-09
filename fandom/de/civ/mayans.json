@@ -1,0 +1,107 @@
+{
+ "tipo": "civ",
+ "titulo": "Maya (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Maya_(Age_of_Empires_II)",
+ "visao": [
+  "Die Maya (vor Update 141935 „Mayas“) sind eine indianische Zivilisation, die in Age of Empires II: The Conquerors eingeführt wurde. Sie konzentrieren sich auf Bogenschützen, genauer gesagt auf Bogenschützen zu Fuß.",
+  "Die Maya treten in Age of Empires III als kleinere Ureinwohner auf und in der Definitive Edition als Revolutionsoption für die Mexikaner.",
+  "Die größte Stärke der Maya ist ihre Wirtschaft. Sie haben einen großartigen Bonus für die Frühphase in Form eines zusätzlichen Dorfbewohners, einen starken langfristigen Bonus durch ihre länger haltenden Ressourcen, und der Teambonus macht es ihnen viel leichter, sich vollständig einzumauern und ihre Wirtschaft zu schützen.",
+  "Ihre andere große Stärke sind Fernkampfeinheiten. Ihre Einheiten der Bogenschützenlinie erhalten in der Feudalzeit, Ritterzeit bzw. Imperialzeit einen Rabatt von 10 %/20 %/30 %, während ihre Plänkler mit den Hul’che-Speerschleuderern ein zusätzliches Geschoss erhalten. Der Federpfeilschütze, die einzigartige Einheit der Maya, ist eine robustere und schnellere Version der Bogenschützenlinie. Zur Unterstützung ihrer Bogenschützen haben die Maya vollständig verbesserte Hellebardiere und Elite-Adlerkrieger, die die +40 Trefferpunkte der Holcans sehr zu schätzen wissen.",
+  "Die Maya haben jedoch mehrere bemerkenswerte Schwächen. Den Maya fehlt jede Form von berittenen Einheiten und Schießpulvereinheiten. Zusammen mit der fehlenden Erlösung bedeutet das, dass die Maya nur sehr wenige Antworten auf gegnerische Onager haben. Vor The Last Chieftains konnte ihre Marine wegen der fehlenden Kanonenschiffe keine gegnerischen Befestigungen zerstören, inzwischen haben sie jedoch Katapultgaleonen. Schließlich fehlen ihrer Schwertkämpferlinie die Verbesserung zum Elitekämpfer und die Gambesons."
+ ],
+ "bonus": [
+  "#uu",
+  "Federpfeilschütze: Schneller Bogenschütze zu Fuß mit vielen Trefferpunkten und hoher Pfeilrüstung, aber niedrigem Angriff.",
+  "#ut",
+  "Hul’che-Speerschleuderer: Plänkler werfen ein zusätzliches Geschoss, das einen Pfeilangriff verursacht.",
+  "Holcans: Adlerkrieger +40 Trefferpunkte.",
+  "#cb",
+  "Beginnen das Spiel mit einem Adlerspäher.",
+  "Beginnen das Spiel mit +1 Dorfbewohner, aber mit -50 Nahrung.",
+  "Ressourcen halten 15 % länger.",
+  "Bogenschützen zu Fuß (außer Plänkler) sind in der Feudalzeit, Ritterzeit bzw. Imperialzeit 10 %/20 %/30 % billiger.",
+  "#tb",
+  "Mauern und Tore (Palisaden und Stein) sind 50 % billiger."
+ ],
+ "historia": [
+  "Die Maya besiedelten die Halbinsel Yucatán, das heutige Honduras und das heutige Guatemala. Sie reichen vielleicht bis ins zweite Jahrtausend v. Chr. zurück, erreichten ihren Höhepunkt aber zwischen 600 und 900 n. Chr. Obwohl sie auf Land von geringem landwirtschaftlichem Wert lebten, schufen sie Monumente und Zeremonialzentren, die fast so beeindruckend waren wie die in Ägypten. Das Ausmaß der zeremoniellen Bauten ist überraschend, da ihre Religion verhältnismäßig einfach war. Auch ihre Architektur war im Vergleich zu den zeitgleichen Fortschritten anderswo auf der Welt weniger weit entwickelt, wenn auch unbestreitbar beeindruckend. Sie erfanden eine einzigartige Schrift, die erst heute entziffert wird. Drei Maya-Bücher haben bis heute überlebt, Überreste einer viel größeren Zahl, die von Europäern zerstört wurde, die fürchteten, sie enthielten Ketzerei.",
+  "Die Maya waren in Mathematik und Astronomie sehr bewandert. Das Verständnis und die Vorhersagbarkeit der Bewegungen von Sternen und Planeten waren entscheidend für die Berechnung ihres Kalenders und die Datierung wichtiger Zeremonien. Sie lebten in kleinen Weilern, die nicht erhalten geblieben sind, versammelten sich aber für wichtige Anlässe in ihren Zentren. Adlige Krieger und Priester beherrschten ihre Gesellschaft. Im zehnten Jahrhundert begann der Niedergang der Maya, möglicherweise wegen eines Erdbebens oder eines Vulkanausbruchs. Viele ihrer wichtigen Zeremonialstätten wurden danach aufgegeben. Krieger aus Zentralmexiko fielen dann in ihr Gebiet ein, und sie zerfielen in kleine Stadtverbände im Regenwald. Das letzte Zentrum der Maya wurde im 17. Jahrhundert von den Spaniern erobert, doch heute leben auf Yucatán bis zu zwei Millionen Menschen mit Maya-Abstammung."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Die Zivilisation heißt Mayas."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Starten nun mit einem Adlerspäher statt eines Adlerkriegers.",
+    "Obsidianpfeile eingeführt. Sie geben der Bogenschützenlinie +4 Angriffsbonus gegen normale Gebäude.",
+    "Die Kosten der Federpfeilschützen wurden erhöht (46 Holz, 46 Gold → 50 Holz, 50 Gold).",
+    "Die Nahrungskosten der Verbesserung zum Elite-Federpfeilschützen wurden erhöht (500 Nahrung → 700 Nahrung).",
+    "Ackerbau ist ~14 % / 10,5 % / 6,5 % langsamer ohne Verbesserungen / mit Schubkarre / mit Handkarren (zuvor ~2,5 % / 5,5 % / 2,5 %)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Adlerspäher sind nun in der Feudalzeit verfügbar (zuvor ab der Ritterzeit).",
+    "Der Bonus für die Haltbarkeit der Ressourcen wurde verringert (20 % → 15 %).",
+    "Mit Patch 4.8:",
+    "Schießscharten wurden aus dem Technologiebaum entfernt.",
+    "Die Bogenschützenlinie erhält durch Obsidianpfeile zusätzlich +6 Angriffsbonus gegen Steinverteidigung (zuvor keinen)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Mit Patch 5.8 wurden die Feldraten auf den Stand von The Conquerors zurückgesetzt."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Mit Update 34055 wurden die Kosten der Federpfeilschützen erhöht (50 Holz, 50 Gold → 55 Holz, 55 Gold).",
+    "Mit Update 34699 ist ihr zusätzlicher Dorfbewohner an ihr Start-Dorfzentrum gebunden, sodass er auf Karten vom Typ Nomaden erscheint, sobald das Dorfzentrum fertig ist (zuvor erschien er von Beginn an).",
+    "Mit Update 37650 wurde die Versorgung aus ihrem Technologiebaum entfernt.",
+    "Mit Update 42848 wurde der Bonus von Obsidianpfeilen gegen Steinverteidigung entfernt (+6 → +0).",
+    "Mit Update 44725 ersetzen die Hul’che-Speerschleuderer die Obsidianpfeile; die Hul’che-Speerschleuderer verbessern Plänkler, indem sie sie ein zweites Geschoss werfen lassen."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 sind Fische und Reusen nun korrekt vom Zivilisationsbonus der Maya für länger haltende Ressourcen betroffen (zuvor nicht)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Mit Update 141935 wird die Zivilisation in Maya umbenannt."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123 erhalten die Maya Zugriff auf Katapultgaleonen."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Maya basiert auf der Maya-Glyphe Men, was „Adler“ bedeutet und einer der Tagesnamen des Tzolk’in-Kalenders ist.",
+  "Das Bild der Benutzeroberfläche in der Definitive Edition zeigt Kukulkan, eine mesoamerikanische Schlangengottheit, wie sie in Yaxchilán dargestellt ist.",
+  "Kukulkan, auch K’uk’ulkan geschrieben („Gefiederte Schlange“), ist der Name einer mesoamerikanischen Schlangengottheit. Kukulkan wurde vom Volk der Yukatekischen Maya auf der Halbinsel Yucatán im heutigen Mexiko verehrt. Kukulkan ist eng verwandt mit der Gottheit Q’uq’umatz der K’iche’ und mit Quetzalcoatl der aztekischen Mythologie.",
+  "Pacal II. ist der einzige im Szenario-Editor verfügbare Held, der den Maya nachempfunden ist.",
+  "Der Zivilisationsbonus der Maya, mit mehr Dorfbewohnern zu starten, wird auf Karten oder in Spielmodi, in denen zu Beginn nur eine bestimmte Anzahl von Dorfbewohnern existieren darf, vollständig aufgehoben, wobei die Maya dennoch den Nachteil behalten, mit weniger Ressourcen zu starten.",
+  "Die Maya sind sowohl in 1-gegen-1- als auch in Teamspielen als Flankenspieler eine der stärksten Zivilisationen für offene Karten, dank ihres soliden Wirtschaftsbonus und ihrer für lange Schlachten robusten Militäreinheiten (ihre Federpfeilschützen und Adlerkrieger mit der Technologie Holcans). Das führte dazu, dass die Federpfeilschützen sowohl in The Forgotten als auch in der Definitive Edition teurer wurden, doch ihre Bogenschützenlinie erwarb sich dann den Ruf „Belagerungs-Arbalestenschützen“, da ihre Bogenschützen nach der Erforschung der Obsidianpfeile extrem stark darin wurden, Gebäude und Verteidigungsanlagen zu zerstören, was mit Update 42848 auch zur Entfernung des doppelten Schadens gegen Verteidigungsanlagen führte. Die Obsidianpfeile wurden mit Update 44725 schließlich durch die Hul’che-Speerschleuderer ersetzt.",
+  "Außerdem sind die Maya eine der einfachsten Bogenschützenzivilisationen für Anfänger. Ihre gute Wirtschaft und die günstigeren Bogenschützen sind ein großartiges Werkzeug. Der Federpfeilschütze lässt sich dank seiner Geschwindigkeit zudem leicht steuern, was ihm auch eine Option gegen Einheiten vom Schießstand gibt.",
+  "Während die bevorzugten Fernkampfwaffen der echten Maya Schleudern und Wurfspeere waren, wurde der Bogenschützen-Schwerpunkt wahrscheinlich gewählt, um sie von den Azteken zu unterscheiden, der anderen in The Conquerors eingeführten mesoamerikanischen Zivilisation, deren Design auf Infanterie ausgerichtet ist.",
+  "Die Maya sind die Zivilisation mit dem geringsten Zugriff auf Kavallerieeinheiten. Da ihnen die Erlösung fehlt, können ihre Mönche keine Ställe bekehren, sodass sie nur dann Xolotl-Krieger ausbilden können (wie die Azteken und Inka), wenn sie in MegaRandom mit einem Stall starten. Sie können weiterhin Ginete erhalten, wenn sie einen berberischen Verbündeten haben, und Elite-Kiptschaken, wenn ein kumanischer Verbündeter die Kumanischen Söldner erforscht.",
+  "Seit Update 61321 werden Maya-Reusen 15 % schneller gebaut, was aber nicht auffällt, weil die Fischkutter der Maya gleichermaßen langsamer arbeiten. Zur Überprüfung kann ein Fischkutter einer nicht-mayanischen, nicht-japanischen Zivilisation bekehrt werden, um eine Reuse zu bauen, oder ein Maya-Spieler kann das Fundament einer Reuse platzieren, damit ein Verbündeter sie baut.",
+  "Laut Sandy Petersen wurden die Maya zum Teil ausgewählt, damit der aztekische Baustil für mehr als eine Zivilisation genutzt werden konnte. Da die Azteken bereits offensiv ausgelegt waren, mussten die Maya eine Wirtschaftszivilisation sein. Die Maya wurden anstelle der Inka gewählt, weil ihre Architektur dem aztekischen Baustil ähnelte, sie ein Gegner waren, gegen den die Azteken bekanntermaßen kämpften, die Konflikte der Maya mit Spanien Jahrhunderte währten und Petersen Informationen über die Militärdoktrin der Maya leichter fand als über die der Inka.",
+  "Der Maya-Bonus für Adlerkrieger wurde gewählt, um sie von den Infanteriebonussen der Azteken zu unterscheiden. Petersen entschied sich für einen Schwerpunkt auf Bogenschützen als ihre Haupteinheit und wählte außerdem, ihnen keinen Rabatt auf Plänkler zu geben, damit diese „vergleichsweise schlechter“ als ihre Bogenschützen wären und die Zivilisation nicht „alles können“ würde. Petersen erklärt, sie hätten sich entschieden, für die Maya keinen Armbrustschützen-Ersatz mit identischen Werten zu entwerfen, weil es an Arbeitskräften mangelte und man in der Entwicklung „seine Kämpfe auswählen“ musste, da das Entwicklungsteam „weniger als ein Zehntel“ der Größe des Teams von Age of Empires II hatte.",
+  "Petersen wollte, dass der Wirtschaftsbonus der Maya sofort mit Spielbeginn wirkt, damit Spieler, die zum ersten Mal spielen, schnell sehen konnten, wie anders die Maya waren, und entschied sich für einen zusätzlichen Start-Dorfbewohner. Das löste bei anderen Entwicklern einige Bedenken aus, und nach einem Probespiel wurde entschieden, dass er zu gut war, um so zu bleiben. Petersen wollte diesen Bonus unbedingt behalten und beschloss, ihre Start-Nahrung um 50 zu verringern, um das auszugleichen. Der Bonus des Start-Dorfbewohners wurde für eine Wirtschaftszivilisation nicht als ausreichend angesehen, und Petersen wollte etwas Langanhaltendes und Einzigartiges, also kam er auf die Idee, ihre Ressourcen länger halten zu lassen. Angelo Laudon wurde damit beauftragt, diesen Bonus ins Spiel zu programmieren. Dieser Bonus wurde Petersens zweitliebster, den er erschaffen hat, nach dem fehlenden Wohnraumbedarf der Hunnen."
+ ]
+}

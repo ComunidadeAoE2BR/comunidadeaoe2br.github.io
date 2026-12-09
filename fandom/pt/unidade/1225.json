@@ -1,0 +1,63 @@
+{
+ "tipo": "unidade",
+ "titulo": "Konnik",
+ "url": "https://ageofempires.fandom.com/wiki/Konnik",
+ "visao": [
+  "O Konnik é a unidade única dos Búlgaros em Age of Empires II: Definitive Edition. É uma unidade de cavalaria que se transforma em um Konnik Desmontado, uma unidade de infantaria, quando morre. Pode ser criado tanto no Castelo quanto no Krepost, a construção única dos Búlgaros.",
+  "Os Konniks (Desmontados) podem ser melhorados para Konniks (Desmontados) de Elite na Idade Imperial por meio de uma melhoria comum.",
+  "O Konnik é uma unidade única incomum, pois tem duas vidas: a primeira montado, a segunda desmontado. Essa peculiaridade deixa a unidade não só resistente, mas também versátil, já que ela consegue enfrentar os counters usuais de cavalaria, o que a torna contraintuitiva de combater. Enquanto a versão montada é fraca contra Cameleiros e contra a linha do Lanceiro, a versão desmontada não é; e vice-versa, pois os counters típicos da infantaria não afetam a versão montada. Nenhuma das duas versões é particularmente forte contra arqueiros; no entanto, somando as duas formas, os Konniks ainda se saem melhor do que a linha do Cavaleiro contra ataques à distância. Os adversários, portanto, precisam combinar dois tipos de unidades counter contra uma massa de Konniks ou contar com as poucas unidades que são eficazes contra as duas formas (veja abaixo).",
+  "Os Konniks também são unidades de alto valor, como o Cavaleiro, o que os torna uma das maiores prioridades de conversão. Ao enfrentar Monges, os jogadores sem Heresia pesquisada podem querer excluir manualmente os Konniks montados, transformando-os em suas formas Desmontadas. Isso obriga os Monges inimigos a reiniciar as tentativas de conversão, o que pode dar uma oportunidade, se bem cronometrada, para os Konniks Desmontados alcançarem e matarem os Monges antes que a conversão tenha sucesso.",
+  "A tecnologia única da Idade dos Castelos, Estribos, dá a eles um aumento de 33% na velocidade de ataque, o que reduz a cadência de tiro da versão montada de 2,4 (o ataque corpo a corpo mais lento entre as cavalarias) para 1,8, igual à dos Cavaleiros e Fidalgos, seus equivalentes padrão, e melhor que a do Paladino (1,9). Estribos não afeta a versão Desmontada, o que faz dela a unidade de infantaria de ataque mais lento, fora a linha descartável do Lanceiro (3). Com Estribos, um Konnik montado não de Elite se equipara a um Cavaleiro sem Estribos, enquanto um Konnik de Elite montado totalmente melhorado é melhor que um Fidalgo sem Estribos. Isso faz do Konnik uma poderosa tropa de choque, capaz de atacar de surpresa e absorver dano. Além disso, ele se transforma em infantaria quando morre, então deve ser preferido à linha do Cavaleiro na maioria das situações.",
+  "O Konnik Desmontado leva 3 segundos para voltar à luta depois de desmontar. Não é possível interagir com a unidade durante essa animação, pois, tecnicamente, o Konnik Desmontado só surge depois que a animação de morte do Konnik montado termina. Como unidade de infantaria, o Konnik Desmontado é afetado pelas tecnologias de infantaria (tecnologias da Ferraria, Incêndio, Escudeiros) e recebe +4 de ataque contra construções padrão. A versão de infantaria não de Elite é um pouco mais fraca que um Espadachim, com exceção do ataque. A versão Desmontada de Elite pode ser vista como um Espadachim de Duas Mãos frágil, com ataque por golpe um pouco maior, mas velocidade de ataque menor.",
+  "Os Konniks têm campo de visão de 5 casas, o que é melhor que os Cavaleiros (4) e os Fidalgos (4) e igual ao dos Paladinos (5), seus equivalentes na forma montada. O Konnik Desmontado também tem 5, menos que os Espadachins (6), os Espadachins de Duas Mãos (7) e os Campeões (7), seus equivalentes na forma desmontada. Eles têm a mesma velocidade de todos os seus equivalentes.",
+  "Apesar da peculiaridade do Konnik, há várias unidades no jogo que representam uma ameaça para as duas versões. Unidades com atributos gerais altos, como Elefantes de Guerra, Elefantes de Batalha, Boiardos, Cavaleiros Teutões e Guerreiros Jaguar veteranos, conseguem superar as duas formas sem depender de bônus de ataque. Da mesma forma, Leitis, Arqueiros de Arco Composto, Cavaleiros Boleadores e Liao Daos podem usar suas habilidades e o bom dano contra os Konniks montados e Desmontados. Por outro lado, os Samurais têm bônus de ataque contra todas as unidades únicas e ainda se beneficiam de uma velocidade de ataque muito maior que a das formas montada e Desmontada. Besteiros Genoveses e Mamelucos podem usar o ataque anticavalaria contra a forma montada e, depois, contar com o alcance e o bom dano para lidar com a forma Desmontada. A Milícia Flamenga é um caso parecido: causa dano anticavalaria aos Konniks montados e supera os Konniks Desmontados com seus atributos brutos.",
+  "Vale notar que os Konniks Desmontados são uma das poucas unidades de infantaria generalistas sem bônus de ataque contra infantaria de choque, o que significa que unidades como Guardas Varegues e Guardas do Templo, que vão bem contra cavalaria mas costumam ter dificuldade contra unidades de infantaria únicas, serão mais eficazes contra eles. Isso vale em especial para os Guardas Varegues e os Guardas Varegues dos Vikings, graças às suas tecnologias únicas, que lhes dão uma vantagem extra contra infantaria e cavalaria, respectivamente. Além dos casos acima, os jogadores também podem contar com qualquer composição que normalmente enfrenta cavalaria e infantaria, incluindo as combinações clássicas de Piqueiros, Espadachins e arqueiros, ou infantaria e cerco, principalmente porque os jogadores búlgaros costumam depender de sua infantaria e cavalaria, quer tenham apostado tudo na unidade única ou não. Da mesma forma, unidades como a Monaspa georgiana, o Kamayuk inca, o Berserker viking com Chefes de Tribo, o Espadachim Urumi dravidiano com Aço Wootz e a infantaria saxã com Parede de Escudos têm potencial para superar a maioria das composições quando reunidas em número suficiente."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Inicialmente, os Konniks (Desmontados) tinham cadência de tiro de 1,9 (2). Com a atualização 34055, passaram a ter cadência de tiro de 2,4.",
+    "Inicialmente, os Konniks (de Elite) tinham 110 (130) pontos de vida. Com a atualização 34055, passaram a ter 100 (120) pontos de vida.",
+    "Os Konniks têm armadura base de 2/1 e os Konniks de Elite, de 2/2.",
+    "Os Konniks Desmontados (de Elite) têm armadura base de 0/0 (0/1).",
+    "Com a atualização 42848, os Konniks Desmontados passam a se beneficiar das melhorias de unidade.",
+    "Os Konniks são treinados em 19 segundos."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Os Konniks Desmontados (de Elite) têm armadura base de 2/1 (2/2)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a atualização 111772, os Konniks são treinados em 16 segundos."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, os Konniks (de Elite) e os Konniks Desmontados têm armadura base de 2/2."
+   ]
+  }
+ ],
+ "trivia": [
+  "Konnik (конник) significa simplesmente \"cavaleiro\" em búlgaro, russo e algumas outras línguas eslavas.",
+  "O design do Konnik é um tanto inspirado no relevo rochoso do Cavaleiro de Madara.",
+  "Com cadência de tiro de 2,4, o Konnik é a cavalaria de ataque mais lento do jogo e a segunda unidade de infantaria de ataque mais lento (atrás das unidades da linha do Lanceiro não japonesas).",
+  "No entanto, antes da atualização 34055, os Konniks tinham tempo de recarga base de 1,9 (igual ao do Paladino) e, com a melhoria Estribos, o tempo de recarga caía para 1,42 (tão rápido quanto o dos Samurais), o que os tornava a unidade de cavalaria com o maior dano por ataque. Isso, somado aos pontos de vida base mais altos (com todas as tecnologias, a versão de Elite chegava a 150 pontos de vida), ao melhor tempo de recarga da versão desmontada e à falta de dano bônus recebido dos Samurais, os tornava uma das unidades únicas mais poderosas do jogo na época.",
+  "Mesmo após o nerf e a mudança em Estribos para que também afetasse a linha do Cavaleiro, os Konniks ainda são usados com mais frequência que os Cavaleiros, já que os Búlgaros têm o Krepost para resolver o problema de produzir unidades únicas em massa. Somado às tecnologias da Ferraria mais baratas e rápidas, fica mais fácil para os Búlgaros melhorar totalmente os Konniks, que dividem os papéis do Cavaleiro e da linha da Milícia, custando ainda 5 de ouro a menos que o Cavaleiro. Depois de um patch que melhorou a armadura do Konnik Desmontado, o Konnik ficou mais eficaz contra a maioria das unidades anticavalaria e, na atualização 111772, o tempo de treinamento foi reduzido ainda mais.",
+  "O Konnik, o Sargento e o Guarda do Templo são as únicas unidades únicas que podem ser criadas em dois prédios diferentes sem precisar de uma tecnologia única.",
+  "O Konnik Desmontado é uma das únicas quatro unidades de infantaria que não são de choque e não recebem bônus de ataque contra infantaria de choque; as outras são o Kamayuk, a Milícia e o Condotiero.",
+  "Os Konniks antes tinham o som de ataque normal, compartilhado com a maioria das unidades de cavalaria e infantaria. Isso foi mudado em algum momento, provavelmente quando a versão de lançamento da Definitive Edition saiu. Desde o lançamento, seus ataques reproduzem os sons de impacto de um mangual.",
+  "O Konnik e o Ratha são as únicas unidades únicas cuja velocidade de ataque melhora com tecnologias únicas da Idade dos Castelos (porém, Estribos não afeta o Konnik Desmontado, enquanto Paiks afeta tanto os Rathas corpo a corpo quanto os à distância).",
+  "O jogador pode perder a partida no intervalo entre a morte de um Konnik e o momento em que o Konnik Desmontado se levanta, se não tiver nenhuma unidade nem construção nesse intervalo.",
+  "As versões montada e Desmontada do Konnik somam separadamente nas estatísticas de fim de jogo de Unidades Perdidas (para o jogador do Konnik) e Unidades Mortas (para o inimigo) quando são abatidas, resultando em duas Unidades Mortas/Perdidas no total: uma pelo cavalo e outra pelo cavaleiro.",
+  "A capacidade do Konnik de gerar outra unidade depois de morto é parecida com a do Prometeano atlante de Age of Mythology: The Titans.",
+  "Um Konnik convertido mantém os bônus e as tecnologias do jogador original, como as outras unidades convertidas. Ao contrário de outras unidades convertidas que têm várias formas (como Aldeões e Rathas), ele mantém seus atributos originais mesmo que o Konnik convertido morra e um Konnik desmontado seja criado."
+ ]
+}

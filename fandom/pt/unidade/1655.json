@@ -1,0 +1,40 @@
+{
+ "tipo": "unidade",
+ "titulo": "Coustillier",
+ "url": "https://ageofempires.fandom.com/wiki/Coustillier",
+ "visao": [
+  "O Coustillier é a unidade única do Castelo dos Borgonheses em Age of Empires II: Definitive Edition - Lords of the West. É uma unidade de cavalaria média que \"carrega\" o ataque ao longo de um período, causando ataque aumentado no primeiro ataque contra uma unidade inimiga.",
+  "Os Coustilliers podem ser melhorados para Coustilliers de Elite na Idade Imperial.",
+  "Uma forma de maximizar a utilidade do ataque carregado é atacar e recuar e, assim, os Coustilliers conseguem dizimar até exércitos de Alabardeiros se o momento da investida for correto. Essa peculiaridade torna os Coustilliers extremamente úteis também contra unidades lentas; no entanto, o microgerenciamento é muito importante. Por isso, os melhores counters contra Coustilliers são Cameleiros e Cavaleiros, ou superá-los em número com Alabardeiros. Os Monges também são um bom counter, pois um Coustillier não de Elite sozinho sempre precisará de pelo menos três ataques para matar um Monge com Santidade, embora dois ataques carregados tirem um Monge de combate. Um Coustillier de Elite pode matar um Monge em dois golpes (um carregado, um normal), mas se um Monge conseguir converter um Coustillier, a unidade recém-convertida atacará a cavalaria aliada com sua investida, podendo arruinar o ímpeto do ataque.",
+  "Se usados para ataques prolongados, os Coustilliers são inferiores à linha do Cavaleiro, mesmo levando em conta o ataque carregado. Isso se deve ao ataque normal e à cadência de tiro inferiores em comparação com a linha do Cavaleiro. Além disso, os Coustilliers têm menos pontos de vida. Considerando os ataques carregados em combate prolongado, pode-se pensar que a versão padrão tem +1,19 de ataque e a versão de Elite tem +1,42 de ataque, para um total de 10,19 e 12,42, respectivamente. Embora o Coustillier possa rivalizar com o Fidalgo borgonhês (que tem +5 pontos de vida), o Coustillier de Elite fica muito atrás do Paladino (que tem +15 pontos de vida e +1 de armadura de perfuração; capacidade de manter o valor em combate prolongado e contra construções), mesmo antes de considerar a melhoria barata do Paladino. No entanto, os Coustilliers têm uma vantagem significativa, pois o custo baixo facilita produzi-los em massa. Além disso, não precisam ser melhorados na Idade dos Castelos, enquanto a melhoria para Fidalgo leva algum tempo para ser pesquisada. Apesar de serem inferiores aos Paladinos borgonheses, ainda podem derrotar Paladinos celtas e bizantinos e esmagar todos os Fidalgos não búlgaros. Ao enfrentar algumas cavalarias únicas, como Catafractários e Tarkans, os Coustilliers ainda conseguem vencê-los, e custam até menos.",
+  "Na maioria das vezes, os Fidalgos são preferidos na Idade dos Castelos, mas se o inimigo for uma civilização baseada em arqueiros ou em alguma infantaria, os Coustilliers se saem melhor que os Fidalgos, pois o ataque carregado será mortal para a maioria dos arqueiros e, até certo ponto, para a infantaria. Eles não conseguem abater Besteiros com um único golpe se alguma tecnologia de armadura tiver sido pesquisada para os Besteiros, mas será o suficiente para matá-los com outro ataque comum. O mesmo vale para o Coustillier de Elite contra o Arbalesteiro; se o Arbalesteiro tiver alguma tecnologia de armadura, o ataque carregado do Coustillier de Elite deixará o Arbalesteiro com vida baixa o bastante para que outro ataque padrão termine o serviço. Embora sejam mais lentos que os Arqueiros Montados, os Coustilliers ainda são uma boa opção para matá-los, pois têm armadura de perfuração suficiente para resistir às flechas deles. Além disso, fugir dos Coustilliers em círculos dará tempo para eles recarregarem o tempo de carga, representando uma ameaça potencial aos Arqueiros Montados, que também são frágeis diante do ataque carregado.",
+  "Provavelmente um dos melhores usos do Coustillier é como unidade de ataque de surpresa, pois o ataque carregado permite matar Aldeões com Tear em três golpes (dois como Elite, ou com dois ataques carregados mesmo para os não de Elite); portanto, uma estratégia poderosa é atrair a atenção em outra frente para que o exército inimigo fique ocupado lidando com uma distração e depois atacar a retaguarda do povoado do oponente com os Coustilliers. O foco deve ser apenas nos Aldeões, e não nas construções. Assim, o jogador pode diminuir a economia do oponente muito rápido."
+ ],
+ "historia": [
+  "Os Coustilliers começaram na França como infantes profissionais de baixa patente em uma lance fournie composta de um escudeiro, um Homem de Armas ou um Cavaleiro. Os Coustilliers foram mencionados pela primeira vez em uma ordenança francesa de 1445. Os Bretões e os Borgonheses também passaram depois a treinar seus próprios Coustilliers.",
+  "Coustillier deriva de coustille, uma espada curta."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Originalmente, o ataque carregado dos Coustilliers causava 35 de ataque (40 para os de Elite) e causava dano dobrado contra unidades (bug) da classe de armadura Arqueiros. Com a correção emergencial 45185, passou a causar 25 de ataque (30 para os de Elite) e não causa mais dano dobrado contra unidades da classe de armadura Arqueiros."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 66692, o ataque carregado dos Coustilliers passa a causar 20 (25 para os de Elite) de ataque."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Coustillier é a única unidade única de cavalaria cujo custo de comida e de ouro são ambos menores que os do Cavaleiro.",
+  "Um Coustillier de Elite totalmente melhorado com o ataque carregado causa 40 de ataque antes da armadura, mais que qualquer outra unidade do jogo fora as unidades de cerco.",
+  "A habilidade de investida lembra a de unidades de cavalaria de outros jogos de estratégia em tempo real, como os jogos Total War.",
+  "O Coustillier é uma das duas únicas unidades únicas de cavalaria cuja civilização não tem Linhagem; a outra é o Catafractário bizantino.",
+  "Além dos Elefantes de Guerra, os Coustilliers têm os maiores pontos de vida entre as unidades únicas de cavalaria não de Elite, e o Coustillier de Elite tem o terceiro maior ponto de vida base de toda a cavalaria única. Mas, como os Borgonheses não têm Linhagem, eles ficam atrás da maioria delas.",
+  "Ao atacar com a investida, a animação de ataque deles é parecida com a do Leitis.",
+  "O modelo do Coustillier no jogo empunha uma voulge, como os coustilliers franceses em geral. Os coustilliers borgonheses geralmente empunhavam lanças."
+ ]
+}

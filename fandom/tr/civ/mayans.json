@@ -1,0 +1,107 @@
+{
+ "tipo": "civ",
+ "titulo": "Maya (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Maya_(Age_of_Empires_II)",
+ "visao": [
+  "Mayalar (141935 güncellemesinden önce Mayans), Age of Empires II: The Conquerors ile oyuna eklenen bir Kızılderili medeniyetidir. Okçulara, daha doğrusu yaya okçulara odaklanırlar.",
+  "Mayalar Age of Empires III'te küçük bir yerli halk olarak ve Definitive Edition'da Meksikalılar için bir devrim seçeneği olarak yer alır.",
+  "Mayaların en büyük gücü ekonomileridir. Fazladan bir Köylü gibi güçlü bir erken oyun bonusuna, kaynaklarının daha uzun dayanması gibi güçlü bir uzun vadeli bonusa sahiptirler ve takım bonusu, kendilerini tamamen surlarla çevirip ekonomilerini korumalarını çok daha kolay hale getirir.",
+  "Diğer büyük güçleri menzilli birimleridir. Okçu hattı birimleri Feodal/Kale/İmparatorluk Çağı'nda %10/%20/%30 indirim alırken, Akıncıları Hul'che Mızraklıları ile fazladan bir mermi atar. Maya eşsiz birimi Tüylü Okçu, Okçu hattının daha dayanıklı ve daha hızlı bir versiyonudur. Okçularını desteklemek için Mayalar tamamen geliştirilmiş Teberli Piyadelere ve Elit Kartal Savaşçılara sahiptir; sonuncusu Holkanlar'dan gelen +40 can puanından büyük fayda görür.",
+  "Ancak Mayaların dikkat çeken birkaç zayıflığı vardır. Mayalar hiçbir türde atlı ve barutlu birime sahip değildir. Bunlar, Kurtarılma eksikliğiyle birleşince Mayaların düşman Ağır Mancınıklarına çok az cevabı olduğu anlamına gelir. The Last Chieftains'ten önce Toplu Kalyon eksikliği donanmalarını düşman tahkimatlarını yıkma yeteneğinden yoksun bırakıyordu, ancak artık Mancınık Kalyonları var. Son olarak, kılıç ustası hatlarında Şampiyon geliştirmesi ve Gambesonlar eksiktir."
+ ],
+ "bonus": [
+  "#uu",
+  "Tüylü Okçu: Yüksek can puanına ve delici zırha sahip ama düşük saldırılı, çevik yaya okçu.",
+  "#ut",
+  "Hul'che Mızraklıları: Akıncılar, bir delici saldırı veren fazladan bir mermi fırlatır.",
+  "Holkanlar: Kartal Savaşçılar +40 can puanı.",
+  "#cb",
+  "Oyuna bir Öncü Kartal ile başlanır.",
+  "Oyuna +1 Köylü ile ama -50 yiyecek ile başlanır.",
+  "Kaynaklar %15 daha uzun dayanır.",
+  "Yaya okçular (Akıncılar hariç) Feodal/Kale/İmparatorluk Çağı'nda %10/%20/%30 daha ucuzdur.",
+  "#tb",
+  "Surlar ve kapılar (hem Çit hem Taş) %50 daha ucuzdur."
+ ],
+ "historia": [
+  "Mayalar Yucatan Yarımadası'nda, bugünkü Honduras'ta ve bugünkü Guatemala'da yaşadı. Belki MÖ ikinci binyıla kadar uzanırlar, ancak en parlak dönemlerini MS 600 ile 900 arasında yaşadılar. Tarımsal değeri sınırlı topraklarda yaşasalar da neredeyse Mısır'dakiler kadar etkileyici anıtlar ve tören merkezleri yarattılar. Dinleri nispeten basit olduğu için tören yapılarının boyutu şaşırtıcıdır. Mimarileri de dünyanın başka yerlerindeki çağdaş ilerlemelere kıyasla daha az gelişmişti, ama yadsınamaz biçimde etkileyiciydi. Bugün yeni yeni çözülmekte olan benzersiz bir yazı dili icat ettiler. Günümüze üç Maya kitabı ulaştı; bunlar, sapkınlık içerdiğinden korkan Avrupalılar tarafından yok edilen çok daha büyük bir sayının kalıntılarıdır.",
+  "Mayalar matematikte ve astronomide çok yetkindi. Yıldız ve gezegen hareketlerinin anlaşılması ve öngörülebilirliği, takvimlerinin hesaplanması ve önemli törenlerin tarihlendirilmesi için kritikti. Günümüze ulaşmayan küçük köylerde yaşıyor, önemli olaylar için merkezlerinde toplanıyorlardı. Toplumlarını soylu savaşçılar ve rahipler yönetiyordu. Mayalar onuncu yüzyılda, belki deprem ya da yanardağ patlaması yüzünden, gerilemeye girdi. Önemli tören alanlarının çoğu bundan sonra terk edildi. Ardından orta Meksika'dan gelen savaşçılar topraklarını istila etti ve Mayalar yağmur ormanında küçük kasaba gruplarına bölündü. Son Maya merkezi 17. yüzyılda İspanyollar tarafından ele geçirildi, ancak bugün Yucatan'da iki milyona varan sayıda Maya kökenli insan yaşıyor."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Medeniyetin adı Mayans."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Artık oyuna Kartal Savaşçı yerine Öncü Kartal ile başlıyor.",
+    "Obsidyen Oklar eklendi. Okçu hattına Standart Binalara karşı +4 saldırı bonusu veriyor.",
+    "Tüylü Okçuların maliyeti artırıldı (46 odun, 46 altın → 50 odun, 50 altın).",
+    "Elit Tüylü Okçu geliştirmesinin yiyecek maliyeti artırıldı (500 yiyecek → 700 yiyecek).",
+    "Çiftçilik, hiçbir geliştirme yokken / El Arabası / El Arabası ile sırasıyla ~%14 / %10,5 / %6,5 daha yavaş (eski ~%2,5 / %5,5 / %2,5 değerinden)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Öncü Kartallar artık Feodal Çağ'da kullanılabiliyor (önceden Kale Çağı'ndan itibaren kullanılabiliyordu).",
+    "Kaynak dayanıklılığı bonusu azaltıldı (%20 → %15).",
+    "4.8 yamasıyla:",
+    "Ok Yarıkları teknoloji ağacından kaldırıldı.",
+    "Okçu hattı, Obsidyen Oklar'dan Taş Savunmalara karşı ek +6 saldırı bonusu kazandı (öncesinde yoktu)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.8 yamasıyla çiftçilik oranları The Conquerors'taki haline döndürüldü."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "34055 güncellemesiyle Tüylü Okçuların maliyeti artırıldı (50 odun, 50 altın → 55 odun, 55 altın).",
+    "34699 güncellemesiyle fazladan Köylüleri başlangıçtaki Şehir Merkezi'ne bağlı; yani Göçebe tipi haritalarda Şehir Merkezi bitince ortaya çıkıyor (önceden baştan çıkıyordu).",
+    "37650 güncellemesiyle Erzaklar teknoloji ağacından kaldırıldı.",
+    "42848 güncellemesiyle Obsidyen Oklar'ın taş savunmalara karşı bonusu kaldırıldı (+6 → +0).",
+    "44725 güncellemesiyle Hul'che Mızraklıları, Obsidyen Oklar'ın yerini aldı; Hul'che Mızraklıları, Akıncıların ikinci bir mermi fırlatmasını sağlayarak onları geliştiriyor."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Balık ve Balık Kapanları artık Maya medeniyeti bonusu olan daha uzun dayanan kaynaklardan doğru şekilde etkileniyor (önceden etkilenmiyordu)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "141935 güncellemesiyle medeniyetin adı Maya olarak değiştirildi."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Mayalar Mancınık Kalyonlarına erişim kazandı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Maya medeniyet simgesi, Tzolk'in takvimindeki gün adlarından biri olan \"kartal\" anlamına gelen Men Maya hiyerogliflerine dayanır.",
+  "Definitive Edition'daki arayüz görseli, Yaxchilan'da tasvir edildiği şekliyle bir Mezoamerika yılan tanrısı olan Kukulkan'ı gösterir.",
+  "K'uk'ulkan olarak da yazılan Kukulkan (\"Tüylü Yılan\"), bir Mezoamerika yılan tanrısının adıdır. Kukulkan, bugünkü Meksika'da yer alan Yucatan Yarımadası'nın Yucatec Maya halkı tarafından tapınılırdı. Kukulkan, K'iche' halkının tanrısı Q'uq'umatz ile ve Aztek mitolojisindeki Quetzalcoatl ile yakından ilişkilidir.",
+  "Senaryo Düzenleyicisi'nde Maya temalı tek kahraman Pacal II'dir.",
+  "Mayaların daha fazla Köylü ile başlama medeniyet bonusu, haritanın başında yalnızca belirli sayıda Köylü bulunmasına izin veren haritalarda veya oyun modlarında tamamen etkisiz kalır; yine de Mayalar daha az kaynakla başlama takasını korur ve bu bir dezavantaj oluşturur.",
+  "Mayalar, sağlam ekonomi bonusları ve uzun savaşlar için dayanıklı askerî birimleri (Tüylü Okçuları ve Holkanlar teknolojili Kartal Savaşçıları) sayesinde hem 1'e 1 hem takım oyunlarında kanat olarak açık haritalar için en güçlü medeniyetlerden biridir. Bu, Tüylü Okçuların hem The Forgotten'da hem Definitive Edition'da fiyat artışı almasına yol açtı; ancak Okçu hatları, Obsidyen Oklar araştırıldığında okçularının binaları ve savunma yapılarını yıkmada son derece güçlü hale gelmesi nedeniyle \"Bombardıman Arbaletçileri\" ünü kazandı ve bu da 42848 güncellemesinde savunma yapılarına karşı çift hasarın kaldırılmasına yol açtı. Obsidyen Oklar sonunda 44725 güncellemesiyle Hul'che Mızraklıları ile değiştirildi.",
+  "Buna ek olarak Mayalar, yeni başlayanlar için en kolay okçu medeniyetlerinden biridir. İyi ekonomileri ve daha ucuz okçuları harika bir araçtır. Tüylü Okçu da hızı sayesinde mikro yönetimi kolay bir okçudur; bu hız aynı zamanda ona okçu birimlerine karşı da bir seçenek sunar.",
+  "Gerçek hayattaki Mayaların tercih ettiği menzilli silahlar sapan ve cirit olsa da okçuluğa odaklanılması muhtemelen onları, The Conquerors ile eklenen ve tasarımı piyadeye odaklı olan diğer Mezoamerika medeniyeti Aztekler'den ayırmak içindi.",
+  "Mayalar, süvari birimlerine en az erişimi olan medeniyettir. Kurtarılma olmadığından Keşişleri Ahırları dönüştüremez; bu yüzden yalnızca MegaRandom'da bir Ahırla başlarlarsa Xolotl Savaşçıları (Aztekler ve İnkalar gibi) eğitebilirler. Bir Berberi müttefikleri varsa yine Genitourlar edinebilir, bir Kuman müttefiki Kuman Paralı Askerleri'ni araştırırsa Elit Kıpçaklar edinebilirler.",
+  "61321 güncellemesinden beri Maya Balık Kapanları %15 daha hızlı inşa edilir, ancak Maya Balıkçı Gemileri de aynı oranda daha yavaş çalıştığı için bu fark edilmez. Bunu doğrulamak için Maya veya Japon olmayan bir Balıkçı Gemisi dönüştürülüp Balık Kapanı inşa ettirilebilir ya da bir Maya oyuncusu, bir müttefikin inşa etmesi için Balık Kapanı temeli koyabilir.",
+  "Sandy Petersen'a göre Mayalar kısmen Aztek bina setinin birden fazla medeniyet için kullanılabilmesi için seçildi. Aztekler zaten saldırı odaklı tasarlandığı için Mayaların ekonomik bir medeniyet olması gerekiyordu. Mayalar İnkalar yerine seçildi; çünkü mimarileri Aztek bina setine benziyordu, Aztekler'in savaştığı bilinen bir düşmandılar, İspanya ile Maya çatışmaları yüzyıllarca sürdü ve Maya askerî doktrini hakkında Petersen için İnkalara kıyasla bilgi bulmak daha kolaydı.",
+  "Mayaların Kartal Savaşçılara yönelik bonusu, onları Aztekler'in piyade bonuslarından ayırmak için seçildi. Petersen ana birim olarak Okçulara odaklanmayı seçti ve Akıncılara indirim vermemeyi de tercih etti; böylece Akıncılar Okçularına göre \"görece daha kötü\" olacak ve medeniyet \"her şeyi yapamayacaktı\". Petersen, geliştirme sırasında ekibin Age of Empires II ekibinin \"onda birinden küçük\" olması nedeniyle iş gücü eksikliği yüzünden ve \"savaşlarımızı seçmek\" zorunda olduğumuzdan Mayalar için aynı istatistiklere sahip bir Kundaklı Yaycı yerine geçen birim yapmamayı seçtiklerini belirtiyor.",
+  "Petersen, Maya ekonomi bonusunun oyun başlar başlamaz hemen etkisini göstermesini istedi; böylece ilk kez oynayanlar Mayaların ne kadar farklı olduğunu çabuk görebilecekti ve başlangıçta fazladan bir Köylü vermeye karar verdi. Bu, diğer geliştiricilerde bir miktar endişeye yol açtı ve bir deneme oyunundan sonra bunun olduğu gibi kalamayacak kadar iyi olduğuna karar verildi. Petersen bu bonusun kalmasını gerçekten istiyordu ve dengelemek için başlangıç Yiyeceğini 50 azaltmaya karar verdi. Başlangıçtaki Köylü bonusu ekonomik bir medeniyet için yeterli görülmedi ve Petersen uzun süreli ve benzersiz bir şey istedi; böylece kaynaklarının daha uzun dayanması fikrini buldu. Bu bonusu oyuna programlama görevi Angelo Laudon'a verildi. Bu bonus, Petersen'in yarattığı bonuslar arasında ikinci favorisi oldu; birincisi Hunların konut eksikliğiydi."
+ ]
+}

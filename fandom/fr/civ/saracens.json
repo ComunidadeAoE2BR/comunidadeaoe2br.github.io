@@ -1,0 +1,132 @@
+{
+ "tipo": "civ",
+ "titulo": "Saracens",
+ "url": "https://ageofempires.fandom.com/wiki/Saracens",
+ "visao": [
+  "Les Sarrasins sont une civilisation du Moyen-Orient dans Age of Empires II. Ils misent sur les chameaux et les navires. Ils représentent les peuples arabes médiévaux du Moyen-Orient et d'Afrique du Nord et leurs entités politiques, comme les califats et les émirats, ainsi que d'autres peuples et États musulmans de la région et de ses environs, comme les Zenguides et les sultanats ayyoubide et mamelouk.",
+  "Les Sarrasins sont représentés par la dynastie abbasside et par les Ayyoubides dans Age of Empires IV. Dans Age of Empires III, ils apparaissent comme une partie des Ottomans, sous forme d'unités de mercenaires et de hors-la-loi comme le Mameluke et le Desert Archer, ainsi que d'options d'alliance comme les Arabes.",
+  "Les Sarrasins sont classés comme civilisation de chameaux et de marine. Même s'ils n'ont pas l'amélioration Cavalier, leurs unités montées sont excellentes, car elles ont toutes les autres améliorations, +25 % de points de vie pour leurs Chameliers et le très menaçant Mamelouk. En mer, ils ont d'excellents Galions qui tirent plus vite, ainsi qu'une capacité de garnison et des points de vie supplémentaires pour leurs Navires de transport. Leurs archers ont absolument toutes les améliorations et infligent des dégâts supplémentaires aux bâtiments, ce qui rend plus difficile de se défendre contre un rush d'Archers sarrasin. Leurs armes de siège sont fortes, car ils ont tout sauf le Scorpion lourd, et Contrepoids compense cette absence en augmentant les dégâts de leurs Trébuchets et de leurs Onagres de siège. Leurs Moines sont bons, car ils ont accès à toutes les technologies du Monastère. Leur bonus de Marché est très puissant : il leur permet d'échanger n'importe quelle ressource contre une autre à un coût bien plus faible.",
+  "Malgré leur caractère équilibré, les Sarrasins ont plusieurs faiblesses notables. Les atouts du Chamelier sarrasin ne compensent pas entièrement l'absence de Cavaliers ou de Hallebardiers. L'absence de Chantier naval fait que leur marine de fin de partie peut prendre du retard s'ils ne parviennent pas à égaler la production de l'adversaire. Enfin, aussi forts que soient leurs Marchés, l'absence de bonus clair et constant demande beaucoup de réflexion stratégique pour les exploiter pleinement.",
+  "Dans l'ensemble, les Sarrasins sont une civilisation très flexible, avec un bonus économique délicat mais puissant. Ils sont aussi l'une des meilleures civilisations de fin de partie grâce à leurs puissants Mamelouks et Onagres de siège."
+ ],
+ "bonus": [
+  "#uu",
+  "Mamelouk : cavalerie de chameaux dotée d'une attaque de mêlée à distance et d'un bonus d'attaque contre la cavalerie.",
+  "#ut",
+  "Bimaristan : les Moines soignent automatiquement plusieurs unités proches.",
+  "Contrepoids : les Trébuchets et la lignée des Mangonneaux ont +15 % d'attaque.",
+  "#cb",
+  "La taxe de commerce sur les marchandises est de 5 %.",
+  "Les Marchés coûtent 75 de bois.",
+  "Les Navires de transport ont le double de points de vie et +20 de capacité de transport.",
+  "Les Galères attaquent 25 % plus vite.",
+  "Les unités de chameaux ont +25 % de points de vie.",
+  "#tb",
+  "Les archers à pied ont +3 d'attaque contre les bâtiments standard."
+ ],
+ "historia": [
+  "Le nom de Sarrasin s'appliquait à l'origine aux peuples nomades du désert de la région s'étendant de l'actuelle Syrie à l'Arabie saoudite. Dans un sens plus large, ce nom désignait tous les Arabes du Moyen Âge. Ces nomades du désert surgirent soudainement au VIIe siècle et établirent un empire de grande envergure en un siècle et demi. Leur conquête était alimentée par la foi et un moral élevé. Suivant les enseignements du prophète Mahomet, ils avaient pour intention de changer le paysage religieux et politique de la planète entière.",
+  "En 613, le prophète Mahomet prêchait une nouvelle religion qu'il appelait l'islam. Largement ignoré dans sa ville natale, La Mecque, il se retira à Médine, y rassembla de nombreux fidèles, puis revint attaquer et prendre La Mecque. Après sa mort en 632, ses enseignements furent réunis pour former le Coran, le livre saint de l'islam. En 634, ses disciples commencèrent leur jihad, ou guerre sainte. En cinq ans, ils avaient envahi l'Égypte, la Palestine et la Syrie. Leur tolérance envers les Juifs et les chrétiens facilita leur conquête, car ces derniers avaient subi quelques persécutions sous les Byzantins. Dans les 60 années suivantes, l'Afrique du Nord à l'ouest et la Perse à l'est tombèrent aux mains de l'islam. Au début du VIIIe siècle, des Sarrasins venus de Tanger envahirent la péninsule Ibérique et conquirent le royaume wisigoth qui s'y était établi après la chute de Rome. En Asie, ils prirent l'Asie Mineure aux Byzantins et tentèrent de s'emparer de Constantinople par une attaque combinée par terre et par mer. Les grands murs de la ville firent échouer l'attaque terrestre et la flotte sarrasine fut vaincue en mer. À l'ouest, Charles Martel, chef des Francs, arrêta à Poitiers en 732 une invasion sarrasine de l'actuelle France. Frustrées à l'ouest, les forces de l'islam se tournèrent vers l'est. En 750, elles avaient conquis jusqu'à l'Indus et, vers le nord, par-delà l'Inde, jusqu'en Asie centrale, aux frontières de la Chine. En 656, le monde musulman sombra dans la guerre civile entre deux factions, les sunnites et les chiites. Elles divergeaient sur plusieurs points, notamment sur la question de savoir qui devait être calife et sur l'interprétation du Coran. Le résultat de cette guerre de 60 ans fut que l'État islamique se brisa en morceaux, certains gouvernés par des sunnites (la péninsule Ibérique) et d'autres par des chiites (l'Égypte et l'actuel Irak). Les nouveaux États islamiques agirent dès lors de manière indépendante. L'Espagne musulmane devint l'un des grands États d'Europe au début du Moyen Âge. Musulmans, Juifs et chrétiens vivaient ensemble dans une harmonie relative, et une riche culture naquit de ces multiples influences. Les arts, l'architecture et le savoir connurent un épanouissement. Vers 1000, cependant, l'Espagne musulmane s'était divisée en factions rivales. Cette guerre civile facilita la lente reconquête de la péninsule (la Reconquista) par les États émergents de Castille et d'Aragon, achevée finalement en 1492. L'Asie Mineure et le Moyen-Orient furent conquis par les Turcs musulmans au début du XIe siècle. En réponse à un appel à l'aide des Byzantins, une série de croisades fut lancée depuis l'Europe pour reprendre la Palestine aux Turcs. Les États musulmans indépendants de la région perdirent la Palestine et la côte est de la Méditerranée lors de la Première croisade. Dans la dernière partie du XIIe siècle, le grand chef sarrasin Saladin réussit à unir l'Égypte, la Syrie et des États plus petits, et il reprit Jérusalem. Les États musulmans restèrent indépendants bien après le Moyen Âge et se développèrent finalement en nations arabes modernes du Moyen-Orient et d'Afrique du Nord. Ils entrèrent toutefois en déclin économique quand les nations européennes ouvrirent leurs propres routes commerciales vers l'Asie aux XVe et XVIe siècles."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "La vitesse de déplacement des Mamelouks diminue (1,41 → 1,4).",
+    "Les Mamelouks reçoivent +11 d'armure bonus contre les attaques anti-cavalerie.",
+    "Les Mamelouks reçoivent la nouvelle classe d'armure navire/chameau.",
+    "Les Mamelouks n'ont plus la classe Infanterie et gagnent la classe Archers.",
+    "Introduction de Zélostime, Bague de pouce, Lignes de sang, Tactiques parthes, Hérésie, Théocratie et Médecine aux plantes.",
+    "Les Mamelouks d'élite reçoivent +25 d'armure de cavalerie dans les départs post-impériaux, à cause de Camelry."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Nouveau bonus : les Marchés coûtent -75 de bois (100 de bois).",
+    "L'attaque des Mamelouks non élite augmente (7 → 8).",
+    "Introduction de Madrasa.",
+    "Camelry est retiré, classé comme un bogue."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "La classe d'armure navire est retirée des Mamelouks, et ils reçoivent une nouvelle classe d'armure Unités de chameaux. Désormais, seules les attaques anti-chameaux, et non anti-navires, affectent les Mamelouks.",
+    "Avec le correctif 4.8, le délai d'attaque des Mamelouks d'élite augmente (0 → 0,5 seconde)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le correctif 5.8, la classe Cavalerie est remplacée par une nouvelle classe des Mamelouks. Cela réduit en pratique les dégâts qu'ils subissent des Hallebardiers de 5 (47 → 42), tout en les laissant identiques face à toutes les autres unités."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Le bonus de civilisation qui donnait +4 d'attaque aux Archers de cavalerie contre les bâtiments standard devient : tous les archers (sauf les Tirailleurs) infligent +3 de dégâts bonus contre les bâtiments standard.",
+    "La réduction de coût du Marché augmente (-75 de bois → -100 de bois) (nouveau coût de construction après réduction : 75 de bois).",
+    "Le délai de tir du Mamelouk (d'élite) diminue (0,6 (non élite)/0,5 (d'élite) → 0,4/0,2).",
+    "Les Hallebardiers infligent moins de dégâts bonus aux Mamelouks (42 → 37).",
+    "Avec la mise à jour 34055, le bonus des archers contre les bâtiments a été échelonné (+3 (tous) → +1 (Âge féodal)/+2 (Âge des châteaux)/+3 (Âge impérial)).",
+    "Avec la mise à jour 37650, Zélostime coûte moins d'or (800 d'or → 700 d'or)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 44725 :",
+    "Le bonus des archers contre les bâtiments est remplacé par un nouveau bonus qui donne +10 points de vie aux unités de chameaux.",
+    "L'effet de Zélostime diminue (+30 → +20 points de vie) mais son coût aussi (750 de nourriture, 700 d'or → 500 de nourriture, 450 d'or).",
+    "Les dégâts contre les bâtiments du bonus d'équipe augmentent (+2 → +3)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321 :",
+    "Zélostime est disponible plus tôt (Âge impérial → Âge des châteaux).",
+    "Contrepoids devient disponible à l'Âge impérial et Madrasa est retiré du jeu.",
+    "Les Mamelouks (d'élite) n'ont plus la classe d'armure des archers.",
+    "Avec la mise à jour 66692, le prix d'achat minimum du Marché sarrasin est (re)fixé à 21 pour éviter une faille qui pouvait générer de l'or à l'infini.",
+    "Avec la mise à jour 81058 :",
+    "Le coût de Zélostime diminue (500 de nourriture, 450 d'or → 400 de nourriture, 400 d'or).",
+    "Introduction de Jaques."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 95810,",
+    "Le bonus de civilisation de +10 points de vie pour les unités de chameaux devient +25 % de points de vie pour les unités de chameaux.",
+    "Les points de vie du Mamelouk (d'élite) augmentent (65 (80) → 80 (90)).",
+    "La technologie unique Zélostime est remplacée par Bimaristan : les Moines soignent automatiquement plusieurs unités proches."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, le bonus de civilisation de capacité de garnison du Navire de transport augmente (+5 → +20)."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, les Sarrasins perdent l'accès à Grue à poulie."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation sarrasine s'inspire du Rub el Hizb, un symbole islamique, et le noir représente le califat abbasside.",
+  "L'illustration de l'interface utilisateur dans la Definitive Edition est une version calligraphiée du mot arabe « Bismillah » (qui signifie « Au nom du Seigneur »). Avant la Definitive Edition, elle représentait Bahamut, une variante arabe du Béhémoth.",
+  "Les héros suivants du Scenario Editor ont pour thème les Sarrasins : Archer of the Eyes (avec les Éthiopiens, qui représentent les Nubiens), Imam (d'après son apparition en campagne), Saladin et Moussa ibn Noçaïr.",
+  "Les Sarrasins sont l'une des deux civilisations à avoir les sept technologies introduites dans The Conquerors, l'autre étant les Magyars, ajoutés dans The Forgotten.",
+  "Les Sarrasins sont l'une des huit civilisations ayant accès à toutes les technologies du Monastère.",
+  "Avec les Japonais, ils sont aussi la seule civilisation à avoir accès à toutes les unités et technologies du Camp de tir à l'arc (à l'exception des Éléphants archers, qui sont des unités régionales).",
+  "Les Sarrasins, avec les Dravidiens et les Japonais, sont l'une des trois civilisations ayant accès à des Champions et à des Arbalétriers lourds entièrement améliorables.",
+  "Avec les Danois, ils sont la seule civilisation ayant accès aux Chevaliers sans pouvoir les améliorer en Cavaliers.",
+  "Les Sarrasins sont aussi la seule civilisation qui peut entièrement améliorer ses Archers de cavalerie, mais sans aucun bonus pour eux.",
+  "Avec The Mountain Royals, les Sarrasins et les Perses sont devenus les premières civilisations dont les deux technologies uniques d'origine ont été changées."
+ ]
+}

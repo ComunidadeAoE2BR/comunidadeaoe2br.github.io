@@ -1,0 +1,133 @@
+{
+ "tipo": "civ",
+ "titulo": "Persians (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Persians_(Age_of_Empires_II)",
+ "visao": [
+  "Die Perser sind eine nahöstliche Zivilisation in Age of Empires II: The Age of Kings, die auf verschiedenen persischen Staaten wie der Safawiden-Dynastie, dem Sassanidenreich, verschiedenen sogdischen Stadtstaaten und dem Samanidenreich basiert. Sie konzentrieren sich auf Kavallerie.",
+  "Die Perser erhielten mit der Veröffentlichung von The Mountain Royals eine Überarbeitung und waren damit die zweite Zivilisation, bei der dies geschah (die erste waren die Inder). Anders als bei den Indern war die Überarbeitung der Perser keine Aufspaltung der Zivilisation, sondern eine Überarbeitung einiger ihrer grundlegenden Spielmechaniken.",
+  "Die Perser sind eine Kavalleriezivilisation. Sie haben Zugriff auf vollständig verbesserte Husaren und Schwere Kamelreiter und können, obwohl sie keinen Zugriff auf Paladine haben, ihre Chevaliers zu Savar verbessern, die im Vergleich zu Paladinen mehr Rüstung haben und günstiger zu verbessern sind. Ihre Ritterlinie ist mit +2 Schaden gegen Bogenschützen großartig, was angesichts der Verbreitung der Armbrustschützenlinie in der Ritterzeit sehr hilfreich ist. Ihre einzigartige Einheit, der Kriegselefant, ist eine situative, aber unglaublich starke Einheit mit hohem Angriff und großer Widerstandskraft.",
+  "Ihre Hellebardiere sind vollständig verbesserbar. Dank der Kamandaran kostet ihre Bogenschützenlinie kein Gold: Dadurch werden persische Armbrustschützen zu billigen Wegwerfeinheiten, die sich gut mit Kavallerie kombinieren lassen, da die Armbrustschützen Kamelreiter und Hellebardiere kontern können. Zusätzlich zu den Massenabfall-Armbrustschützen haben sie auch völlig brauchbare Handkanoniere. Sie haben außerdem Zugriff auf Belagerungsramme und Belagerungskanonen in der Waffenschmiede, doch ihnen fehlen die Belagerungsingenieure, was sich insgesamt ausgleicht.",
+  "Ihre Wirtschaft ist schlicht hervorragend; sie erhalten alle Wirtschaftsverbesserungen sowie einen Vorsprung mit +50 Nahrung und +50 Holz zu Spielbeginn. All das wird durch ihre schneller arbeitenden Dorfzentren und Häfen weiter gestützt, die ihnen außerdem Vorsprünge bei Dorfbewohnern und Fischkuttern gegenüber ihren Gegnern verschaffen, was sich wiederum in wirtschaftlichen und militärischen Produktionsvorteilen niederschlägt. Der Bonus auf ihre Häfen verschafft ihnen auch eine solide Marine in der Frühphase. In der Imperialzeit können sie die Karawanserei bauen, ein Wirtschaftsgebäude, das nahe verbündete Marktkarren heilt und beschleunigt.",
+  "Die Perser haben jedoch einige Schwächen. Ihre schwere Infanterie, nämlich die Milizsoldatenlinie, ist in der Spätphase katastrophal, weil ihr die Verbesserung zum Zweihandschwertkämpfer fehlt. Ihre Bogenschützenlinie ist im Kampf ohne Armschutz oder Arbalestenschützen schwach. Das Fehlen des Armschutzes schadet auch ihren Plänklern, Berittenen Bogenschützen, Burgen und Galeonen. Letztere leiden zudem unter dem fehlenden Schiffbauer, was ihnen eine schwache Marine in der Spätphase beschert.",
+  "Die persische Verteidigung ist ein recht gemischter Beutel. Sie haben zwar Zugriff auf Architektur, Glühendes Geschoss, Wehrgänge und die einzigartige Technologie Zitadellen, die ihre Burgen sehr stark macht, doch ihnen fehlen Haupttürme, Schießscharten, Kanonentürme und sogar Befestigte Wälle.",
+  "Die persischen Mönche gehören zu den schwächsten aller Zivilisationen, ohne Erlösung, Heiligkeit oder Illumination. Das Fehlen der Ketzerei ist bedauerlich, da die Perser auf teure schwere Kavallerieeinheiten setzen, die bevorzugte Ziele für Bekehrungen sind: den Savar und den Kriegselefanten. Deshalb ist es wichtig, zusammen mit der schweren Kavallerie auch Husaren einzusetzen.",
+  "Insgesamt haben die Perser eine große Auswahl starker Kavallerieeinheiten, unterstützt durch wirtschaftliche Vorteile."
+ ],
+ "bonus": [
+  "#uu",
+  "Kriegselefant: Langsame, aber äußerst mächtige Kavallerieeinheit.",
+  "Savar: Einzigartige Verbesserung des Chevaliers, die den Paladin ersetzt.",
+  "#ut",
+  "Kamandaran: Kosten der Bogenschützenlinie von 25 Holz, 45 Gold auf 50 Holz geändert.",
+  "Zitadellen: Burgen +4 Angriff, +3 gegen Rammen, +3 gegen Infanterie und erhalten -25 % Bonusschaden.",
+  "#cb",
+  "Beginnen das Spiel mit +50 Nahrung und +50 Holz.",
+  "Dorfzentren und Häfen haben doppelte Trefferpunkte und arbeiten in der Dunklen Zeit, Feudalzeit, Ritterzeit bzw. Imperialzeit 5 %/10 %/15 %/20 % schneller.",
+  "Parthisches Manöver ist in der Ritterzeit verfügbar.",
+  "Können in der Imperialzeit Karawansereien bauen.",
+  "#tb",
+  "Ritterlinie hat +2 Angriff gegen Bogenschützen."
+ ],
+ "historia": [
+  "Das Persische Reich bestand bereits seit vielen Jahrhunderten, als das Mittelalter begann. Es war nach der Eroberung durch Alexander im vierten Jahrhundert v. Chr. und dem anschließenden Zerfall seines Reiches in den späteren Jahrhunderten wieder zusammengefügt worden. Die Perser kämpften seit dem dritten Jahrhundert n. Chr. gegen die Römer.",
+  "Das Persische Reich erstreckte sich von Mesopotamien bis nach Indien und vom Kaspischen Meer bis zum Persischen Golf und umfasste die heutigen Staaten Irak, Iran und Afghanistan. Sie kämpften gegen die Römer und später gegen die Byzantiner um die Kontrolle über das heutige Syrien, die Türkei, Palästina, Israel, Ägypten und Arabien. Die Hauptstadt des Persischen Reiches war Ktesiphon, das heute Bagdad genannt wird. Im dritten und vierten Jahrhundert unternahmen die Römer mehrere Versuche, die Perser zu unterwerfen. Im Jahr 364 wurde zwischen beiden ein Friedensvertrag geschlossen, der es den Persern erlaubte, ihre Macht im Osten und Norden zu festigen. Ab dem sechsten Jahrhundert begannen die Perser, das Byzantinische Reich in Syrien, Palästina, Ägypten und der heutigen Türkei anzugreifen. Der Krieg zwischen den beiden Mächten ging hin und her. Im Jahr 626 belagerten die Perser Byzanz selbst ohne Erfolg, und die Byzantiner konnten im folgenden Jahr in Persien einfallen. Im Jahr 628 wurde zwischen den beiden erschöpften Reichen Frieden geschlossen. Auf die Wucht der islamischen Araber im siebten Jahrhundert waren die Perser nicht vorbereitet. Die Sassanidendynastie Persiens endete 636 in der Schlacht. Die Perser hatten keine Hauptstadt mit Verteidigungsanlagen, die mit denen Konstantinopels vergleichbar waren. Die muslimische Eroberung Persiens war 651 abgeschlossen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Mahouts eingeführt."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Siedendes Öl eingeführt."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Schießscharten hinzugefügt. Mit Patch 4.8 wurden die Schießscharten aus dem Technologiebaum entfernt."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Nicht-Elite-Kriegselefanten verursachen nun ebenfalls Trampelschaden (zuvor nur die Elite-Variante)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Siedendes Öl wird durch Kamandaran ersetzt, das die Goldkosten von Bogenschützen zu Fuß durch zusätzliche Holzkosten ersetzt.",
+    "Dorfzentren und Häfen arbeiten in der Dunklen Zeit 5 % schneller.",
+    "Mit Update 35584 werden die Kosten der Kamandaran von 200 Nahrung, 200 Gold auf 400 Nahrung, 300 Gold erhöht.",
+    "Mit Update 36906 arbeiten Dorfzentren und Häfen in der Dunklen Zeit nicht mehr +5 % schneller (wie vor der Definitive Edition)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 50292:",
+    "Die Kosten des Kriegselefanten wurden von 200 Nahrung, 75 Gold auf 170 Nahrung, 85 Gold geändert.",
+    "Die Ausbildungszeit des Kriegselefanten wurde von 31 auf 25 Sekunden verkürzt."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058 wird der anfängliche Ressourcenbonus nach Fertigstellung des ersten Dorfzentrums erhalten (zuvor hatten sie ihn von Beginn an)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863 wurde die Sichtweite des (Elite-)Kriegselefanten von 4/5 auf 7/8 erhöht."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Mit Update 95810 arbeiten Dorfzentren und Häfen in der Dunklen Zeit wieder 5 % schneller.",
+    "Neue Zivilisationsboni:",
+    "Parthisches Manöver ist in der Ritterzeit verfügbar.",
+    "Berittene Einheiten erhalten 5 Gold für jede getötete Militäreinheit.",
+    "Können in der Imperialzeit Karawansereien bauen.",
+    "Mahouts entfernt - ersetzt durch Zitadellen.",
+    "Savar eingeführt. Folglich wird der Paladin entfernt.",
+    "Die Geschwindigkeit des (Elite-)Kriegselefanten wurde um 33 % erhöht (0,6 → 0,8) (etwas mehr als der Effekt der Mahouts).",
+    "Der Angriff des (Elite-)Kriegselefanten gegen alle Gebäude wurde erhöht (7/10 → 30).",
+    "Die Kosten der Verbesserung zum Elite-Kriegselefanten wurden von 1.600 Nahrung, 1.200 Gold auf 1.350 Nahrung, 800 Gold gesenkt.",
+    "Mit Update 99311:",
+    "Der Zivilisationsbonus, dass Kavallerie pro Tötung 5 Gold erzeugt, wurde entfernt.",
+    "Der Bonusschaden des Savar gegen Bogenschützen wurde von 3 auf 2 verringert.",
+    "Die Erforschungszeit der Savar-Verbesserung wurde von 150 Sekunden auf 160 Sekunden erhöht."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 125283 wurde die Bekehrungsresistenz des (Elite-)Kriegselefanten von 0 auf 2 erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Perser basiert auf einer Darstellung des Simurgh, eines Fabelwesens aus der persischen Mythologie mit den Flügeln eines Vogels, dem Kopf eines Hundes und den Klauen eines Löwen.",
+  "Das Bild der Benutzeroberfläche in der Definitive Edition zeigt das Faravahar-Symbol, ein Hauptsymbol des Zoroastrismus, einer alten iranischen Religion, die um das 15. Jahrhundert v. Chr. begann und nach der arabischen Eroberung Persiens im 7. Jahrhundert n. Chr. zurückging. Es wird auch von ihrem Zivilisationsgegenstück in Return of Rome verwendet. Das Kunstwerk vor der Definitive Edition zeigte eine sechseckige Kachel mit eingraviertem persischem Gedicht, wie man sie etwa in der Sırçalı Medrese in der Türkei findet.",
+  "Mit The Mountain Royals wurden die Perser und die Sarazenen die ersten Zivilisationen, bei denen beide ihrer ursprünglichen einzigartigen Technologien geändert wurden.",
+  "Bevor die Zitadellen die Mahouts ersetzten, waren die Perser die einzige Zivilisation, deren einzigartige Technologie der Ritterzeit mehr kostet als die der Imperialzeit.",
+  "Die Perser sind die einzige Zivilisation, die ihren Langschwertkämpfer nicht verbessern kann.",
+  "Zusammen mit den Jurchen sind sie die ersten von zwei Zivilisationen, die die Schwertkämpferlinie nicht über den Langschwertkämpfer hinaus verbessern können. Die Schwertkämpferlinie der Jurchen endet beim Schwertkämpfer.",
+  "Die Perser, Römer und Jurchen sind die einzigen drei Zivilisationen, denen der Zweihandschwertkämpfer fehlt. Die Römer haben stattdessen den Legionär, der sowohl den Zweihandschwertkämpfer als auch den Elitekämpfer ersetzt.",
+  "Mit Update 95810 erhielten die Perser mehrere größere Änderungen. Die Entwickler waren der Meinung, dass der Paladin im europäischen Stil der Zivilisation nicht gerecht wurde, obwohl der historische Einsatz schwerer Kavallerie durch die Perser im Spiel dargestellt wird, und ersetzten den Paladin deshalb durch den Savar. Die Begründung für den früheren Zugriff auf das Parthische Manöver ist die erste Bezeugung des Parthischen Schusses in der Schlacht von Carrhae und die Fortführung des parthischen Erbes durch das Sassanidenreich bis weit ins frühe Mittelalter.",
+  "Vor Rise of the Rajas waren die Perser die einzige Zivilisation mit Zugriff auf alle Einheiten und Technologien des Stalls. Sie sind weiterhin die einzige Zivilisation mit vollständig verbessertem Husar, Paladin-Äquivalent (Savar) und Schwerem Kamelreiter.",
+  "Die Byzantiner haben diese Einheiten ebenfalls, ihnen fehlen aber die Zuchtauswahl und der Schmelzofen. Zufällig haben beide Zivilisationen Kavallerie als einzigartige Einheiten.",
+  "Die folgenden im Szenario-Editor verfügbaren Helden sind den Persern nachempfunden: Chosrau und Ismail (dessen ältere Form Schah Ismail ist). Außerdem ist die Szenario-Editor-Einheit Sogdischer Kataphrakt im Szenario Bukhara der persischen Zivilisation zugeordnet, da die Perser die Zivilisation sind, die die sogdischen Stadtstaaten im Spiel am ehesten darstellt.",
+  "Nachdem die Byzantiner in der Definitive Edition auf den Mittelmeer-Baustil umgestellt wurden, waren die Perser die einzige nahöstliche Zivilisation mit Zugriff auf den Hellebardier und eine von nur zwei nichteuropäischen Zivilisationen mit Zugriff auf den Paladin (die andere sind die Kumanen), bevor der Paladin durch die einzigartige Savar-Verbesserung ersetzt wurde.",
+  "Die Perser teilen ähnliche Eigenschaften mit ihrem Gegenstück aus dem ersten Spiel: ein teures Heer aus schwerer Kavallerie und Kriegselefanten, mit schwacher schwerer Infanterie und durchschnittlichem Rest. Wichtiger noch: Beiden Versionen der Perser fehlt die letzte Reichweitentechnologie für ihre Einheiten vom Schießstand, und es fehlt ein wichtiges Upgrade oder eine wichtige Einheit am Schießstand (in diesem Fall fehlt den Persern in Age of Empires II der Arbalestenschütze, während ihrem Gegenstück aus dem ersten Spiel der Streitwagenschütze fehlt). Wie ihr Gegenstück aus dem ersten Spiel sind die Perser sowohl auf Wasser- als auch auf Landkarten eine solide Wahl, da sie Boni für ihre Kavallerie und ihre Marine haben (in diesem Fall haben die persischen Häfen eine erhöhte Arbeitsgeschwindigkeit).",
+  "Vor The Mountain Royals teilten sich die Perser mit den Polen (ohne deren einzigartiges Gebäude) den letzten Platz bei der Zahl der Zivilisationsboni, mit zwei.",
+  "Die frühere zusätzliche Arbeitsgeschwindigkeit von 5 % für Dorfzentren und Häfen in der Dunklen Zeit bei der Veröffentlichung der Definitive Edition machte die Perser zu einer der „Top-Tier“-Zivilisationen auf Nomaden- und Hybridkarten, bis zu dem Punkt, dass die meisten Begegnungen auf höherem Wettkampfniveau persische Spiegelduelle waren. Nach Update 36906 verloren sie die zusätzliche Arbeitsgeschwindigkeit in der Dunklen Zeit und gelten in diesen Einstellungen nicht mehr als die stärksten, sodass sie auf Nicht-Hybrid- und Nicht-Nomadenkarten nicht mehr oft gewählt wurden. Stattdessen wurden sie in den meisten Einstellungen zu einer der unbeliebtesten Zivilisationen auf Landkarten. Außerdem wurde ihre Identität als Kavalleriezivilisation durch das Vorhandensein anderer prominenter Kavalleriezivilisationen und einzigartiger Kavallerieeinheiten überschattet. Deshalb wurden in The Mountain Royals viele Änderungen an den Persern vorgenommen, um sie beliebter und tauglicher zu machen, nämlich eine neue einzigartige Einheit, zwei neue Boni, ein neues Gebäude, eine neue einzigartige Technologie der Imperialzeit, die Rückkehr der zusätzlichen Arbeitsgeschwindigkeit in der Dunklen Zeit und die Verbesserung des Kriegselefanten.",
+  "Die Perser sind die einzige Zivilisation mit Zugriff auf nur zwei Klostertechnologien der Ritterzeit. Sie, die Briten und die Vietnamesen sind die einzigen Zivilisationen mit Zugriff auf mehr Klostertechnologien der Imperialzeit als der Ritterzeit."
+ ]
+}

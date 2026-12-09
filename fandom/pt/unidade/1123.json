@@ -1,0 +1,62 @@
+{
+ "tipo": "unidade",
+ "titulo": "Karambit Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Karambit_Warrior",
+ "visao": [
+  "O Guerreiro de Karambit é a unidade única dos Malaios em Age of Empires II HD: Rise of the Rajas. É uma unidade de infantaria baratíssima, rápida e frágil, que ocupa apenas meia vaga de população.",
+  "Os Guerreiros de Karambit podem ser melhorados para Guerreiros de Karambit de Elite na Idade Imperial.",
+  "Os Guerreiros de Karambit são o exemplo máximo de “quantidade acima de qualidade”. Custam muito pouco e ocupam apenas meia vaga de população por unidade. Além disso, movem-se mais rápido que a maioria das outras unidades de infantaria. Devem ser usados sempre em enxame, para compensar os pontos de vida baixíssimos. Mesmo assim, como ainda custam ouro, não é aconselhável produzir Guerreiros de Karambit em massa sem um objetivo certo e sem microgerenciamento adequado. Embora possam ser produzidos em grande quantidade, de forma alguma são descartáveis: têm ataque pior e ainda menos pontos de vida que os Guerreiros de Shotel, e custam três quartos do ouro de uma unidade da linha da Milícia. Mandá-los aos poucos contra um exército inimigo é um uso péssimo, pois serão eliminados com facilidade um a um.",
+  "Os Guerreiros de Karambit são uma excelente escolha para uma tática de ataque-relâmpago. Um grupo deles pode ser enviado a uma base inimiga desprotegida, matar alguns Aldeões e recuar rapidamente quando as tropas inimigas chegarem. Ao enviá-los a uma base inimiga, o jogador precisa garantir que não haja construções defensivas, unidades à distância ou cavalaria pesada por perto, porque os Guerreiros de Karambit morrem muito rápido quando atingidos. Nessa tática, vale notar que o Guerreiro de Karambit é afetado por Incêndio e ainda tem +1 de ataque contra Construções Padrão (apenas na versão de Elite), e que os Guerreiros de Karambit conseguem envolver estruturas com sua pura quantidade e causar destruição de “morte por mil cortes” nas construções inimigas, de preferência longe de estruturas defensivas. Espadachins sem custo de ouro e Elefantes de Batalha mais baratos (dependendo de vários fatores, como a fase da partida e os recursos disponíveis) podem ajudar a causar o máximo de estrago, pois têm atributos superiores e bônus de ataque contra construções.",
+  "Os Guerreiros de Karambit também funcionam bem como reforço de emergência. São criados muito rápido e podem ser produzidos em massa em pouquíssimo tempo. Isso significa que, se a base do jogador for atacada com Aríetes ou Trabucos e não houver outras unidades militares por perto para defendê-la, basta treinar um pequeno número de Guerreiros de Karambit e enviá-los para destruir as unidades de cerco invasoras. Contra Onagros ou Escorpiões, um grupo de Guerreiros de Karambit deve ser enviado em formação escalonada ou de flanco para reduzir o dano em área recebido. Contra Escorpiões, porém, a quantidade acima da qualidade trabalha contra eles.",
+  "Da mesma forma, um enxame de Guerreiros de Karambit, aproveitando a grande velocidade e o número, pode envolver unidades de infantaria leve e cavalaria leve para restringir seus movimentos e impedi-las de atacar unidades mais importantes, como Canhões. Combinada com arqueiros, essa tática pode causar dano desproporcional a unidades baratas e descartáveis que, de outro modo, poderiam causar problemas. O dano bônus contra a Infantaria de Choque também os torna particularmente mortais contra Guerreiros Águia, Lanceiros Montados de Fogo e Espadachins de Jian. Além disso, por causa dos atributos individuais fracos, do custo baixo e da alta velocidade, os Monges são ineficazes contra eles e serão facilmente sobrepujados.",
+  "Outros usos possíveis numa partida são a distração e o preenchimento de Aríetes. No primeiro caso, de forma parecida com a tática de ataque-relâmpago descrita acima, o jogador pode usar grandes grupos de Guerreiros de Karambit e, talvez, Cavalaria Ligeira (apesar de a cavalaria malaia estar entre as piores do jogo) para assediar uma posição inimiga sem guarda (de preferência uma com muitos Aldeões), a fim de provocar uma reação de pânico no outro jogador, por causa do número de unidades, e fazê-lo cometer um erro (por exemplo, um exército que atacaria um aliado próximo pode ser forçado a recuar). No segundo caso, os Guerreiros de Karambit conseguem preencher Aríetes rapidamente e economizar o tempo necessário para preparar um cerco, ou até viabilizar um bom ataque de Aríetes na Idade dos Castelos.",
+  "Um aspecto muitas vezes ignorado dos Guerreiros de Karambit é que eles têm um tamanho de colisão menor que o da infantaria comum: a maioria tem raio de 0,2 unidade, enquanto os Guerreiros de Karambit têm raio de 0,15. Isso permite que se agrupem mais firmemente e ajuda na busca de caminho, mas, por ficarem mais aglomerados, o dano em área é mais ameaçador para eles."
+ ],
+ "historia": [
+  "O karambit, ou kerambit, é uma faca curva de origem indonésia. Segundo o folclore local, o desenho do karambit foi inspirado na garra de um tigre. Concebido originalmente para a caça e para o trabalho agrícola, o karambit foi mais tarde transformado em arma. Seu desenho peculiar permite ao usuário mudar a distância de combate sem mover o corpo e desferir vários golpes com um único movimento do braço."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Inicialmente, os Guerreiros de Karambit de Elite tinham 2 de armadura de perfuração. Com o patch 5.3, a armadura de perfuração foi reduzida para 1.",
+    "Inicialmente, os Guerreiros de Karambit sem Elite tinham 5 de ataque base. Com o patch 5.5, passaram a ter ataque 6.",
+    "Inicialmente, os Guerreiros de Karambit de Elite tinham 8 de ataque base. Com o patch 5.7, passaram a ter ataque 7.",
+    "Inicialmente, os Guerreiros de Karambit custavam 25 de comida e 10 de ouro. Com o patch 5.8, passaram a custar 30 de comida e 15 de ouro."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Rastreamento removido; em vez disso, toda a infantaria recebe +2 de Linha de Visão a partir da Idade Feudal.",
+    "Com a atualização 39284, os Guerreiros de Karambit custam 25 de comida e 15 de ouro."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Com a atualização 47820, o ataque dos Guerreiros de Karambit (Padrão/Elite) aumenta para 7/8."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, como novo bônus de civilização, as tecnologias de armadura da infantaria passam a ser gratuitas."
+   ]
+  }
+ ],
+ "trivia": [
+  "Os Guerreiros de Karambit são as unidades mais baratas de todas (em recursos brutos), custando apenas 40 recursos.",
+  "O Guerreiro de Karambit é a primeira unidade a ocupar apenas meia vaga de população e, por consequência, a primeira a ocupar uma vaga de população diferente de 1. A partir de The Last Chieftains, os Aldeões e Monges bengalis ocupam 0,9 de população depois de pesquisada sua tecnologia única da Idade Imperial, Maaiana; as unidades montadas georgianas ocupam 0,8 de população depois de pesquisada sua tecnologia da Idade Imperial, Cavalaria Aznauri; e os Arqueiros Tupi da civilização Tupi ocupam meia vaga.",
+  "Com 30, o Guerreiro de Karambit (sem Elite) tem o menor número de pontos de vida entre todas as unidades militares, empatado apenas com o Arqueiro e o Escaramuçador.",
+  "O Guerreiro de Karambit, o Guerreiro de Shotel e o Sacerdote Guerreiro são as únicas unidades do jogo que atacam com duas armas ao mesmo tempo.",
+  "A unidade segura o karambit em empunhadura de martelo, que é a empunhadura errada para guerreiros tradicionais. Nas artes marciais tradicionais, a lâmina fica na parte de baixo do punho, curvando-se para a frente, mas ocasionalmente para trás.",
+  "O karambit exibido no jogo tem quase o tamanho de um antebraço humano. Na vida real, porém, o karambit é muito menor, com apenas o tamanho de uma palma da mão.",
+  "A versão de elite desta unidade tem trajes que misturam vestimentas de guerra sínicas e do Sudeste Asiático continental:",
+  "A saia lateral ou proteção de coxa parece vir de armaduras chinesas, mongóis ou vietnamitas; algumas representações de armaduras birmanesas também são semelhantes.",
+  "As correias do peito lembram as vestimentas khmer retratadas em Angkor Wat. Uma reconstituição moderna de guerreiros do Sião ou da Tailândia também as tem.",
+  "As ombreiras ou o manto lembram as ombreiras birmanesas ou siamesas.",
+  "O elmo parece ter sido tirado do elmo chinês de asa de fênix, com alguma semelhança com certos elmos vietnamitas.",
+  "O conceito de jogabilidade dos Guerreiros de Karambit foi muito provavelmente inspirado nos Zerglings, uma unidade icônica de StarCraft. Como os Guerreiros de Karambit, os Zerglings são muito baratos e ocupam apenas meia vaga de população. Diferentemente dos Guerreiros de Karambit, porém, os Zerglings podem ser criados nas fases bem iniciais da partida e usados em ataques extremamente precoces, enquanto os Guerreiros de Karambit só podem ser treinados em Castelos, que só estão disponíveis em fases mais avançadas."
+ ]
+}

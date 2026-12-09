@@ -1,0 +1,45 @@
+{
+ "tipo": "civ",
+ "titulo": "Muisca",
+ "url": "https://ageofempires.fandom.com/wiki/Muisca",
+ "visao": [
+  "Muisca, Age of Empires II: Definitive Edition - The Last Chieftains ile oyuna eklenen bir Güney Amerika medeniyetidir. İspanyol fethi sırasında kuzey Andlar'ın en dikkat çekici medeniyetini oluşturan, bugünkü Kolombiya'daki Muisca konfederasyonlarına dayanır. Okçulara, daha doğrusu yaya okçulara ve Keşişlere odaklanırlar."
+ ],
+ "bonus": [
+  "#uu",
+  "Guecha Savaşçısı: Ölümü yakındaki Guecha Savaşçılarını iyileştiren Mızrakçı.",
+  "Tapınak Nöbetçisi: Savaşta kaldığı süre uzadıkça daha hızlı saldıran ağır piyade.",
+  "#ut",
+  "Bitkisel Tedavi: Okçu ve Champi Öncüsü hatları %15 daha hızlı hareket eder.",
+  "Huaracas: Sapancılar +1 menzile sahiptir ve %50 daha hızlı eğitilir.",
+  "#cb",
+  "Bir sonraki çağa geçmek -%50 altına mal olur.",
+  "Yerleşimler -%33 maliyetlidir ve 3 kare içindeki müttefik insan birimlerini Karanlık/Feodal/Kale/İmparatorluk Çağı'nda dakikada 5/10/15/15 CP iyileştirir.",
+  "Champi Öncüsü hattı ve Okçuluk Binası birimleri Feodal/Kale/İmparatorluk Çağı'nda +1/2/3 yakın dövüş zırhına sahiptir.",
+  "Keşişler inancını %100 daha hızlı geri kazanır.",
+  "Kervan ve Loncalar bedavadır.",
+  "#tb",
+  "Doğal altın kaynakları (Tilkiler, Altın Madenleri, İstiridyeler ve Balinalar) %15 daha uzun dayanır."
+ ],
+ "historia": [
+  "Muisca (Chibcha olarak da bilinir), aslen doğu Kolombiya'nın dağ ovalarında yaşayan, bugünkü başkent Bogotá'yı da içeren bir toprakta bulunan yerli bir kabiledir. Modern hafızada Muiscalar en çok El Dorado efsanesiyle ilişkileriyle ünlüdür: gelecekteki şeflerini altın tozuyla kaplayıp Guatavita Gölü'nün ortasına götürdükleri bir ritüelleri vardı. Bu göle maddi adaklar da sunarlardı; bu da El Dorado efsanesini daha da körükledi. Muiscalarla karşılaştıktan sonra İspanyollar, bulunmayı bekleyen büyük bir altın şehir olduğuna inanarak birçok sefer gönderdi. İspanyollar MS 1537'de gelmeden önce Muiscalar yaylalarda gelişiyordu. Bu medeniyete ait en eski kanıtlar kabaca MS 600 civarına dayanır. El Dorado efsanesinin de gösterdiği gibi Muiscalar karmaşık altın işçiliği ve seramik sanatıyla biliniyordu. Sogamoso'daki güzel Güneş Tapınağı gibi yerlerde uyguladıkları güçlü bir dinî gelenekleri vardı. Tarımda başlıca ürünleri mısır, patates, fasulye ve acı biberdi. Muiscalar ayrıca çeşitli meyve ve sebzelerin yanı sıra tütün ve pamuk yetiştirdi ve büyük tuz yataklarını işletti. Muiscalar iki büyük bölgeye ayrılmıştı: kuzey bölgesi Hunza olarak adlandırılıyor ve Zaque tarafından yönetiliyordu; güney bölgesi ise Muyquytá olarak adlandırılıyor ve Zipa tarafından yönetiliyordu. Askerî tarih açısından Zipa ve Zaque sürekli çatışma içindeydi. Zipa Saguamanchica ile Zaque Michuá arasında kaydedilen en eski ve en büyük savaşlardan biri MS 1490'da Chocontá'da yaşandı ve her iki hükümdar da öldü. İki grup arasındaki çatışma, İspanyollar gelip ikisini de ezene kadar sonraki elli yıl boyunca sürdü. Elit Muisca askerlerine Guecha savaşçıları denirdi. Bu adamlar askerî zaferlerle önemli sosyal statü kazanabiliyor, büyük zaferlerden sonra bazen kendi beyliklerini ödül olarak alıyordu. Çeşitli silahlar taşırlardı, ancak çatışmada genellikle cirit kullanıyor, savunma için de uzun kalkanlar taşıyorlardı. Guecha savaşçısıyla ilişkili belki de en benzersiz gelenek, ölü Guecha savaşçılarının mumyalanmasıdır. Diğer askerler bu mumyaları savaşa taşır, ölü savaşçının bedeninin taşıyıcılarına savaşta güç, hiddet ve yiğitlik verebileceğine inanırdı. İspanyollar MS 1537'de geldiğinde Kolombiya dağ ovalarında kabaca 500.000 Muisca yaşıyordu. Zümrüt ve altın arayan İspanyollar, Zipa ile ilk olarak Nemocón'daki bir tuz madeninde karşılaştı ve orada 600 kişilik bir orduyu kesin biçimde yendi. Ardından dikkatlerini Zaque'ye, Quemuenchatocha adlı bir adama çevirdiler. O, İspanyolları krallığının dışında tutmak için rüşvet vermeye çalıştı, ama boşunaydı. İspanyollar Quemuenchatocha'yı Hunsa'daki sarayında altın ve mücevherlerle süslenmiş halde otururken buldu. Onu sorguladılar, servetinin geri kalanının yerini aradılar, ama Quemuenchatocha nerede gizlendiğini söylemeyi reddetti. Quemuenchatocha o yıl içinde öldü ve İspanyollar Muisca krallığının kayıp şehri El Dorado'yu boşuna aramaya bıraktı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "177723 güncellemesiyle Yerleşim indirimi medeniyet bonusu %25'ten %33'e çıkarıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Muisca medeniyet simgesi, onlara atfedilen seramik bir başa benzer.",
+  "Arayüz görseli, Muisca yapımı altın, kuş biçimli bir kolye gösterir.",
+  "Muisca Dünya Harikası, Muisca halkının en kutsal tapınaklarından biri olan Sogamoso'daki Güneş Tapınağı'nın, Kolombiyalı antropolog Eliécer Silva Celis tarafından yaratılan modern bir yeniden inşasına benzer.",
+  "Muisca Kalesi geleneksel Muisca bohío kulübelerine dayanır.",
+  "İspanyollar tarafından fethedilmelerinin ardından Muisca konfederasyonlarının toprakları, İspanyol sömürge Yeni Granada Krallığı'nın çekirdeği oldu; bu krallık da İspanya'dan bağımsızlık kazanınca Age of Empires III: Definitive Edition'da yer alan Gran Kolombiya cumhuriyetine dönüştü.",
+  "Muisca, Age of Empires II'de yer alıp Age of Empires III'te yer almayan tek Kızılderili medeniyetidir.",
+  "Muiscalar, The Age of Kings'ten bu yana eklenen ve tüm ekonomik teknolojilere erişimi olan üçüncü medeniyettir.",
+  "Muiscalar, İspanyollarla temas sırasında tahmini en az 500.000 nüfusla oyundaki tüm medeniyetler arasında potansiyel olarak en küçük tarihî nüfusa sahiptir."
+ ]
+}

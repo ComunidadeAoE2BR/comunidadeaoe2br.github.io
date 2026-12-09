@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Iron Pagoda (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Iron_Pagoda_(Age_of_Empires_II)",
+ "visao": [
+  "O Pagode de Ferro é a unidade única dos Jurchéns em Age of Empires II: Definitive Edition - The Three Kingdoms. É uma unidade de cavalaria pesada que pode ser treinada no Castelo assim que a Idade dos Castelos é alcançada.",
+  "Os Pagodes de Ferro podem ser aprimorados para Pagodes de Ferro de Elite na Idade Imperial.",
+  "O Pagode de Ferro é uma unidade de cavalaria pesada, assim como a linha do Cavaleiro, que os Jurchéns não possuem. É treinado em 14 segundos, o que está do lado mais rápido entre as unidades únicas de cavalaria. Considerando o tempo de treinamento de 30 segundos da linha do Cavaleiro, vê-se que uma produção de Pagode de Ferro no Castelo gera mais unidades que duas produções de Cavaleiro no Estábulo. Os Jurchéns não têm nenhuma unidade de cavalaria pesada no Estábulo, então treinar Pagodes de Ferro para cumprir esse papel é de suma importância. Os Pagodes de Ferro custam +20 de comida e -20 de ouro em comparação com a linha do Cavaleiro, o que dá o mesmo total de recursos, mas muito mais inclinado para a comida. Isso os torna difíceis de sustentar no início da Idade dos Castelos, considerando também a exigência do Castelo, mas muito mais fáceis de treinar nas fases finais do jogo.",
+  "Os Pagodes de Ferro e os Pagodes de Ferro de Elite têm uma habilidade única de bloquear ataques corpo a corpo a cada 40 e 30 segundos, respectivamente. Há diferentes maneiras de pensar nessa habilidade. Uma delas é imaginar que os Pagodes de Ferro ganham pontos de vida extras iguais ao dano causado pela unidade inimiga. Isso os torna relativamente mais fortes contra unidades de dano alto do que contra unidades de dano baixo. Outra maneira é pensar que o Pagode de Ferro executa uma rodada de seu ataque antes da unidade inimiga. Assim, ele fica relativamente mais forte contra unidades com poucos pontos de vida. No entanto, a habilidade demora relativamente para recarregar, então não afetará mais que um golpe em uma batalha. Os Pagodes de Ferro vencerão confrontos corpo a corpo que de outra forma seriam parelhos, mas as unidades de contra diretas continuarão sendo contras diretos. Essa habilidade não funciona contra ataques de projéteis.",
+  "Seus atributos na Idade dos Castelos são muito mais comparáveis aos do Fidalgo, assim como os de outras unidades únicas de cavalaria pesada, como o Centurião e o Boiardo. Mesmo comparando com o Fidalgo, seus atributos não se alinham, com alguns sendo marginalmente melhores para uma unidade ou outra, e as diferenças mais importantes são +1 de Linha de Visão, -1/+1 de armadura e +0,05 de velocidade do Pagode de Ferro em relação ao Fidalgo, além de sua habilidade única de bloquear um ataque corpo a corpo. Embora essa habilidade não funcione contra ataques de projéteis, o Pagode de Ferro tem uma armadura perfurante a mais, o que o torna melhor contra arqueiros de qualquer forma. No entanto, nada disso funciona contra ataques corpo a corpo à distância, como os do Mameluco (que é um contra direto à unidade) e do Gbeto.",
+  "Na Idade Imperial, em comparação com o Paladino, a maioria dos atributos se alinha. Ambas as unidades têm a mesma Linha de Visão, tempo de recarga e armadura. Enquanto a diferença de pontos de vida na fase anterior era de apenas cinco, agora ela chegou a 20. O Pagode de Ferro de Elite tem -1 de ataque corpo a corpo em relação ao Paladino. Eles continuam mais rápidos, e a habilidade recarrega 20% mais rápido também. No entanto, a diferença mais importante nessa fase é que o aprimoramento para Pagode de Ferro de Elite é um pouco mais barato e muito mais rápido de pesquisar, como os aprimoramentos de Elite de outras unidades únicas de cavalaria. Além disso, como os aprimoramentos das unidades de contra direto, como o Cameleiro Pesado e o Alabardeiro, tornam o bônus de ataque muito mais forte, a habilidade do Pagode de Ferro de Elite anula mais do que a diferença de 20 pontos de vida. Os Pagodes de Ferro são extremamente vulneráveis à conversão por não terem nem Fé nem Heresia.",
+  "Para compensar seus contras comuns, os Pagodes de Ferro podem ser combinados com o Lanceiro ou o Lanceiro Montado de Fogo (que também se beneficiam do bônus de 25% de velocidade de ataque) contra Cameleiros e cavalarias mais fortes, enquanto o Granadeiro e a Carroça de Foguete podem lidar melhor com a infantaria e os Escaramuçadores. Como ambas as unidades causam dano amigo, um dos bônus de civilização dos Jurchéns ajuda a reduzi-lo em 50%. Até os Escaramuçadores do próprio jogador, que podem ser totalmente aprimorados, podem ser usados para lidar com Lanceiros e arqueiros complicados, como o Besteiro Genovês e o Arqueiro de Arco Composto."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "A habilidade do Pagode de Ferro (de Elite) recarrega em 60 (50) segundos e a cadência de tiro é 1,9.",
+    "Com a atualização 147949, a habilidade do Pagode de Ferro (de Elite) recarrega em 40 (30) segundos.",
+    "O aprimoramento para Pagode de Ferro de Elite custa 950 de comida e 750 de ouro. Com a atualização 147949, custa 950 de comida e 550 de ouro."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Com a atualização 162286, os Pagodes de Ferro (de Elite) têm cadência de tiro 1,728."
+   ]
+  }
+ ],
+ "trivia": [
+  "A velocidade de ataque base dos Pagodes de Ferro é menor que a de outras unidades de cavalaria sem cerco do jogo, com um tempo de recarga de 2,16 segundos; apenas os Konniks montados têm velocidade de ataque menor, com 2,4 segundos. No entanto, seu bônus de civilização, que faz todas as unidades montadas atacarem 25% mais rápido, leva o tempo de recarga a 1,73, melhor que o de outras unidades únicas de cavalaria (que ficam em 1,9), do mesmo modo que os Estribos elevam a velocidade de ataque dos Konniks montados para 1,8 segundo. Isso deixa o tempo de recarga muito próximo ao do Catafractário de Elite.",
+  "Com 80 de comida, o Pagode de Ferro tem o maior custo de comida entre as unidades de cavalaria pesada que não são elefantes. Ele divide o título, entre todas as unidades montadas que não são elefantes, com as linhas do Batedor a Cavalo e do Hussardo Magiar (esta última após pesquisar o Exército Corvínio).",
+  "As armas do Pagode de Ferro e do Pagode de Ferro de Elite no jogo parecem ser o zhanmajian (斩马剑) e o zhanmadao (斩马刀), literalmente \"espada corta-cavalo\" e \"sabre corta-cavalo\" em chinês, respectivamente. A diferença é que a lâmina do primeiro tem dois gumes, enquanto a do segundo tem apenas um.",
+  "No entanto, o zhanmajian/dao eram historicamente armas tradicionais chinesas usadas pela infantaria para combater a cavalaria, com um exemplo notável sendo seu uso pela infantaria Song contra o Pagode de Ferro da dinastia Jin."
+ ]
+}

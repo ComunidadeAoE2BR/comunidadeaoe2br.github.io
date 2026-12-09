@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hussite Wagon",
+ "url": "https://ageofempires.fandom.com/wiki/Hussite_Wagon",
+ "visao": [
+  "A Carroça Hussita é a primeira unidade única dos Boêmios em Age of Empires II: Definitive Edition - Dawn of the Dukes. É uma arma de cerco de pólvora com muitos pontos de vida e armadura perfurante, e com a habilidade de proteger as unidades atrás dela, reduzindo pela metade o dano dos projéteis inimigos que atravessam a Carroça Hussita.",
+  "Carroças Hussitas podem ser melhoradas para Carroças Hussitas de Elite na Idade Imperial.",
+  "A Carroça Hussita pode ser vista como uma 'torre móvel', com sua alta armadura perfurante e a habilidade de proteger unidades contra danos. Para facilitar isso, ao selecionar um grupo misto de unidades que as inclua e colocá-las em formação, as Carroças Hussitas sempre ficam à frente das outras unidades à distância, mas atrás das unidades corpo a corpo. Só por essa habilidade, a unidade foi pensada para ser um bom par para as unidades à distância boêmias, pois serve de proteção contra ataques à distância. A formação de unidades \"Caixa\" é útil para abrigar unidades atrás de Carroças Hussitas (um dos únicos casos realmente úteis, se não o único, dessa formação pouco usada).",
+  "Embora tenham um nome de som parecido com o da Carroça de Guerra coreana, elas não são classificadas como Arqueiros nem como Cavalaria. Portanto, não sofrem dano bônus de Alabardeiros, Cameleiros Pesados ou Escaramuçadores de Elite.",
+  "Principalmente para jogadores mais experientes, a habilidade da Carroça Hussita pode ser difícil de aproveitar numa partida real, por causa da falta intencional de micro que ela exige, além de sua natureza sacrificável, dado o custo relativamente alto. Além disso, a Carroça Hussita costuma atrair o fogo das unidades inimigas por causa de sua posição, então a habilidade pode ser desnecessária. Na prática, ela funciona como um análogo de um Escaramuçador ou de um aríete, absorvendo o fogo inimigo, em vez de ser uma causadora de dano dedicada por mérito próprio. No geral, embora possa ser útil contra unidades à distância, a Carroça Hussita de modo algum é uma parte necessária do exército boêmio no fim do jogo.",
+  "A Carroça Hussita pode ser enviada à base inimiga para assediar a economia. Com sua alta durabilidade, o inimigo precisa investir para lidar com ela, e os problemas de ataque da unidade são menos perceptíveis contra Aldeões. Várias carroças podem paralisar completamente a economia do inimigo por um curto período. Porém, os Aldeões ganharam um bônus de +6 contra Carroças Hussitas na atualização The Mountain Royals, passando de 2 para 8 de dano por ataque contra elas. Com o enfraquecimento combinado dos pontos de vida e dos valores de ataque da Carroça Hussita, é aconselhável não enfrentar um rush defensivo de Aldeões. A interrupção econômica pode valer a pena se conseguir se arrastar por algum tempo, mas, para um oponente que produz Aldeões em 4 ou mais Centros da Cidade, o dano pode ser mitigado rapidamente, o que significa que provavelmente haverá prejuízo líquido, devido ao alto custo tanto de melhorar quanto de colocar em campo as Carroças Hussitas. Fique de olho nas carroças para tirar o máximo proveito delas."
+ ],
+ "historia": [
+  "Uma carroça de guerra europeia medieval foi desenvolvida nas Guerras Hussitas por volta de 1420 pelas forças hussitas que se rebelaram na Boêmia. Era uma carroça pesada com laterais protetoras dotadas de seteiras e grande poder de fogo, vindo de um canhão ou de uma força de artilheiros de mão, arqueiros e besteiros, apoiada por infantaria que usava lanças, piques e mangais. Grupos delas podiam formar obras defensivas, mas também eram usadas como pontos fortes de formações ou como poder de fogo em movimentos de pinça. Esse uso precoce da pólvora e as táticas inovadoras ajudaram uma infantaria composta em grande parte por camponeses a repelir os ataques das forças maiores de cavaleiros montados do Sacro Império Romano-Germânico.",
+  "Depois das Guerras Hussitas, elas continuaram em uso como a arma tática especial dos mercenários boêmios, que se impunham contra cavaleiros e soldados de infantaria."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Com a update 56005:",
+    "Carroças Hussitas reduzem corretamente o dano de ataques em área (dano de explosão) e de ataques de Escorpião.",
+    "A velocidade de movimento é reduzida (0,85 → 0,8).",
+    "O bônus de ataque do Canhão borgonhês passa a aumentar corretamente o dano causado contra Carroças Hussitas.",
+    "Carroças Hussitas têm um novo gráfico de projétil para diferenciá-las melhor dos projéteis da Manganela."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a update 61321, Carroças Hussitas passam a resistir a ataques que ignoram armadura de forma semelhante aos prédios."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Com a update 87863, o atraso de quadros da Carroça Hussita diminui de 30 para 20.",
+    "Com a update 93001, Carroça Hussita (de Elite):",
+    "Pontos de vida reduzidos de 200 (250) para 180 (230).",
+    "Ataque reduzido de 17 (20) para 11 (13).",
+    "Número de projéteis secundários aumentado de 3 para 5.",
+    "Ataque do projétil secundário aumentado de sempre 2 (ignora armadura) para 4 (6) perfurante (afetado pela armadura), com bônus de +3 contra Todos os Prédios e +3 contra Aríetes.",
+    "Todos os projéteis são disparados ao mesmo tempo."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Com a update 99311, os pontos de vida da Carroça Hussita são reduzidos de 180 para 160, o ataque é reduzido de 11 para 10, e o tempo de treinamento aumenta de 21 segundos para 26 segundos."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a update 125283, o tempo de treinamento da Carroça Hussita aumenta de 26 segundos para 30 segundos."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a update 153015, o dano do projétil secundário da Carroça Hussita (de Elite) é reduzido de 4 (6) para 3 (5)."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a update 185872, o custo da Carroça Hussita (de Elite) aumenta de 110 de madeira e 70 de ouro para 110 de madeira e 80 de ouro."
+   ]
+  }
+ ],
+ "trivia": [
+  "A Carroça Hussita não tem nenhum animal de tração para puxá-la.",
+  "Em Age of Empires III, elas aparecem como a Carroça de Guerra alemã, além da unidade mercenária Carroça Fortificada.",
+  "Junto com o Elefante Balista, a Carroça Hussita é a única arma de cerco à distância que não tem alcance mínimo.",
+  "Junto com o Rabadoquim, a Carroça Hussita é a única unidade única do Castelo que não pode ser curada por um Monge.",
+  "A Carroça Hussita é uma das duas únicas unidades à distância cujos projéteis têm tamanhos diferentes (a outra é o Lou Chuan de Wu com Tigre Sentado). O projétil principal é quase tão grande quanto um projétil individual do Onagro, enquanto os projéteis adicionais são quase tão grandes quanto os do Canhoneiro de Mão.",
+  "Ao contrário da linha da Manganela ou dos Rabadoquins, que têm a classe de unidade \"Cerco\", a Carroça Hussita tem a classe de unidade \"Balista\" (semelhante à linha do Escorpião). As unidades da IA são programadas para desviar de projéteis de unidades de \"Cerco\", como Manganelas e Canhões, mas não desviam dos ataques de unidades \"Balista\", como Escorpiões e Carroças Hussitas.",
+  "Embora superficialmente parecida, a Carroça de Guerra coreana é uma arqueira montada, e não uma unidade de cerco.",
+  "Veículos semelhantes, usados como fortificações defensivas móveis, apareceram na Rússia, na China e no Império Otomano entre os séculos XV e XVII."
+ ]
+}

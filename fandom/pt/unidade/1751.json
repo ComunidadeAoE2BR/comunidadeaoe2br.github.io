@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Shrivamsha Rider",
+ "url": "https://ageofempires.fandom.com/wiki/Shrivamsha_Rider",
+ "visao": [
+  "O Cavaleiro com Shrivamsha é uma das três unidades únicas dos Gurjares em Age of Empires II: Definitive Edition - Dynasties of India. Pode ser treinado no Estábulo quando a Idade dos Castelos é alcançada. É uma unidade de cavalaria veloz que consegue \"esquivar\" de projéteis inimigos, o que é representado como uma segunda barra de vida regenerativa, que precisa ser esgotada abaixo de certo nível antes que a própria unidade sofra dano. A segunda barra de vida se regenera mesmo durante o combate, mas só protege contra ataques de projéteis; ataques corpo a corpo a ignoram por completo. É forte contra arqueiros e fraco contra Piqueiros e Cameleiros.",
+  "Cavaleiros com Shrivamsha podem ser melhorados para Cavaleiros com Shrivamsha de Elite na Idade Imperial.",
+  "A mecânica de esquiva do Cavaleiro com Shrivamsha é seu principal atrativo. Cada projétil que ele evita consome uma parte do medidor de escudo (20% para o não Elite, cerca de 14% para o de Elite); se o Cavaleiro com Shrivamsha não tem uma quantidade suficiente do medidor de escudo e sofre um golpe à distância, o ataque causa dano a ele. Caso contrário, não importa a força do projétil, o dano é totalmente anulado. Isso vale para ataques de projétil que causam dano perfurante ou corpo a corpo, mas não vale contra ataques à distância sem projétil, como os de Kamayuks ou Lanceiros das Estepes. Diante de grande número de unidades à distância, a mecânica de esquiva do Cavaleiro com Shrivamsha pode ser sobrepujada pelo puro volume de projéteis, mas um grande grupo de cavaleiros ainda se sai muito bem contra a maioria das unidades à distância. Chu-Ko-Nu e Quipchacos, que disparam vários projéteis, conseguem sobrepujar rapidamente a mecânica de esquiva, principalmente se essas unidades estiverem em massa. Besteiros Genoveses e Arqueiros Tupi com Curare são extremamente mortais contra eles depois que a mecânica de esquiva se esgota.",
+  "Se não conseguir usar a mecânica de esquiva, porém, o Cavaleiro com Shrivamsha é decepcionante, pelos atributos medíocres para o custo. Cameleiros são seus piores inimigos, e Alabardeiros são muito custo-efetivos contra eles, então o Cavaleiro com Shrivamsha deve evitar lutar contra essas unidades sempre que possível. Eles também contam como unidade única, então Samurais causam dano bônus a eles. Também perdem de forma custo-efetiva para Cavaleiros, mas os Camelos dos Gurjares dão conta deles facilmente. Em geral, os Cavaleiros com Shrivamsha devem evitar unidades corpo a corpo, devido aos atributos medíocres e à falta de armadura corpo a corpo base. Felizmente, graças à alta velocidade, eles conseguem facilmente fugir de praticamente qualquer coisa que não queiram enfrentar.",
+  "Graças à mecânica de esquiva e ao dano aceitável (apesar de não terem Alto-Forno), os Cavaleiros com Shrivamsha dão aos Gurjares mais uma boa unidade de ataques-surpresa. Os Shrivamshas não precisarão se preocupar tanto com torres defensivas, embora Centros da Cidade e Castelos possam sobrepujar a mecânica de esquiva por causa dos vários projéteis.",
+  "O Cavaleiro com Shrivamsha é a segunda unidade terrestre mais rápida (superado apenas pelo Batedor a Cavalo Cumano na Idade Imperial), o que lhe dá uma enorme vantagem ao fugir de lutas desfavoráveis, fazer ataques-surpresa, perseguir Arqueiros Montados em fuga e (principalmente) alcançar Carroças de Comércio.",
+  "Ao enfrentar a investida e o ataque de lentidão do Cavaleiro Boleador, o escudo do Shrivamsha não só anula o ataque deles, como também o efeito de lentidão e o ataque de investida."
+ ],
+ "historia": [
+  "A raça especial de cavalos \"Shrivamsha\" foi dada de presente por um chefe gurjara ao rei Mihira Bhoja, da dinastia Gurjara-Pratihara, e era descrita como capaz de atravessar com facilidade mares de areia."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "No lançamento, Cavaleiros com Shrivamsha (de Elite) podiam esquivar de 5 (7) projéteis em 15 segundos. Com a update 66692, podem esquivar de 5 (7) projéteis em 20 segundos. Como correção de bug, Cavaleiros com Shrivamsha (de Elite) agora conseguem esquivar do dano de explosão próximo dos projéteis.",
+    "No lançamento, a melhoria para Cavaleiro com Shrivamsha de Elite custava 800 de comida e 600 de ouro. Com a update 66692, custa 850 de comida e 500 de ouro.",
+    "Com a update 73855, Cavaleiros com Shrivamsha não conseguem mais bloquear o dano em área de unidades próximas.",
+    "No lançamento, Cavaleiros com Shrivamsha (de Elite) custavam 70 de comida e 20 de ouro. Com a update 81058, custam 70 de comida e 30 de ouro.",
+    "No lançamento, Cavaleiros com Shrivamsha (de Elite) tinham tempo de recarga de 1,75. Com a update 81058, têm tempo de recarga de 2 (1,9)."
+   ]
+  }
+ ],
+ "trivia": [
+  "Com 1,76 de velocidade quando Pecuária é pesquisada, o Cavaleiro com Shrivamsha é praticamente a unidade terrestre mais rápida (teoricamente a segunda mais rápida) do jogo.",
+  "A mecânica de \"esquiva\" do Cavaleiro com Shrivamsha é muito parecida com a mecânica de \"escudo\" das unidades Protoss de Starcraft e das unidades com escudo em Star Wars Galactic Battlegrounds, em que a unidade absorve o dano recebido com uma barra de vida separada antes de sofrer dano de verdade, quando essa barra separada se esgota.",
+  "A arma do Cavaleiro com Shrivamsha é um bhuj, ou faca-machado indiana.",
+  "O escudo do Cavaleiro com Shrivamsha é um dhal indiano (escudo), que pode ser visto no ícone da civilização gurjara.",
+  "Originalmente, ao combinar o bônus de civilização dos Gurjares de 50/40% de bônus de ataque para unidades montadas com o bônus de equipe dos Hindustânis de +2 de bônus de ataque na Cavalaria Ligeira e nas unidades de Camelo, o bônus de civilização é aplicado primeiro, então o cálculo é (0 ∗ 1.5) + 2 = 2 {\\displaystyle (0*1.5)+2=2} ou (0 ∗ 1.4) + 2 = 2 {\\displaystyle (0*1.4)+2=2} [e não (0 + 2) ∗ 1.5 = 3 {\\displaystyle (0+2)*1.5=3} ou (0 + 2) ∗ 1.4 = 3 {\\displaystyle (0+2)*1.4=3}].",
+  "Agora, como o bônus é escalonado a partir da Idade Feudal, o bônus de equipe é aplicado primeiro, mas, como o aumento de ataque por Era é menor que 0,5, o ataque nunca aumenta."
+ ]
+}

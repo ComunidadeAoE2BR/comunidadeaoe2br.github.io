@@ -1,0 +1,133 @@
+{
+ "tipo": "civ",
+ "titulo": "Persians (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Persians_(Age_of_Empires_II)",
+ "visao": [
+  "Les Perses sont une civilisation du Moyen-Orient dans Age of Empires II: The Age of Kings, inspirée de divers États perses comme la dynastie safavide, l'Empire sassanide, plusieurs cités-États sogdiennes et l'Empire samanide. Ils misent sur la cavalerie.",
+  "Les Perses ont reçu une refonte avec la sortie de The Mountain Royals, ce qui en fait la deuxième civilisation à en bénéficier (la première étant les Indiens). Contrairement à la refonte des Indiens, celle des Perses n'était pas une scission de civilisation, mais une refonte de certaines de leurs mécaniques de jeu fondamentales.",
+  "Les Perses sont une civilisation de cavalerie. Ils ont accès à des Hussards et à des Chameliers lourds entièrement améliorés et, bien qu'ils n'aient pas accès aux Paladins, ils peuvent améliorer leurs Cavaliers en Savarans, qui, comparés aux Paladins, ont plus d'armure et coûtent moins cher à améliorer. Leur lignée des Chevaliers est excellente avec +2 de dégâts contre les archers, ce qui est très utile vu la prédominance de la lignée des Arbalétriers pendant l'Âge des châteaux. Leur unité unique, l'Éléphant de guerre, est une unité situationnelle mais incroyablement forte, avec une grande attaque et une grande résistance.",
+  "Leurs Hallebardiers sont entièrement améliorables. Grâce à Kamandaran, leur lignée des Archers ne coûte pas d'or : les Arbalétriers perses deviennent des unités bon marché et jetables qui se marient bien avec la cavalerie, car les Arbalétriers peuvent contrer les Chameliers et les Hallebardiers. En plus des Arbalétriers de masse, ils ont aussi des Canonniers à main tout à fait corrects. Ils ont également accès aux Béliers de siège et aux Canons à bombarde à l'Atelier de siège, mais n'ont pas d'Experts de siège, ce qui s'équilibre globalement.",
+  "Leur économie est tout simplement excellente ; ils ont toutes les améliorations économiques, ainsi qu'une avance au départ avec +50 de nourriture et +50 de bois donnés au début de la partie. Tout cela est encore renforcé par leurs Forums et leurs Ports qui travaillent plus vite, ce qui leur donne aussi de l'avance en Villageois et en Navires de pêche sur leurs adversaires, et se traduit par des avantages de production économique et militaire. Le bonus de leurs Ports leur donne aussi une solide marine en début de partie. À l'Âge impérial, ils peuvent construire le Caravansérail, un bâtiment économique qui soigne et accélère les Charrettes de commerce alliées proches.",
+  "Cependant, les Perses ont quelques faiblesses. Leur infanterie lourde, à savoir la lignée des Miliciens, est désastreuse en fin de partie faute de l'amélioration Fantassin à épée à deux mains. Leur lignée des Archers est faible au combat sans Brassard ni Arbalétrier lourd. L'absence de Brassard pénalise aussi leurs Tirailleurs, leurs Archers de cavalerie, leurs Châteaux et leurs Galions. Ces derniers souffrent aussi de l'absence de Chantier naval, ce qui leur donne une mauvaise marine en fin de partie.",
+  "Les défenses perses sont plutôt contrastées. Elles ont accès à Architecture, Projectile en feu, Hourds et à la technologie unique Citadelles, qui rend leurs Châteaux très forts, mais elles n'ont ni Donjons, ni Meurtrières, ni Tours de Bombarde, ni même Murs fortifiés.",
+  "Les Moines perses comptent parmi les plus faibles de toutes les civilisations, sans Rédemption, Sainteté ni Illumination. L'absence d'Hérésie est regrettable, car les Perses s'appuient sur des unités de cavalerie lourde coûteuses qui sont des cibles de choix pour la conversion : le Savaran et l'Éléphant de guerre. C'est pourquoi il est important de mêler des Hussards à la cavalerie lourde.",
+  "Dans l'ensemble, les Perses disposent d'un large choix d'unités de cavalerie fortes, soutenues par des avantages économiques."
+ ],
+ "bonus": [
+  "#uu",
+  "Éléphant de guerre : unité de cavalerie lente mais extrêmement puissante.",
+  "Savaran : amélioration unique du Cavalier, qui remplace le Paladin.",
+  "#ut",
+  "Kamandaran : le coût de la lignée des Archers passe de 25 de bois, 45 d'or à 50 de bois.",
+  "Citadelles : les Châteaux ont +4 d'attaque, +3 contre les Béliers de siège, +3 contre l'infanterie, et reçoivent -25 % de dégâts bonus.",
+  "#cb",
+  "Commencent la partie avec +50 de nourriture, +50 de bois.",
+  "Les Forums et les Ports ont le double de points de vie et travaillent 5 %/10 %/15 %/20 % plus vite à l'Âge sombre, à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial.",
+  "Tactiques parthes disponible à l'Âge des châteaux.",
+  "Peuvent construire des Caravansérails à l'Âge impérial.",
+  "#tb",
+  "La lignée des Chevaliers a +2 d'attaque contre les archers."
+ ],
+ "historia": [
+  "L'Empire perse existait depuis de nombreux siècles quand le Moyen Âge commença. Il avait été reconstitué après la conquête d'Alexandre au IVe siècle av. J.-C. et le morcellement de son empire aux siècles suivants. Les Perses combattaient les Romains depuis le IIIe siècle apr. J.-C.",
+  "L'Empire perse s'étendait de la Mésopotamie à l'Inde et de la mer Caspienne au golfe Persique, englobant les nations modernes de l'Irak, de l'Iran et de l'Afghanistan. Il combattit les Romains, puis les Byzantins, pour le contrôle de l'actuelle Syrie, de la Turquie, de la Palestine, d'Israël, de l'Égypte et de l'Arabie. La capitale de l'Empire perse était Ctésiphon, aujourd'hui appelée Bagdad. Aux IIIe et IVe siècles, les Romains firent plusieurs tentatives pour soumettre les Perses. En 364, un traité de paix fut signé entre les deux, ce qui permit aux Perses de consolider leur puissance à l'est et au nord. À partir du VIe siècle, les Perses se mirent à attaquer l'Empire byzantin en Syrie, en Palestine, en Égypte et dans l'actuelle Turquie. La guerre entre les deux puissances connut des revirements. En 626, les Perses assiégèrent Byzance même sans succès, et les Byzantins purent envahir la Perse l'année suivante. La paix fut conclue entre les deux empires épuisés en 628. Les Perses n'étaient pas préparés à la fureur des Arabes musulmans au VIIe siècle. La dynastie sassanide de Perse prit fin au combat en 636. Les Perses n'avaient pas de capitale dotée de défenses comparables à celles de Constantinople. La conquête musulmane de la Perse fut achevée en 651."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Introduction de Mahouts."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Introduction de Huile bouillante."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Ajout de Meurtrières. Avec le correctif 4.8, Meurtrières est retirée de l'arbre technologique."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Les Éléphants de guerre non élite infligent désormais eux aussi des dégâts de piétinement (auparavant, seule la variante d'élite le faisait)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Huile bouillante est remplacée par Kamandaran, qui remplace le coût en or des archers à pied par un coût supplémentaire en bois.",
+    "Les Forums et les Ports travaillent 5 % plus vite à l'Âge sombre.",
+    "Avec la mise à jour 35584, le coût de Kamandaran passe de 200 de nourriture, 200 d'or à 400 de nourriture, 300 d'or.",
+    "Avec la mise à jour 36906, les Forums et les Ports ne travaillent plus +5 % plus vite à l'Âge sombre (comme avant la Definitive Edition)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 50292 :",
+    "Le coût de l'Éléphant de guerre passe de 200 de nourriture, 75 d'or à 170 de nourriture, 85 d'or.",
+    "Le temps d'entraînement de l'Éléphant de guerre passe de 31 à 25 secondes."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 81058, le bonus de ressources initial est reçu après la construction du premier Forum (ils le possédaient auparavant dès le départ)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863, le champ de vision de l'Éléphant de guerre (d'élite) passe de 4/5 à 7/8."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 95810, les Forums et les Ports travaillent de nouveau 5 % plus vite à l'Âge sombre.",
+    "Nouveaux bonus de civilisation :",
+    "Tactiques parthes disponible à l'Âge des châteaux.",
+    "Les unités montées reçoivent 5 d'or pour chaque unité militaire tuée.",
+    "Peuvent construire le Caravansérail à l'Âge impérial.",
+    "Mahouts est retiré et remplacé par Citadelles.",
+    "Introduction du Savaran. En conséquence, le Paladin est retiré.",
+    "La vitesse de l'Éléphant de guerre (d'élite) augmente de 33 % (0,6 → 0,8) (un peu plus que l'effet de Mahouts).",
+    "L'attaque de l'Éléphant de guerre (d'élite) contre tous les bâtiments augmente (7/10 → 30).",
+    "Le coût de l'amélioration Éléphant de guerre d'élite diminue de 1 600 de nourriture, 1 200 d'or → 1 350 de nourriture, 800 d'or.",
+    "Avec la mise à jour 99311 :",
+    "Le bonus de civilisation de la cavalerie qui génère 5 d'or par unité tuée est retiré.",
+    "Le bonus de dégâts du Savaran contre les archers diminue de 3 à 2.",
+    "Le temps de recherche de l'amélioration Savaran passe de 150 secondes à 160 secondes."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283, le niveau de résistance à la conversion de l'Éléphant de guerre (d'élite) passe de 0 à 2."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation perse s'inspire d'une représentation du simurgh, créature fantastique de la mythologie perse dotée des ailes d'un oiseau, de la tête d'un chien et des griffes d'un lion.",
+  "L'image de l'interface utilisateur dans la Definitive Edition montre le symbole du Faravahar, un symbole majeur du zoroastrisme, religion iranienne ancienne apparue vers le XVe siècle av. J.-C. et en déclin après la conquête arabe de la Perse au VIIe siècle apr. J.-C. Il est aussi utilisé par leur équivalent de civilisation dans Return of Rome. L'illustration d'avant la Definitive Edition représentait un carreau hexagonal portant un poème persan gravé, comme on en trouve à la Sırçalı Medrese en Turquie.",
+  "Avec The Mountain Royals, les Perses et les Sarrasins sont devenus les premières civilisations dont les deux technologies uniques d'origine ont été changées.",
+  "Avant que Citadelles ne remplace Mahouts, les Perses étaient la seule civilisation dont la technologie unique de l'Âge des châteaux coûtait plus cher que celle de l'Âge impérial.",
+  "Les Perses sont la seule civilisation qui ne peut pas améliorer son Fantassin à épée longue.",
+  "Avec les Jürchen, ils sont la première des deux civilisations qui ne peuvent pas améliorer la lignée des fantassins à épée au-delà du Fantassin à épée longue. La lignée des fantassins à épée jürchen s'arrête à l'Homme d'armes.",
+  "Les Perses, les Romains et les Jürchen sont les trois seules civilisations sans Fantassin à épée à deux mains. Les Romains ont à la place le Légionnaire, qui remplace à la fois le Fantassin à épée à deux mains et le Champion.",
+  "Dans la mise à jour 95810, les Perses ont reçu plusieurs changements majeurs. Les développeurs estimaient que, même si l'usage historique de la cavalerie lourde par les Perses était représenté dans le jeu, le Paladin de style européen n'était pas fidèle à la civilisation ; le Paladin a donc été remplacé par le Savaran. La raison de l'accès plus précoce à Tactiques parthes est la première attestation du tir parthe à la bataille de Carrhes, et la poursuite de l'héritage parthe par l'Empire sassanide jusqu'au début du Moyen Âge.",
+  "Avant Rise of the Rajas, les Perses étaient la seule civilisation ayant accès à toutes les unités et technologies de l'Écurie. Ils restent la seule civilisation avec un Hussard, un équivalent du Paladin (le Savaran) et un Chamelier lourd entièrement améliorés.",
+  "Les Byzantins ont aussi ces unités, mais n'ont ni Lignes de sang ni Haut fourneau. Par coïncidence, les deux civilisations ont des unités uniques de cavalerie.",
+  "Les héros suivants du Scenario Editor ont pour thème les Perses : Khosrow et Ismail (dont la forme plus ancienne est Shah Ismail). De plus, l'unité du Scenario Editor, le Cataphractaire sogdien, est associée à la civilisation perse dans le scénario de Boukhara, car les Perses sont la civilisation la plus proche pour représenter les cités-États sogdiennes dans le jeu.",
+  "Après que les Byzantins sont passés au style d'architecture méditerranéen dans la Definitive Edition, les Perses sont devenus la seule civilisation du Moyen-Orient ayant accès au Hallebardier et l'une des deux seules civilisations non européennes ayant accès au Paladin (l'autre étant les Coumans), avant que le Paladin ne soit remplacé par l'amélioration unique Savaran.",
+  "Les Perses partagent des caractéristiques similaires avec leur équivalent du premier jeu : une armée coûteuse composée de cavalerie lourde et d'Éléphants de guerre, avec une infanterie lourde médiocre et tout le reste moyen. Plus important encore, les deux versions des Perses n'ont pas la dernière technologie à distance pour les unités de leur Camp de tir à l'arc et manquent d'une amélioration ou d'une unité importante dans ce bâtiment (ici, les Perses d'Age of Empires II n'ont pas l'Arbalétrier lourd, tandis que leur équivalent du premier jeu n'a pas l'Archer sur char). Comme leur équivalent du premier jeu, les Perses sont un choix solide sur les cartes d'eau comme sur les cartes de terre, grâce à des bonus pour leur cavalerie et leur marine (ici, les Ports perses ont une vitesse de travail accrue).",
+  "Avant The Mountain Royals, les Perses étaient à égalité avec les Polonais (sans compter le bâtiment unique de ces derniers) pour le plus petit nombre de bonus de civilisation, avec deux.",
+  "Le bonus supplémentaire de 5 % de vitesse de travail des Forums et des Ports à l'Âge sombre, présent à la sortie de la Definitive Edition, a propulsé les Perses parmi les civilisations de « premier rang » sur les cartes nomades et hybrides, au point que la plupart des affrontements aux niveaux supérieurs des parties compétitives étaient des miroirs perses. Après la mise à jour 36906, ils ont perdu la vitesse de travail supplémentaire à l'Âge sombre et ne sont plus considérés comme les plus forts dans ces cadres, et ne sont donc plus très choisis sur les cartes ni hybrides ni nomades. Ils sont au contraire devenus l'une des civilisations les moins populaires sur les cartes terrestres dans la plupart des configurations. De plus, leur identité de civilisation de cavalerie a été éclipsée par la présence d'autres civilisations de cavalerie marquantes et d'unités uniques de cavalerie. Pour toutes ces raisons, de nombreux changements ont été apportés aux Perses dans The Mountain Royals pour les rendre plus populaires et plus viables, à savoir une nouvelle unité unique, deux nouveaux bonus, un nouveau bâtiment, une nouvelle technologie unique de l'Âge impérial, le retour de la vitesse de travail supplémentaire à l'Âge sombre et l'amélioration de l'Éléphant de guerre.",
+  "Les Perses sont la seule civilisation qui n'a accès qu'à deux technologies du Monastère à l'Âge des châteaux. Avec les Britanniques et les Vietnamiens, ils sont les seules civilisations ayant accès à plus de technologies du Monastère à l'Âge impérial qu'à l'Âge des châteaux."
+ ]
+}

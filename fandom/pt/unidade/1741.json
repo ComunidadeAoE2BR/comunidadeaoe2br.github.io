@@ -1,0 +1,34 @@
+{
+ "tipo": "unidade",
+ "titulo": "Chakram Thrower (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Chakram_Thrower_(Age_of_Empires_II)",
+ "visao": [
+  "O Lançador de Chakram é uma unidade única dos Gurjares em Age of Empires II: Definitive Edition - Dynasties of India, treinada no Castelo. É uma unidade de infantaria com ataque corpo a corpo à distância, que lança rajadas de discos de metal mortais. É eficaz contra grupos de unidades inimigas, pois seus chakrams causam dano a várias unidades em linha reta, como o Escorpião. Vale notar que, ao mirar um prédio, a unidade não causa dano de atravessamento.",
+  "Lançadores de Chakram podem ser melhorados para Lançadores de Chakram de Elite na Idade Imperial.",
+  "Com o forte foco dos Gurjares em cavalaria ligeira e unidades de camelo, a infantaria, especialmente a infantaria anticavalaria, como Alabardeiros e Kamayuks, pode se tornar um problema para eles. Os Lançadores de Chakram são a principal resposta dos Gurjares a grandes grupos de infantaria leve, capazes de atingir vários alvos em linha, como um Escorpião. Eles também vão bem contra Escaramuçadores de Elite. Se Hussardos, Hussardos Magiares e unidades de camelo são counters deles ou são countered por eles depende da situação. Eles são um pouco mais difíceis de lidar e devem ser enfrentados com os fortíssimos Cameleiros dos Gurjares.",
+  "O ataque base do Lançador de Chakram é, na verdade, bem baixo (semelhante ao de aríetes). Por não ter Alto-Forno, um Lançador de Chakram de Elite só consegue chegar a 6 de ataque, então o dano dele é bastante reduzido pela armadura corpo a corpo. No entanto, o jogador não deve se deixar enganar pelo dano de ataque baixo. Um grupo bem posicionado de Lançadores de Chakram pode causar um estrago enorme na infantaria inimiga mesmo que cada um cause só 1 de dano, pois as propriedades de atravessamento do chakram permitem atingir vários inimigos de uma vez. Em teoria, um grupo de 30 Lançadores de Chakram conseguiria demolir um grupo de tamanho semelhante de Cavaleiros Teutões de Elite totalmente melhorados (que têm 110 pontos de vida e 13 de armadura corpo a corpo) em apenas quatro golpes, desde que cada chakram arremessado consiga atingir cada Cavaleiro Teutão.",
+  "O Lançador de Chakram é uma das unidades que mais exigem micro no jogo, pois o uso eficaz da unidade requer que os chakrams consigam atravessar o maior número possível de unidades inimigas. Para isso, o jogador gurjara precisa posicionar seus Lançadores de Chakram de acordo e mantê-los agrupados, em vez de espalhados, e mirar inimigos em formações compactas, antes que o jogador inimigo perceba a ameaça e os espalhe numa formação escalonada.",
+  "O dano base baixo exige que os Lançadores de Chakram sejam produzidos em massa para serem eficazes; poucos deles não vão intimidar um grande grupo de infantaria. Por terem um tempo de criação relativamente longo para uma unidade única de infantaria, produzi-los em massa pode ser difícil, principalmente se os Gurjares perderem algum Castelo.",
+  "Como são infantaria sem armadura perfurante base, Arbalesteiros, Canhoneiros de Mão e Fundeiros darão cabo dos Lançadores de Chakram com facilidade, desde que fiquem fora do alcance deles. Além disso, como os Lançadores de Chakram têm no máximo 6 de alcance (embora o projétil percorra uma distância maior que esse alcance) e pouquíssimos pontos de vida, Onagros e Escorpiões vão abatê-los facilmente, embora sofram dano significativo se os Lançadores de Chakram conseguirem atingi-los. Além disso, unidades com muitos pontos de vida, como Elefantes de Batalha ou Paladinos, resistirão com facilidade ao baixo dano que os Lançadores de Chakram conseguem causar. Até Fidalgos comuns conseguem lidar com eles, pois sofrem apenas 1 de dano por disparo. Como os Cavaleiros com Shrivamsha absorvem todos os tipos de projéteis, eles também são muito bons contra Lançadores de Chakram. Felizmente, os excepcionais Cameleiros gurjares cobrem essa fraqueza contra cavalaria, enquanto os Cavaleiros com Shrivamsha cobrem a fraqueza contra arqueiros e armas de cerco.",
+  "Outra vantagem dos Lançadores de Chakram é a velocidade moderadamente boa; eles são tão rápidos quanto as unidades de Lanceiro dos Celtas. A comparação é apropriada, já que ambas as civilizações não têm Escudeiros. Unidades como Huscarls e Berserkers com Escudeiros e Guerreiros Águia sem Escudeiros ficam na mesma faixa de velocidade. A velocidade e o dano corpo a corpo dos Lançadores de Chakram significam que eles também são bastante eficazes contra armas de cerco inimigas vulneráveis, como aríetes e Trabucos.",
+  "Devido ao ataque base baixo dos Lançadores de Chakram e ao fato de os projéteis não causarem dano de atravessamento ao mirar estruturas, eles não são particularmente eficazes num papel anti-prédios, mesmo beneficiando-se de Incêndio. Felizmente, o Elefante Blindado dos Gurjares é excepcional contra prédios e pode compensar isso."
+ ],
+ "historia": [
+  "O chakram é uma arma de arremesso do subcontinente indiano. É circular, com a borda externa afiada e diâmetro de 12 a 30 centímetros (4,7 a 11,8 pol.).",
+  "... e eles têm algumas rodas de aço, que chamam de chakarani, de dois dedos de largura, afiadas por fora como facas e sem fio por dentro; e a superfície delas tem o tamanho de um prato pequeno. E cada um carrega sete ou oito delas, postas no braço esquerdo; e pegam uma e a põem no dedo da mão direita, e a fazem girar muitas vezes, e assim a arremessam contra os inimigos, e se atingem alguém no braço, na perna ou no pescoço, corta tudo. E com elas travam muitos combates e são muito hábeis no uso delas."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Originalmente, Lançadores de Chakram tinham 50% de dano de atravessamento, como as outras unidades. Com a update 73855, passou para 100%.",
+    "Originalmente, Lançadores de Chakram (de Elite) tinham 5 (6) de ataque. Com a update 73855, foi reduzido para 3 (4).",
+    "Com a update 73855, Lançadores de Chakram de Elite têm +1 de ataque contra Infantaria. Com a update 78174, recebem o +1 pretendido contra Condottieri."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Lançador de Chakram é a unidade única com menos tecnologias dentro da própria civilização, sem Escudeiros nem Alto-Forno como infantaria.",
+  "A arma chakram típica costuma ter um diâmetro externo de 12 a 30 cm, bem menor que o retratado no jogo e no ícone da unidade, que é ampliado para facilitar a visualização."
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "tipo": "civ",
+ "titulo": "Portuguese (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Portuguese_(Age_of_Empires_II)",
+ "visao": [
+  "Les Portugais sont une civilisation méditerranéenne introduite dans Age of Empires II HD: The African Kingdoms, inspirée du royaume du même nom, situé dans l'ouest de la péninsule Ibérique, voisin des Espagnols. Ils misent sur la marine et sur les unités à poudre.",
+  "Les Portugais apparaissent aussi dans Age of Empires III, où ils partagent avec leur équivalent d'Age of Empires II la caractéristique d'avoir de fortes unités à distance et une forte marine, avec une économie solide.",
+  "En tant que civilisation navale, les Portugais ont l'une des meilleures marines. Leurs navires sont plus résistants grâce à leur bonus de civilisation de +10 % de points de vie et au gain de +33 % de vitesse de création de Circumnavigation. De plus, leurs navires sont plus rentables, avec -20 % d'or, réduction qui s'étend au reste de leurs unités. Les Portugais ont aussi accès à la Caravelle, qui peut être un atout puissant dans les grands combats navals, car elle est capable d'endommager plusieurs navires à la fois.",
+  "Sur terre, les Portugais excellent par leur diversité et alignent une armée polyvalente. Ils ont toutes les technologies de la Forge et presque toutes celles de l'Université. Leurs archers à pied ont accès à toutes les technologies, leur infanterie ne manque que d'Écuyers, et leur cavalerie a toutes les technologies (sauf les dernières améliorations). Leur flexibilité est unifiée par leur réduction de -20 % d'or sur chaque unité militaire. Les unités à poudre méritent une mention spéciale chez les Portugais, car elles peuvent toutes être entièrement améliorées et reçoivent un compagnon d'armes avec le Ribaudequin ainsi qu'un important gain de précision avec Arquebuse. Leurs Moines sont très bons, il ne leur manque qu'Illumination. Là encore, la réduction d'or est bien utile, car ces unités consomment beaucoup d'or.",
+  "L'économie portugaise est forte aussi bien en début qu'en fin de partie. Au début, leurs cueilleurs génèrent 0,33 de bois par nourriture, ce qui renforce leurs réserves de bois précoces. Plus tard, ils ont la Feitoria, qui donne un filet continu de ressources. C'est un bâtiment très utile, avec de nombreux usages dans n'importe quel mode de jeu, surtout sur les cartes aux ressources limitées. De plus, les technologies des Portugais et de leurs alliés sont recherchées 25 % plus vite, ce qui leur permet de conserver une avance technologique sur les autres civilisations.",
+  "Cependant, les Portugais ont bien quelques faiblesses. Leur infanterie regrette amèrement les Écuyers, car elle perd ainsi un important bonus de vitesse. De plus, les Portugais n'ont pas les dernières améliorations de toutes leurs unités montées et de leurs armes de siège terrestres, à savoir qu'ils n'ont ni Hussard, ni Paladin, ni Arbalétrier monté lourd, ni Bélier de siège, ni Onagre de siège, ni Scorpion lourd. Ils n'ont même pas Tactiques parthes. Toutefois, l'absence de Scorpion lourd les gêne peu, car leur unité unique de Château remplit un rôle similaire. De plus, les Onagres avec Experts de siège et les Cavaliers entièrement améliorés sont corrects comme toujours, les Portugais bénéficiant même d'une réduction pour eux. Enfin, l'absence de Hourds et de Meurtrières limite respectivement le potentiel du Château et des Donjons.",
+  "Dans l'ensemble, les Portugais sont une civilisation très flexible avec une grande variété d'unités fortes. Leur puissance navale est exceptionnelle, tandis que leurs forces terrestres offrent beaucoup de polyvalence. Le plan de jeu sur terre doit consister à tirer parti de cette polyvalence."
+ ],
+ "bonus": [
+  "#uu",
+  "Ribaudequin : unité de siège à poudre qui remplit un rôle semblable à celui du Scorpion.",
+  "Caravelle : navire de guerre qui inflige des dégâts qui traversent les cibles, comme le Scorpion.",
+  "#ut",
+  "Circumnavigation : révèle toute la carte ; les navires sont entraînés +33 % plus vite.",
+  "Arquebuse : les unités à poudre peuvent suivre les cibles en mouvement.",
+  "#cb",
+  "Toutes les unités coûtent –20 % d'or.",
+  "Tous les navires ont +10 % de points de vie.",
+  "Les cueilleurs génèrent du bois en plus de la nourriture (0,33 de bois par nourriture).",
+  "#tb",
+  "Toutes les technologies (hors passages d'Âge) sont recherchées 25 % plus vite."
+ ],
+ "historia": [
+  "Comme celle de l'Espagne, l'histoire médiévale du Portugal peut se diviser en trois grands chapitres : l'expansion du royaume wisigoth après la désintégration de l'Empire romain, l'émergence de l'Ibérie islamique et la reconquête par les royaumes chrétiens d'Ibérie. C'est surtout au cours du troisième chapitre que les histoires du Portugal et de l'Espagne divergèrent, donnant deux cultures distinctes.",
+  "La Reconquista de la péninsule Ibérique fut lancée par Pélage, un noble wisigoth, qui se révolta avec succès contre les conquérants musulmans vers 722 apr. J.-C. Par cet acte, il fut le premier à rétablir une base chrétienne, à savoir le royaume des Asturies. Au cours des deux siècles suivants, les successeurs de Pélage étendirent leur domination sur la partie nord-ouest de la péninsule. En particulier, en 868 apr. J.-C., Vimara Peres conquit la ville de Portucale (l'actuelle Porto) et ses environs. En signe de gratitude, le roi Alphonse III le nomma comte de Portugal. Géographiquement isolé et, en tant que région frontalière, éloigné de la cour royale, le comté de Portugal jouissait d'un degré relativement élevé d'autonomie politique. Sur le plan culturel, le développement de la langue portugaise révéla une différence avec León, l'État successeur des Asturies, dont le comté était un vassal. En conséquence, le sentiment de leur identité propre stimula chez les Portugais le désir d'obtenir une indépendance de fait vis-à-vis de León. Elle fut finalement acquise entre 1128 et 1143 apr. J.-C., quand Alphonse Henriques se révolta contre sa mère, la comtesse de Portugal, et contre le roi de León. Au siècle suivant, les Portugais étendirent leur territoire plus au sud. Alphonse Henriques profita de l'effondrement du califat omeyyade d'al-Andalus pour réaliser d'importants gains territoriaux. Avec l'aide d'une armée de croisés de passage, il parvint à prendre la ville de Lisbonne en 1147 apr. J.-C. L'Algarve, la région la plus méridionale, fut finalement conquise en 1250, ce qui permit au Portugal de consolider ses frontières naturelles. Depuis lors, les limites du pays sont restées relativement stables. L'économie portugaise était traditionnellement axée sur la pêche et l'agriculture. De plus, le royaume possédait l'une des sources de cuivre et d'étain les plus riches de l'Europe médiévale. Avec l'incorporation de la région de l'Algarve, le vin et le sel purent être exportés vers l'Angleterre et la Flandre. À partir du XIVe siècle, le commerce, en particulier maritime, prit encore plus d'importance. Le roi Alphonse IV (1291 – 1357 apr. J.-C.) et l'infant Henri (1394 – 1460 apr. J.-C.) investirent tous deux massivement dans la marine portugaise et dans les missions d'exploration. Pour cette raison, l'infant Henri est largement considéré comme le principal instigateur de l'âge des Découvertes. Non seulement il supervisa le développement de la caravelle, un navire léger et rapide, mais il parraina lui-même de nombreuses expéditions vers le continent africain, jetant les bases de l'Empire portugais. L'immense réseau commercial créé par les missions d'exploration inaugura l'âge d'or du Portugal. Entre le XVe et le XVIe siècle, l'armée portugaise fut l'une des armées les plus avancées technologiquement au monde, faisant un usage intensif des armes à poudre. Cependant, la richesse acquise par le commerce servit aussi à financer des progrès dans les arts et les sciences. Des érudits et des artistes de toute l'Europe furent attirés au Portugal et y lancèrent une Renaissance portugaise unique. Pendant la majeure partie du début de l'époque moderne, le Portugal demeura une grande puissance économique, politique et culturelle."
+ ],
+ "changelog": [
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Ils ont accès à la lignée du Radeau de démolition.",
+    "Avec le correctif 4.8 :",
+    "Meurtrières est retirée de l'arbre technologique.",
+    "Le coût en bois des Feitorias est remplacé par un coût en pierre (250 de bois → 250 de pierre).",
+    "Le filet de nourriture et de bois des Feitorias augmente (0,7 de nourriture, 0,7 de bois → 0,8 de nourriture, 0,8 de bois par seconde) ; le filet de pierre diminue (0,45 de pierre → 0,25 de pierre par seconde).",
+    "La portée minimale des Ribaudequins augmente (0 (aucune) → 1) et leur bonus d'attaque anti-infanterie de +1 est retiré."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Arquebuse a un effet réduit sur les unités à poudre : le modificateur de vitesse est réduit de 75 %.",
+    "Avec le correctif 5.2, le modificateur de vitesse d'Arquebuse pour les Canons à bombarde et les Tours de Bombarde est retiré (il était de +0,5).",
+    "Avec le correctif 5.7 :",
+    "Le modificateur de vitesse d'Arquebuse pour les Canons à bombarde et les Tours de Bombarde est de +0,2.",
+    "Les dégâts des projectiles secondaires des Ribaudequins augmentent (1 → 2) à l'impact.",
+    "Cartographie est en pratique retirée du jeu (désormais recherchée automatiquement après la construction d'un Marché). Avant cette mise à jour, les Portugais l'obtenaient gratuitement dès l'Âge sombre. Cependant, le bonus d'équipe portugais partage toujours le champ de vision de tous les alliés dès le début des parties en équipe, alors que toutes les autres civilisations doivent construire un Marché pour partager le leur."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Avec la mise à jour 35584, le filet de ressources des Feitorias augmente (0,8 de nourriture, 0,8 de bois, 0,45 d'or, 0,25 de pierre → 1,6 de nourriture, 1,0 de bois, 0,7 d'or, 0,3 de pierre par seconde).",
+    "Avec la mise à jour 39284, leur réduction d'or sur les unités augmente (-15 % d'or → -20 % d'or).",
+    "Le coût de la Caravelle a été ajusté pour conserver un coût de 34 d'or après la réduction.",
+    "Avec la mise à jour 42848, nouveau bonus de civilisation : toutes les technologies sont recherchées 30 % plus vite."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Avec la mise à jour 47820, les projectiles secondaires ratés du Ribaudequin infligent eux aussi 100 % des dégâts."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Avec la mise à jour 51737, la vitesse de projectile des Ribaudequins augmente (5,5 → 7,5).",
+    "Avec la mise à jour 54480, les points de vie des Feitorias diminuent (5 200 → 2 700)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321 :",
+    "Le filet de bois des Feitorias diminue (1,0 de bois → 0,7 de bois par seconde) ; le filet d'or augmente (0,7 d'or → 1,0 d'or par seconde).",
+    "Les Ribaudequins résistent désormais aux attaques qui ignorent l'armure, comme les bâtiments.",
+    "Avec la mise à jour 73855 :",
+    "Comme toutes les équipes des parties en équipe commencent par défaut avec une vision partagée, leur bonus de civilisation de recherche plus rapide devient leur bonus d'équipe, en étant réduit au passage (30 % → 25 % plus vite).",
+    "Nouveau bonus de civilisation : les cueilleurs génèrent 0,33 de bois par nourriture récoltée.",
+    "Avec la mise à jour 81058 :",
+    "Refonte des Ribaudequins :",
+    "Les projectiles primaires infligent 16 (non élite)/20 (d'élite → 7/9) de dégâts. Les projectiles secondaires infligent autant que le projectile principal (contre 2 auparavant).",
+    "Il tire davantage de projectiles (5 (les deux) → 6 (non élite)/7 (d'élite)), la précision est réduite (50 % → 0 %) et la dispersion est réduite (0,75 → 0,25).",
+    "Ajout d'un bonus d'attaque de +1 contre l'infanterie pour l'élite seulement, et d'un bonus d'attaque de +1 contre tous les bâtiments pour les deux.",
+    "L'amélioration Caravelle d'élite a été modifiée (750 de nourriture, 475 d'or → 700 de nourriture, 525 d'or).",
+    "Avec le correctif d'urgence 82587, les Ribaudequins reçoivent de nombreuses corrections :",
+    "Les projectiles secondaires des Ribaudequins ont été retirés, ce qui rend tous les projectiles primaires. Cela garantit que tous les projectiles reçoivent les bonus/pénalités de colline et que les Ribaudequins d'élite convertis infligent les dégâts prévus au lieu de ceux des Ribaudequins non améliorés.",
+    "Les projectiles ratés infligent 100 %.",
+    "Ils tirent moins de projectiles (6 (non élite)/7 (d'élite) → 5/6) supplémentaires (mais primaires), et la dispersion est de 0,6.",
+    "Ils reçoivent +1 d'attaque contre les Tirailleurs.",
+    "Correction de problèmes qui empêchaient leurs projectiles de se disperser correctement et les faisaient passer entre les unités sans les toucher."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863, le coût de la Feitoria augmente (250 d'or, 250 de pierre → 350 d'or, 300 de pierre)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 99311, les dégâts du Ribaudequin (d'élite) diminuent de 7 (9) à 6 (8). Les dégâts bonus du Ribaudequin (d'élite) contre l'infanterie et les Tirailleurs augmentent de 1 à 2."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283,",
+    "Le temps d'entraînement de la Caravelle (d'élite) passe de 36 secondes à 25 secondes.",
+    "Le temps d'entraînement du Ribaudequin passe de 21 secondes à 25 secondes."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, les points de vie du Ribaudequin non élite passent de 60 à 50."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123 :",
+    "La Caraque est remplacée par Circumnavigation.",
+    "Ils perdent l'accès à la lignée du Radeau de démolition."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Ils perdent l'accès aux Archers de cavalerie et gagnent l'accès aux Arbalétriers montés.",
+    "Ils perdent l'accès à Rédemption."
+   ]
+  }
+ ],
+ "trivia": [
+  "Leur image d'interface utilisateur dans la Definitive Edition est une Caravelle, leur navire unique.",
+  "Avant la Definitive Edition, le bas gauche et le bas droit de la barre de navigation de l'interface utilisateur présentaient des carreaux bleus appelés azulejos, une forme de carreaux de céramique émaillée peinte, espagnole et portugaise. Le milieu de la barre de navigation montrait les armoiries royales traditionnelles du Portugal.",
+  "Les armoiries de l'édition HD servent aussi d'icône de civilisation aux Portugais dans la Definitive Edition.",
+  "Vasco de Gama est le seul héros du Scenario Editor qui ait pour thème les Portugais.",
+  "Les Portugais ont été la première civilisation d'Age of Empires II à avoir un bâtiment unique : la Feitoria.",
+  "Avec les Bohémiens, les Portugais sont la seule civilisation dont l'unité unique de Château ne peut pas être soignée par un Moine, et ne peut pas non plus être convertie par des moines qui n'ont pas recherché Rédemption.",
+  "Avant la sortie de Dynasties of India, les Portugais étaient la seule civilisation dotée d'un navire unique à avoir accès à la fois aux Navires d'incendie et aux Navires de démolition ; depuis, les Dravidiens possèdent la même caractéristique.",
+  "Avant les débuts des Bohémiens, les Portugais étaient la dernière civilisation introduite avec un accent sur les unités à poudre.",
+  "Avec des alliés Bulgare (qui fait travailler les Forges 80 % plus vite), Lituanien (qui fait travailler les Monastères 20 % plus vite) et Malien (qui fait travailler les Universités 80 % plus vite), les Portugais peuvent rechercher presque toutes les technologies bien plus vite que n'importe quelle autre civilisation du jeu.",
+  "Les navires de guerre portugais sont touchés par tous les bonus militaires et toutes les technologies uniques de leur civilisation : ils coûtent tous -20 % d'or, ont +10 % de points de vie, peuvent être améliorés 25 % plus vite, sont entraînés +33 % plus vite avec Circumnavigation et, pour le Galion à canon, obtiennent de meilleurs projectiles grâce à Arquebuse. Leur bonus de cueillette aide aussi leurs unités navales, puisqu'il facilite la récolte de bois au début.",
+  "Les Portugais sont la seule civilisation qui a accès à la fois à un navire unique et à un bâtiment unique.",
+  "Les Portugais, avec les Francs, les Coréens, les Jürchen et les Vietnamiens, sont l'une des cinq civilisations qui ont un bonus direct pour leurs Archers de cavalerie sans avoir accès à Tactiques parthes (dans leur cas, leurs Archers de cavalerie coûtent moins d'or). Si les Archers de cavalerie portugais sont corrects à l'Âge des châteaux, il leur manque aussi l'Archer de cav. lourde, ce qui en fait au mieux des unités situationnelles."
+ ]
+}

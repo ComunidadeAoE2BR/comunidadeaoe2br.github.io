@@ -1,0 +1,36 @@
+{
+ "tipo": "unidade",
+ "titulo": "Savar",
+ "url": "https://ageofempires.fandom.com/wiki/Savar",
+ "visao": [
+  "O Savar é uma unidade de cavalaria pesada em Age of Empires II: Definitive Edition - The Mountain Royals, disponível apenas para os Persas. O Savar é um aprimoramento único do Fidalgo, substituindo o Paladino e cumprindo um papel semelhante.",
+  "Os Savars estão entre as unidades mais fortes. Um grande grupo destrói com facilidade qualquer cidade ou exército mal preparado, mas os Savars ainda são combatidos pelas medidas anti-cavalaria padrão. Em combate individual, os Savars conseguem matar Alabardeiros, mas perdem por larga margem em eficiência de custo e perdem para os Cameleiros Pesados tanto em eficiência de população quanto em eficiência de custo. Os Savars são vulneráveis aos Monges inimigos por causa do alto custo em ouro e da falta de Heresia para os Persas.",
+  "As armas de cerco são ineficazes contra os Savars na maioria das situações, mas, se usados com cautela, os Onagros podem causar muito dano. No entanto, se usados contra infantaria comum, arqueiros, unidades de cerco e cidades desprevenidas, os Savars dominam o campo. Ainda assim, os Savars devem sempre ser usados com cautela, pois falhas na execução podem sair muito caras.",
+  "Os Savars são significativamente superiores aos Fidalgos, com +25 pontos de vida, +2 de ataque corpo a corpo e +1/+2 de armadura. Em comparação com o Paladino que substitui, o Savar sacrifica 15 pontos de vida em troca de +1/+1 de armadura, +2 de ataque contra Arqueiros e uma cadência de tiro melhor (ataca tão rápido quanto o Fidalgo). Por fim, os Savars são bem mais fáceis de aprimorar, custando apenas 1.200 de comida e 600 de ouro, contra 1.300 de comida e 750 de ouro do Paladino, e o aprimoramento leva 160 segundos, 10 segundos a menos que o do Paladino. Ao contrário do Paladino, um Savar totalmente aprimorado mata Arbalesteiros sem o aprimoramento Armadura Ar. de Anéis com dois golpes em vez de três (graças ao bônus de ataque) e aguenta 83 disparos de Arbalesteiro em vez de 60, o que torna os Savars muito melhores contra arqueiros inimigos. No entanto, os Besteiros Genoveses (que têm um grande ataque anti-cavalaria), os Arqueiros de Arco Composto (cujo ataque ignora armadura perfurante) e os Cavaleiros Boleadores (que têm bônus de ataque contra cavalaria e podem imobilizar) podem representar uma grande ameaça ao Savar."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Originalmente, os Savars tinham +3 de ataque contra Arqueiros e geravam 5 de ouro para cada unidade militar morta. O aprimoramento do Savar levava 150 segundos para ser pesquisado.",
+    "Com a atualização 99311:",
+    "Os Savars têm +2 de ataque contra Arqueiros.",
+    "Os Savars não geram mais ouro ao matar unidades militares.",
+    "O aprimoramento do Savar leva 160 segundos para ser pesquisado.",
+    "O aprimoramento do Savar custa 1.000 de comida e 600 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015, o aprimoramento do Savar custa 1.200 de comida e 600 de ouro."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Savar é baseado no Aswaran sassânida, que também é a base do Catafractário Bizantino. No entanto, o primeiro é resistente a arqueiros, enquanto o segundo é anti-Infantaria e resistente a ataques anti-Cavalaria.",
+  "Os arquivos de sprites do modelo do Savar faziam parte dos arquivos do jogo no primeiro lançamento da Definitive Edition, foram removidos em seguida e voltaram a ser incluídos como esta unidade.",
+  "A aparência do Savar é semelhante à do Catafractário e à do Centurião, sendo este último também resistente a arqueiros."
+ ]
+}

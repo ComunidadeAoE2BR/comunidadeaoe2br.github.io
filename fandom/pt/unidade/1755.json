@@ -1,0 +1,42 @@
+{
+ "tipo": "unidade",
+ "titulo": "Camel Scout",
+ "url": "https://ageofempires.fandom.com/wiki/Camel_Scout",
+ "visao": [
+  "O Batedor a Camelo é uma das três unidades únicas dos Gurjares em Age of Empires II: Definitive Edition - Dynasties of India. Pode ser treinado no Estábulo quando a Idade Feudal é alcançada. É a unidade de exploração única dos Gurjares, forte contra Batedor a Cavalo (na Idade Feudal) e fraca contra Lanceiro.",
+  "Como todas as melhorias únicas, os Batedores a Camelo não têm versão de Elite. Batedores a Camelo são melhorados automaticamente para Cameleiros ao alcançar a Idade dos Castelos.",
+  "O Batedor a Camelo inicial começa na postura de unidade Manter Posição. Todos os Batedores a Camelo têm uma habilidade especial alternável de Exploração Automática. Os Batedores a Camelo também não podem atacar caças tímidas, como o Cervo, o que, antes de uma atualização[Quando?], era uma restrição só do Batedor a Camelo inicial.",
+  "Na Idade das Trevas, os Batedores a Camelo são usados principalmente como unidades de exploração, pois não têm um ataque poderoso o bastante para serem uma unidade de combate eficaz. Isso inclui também recolher Ovelhas e outros animais domesticáveis e localizar recursos para minerar ouro e pedra. Os Batedores a Camelo são tão bons quanto o Batedor a Cavalo (a menos que este seja aliado dos Mongóis) para explorar. Têm a mesma velocidade de movimento e Linha de Visão de um Batedor a Cavalo. Ao atacar Javalis inimigos, ambos também são mortos com os mesmos golpes. No entanto, Centros da Cidade precisam de 12 flechas para matar Batedores a Camelo, o que é consideravelmente menos que outras unidades de exploração. Eles também não têm nenhum bônus de ataque na Idade das Trevas, o que os torna inúteis para matar animais domesticáveis inimigos (já que causam os 2 de dano base). O único ponto positivo do Batedor a Camelo sobre o Batedor a Cavalo é que o primeiro sempre vence num duelo em condições iguais.",
+  "Ao pesquisar a Idade Feudal, os Batedores a Camelo são melhorados automaticamente e ganham +2 de ataque, +1 de Linha de Visão, +0,25 de velocidade de movimento e um enorme +5 de ataque contra cavalaria. Por isso, os Batedores a Camelo servem mais como unidade anticavalaria do que como unidade de exploração, repelindo Batedores a Cavalo inimigos. Em jogos em equipe, os Batedores a Camelo são unidades muito boas no início da Idade Feudal, pois conseguem matar dois Batedores a Cavalo em sequência e, assim, são uma ótima ferramenta defensiva para toda a equipe. Como camelos, ainda morrem para Lanceiros e são fracos contra arqueiros, embora não tanto quanto na Idade dos Castelos (porque o Besteiro é muito mais forte que o Arqueiro). Por serem unidades rápidas com muitos pontos de vida, são um bom counter ao Escaramuçador. Batedores a Camelo na Idade Feudal são muito mais difíceis de produzir em massa, porque exigem mais tempo de criação, boa economia de comida e boa economia de ouro, combinando assim todas as fraquezas de produzir Batedores Águia e Batedores a Cavalo em massa."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjares: Originalmente, Batedores a Camelo tinham +50% de dano bônus. Com a update 66692, foi reduzido para +40%, o que não mudou nada. Com a update 73855, foi reduzido para 20%, reduzindo todos os bônus de ataque em 1.",
+    "Só o Batedor a Camelo inicial pode fazer Exploração Automática."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Com a update 111772, todos os Batedores a Camelo têm a habilidade de Exploração Automática."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a update 153015, o tempo de treinamento base do Batedor a Camelo é reduzido de 48 segundos para 22 segundos. O ataque ao alcançar a Idade Feudal aumenta de 4 para 5."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Batedor a Camelo é a única unidade única que pode ser melhorada para uma unidade comum.",
+  "O Sargento, o Batedor a Camelo e a Milícia Flamenga são as únicas unidades únicas que podem ser treinadas na Idade Feudal.",
+  "O Batedor a Camelo é a única unidade única que também é uma unidade de exploração, já que os Gurjares começam o jogo com um deles, em vez do Batedor a Cavalo habitual.",
+  "Como o Cameleiro Imperial, o Batedor a Camelo não tem a classe de armadura Unidades Únicas e não recebe dano bônus de Samurais. Isso acontece porque eles não são unidades únicas puras, e sim melhorias únicas.",
+  "A linha do Cameleiro é uma de três unidades militares que não emitem o som militar habitual quando criadas; as outras são os Trabucos e os Camelos Flamejantes.",
+  "O Batedor a Camelo emite os mesmos efeitos sonoros que o Cameleiro de Age of Empires."
+ ]
+}

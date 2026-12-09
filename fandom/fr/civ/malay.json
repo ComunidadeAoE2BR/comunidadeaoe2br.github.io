@@ -1,0 +1,121 @@
+{
+ "tipo": "civ",
+ "titulo": "Malay",
+ "url": "https://ageofempires.fandom.com/wiki/Malay",
+ "visao": [
+  "Les Malais sont une civilisation d'Asie du Sud-Est introduite dans Age of Empires II HD: Rise of the Rajas, inspirée de divers royaumes de l'archipel malais, comme l'Empire Majapahit et l'Empire Srivijaya. En jeu, ils misent sur l'infanterie et la marine.",
+  "Les Malais sont avant tout une civilisation navale. Leur arbre technologique naval est donc irréprochable, à l'exception du Nav. de dém. lourd manquant. Leur vraie force réside toutefois dans l'économie navale. Leurs Pièges à poissons sont moins chers et fournissent 3 fois plus de nourriture, ce qui fait économiser beaucoup de bois au fil de la partie. De plus, ils peuvent améliorer leurs Ports en Havres, ce qui est utile pour défendre les Navires de pêche sur le rivage.",
+  "Leurs unités d'infanterie sont fortes grâce aux améliorations d'armure d'infanterie gratuites et à Enrôlement de force, qui fait de leurs Fant. à épée à deux mains des unités sans valeur. Leurs Éléphants de combat sont eux aussi forts, avec une réduction de coût à l'Âge des châteaux et à l'Âge impérial. De plus, ils ont des Arbalétriers lourds, des Tirailleurs d'élite et des Canons à bombarde entièrement améliorés. Leurs Moines sont bons, car il ne leur manque que deux technologies. Enfin, leur bonus de passage d'âge plus rapide leur permet non seulement d'atteindre plus vite le pic de puissance associé aux âges suivants, mais leur donne aussi une avance en Villageois sur l'adversaire.",
+  "Cependant, les Malais ont plusieurs lacunes notables dans leur arbre technologique. La plus grande concerne leur cavalerie : ils sont non seulement la seule civilisation à ne pas avoir Barde chaînée, mais il leur manque aussi Lignes de sang et Hussard, ce qui affaiblit leurs Éléphants de combat et rend leurs Cavaliers et leur Cavalerie légère pratiquement inutilisables en fin de partie. De plus, si leurs Fant. à épée à deux mains sont très bon marché, l'absence de Champion et de Jaques les rend médiocres individuellement. Enfin, leurs structures défensives sont limitées, sans Architecture, Mur fortifié, Hourds ni Meurtrières.",
+  "Dans l'ensemble, les Malais sont une civilisation qui privilégie la quantité sur la qualité. Cependant, ils ont quelques bonnes unités avec leurs Arbalétriers lourds et leurs Canons à bombarde, et leur économie est assez solide pour permettre de nombreuses stratégies jusqu'au milieu de partie."
+ ],
+ "bonus": [
+  "#uu",
+  "Guerrier à karambit : infanterie bon marché qui ne prend que la moitié d'une place de population.",
+  "#ut",
+  "Thalassocratie : améliore les Ports en Havres.",
+  "Enrôlement de force : la lignée du Milicien coûte +20 nourriture, -20 or.",
+  "#cb",
+  "Le passage d'âge est 66 % plus rapide.",
+  "Les Pièges à poissons coûtent 33 % moins cher et fournissent 3× plus de nourriture.",
+  "Les Éléphants de combat coûtent 25 % moins cher à l'Âge des châteaux et 35 % moins cher à l'Âge impérial.",
+  "Les améliorations d'armure d'infanterie sont gratuites.",
+  "#tb",
+  "Les Ports ont +6 de champ de vision."
+ ],
+ "historia": [
+  "L'archipel malais est le plus grand archipel du monde, avec plus de 25 000 îles dans l'actuelle Indonésie, les Philippines, Brunei, le Timor oriental, la Malaisie et Singapour. Pour voyager et coloniser autant d'îles, les insulaires développèrent de remarquables compétences de navigation et de construction navale dès 50 000 avant notre ère. À partir du premier millénaire de notre ère, plusieurs villes portuaires se développèrent en petits royaumes grâce à une position commerciale lucrative entre l'Inde et la Chine. Du fait de ces échanges avec l'Inde, ces premiers États adoptèrent de nombreux éléments de l'hindouisme et du bouddhisme. Au Moyen Âge, certaines cités portuaires parvinrent à conquérir de vastes parties de l'archipel. Trois empires maritimes, aussi appelés thalassocraties, furent particulièrement influents :",
+  "L'un des premiers États à dominer l'archipel fut le Srivijaya (671-1377), dans le sud de Sumatra. Pour sécuriser leur commerce avec la Chine, les maharajas du Srivijaya conquirent plusieurs royaumes de Sumatra, de la péninsule malaise et de Java. Des expéditions navales s'aventurèrent même sur le Mékong, en Asie du Sud-Est continentale, mais l'émergence de le puissant Empire khmer empêcha une présence durable. Centre international du bouddhisme et de l'enseignement, la capitale Palembang attira de nombreux pèlerins et érudits de toute l'Asie. Bien que les maharajas n'aient pas érigé eux-mêmes beaucoup de temples, leurs vassaux de Java construisirent certains des plus grands monuments bouddhiques du monde, comme Borobudur et Sewu. Malgré ces réussites économiques et culturelles, l'empire Srivijaya se désintégra peu à peu sous la pression des raids indiens et des conquêtes javanaises à partir du XIe siècle. Après le Srivijaya, les royaumes javanais prirent de l'importance. L'un d'eux, l'Empire Majapahit (1293-1527), devint finalement l'un des États les plus puissants d'Asie du Sud-Est. En 1293, Raden Wijaya fonda l'empire en s'alliant aux armées mongoles envahissantes pour renverser son rival, après quoi il vainquit les Mongols par une attaque surprise. Sous la direction militaire de Gajah Mada (1313-1364), Premier ministre de deux empereurs, le Majapahit atteignit sa plus grande étendue : de la péninsule malaise à l'ouest jusqu'à la Nouvelle-Guinée à l'est. Pendant cet âge d'or, les arts, la littérature et l'architecture s'épanouirent. Le théâtre de marionnettes et les orchestres se développèrent. Une véritable culture javanaise émergea de la synthèse du culte de Shiva et du bouddhisme tantrique. Au XVe siècle, les luttes internes et l'émergence d'une nouvelle puissance commerciale, Malacca, entraînèrent le déclin du Majapahit. En 1398, le Majapahit avait envahi Singapura, un petit royaume de la péninsule malaise. Leur roi, Parameswara, fuit l'État et fonda la ville de Malacca. Grâce à de bonnes relations avec la dynastie chinoise des Ming, la ville attira des marchands et devint peu à peu l'un des principaux ports de la route commerciale indo-chinoise. À la fin de son règne, le roi Parameswara se convertit à l'islam, fondant ainsi le sultanat de Malacca (1414-1511). Bien que l'Asie du Sud-Est ait été en contact avec l'islam très tôt par l'intermédiaire des marchands, les communautés musulmanes étaient restées limitées. Avec l'expansion territoriale du sultanat, Malacca devint un centre important à partir duquel l'islam se propagea. Par la suite, la culture malaise, d'abord inspirée de l'hindouisme et du bouddhisme, connut de profonds changements culturels inspirés de leur nouvelle foi islamique. Attirés par le riche commerce de l'archipel, des explorateurs européens vinrent en Asie du Sud-Est à partir de la fin du Moyen Âge. En 1511, une armée portugaise commandée par Afonso de Albuquerque conquit le port de Malacca, marquant la fin du sultanat. Pendant les siècles suivants, les États européens allaient dominer le commerce de l'archipel."
+ ],
+ "changelog": [
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Bonus d'équipe : les Ports (et les Havres) ont +100 % de champ de vision.",
+    "Avec le patch 5.3 :",
+    "Leur accélération du passage d'âge est réduite (+100 % → +80 %).",
+    "Leur bonus de civilisation qui leur donnait des Navires de pêche 33 % moins chers est retiré.",
+    "Leur réduction sur les Éléphants de combat est augmentée (20 % → 25 %).",
+    "Les points de vie des Havres diminuent (2 200 → 2 000) et la cadence de tir augmente (2,5 → 3).",
+    "L'armure perforante des Guerriers à karambit d'élite est réduite (2 → 1).",
+    "Avec le patch 5.5, l'attaque de base des Guerriers à karambit non élite augmente (5 → 6).",
+    "Avec le patch 5.7 :",
+    "L'attaque de base des Guerriers à karambit d'élite diminue (8 → 7).",
+    "La réduction sur les Éléphants de combat augmente (25 % → 30 %).",
+    "Avec le patch 5.8, le coût des Guerriers à karambit (d'élite) augmente (25 nourriture, 10 or → 30 nourriture, 15 or)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "L'accélération du passage d'âge est réduite (+80 % → +66 %).",
+    "La portée minimale des Havres augmente (0 → 1), et ils sont désormais affectés par Mâchicoulis.",
+    "L'attaque de base des Havres est réduite (6 → 3).",
+    "Le bonus d'attaque des Havres contre les navires augmente (9 → 10).",
+    "Enrôlement de force transforme désormais le coût en or de la lignée du Milicien en coût supplémentaire en nourriture (ils coûtent donc +20 nourriture),",
+    "Le prix d'Enrôlement de force baisse (1 000 nourriture, 600 or → 850 nourriture, 500 or).",
+    "Avec la mise à jour 39284, le coût en nourriture des Guerriers à karambit revient en arrière (30 nourriture → 25 nourriture).",
+    "Avec la mise à jour 47820 :",
+    "Les Pièges à poissons malais fournissent 3 fois plus de nourriture au lieu d'une quantité illimitée.",
+    "La réduction des Éléphants de combat à l'Âge impérial augmente (30 % → 40 %) (inchangée à l'Âge des châteaux).",
+    "L'attaque des Guerriers à karambit (d'élite) augmente (6 (non élite) / 7 (élite) → 7 / 8)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 66692, les Malais reçoivent l'accès à Grue à poulie.",
+    "Avec la mise à jour 81058, en tant que nouveau bonus de civilisation, les améliorations d'armure d'infanterie sont gratuites."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Avec la mise à jour 87863, Jaques est retiré."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 111772, le bonus de civilisation de réduction sur les Éléphants de combat passe de -30/40 % à l'Âge des châteaux/Âge impérial à 25/35 %."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, le bonus d'équipe devient : les Ports (et les Havres) ont +6 de champ de vision."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de civilisation des Malais s'inspire d'un bouclier acehnais appelé Peurise Awe. Le bouclier est en rotin, avec des décorations hexagonales en laiton.",
+  "Avant la Definitive Edition, le bas gauche et le centre de la barre de navigation affichaient respectivement l'image d'un navire et un symbole en forme de soleil. Le navire s'inspire d'un bas-relief de navire du temple de Borobudur, tandis que le soleil s'inspire du Surya Majapahit (Soleil du Majapahit).",
+  "Dans la Definitive Edition, l'image du navire s'affiche au centre de la barre de navigation.",
+  "Le navire présenté dans la section historique et utilisé comme icône de la campagne Gajah Mada ressemble au navire de Borobudur. Pourtant, des études récentes ont montré que ce type de navire n'était pas utilisé par l'Empire Majapahit ; le principal type de navire de guerre du Majapahit était le jong (apparenté à la jonque chinoise).",
+  "Les Malais de souche préfèrent utiliser des drakkars à faible tirant d'eau et à rames, semblables à la galère, comme le lancaran, le penjajap et le kelulus. C'est très différent des Javanais, qui préfèrent des navires ronds à long rayon d'action et à fort tirant d'eau, comme le jong et le malangbang. La raison de cette différence est que les Malais faisaient naviguer leurs navires dans des détroits abrités et des eaux fluviales, tandis que les Javanais sont souvent actifs en haute mer.",
+  "Dans le scénario Serving the New King de la campagne Gajah Mada de la Definitive Edition, un croquis d'un navire à gréement pinisi sert à représenter un navire de l'est de l'Indonésie. C'est inexact, car les navires à gréement pinisi n'ont commencé à apparaître qu'après les années 1900.",
+  "Les Malais sont la seule civilisation qui puisse entraîner de la cavalerie mais n'ait pas Barde chaînée.",
+  "Depuis la Definitive Edition, les Malais sont la seule civilisation introduite dans Rise of the Rajas à avoir accès à Chantier naval.",
+  "Couvrant plus de 1 500 groupes ethniques (dont beaucoup sont radicalement différents de leurs voisins), les Malais sont actuellement la plus vaste civilisation parapluie. Elle regroupe non seulement le peuple qui lui donne son nom, mais aussi d'autres Austronésiens étroitement apparentés de l'archipel malais :",
+  "Le nom « Malais » représente ici le terme race malaise, un concept qui n'est plus utilisé à l'époque moderne. L'équivalent moderne serait les peuples austronésiens (qui couvrent les Malais de souche, les Malgaches de Madagascar, les Polynésiens et les peuples autochtones de Taïwan).",
+  "Leur campagne est centrée sur Gajah Mada, le premier ministre de l'Empire Majapahit installé sur l'île de Java, considéré comme une figure majeure de l'histoire indonésienne. Leur Merveille est le temple de Kalasan, situé à Yogyakarta, à Java, en Indonésie. Yogyakarta est aussi la métropole de la révolution indonésienne dans Age of Empires III.",
+  "Le karambit, bien qu'il soit une arme populaire parmi les paysans de Java, serait en réalité originaire de Sumatra (d'où venait l'Empire Srivijaya), et plus précisément du peuple Minangkabau, établi à Sumatra occidental (Sumatera Barat) et connu aujourd'hui comme la plus grande société matrilinéaire du monde.",
+  "Le Château malais s'inspire de la Rumah Gadang (aussi appelée Rumah Bagonjong), un type de maison traditionnelle minangkabau du centre de Sumatra. Une structure en pierre est ajoutée pour l'étage de base par licence créative, car la maison est construite sur des pilotis de bois. Les Malais médiévaux ne construisaient pas de châteaux, seulement des palissades de bois ou de bambou, contrairement aux Javanais qui construisaient de nombreuses structures de pierre et de brique comme fortifications et ouvrages défensifs.",
+  "Les Malais sont la deuxième civilisation du jeu à recevoir un bâtiment unique, après les Portugais. Le bâtiment unique des Malais est aussi le seul bâtiment unique qui doive être amélioré à partir d'un bâtiment générique.",
+  "Selon la littérature de l'époque du Majapahit, l'Empire Majapahit contrôlait des parties de l'île de Nouvelle-Guinée, qui appartient géographiquement à l'Australasie. Cela signifie techniquement qu'avec l'ajout des Malais, Age of Empires II représente désormais des régions de tous les continents sauf l'Antarctique.",
+  "Avant The Last Chieftains, hors colonies européennes, les Malais étaient l'une des deux seules civilisations d'Age of Empires II qui avaient/ont des territoires dans l'hémisphère sud (dans le cas des Malais, la majeure partie de l'archipel indonésien), l'autre étant les Incas.",
+  "Les Malais sont l'une des deux seules civilisations du jeu qui aient accès aux Tours de Bombarde mais pas aux Murs fortifiés, l'autre étant les Mapuche.",
+  "Les Malais ont aussi accès à la fois aux Canons à bombarde et aux Galions à canon. Cela peut être une référence au Cetbang, une invention du Majapahit. Dans Age of Empires III: Definitive Edition, le Cetbang Cannon est disponible lors d'une révolution en tant qu'Indonésie.",
+  "Bien qu'ils n'aient pas accès au Canonnier à main en jeu, les Malais utilisaient historiquement un canon à main appelé Bedil Tombak.",
+  "Cependant, les Malais de souche ne connaissaient pas les armes à feu ni les canons (ou, du moins, leur usage comme arme) jusqu'à l'arrivée des Portugais en 1509, comme le rapportent la Sejarah Melayu et divers livres portugais. Avant cela, les peuples qui avaient mis la main sur des armes à poudre semblaient se limiter aux îles de Java et de Bali. Avant la prise de Malacca en 1511, les Malais de souche achetaient des canons et des mousquets aux Javanais et aux Gujarati.",
+  "Depuis Return of Rome, les Malais sont la seule civilisation du jeu à avoir accès aux Éléphants de combat et à Hérésie.",
+  "L'un des dialogues en jeu du Moine (Om Maheshwaraya) est l'une des formes de louange associées au dieu hindou Shiva.",
+  "Le thème de la civilisation malaise met en avant les instruments gamelan, gendang et serunai.",
+  "Les héros suivants disponibles dans l'éditeur de scénarios ont pour thème les Malais : Gajah Mada, Jayanegara, Jayaviravarman (tel que représenté dans la campagne), Raden Wijaya et Sunda Royal Fighter.",
+  "Les Malais devaient à l'origine avoir l'amélioration Champion en échange de l'absence de Cotte mailles plaquée, mais les développeurs ont réalisé que le pic de puissance du Champion serait bien trop grand en combinaison avec Enrôlement de force (la technologie unique qui fait que la lignée du Milicien ne coûte pas d'or) ; ils ont donc décidé de retirer l'amélioration Champion, puisque l'amélioration Fant. à épée à deux mains suffit pour obtenir une unité de fin de partie efficace et sans or (dite « sans valeur »). Cela explique pourquoi, dans la campagne malaise d'avant la Definitive Edition, le joueur avait des Champions au départ dans certains scénarios.",
+  "Les Malais sont aussi l'une des civilisations les plus affaiblies dans la Definitive Edition, car leurs Éléphants de combat, leur vitesse de passage d'âge, leur Havre, leur unité unique, leurs Fant. à épée à deux mains sans or et leurs Pièges à poissons ont tous été affaiblis.",
+  "Les Malais ressemblent aux Japonais dans leur gameplay, car les deux civilisations ont le même arbre technologique au Port. Toutes deux ont une économie solide grâce à la pêche (pour les Malais, la nourriture triple des Pièges à poissons retardera leur renouvellement, tout en étant moins chers, ce qui économise du bois). Toutes deux sont des civilisations d'infanterie sur les cartes terrestres avec des Arbalétriers lourds entièrement améliorés. Toutes deux ont de bons Moines, et leur cavalerie est médiocre, avec des unités de siège et une défense moyennes. La principale différence est que les Japonais ont des unités de Camp de tir à l'arc plus polyvalentes et une infanterie de bonne qualité, tandis que les Malais sont une civilisation qui repose sur la quantité.",
+  "Les Malais ressemblent aussi aux Vikings, car les deux sont des civilisations navales et d'infanterie, avec un arbre technologique semblable et une cavalerie faible, et sont souvent jouées comme civilisation d'archers sur les cartes terrestres grâce à leur accès à l'Arbalétrier lourd (bien que la mise à jour 56005 ait retiré Bague de pouce aux Vikings pour encourager l'usage de leur infanterie). Les deux civilisations ont un fort potentiel de rush en début de partie et sont à leur plus fort à l'Âge des châteaux. La plus grande différence est que les Vikings sont considérés comme très faibles à l'Âge impérial sur les cartes terrestres à cause d'un arbre technologique très limité, tandis que les Malais sont considérés comme à leur plus fort à l'Âge impérial quand l'or s'épuise dans les parties en un contre un, grâce à leur capacité à user l'adversaire.",
+  "Depuis la mise à jour 141935, le drapeau de point de ralliement unique des Malais est le drapeau du Majapahit."
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "tipo": "civ",
+ "titulo": "Muisca",
+ "url": "https://ageofempires.fandom.com/wiki/Muisca",
+ "visao": [
+  "Die Muisca sind eine südamerikanische Zivilisation, die mit Age of Empires II: Definitive Edition - The Last Chieftains eingeführt wurde. Sie basieren auf den Muisca-Konföderationen im heutigen Kolumbien, die zur Zeit der spanischen Eroberung die bedeutendste Zivilisation der nördlichen Anden bildeten. Sie konzentrieren sich auf Bogenschützen, genauer gesagt Bogenschützen zu Fuß, und Mönche."
+ ],
+ "bonus": [
+  "#uu",
+  "Guecha-Krieger: Speerschleuderer, dessen Tod nahe Guecha-Krieger heilt.",
+  "Tempelwächter: Schwere Infanterie, die umso schneller angreift, je länger sie im Kampf bleibt.",
+  "#ut",
+  "Kräuterkunde: Bogenschützen- und Champi-Späher-Linie bewegen sich 15 % schneller.",
+  "Huaracas: Schleuderer haben +1 Reichweite und werden 50 % schneller ausgebildet.",
+  "#cb",
+  "Der Aufstieg in die nächste Zeit kostet -50 % Gold.",
+  "Siedlungen kosten -33 % und heilen verbündete menschliche Einheiten im Umkreis von 3 Feldern in der Dunklen Zeit, Feudalzeit, Ritterzeit bzw. Imperialzeit um 5/10/15/15 TP pro Minute.",
+  "Die Champi-Späher-Linie und die Einheiten vom Schießstand haben in der Feudalzeit, Ritterzeit bzw. Imperialzeit +1/2/3 Nahkampfrüstung.",
+  "Mönche regenerieren Glauben 100 % schneller.",
+  "Karawane und Gilden sind kostenlos.",
+  "#tb",
+  "Natürliche Goldquellen (Füchse, Goldminen, Austern und Wale) halten 15 % länger."
+ ],
+ "historia": [
+  "Die Muisca (auch als Chibcha bekannt) sind ein indigener Stamm, der ursprünglich die Gebirgsebenen im Osten Kolumbiens bewohnte, ein Gebiet, zu dem auch die heutige Hauptstadt Bogotá gehört. In der heutigen Erinnerung sind die Muisca vor allem durch ihre Verbindung zur Legende von El Dorado berühmt: Sie hatten ein Ritual, bei dem sie ihren künftigen Häuptling mit Goldstaub bedeckten und in die Mitte des Guatavita-Sees brachten. Sie brachten diesem See auch materielle Opfergaben dar, was die Legende von El Dorado zusätzlich befeuerte. Nach der Begegnung mit den Muisca entsandten die Spanier mehrere Expeditionen, in dem Glauben, dass irgendwo eine große Stadt aus Gold darauf wartete, gefunden zu werden. Bevor die Spanier 1537 n. Chr. eintrafen, blühten die Muisca im Hochland auf. Die frühesten Belege dieser Zivilisation stammen aus der Zeit um etwa 600 n. Chr. Wie der El-Dorado-Mythos andeutet, waren die Muisca für ihre kunstvolle Goldschmiedekunst und Keramikkunst bekannt. Sie hatten eine starke religiöse Tradition, die sie an Orten wie dem prächtigen Sonnentempel von Sogamoso pflegten. In der Landwirtschaft zählten Mais, Kartoffeln, Bohnen und Chilis zu ihren wichtigsten Nutzpflanzen. Die Muisca bauten außerdem verschiedene Obst- und Gemüsesorten sowie Tabak und Baumwolle an und bauten große Salzvorkommen ab. Die Muisca waren in zwei große Gebiete unterteilt: Das nördliche Gebiet hieß Hunza und wurde vom Zaque regiert, das südliche Gebiet hieß Muyquytá und wurde vom Zipa regiert. Aus militärgeschichtlicher Sicht lagen Zipa und Zaque in ständigem Konflikt. Eine der frühesten und größten aufgezeichneten Schlachten zwischen dem Zipa Saguamanchica und dem Zaque Michuá fand 1490 n. Chr. bei Chocontá statt, bei der beide Monarchen getötet wurden. Der Konflikt zwischen den beiden Gruppen setzte sich in den nächsten fünfzig Jahren fort, bevor die Spanier eintrafen und beide Gruppen überwältigten. Muisca-Elitesoldaten wurden Guecha-Krieger genannt. Diese Männer konnten durch militärische Siege erheblichen gesellschaftlichen Status erlangen und erhielten nach großen Triumphen manchmal eigene Häuptlingstümer. Sie trugen verschiedene Waffen, benutzten im Kampf aber häufig Wurfspeere sowie lange Schilde zur Verteidigung. Die vielleicht einzigartigste Tradition im Zusammenhang mit den Guecha-Kriegern ist die Mumifizierung gefallener Guecha-Krieger. Andere Soldaten trugen diese Mumien in die Schlacht, im Glauben, dass der Körper des toten Kriegers ihren Trägern Kraft, Wildheit und Tapferkeit im Kampf verleihen könne. Als die Spanier 1537 n. Chr. eintrafen, lebten etwa 500.000 Muisca in den kolumbianischen Gebirgsebenen. Auf der Suche nach Smaragden und Gold begegneten die Spanier zuerst dem Zipa in einem Salzbergwerk in Nemocón, wo sie ein Heer von 600 Mann vernichtend schlugen. Dann wandten sie sich dem Zaque zu, einem Mann namens Quemuenchatocha. Er versuchte, die Spanier zu bestechen, damit sie sich aus seinem Königreich fernhielten, jedoch vergeblich. Die Spanier fanden Quemuenchatocha in seinem Palast in Hunsa sitzend, mit Gold und Juwelen geschmückt. Sie befragten ihn nach dem Versteck seines übrigen Reichtums, doch Quemuenchatocha weigerte sich zu verraten, wo er verborgen war. Quemuenchatocha starb später in jenem Jahr, und die Spanier suchten vergeblich nach der verlorenen Stadt des Muisca-Königreichs – El Dorado."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 177723 wurde der Zivilisationsbonus für den Rabatt auf Siedlungen von 25 % auf 33 % erhöht."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Muisca ähnelt einem ihnen zugeschriebenen Keramikkopf.",
+  "Das Bild der Benutzeroberfläche zeigt einen vogelförmigen goldenen Anhänger der Muisca.",
+  "Das Weltwunder der Muisca ähnelt einer modernen Rekonstruktion des Sonnentempels von Sogamoso, einem der heiligsten Schreine der Muisca, die der kolumbianische Anthropologe Eliécer Silva Celis geschaffen hat.",
+  "Die Burg der Muisca basiert auf traditionellen Bohío-Hütten der Muisca.",
+  "Nach ihrer Eroberung durch die Spanier wurden die Gebiete der Muisca-Konföderationen zum Kern des spanischen Kolonialreichs Neugranada, das nach der Unabhängigkeit von Spanien zur Republik Großkolumbien wurde, die in Age of Empires III: Definitive Edition vorkommt.",
+  "Die Muisca sind die einzige indianische Zivilisation, die in Age of Empires II vorkommt, aber nicht in Age of Empires III.",
+  "Die Muisca sind die dritte seit The Age of Kings eingeführte Zivilisation mit Zugriff auf alle Wirtschaftstechnologien.",
+  "Die Muisca haben möglicherweise die kleinste historische Bevölkerung aller Zivilisationen im Spiel, mit einer geschätzten Mindestbevölkerung von 500.000 zur Zeit des Kontakts mit den Spaniern."
+ ]
+}

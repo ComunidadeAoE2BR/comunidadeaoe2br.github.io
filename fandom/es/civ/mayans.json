@@ -1,0 +1,107 @@
+{
+ "tipo": "civ",
+ "titulo": "Maya (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Maya_(Age_of_Empires_II)",
+ "visao": [
+  "Los Mayas (Mayans antes de la actualización 141935) son una civilización nativa americana introducida en Age of Empires II: The Conquerors. Se centran en los arqueros o, más exactamente, en los arqueros a pie.",
+  "Los Mayas aparecen como nativos menores en Age of Empires III y como opción de revolución para los Mexicanos en la Definitive Edition.",
+  "La mayor fortaleza de los Mayas es su economía. Tienen un gran bonus de inicio de partida con un Aldeano adicional, un sólido bonus a largo plazo con sus recursos más duraderos, y el bonus de equipo les facilita mucho amurallarse por completo y proteger su economía.",
+  "Su otra gran fortaleza son las unidades a distancia. Las unidades de la línea del Arquero tienen un descuento del 10%/20%/30% en la Edad Feudal/Edad de los Castillos/Edad Imperial, mientras que sus Hostigadores obtienen un proyectil adicional con Lanzadores de hul'che. El Arquero emplumado, la unidad única maya, es una versión más resistente y rápida de la línea del Arquero. Para apoyar a sus arqueros, los Mayas tienen Alabarderos totalmente mejorados y Guerreros águila de élite, estos últimos muy beneficiados por los +40 puntos de golpe de Holcanes.",
+  "Sin embargo, los Mayas tienen varias debilidades notables. Carecen de cualquier tipo de unidad montada y de pólvora. Esto, unido a la falta de Redención, significa que los Mayas tienen muy pocas respuestas a los Onagros enemigos. Antes de The Last Chieftains, la falta de Galeones artillados dejaba a su armada sin capacidad para derribar fortificaciones enemigas, aunque ahora tienen Galeones con catapulta. Por último, su línea del espadachín carece de la mejora de Campeón y de Gambesones."
+ ],
+ "bonus": [
+  "#uu",
+  "Arquero emplumado: Arquero a pie veloz con muchos puntos de golpe y armadura perforante, pero poco ataque.",
+  "#ut",
+  "Lanzadores de hul'che: Los Hostigadores lanzan un proyectil adicional, que inflige un ataque perforante.",
+  "Holcanes: Los Guerreros águila tienen +40 puntos de golpe.",
+  "#cb",
+  "Empiezan la partida con un Explorador águila.",
+  "Empiezan la partida con +1 Aldeano, pero con -50 de comida.",
+  "Los recursos duran un 15% más.",
+  "Los arqueros a pie (excepto los Hostigadores) son un 10%/20%/30% más baratos en la Edad Feudal/Edad de los Castillos/Edad Imperial.",
+  "#tb",
+  "Las murallas y puertas (tanto de empalizada como de piedra) son un 50% más baratas."
+ ],
+ "historia": [
+  "Los mayas ocuparon la península de Yucatán, la actual Honduras y la actual Guatemala. Se remontan quizá al segundo milenio a.C., pero alcanzaron su apogeo entre 600 y 900 d.C. Aunque vivían en tierras de valor agrícola marginal, crearon monumentos y centros ceremoniales casi tan impresionantes como los de Egipto. Lo extenso de las construcciones ceremoniales sorprende porque su religión era relativamente sencilla. Su arquitectura también estaba menos desarrollada, aunque es innegablemente impresionante, en comparación con los avances contemporáneos del resto del mundo. Inventaron una lengua escrita única que solo hoy se está descifrando. Tres libros mayas han sobrevivido hasta el presente, los restos de un número mucho mayor destruido por los europeos, que temían que contuvieran herejías.",
+  "Los mayas eran muy competentes en matemáticas y astronomía. La comprensión y la predicción de los movimientos de las estrellas y los planetas era fundamental para el cálculo de su calendario y la datación de las ceremonias importantes. Vivían en pequeñas aldeas que no han sobrevivido, pero se congregaban en sus centros para los acontecimientos importantes. Guerreros nobles y sacerdotes controlaban su sociedad. Los mayas entraron en declive en el siglo X, quizá por un terremoto o una erupción volcánica. Muchos de sus importantes sitios ceremoniales fueron abandonados a partir de entonces. Después, guerreros del centro de México invadieron su territorio y se dividieron en pequeñas agrupaciones de pueblos en la selva. El último centro maya fue capturado por los españoles en el siglo XVII, pero hasta dos millones de personas de ascendencia maya residen hoy en Yucatán."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "La civilización se llama Mayans."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Ahora empiezan con un Explorador águila en lugar de un Guerrero águila.",
+    "Se introduce Flechas de obsidiana. Da a la línea del Arquero un bonus de ataque de +4 contra edificios estándar.",
+    "El coste de los Arqueros emplumados aumenta (46 de madera, 46 de oro → 50 de madera, 50 de oro).",
+    "El coste en comida de la mejora a Arquero emplumado de élite aumenta (500 de comida → 700 de comida).",
+    "La agricultura es ~14% / 10,5% / 6,5% más lenta sin mejoras / con Carretilla / con Carro de mano, respectivamente (antes ~2,5% / 5,5% / 2,5%)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Los Exploradores águila ahora están disponibles en la Edad Feudal (antes lo estaban desde la Edad de los Castillos).",
+    "El bonus de duración de los recursos disminuye (20% → 15%).",
+    "Con el parche 4.8:",
+    "Se elimina Aspillera en cruz del árbol tecnológico.",
+    "La línea del Arquero gana un bonus de ataque adicional de +6 contra defensas de piedra gracias a Flechas de obsidiana (antes ninguno)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Con el parche 5.8, las velocidades de agricultura se restablecen al estado de The Conquerors."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Con la actualización 34055, el coste de los Arqueros emplumados aumenta (50 de madera, 50 de oro → 55 de madera, 55 de oro).",
+    "Con la actualización 34699, su Aldeano adicional queda ligado a su Centro urbano inicial, por lo que en los mapas de tipo Nómadas aparecerá cuando el Centro urbano esté terminado (antes aparecía desde el principio).",
+    "Con la actualización 37650, se eliminó Suministros de su árbol tecnológico.",
+    "Con la actualización 42848, se elimina el bonus de Flechas de obsidiana contra defensas de piedra (+6 → +0).",
+    "Con la actualización 44725, Lanzadores de hul'che sustituye a Flechas de obsidiana; Lanzadores de hul'che mejora a los Hostigadores haciendo que lancen un segundo proyectil."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 61321, los Peces y las Trampas para peces ahora se ven afectados correctamente por el bonus de civilización maya de recursos más duraderos (antes no les afectaba)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Con la actualización 141935, la civilización pasa a llamarse Maya."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Con la actualización 169123, los Mayas obtienen acceso a Galeones con catapulta."
+   ]
+  }
+ ],
+ "trivia": [
+  "El icono de la civilización maya se basa en el glifo maya Men, que significa “águila”, uno de los nombres de día del calendario Tzolk'in.",
+  "La imagen de la interfaz de usuario en la Definitive Edition muestra a Kukulkan, una deidad serpiente mesoamericana tal como se la representa en Yaxchilán.",
+  "Kukulkan, también escrito K'uk'ulkan (“Serpiente emplumada”), es el nombre de una deidad serpiente mesoamericana. Kukulkan era adorado por los mayas yucatecos de la península de Yucatán, en lo que hoy es México. Kukulkan está estrechamente emparentado con la deidad Q'uq'umatz del pueblo k'iche' y con Quetzalcóatl de la mitología azteca.",
+  "Pacal II es el único héroe disponible en el Editor de escenarios con temática maya.",
+  "El bonus de civilización de los Mayas de empezar con más Aldeanos queda completamente anulado en los mapas o modos de juego que solo permiten que exista un número concreto de Aldeanos al inicio del mapa, aunque los Mayas conservan la contrapartida de empezar con menos recursos, lo que supone una desventaja.",
+  "Los Mayas son una de las civilizaciones más fuertes para mapas abiertos, tanto en 1 contra 1 como en partidas por equipos en el flanco, gracias a su sólido bonus económico y a sus unidades militares, resistentes en las batallas largas (sus Arqueros emplumados y los Guerreros águila con la tecnología Holcanes). Esto hizo que los Arqueros emplumados subieran de precio tanto en The Forgotten como en la Definitive Edition, pero su línea del Arquero ganó entonces fama de “Arbalesteros de asedio” porque, una vez investigadas las Flechas de obsidiana, sus arqueros se volvían extremadamente poderosos para derribar edificios y estructuras defensivas, lo que también llevó a eliminar el doble daño contra estructuras defensivas en la actualización 42848. Las Flechas de obsidiana acabaron siendo sustituidas por Lanzadores de hul'che con la actualización 44725.",
+  "Además, los Mayas son una de las civilizaciones de arqueros más fáciles para los principiantes. Su buena economía y sus arqueros más baratos son una gran herramienta. El Arquero emplumado también es un arquero fácil de microgestionar gracias a su velocidad, que además les da una opción contra las unidades de arquería.",
+  "Aunque las armas a distancia preferidas de los mayas reales eran las hondas y las jabalinas, el enfoque en la arquería se dio probablemente para distinguirlos de los Aztecas, la otra civilización mesoamericana introducida en The Conquerors, con un diseño centrado en la infantería.",
+  "Los Mayas son la civilización con menos acceso a unidades de caballería. Al carecer de Redención, sus Monjes no pueden convertir Establos, por lo que solo pueden entrenar Guerreros xólotl (como los Aztecas y los Incas) si empiezan con uno en MegaRandom. Aun así, pueden conseguir Escaramuzadores zenete si tienen un aliado Bereber, y Kipchak de élite si un aliado Cumano investiga Mercenarios cumanos.",
+  "Desde la actualización 61321, las Trampas para peces mayas se construyen un 15% más rápido, pero no se nota porque los Pesqueros mayas trabajan igual de más lento. Para comprobarlo, se puede convertir un Pesquero que no sea maya ni japonés para que construya una Trampa para peces, o un jugador maya puede colocar los cimientos de una Trampa para peces para que la construya un aliado.",
+  "Según Sandy Petersen, los Mayas se eligieron en parte para que el conjunto de edificios aztecas pudiera usarse en más de una civilización. Como los Aztecas ya tenían un diseño orientado al ataque, los Mayas tenían que ser una civilización económica. Se eligió a los Mayas en lugar de a los Incas porque su arquitectura era parecida al conjunto de edificios aztecas, eran un enemigo con el que se sabía que los Aztecas combatían y los conflictos de los Mayas con España duraron siglos, y a Petersen le resultó más fácil encontrar información sobre la doctrina militar maya que sobre la inca.",
+  "El bonus de los Mayas a los Guerreros águila se escogió para diferenciarlos de los bonus de infantería de los Aztecas. Petersen eligió centrarse en los Arqueros como su unidad principal, y también decidió no darles un descuento en los Hostigadores para que fueran “comparativamente peores” que sus Arqueros y la civilización no pudiera “hacerlo todo”. Petersen afirma que decidieron no crear un reemplazo del Ballestero con estadísticas idénticas para los Mayas por falta de personal y por tener que “elegir nuestras batallas” durante el desarrollo, ya que el equipo de desarrollo era “menos de una décima parte” del tamaño del equipo de Age of Empires II.",
+  "Petersen quería que el bonus económico de los Mayas surtiera efecto en cuanto empezara la partida, para que los jugadores primerizos pudieran ver enseguida lo distintos que eran los Mayas, y se decidió por un Aldeano inicial adicional. Esto causó cierta preocupación entre otros desarrolladores y, tras una partida de prueba, se decidió que era demasiado bueno para dejarlo como estaba. Petersen quería de verdad conservar este bonus y decidió reducir en 50 su comida inicial para compensarlo. El bonus del Aldeano inicial no se consideró suficiente para una civilización económica, y Petersen quería algo duradero y único, así que se le ocurrió la idea de hacer que sus recursos duraran más. A Angelo Laudon se le encargó programar este bonus en el juego. Este bonus se convirtió en el segundo favorito que creó Petersen, tras la falta de viviendas de los Hunos."
+ ]
+}

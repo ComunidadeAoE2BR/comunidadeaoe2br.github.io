@@ -1,0 +1,166 @@
+{
+ "tipo": "civ",
+ "titulo": "Koreans",
+ "url": "https://ageofempires.fandom.com/wiki/Koreans",
+ "visao": [
+  "Die Koreaner sind eine ostasiatische Zivilisation, die in Age of Empires II: The Conquerors eingeführt wurde und auf verschiedenen mittelalterlichen Königreichen der koreanischen Halbinsel basiert (also Vereinigtes Silla, Goryeo und Joseon). Sie konzentrieren sich auf Türme und die Marine.",
+  "Die Koreaner werden mit ihrer Vorgängerzivilisation, den Choson aus Age of Empires, verglichen, da beide Boni für ihre Türme haben. Der einzige wesentliche Unterschied ist, dass die Zivilisationsboni der Choson mehr Gewicht auf ihre Infanterieeinheiten legen, während die Koreaner mehr Gewicht auf ihre Fernkampfeinheiten legen.",
+  "Die Koreaner wurden zusammen mit den Chinesen mit Update 141935 überarbeitet und sind damit die dritte und vierte Zivilisation, die eine Neugestaltung erhielt. Ähnlich wie die Chinesen wurden die Koreaner überarbeitet, um ihre eigene Entwicklung des Schießpulvers während der Joseon-Zeit durch den Chemiker Choi Mu-seon widerzuspiegeln (einschließlich der Entwicklung der Hwacha und der Überarbeitung der Funktionsweise des Schildkrötenschiffs).",
+  "Die Koreaner konzentrieren sich auf Schiffe und Türme. Daher ist ihre Marine mit einem Holzrabatt von 20 % und voll verbesserten Galeonen und Schnellen Feuerschiffen sehr gut. Auch das Schildkrötenschiff kann nützlich sein, da es viel Kraft und Widerstandsfähigkeit besitzt, vergleichbar mit drei Galeonen. Ihre Fußbogenschützen sind großartig, denn sie erhalten alle möglichen Upgrades, wobei die Upgrades der Bogenschützenrüstung kostenlos sind, und bekommen einen Holzrabatt von 50 %. Dieser Rabatt gilt auch für ihre Hellebardiere, was sie besonders nützlich als Puffer macht. Ihre einzigartige Einheit, der Kriegswagen, ist eine sehr mächtige und massige Einheit. Sie erhalten außerdem Belagerungsonager und Belagerungskanonen, wobei Ersterer mit Shinkichon +1 Reichweite erhält.",
+  "Die Verteidigungsgebäude sind trotz der fehlenden Wehrgänge ein Verkaufsargument der Koreaner. Die Türme erhalten alle Technologien, werden kostenlos verbessert (der Kanonenturm benötigt allerdings weiterhin Chemie), und die einzigartige Technologie Eupseong gibt der normalen Turmlinie +2 Reichweite, womit die Reichweite insgesamt 13 beträgt - genug, um sich gegen Belagerungskanonen zu wehren (abgesehen von den türkischen). Die Koreaner sind bemerkenswerterweise die einzige Zivilisation mit Zugang zu allen Technologien der Universität (und sie erhalten sogar die Turm-Upgrades kostenlos). Außerdem haben, wie bereits erwähnt, ihre Plänkler und Hellebardiere einen Holzrabatt von 50 %, was beide besser in der Verteidigung macht, zumal Erstere auch kostenlose Rüstungs-Upgrades erhalten.",
+  "So stark die Fernkampfeinheiten der Koreaner jedoch sind, so wenig herausragend sind ihre Nicht-Fernkampfeinheiten. Das Fehlen des Schmelzofens behindert Infanterie und Kavallerie gleichermaßen, und während Erstere weiterhin gut als Puffer funktionieren kann, ist Letztere durch das Fehlen von Zuchtauswahl und Plattenpanzer für Pferde in ihren Fähigkeiten zusätzlich eingeschränkt und sollte im Allgemeinen ignoriert werden. Das fällt besonders ohne Belagerungsramme auf. Außerdem behindert das Fehlen von Parthischem Manöver und Zuchtauswahl trotz ihrer großen Fernkampfstärke ihre Berittenen Bogenschützen erheblich.",
+  "Auf dem Wasser fehlen den Koreanern die Brander völlig, was ein großes Hindernis ist, wenn man gegen eine größere Marine antritt (vor allem gegen solche, die aus Feuerschiffen besteht). Ihre Mönche sind unterdurchschnittlich, und die Kombination aus fehlender Ketzerei und schwacher Leichter Kavallerie kann gegnerische Mönche zu einer Bedrohung machen. Schließlich ist ihre Wirtschaft langsam, mit einem +20 % Steinsammelrate als einzigem Bonus, und die Koreaner müssen sich meist auf ihre Verteidigung oder ihre rabattierten Fernkampfeinheiten verlassen, um das auszugleichen.",
+  "Insgesamt sind die Koreaner dank ihrer beeindruckenden Armeezusammensetzung im späten Spiel und ihrer großartigen Offensivboni eine großartige Zivilisation auf geschlossenen Karten wie Arena und Schwarzwald sowie auf Wasserkarten. Ihr Mangel an Wirtschaftsboni und ein begrenzter Technologiebaum können ihnen jedoch schaden, wenn sie gezwungen sind, aggressiv zu spielen."
+ ],
+ "bonus": [
+  "#uu",
+  "Kriegswagen: Schwer gepanzerter Berittener Bogenschütze.",
+  "Schildkrötenschiff: Schwer gepanzertes Schiff, das Kanonenkugeln abfeuert.",
+  "#ut",
+  "Eupseong: Die Beobachtungsturm-Linie hat +2 Reichweite.",
+  "Shinkichon: Raketenkarren und Schildkrötenschiffe haben +1 Reichweite und feuern zusätzliche Raketen ab.",
+  "#cb",
+  "Steinbergarbeiter arbeiten 20 % schneller.",
+  "Technologien der Bogenschützenrüstungs-Linie, Upgrades der Beobachtungsturm-Linie und die Technologie Kanonenturm sind kostenlos (der Kanonenturm benötigt Chemie).",
+  "Bogenschützen- und Infanterieeinheiten kosten -50 % Holz.",
+  "Kriegsschiffe kosten -20 % Holz.",
+  "#tb",
+  "Dorfbewohner haben +3 Sichtweite."
+ ],
+ "historia": [
+  "Als Europa in sein Dunkles Zeitalter fiel, war Korea in drei konkurrierende Königreiche geteilt: Koguryo im Norden, Paekche im Südwesten und Shilla im Südosten. Im Bündnis mit China eroberte Shilla im 7. Jahrhundert die beiden anderen Königreiche und vertrieb dann seinen einstigen chinesischen Verbündeten. Die Zentralgewalt von Shilla zerfiel im 8. und 9. Jahrhundert jedoch unter dem Druck lokaler Fürsten. Im 10. Jahrhundert wurde Korea als Koryo erneut geeint und gewann anschließend Gebiete zurück, die 993 bis zur Grenze zu China am Fluss Amnok reichten. Der zivile Adel wurde 1170 durch einen Militärputsch entmachtet, und die Militärherrschaft dauerte dann sechzig Jahre.",
+  "Die Mongolen fielen 1231 ein und leiteten einen 30 Jahre währenden Kampf ein. Die Mongolen waren oft durch ihre Kriege in China und anderswo abgelenkt, brachten aber schließlich genug Macht auf, dass Koryo 1258 mit den Eindringlingen Frieden schloss. Unter den Mongolen bewahrte Koryo seine eigenständige Kultur und wurde dazu angeregt, seinen Eroberern durch einen Schub künstlerischer Leistungen seine Überlegenheit zu zeigen. Eine Landreform, der Aufstieg einer neuen Bürokratie, der Bedeutungsverlust des Buddhismus und der Aufstieg des Konfuzianismus um 1400 gehörten zur Entstehung eines neuen Königreichs, Choson, das Korea bis ins 20. Jahrhundert beherrschen sollte. China beeinflusste Choson politisch und kulturell stark. Korea wurde zu einem wichtigen Zentrum der Gelehrsamkeit, unterstützt durch die Erfindung der beweglichen Lettern und der Holzdrucktechnik um 1234. Die größte Bewährungsprobe der Choson-Dynastie war die Invasion von Samurai-Heeren aus Japan im Jahr 1592, die angeblich China erobern wollten. Obwohl sieben Jahre Krieg einen Großteil der koreanischen Halbinsel verwüstet zurückließen, mussten sich die Japaner zurückziehen, weil ihre Flotten die Seewege für Nachschub und Verstärkung nach Japan nicht offenhalten konnten. Der große koreanische Admiral Yi Sun-Shin besiegte die Japaner zur See. Ein Schlüssel zu den koreanischen Seesiegen waren ihre innovativen Schildkrötenschiffe, die ersten gepanzerten Schiffe der Geschichte mit Kanonen. Die Japaner hatten gegen diese langsamen, aber mächtigen Waffen keine Antwort."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Shinkichon kostet 800 Holz, 500 Gold. Es gibt der Mange-Linie +2 Reichweite.",
+    "Mit Patch 1.0b:",
+    "Die zusätzliche Reichweite von Shinkichon sinkt (+2 → +1).",
+    "Die Holzkosten der Kriegswagen steigen (80 Holz → 120 Holz).",
+    "(Elite-)Kriegswagen haben -1 Reichweite (5 (nicht Elite)/6 (Elite) → 4/5).",
+    "Die zusätzliche Sichtweite der Dorfbewohner steigt (+2 → +3).",
+    "Die Grafik des Schildkrötenschiffs wurde aktualisiert."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Neuer Zivilisationsbonus: Befestigungen werden 33 % schneller gebaut.",
+    "Panokseon wird eingeführt.",
+    "Die Kosten der Schildkrötenschiffe sinken (200 Holz, 200 Gold → 180 Holz, 180 Gold).",
+    "Die Ausbildungszeit der Kriegswagen sinkt (25 → 21 Sekunden).",
+    "Die Holzkosten der Kriegswagen sinken (120 Holz → 110 Holz).",
+    "Teambonus: Die Mindestreichweite der Mange-Linie wird um 1 gesenkt, statt +1 Reichweite zu geben."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Die Kosten von Panokseon sinken (400 Nahrung, 400 Holz → 300 Nahrung, 300 Holz).",
+    "Schildkrötenschiffe benötigen keine Burg mehr.",
+    "Die Rüstungsklasse Berittene Bogenschützen wird den Kriegswagen hinzugefügt.",
+    "Mit Patch 4.8 wirkt sich der Bonus für schneller gebaute Befestigungen korrekt auf Befestigte Wälle aus."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Mit Patch 5.8 werden Türme 5 % schneller statt 33 % schneller gebaut (alle anderen Befestigungen bleiben unverändert)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Der Bonus „Befestigungen werden schneller gebaut“ wird durch einen neuen Bonus ersetzt, der allen Militäreinheiten außer Belagerungseinheiten einen Holzrabatt von 15 % gibt.",
+    "Dadurch sinken die Holzkosten von Kriegswagen und Schildkrötenschiff (110 Holz (Kriegswagen)/180 Holz (Schildkrötenschiff) → 94 Holz/153 Holz).",
+    "Die Senkung der Mindestreichweite durch den Teambonus steigt (1 → 2).",
+    "Mit Update 39284 steigt die Kostensenkung für Militäreinheiten (-15 % Holz → -20 % Holz). Die Kosten von Kriegswagen und Schildkrötenschiff werden so angepasst, dass sie nach dem Rabatt 92 Holz bzw. 152 Holz betragen.",
+    "Mit Update 42848:",
+    "Panokseon wird aus dem Technologiebaum entfernt und durch Eupseong ersetzt.",
+    "Türme haben in der Ritterzeit/Imperialzeit nicht mehr +1/+2 Reichweite.",
+    "Die Geschwindigkeit des Elite-Schildkrötenschiffs steigt (0,9 → 1,035).",
+    "Neuer Zivilisationsbonus: Upgrades der Bogenschützenrüstung sind kostenlos."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Mit Update 44725 wird das Elite-Kanonenschiff ihrem Technologiebaum hinzugefügt."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 61321 steigen die Holzkosten der Kriegswagen (92 Holz → 100 Holz) (125 Holz ohne den Zivilisationsbonus).",
+    "Mit Update 66692 sinkt die Rüstung der Kriegswagen gegen Berittene Bogenschützen (0 → -1).",
+    "Mit Update 81058:",
+    "Die Reichweite des Elite-Schildkrötenschiffs steigt (6 → 7).",
+    "Gambesons wird eingeführt."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Mit Update 87863:",
+    "Der Zivilisationsbonus „Militäreinheiten (außer Belagerung) kosten -20 % Holz“ wird zu „Bogenschützen und Infanterie kosten -50 % Holz, Kriegsschiffe kosten -20 % Holz“ geändert.",
+    "Die Holzgrundkosten der Kriegswagen werden auf 200 Holz angepasst (bleiben nach dem Holzrabatt bei 100).",
+    "Schildkrötenschiffe werden von Belagerungsingenieuren beeinflusst."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Mit Update 125283,",
+    "sinken die Kosten des Upgrades zum Elite-Schildkrötenschiff von 1.000 Nahrung, 800 Gold → 650 Nahrung, 500 Gold.",
+    "steigt die Grundbewegungsgeschwindigkeit des (Elite-)Schildkrötenschiffs von 0,9 (1,035) → 1,05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935:",
+    "Sie erhalten Zugang zu Feuerlanzenreitern.",
+    "Die Mange-Linie wird durch den Raketenkarren ersetzt.",
+    "Der Bonusschaden der (Elite-)Kriegswagen gegen Gebäude sinkt von 5 → 2.",
+    "Der Angriff des Schildkrötenschiffs wurde überarbeitet:",
+    "Es feuert nun zwischen seinen Kanonenschüssen zwei Salven Raketen ab.",
+    "Die Geschossgeschwindigkeit seiner Kanonen sinkt von 7,8 → 6.",
+    "Sie werden nicht mehr von Ballistik beeinflusst.",
+    "Die Stichrüstung des (Elite-)Schildkrötenschiffs steigt von 5 (6) → 7 (8).",
+    "Die Schiffsrüstung des Elite-Schildkrötenschiffs sinkt von +11 → +10, und seine Rüstung gegen Schwere Kriegsschiffe sinkt von +1 → 0.",
+    "Shinkichon kostet 1.100 Nahrung, 800 Gold. Es gibt Raketenkarren und Schildkrötenschiffen +1 Reichweite und die Fähigkeit, zusätzliche Raketen abzufeuern.",
+    "Der Teambonus der verringerten Mindestreichweite der Mangen wird entfernt.",
+    "Dorfbewohner haben +3 Sichtweite: Wird vom Zivilisationsbonus zum Teambonus."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872:",
+    "Die Koreaner verlieren den Zugang zu Gambesons.",
+    "Die Trefferpunkte des Schildkrötenschiffs sinken von 275 auf 260."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Koreaner basiert auf dem Taegeuk, der koreanischen Version des Yin-Yang-Symbols (Eoom-Yang). Es wird auch von der Zivilisation der Choson in Return of Rome verwendet.",
+  "Die Bilder der Benutzeroberfläche sowohl in der Definitive Edition als auch davor zeigen Tiger, die im koreanischen Volkskunststil Minhwa gezeichnet sind, genauer im Genre Jakhodo, das einen Tiger und eine Elster zeigt.",
+  "Vor der Definitive Edition waren die Koreaner die einzige ostasiatische Zivilisation mit Belagerungskanonen. Heute können auch die Jurchen und Vietnamesen Belagerungskanonen ausbilden.",
+  "Vor der Definitive Edition waren die Koreaner die einzige ostasiatische Zivilisation mit zwei einzigartigen Einheiten.",
+  "Seit Patch 4.8 (in dem Schießscharten aus dem Technologiebaum der Portugiesen entfernt wurde) sind die Koreaner die einzige Zivilisation mit Zugang zu allen Technologien der Universität.",
+  "Obwohl sie nicht als Schießpulverzivilisation eingestuft sind, haben die Koreaner einen starken und zugleich den vielfältigsten Technologiebaum in Bezug auf Schießpulver:",
+  "Die Koreaner sind seit Update 141935 die einzige Zivilisation mit Zugang zu jeder nicht einzigartigen Schießpulvereinheit, und sie können außerdem Kanonentürme bauen.",
+  "Eine der einzigartigen Einheiten der Koreaner, das Schildkrötenschiff, ist eine Schießpulvereinheit.",
+  "Alle diese Schießpulvereinheiten und Türme sind voll verbesserbar, außer der Linie des Feuerlanzenreiters (der Schmelzofen und Gambesons fehlen).",
+  "Die einzigartige Technologie der Koreaner in der Imperialzeit, Shinkichon, verbessert ihre Raketenkarren und Schildkrötenschiffe weiter, beides Schießpulvereinheiten.",
+  "Admiral Yi Sun-Shin ist der einzige im Szenario-Editor verfügbare Held, der den Koreanern nachempfunden ist.",
+  "Der Reichweitenbonus für Türme durch die Technologie Eupseong ist ein Rückgriff auf die Vorgänger der Koreaner, die Choson.",
+  "Die Namen der Koreaner unterscheiden sich in der chinesischen Übersetzung, etwa 高丽/高麗 (Goryeo/Koryo, Gaoli), 韩国/韓國 (Hanguk, Hanguo) und 朝鲜/朝鮮 (Joseon/Choson, Chaoxian).",
+  "Seit The Three Kingdoms sind die Koreaner die Zivilisation mit den wenigsten Auftritten in den Kampagnen und Historischen Schlachten des Spiels. Abgesehen von ihrem spielbaren Auftritt in einer der Herausforderungen von The Art of War erscheinen sie nur in Noryang Point, sowohl als Zivilisation des Spielers als auch als die eines der Verbündeten des Spielers in diesem Szenario, und in Shimazu als Feind.",
+  "Auf den Bannern beim koreanischen Weltwunder steht „세종“ (Sejong), ein Verweis auf König Sejong, der mehrere hundert Jahre nach dem Bau des Bauwerks geboren wurde. Da sie in der koreanischen Schrift Hangeul geschrieben sind, sind sie außerdem etwas unhistorisch, denn während der Joseon-Dynastie war Hanja (chinesische Schriftzeichen) das offizielle Schriftsystem.",
+  "Die Koreaner und die Jurchen sind die beiden Zivilisationen, die einen direkten Bonus haben, der sich auf ihre Berittenen Bogenschützen ohne Zugang zu Parthischem Manöver auswirkt (in ihrem Fall kosten ihre Berittenen Bogenschützen weniger Holz). Sie haben von beiden die schlechteren Schweren Berittenen Bogenschützen, da ihnen auch Zuchtauswahl fehlt, und ihre Berittenen Bogenschützen werden von ihrer eigenen einzigartigen Einheit übertroffen.",
+  "Die unterdurchschnittlichen Berittenen Bogenschützen der Koreaner können als historische Ungenauigkeit gesehen werden, denn die Koreaner hatten nicht nur eine Tradition des berittenen Bogenschießens, sondern das Königreich Silla setzte sogar die Hwarang (화랑) ein, eine Elitegruppe adliger Jugendlicher, die im Mittelalter für ihr berittenes Bogenschießen bekannt war."
+ ]
+}

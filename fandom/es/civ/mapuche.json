@@ -1,0 +1,55 @@
+{
+ "tipo": "civ",
+ "titulo": "Mapuche (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Mapuche_(Age_of_Empires_II)",
+ "visao": [
+  "Los Mapuches son una civilización sudamericana introducida con Age of Empires II: Definitive Edition - The Last Chieftains. Se basan en un grupo de tribus indígenas sudamericanas originarias de los Andes meridionales y la Patagonia que resistieron de forma célebre los intentos de los Incas y de los españoles de conquistar sus tierras. Se centran en la caballería y las contraunidades.",
+  "También aparecen en Age of Empires III: The WarChiefs como civilización menor."
+ ],
+ "bonus": [
+  "#uu",
+  "Jinete con boleadoras: Jinete a distancia cuyos proyectiles ralentizan a las unidades enemigas.",
+  "Kona: Jinete cuerpo a cuerpo que inflige más daño a los objetivos heridos.",
+  "#ut",
+  "Malón: Los Jinetes con boleadoras, Honderos y Hostigadores infligen daño que atraviesa a los objetivos.",
+  "Butalmapu: Las unidades únicas del Castillo del equipo y los Jinetes con boleadoras cuestan un 15% menos.",
+  "#cb",
+  "Los recolectores entregan un 25% más de comida.",
+  "Los Asentamientos pueden entrenar las líneas del Lancero y del Hostigador en 2,15×/1,61×/el mismo tiempo que los edificios de producción normales en la Edad Feudal/Edad de los Castillos/Edad Imperial, respectivamente.",
+  "Los Asentamientos pueden mejorar las líneas del Lancero y del Hostigador en el mismo tiempo que sus edificios de producción normales.",
+  "La infantería, los Honderos y los Hostigadores obtienen +5/10/15 puntos de golpe en la Edad Feudal/Edad de los Castillos/Edad Imperial.",
+  "Las unidades montadas generan +3 de oro por cada unidad militar eliminada.",
+  "Los Castillos enemigos se revelan en el mapa.",
+  "#tb",
+  "Los Lanceros y los Hostigadores tienen +2 de campo visual."
+ ],
+ "historia": [
+  "Los Mapuches son un pueblo indígena ubicado principalmente en el actual Chile y Argentina. Hoy son el mayor grupo nativo de Sudamérica, pero su historia comienza hace muchos años. Las pruebas arqueológicas de la civilización mapuche se remontan al siglo V a.C. Antes del contacto con los españoles, los Mapuches eran cazadores-recolectores que practicaban técnicas agrícolas básicas para cultivos como el maíz, la calabaza y el ají. Residían en pequeñas comunidades, en casas alargadas de madera llamadas rukas, y organizaban su sociedad bajo el cacique (jefe). Los Mapuches son más famosos por la Guerra de Arauco, una lucha de 300 años contra los españoles que comenzó en 1541 d.C. Los españoles estaban al principio al mando de Pedro de Valdivia, que había combatido en la guerra civil del Perú junto a Francisco Pizarro antes de marchar hacia el norte de Chile en 1540 d.C. y fundar la ciudad de Santiago al año siguiente. De Valdivia marchó luego más al sur, hacia el río Biobío. Esto lo enfrentó con los líderes mapuches y desató la Guerra de Arauco. Al otro lado del conflicto estaba un mapuche llamado Lautaro, que había sido secuestrado por los españoles cuando era joven. La leyenda dice que Lautaro fue paje personal de Valdivia, pero escapó del cautiverio y regresó con su pueblo con un valioso conocimiento: había aprendido a emplear la caballería y la pólvora en la batalla. Quizá más importante aún, había aprendido que los españoles no eran dioses: podían enfermar o morir igual que los Mapuches. Armado con esta información, Lautaro revolucionó la estrategia militar mapuche junto al toqui (jefe militar) Caupolicán. Los Mapuches usaron caballería por primera vez en la batalla de Tucapel en 1553 d.C., y derrotaron a los españoles con una combinación de estrategias y armas militares. Además de armas típicas como lanzas, arcos y flechas y la maza, los Mapuches también utilizaron las boleadoras, una herramienta de caza compuesta originalmente por dos o tres piedras con peso atadas a una cuerda, que lanzaban contra sus enemigos para atraparlos. Jóvenes guerreros de élite llamados Konas recibían educación en combate físico e historia tribal del Weupife (el historiador de la tribu). El gran aprecio por la importancia de la tradición y la historia tribales sigue corriendo por la sangre de los Mapuches. La victoria mapuche en Tucapel fue una de las muchas batallas del conflicto de 300 años entre españoles y Mapuches, que vio varias victorias en ambos bandos y sigue viva en la memoria colectiva mapuche."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Al principio, los Asentamientos pueden entrenar las líneas del Lancero y del Hostigador en 2×/1,5×/el mismo tiempo que los edificios de producción normales en la Edad Feudal/Edad de los Castillos/Edad Imperial, respectivamente. Con la actualización 170934, se entrenan en 2,15×/1,6125×/el mismo tiempo.",
+    "Al principio, los recolectores entregan un 20% más de comida. Con la actualización 177723, los recolectores entregan un 25% más de comida."
+   ]
+  }
+ ],
+ "trivia": [
+  "El icono de la civilización mapuche es un escudo redondo que muestra un símbolo simétrico parecido a la chakana o cruz andina, que se encuentra en sus artesanías, y en su interior una Estrella de Arauco.",
+  "La imagen de la interfaz de usuario muestra un tambor cultrún.",
+  "Los Mapuches son la única civilización de Age of Empires II designada como civilización de caballería que no tiene acceso al Establo. También son la única civilización americana de caballería.",
+  "Los Mapuches son la única civilización americana con acceso a la Torre de bombardeo.",
+  "Los Mapuches son además la única civilización que puede construir Torres de bombardeo pero no puede mejorar sus Torres de guardia.",
+  "A pesar de que históricamente los Mapuches capturaron y utilizaron mosquetes y cañones contra los españoles, no tienen acceso a ninguna otra arma de pólvora en las partidas estándar. Según Tristan Rémond (TriRem), los desarrolladores querían que los Mapuches fueran muy únicos como civilización nativa americana dándoles acceso a la caballería, pero consideraron que darles unidades de pólvora estándar junto con la caballería los haría “demasiado únicos”.",
+  "Aunque no se clasifican explícitamente como unidades de pólvora, los Mapuches son también la única civilización americana que puede mejorar sus Barcos incendiarios con Sifones, lo que les otorga un ataque explosivo que posiblemente indique el uso de pólvora.",
+  "La Maravilla mapuche es una choza ruka con estatuas de madera chemamüll, tambores cultrún y textiles trarikan makuñ. La choza se alza sobre un afloramiento rocoso que puede representar un cuel. El afloramiento podría basarse en el cerro Huelén de Santiago de Chile, mientras que la choza ruka podría basarse en la del Parque O'Higgins.",
+  "Los Mapuches son una de solo cuatro civilizaciones cuya Maravilla no se basa en un monumento real (las otras son los Mongoles, los Tupís y los Daneses).",
+  "El Castillo mapuche se basa en las puertas de Sacsayhuamán.",
+  "La fortaleza de Sacsayhuamán también tuvo un gran peso en la forma de las Murallas fortificadas y las Universidades del conjunto de arquitectura sudamericana.",
+  "El bonus de que las unidades montadas generen oro por cada unidad militar eliminada fue originalmente un bonus dado a los Persas en el lanzamiento de The Mountain Royals (con +5 de oro por unidad militar eliminada), que se eliminó más tarde con la actualización 99311.",
+  "El bonus de equipo de que los Lanceros y los Hostigadores obtengan +2 de campo visual fue originalmente el nuevo bonus de equipo concedido a los Incas en el lanzamiento de Dynasties of India, en sustitución del original, y volvió a sustituirse con la actualización 81058.",
+  "Antes de la actualización 185872, el árbol tecnológico del juego indicaba por error que los Mapuches carecían de Arquitectura. Esto pudo ser un resto del desarrollo temprano, ya que la vista previa oficial del árbol tecnológico también mostraba a los Mapuches sin esa tecnología.",
+  "La bandera de punto de ruta única de los Mapuches desde la actualización 141935 es la bandera de Lautaro."
+ ]
+}

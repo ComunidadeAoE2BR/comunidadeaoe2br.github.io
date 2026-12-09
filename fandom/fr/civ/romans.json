@@ -1,0 +1,90 @@
+{
+ "tipo": "civ",
+ "titulo": "Romans (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Romans_(Age_of_Empires_II)",
+ "visao": [
+  "Les Romains sont une civilisation européenne méditerranéenne dans Age of Empires II: Definitive Edition - Return of Rome, inspirée de l'Empire romain d'Occident centré sur Rome et Ravenne.",
+  "Les Romains sont apparus pour la première fois comme civilisation jouable dans Age of Empires: The Rise of Rome. La continuation orientale de leur empire et de leur culture est représentée dans Age of Empires II par les Byzantins. Ils sont aussi l'un des ancêtres des Italiens.",
+  "Les Romains sont classés comme civilisation d'infanterie et ont en outre des Scorpions très puissants, ainsi qu'une marine et une cavalerie lourde redoutables. Leur infanterie reçoit le double de l'effet des améliorations d'armure de la Forge, ce qui est compensé par l'absence de Cotte mailles plaquée (leur infanterie a +1/0 d'armure en fin de partie par rapport à l'infanterie générique). Au lieu d'avoir accès aux améliorations Fantassin à épée à deux mains et Champion, les Romains ont accès à l'ultime amélioration unique de leur Fantassin à épée longue, le Légionnaire, que l'on peut voir comme une version plus robuste du Champion, bien moins chère à améliorer complètement. Leur cavalerie a toutes les améliorations nécessaires pour sa Cavalerie légère et son Cavalier, avec accès à leur unité unique, le Centurion, qui augmente l'efficacité au combat des unités de la lignée des Miliciens proches.",
+  "Comme les Romains d'Age of Empires: The Rise of Rome, ils ont des armes de siège très redoutables, ne manquant que de l'Onagre de siège et du Canon à bombarde. Leurs Scorpions lourds, en particulier, sont bien moins chers en or et peuvent tirer plus vite avec Balistes (qui profite aussi à leur lignée des Galères), ce qui aide beaucoup à compenser leur Camp de tir à l'arc désastreux. Pour leur marine, ils ont presque toutes les améliorations nécessaires, et leur lignée des Galères a non seulement une attaque supplémentaire avec Balistes, mais est aussi plus résistante que celle de la plupart des civilisations. Leurs moines sont moyens : s'ils ont Rédemption pour répondre aux Canons à bombarde ennemis, l'absence de Sainteté signifie qu'ils peuvent facilement mourir sous les armes de siège adverses, et l'absence de Théocratie laisse à leurs Moines des usages très limités à l'Âge impérial. Leur économie est solide, car leurs villageois travaillent 5 % plus vite et ne manquent que de Puits de forage de pierre et de Scie à deux bras.",
+  "Les Romains ont des faiblesses notables. Comme leur équivalent d'Age of Empires: The Rise of Rome, leur Camp de tir à l'arc est terrible, sans Brassard, Bague de pouce, Arbalétrier lourd ni Tactiques parthes. L'absence de Brassard pénalise aussi leur lignée des Galères, qui est en outre moins mobile faute de Cale sèche. Leur lignée des Miliciens a une meilleure résistance grâce au double effet des améliorations d'armure de l'infanterie. Ils misent donc sur des unités de qualité plutôt que sur le nombre, très différemment de leurs adversaires réels, les Goths. Leur cavalerie est elle aussi loin d'être parfaite, sans aucune des dernières améliorations d'unités ni aucune unité régionale. Leur unité unique de Château joue le rôle du Paladin, avec l'avantage supplémentaire de l'effet d'aura et le désavantage du coût. Leur technologie unique de l'Âge impérial, Comitatenses, est assez intéressante, car elle fait entraîner leurs unités lourdes (lignées des fantassins à épée, des Chevaliers et des Centurions) 50 % plus vite et leur donne un coup de boutoir supplémentaire avec +5 d'attaque de charge sur 20 secondes, renforçant encore le thème de la qualité plutôt que du nombre. De plus, les Romains n'ont pas Hérésie, ce qui rend leur composition d'armée relativement coûteuse vulnérable à la conversion. Leurs défenses sont un peu inégales : s'ils ont les Donjons, Architecture et les Murs fortifiés, il leur manque Meurtrières, Hourds, Projectile en feu et la Tour de Bombarde."
+ ],
+ "bonus": [
+  "#uu",
+  "Légionnaire : unité d'infanterie robuste. Remplace les améliorations Fantassin à épée à deux mains et Champion.",
+  "Centurion : unité de cavalerie lourde qui augmente la vitesse d'attaque et de déplacement des unités de la lignée des Miliciens proches.",
+  "#ut",
+  "Balistes : les Scorpions tirent 33 % plus vite, la lignée des Galères a +2 d'attaque.",
+  "Comitatenses : la lignée des Miliciens, la lignée des Chevaliers et les Centurions sont entraînés 50 % plus vite et reçoivent +5 d'attaque de charge sur 20 secondes.",
+  "#cb",
+  "Les Villageois récoltent, construisent et réparent 5 % plus vite.",
+  "La lignée des Galères et le Dromon ont +1/+1 d'armure.",
+  "L'infanterie reçoit le double de l'effet des améliorations d'armure de la Forge.",
+  "Les Scorpions coûtent -50 % d'or.",
+  "#tb",
+  "La portée minimale de la lignée des Scorpions est réduite à 1."
+ ],
+ "historia": [
+  "À la mort de l'empereur Théodose Ier en 395 apr. J.-C., l'Empire romain fut divisé en deux pour la dernière fois. Des troubles et des changements innombrables attendaient Rome et l'Europe tout entière à cette époque. Des décennies d'instabilité interne et de guerre civile avaient vidé l'Empire de l'intérieur, tandis que les migrations huniques venues de l'est déclenchaient une réaction en chaîne qui fit déferler vague après vague de migrants germaniques et alains vers les frontières romaines du Rhin et du Danube. En 395, bien qu'habituée à des siècles de suprématie militaire, Rome était mal équipée pour affronter ces menaces. Les fortifications frontalières jadis formidables étaient délabrées, les légions jadis nombreuses étaient mal payées et en sous-effectif, et les terres impériales jadis prospères étaient ravagées et avaient cruellement besoin de réformes. L'armée romaine dut changer de stratégie défensive : alors qu'elle était autrefois capable de tout défendre en permanence, sa nouvelle stratégie consistait à tenir les frontières avec une force symbolique tout en comptant sur une réserve mobile d'élite pour réagir rapidement à toute menace qui contournait la frontière. Pour aggraver le problème, beaucoup des voisins du nord de Rome avaient déjà forcé la frontière et s'étaient établis en territoire romain dès le début des années 400, que ce soit comme pillards hostiles ou comme fédérés alliés – des mercenaires auxquels l'Empire fournissait terres et argent en échange d'un service militaire. Ces fédérés, utiles en cas de besoin, commencèrent à poser un problème à long terme. Souvent peu disposés à s'assimiler à la culture et au droit romains, c'étaient en pratique des entités indépendantes dont les allégeances changeaient sur un coup de tête et qui pesaient lourdement sur les finances de Rome. Des fédérés mécontents pouvaient faire sécession ; les Wisigoths, par exemple, allèrent jusqu'à saccager Rome en 410 et à s'emparer d'une grande partie de la Gaule (la France actuelle). Au fil du Ve siècle, Rome fit face à une nouvelle menace : l'Empire hunnique – une immense confédération de peuples germaniques, alains et huns – s'était établi en Pannonie et en Germanie et commença à piller régulièrement les frontières romaines. Ce rival atteignit son apogée sous Attila, qui pilla une grande partie des empires d'Orient et d'Occident avant de marcher sur le nord de l'Italie et de presque mettre Rome à sac. Les sources de l'époque attribuent au pape alors en fonction, Léon Ier, d'être intervenu et d'avoir convaincu Attila de rebrousser chemin – bien que la famine et la peste dans ses armées, au fil de la campagne, aient probablement pesé davantage que la menace d'un châtiment divin. Après la mort d'Attila en 453 apr. J.-C., l'Empire hunnique se fragmenta, brisant l'équilibre des forces entre la confédération hunnique et Rome et ses quelques alliés germaniques. Des dirigeants inefficaces, une économie en ruine et des effectifs militaires déclinants rendirent l'Empire romain d'Occident, moins défendable et plus pauvre, incapable d'empêcher les groupes envahisseurs de lui arracher des territoires impériaux. Tandis que les Vandales s'emparaient du grenier de l'Empire en Afrique du Nord, des généraux barbares ambitieux faisaient étalage de leur force face à la cour impériale. Enfin, un chef germanique, Odoacre, déposa le dernier empereur romain d'Occident en 476, mettant fin à l'ère de la domination romaine en Occident."
+ ],
+ "changelog": [
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Les Romains sont la seule civilisation dont les Scorpions profitent de Balistique.",
+    "Ils ont accès à Brasier.",
+    "Ils n'ont pas toute la lignée du Radeau de démolition.",
+    "Avec la mise à jour 87863 :",
+    "Les Romains sont activés pour le jeu classé.",
+    "Le bonus de civilisation de +1 d'attaque de la lignée des Galères est retiré.",
+    "Le bonus de civilisation de +1/+1 d'armure pour les Galères de guerre et de +2/+2 pour les Galions et les Dromons devient +1/+1 d'armure pour la lignée des Galères et les Dromons.",
+    "L'effet de Balistes sur la lignée des Galères passe de +33 % de vitesse d'attaque à +2 d'attaque ; l'effet sur les Scorpions est inchangé.",
+    "La position de formation du Centurion est déplacée derrière les unités d'infanterie au lieu de devant.",
+    "Avec la mise à jour 93001, les points de vie du Centurion (non élite seulement) passent de 120 à 110."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "L'effet d'aura du Centurion pour l'attaque plus rapide de la lignée des Miliciens passe de 25 % (33 %) à 20 %."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283, tous les Scorpions profitent de Balistique. Le bonus a donc été reformulé."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Avec la mise à jour 141935, ils perdent l'accès à Brasier."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, le bonus de civilisation de coût d'or réduit des Scorpions passe de -60 % à -50 %."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, le Radeau de démolition et le Navire de démolition sont ajoutés à leur arbre technologique."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation romaine (un bouclier gravé d'une aquila) s'inspire des insignes de bouclier utilisés par la garde royale des Palatins (qui remplaça les Prétoriens) à la fin de l'Empire romain d'Occident, notamment par les Joviens et les Herculiens.",
+  "L'image de l'interface utilisateur représente la statue en marbre en pied du premier empereur romain, Auguste, datée du Ier siècle apr. J.-C.",
+  "S'ils ont été mis à la disposition des créateurs de contenu en jeu classé lors de l'aperçu pour créateurs de contenu, à la sortie, les Romains n'étaient d'abord jouables qu'en solo et dans les parties multijoueurs non classées. Le 26 mai 2023, il a été annoncé qu'ils seraient aussi disponibles en classé en juin 2023. Le 28 juin 2023, avec la mise à jour 87863, les Romains sont devenus disponibles dans le classement.",
+  "Avant cette mise à jour, il était aussi impossible de les obtenir via l'option de civilisation aléatoire en multijoueur non classé.",
+  "Cette civilisation est la troisième civilisation romaine de la franchise, après les Romains du premier Age of Empires et les Byzantins d'Age of Empires II.",
+  "Les Romains d'Age of Empires II partagent beaucoup de forces et de faiblesses avec leur équivalent du premier jeu, car les deux ont une infanterie, une marine et un siège relativement forts, avec une cavalerie correcte. Comme leur équivalent d'Age of Empires, les Romains d'Age of Empires II ont aussi des options d'unités relativement faibles au Camp de tir à l'arc.",
+  "De plus, les Romains d'Age of Empires II utilisent le même thème musical de civilisation que leurs équivalents du premier jeu.",
+  "Le modèle de la Merveille est réutilisé de l'Amphithéâtre, alors qu'un bâtiment distinct appelé le Colisée existe aussi dans le jeu.",
+  "Le modèle du Château ressemble à deux portes de castra reliées par des remparts, l'une des portes ayant deux tours à murs arrondis à l'extérieur et l'autre deux tours rectangulaires. De tels châteaux se trouvent dans toute l'Europe, surtout aux frontières lointaines de l'Empire, comme en Bretagne (Angleterre) le long du mur d'Hadrien, en Hispanie (Espagne), en Germanie (Allemagne), etc.",
+  "Le thème musical comporte au début un instrument gréco-romain proche de la cornemuse, appelé aulos/tibia. Il partage ce thème avec les Romains d'Age of Empires, car les deux thèmes ont été introduits simultanément.",
+  "Le pape Léon Ier est le seul héros du Scenario Editor qui ait pour thème les Romains (d'Occident)."
+ ]
+}

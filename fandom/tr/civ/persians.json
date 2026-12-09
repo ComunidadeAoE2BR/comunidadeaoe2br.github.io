@@ -1,0 +1,133 @@
+{
+ "tipo": "civ",
+ "titulo": "Persians (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Persians_(Age_of_Empires_II)",
+ "visao": [
+  "Persler, Age of Empires II: The Age of Kings'te yer alan, Safevi Hanedanı, Sasani İmparatorluğu, çeşitli Soğd şehir devletleri ve Samani İmparatorluğu gibi çeşitli Pers devletlerine dayanan bir Orta Doğu medeniyetidir. Süvariye odaklanırlar.",
+  "Persler The Mountain Royals ile yeniden tasarlandı ve bunu alan ikinci medeniyet oldular (ilki Hintliler idi). Hint yeniden tasarımından farklı olarak Pers yeniden tasarımı bir medeniyet bölünmesi değil, temel oynanış mekaniklerinin bir kısmının yeniden tasarlanmasıydı.",
+  "Persler bir süvari medeniyetidir. Tamamen geliştirilmiş Hüssarlara ve Ağır Deve Binicilerine erişimleri vardır ve Paladin'e erişimleri olmamasına rağmen Süvarilerini Savar'a yükseltebilirler; Savarlar Paladin'e kıyasla daha fazla zırha sahiptir ve yükseltmesi daha ucuzdur. Şövalye hattı, Kale Çağı'nda Kundaklı Yaycı hattının yaygınlığı düşünülürse çok faydalı olan +2 okçu karşıtı hasarla harikadır. Eşsiz birimleri Savaş Fili, duruma bağlı ama müthiş güçlü, yüksek saldırı ve dayanıklılığa sahip bir birimdir.",
+  "Teberli Piyadeleri tamamen geliştirilebilir. Kamandaran sayesinde Okçu hattı altına mal olmaz: bu, Pers Kundaklı Yaycılarını, süvarilerle iyi eşleşen ucuz harcanabilir birimlere dönüştürür; çünkü Kundaklı Yaycılar Deve Binicilerine ve Teberli Piyadelere karşı koyabilir. Ucuz Kundaklı Yaycılarının yanı sıra son derece iş gören Tüfekçileri de vardır. Ayrıca Kuşatma Atölyesi'nde Şahmerdan ve Bombardıman Topuna erişimleri vardır, ancak Kuşatma Mühendisleri yoktur; bu da genel olarak dengeyi sağlar.",
+  "Ekonomileri kesinlikle mükemmeldir; tüm ekonomik geliştirmeleri alırlar ve oyunun başında verilen +50 yiyecek, +50 odun ile avantajlı başlarlar. Bunların hepsi, daha hızlı çalışan Şehir Merkezleri ve Rıhtımlarıyla daha da güçlenir; bu da onlara rakiplerine karşı Köylü ve Balıkçı Gemisi üstünlüğü sağlar, ayrıca ekonomik ve askerî üretim avantajlarına dönüşür. Rıhtımlarındaki bonus onlara sağlam bir erken oyun donanması da verir. İmparatorluk Çağı'nda, yakındaki müttefik Ticaret Arabalarını iyileştiren ve hızlandıran ekonomik bir bina olan Kervansaray'ı inşa edebilirler.",
+  "Ancak Perslerin bazı zayıflıkları vardır. Ağır piyadeleri, yani Milis hattı, Çift El Kılıçlısı geliştirmesinin olmaması nedeniyle geç oyunda berbattır. Okçu hattı, Kol Zırhı ya da Arbaletçi olmadan savaşta zayıftır. Kol Zırhı eksikliği ayrıca Akıncılarını, Okçu Süvarilerini, Kalelerini ve Kalyonlarını da zayıflatır. Sonuncusu, ayrıca Tersane İşçisi eksikliğiyle zayıflar ve onlara kötü bir geç oyun donanması verir.",
+  "Pers savunmaları oldukça karışıktır. Mimarlık, Isıtılmış Atış, Tahta Perde ve Kalelerini çok güçlü yapan eşsiz teknoloji Hisarlar'a erişimleri olsa da İç Kale, Ok Yarıkları, Bombardıman Kuleleri ve hatta Güçlendirilmiş Sur eksiktir.",
+  "Pers Keşişleri, Kurtarılma, Kutsallık ya da Aydınlanma olmadan tüm medeniyetler arasında en zayıflardan biridir. Dalalet eksikliği talihsizdir; çünkü Persler, dönüştürmenin başlıca hedefi olan pahalı ağır süvari birimlerine, yani Savar'a ve Savaş Fili'ne güvenir. Bu yüzden ağır süvarilerin yanına Hüssarları da karıştırmak önemlidir.",
+  "Genel olarak Persler, ekonomik avantajlarla desteklenen geniş bir güçlü süvari seçkisine sahiptir."
+ ],
+ "bonus": [
+  "#uu",
+  "Savaş Fili: Yavaş ama son derece güçlü süvari birimi.",
+  "Savar: Süvarinin Paladin'in yerini alan eşsiz geliştirmesi.",
+  "#ut",
+  "Kamandaran: Okçu hattının maliyeti 25 odun, 45 altından 50 oduna değişir.",
+  "Hisarlar: Kaleler +4 saldırı, şahmerdanlara karşı +3, piyadelere karşı +3 ve %25 daha az bonus hasar alır.",
+  "#cb",
+  "Oyuna +50 yiyecek, +50 odun ile başlanır.",
+  "Şehir Merkezleri ve Rıhtımlar çift can puanına sahiptir ve Karanlık/Feodal/Kale/İmparatorluk Çağı'nda %5/%10/%15/%20 daha hızlı çalışır.",
+  "Parthialı Taktikleri Kale Çağı'nda kullanılabilir.",
+  "İmparatorluk Çağı'nda Kervansaray inşa edebilir.",
+  "#tb",
+  "Şövalye hattı okçulara karşı +2 saldırıya sahiptir."
+ ],
+ "historia": [
+  "Orta Çağ başladığında Pers İmparatorluğu yüzyıllardır var olmaktaydı. İskender'in MÖ dördüncü yüzyıldaki fethinin ve ardından imparatorluğunun sonraki yüzyıllarda dağılmasının ardından yeniden bir araya gelmişti. Persler MS üçüncü yüzyıldan beri Romalılarla savaşıyordu.",
+  "Pers İmparatorluğu Mezopotamya'dan Hindistan'a ve Hazar Denizi'nden Basra Körfezi'ne uzanıyor, bugünkü Irak, İran ve Afganistan ulusları kapsıyordu. Bugünkü Suriye, Türkiye, Filistin, İsrail, Mısır ve Arabistan'ın denetimi için Romalılarla ve daha sonra Bizanslılarla savaştılar. Pers İmparatorluğu'nun başkenti, bugün Bağdat olarak anılan Ktesifon'du. Üçüncü ve dördüncü yüzyıllarda Romalılar Perslere boyun eğdirmek için birkaç girişimde bulundu. 364'te ikisi arasında bir barış anlaşması imzalandı ve bu, Perslerin gücünü doğuda ve kuzeyde pekiştirmesine izin verdi. Altıncı yüzyıldan itibaren Persler Bizans İmparatorluğu'na Suriye'de, Filistin'de, Mısır'da ve bugünkü Türkiye'de saldırmaya başladı. İki güç arasındaki savaş inişli çıkışlı ilerledi. 626'da Persler Bizans'ın kendisini kuşattı ama başarılı olamadı ve Bizanslılar ertesi yıl Pers topraklarını işgal edebildi. 628'de bitkin düşmüş iki imparatorluk arasında barış yapıldı. Persler yedinci yüzyılda İslamî Arapların hiddetine hazırlıksızdı. Pers'in Sasani Hanedanı 636'da bir savaşta sona erdi. Perslerin İstanbul'unkilerle kıyaslanabilir savunmalara sahip bir başkenti yoktu. Müslümanların Pers fethi 651'de tamamlandı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Mahout eklendi."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Kaynar Yağ eklendi."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Ok Yarıkları eklendi. 4.8 yamasıyla Ok Yarıkları teknoloji ağacından kaldırıldı."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Elit olmayan Savaş Fili artık çiğneme hasarı da veriyor (önceden yalnızca Elit varyantı veriyordu)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Kaynar Yağ'ın yerine, yaya okçuların altın maliyetini ek odun maliyetiyle değiştiren Kamandaran geldi.",
+    "Şehir Merkezleri ve Rıhtımlar Karanlık Çağ'da %5 daha hızlı çalışıyor.",
+    "35584 güncellemesiyle Kamandaran'ın maliyeti 200 yiyecek, 200 altından 400 yiyecek, 300 altına yükseltildi.",
+    "36906 güncellemesiyle Şehir Merkezleri ve Rıhtımlar artık Karanlık Çağ'da +%5 daha hızlı çalışmıyor (Definitive Edition'dan önceki gibi)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "50292 güncellemesiyle:",
+    "Savaş Fili'nin maliyeti 200 yiyecek, 75 altından 170 yiyecek, 85 altına değiştirildi.",
+    "Savaş Fili'nin eğitim süresi 31 saniyeden 25 saniyeye düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle başlangıç kaynak bonusu ilk Şehir Merkezi tamamlandıktan sonra alınıyor (önceden baştan sahiplerdi)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "87863 güncellemesiyle (Elit) Savaş Fili'nin Görüş Alanı 4/5'ten 7/8'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "95810 güncellemesiyle Şehir Merkezleri ve Rıhtımlar Karanlık Çağ'da yine %5 daha hızlı çalışıyor.",
+    "Yeni medeniyet bonusları:",
+    "Parthialı Taktikleri Kale Çağı'nda kullanılabilir.",
+    "Atlı birimler öldürdükleri her askerî birim için 5 altın alır.",
+    "İmparatorluk Çağı'nda Kervansaray inşa edebilir.",
+    "Mahout kaldırıldı - yerini Hisarlar aldı.",
+    "Savar eklendi. Bunun sonucunda Paladin kaldırıldı.",
+    "(Elit) Savaş Fili'nin hızı %33 artırıldı (0,6 → 0,8) (Mahout'un etkisinden biraz fazla).",
+    "(Elit) Savaş Fili'nin tüm binalara karşı saldırısı artırıldı (7/10 → 30).",
+    "Elit Savaş Fili geliştirmesinin maliyeti 1.600 yiyecek, 1.200 altından 1.350 yiyecek, 800 altına düşürüldü.",
+    "99311 güncellemesiyle:",
+    "Süvarilerin öldürme başına 5 altın üretmesi medeniyet bonusu kaldırıldı.",
+    "Savar'ın okçulara karşı bonus hasarı 3'ten 2'ye düşürüldü.",
+    "Savar geliştirmesinin araştırma süresi 150 saniyeden 160 saniyeye çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "125283 güncellemesiyle (Elit) Savaş Fili'nin dönüştürülmeye direnç seviyesi 0'dan 2'ye çıkarıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Pers medeniyet simgesi, Pers mitolojisinden, kuş kanatlı, köpek başlı ve aslan pençeli fantastik bir yaratık olan simurg tasvirine dayanır.",
+  "Definitive Edition'daki arayüz görseli, MÖ 15. yüzyıl civarında başlayıp MS 7. yüzyılda Perslerin Arap fethinden sonra gerileyen eski bir İran dini olan Zerdüştlüğün başlıca sembollerinden biri olan Faravahar sembolünü gösterir. Return of Rome'daki medeniyet karşılıkları tarafından da kullanılır. Definitive Edition'dan önceki çizim, Türkiye'deki Sırçalı Medrese'de bulunana benzer, üzerine bir Pers şiiri kazınmış altıgen bir çinidir.",
+  "The Mountain Royals ile Persler ve Sarazenler, her iki orijinal eşsiz teknolojisi de değiştirilen ilk medeniyetler oldu.",
+  "Hisarlar Mahout'un yerini almadan önce Persler, Kale Çağı eşsiz teknolojisi İmparatorluk Çağı'ndakinden daha pahalı olan tek medeniyetti.",
+  "Persler, Uzun Kılıçlısını yükseltemeyen tek medeniyettir.",
+  "Curçenlerle birlikte, kılıç ustası hattını Uzun Kılıçlı'nın ötesine yükseltemeyen iki medeniyetin ilkidir. Curçen kılıç ustası hattı Silahşor ile sınırlıdır.",
+  "Persler, Romalılar ve Curçenler, Çift El Kılıçlısı'ndan yoksun yalnızca üç medeniyettir. Romalılarda ise Çift El Kılıçlısı ve Şampiyon yerine geçen Lejyoner vardır.",
+  "95810 güncellemesinde Persler birkaç büyük değişiklik aldı. Geliştiriciler, Perslerin tarihte ağır süvari kullanımı oyunda temsil edilse de Avrupa tarzı Paladin'in medeniyete sadık hissettirmediğini düşündü ve bu yüzden Paladin'in yerini Savar aldı. Parthialı Taktikleri'ne daha erken erişimin gerekçesi, Parthialı Atışı'nın ilk kez Carrhae Muharebesi'nde belgelenmesi ve Parthia mirasının Sasani İmparatorluğu tarafından erken ortaçağ dönemine dek sürdürülmesidir.",
+  "Rise of the Rajas'tan önce Persler, tüm Ahır birimlerine ve teknolojilerine erişimi olan tek medeniyetti. Hâlâ tamamen geliştirilmiş Hüssar, Paladin eşdeğeri (Savar) ve Ağır Deve Binicisi'ne sahip tek medeniyettir.",
+  "Bizanslılar da bu birimlere sahiptir ancak Nesil ve Maden Eritme Ocağı eksiktir. Tesadüfen iki medeniyetin de süvari eşsiz birimleri vardır.",
+  "Senaryo Düzenleyicisi'ndeki şu kahramanlar Pers temalıdır: Hüsrev ve İsmail (eski hâli Şah İsmail). Ayrıca Senaryo Düzenleyicisi birimi Soğd Zırhlı Atlısı, Soğd şehir devletlerini oyunda temsil etmeye en yakın medeniyet Persler olduğu için Buhara senaryosunda Pers medeniyetiyle ilişkilendirilir.",
+  "Definitive Edition'da Bizanslılar Akdeniz bina setine geçirildikten sonra Persler, Teberli Piyade'ye erişimi olan tek Orta Doğu medeniyeti ve Paladin'e erişimi olan yalnızca iki Avrupalı olmayan medeniyetten biri (diğeri Kumanlar) oldu; ta ki Paladin eşsiz Savar geliştirmesiyle değiştirilene kadar.",
+  "Persler, ilk oyundaki karşılıklarıyla benzer özellikleri paylaşır; pahalı bir ordusu ağır süvariden ve Savaş Fillerinden oluşur, ağır piyadeleri zayıftır, geri kalan her şey vasattır. Daha önemlisi, Perslerin her iki sürümünde de Okçuluk Binası birimlerinin son menzil teknolojisi yoktur ve Okçuluk Binası'nda önemli bir geliştirme ya da birim eksiktir (burada Age of Empires II'deki Persler Arbaletçi'den, ilk oyundaki karşılıkları ise Savaş Arabası Okçusu'ndan yoksundur). İlk oyundaki karşılıkları gibi Persler de süvarileri ve donanmaları için bonusları olması nedeniyle hem su hem kara haritalarında sağlam bir seçimdir (burada Pers Rıhtımlarının çalışma hızı artırılmıştır).",
+  "The Mountain Royals'tan önce Persler, iki medeniyet bonusuyla en az medeniyet bonusuna sahip medeniyet olarak Polonyalılarla (sonuncusunun eşsiz binası hariç) berabereydi.",
+  "Definitive Edition'ın çıkışında Şehir Merkezleri ve Rıhtımlar için Karanlık Çağ'daki fazladan %5 çalışma hızı, Perslerin göçebe ve hibrit haritalarda \"en üst kademe\" medeniyetlerden biri olmasını sağladı; öyle ki yüksek seviyeli rekabetçi oyunlarda eşleşmelerin çoğu Pers aynalarıydı. 36906 güncellemesinin ardından Karanlık Çağ'daki fazladan çalışma hızını kaybettiler ve bu ayarlarda en güçlü sayılmıyorlar; bu yüzden hibrit ve göçebe olmayan haritalarda da artık çok seçilmiyorlardı. Bunun yerine çoğu ayarda kara haritalarının en az popüler medeniyetlerinden biri oldular. Ayrıca diğer öne çıkan süvari medeniyetlerinin ve süvari eşsiz birimlerinin varlığı nedeniyle süvari medeniyeti kimlikleri gölgede kaldı. Tüm bunlar yüzünden The Mountain Royals'ta Persleri daha popüler ve kullanışlı kılmak için birçok değişiklik yapıldı: yeni bir eşsiz birim, iki yeni bonus, yeni bir bina, yeni bir İmparatorluk Çağı eşsiz teknolojisi, Karanlık Çağ'da fazladan çalışma hızının geri gelmesi ve Savaş Fili'nin iyileştirilmesi.",
+  "Persler, Manastır'da yalnızca iki Kale Çağı teknolojisine erişimi olan tek medeniyettir. Onlar, Britonlar ve Vietnamlılar, İmparatorluk Çağı Manastır teknolojilerine Kale Çağı'ndakilerden daha fazla erişimi olan tek medeniyetlerdir."
+ ]
+}

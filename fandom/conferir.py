@@ -62,7 +62,8 @@ TITULOS = re.compile(r"Knights of the Mediterranean|The Last Chieftains|The Last
                      r"Victors and Vanquished|The Three Kingdoms|The Viking Sagas|Battle for Greece|"
                      r"Chronicles: [A-Z][\w ]+|Definitive Edition|HD Edition|"
                      r"House of [A-Z]\w+|House [A-Z]\w+|Royal House|"
-                     r"Architecture style|Chariot Archers?|Chariots?")   # estilo visual; unidades do AoE1   # House = dinastia, não a construção
+                     r"Architecture style|Chariot Archers?|Chariots?|Sogdian Cataphracts?|Post-Imperial Age|Age [Oo]f Chivalry(?:: Hegemony)?|"
+                     r"Age of Mythology|Age of Empires(?: I{1,3}| IV| Online)?(?=\W)")   # estilo visual; unidades do AoE1   # House = dinastia, não a construção
 
 
 def _item(en, tr, idioma, onde, tab_en, tab):
@@ -80,7 +81,8 @@ def _item(en, tr, idioma, onde, tab_en, tab):
     resto = tr
     esperados = set()
     # "Castle/Imperial Age": eras abreviadas com barra (não é o prédio); cada idioma escreve de um jeito, não exijo
-    en = re.sub(r"\b(?:Dark|Feudal|Castle|Imperial)(?:/(?:Dark|Feudal|Castle|Imperial))+ Ages?\b", " ", en)
+    en = re.sub(r"\b(?:Dark|Feudal|Castle|Imperial)(?:(?:/|,\s*|\s+(?:and|or|to)\s+)(?:the\s+)?(?:Dark|Feudal|Castle|Imperial))+ Ages?\b",
+                " ", en)                                    # "Castle and Imperial Ages", "Feudal, Castle or Imperial Age"
     # "5% (Feudal)/10% Castle/15% Imperial Age": era encostada numa barra
     if re.search(r"\bAges?\b", en):
         en = re.sub(r"\(?\b(?:Dark|Feudal|Castle|Imperial)\b\)?(?=\s*/)|(?<=/)\s*(?:[\d.]+%\s*)?\(?\b(?:Dark|Feudal|Castle|Imperial)\b\)?",

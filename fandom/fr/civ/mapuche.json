@@ -1,0 +1,55 @@
+{
+ "tipo": "civ",
+ "titulo": "Mapuche (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Mapuche_(Age_of_Empires_II)",
+ "visao": [
+  "Les Mapuche sont une civilisation sud-américaine introduite avec Age of Empires II: Definitive Edition - The Last Chieftains. Ils s'inspirent d'un ensemble de tribus autochtones sud-américaines originaires du sud des Andes et de la Patagonie, qui ont résisté de façon célèbre aux tentatives de conquête de leurs terres par les Incas puis par les Espagnols. Ils misent sur la cavalerie et sur les unités de contre.",
+  "Ils apparaissent aussi dans Age of Empires III: The WarChiefs comme civilisation mineure."
+ ],
+ "bonus": [
+  "#uu",
+  "Cavalier bolas : cavalier à distance dont les projectiles ralentissent les unités ennemies.",
+  "Kona : cavalier de mêlée qui inflige davantage de dégâts aux cibles blessées.",
+  "#ut",
+  "Malon : les Cavaliers bolas, les Frondeurs et les Tirailleurs infligent des dégâts qui traversent les cibles.",
+  "Butalmapu : les unités uniques de Château de l'équipe et les Cavaliers bolas coûtent -15 %.",
+  "#cb",
+  "Les cueilleurs déposent +25 % de nourriture.",
+  "Les Établissements peuvent entraîner les lignées des Lanciers et des Tirailleurs en 2,15×/1,61×/même temps que les bâtiments de production normaux à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial, respectivement.",
+  "Les Établissements peuvent améliorer les lignées des Lanciers et des Tirailleurs dans le même temps que leurs bâtiments de production normaux.",
+  "L'infanterie, les Frondeurs et les Tirailleurs gagnent +5/10/15 points de vie à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial.",
+  "Les unités montées génèrent +3 d'or par unité militaire tuée.",
+  "Les Châteaux ennemis sont révélés sur la carte.",
+  "#tb",
+  "Les Lanciers et les Tirailleurs ont +2 de champ de vision."
+ ],
+ "historia": [
+  "Les Mapuche sont un peuple autochtone établi principalement dans le Chili et l'Argentine actuels. Aujourd'hui, c'est le plus grand groupe autochtone d'Amérique du Sud, mais leur histoire commence il y a de très nombreuses années. Les preuves archéologiques de la civilisation mapuche remontent au Ve siècle av. J.-C. Avant le contact avec les Espagnols, les Mapuche étaient des chasseurs-cueilleurs qui pratiquaient une agriculture élémentaire de cultures comme le maïs, la courge et le piment. Ils vivaient en petites communautés dans des maisons longues en bois appelées rukas et organisaient leur société autour du cacique (chef). Les Mapuche sont surtout connus pour les guerres d'Arauco, une lutte de 300 ans contre les Espagnols qui débuta en 1541 apr. J.-C. Les Espagnols étaient d'abord menés par Pedro de Valdivia, qui avait combattu dans la guerre civile du Pérou aux côtés de Francisco Pizarro avant de marcher vers le nord du Chili en 1540 apr. J.-C. et d'y fonder la ville de Santiago l'année suivante. Valdivia marcha ensuite plus au sud, vers le fleuve Biobío. Cela l'amena en conflit avec les chefs des Mapuche, déclenchant les guerres d'Arauco. De l'autre côté du conflit se trouvait un Mapuche nommé Lautaro, qui avait été enlevé jeune par les Espagnols. Selon la légende, Lautaro était le page personnel de Valdivia, puis il s'échappa de sa captivité et retourna auprès des siens avec un précieux savoir : il avait appris à utiliser la cavalerie et la poudre à canon au combat. Plus important encore peut-être, il avait appris que les Espagnols n'étaient pas des dieux : ils pouvaient tomber malades ou mourir comme les Mapuche. Fort de ces informations, Lautaro révolutionna la stratégie militaire mapuche aux côtés du toqui (chef de guerre) Caupolicán. Les Mapuche employèrent pour la première fois la cavalerie à la bataille de Tucapel en 1553 apr. J.-C., battant les Espagnols grâce à une combinaison de stratégies et d'armes. Outre les armes classiques comme les lances, les arcs et les flèches, et la massue, les Mapuche utilisaient aussi les bolas – à l'origine un outil de chasse composé de deux ou trois pierres lestées au bout d'une corde – qu'ils lançaient sur leurs ennemis pour les entraver. De jeunes guerriers d'élite appelés Konas recevaient une formation au combat physique et à l'histoire de la tribu de la part du Weupife (l'historien de la tribu). Une grande considération pour l'importance de la tradition et de l'histoire de la tribu continue de couler dans le sang des Mapuche. La victoire mapuche à Tucapel fut l'une des nombreuses batailles de ce conflit de 300 ans entre Espagnols et Mapuche, qui connut plusieurs victoires de chaque côté et reste bien vivant dans la mémoire collective mapuche."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Au départ, les Établissements peuvent entraîner les lignées des Lanciers et des Tirailleurs en 2×/1,5×/même temps que les bâtiments de production normaux à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial, respectivement. Avec la mise à jour 170934, ils les entraînent en 2,15×/1,6125×/même temps.",
+    "Au départ, les cueilleurs déposent +20 % de nourriture. Avec la mise à jour 177723, les cueilleurs déposent +25 % de nourriture."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation mapuche est un bouclier rond montrant un symbole symétrique semblable à la chakana, ou croix andine, que l'on trouve dans leur artisanat, avec une étoile d'Arauco à l'intérieur.",
+  "L'image de l'interface utilisateur montre un tambour cultrun.",
+  "Les Mapuche sont la seule civilisation d'Age of Empires II désignée comme civilisation de cavalerie qui n'a pas accès à l'Écurie. C'est aussi la seule civilisation de cavalerie américaine.",
+  "Les Mapuche sont la seule civilisation américaine qui a accès à la Tour de Bombarde.",
+  "Les Mapuche sont aussi la seule civilisation qui peut construire des Tours de Bombarde mais ne peut pas améliorer ses Tours de guet.",
+  "Bien que les Mapuche aient historiquement capturé et utilisé des mousquets et des canons contre les Espagnols, ils n'ont accès à aucune autre arme à poudre dans les parties standard. Selon Tristan Rémond (TriRem), les développeurs voulaient que les Mapuche soient très uniques en tant que civilisation amérindienne en leur donnant accès à la cavalerie, mais estimaient que leur donner des unités à poudre classiques en plus de la cavalerie les rendrait « trop uniques ».",
+  "Bien qu'ils ne soient pas explicitement classés comme unités à poudre, les Mapuche sont aussi la seule civilisation américaine qui peut améliorer ses Navires d'incendie avec les Siphons, ce qui donne une attaque explosive indiquant peut-être l'usage de la poudre à canon.",
+  "La Merveille mapuche est une hutte ruka ornée de statues en bois chemamüll, de tambours cultrun et de textiles trarikan makuñ. La hutte se dresse sur un affleurement rocheux qui représente peut-être un cuel. L'affleurement s'inspire peut-être de la colline du Cerro Huelén à Santiago du Chili, tandis que la hutte ruka s'inspire peut-être de celle du parc O'Higgins (Parque O'Higgins).",
+  "Les Mapuche sont l'une des quatre seules civilisations dont la Merveille ne s'inspire pas d'un monument réel (les autres étant les Mongols, les Tupi et les Danois).",
+  "Le Château mapuche s'inspire des portes de Sacsayhuamán.",
+  "La forteresse de Sacsayhuamán a aussi joué un grand rôle dans le dessin des Murs fortifiés et des Universités du style d'architecture sud-américain.",
+  "Le bonus des unités montées qui génèrent de l'or à chaque unité militaire tuée était à l'origine un bonus donné aux Perses à la sortie de The Mountain Royals (à +5 d'or par unité militaire tuée), puis retiré avec la mise à jour 99311.",
+  "Le bonus d'équipe des Lanciers et des Tirailleurs qui obtiennent +2 de champ de vision était à l'origine le nouveau bonus d'équipe accordé aux Incas à la sortie de Dynasties of India, en remplacement de l'original, puis il a été remplacé de nouveau avec la mise à jour 81058.",
+  "Avant la mise à jour 185872, l'arbre technologique en jeu indiquait par erreur que les Mapuche n'avaient pas Architecture. C'était peut-être un vestige du développement initial, car l'aperçu officiel de l'arbre technologique montrait lui aussi les Mapuche sans cette technologie.",
+  "Depuis la mise à jour 141935, le drapeau de point de ralliement propre aux Mapuche est le drapeau de Lautaro."
+ ]
+}

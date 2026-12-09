@@ -1,0 +1,83 @@
+{
+ "tipo": "unidade",
+ "titulo": "Flemish Militia",
+ "url": "https://ageofempires.fandom.com/wiki/Flemish_Militia",
+ "visao": [
+  "A Milícia Flamenga é a segunda unidade única dos Borgonheses em Age of Empires II: Definitive Edition - Lords of the West, disponível no Quartel a partir da Idade Feudal. É uma unidade de infantaria em algum ponto entre as linhas do Lanceiro e da Milícia. Ela ganha melhorias de atributos gratuitas ao avançar de Idade. Ao contrário da maioria das unidades únicas, não tem melhoria para Elite.",
+  "Com 1 de vantagem de armadura corpo a corpo e de perfuração sobre os Lanceiros (além de uma cadência de tiro maior), a Milícia Flamenga tem uma vantagem decisiva, em combate, contra unidades a pé (exceto Monges) e unidades de cerco. Por outro lado, os Lanceiros oferecem melhor valor por recurso gasto, devido ao custo de ouro da Milícia Flamenga em comparação com o custo de madeira do Lanceiro. Em contraste, o Lanceiro, com atributos fracos e cadência de tiro lenta de 3, se sai mal contra todas as unidades militares não montadas.",
+  "A Milícia Flamenga compartilha a fraqueza comum da infantaria contra unidades de cerco e fortificações. Também é ineficaz contra Catafractários, que absorvem todo o seu dano bônus. Os Samurais também são muito eficazes, pois a Milícia Flamenga é tratada como Unidade Única. Fundeiros e Canhoneiros de Mão também lidam com ela com relativa facilidade."
+ ],
+ "historia": [
+  "Nos séculos XII e XIII, as cidades flamengas ficaram cada vez mais ricas e atraíram cada vez mais gente do campo. As cidades também começavam a se organizar militarmente e estabeleceram milícias urbanas.",
+  "Todos os homens aptos podiam ser convocados para servir no exército da cidade em tempos de dificuldade, e o governo da cidade mantinha registros dos nomes dos burgueses e artesãos sujeitos ao serviço militar. No início do século XIII, eles se organizavam principalmente de acordo com o bairro em que viviam, mas, no final do século, passaram a se agrupar de acordo com o ofício a que pertenciam. A cidade fornecia equipamento e armas, mas a maioria das pessoas tinha a própria armadura e a guardava em casa.",
+  "Uma milícia urbana é dividida em vários folds. Um fold tem cerca de 600 homens e é composto proporcionalmente por contingentes dos burgueses (por distrito) e dos artesãos (por ofício). Quanto maior o próprio grupo populacional, mais guerreiros precisam ser fornecidos. Os tecelões tradicionalmente formam o maior grupo em um fold. Em tempos de guerra, esses folds são combinados para formar a milícia. Dependendo do tamanho da campanha, o governo da cidade pode mobilizar um ou mais folds. Bruges, por exemplo, pode mobilizar cerca de 12 folds no início do século XIV e é capaz de reunir uma força máxima de mais de 7.000 homens.",
+  "A principal tarefa da milícia urbana é defender as muralhas da cidade contra atacantes inimigos. O monarca territorial pode convocar as várias milícias urbanas para defender suas fronteiras. No entanto, não pode enviá-las ao exterior sem o consentimento dos vereadores."
+ ],
+ "changelog": [
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Inicialmente, a Milícia Flamenga tinha +12 de ataque contra Cavalaria, +8 contra elefantes e +8 de ataque contra Unidades de Camelo e Navios. Com a atualização 47820, passou a ter +8 de ataque contra cavalaria e +6 de ataque contra camelos e navios.",
+    "Inicialmente, a Milícia Flamenga tinha +2 de dano contra Construções Padrão. Com a atualização 50292, esse bônus foi removido.",
+    "A Milícia Flamenga custa 60 de comida e 25 de ouro, é treinada no Centro da Cidade, tem 75 pontos de vida, 12 de ataque, 1 de armadura de perfuração e velocidade de movimento de 0,9."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 81058, a Milícia Flamenga custa 50 de comida e 15 de ouro, é treinada no Quartel, tem 60 pontos de vida, 11 de ataque e 0 de armadura de perfuração."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Com a atualização 141935, a Milícia Flamenga fica disponível a partir da Idade Feudal sem nenhum pré-requisito, custa 30 de comida e 30 de ouro, e tem 45 pontos de vida e 1 de armadura de perfuração. Ela também ganha a classe de armadura de Lanceiro. Os atributos dela na Idade Imperial ficam praticamente inalterados, mas ela é mais fraca na Idade dos Castelos, e mais ainda na Idade Feudal, com a unidade ganhando melhorias de atributos gratuitas ao avançar de Idade. O bônus de ataque contra elefantes é reduzido para 6."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Com a atualização 153015, a Milícia Flamenga custa 30 de comida e 25 de ouro. A classe de armadura de Lanceiro foi removida."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Com a atualização 162286, a Milícia Flamenga tem velocidade de movimento de 0,94."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, os pontos de vida da Milícia Flamenga na Idade Feudal foram reduzidos de 45 para 40."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Com a atualização 185872,",
+    "O custo da Milícia Flamenga aumentou de 30 de comida e 25 de ouro para 35 de comida e 25 de ouro.",
+    "O tempo de treinamento da Milícia Flamenga na Idade Feudal aumentou de 14 segundos para 16 segundos."
+   ]
+  }
+ ],
+ "trivia": [
+  "A unidade é armada com um goedendag, uma arma usada pelo exército flamengo do século XII até o fim do século XIV.",
+  "A arma era barata de fazer e eficaz contra cavalaria. Na maioria das vezes, é confundida com o mangual ou a estrela da manhã. Nenhum goedendag sobreviveu; apenas alguns restos arqueológicos foram encontrados e estão expostos no Museu Kortrijk 1302.",
+  "O uso mais notável da arma foi na guerra franco-flamenga, em que os rebeldes flamengos liderados por Guilherme de Jülich e Guy de Dampierre, auxiliados por Pieter De Coninck e Jan Breydel, lutaram contra o rei Filipe IV da França. Durante a guerra, na Batalha das Esporas de Ouro, em 1302, a infantaria flamenga (empunhando piques e goedendags) infligiu pesadas baixas à cavalaria francesa.",
+  "Normalmente, cavaleiros de alta patente eram capturados e resgatados por grandes somas de dinheiro. Mas os flamengos tinham recebido ordens estritas de não poupar ninguém. Como resultado, cavaleiros mortos cobriram o campo de batalha, e os flamengos encontraram cerca de 500 esporas de ouro em seus cadáveres, o que deu nome à batalha. Esporas de Ouro (Golden Spurs) também é o nome da conquista do jogo que pode ser obtida ao transformar pelo menos 50 Aldeões em Milícia Flamenga pesquisando Revolução de Flandres.",
+  "A roupa da Milícia Flamenga parece se basear no livro publicado pela Osprey \"French Medieval Armies 1000–1300\".",
+  "A Milícia Flamenga masculina e a feminina usam o mesmo ícone, que retrata a versão masculina, ao contrário dos Aldeões.",
+  "A milícia da cidade flamenga era razoavelmente protegida para a época, usando um gambeson até o joelho e um hauberk até o joelho, perneiras de cota de malha, coifa de malha e uma cerveliere, dando a ela quase o mesmo nível de proteção dos cavaleiros das ordens militares.",
+  "A Milícia Flamenga é uma das apenas quatro unidades terrestres treináveis com vários designs; as outras são o Aldeão, o Monge e a Carroça de Comércio.",
+  "A Milícia Flamenga feminina é uma das apenas quatro unidades femininas regulares do jogo; as outras são a Aldeã, o Gbeto e o Monge sul-americano. No entanto, a versão feminina não pode ser treinada, pois só vem de Revolução de Flandres.",
+  "A Milícia Flamenga foi uma das únicas unidades únicas que exigiam uma tecnologia única para serem desbloqueadas; a outra era o Camelo Flamejante com Táticas Timúridas.",
+  "Antes da atualização 81058, a Milícia Flamenga era a única unidade militar que podia ser treinada no Centro da Cidade.",
+  "A Milícia Flamenga é a única melhoria de unidade para uma unidade regular que recebe dano bônus dos Samurais.",
+  "Antes da atualização 81058, a Milícia Flamenga era a única unidade cuja velocidade de criação nunca podia ser melhorada.",
+  "Embora haja Milícia feminina no jogo, não há prova nem evidência histórica de que alguma mulher tenha entrado para a milícia.",
+  "Embora a Milícia Flamenga fale francês, seria mais historicamente correto se falasse flamengo.",
+  "Desde a atualização 107882, o código de trapaça \"grab your pitchforks\" transforma todos os Aldeões do jogador em Milícia Flamenga.",
+  "O Sargento, o Batedor a Camelo e a Milícia Flamenga são as únicas unidades únicas que podem ser treinadas na Idade Feudal."
+ ]
+}

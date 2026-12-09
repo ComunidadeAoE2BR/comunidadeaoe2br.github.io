@@ -1,0 +1,35 @@
+{
+ "tipo": "unidade",
+ "titulo": "Rocket Cart",
+ "url": "https://ageofempires.fandom.com/wiki/Rocket_Cart",
+ "visao": [
+  "A Carroça de Foguete é uma arma de cerco de pólvora introduzida na atualização 141935 de Age of Empires II: Definitive Edition. Pode ser treinada na Oficina de Cerco a partir da Idade dos Castelos e substitui a Manganela, funcionando como ela, para as civilizações que a possuem. Dispara vários projéteis primários, como o Drómon (e ao contrário do Chu Ko Nu), na área visada, causando dano em área de efeito. Pode ser aprimorada para Carroça de Foguete Pesada na Idade Imperial.",
+  "É uma unidade regional disponível para Chineses, Jurchéns, Quitais e Coreanos.",
+  "A Carroça de Foguete tem um papel semelhante ao da Manganela: é adequada para combater grupos de unidades à distância e também é moderadamente anti-prédio. Em comparação com a Manganela, as Carroças de Foguete causam um dano visivelmente melhor contra grupos de unidades blindadas, porque seus ataques ignoram a armadura, e disparam um pouco mais rápido. No entanto, essa mesma dependência de muitos ataques mais fracos também torna a Carroça de Foguete menos eficaz contra prédios com Alvenaria, já que a Alvenaria anula efetivamente o dano de bônus contra prédios uma vez por projétil, e o efeito de ignorar armadura não funciona em prédios. Assim, comparar o dano da unidade depende muito da armadura do alvo, e todo o cálculo se complica pelo fato de a Carroça de Foguete recarregar mais rápido.",
+  "Deixando o dano de lado, a Carroça de Foguete tem um custo de aprimoramento geral mais caro (mas mais dependente de madeira do que de comida), -5 pontos de vida, +15% de velocidade de criação, -0,5 casa (-16,6%) de alcance mínimo e a classe de armadura de pólvora, em comparação com a Manganela. A classe de armadura de pólvora faz de Condotieros e Hussardos Alados grandes ameaças a que se deve ficar atento.",
+  "Ao contrário da Carroça de Foguete Pesada na Idade Imperial, a única diferença notável específica de civilização para as Carroças de Foguete da Idade dos Castelos é a dos Jurchéns, que têm acesso mais cedo à Engenharia de Cerco e Linha de Visão melhorada. Esse +1 de alcance na Idade dos Castelos é potencialmente significativo, pois permite à Carroça de Foguete superar em alcance todos os arqueiros genéricos com Flecha Afiada e as unidades de cerco na Idade dos Castelos. Apenas os Escorpiões aliados dos Khmer, os arqueiros a pé Bretões e os Escaramuçadores Astecas e Bretões conseguem igualar o alcance."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "As Carroças de Foguete custam 130 de madeira e 155 de ouro.",
+    "O aprimoramento para Carroça de Foguete Pesada custa 800 de madeira e 750 de ouro.",
+    "Com a atualização 153015, o custo do aprimoramento para Carroça de Foguete Pesada foi reduzido para 800 de madeira e 600 de ouro."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123, as Carroças de Foguete custam 135 de madeira e 155 de ouro."
+   ]
+  }
+ ],
+ "trivia": [
+  "Como unidade de pólvora, a Carroça de Foguete não se beneficia da Química, apesar de usar projéteis explosivos.",
+  "A Carroça de Foguete é baseada no histórico \"ninho de abelhas\" (chinês: 一窝蜂 / 一窩蜂; Yīwōfēng), um tipo de lançador múltiplo de foguetes chinês primitivo. Seu nome faz referência à saraivada agrupada de flechas de fogo usada para sobrepujar as formações inimigas. Da mesma forma, os Coreanos usavam uma arma semelhante chamada hwacha.",
+  "O Ninho de Abelhas também aparece em Age of Empires IV.",
+  "Como os Jurchéns e os Quitais não têm aparições jogáveis nas campanhas, a Carroça de Foguete e seu aprimoramento só estão disponíveis em três Batalhas Históricas, duas para os Chineses e uma para os Coreanos."
+ ]
+}

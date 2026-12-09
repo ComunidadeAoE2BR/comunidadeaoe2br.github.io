@@ -1,0 +1,60 @@
+{
+ "tipo": "civ",
+ "titulo": "Shu",
+ "url": "https://ageofempires.fandom.com/wiki/Shu",
+ "visao": [
+  "Shu es una civilización de Asia Oriental introducida en Age of Empires II: Definitive Edition - The Three Kingdoms, basada en el reino de Shu Han durante el periodo de los Tres Reinos."
+ ],
+ "bonus": [
+  "#uu",
+  "Guardia de la pluma blanca: infantería cuyo ataque ralentiza a los enemigos.",
+  "Carro de guerra: unidad de asedio de caballería con dos modos de ataque que sustituye a la línea del Escorpión.",
+  "Liu Bei (héroe): héroe de infantería con un límite de construcción de 1 que cura a las unidades cercanas.",
+  "#ut",
+  "Arsenal de la serpiente enroscada: la línea del Lancero y las Guardias de la pluma blanca ganan puntos de vida adicionales cuando están cerca unas de otras.",
+  "Cargador: la línea de Arquero, los Carros de guerra y los Lou Chuan disparan proyectiles adicionales.",
+  "#cb",
+  "Los leñadores generan 0,7 de comida por cada 10 de madera.",
+  "Las tecnologías de unidades de arquería en la Galería de tiro con arco y la Herrería cuestan un 25 % menos.",
+  "Todas las unidades de asedio terrestre y los Lou Chuan se mueven un 10 %/15 % más rápido en la Edad de los Castillos/Edad Imperial.",
+  "#tb",
+  "Las unidades de arqueros de infantería, excepto los Hostigadores, tienen +2 de campo de visión."
+ ],
+ "historia": [
+  "Mientras los señores de la guerra combatían por el dominio de toda China, un hombre estaba empeñado en restablecer la antaño gran dinastía Han: Liu Bei. Aunque era pariente lejano del emperador Jing de Han, Liu Bei tenía orígenes humildes. Su padre murió cuando Liu Bei era joven, así que, para mantener a su familia, ayudaba a su madre a hacer sandalias de paja. Pronto se convirtió en un joven formidable y, al enterarse de la rebelión de los Turbantes Amarillos en el año 184 d. C., estaba ansioso por luchar por el imperio. Se hizo hermano de juramento de otros dos hombres, Guan Yu y Zhang Fei, en el legendario \"Juramento del Jardín de los Melocotoneros\". Los tres hombres permanecieron dedicados unos a otros durante toda su vida, sirviendo al principio como voluntarios contra los Turbantes Amarillos. Fue durante esta rebelión cuando Liu Bei se hizo un nombre por primera vez: fue nombrado magistrado adjunto en Pingyuan en reconocimiento a sus logros. Liu Bei sirvió a las órdenes de diversos señores de la guerra, entre ellos Gongsun Zan, Tao Qian y Liu Biao, durante el tumultuoso periodo comprendido entre el final de la rebelión de los Turbantes Amarillos y la fundación de los Tres Reinos. Tras la muerte de Tao Qian, el gobernador dejó a Liu Bei su título de gobernador de Xu. Entonces entró en conflicto con Yuan Shu, lo que condujo a una alianza con el infame señor de la guerra Cao Cao, un hombre que controlaba al emperador títere. Liu Bei y Cao Cao también lucharon juntos contra el notoriamente voluble Lü Bu, que había sido aliado de Liu Bei. Liu Bei acabó volviéndose contra Cao Cao y, en el 200 d. C., Cao Cao atacó a Liu Bei y a sus compañeros, obligando a Liu Bei a recurrir a Liu Biao en busca de protección. Mientras permanecía con Liu Biao, Liu Bei conoció y formó una alianza con el famoso estratega militar Zhuge Liang. A Zhuge Liang, que se ha convertido en una figura legendaria, se le atribuye la invención de una ballesta que dispara varios virotes a la vez, así como la redacción del Bazhentu (八陣圖) o Formación de batalla de los ocho elementos, un texto que describe la importancia de la interacción entre carros, ballestas, caballería e infantería en la batalla. Liu Biao murió en el 208 d. C., dejando a Liu Bei en una posición insegura: para escapar de la ira de Cao Cao, huyó hacia el sur y buscó una alianza con Sun Quan. Los dos derrotaron con éxito a Cao Cao en Chi Bi (la batalla de los Acantilados Rojos) más tarde ese mismo año, sobre todo gracias a la estrategia de Zhuge Liang y Zhou Yu. Liu Bei se casó entonces con la hermana de Sun Quan y se convirtió en gobernador de la provincia de Jing. Unos años después, Liu Bei capturó con éxito la provincia de Yi a Liu Zhang y de repente poseía una gran parte de territorio: había \"tomado prestada\" parte de la provincia de Jing a Sun Quan en el 210 d. C. y ahora se negaba a devolverla. Tras conquistar Hanzhong, Liu Bei se proclamó oficialmente rey de Hanzhong en el 219 d. C. Ya gobernante de una amplia extensión de territorio en la actual provincia de Sichuan, Liu Bei se proclamó emperador en el 221 d. C. en respuesta a la deposición del emperador Xian por parte de Cao Pi el año anterior. Convencido de que Cao Pi había asesinado al emperador Xian, Liu Bei afirmó que pretendía restablecer el imperio Han. Estableció la capital de Shu Han en Chengdu. A pesar de haber fundado un imperio, Liu Bei no disfrutó de ninguna paz: Sun Quan y los ejércitos de Wu habían recuperado la provincia de Jing y matado al hermano de juramento de Liu Bei, Guan Yu. Protegido por su Guardia de la pluma blanca, una unidad de infantería de élite, Liu Bei combatió contra el reino de Wu en el 221 d. C., pero fue derrotado finalmente. Liu Bei murió en el 223 d. C. a causa de una enfermedad, dejando a su consejero de mayor confianza, Zhuge Liang, como regente de su heredero Liu Shan. Zhuge Liang gobernó hasta su muerte en el 234 d. C.; la regencia pasó entonces a Jiang Wan hasta el 246 d. C., cuando Liu Shan asumió por fin el cargo de emperador de pleno derecho. Liu Shan nunca logró estar a la altura de la reputación de su padre, y entregó Chengdu a los Wei en el 263 d. C., poniendo fin al breve imperio de Shu Han."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Al lanzarse, los Carros de guerra tenían velocidad 0,8 y un tiempo de recarga de 8. Con la actualización 147949, la velocidad del Carro de guerra aumentó a 0,9 y su tiempo de recarga se redujo a 6,5.",
+    "Al lanzarse, los Carros de guerra costaban 50 de comida y 90 de oro. Con la actualización 153015, cuestan 65 de comida y 90 de oro.",
+    "Al principio, la tasa de generación de comida de los leñadores era del 10 % de la madera recolectada. Con la actualización 153015, se redujo al 9 % de la madera recolectada."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Con la actualización 162286, la bonificación de civilización de que los leñadores generen comida además de madera se reduce del 9 % al 7 %."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Con la actualización 185872, Shu obtiene acceso a Grúa."
+   ]
+  }
+ ],
+ "trivia": [
+  "El icono o emblema de la civilización de Shu y el color de jugador en la campaña de Shu es el verde, que es la asociación habitual de la facción Shu en la franquicia Dynasty Warriors. El icono presenta el carácter chino \"Han\" (漢). \"Han\" era como la dinastía se refería a sí misma en la época, mientras que \"Shu\" es un exónimo dado por generaciones posteriores, de forma muy parecida a lo ocurrido con el Imperio bizantino.",
+  "El emblema de la interfaz de usuario de Shu representa un dragón de jade del periodo de los Reinos Combatientes.",
+  "Shu es la única civilización sin acceso a Fundición de hierro, además de ser la única civilización con acceso a la Caballería de Hei Guang sin tener Pureza de sangre, lo que da como resultado una caballería en general pobre.",
+  "Históricamente, tras la batalla de Yiling, Shu Han había mermado gran parte de la veterana caballería norteña de Liu Bei y tuvo un éxito limitado a la hora de reponer sus pérdidas, al no poder conseguir suficientes caballos, ni en calidad ni en cantidad, para compensarlo durante el resto de su existencia.",
+  "Shu es la primera civilización clasificada como civilización de arqueros desde Rise of the Rajas, y la segunda civilización introducida en la Definitive Edition con Arbalesteros con todas las mejoras.",
+  "Shu es la tercera iteración de una civilización china con acceso a una unidad de carro (las otras son Shang y su equivalente de Tale of the Dragon).",
+  "El acceso de Shu a los carros es anacrónico y geográficamente inexacto. Aunque se usaron carros durante el periodo de los Tres Reinos, su uso se limitaba sobre todo al transporte y a los puestos de mando, ya que la guerra con carros se fue abandonando en favor de la caballería a distancia y de choque durante el periodo de los Reinos Combatientes. Además, la geografía montañosa y fluvial de la región no es adecuada para la guerra con carros.",
+  "El Castillo de Shu se basa en el wubao, una mansión parecida a un castillo construida desde el periodo de la dinastía Han hasta el periodo de las Dinastías del Norte y del Sur para resistir las invasiones bárbaras.",
+  "Antes de la actualización 144358, el nombre de la civilización se traducía como \"Kingdom of Shu\" en la versión oficial en francés, y era la única civilización de esa versión de idioma con más de una palabra en su nombre.",
+  "A pesar de que el reino no tenía salida al mar históricamente, Shu tiene una armada muy potente, con todas y cada una de las unidades y mejoras disponibles excepto el Barco incendiario rápido. Esto se justifica desde el punto de vista geográfico e histórico, ya que las actuales provincias de Yunnan y Sichuan tienen muchos ríos importantes que atravesaban las provincias y que son más adecuados para diversos barcos de guerra medievales (uno de los ríos es el Yangtsé, donde Liu Bei participó en la batalla de los Acantilados Rojos, en la que una alianza con Sun Quan derrotó de forma decisiva a las fuerzas de Cao Cao)."
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "tipo": "civ",
+ "titulo": "Mapuche (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Mapuche_(Age_of_Empires_II)",
+ "visao": [
+  "Die Mapuche sind eine südamerikanische Zivilisation, die mit Age of Empires II: Definitive Edition - The Last Chieftains eingeführt wurde. Sie basieren auf einer Gruppe indigener südamerikanischer Stämme, die in den südlichen Anden und in Patagonien beheimatet sind und sich bekanntermaßen den Eroberungsversuchen der Inka und der Spanier in ihrer Heimat widersetzten. Sie konzentrieren sich auf Kavallerie und Konter-Einheiten.",
+  "Sie treten auch in Age of Empires III: The WarChiefs als kleinere Zivilisation auf."
+ ],
+ "bonus": [
+  "#uu",
+  "Bolasreiter: Berittener Fernkämpfer, dessen Geschosse gegnerische Einheiten verlangsamen.",
+  "Kona: Berittener Nahkämpfer, der verletzten Zielen erhöhten Schaden zufügt.",
+  "#ut",
+  "Malón: Bolasreiter, Schleuderer und Plänkler verursachen durchdringenden Schaden.",
+  "Butalmapu: Einzigartige Einheiten der Burg der Teamkameraden und Bolasreiter kosten -15 %.",
+  "#cb",
+  "Sammler liefern +25 % Nahrung ab.",
+  "Siedlungen können die Speerkämpfer- und Plänklerlinien in der Feudalzeit/Ritterzeit/Imperialzeit in der 2,15-fachen/1,61-fachen/gleichen Zeit wie normale Produktionsgebäude ausbilden.",
+  "Siedlungen können die Speerkämpfer- und Plänklerlinien in der gleichen Zeit wie ihre normalen Produktionsgebäude verbessern.",
+  "Infanterie, Schleuderer und Plänkler erhalten in der Feudalzeit/Ritterzeit/Imperialzeit +5/10/15 Trefferpunkte.",
+  "Berittene Einheiten erzeugen +3 Gold pro getöteter Militäreinheit.",
+  "Gegnerische Burgen werden auf der Karte aufgedeckt.",
+  "#tb",
+  "Speerkämpfer und Plänkler haben +2 Sichtweite."
+ ],
+ "historia": [
+  "Die Mapuche sind ein indigenes Volk, das hauptsächlich im heutigen Chile und Argentinien lebt. Derzeit sind sie die größte indigene Gruppe Südamerikas, aber ihre Geschichte beginnt vor vielen Jahren. Archäologische Belege für die Zivilisation der Mapuche reichen bis ins 5. Jahrhundert v. Chr. zurück. Vor dem Kontakt mit den Spaniern waren die Mapuche Jäger und Sammler, die einfache Ackerbautechniken für Nutzpflanzen wie Mais, Kürbis und Chilischoten anwendeten. Sie lebten in kleinen Gemeinschaften in hölzernen Langhäusern, den sogenannten Rukas, und organisierten ihre Gesellschaft unter dem Kaziken (Häuptling). Berühmt sind die Mapuche vor allem für die Araukanerkriege, einen 300 Jahre währenden Kampf gegen die Spanier, der 1541 n. Chr. begann. Die Spanier wurden anfangs von Pedro de Valdivia angeführt, der im peruanischen Bürgerkrieg an der Seite von Francisco Pizarro gekämpft hatte, bevor er 1540 n. Chr. in den Norden Chiles marschierte und im folgenden Jahr die Stadt Santiago gründete. Valdivia zog dann weiter nach Süden, in Richtung des Flusses Biobío. Dies brachte ihn in Konflikt mit den Anführern der Mapuche und entfachte die Araukanerkriege. Auf der anderen Seite des Konflikts stand ein Mapuche namens Lautaro, der als Kind von den Spaniern entführt worden war. Der Legende nach war Lautaro der persönliche Page Valdivias, entkam dann aber der Gefangenschaft und kehrte mit wertvollem Wissen zu seinem Volk zurück: Er hatte gelernt, wie man Kavallerie und Schießpulver im Kampf einsetzt. Vielleicht noch wichtiger war, dass er gelernt hatte, dass die Spanier keine Götter waren: Sie konnten ebenso krank werden oder sterben wie die Mapuche. Mit diesem Wissen revolutionierte Lautaro gemeinsam mit dem Toqui (Kriegshäuptling) Caupolicán die Militärstrategie der Mapuche. Die Mapuche setzten in der Schlacht von Tucapel 1553 n. Chr. erstmals Kavallerie ein und besiegten die Spanier mit einer Kombination aus Militärstrategien und Waffen. Neben typischen Waffen wie Speeren, Pfeil und Bogen und der Keule nutzten die Mapuche auch die Bolas, ursprünglich ein Jagdwerkzeug aus zwei oder drei beschwerten Steinen an einer Schnur, die sie auf ihre Feinde schleuderten, um sie zu verstricken. Junge Elitekrieger, die Konas genannt wurden, wurden vom Weupife (dem Stammeshistoriker) im körperlichen Kampf und in der Stammesgeschichte unterrichtet. Eine hohe Wertschätzung der Bedeutung von Stammestradition und Geschichte durchzieht bis heute das Lebensblut der Mapuche. Der Sieg der Mapuche bei Tucapel war eine von vielen Schlachten in dem 300 Jahre währenden Konflikt zwischen Spaniern und Mapuche, der auf beiden Seiten mehrere Siege sah und im kollektiven Gedächtnis der Mapuche lebendig bleibt."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Anfangs können Siedlungen die Speerkämpfer- und Plänklerlinien in der Feudalzeit/Ritterzeit/Imperialzeit in der 2-fachen/1,5-fachen/gleichen Zeit wie normale Produktionsgebäude ausbilden. Mit Update 170934 werden sie in der 2,15-fachen/1,6125-fachen/gleichen Zeit ausgebildet.",
+    "Anfangs liefern Sammler +20 % Nahrung ab. Mit Update 177723 liefern Sammler +25 % Nahrung ab."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Mapuche ist ein runder Schild mit einem symmetrischen Symbol, das der Chakana bzw. dem Anden-Kreuz ähnelt und in ihrem Kunsthandwerk zu finden ist, und darin einem Stern von Arauco.",
+  "Das Bild der Benutzeroberfläche zeigt eine Cultrun-Trommel.",
+  "Die Mapuche sind die einzige Zivilisation in Age of Empires II, die als Kavalleriezivilisation gilt, aber keinen Zugriff auf den Stall hat. Sie sind außerdem die einzige amerikanische Kavalleriezivilisation.",
+  "Die Mapuche sind die einzige amerikanische Zivilisation mit Zugriff auf den Kanonenturm.",
+  "Die Mapuche sind außerdem die einzige Zivilisation, die Kanonentürme bauen, ihre Beobachtungstürme aber nicht verbessern kann.",
+  "Obwohl die Mapuche historisch Musketen und Kanonen erbeuteten und gegen die Spanier einsetzten, haben sie in normalen Partien keinen Zugriff auf andere Schießpulverwaffen. Laut Tristan Rémond (TriRem) wollten die Entwickler die Mapuche als indianische Zivilisation durch den Zugriff auf Kavallerie sehr einzigartig machen, hielten es aber für zu viel, ihnen neben der Kavallerie auch normale Schießpulvereinheiten zu geben, da die Mapuche dann „zu einzigartig“ wären.",
+  "Obwohl sie nicht ausdrücklich als Schießpulvereinheiten eingestuft sind, sind die Mapuche außerdem die einzige amerikanische Zivilisation, die ihre Feuerschiffe mit Siphon verbessern kann, was einen explosiven Angriff verleiht, der möglicherweise auf den Einsatz von Schießpulver hindeutet.",
+  "Das Weltwunder der Mapuche ist eine Ruka-Hütte mit hölzernen Chemamüll-Statuen, Cultrun-Trommeln und Trarikan-Makuñ-Textilien. Die Hütte steht auf einem felsigen Vorsprung, der einen Cuel darstellen könnte. Der Vorsprung könnte auf dem Hügel Cerro Huelén in Santiago de Chile basieren, die Ruka-Hütte auf der im O'Higgins-Park (Parque O'Higgins).",
+  "Die Mapuche sind eine von nur vier Zivilisationen, deren Weltwunder nicht auf einem realen Bauwerk basiert (die anderen sind die Mongolen, die Tupi und die Dänen).",
+  "Die Burg der Mapuche basiert auf den Torbauten von Sacsayhuamán.",
+  "Die Festung Sacsayhuamán spielte auch eine große Rolle bei der Gestaltung der Befestigten Wälle und Universitäten des südamerikanischen Architekturstils.",
+  "Der Bonus, dass berittene Einheiten bei jeder getöteten Militäreinheit Gold erzeugen, war ursprünglich ein Bonus der Perser bei der Veröffentlichung von The Mountain Royals (mit +5 Gold pro getöteter Militäreinheit), der später mit Update 99311 entfernt wurde.",
+  "Der Teambonus, dass Speerkämpfer und Plänkler +2 Sichtweite erhalten, war ursprünglich der neue Teambonus der Inka bei der Veröffentlichung von Dynasties of India, der den ursprünglichen ersetzte, und wurde mit Update 81058 erneut ersetzt.",
+  "Vor Update 185872 zeigte der Technologiebaum im Spiel fälschlicherweise an, dass den Mapuche die Architektur fehlte. Das könnte ein Überbleibsel aus der frühen Entwicklung gewesen sein, da auch die offiziell veröffentlichte Vorschau des Technologiebaums die Mapuche ohne diese Technologie zeigte.",
+  "Die einzigartige Wegpunktflagge der Mapuche ist seit Update 141935 die Lautaro-Flagge."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "tipo": "unidade",
+ "titulo": "Houfnice",
+ "url": "https://ageofempires.fandom.com/wiki/Houfnice",
+ "visao": [
+  "O Obuseiro (Houfnice) é a segunda unidade única dos Boêmios em Age of Empires II: Definitive Edition - Dawn of the Dukes. Ele pode ser treinado na Oficina de Cerco na Idade Imperial depois que Química é pesquisada. Como melhoria do Canhão, é uma arma de cerco de pólvora de longo alcance.",
+  "Ao contrário da maioria das unidades únicas, o Obuseiro não tem versão de Elite, pois já é uma melhoria única final.",
+  "Em comparação com um Canhão comum, o Obuseiro tem +10 pontos de vida, +1 de armadura perfurante, +10 de dano corpo a corpo, +0,2 casa de raio de explosão (0,7), +10 de dano bônus contra Navios, Defesas de Pedra e Cerco Pesado, e +50 de dano bônus contra Todos os Prédios. A melhoria custa nada menos que 1.100 de comida e 800 de ouro, mas se paga mais rápido do que parece, já que os Canhões já são caros.",
+  "O Obuseiro aguenta até 23 virotes de Arbalesteiro totalmente melhorado, contra 16 de um Canhão. Ele também tem um raio de explosão 40% maior, o que o torna mais eficaz contra infantaria em massa e arqueiros a pé. Ele inverte a troca contra Onagros de Cerco, que matam o Obuseiro em dois tiros (um tiro, se de 4 a 5 projéteis extras do Onagro de Cerco atingirem o Obuseiro com uma ordem de ataque (não atacar o chão), dependendo de Química), mas ele precisa de apenas um tiro de Obuseiro para ser morto (garantido ao atacar o chão). Com Canhões comuns acontece o contrário.",
+  "Sua armadura perfurante maior também significa que ele sofre 1 de dano de Escaramuçadores de Elite totalmente melhorados, em vez dos 2 de dano que um Canhão sofreria."
+ ],
+ "historia": [
+  "A palavra tcheca houfnice é a origem da palavra alemã e inglesa howitzer (obus). Ela deriva, por sua vez, da palavra houf, que significa multidão.",
+  "Nas Guerras Hussitas das décadas de 1420 e 1430, os tchecos usavam canhões houfnice de cano curto para disparar a curtas distâncias contra multidões de infantaria ou contra cavalaria pesada em carga, para fazer os cavalos recuarem."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Obuseiros custam 950 de comida e 750 de ouro para melhorar, têm 55 de ataque corpo a corpo, bônus de ataque contra Navios e Cerco Pesado e 0,85 de raio de explosão."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a update 61321, Obuseiros têm 50 de ataque corpo a corpo, bônus de ataque contra Navios e Cerco Pesado e 0,80 de raio de explosão.",
+    "Com a update 78174, Obuseiros custam 1.100 de comida e 800 de ouro para melhorar e tiveram o raio de explosão reduzido para 0,7."
+   ]
+  }
+ ],
+ "trivia": [
+  "Somado ao fato de os Alabardeiros estarem mais fortes contra a cavalaria e de ser, no geral, melhor que o Canhão, o Obuseiro costuma ser alvo de críticas pela força que tem em mapas fechados, em pontos de estrangulamento, devido ao ataque alto e ao raio de explosão. É por isso que a unidade teve vários atributos reduzidos com o tempo.",
+  "A palavra inglesa \"howitzer\" deriva de Houfnice, o Obuseiro do jogo.",
+  "Embora não seja possível ver numa partida normal, o Obuseiro é afetado pela tecnologia única Artilharia.",
+  "O Obuseiro (Houfnice) medieval era usado como arma antipessoal, não para sitiar ou danificar prédios."
+ ]
+}

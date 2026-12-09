@@ -1,0 +1,44 @@
+{
+ "tipo": "unidade",
+ "titulo": "Fire Lancer (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Fire_Lancer_(Age_of_Empires_II)",
+ "visao": [
+  "O Lanceiro Montado de Fogo é uma unidade de infantaria em Age of Empires II: Definitive Edition, adicionada com a atualização 141935. Pode ser treinado no Quartel assim que a Idade dos Castelos é alcançada. É uma unidade regional, disponível para Chineses, Jurchéns, Quitais, Coreanos e Vietnamitas. Pode ser aprimorado para Lanceiro Montado de Fogo de Elite na Idade Imperial.",
+  "Os Lanceiros Montados de Fogo exercem uma função semelhante à dos Piqueiros no papel anti-cavalaria, mas com um ataque à distância carregado no início do combate. No entanto, eles não sofrem dano de bônus de arqueiros e ganham armadura perfurante adicional com os Perpontes, de modo que são mais resistentes que os Piqueiros, mas arqueiros e, sobretudo, Canhoneiros de Mão ainda os combatem na maioria dos casos. Eles também são classificados como infantaria de choque, então os Espadachins e várias unidades únicas de infantaria também os combatem. Do mesmo modo, sofrem dano de bônus de ataques anti-pólvora, o que os torna especialmente fracos contra Condotieros e Konas, embora ainda vençam Hussardos Alados com recursos iguais.",
+  "Além do papel anti-cavalaria, seu ataque corpo a corpo e seus pontos de vida decentes, assim como o ataque à distância carregado, ajudam seu potencial de ataque-surpresa. No entanto, como custam ouro, não são nem de longe tão descartáveis quanto os Piqueiros. Além disso, levam 10 segundos a mais para treinar, o que os torna menos convenientes para produzir em massa em situações defensivas. Por outro lado, como muitas das civilizações do Lanceiro Montado de Fogo se concentram em arqueiros (Chineses, Coreanos e Vietnamitas) ou em cerco (Jurchéns), suas economias já devem estar voltadas para madeira e ouro, o que permite produzir Lanceiros Montados de Fogo como resposta à cavalaria e aos Escaramuçadores inimigos sem precisar reconfigurar a economia para a produção de comida. Vale notar que eles também vencem a linha do Lanceiro com recursos iguais, o que os torna um bom contra geral às unidades baratas.",
+  "Como o ataque à distância demora bastante para recarregar, ele geralmente serve para acertar um golpe forte contra uma força inimiga antes de entrar em combate corpo a corpo, dando uma leve vantagem, em especial contra inimigos com armadura alta, como a cavalaria pesada. Combinado com o dano anti-cavalaria e os atributos gerais sólidos, isso pode torná-los mais eficazes que os Piqueiros contra a linha do Cavaleiro, particularmente no que diz respeito à eficiência de população, embora os Piqueiros continuem mais eficientes em custo quando o ouro é escasso."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "O aprimoramento de Elite custa 650 de comida e 400 de ouro.",
+    "Os Lanceiros Montados de Fogo são treinados em 32 segundos.",
+    "Originalmente, o Lanceiro Montado de Fogo tinha 8 de ataque e custava 40 de madeira e 50 de ouro. Com a atualização 147949, tem 9 de ataque e custa 40 de madeira e 45 de ouro.",
+    "Vietnamitas: os Lanceiros Montados de Fogo (junto com os Quipchacos e as unidades do Campo de Arqueiros) têm +20% de pontos de vida."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Com a atualização 169123:",
+    "Os Lanceiros Montados de Fogo custam 45 de madeira e 45 de ouro.",
+    "O custo do aprimoramento para Lanceiro Montado de Fogo de Elite aumenta para 750 de comida e 400 de ouro.",
+    "Os Lanceiros Montados de Fogo são treinados em 35 segundos."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Vietnamitas: com a atualização 185872, o bônus de +20% de pontos de vida não se aplica mais aos Lanceiros Montados de Fogo."
+   ]
+  }
+ ],
+ "trivia": [
+  "Esta é a única linha de unidades do Quartel que não custa comida.",
+  "Junto com a Tropa da Forja, é a única linha de unidades de infantaria nessa condição.",
+  "Nenhuma das civilizações com acesso à linha do Lanceiro Montado de Fogo tem acesso à Redenção.",
+  "A capacidade de disparar um tiro carregado antes de atacar é semelhante à do Guerreiro Oromo etíope e do Mosqueteiro Real de Age of Empires III: Definitive Edition, ambos lançando um ataque inicial carregado à distância antes de entrar em combate corpo a corpo."
+ ]
+}

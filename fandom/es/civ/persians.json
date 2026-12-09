@@ -1,0 +1,133 @@
+{
+ "tipo": "civ",
+ "titulo": "Persians (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Persians_(Age_of_Empires_II)",
+ "visao": [
+  "Los Persas son una civilización de Oriente Medio en Age of Empires II: The Age of Kings basada en varios estados persas, como la dinastía safávida, el Imperio sasánida, diversas ciudades-estado sogdianas y el Imperio samánida. Se centran en la caballería.",
+  "Los Persas recibieron un rediseño con el lanzamiento de The Mountain Royals, lo que los convirtió en la segunda civilización en recibir uno (la primera fueron los Indios). A diferencia del rediseño de los Indios, el de los Persas no fue una división de la civilización, sino una reforma de algunas de sus mecánicas básicas de juego.",
+  "Los Persas son una civilización de caballería. Tienen acceso a Húsares y Jinetes de camello pesados con todas las mejoras y, aunque no tienen acceso a los Paladines, pueden mejorar sus Caballeros a Savars, que, en comparación con los Paladines, tienen más armadura y son más baratos de mejorar. Su línea de Caballero es excelente con +2 de daño contra arqueros, lo cual resulta muy útil dada la prevalencia de la línea del Ballestero durante la Edad de los Castillos. Su unidad única, el Elefante de guerra, es una unidad situacional pero increíblemente fuerte, con gran ataque y resistencia.",
+  "Sus Alabarderos pueden mejorarse por completo. Gracias a Kamandaran, su línea de Arquero no cuesta oro: esto hace de los Ballesteros persas unidades baratas y prescindibles que combinan bien con la caballería, ya que los Ballesteros pueden contrarrestar a los Jinetes de camello y a los Alabarderos. Además de los Ballesteros de relleno, también cuentan con Artilleros manuales perfectamente útiles. También tienen acceso a Arietes de asedio y Cañones de asedio en el Taller de asedio, pero carecen de Ingenieros de asedio, lo que en conjunto se compensa.",
+  "Su economía es sencillamente excelente: obtienen todas las mejoras económicas, además de una ventaja inicial de +50 de comida y +50 de madera al comienzo de la partida. Todo esto se ve reforzado por sus Centros urbanos y Muelles, que trabajan más rápido y que también les dan ventaja sobre sus oponentes en Aldeanos y Pesqueros, lo que se traduce en ventajas económicas y de producción militar. La bonificación de sus Muelles también les da una armada sólida al principio de la partida. En la Edad Imperial, pueden construir el Caravasar, un edificio económico que cura y acelera a las Carretas de mercancías aliadas cercanas.",
+  "Sin embargo, los Persas tienen algunas debilidades. Su infantería pesada, es decir, la línea de la Milicia, es pésima en la fase final de la partida por carecer de la mejora a Espadachín de mandoble. Su línea de Arquero rinde mal en combate sin Brazal ni Arbalestero. La falta de Brazal también perjudica a sus Hostigadores, Arqueros a caballo, Castillos y Galeones. Estos últimos se ven además perjudicados por la falta de Carpintero naval, lo que les da una armada débil en la fase final.",
+  "Las defensas persas son bastante irregulares. Aunque tienen acceso a Arquitectura, Bala roja, Ladronera y a la tecnología única Ciudadelas, que hace que sus Castillos sean muy fuertes, carecen de Fortalezas, Aspillera en cruz, Torres de bombardeo e incluso Muralla fortificada.",
+  "Los Monjes persas se cuentan entre los más débiles de todas las civilizaciones, sin Redención, Santidad ni Iluminación. La falta de Herejía es lamentable, ya que los Persas dependen de costosas unidades de caballería pesada que son objetivos principales de conversión: el Savar y el Elefante de guerra. Por eso es importante mezclar Húsares con la caballería pesada.",
+  "En conjunto, los Persas cuentan con una amplia selección de fuertes unidades de caballería, respaldadas por ventajas económicas."
+ ],
+ "bonus": [
+  "#uu",
+  "Elefante de guerra: unidad de caballería lenta pero extremadamente poderosa.",
+  "Savar: mejora única del Caballero que sustituye al Paladín.",
+  "#ut",
+  "Kamandaran: el coste de la línea de Arquero cambia de 25 de madera y 45 de oro a 50 de madera.",
+  "Ciudadelas: los Castillos reciben +4 de ataque, +3 contra arietes, +3 contra infantería y reciben un 25 % menos de daño adicional.",
+  "#cb",
+  "Comienzan la partida con +50 de comida y +50 de madera.",
+  "Los Centros urbanos y los Muelles tienen el doble de puntos de vida y trabajan un 5 %/10 %/15 %/20 % más rápido en la Alta Edad Media/Edad Feudal/Edad de los Castillos/Edad Imperial.",
+  "Tácticas de los partias disponible en la Edad de los Castillos.",
+  "Pueden construir Caravasares en la Edad Imperial.",
+  "#tb",
+  "La línea de Caballero tiene +2 de ataque contra arqueros."
+ ],
+ "historia": [
+  "El Imperio persa ya existía desde hacía muchos siglos cuando comenzó la Edad Media. Se había reconstituido tras la conquista de Alejandro en el siglo IV a. C. y la posterior desintegración de su imperio en los siglos siguientes. Los persas combatían contra los romanos desde el siglo III d. C.",
+  "El Imperio persa se extendía desde Mesopotamia hasta la India y desde el mar Caspio hasta el golfo Pérsico, abarcando las naciones modernas de Irak, Irán y Afganistán. Combatieron contra los romanos, y más tarde contra los bizantinos, por el control de las actuales Siria, Turquía, Palestina, Israel, Egipto y Arabia. La capital del Imperio persa era Ctesifonte, la actual Bagdad. Durante los siglos III y IV, los romanos hicieron varios intentos de someter a los persas. En 364 se firmó un tratado de paz entre ambos que permitió a los persas consolidar su poder hacia el este y el norte. A partir del siglo VI, los persas empezaron a atacar al Imperio bizantino en Siria, Palestina, Egipto y la actual Turquía. La guerra entre las dos potencias fue de avances y retrocesos. En 626 los persas asediaron la propia Bizancio sin éxito, y los bizantinos pudieron invadir Persia al año siguiente. En 628 se hizo la paz entre los dos imperios agotados. Los persas no estaban preparados para la furia de los árabes islámicos en el siglo VII. La dinastía sasánida de Persia terminó en batalla en 636. Los persas no tenían una capital con defensas comparables a las de Constantinopla. La conquista musulmana de Persia se completó en 651."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Se introducen los Mahouts."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Se introduce el Aceite hirviendo."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Se añade Aspillera en cruz. Con el parche 4.8, Aspillera en cruz se eliminó del árbol tecnológico."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "El Elefante de guerra no de élite ahora también inflige daño por pisotón (antes solo lo hacía la variante de élite)."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "El Aceite hirviendo se sustituye por Kamandaran, que reemplaza el coste en oro de los arqueros de infantería por un coste adicional en madera.",
+    "Los Centros urbanos y los Muelles trabajan un 5 % más rápido en la Alta Edad Media.",
+    "Con la actualización 35584, el coste de Kamandaran sube de 200 de comida y 200 de oro a 400 de comida y 300 de oro.",
+    "Con la actualización 36906, los Centros urbanos y los Muelles dejan de trabajar un 5 % más rápido en la Alta Edad Media (como antes de la Definitive Edition)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Con la actualización 50292:",
+    "El coste del Elefante de guerra cambia de 200 de comida y 75 de oro a 170 de comida y 85 de oro.",
+    "El tiempo de entrenamiento del Elefante de guerra se reduce de 31 a 25 segundos."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Con la actualización 81058, la bonificación inicial de recursos se recibe al completar el primer Centro urbano (antes la tenían desde el principio)."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Con la actualización 87863, el campo de visión del Elefante de guerra (de élite) aumenta de 4/5 a 7/8."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Con la actualización 95810, los Centros urbanos y los Muelles vuelven a trabajar un 5 % más rápido en la Alta Edad Media.",
+    "Nuevas bonificaciones de civilización:",
+    "Tácticas de los partias disponible en la Edad de los Castillos.",
+    "Las unidades montadas obtienen 5 de oro por cada unidad militar que eliminan.",
+    "Pueden construir Caravasares en la Edad Imperial.",
+    "Se eliminan los Mahouts, que son reemplazados por Ciudadelas.",
+    "Se introduce el Savar. En consecuencia, se elimina el Paladín.",
+    "La velocidad del Elefante de guerra (de élite) aumenta un 33 % (0,6 → 0,8) (ligeramente más que el efecto de los Mahouts).",
+    "El ataque del Elefante de guerra (de élite) contra todos los edificios aumenta (7/10 → 30).",
+    "El coste de la mejora a Elefante de guerra de élite se reduce de 1.600 de comida y 1.200 de oro → 1.350 de comida y 800 de oro.",
+    "Con la actualización 99311:",
+    "Se elimina la bonificación de civilización de que la caballería genere 5 de oro por baja.",
+    "El daño adicional del Savar contra arqueros se reduce de 3 a 2.",
+    "El tiempo de investigación de la mejora del Savar aumenta de 150 a 160 segundos."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Con la actualización 125283, el nivel de resistencia a la conversión del Elefante de guerra (de élite) aumenta de 0 a 2."
+   ]
+  }
+ ],
+ "trivia": [
+  "El icono de la civilización persa se basa en una representación del simurgh, una criatura fantástica de la mitología persa con alas de ave, cabeza de perro y garras de león.",
+  "La imagen de la interfaz de usuario en la Definitive Edition muestra el símbolo del Faravahar, un símbolo principal del zoroastrismo, una antigua religión iraní que surgió hacia el siglo XV a. C. y declinó tras la conquista árabe de Persia en el siglo VII d. C. También lo usa su civilización equivalente en Return of Rome. La ilustración anterior a la Definitive Edition mostraba una baldosa hexagonal con un poema persa grabado, como una de las que se encuentran en la Sırçalı Medrese en Turquía.",
+  "Con The Mountain Royals, los Persas y los Sarracenos se convirtieron en las primeras civilizaciones en las que se cambiaron las dos tecnologías únicas originales.",
+  "Antes de que Ciudadelas sustituyera a los Mahouts, los Persas eran la única civilización cuya tecnología única de la Edad de los Castillos costaba más que la de la Edad Imperial.",
+  "Los Persas son la única civilización que no puede mejorar su Soldado con espada larga.",
+  "Junto con los Yurchen, son la primera de las dos civilizaciones que no pueden mejorar la línea del espadachín más allá del Soldado con espada larga. La línea del espadachín yurchen está limitada al Hombre de armas.",
+  "Los Persas, los Romanos y los Yurchen son las únicas tres civilizaciones que carecen del Espadachín de mandoble. Los Romanos, en cambio, tienen el Legionario, que sustituye tanto al Espadachín de mandoble como al Campeón.",
+  "En la actualización 95810, los Persas recibieron varios cambios importantes. Los desarrolladores consideraron que, aunque el juego representaba el uso histórico de caballería pesada por parte de los persas, el Paladín de estilo europeo no resultaba fiel a la civilización, y por ello el Paladín fue reemplazado por el Savar. La razón del acceso más temprano a las Tácticas de los partias es la primera atestiguación del tiro parto en la batalla de Carras y la continuación del legado parto por parte del Imperio sasánida hasta bien entrado el periodo altomedieval.",
+  "Antes de Rise of the Rajas, los Persas eran la única civilización con acceso a todas las unidades y tecnologías del Establo. Siguen siendo la única civilización con Húsar, equivalente al Paladín (Savar) y Jinete de camello pesado con todas las mejoras.",
+  "Los Bizantinos también tienen dichas unidades, pero carecen de Pureza de sangre y Alto horno. Casualmente, ambas civilizaciones tienen unidades únicas de caballería.",
+  "Los siguientes héroes disponibles en el Editor de escenarios tienen temática persa: Khosrau e Ismail (cuya versión de mayor edad es Shah Ismail). Además, la unidad del Editor de escenarios Catafracta sogdiana está asociada con la civilización persa en el escenario de Bujará, debido a que los Persas son la civilización más cercana para representar a las ciudades-estado sogdianas en el juego.",
+  "Después de que los Bizantinos pasaran al conjunto de edificios mediterráneo en la Definitive Edition, los Persas se convirtieron en la única civilización de Oriente Medio con acceso al Alabardero y en una de las solo dos civilizaciones no europeas con acceso al Paladín (la otra son los Cumanos), antes de que el Paladín fuera reemplazado por la mejora única Savar.",
+  "Los Persas comparten características similares con su equivalente del primer juego: un ejército caro formado por caballería pesada y Elefantes de guerra, con una infantería pesada mediocre y el resto en un nivel medio. Más importante aún, ambas versiones de los Persas carecen de la última tecnología de alcance para las unidades de su Galería de tiro con arco y les falta una mejora o unidad importante en ella (en este caso, los Persas de Age of Empires II carecen del Arbalestero, mientras que su equivalente del primer juego carece del Arquero en carro). Al igual que su equivalente del primer juego, los Persas son una opción sólida tanto en mapas acuáticos como terrestres gracias a tener bonificaciones para su caballería y su armada (en este caso, los Muelles persas tienen mayor velocidad de trabajo).",
+  "Antes de The Mountain Royals, los Persas estaban empatados con los Polacos (sin contar el edificio único de estos últimos) como la civilización con menos bonificaciones de civilización, con dos.",
+  "El antiguo 5 % adicional de velocidad de trabajo de los Centros urbanos y los Muelles en la Alta Edad Media, presente en el lanzamiento de la Definitive Edition, impulsó a los Persas a ser una de las civilizaciones de \"primer nivel\" en los mapas nómadas e híbridos, hasta el punto de que la mayoría de los enfrentamientos en los niveles más altos de las partidas competitivas eran espejos persas. Tras la actualización 36906, perdieron la velocidad de trabajo adicional en la Alta Edad Media y dejaron de considerarse los más fuertes en esos entornos, por lo que dejaron de elegirse con frecuencia en mapas no híbridos y no nómadas. En cambio, pasaron a ser una de las civilizaciones menos populares en mapas terrestres en la mayoría de los entornos. Además, su identidad como civilización de caballería quedó eclipsada por la presencia de otras civilizaciones de caballería destacadas y de unidades únicas de caballería. Por todo ello, se hicieron muchos cambios en los Persas en The Mountain Royals para hacerlos más populares y viables, a saber: una nueva unidad única, dos nuevas bonificaciones, un nuevo edificio, una nueva tecnología única de la Edad Imperial, el regreso de la velocidad de trabajo adicional en la Alta Edad Media y la mejora del Elefante de guerra.",
+  "Los Persas son la única civilización con acceso a solo dos tecnologías del Monasterio en la Edad de los Castillos. Ellos, los Britanos y los Vietnamitas son las únicas civilizaciones con acceso a más tecnologías del Monasterio en la Edad Imperial que en la Edad de los Castillos."
+ ]
+}

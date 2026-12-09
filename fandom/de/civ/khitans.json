@@ -1,0 +1,69 @@
+{
+ "tipo": "civ",
+ "titulo": "Khitans",
+ "url": "https://ageofempires.fandom.com/wiki/Khitans",
+ "visao": [
+  "Die Kitan sind eine ostasiatische Zivilisation, die in Age of Empires II: Definitive Edition - The Three Kingdoms eingeführt wurde. Sie basieren auf der Liao-Dynastie und den Kara Kitai, den Vorfahren der Daur, aber auch auf den Tanguten (wie man an ihrem Burg-Modell und ihrer einzigartigen Einheit Montierter Tribok sieht und daran, dass die Zivilisation der Kitan im Szenario Into China die Tanguten vertritt)."
+ ],
+ "bonus": [
+  "#uu",
+  "Liao Dao: Schwere Infanterie, die Blutungsschaden verursacht.",
+  "Montierter Tribok: Eine berittene Belagerungseinheit, deren Angriffe brennendes Feuer auf dem Boden hinterlassen.",
+  "#ut",
+  "Lamellen-Rüstung: Infanterie und Plänkler werfen 25 % des erlittenen Nahkampfschadens auf den Angreifer zurück.",
+  "Ordo-Kavallerie: Nahkampfkavallerie regeneriert im Kampf 150 % Trefferpunkte pro Minute.",
+  "#cb",
+  "Die Effekte von Schmiedekunst und Eisengießen sind verdoppelt.",
+  "Plänkler, Ginete sowie die Linien von Speerkämpfer und Berittenem Späher werden 15 % schneller ausgebildet und verbessert.",
+  "Das Upgrade zum Schweren Berittenen Bogenschützen ist in der Ritterzeit verfügbar und kostet -50 %.",
+  "#tb",
+  "Infanterieeinheiten +2 Angriff gegen Bogenschützen."
+ ],
+ "historia": [
+  "Die Kitan waren ein nomadisches Hirtenvolk, das auf der Ostseite des Großen Hinggan-Gebirges zwischen der Mongolei und Nordostchina lebte. Da sie stark von der Haltung von Rindern und Pferden abhingen, war die Wirtschaft der Kitan untrennbar mit ihrer Hirtenlebensweise verbunden. Die Fähigkeit der Kitan, in den Steppen wirksam Pferde zu züchten, sollte sich als wesentlicher Faktor bei der Gründung der Liao-Dynastie (907-1125 n. Chr.) erweisen, denn ihre hervorragende Kavallerie verschaffte ihnen auf dem Schlachtfeld einen Vorteil gegenüber ihren Feinden. Ihre Hauptheere bestanden aus Ordo-Kavallerie: schwer gepanzerten Soldaten, die mit Lanze, Bogen, Schwert und Streitkolben kämpften. Jedem Ordo-Soldaten wurden ein Futterbeschaffer und ein Bursche zugeteilt, die beide das Mitglied der Ordo-Elite unterstützten und in der Schlacht mitkämpften. Die Liao begannen auch allmählich, die Schießpulvertechnik zu nutzen, die sie von den Chinesen übernahmen. Die Liao-Dynastie wurde von Abaoji Yelü gegründet, einem brillanten Heerführer, der den Niedergang der chinesischen Tang-Dynastie nutzte, um Gebiete im Süden an sich zu reißen, darunter das heutige Peking. Statt diese Gebiete einfach zu plündern, wollte Khagan („Großkhan“) Abaoji sie beherrschen: Bekanntermaßen errichtete er eine zweigeteilte Regierung mit zwei Hauptstädten, um sowohl seine südlichen chinesischen Gebiete als auch die nördlichen Kitan-Länder zu kontrollieren. Bemerkenswert ist, dass Abaoji die traditionelle Kitan-Identität mit chinesischen Institutionen und Praktiken verband. Das Volk der Kitan begegnete diesem Schritt mit erheblichem Widerstand, doch er erwies sich als überaus wirksam, um sowohl die Kitan als auch ihre chinesischen Untertanen zu kontrollieren. Die Kitan schufen außerdem eine Schrift auf der Grundlage chinesischer Schriftzeichen, die sich für die Verwaltung eines Reiches als unverzichtbar erwies. Obwohl sie zunächst eine schamanistische Religion praktizierten, übernahmen die Kitan auch den Buddhismus. Sie errichteten in ihrem ganzen Königreich viele wunderschöne Pagoden, von denen viele noch heute stehen: ein berühmtes Beispiel ist die Yingxian-Pagode, das älteste und höchste mehrgeschossige Holzbauwerk der Welt. Die Gesellschaft der Kitan brachte einige außergewöhnliche Anführerinnen hervor. Nach Abaojis Tod im Jahr 926 n. Chr. verlangte der Brauch, dass seine Witwe mit ihm in der kaiserlichen Grabstätte beigesetzt werden sollte. Die Kaiserinwitwe Yingtian sagte bekanntlich: „Ich bin nicht unwillig, dem verstorbenen Kaiser unter die Erde zu folgen. Aber meine Söhne sind jung und das Land hat keinen Herrscher. Ich kann nicht gehen.“ Stattdessen schnitt Yingtian sich eine Hand ab, die mit Abaoji begraben wurde. Sie regierte in den folgenden zwei Jahrzehnten erfolgreich als Regentin, bevor sie die Macht an ihren Enkel verlor. Nach dem Aufstieg der Song-Dynastie im Jahr 960 n. Chr. behaupteten die Kitan ihren Besitz an chinesischen Gebieten durch militärische Stärke und zwangen die Chinesen 1004 n. Chr., um Frieden zu bitten. Die Chinesen bezahlten den Frieden mit Seide und Silber, wurden dieses Verhältnisses zur Liao-Dynastie aber schließlich überdrüssig. Im Norden erhob sich eine weitere Gruppe gegen die Liao: die Jurchen. Angeführt vom trotzigen Wanyan Aguda eroberten die Jurchen-Heere die Mandschurei und schlossen um 1120 n. Chr. ein Bündnis mit der Song-Dynastie. Fünf Jahre später trug dieser Pakt Früchte, als die Liao-Dynastie schließlich fiel. Das war jedoch nicht das endgültige Ende der Liao: Eine kleine Gruppe von Angehörigen des Herrscherhauses und ihre Anhänger zogen nach Westen, um die Westliche Liao-Dynastie (Kara Kitai) zu gründen, die fast ein Jahrhundert lang bestand (1120-1218 n. Chr.)."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Ursprünglich werden die Linien von Plänkler, Speerkämpfer und Berittenem Späher 25 % schneller ausgebildet und verbessert.",
+    "Weiden kosten 100 Holz und werden in 18 Sekunden gebaut. Weidetiere liefern 105 Nahrung.",
+    "Mit Update 147949:",
+    "Der Zivilisationsbonus „Schäfer und Hirten erzeugen +10 % zusätzliche Nahrung“ wird entfernt.",
+    "Die Laufstrecke der Hirten auf Weiden wird erhöht.",
+    "Die Sammelrate der Hirten wird angepasst, sodass das Gesamteinkommen im Vergleich zu gewöhnlichen, nicht verbesserten Bauern von +12 % → +7 % sinkt."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Mit Update 162286 erhielt die Weide die folgenden Änderungen:",
+    "Die Kosten steigen auf 110 Holz.",
+    "Die Nahrung der Tiere steigt auf 115 Nahrung.",
+    "Die Bauzeit steigt auf 22 Sekunden."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit Update 169123,",
+    "sinkt die Sammelrate der Hirten um 4 %.",
+    "sinkt der Zivilisationsbonus, durch den die Linien von Plänkler, Speerkämpfer und Berittenem Späher schneller ausgebildet und verbessert werden, von 25 % → 15 %."
+   ]
+  }
+ ],
+ "trivia": [
+  "Das Zivilisationssymbol der Kitan scheint auf dem Zinnoberroten Vogel zu basieren.",
+  "Das Emblem der Benutzeroberfläche basiert auf der Drachenkrone der Liao.",
+  "Die Kitan sind die einzige Steppenreiter-Zivilisation ohne Zuchtauswahl. Sie sind außerdem die zweite Zivilisation mit Zugang zu Schweren Berittenen Bogenschützen und Parthischem Manöver ohne Zuchtauswahl (die erste waren die Japaner in The Conquerors) und die erste Zivilisation in der Definitive Edition mit diesem Technologiebaum-Aufbau.",
+  "Die Kitan sind die einzige Zivilisation, deren Boni für den Berittenen Späher nicht auf ihren Steppenreiter oder Berittenen Bogenschützen übergehen. In diesem Fall wird die Linie des Berittenen Spähers der Kitan +15 % schneller ausgebildet und verbessert, und ihr Upgrade zum Schweren Berittenen Bogenschützen ist ein Zeitalter früher und mit 50 % Rabatt verfügbar, während die Steppenreiter-Linie keine Boni hat. Die Ordo-Kavallerie wiederum wirkt auf die Linien von Berittenem Späher und Steppenreiter, nicht aber auf die Linie des Berittenen Bogenschützen.",
+  "Die Kitan haben praktisch eine vollständige Schmiede. Sie sind die erste Zivilisation seit den Berbern und Portugiesen in The African Kingdoms mit dieser Eigenschaft.",
+  "Die Zivilisation der Kitan enthält Elemente der Tanguten, etwa ihre einzigartige Belagerungseinheit (basierend auf dem Boxi-Regiment (泼喜, 潑喜), dessen Soldaten Kamele einsetzten, die auf dem Rücken mit Miniatur-Katapulten oder Stangenschleudern ausgerüstet waren) und ihr Burg-Design (basierend auf den Befestigungen der Xi-Xia-Stadt Khara-Khoto). Außerdem vertreten die Kitan im Szenario Into China die Tanguten. Das stieß auf Kritik, da Kitan und Tanguten sehr eigene Sprachen und Kulturen haben: Erstere werden eng mit den Mongolen in Verbindung gebracht, Letztere manchmal mit den Tibetern.",
+  "Historisch waren die Kitan und die Tanguten Rivalen um die Macht in Zentralasien und bekämpften sich oft um regionalen Einfluss und Kontrolle. Gleichzeitig schlossen die beiden Völker vorübergehend Bündnisse miteinander, wenn sie größeren Mächten wie der Jurchen-Jin-Dynastie und der chinesischen Song-Dynastie gegenüberstanden.",
+  "Obwohl die Kitan im Spiel die Tanguten vertreten, wird die von Tanguten regierte Xi-Xia-Dynastie in den Szenarien Temujin und Into China weiterhin von den Chinesen vertreten, möglicherweise um die Sinisierung der Tanguten und die Annahme einer sesshafteren Lebensweise widerzuspiegeln. Im Gegensatz dazu vertritt die Zivilisation der Kitan in Into China die Tanguten, möglicherweise um ihre Wurzeln als Steppennomaden widerzuspiegeln.",
+  "Wie die Titelmusik der Mongolen verwendet auch das Thema der Kitan die Khel Khuur (Xomus) zusammen mit etwas Gesang und der Shigshuur (Schamanenrassel).",
+  "Sie sind die einzige in The Three Kingdoms eingeführte Zivilisation mit Zugang zu Kameleinheiten und die einzige mit Zugang zu Kanonenschiffen statt zu Lou Chuans.",
+  "Die Kitan sind eine von fünf Zivilisationen, die früher als andere Zivilisationen Zugang zu einer gewöhnlichen Einheit haben; die anderen sind die Kumanen, Burgunder, Armenier und Böhmen (Rammbock/Sturmbock, Chevalier, gewöhnliche Infanterie außer dem Schwertkämpfer bzw. Handkanonier).",
+  "Die Jurchen und Kitan ähneln sich sowohl im Spielverhalten als auch in den Themen. Historisch waren beide Reitervölker mit Sitz in Nordchina, die mit der Jin- bzw. der Liao-Dynastie ihre eigenen „Eroberungsdynastien“ gründeten. Diese bekämpften sich oft gegenseitig sowie die Song-Dynastie und wurden schließlich von den Mongolen erobert. Beide Völker galten den Chinesen zudem als „Steppennomaden“-Zivilisationen (obwohl die Jurchen eher sesshafte Bauern waren). Im Spiel haben beide Zivilisationen Wirtschaftsboni, die mit Vieh zusammenhängen (Schäfer und Hirten erzeugen 10 % mehr Nahrung und Weiden für die Kitan, nicht verderbendes Fleisch für die Jurchen), haben Boni und einzigartige Technologien, die ihre Steppenreiter, Berittenen Bogenschützen und Leichte Kavallerie betreffen (berittene Einheiten greifen für die Jurchen 20 % schneller an; Zugang zum Upgrade zum Schweren Berittenen Bogenschützen ein Zeitalter früher und Ordo-Kavallerie für Steppenreiter und Leichte Kavallerie für die Kitan), haben sehr wirksame Belagerungswaffen (Montierter Tribok für die Kitan; Belagerungsingenieure in der Ritterzeit verfügbar, Belagerungstechnologien kosten weniger Holz und Einheiten erleiden weniger Schaden durch eigenen Beschuss für die Jurchen) und haben Zugang zu regionalen Schießpulvereinheiten (d. h. dem Feuerlanzenreiter und dem Raketenkarren), um ihre Übernahme des Schießpulvers von den Chinesen widerzuspiegeln. Beide haben durchschnittliche bis unterdurchschnittliche Mönche. Der einzige wesentliche Unterschied ist, dass die Jurchen eine bessere Verteidigung, aber eine schwache Infanterie haben, während es bei den Kitan umgekehrt ist."
+ ]
+}

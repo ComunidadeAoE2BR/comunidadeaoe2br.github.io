@@ -1,0 +1,75 @@
+{
+ "tipo": "unidade",
+ "titulo": "Slinger (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Slinger_(Age_of_Empires_II)",
+ "visao": [
+  "O Fundeiro é uma unidade de arqueiro a pé em Age of Empires II HD: The Forgotten. Pode ser treinado no Campo de Arqueiros assim que a Idade dos Castelos é alcançada. É uma unidade regional das civilizações sul-americanas, a saber, Incas, Mapuches, Chibchas e Tupi. Os Fundeiros não podem ser aprimorados.",
+  "Antes de The Last Chieftains, era a segunda unidade única dos Incas, sendo a primeira o Kamayuk.",
+  "Os Fundeiros são arqueiros a pé com ataque base baixo e alcance mínimo diferente de zero. São unidades anti-infantaria e anti-Monge. Não são tão fortes no primeiro papel quanto os Canhoneiros de Mão, nem no segundo quanto a Cavalaria Ligeira. No entanto, o Fundeiro é o único contra a esses tipos de unidade para as civilizações sul-americanas, embora os arqueiros Tupi possam ser muito bons contra todas as unidades.",
+  "Além disso, os Fundeiros têm bônus de ataque contra unidades de cerco, embora as unidades de cerco à distância sejam um contra aos próprios arqueiros a pé. Portanto, o confronto depende do micro. Uma coisa é certa: eles são um bom contra às unidades de cerco sem ataque à distância, a saber, as linhas do Aríete, do Elefante Blindado e da Torre de Cerco, devido à incapacidade dessas unidades de causar muito dano, e aos Trabucos, devido à falta de precisão contra unidades. Os Rabadoquins são uma ameaça particular a eles, pois causam dano de bônus à classe de armadura de escaramuçador.",
+  "O fato de os Fundeiros serem unidades baratas também ajuda sua causa no fim do jogo, mas pode virar um gargalo no início da Idade dos Castelos.",
+  "Como os Escaramuçadores, eles têm alcance mínimo, o que significa que podem ser facilmente explorados pela cavalaria e até por infantaria veloz. Os Incas podem atenuar esse problema pesquisando a Funda Andina no Castelo. Seus projéteis se movem mais devagar que os do Canhoneiro de Mão e os da maioria dos arqueiros. Isso os torna mais difíceis de controlar de forma intensiva e mais vulneráveis a arqueiros usados por um adversário habilidoso. No entanto, ao contrário dos projéteis do Canhoneiro de Mão, os projéteis dos Fundeiros são afetados pela Balística.",
+  "Os Fundeiros também são o único contra à infantaria de choque que as civilizações sul-americanas possuem. No entanto, a infantaria de choque, sendo composta de unidades rápidas, consegue fechar a distância com facilidade e revidar. Embora a linha do Campeão Explorador Terrestre tenha ataque base decente e boa velocidade para infantaria, ela recebe um modesto bônus de +1 de ataque contra infantaria de choque, facilmente anulado por sua armadura corpo a corpo menor em comparação com o Espadachim e acima. Ainda assim, uma boa combinação de Guerreiros Champi e Fundeiros deve ser eficaz contra a infantaria de choque, devido à força dos primeiros em absorver dano e dos segundos em causá-lo.",
+  "Cada civilização que tem acesso a eles possui especialidades que a beneficiam, o que torna seu uso diferente:",
+  "Os Fundeiros custam 25%/30% menos comida nas Idades dos Castelos/Imperial, custando apenas 38/35 de comida, respectivamente, o que facilita pagá-los mais cedo. Eles também recebem grandes vantagens de ambas as suas tecnologias únicas: a Funda Andina remove o alcance mínimo e concede +1 de ataque, e os Escudos de Tecido dão +1/+1 de armadura. Como resultado, os Fundeiros Incas se saem melhor contra unidades à curta distância, causam mais dano a outras unidades e sofrem menos dano. Os Fundeiros Incas talvez sejam os melhores e mais completos entre as civilizações sul-americanas, pois têm eficiência de custo com bons aprimoramentos para qualquer situação, sendo essenciais para proteger os Kamayuks e os Guerreiros Champi contra outras infantarias e armas de cerco.",
+  "Os Fundeiros Mapuches recebem 10/15 pontos de vida extras nas Idades dos Castelos/Imperial, sendo os mais resistentes de todos, e também podem causar dano de atravessamento com Malon. Isso faz dos Fundeiros Mapuches os melhores contra grupos de infantaria, além de serem mais duráveis. No entanto, a falta da Braçadeira reduz seu dano e limita seu alcance, sendo superados em alcance pelos Onagros, por exemplo, o que os torna os mais fracos contra armas de cerco. Apesar disso, os Fundeiros são, sem dúvida, a melhor unidade anti-infantaria dos Mapuches e ajudam a proteger suas unidades montadas e sua infantaria.",
+  "Os Fundeiros Chibchas ganham +2/+3 de armadura corpo a corpo nas Idades dos Castelos/Imperial, o que lhes permite sofrer menos dano de unidades corpo a corpo em geral. Na Idade Imperial, porém, por não terem a Armadura Ar. de Anéis, os Fundeiros Chibchas ficam sem +2 de armadura perfurante e têm apenas +1 de armadura corpo a corpo sobre os Fundeiros Incas, o que os torna muito mais fracos contra a maioria dos ataques à distância. Por outro lado, eles regeneram pontos de vida perto de Povoados e, depois de pesquisar as Huaracas, ganham +1 de alcance e treinam 50% mais rápido. Com o alcance extra, os Fundeiros Chibchas têm o mesmo alcance dos Onagros com Engenharia de Cerco e superam em alcance os Escorpiões Pesados com Engenharia de Cerco, sendo os melhores Fundeiros para lidar com armas de cerco.",
+  "Os Fundeiros Tupi devolvem 15% do seu custo ao morrer, o que na prática lhes dá um desconto, e atiram 25% mais rápido com os Caciques, sendo os melhores em causar dano em geral, especialmente contra infantaria, Monges e armas de cerco. No entanto, o papel dos Fundeiros contra infantaria é bem menos proeminente do que para as outras civilizações, pois os arqueiros a pé Tupi são muito bons contra infantaria, especialmente seus Arqueiros Tupi únicos."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Os Fundeiros são uma unidade única dos Incas e, como tal, têm a classe de armadura de unidade única.",
+    "Os Fundeiros têm 40 pontos de vida, ataque 5 e custam 30 de comida e 40 de ouro.",
+    "Os Fundeiros não se beneficiam do Anel de Arqueria.",
+    "Os Fundeiros têm bônus de ataque de +10, +3 e +1 contra infantaria, aríetes e Lanceiros, e nenhum bônus de ataque contra armas de cerco e Monges.",
+    "Os Fundeiros têm 0 de resistência base à conversão.",
+    "Incas: os Fundeiros exigem um Castelo para ficar disponíveis no Campo de Arqueiros.",
+    "Incas: Couriers dá aos Fundeiros +10% de velocidade de movimento."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Os Fundeiros ganham uma nova aparência.",
+    "Incas: os Fundeiros não exigem mais um Castelo.",
+    "Incas: Couriers dá aos Fundeiros +1 de armadura corpo a corpo e +2 de armadura perfurante em vez de +10% de velocidade de movimento."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Os Fundeiros têm ataque 4.",
+    "Incas: Couriers é renomeado para Escudos de Tecido."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Com a atualização 73855, a implementação interna do Anel de Arqueria é simplificada e organizada. Como efeito colateral, os heróis e os Fundeiros se beneficiam dele. Essa mudança não foi mencionada nas notas da atualização. Com a atualização 81058, isso foi revertido e classificado como correção de bug.",
+    "Com a atualização 81058, os Fundeiros custam 40 de comida e 40 de ouro, para compensar o bônus de desconto de comida dos Incas.",
+    "Incas: com a atualização 81058, a Funda Andina concede adicionalmente +1 de ataque aos Fundeiros."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Fundeiros reformulados com a atualização 169123:",
+    "Os Fundeiros são uma unidade regional das civilizações sul-americanas e, como tal, perdem a classe de armadura de unidade única. Em vez disso, ganham a classe de armadura de escaramuçador.",
+    "Os Fundeiros têm 35 pontos de vida e custam 70 de comida e 10 de madeira.",
+    "Os Fundeiros têm bônus de ataque de +4, +4, +3 e +1 contra infantaria, Monges, armas de cerco e Lanceiros, e nenhum bônus de ataque contra aríetes.",
+    "Incas: os Escudos de Tecido concedem apenas +1 de armadura corpo a corpo e +1 de armadura perfurante.",
+    "Com a atualização 177723, os Fundeiros custam 50 de comida e 25 de madeira, e seus tempos mínimo e máximo de conversão aumentam em 2."
+   ]
+  }
+ ],
+ "trivia": [
+  "O Fundeiro é a segunda unidade única a ser reformulada como unidade regional, sendo a primeira o Arqueiro a Elefante (de Elite).",
+  "O visual do Fundeiro pode ter sido parcialmente inspirado na representação de Pachacuti como fundeiro feita por Guamán Poma.",
+  "Historicamente, os Fundeiros eram escaramuçadores genéricos empregados não só pelos Incas, mas também por Astecas e Maias, entre várias outras civilizações mesoamericanas; em contraste, os Guerreiros Águia eram exclusivos dos Astecas. Ainda assim, os desenvolvedores às vezes privilegiaram considerações de jogabilidade em vez da precisão histórica, resultando na exclusividade dos Fundeiros no jogo e na natureza genérica do Guerreiro Águia. Com The Last Chieftains, o Fundeiro fica disponível para Mapuches, Chibchas e Tupi, além dos Incas.",
+  "O escudo do Fundeiro, chamado hualcanca, lembra o ícone da civilização Inca.",
+  "Com a atualização 81058, os Fundeiros ganham um projétil de fogo depois de pesquisar a Química."
+ ]
+}

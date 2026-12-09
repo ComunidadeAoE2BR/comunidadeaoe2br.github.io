@@ -1,0 +1,107 @@
+{
+ "tipo": "civ",
+ "titulo": "Maya (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Maya_(Age_of_Empires_II)",
+ "visao": [
+  "Les Mayas (Mayans avant la mise à jour 141935) sont une civilisation amérindienne introduite dans Age of Empires II: The Conquerors. Ils misent sur les archers, ou plus exactement sur les archers à pied.",
+  "Les Mayas apparaissent comme autochtones mineurs dans Age of Empires III et comme option de révolution pour les Mexicains dans la Definitive Edition.",
+  "La plus grande force des Mayas est leur économie. Ils ont un excellent bonus de début de partie avec un Villageois supplémentaire, un solide bonus à long terme avec des ressources qui durent plus longtemps, et leur bonus d'équipe leur permet de s'entourer beaucoup plus facilement de murs et de protéger leur économie.",
+  "Leur autre grande force, ce sont les unités à distance. Leurs unités de la lignée des Archers bénéficient d'une réduction de 10 %/20 %/30 % à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial, tandis que leurs Tirailleurs obtiennent un projectile supplémentaire avec Javeliniers à hul'che. L'Archer à plumes, l'unité unique maya, est une version plus résistante et plus rapide de la lignée des Archers. Pour soutenir leurs archers, les Mayas ont des Hallebardiers et des Guerriers aigles d'élite entièrement améliorés, ces derniers profitant largement des +40 points de vie de Holcans.",
+  "Cependant, les Mayas ont plusieurs faiblesses notables. Ils n'ont aucune forme d'unités montées ni d'unités à poudre. Combiné à l'absence de Rédemption, cela signifie qu'ils ont très peu de réponses aux Onagres ennemis. Avant The Last Chieftains, l'absence de Galions à canon privait leur marine de la capacité d'abattre les fortifications ennemies, mais ils ont désormais les Galions à catapulte. Enfin, leur lignée des fantassins à épée n'a ni l'amélioration Champion ni les Jaques."
+ ],
+ "bonus": [
+  "#uu",
+  "Archer à plumes : archer à pied rapide avec beaucoup de points de vie et d'armure perforante, mais une faible attaque.",
+  "#ut",
+  "Javeliniers à hul'che : les Tirailleurs lancent un projectile supplémentaire, qui inflige une attaque perforante.",
+  "Holcans : les Guerriers aigles ont +40 points de vie.",
+  "#cb",
+  "Commencent la partie avec un Éclaireur aigle.",
+  "Commencent la partie avec +1 Villageois, mais avec -50 de nourriture.",
+  "Les ressources durent 15 % plus longtemps.",
+  "Les archers à pied (sauf les Tirailleurs) sont 10 %/20 %/30 % moins chers à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial.",
+  "#tb",
+  "Les murs et les portes (palissade et pierre) sont 50 % moins chers."
+ ],
+ "historia": [
+  "Les Mayas occupaient la péninsule du Yucatán, l'actuel Honduras et l'actuel Guatemala. Ils remontent peut-être au deuxième millénaire av. J.-C., mais leur apogée se situe entre 600 et 900 apr. J.-C. Bien qu'ils aient vécu sur des terres d'une valeur agricole médiocre, ils ont créé des monuments et des centres cérémoniels presque aussi impressionnants que ceux d'Égypte. L'ampleur des constructions cérémonielles est surprenante, car leur religion était relativement simple. Leur architecture était aussi moins développée, quoique indéniablement impressionnante, par rapport aux progrès réalisés au même moment ailleurs dans le monde. Ils ont inventé une langue écrite unique, que l'on ne commence à déchiffrer qu'aujourd'hui. Trois livres mayas nous sont parvenus, vestiges d'un nombre bien plus grand détruit par des Européens qui craignaient qu'ils ne contiennent des hérésies.",
+  "Les Mayas étaient très compétents en mathématiques et en astronomie. La compréhension et la prévisibilité des mouvements des étoiles et des planètes étaient essentielles au calcul de leur calendrier et à la datation des cérémonies importantes. Ils vivaient dans de petits hameaux qui n'ont pas survécu, mais se rassemblaient dans leurs centres pour les grands événements. Des guerriers nobles et des prêtres dirigeaient leur société. Les Mayas entrèrent en déclin au Xe siècle, peut-être à cause d'un tremblement de terre ou d'une éruption volcanique. Beaucoup de leurs grands sites cérémoniels furent alors abandonnés. Des guerriers du centre du Mexique envahirent ensuite leur territoire et ils se fragmentèrent en petits groupes de villes dans la forêt tropicale. Le dernier centre maya fut pris par les Espagnols au XVIIe siècle, mais jusqu'à deux millions de personnes d'ascendance maya vivent aujourd'hui dans le Yucatán."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "La civilisation s'appelle Mayans."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Ils commencent désormais avec un Éclaireur aigle au lieu d'un Guerrier aigle.",
+    "Introduction de Flèches d'obsidienne. Elle donne à la lignée des Archers un bonus d'attaque de +4 contre les bâtiments standard.",
+    "Le coût des Archers à plumes augmente (46 de bois, 46 d'or → 50 de bois, 50 d'or).",
+    "Le coût en nourriture de l'amélioration Archer à plumes d'élite augmente (500 de nourriture → 700 de nourriture).",
+    "L'agriculture est environ 14 % / 10,5 % / 6,5 % plus lente sans amélioration / avec Brouette / avec Charrette à bras, respectivement (contre environ 2,5 % / 5,5 % / 2,5 %)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Les Éclaireurs aigles sont désormais disponibles à l'Âge féodal (ils l'étaient auparavant à partir de l'Âge des châteaux).",
+    "Le bonus de longévité des ressources diminue (20 % → 15 %).",
+    "Avec le correctif 4.8 :",
+    "Meurtrières est retirée de l'arbre technologique.",
+    "La lignée des Archers gagne un bonus d'attaque supplémentaire de +6 contre les défenses en pierre grâce à Flèches d'obsidienne (contre aucun auparavant)."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Avec le correctif 5.8, les vitesses d'agriculture retrouvent l'état de The Conquerors."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Avec la mise à jour 34055, le coût des Archers à plumes augmente (50 de bois, 50 d'or → 55 de bois, 55 d'or).",
+    "Avec la mise à jour 34699, leur Villageois supplémentaire est lié à leur Forum de départ ; sur les cartes de type Nomades, il apparaît donc une fois le Forum terminé (il apparaissait auparavant dès le début).",
+    "Avec la mise à jour 37650, Ravitaillement est retiré de leur arbre technologique.",
+    "Avec la mise à jour 42848, le bonus de Flèches d'obsidienne contre les défenses en pierre est retiré (+6 → +0).",
+    "Avec la mise à jour 44725, Javeliniers à hul'che remplace Flèches d'obsidienne ; Javeliniers à hul'che améliore les Tirailleurs en leur faisant lancer un second projectile."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 61321, les poissons et les Pièges à poissons sont désormais correctement affectés par le bonus de civilisation maya des ressources plus durables (ils ne l'étaient pas auparavant)."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 141935, la civilisation est rebaptisée Maya."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, les Mayas ont accès aux Galions à catapulte."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation maya s'inspire du glyphe maya Men, qui signifie « aigle », l'un des noms de jour du calendrier Tzolk'in.",
+  "L'image de l'interface utilisateur dans la Definitive Edition montre Kukulkan, une divinité serpent mésoaméricaine, telle qu'elle est représentée à Yaxchilan.",
+  "Kukulkan, aussi écrit K'uk'ulkan (« Serpent à plumes », « Serpent emplumé »), est le nom d'une divinité serpent mésoaméricaine. Kukulkan était vénéré par les Mayas yucatèques de la péninsule du Yucatán, dans l'actuel Mexique. Kukulkan est étroitement lié à la divinité Q'uq'umatz du peuple k'iche' et à Quetzalcóatl de la mythologie aztèque.",
+  "Pacal II est le seul héros du Scenario Editor qui ait pour thème les Mayas.",
+  "Le bonus de civilisation des Mayas, qui commencent avec davantage de Villageois, est entièrement annulé sur les cartes ou les modes de jeu qui n'autorisent qu'un nombre précis de Villageois au début de la partie, bien que les Mayas conservent la contrepartie de commencer avec moins de ressources, ce qui est un désavantage.",
+  "Les Mayas sont l'une des civilisations les plus fortes sur les cartes ouvertes, en 1 contre 1 comme en équipe sur le flanc, grâce à leur solide bonus économique et à leurs unités militaires, résistantes dans les longs combats (leurs Archers à plumes et leurs Guerriers aigles avec la technologie Holcans). Cela a entraîné une hausse de prix des Archers à plumes dans The Forgotten et dans la Definitive Edition, mais leur lignée des Archers a ensuite gagné la réputation d'« Arbalétriers lourds à bombarde », car une fois Flèches d'obsidienne recherchée, leurs archers devenaient extrêmement puissants pour abattre les bâtiments et les structures défensives, ce qui a aussi conduit au retrait des dégâts doublés contre les structures défensives dans la mise à jour 42848. Flèches d'obsidienne a finalement été remplacée par Javeliniers à hul'che avec la mise à jour 44725.",
+  "De plus, les Mayas sont l'une des civilisations d'archers les plus faciles pour les débutants. Leur bonne économie et leurs archers moins chers sont un grand atout. L'Archer à plumes est aussi un archer facile à micro-gérer grâce à sa vitesse, qui leur donne aussi une option contre les unités d'archerie.",
+  "Alors que les armes à distance préférées des vrais Mayas étaient les frondes et les javelots, l'accent sur l'archerie a probablement été choisi pour les distinguer des Aztèques, l'autre civilisation mésoaméricaine introduite dans The Conquerors, dont le dessin était axé sur l'infanterie.",
+  "Les Mayas sont la civilisation qui a le moins accès aux unités de cavalerie. Faute de Rédemption, leurs Moines ne peuvent pas convertir les Écuries ; ils ne peuvent donc entraîner des Guerriers xolotl (comme les Aztèques et les Incas) que s'ils en commencent avec une dans MegaRandom. Ils peuvent tout de même obtenir des Jinetes s'ils ont un allié Berbère, et des Kipchaks d'élite si un allié Couman recherche Mercenaires coumans.",
+  "Depuis la mise à jour 61321, les Pièges à poissons mayas sont construits 15 % plus vite, mais cela ne se remarque pas, car les Navires de pêche mayas travaillent d'autant plus lentement. Pour le vérifier, on peut convertir un Navire de pêche ni maya ni japonais pour qu'il construise un Piège à poissons, ou un joueur maya peut poser les fondations d'un Piège à poissons pour qu'un allié le construise.",
+  "Selon Sandy Petersen, les Mayas ont été choisis en partie pour que le style de bâtiments aztèque puisse servir à plus d'une civilisation. Les Aztèques ayant déjà un dessin orienté vers l'attaque, les Mayas devaient être une civilisation économique. Les Mayas ont été choisis plutôt que les Incas parce que leur architecture ressemblait au style de bâtiments aztèque, qu'ils étaient un ennemi que les Aztèques étaient connus pour combattre, que les conflits des Mayas avec l'Espagne ont duré des siècles, et que la doctrine militaire maya était plus facile à documenter pour Petersen que celle des Incas.",
+  "Le bonus des Mayas pour les Guerriers aigles a été choisi pour les différencier des bonus d'infanterie des Aztèques. Petersen a choisi de faire des archers leur unité principale et a aussi décidé de ne pas leur donner de réduction sur les Tirailleurs, afin qu'ils soient « comparativement moins bons » que leurs Archers et que la civilisation ne puisse pas « tout faire ». Petersen explique qu'ils ont choisi de ne pas créer un remplaçant de l'Arbalétrier aux statistiques identiques pour les Mayas, faute de main-d'œuvre et parce qu'il fallait « choisir ses batailles » pendant le développement, l'équipe de développement faisant « moins d'un dixième » de celle d'Age of Empires II.",
+  "Petersen voulait que le bonus économique des Mayas prenne effet dès le début de la partie, pour que les nouveaux joueurs voient tout de suite à quel point les Mayas étaient différents, et il a opté pour un Villageois de départ supplémentaire. Cela a suscité l'inquiétude d'autres développeurs et, après un test de jeu, il a été jugé trop fort pour rester tel quel. Petersen tenait vraiment à garder ce bonus et a décidé de réduire leur nourriture de départ de 50 pour compenser. Le bonus de Villageois de départ n'a pas été jugé suffisant pour une civilisation économique, et Petersen voulait quelque chose de durable et d'unique ; il a donc eu l'idée de faire durer plus longtemps leurs ressources. Angelo Laudon a été chargé de programmer ce bonus dans le jeu. Ce bonus est devenu le deuxième préféré de Petersen parmi ceux qu'il a créés, le premier étant l'absence de logements des Huns."
+ ]
+}

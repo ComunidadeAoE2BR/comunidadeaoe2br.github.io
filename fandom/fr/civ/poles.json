@@ -1,0 +1,100 @@
+{
+ "tipo": "civ",
+ "titulo": "Poles (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Poles_(Age_of_Empires_II)",
+ "visao": [
+  "Les Polonais sont une civilisation d'Europe de l'Est introduite dans Age of Empires II: Definitive Edition - Dawn of the Dukes, inspirée de la Pologne médiévale, qui formera plus tard la République des Deux Nations avec les Lituaniens. Ils misent sur la cavalerie.",
+  "Les Polonais apparaissent comme civilisation jouable dans Age of Empires III: Definitive Edition - The Baltic Powers, où ils représentent l'alliance polono-lituanienne. De plus, ils apparaissent comme maison royale européenne dans Age of Empires III: Definitive Edition - Knights of the Mediterranean : la Maison Vasa. Le royaume de Pologne apparaît comme allié de commanderie des Chevaliers templiers dans Age of Empires IV: Knights of Cross and Rose.",
+  "Les Polonais sont une civilisation polyvalente qui a accès à une grande variété d'unités, comme les Maliens et les Chinois. Leur cavalerie lourde bénéficie d'une énorme réduction de 60 % sur l'or grâce à Privilèges szlachta. Leur lignée de la Cavalerie légère est forte grâce à un bonus d'attaque contre les archers, à une réduction sur Lignes de sang et sur les améliorations de la lignée d'unités, puis à l'accès au Hussard ailé et à Héritage léchitique. Leurs unités d'archers sont solides, avec accès à toutes les technologies et unités importantes sauf Arm. d'archer à chaînes, Tactiques parthes et Canonniers à main. Leur unité unique, l'Obuch, est une unité d'infanterie très résistante, capable de réduire l'armure de ses cibles. Leur siège est solide, car ils ont accès aux Canons à bombarde, aux Béliers de siège et aux Experts de siège. Leurs Moines sont solides, il ne leur manque qu'Expiation et Illumination. Leur économie est forte, puisque leurs mineurs de pierre génèrent de l'or, que leurs Villageois régénèrent leur santé, et qu'ils ont accès à un bâtiment unique, le Folwark, qui aide à produire de la nourriture en récoltant immédiatement celle des Fermes proches qui viennent d'être construites. Leurs défenses sont solides, il ne leur manque qu'Architecture et Projectile en feu, et leurs villageois ont une couche de protection supplémentaire contre les raids ennemis grâce à une lente régénération de santé.",
+  "Les Polonais n'ont pas la Barde plaquée, ce qui rend leur cavalerie bien plus vulnérable aux archers que la normale. Ajouté à l'absence d'Arm. d'archer à chaînes, cela les rend très dépendants des Béliers de siège pour contrer les archers. De plus, ils n'ont pas le Hallebardier, et n'ont donc aucune unité anti-cavalerie solide. Leur marine est en dessous de la moyenne, car il leur manque quelques technologies importantes, notamment Chantier naval et Cale sèche."
+ ],
+ "bonus": [
+  "#uu",
+  "Obuch : infanterie dont l'attaque réduit l'armure de l'unité ciblée.",
+  "Hussard ailé : amélioration unique de la Cavalerie légère qui remplace le Hussard (partagée avec les Lituaniens).",
+  "#ut",
+  "Privilèges szlachta : la lignée des Chevaliers coûte -60 % d'or.",
+  "Héritage léchitique : la lignée de la Cavalerie d'éclairage inflige 33 % de dégâts de piétinement dans un rayon de 0,5 case.",
+  "#cb",
+  "Les Villageois régénèrent 10/15/20 points de vie par minute à l'Âge féodal, à l'Âge des châteaux et à l'Âge impérial.",
+  "Les mineurs de pierre génèrent 33 % d'or en plus de la pierre.",
+  "Lignes de sang et les améliorations de la lignée de la Cavalerie d'éclairage coûtent -50 % de nourriture.",
+  "#tb",
+  "La lignée de la Cavalerie d'éclairage a +1 d'attaque contre les archers."
+ ],
+ "historia": [
+  "Les preuves archéologiques et les vestiges codifiés de la tradition orale indiquent que les régions de l'actuelle Pologne étaient habitées par des peuples de langue germanique pendant une grande partie de la période des Grandes Migrations (IVe-VIe siècles apr. J.-C.). Au VIe siècle, cependant, ces groupes avaient migré vers l'ouest et le sud, et de nouveaux arrivants commencèrent à peupler la région. De petits groupes de peuples de langue balte s'installèrent au nord-est, tandis que le reste du territoire devint principalement la patrie de locuteurs de la branche léchitique des langues slaves occidentales. Les preuves non archéologiques relatant les événements des siècles suivants sont rares, mais la culture matérielle indique la croissance progressive de villages, de centres de commerce et d'artisanat, et de gords – des communautés fortifiées qui laissent penser à une vive compétition pour le territoire et à la consolidation du pouvoir politique. Ceux-ci devinrent de plus en plus courants aux VIIIe et IXe siècles, une époque où la région était souvent menacée par les envahisseurs avars et moraves. Vers le début du Xe siècle, les Magyars se répandirent en Europe centrale, renversant l'équilibre des pouvoirs existant et plusieurs États avec lui. À ce stade, le christianisme avait commencé à se répandre dans la région depuis l'ouest et le sud, tandis que les Carolingiens et les Byzantins se disputaient l'influence auprès des habitants locaux. En partie parce que les Magyars perturbaient les communications entre Byzance et l'Europe centrale, le catholicisme latin gagna du terrain et établit un lien ténu entre les nouveaux convertis et leurs voisins occidentaux. Dans les décennies suivantes, la dynastie ducale des Piast consolida peu à peu son pouvoir, formant un des premiers États polonais. Sous Mieszko Ier (vers 930-992), l'État connut un processus de christianisation stimulé par l'épouse de Mieszko, Dobrawa, élargit ses frontières et établit des contacts plus fermes avec les puissances voisines, notamment la Bohême et le Saint-Empire romain germanique à l'ouest. En 1025, le fils de Mieszko, Boleslas le Vaillant (967-1025) – connu pour ses campagnes victorieuses contre le Saint-Empire romain germanique et la Rus' de Kiev – fut élevé à la royauté juste avant sa mort. La période de croissance et d'expansion de la Pologne se poursuivit pendant environ un siècle sous les successeurs de Boleslas. Durant cette période, à l'imitation de ses voisins occidentaux, le royaume développa une structure sociale féodale fondée principalement sur une agriculture servile, facilitée par la fertilité exceptionnelle de la région. Cette époque de succès et de consolidation fut toutefois brutalement interrompue quand Boleslas III Bouche-Torse divisa le royaume entre ses fils en 1138, entraînant une tendance à un localisme et à une division accrus qui allaient tourmenter la Pologne pendant des décennies. Au début du XIIIe siècle, deux événements se produisirent qui allaient se révéler désastreux pour le royaume en difficulté. D'abord, un duc local enrôla l'ordre Teutonique dans une guerre contre les Prussiens païens, établissant sa présence dans la région de la Baltique. Ensuite, les hordes mongoles s'enfoncèrent en Europe centrale en 1240-1241, dévastant une grande partie des infrastructures locales et tuant des milliers de personnes. Ce n'est qu'au début du XIVe siècle que les rois polonais reprirent la souveraineté sur les territoires que leurs ancêtres avaient gouvernés. Ils avaient cependant un nouveau et redoutable rival dans l'ordre Teutonique, qui cherchait à étendre ses domaines en Poméranie. Le conflit couvait à plusieurs niveaux, car l'Ordre ne convoitait pas seulement les territoires voisins, mais désapprouvait aussi la politique de tolérance religieuse de la monarchie polonaise : comparée à ses voisins occidentaux, la Pologne était extrêmement progressiste dans l'établissement et le maintien des droits et privilèges de ses minorités religieuses, en particulier les Juifs. La Pologne fut aussi remarquable pour avoir été relativement épargnée par la pandémie de peste bubonique de 1346-1353, principalement grâce aux mesures de quarantaine strictes mais efficaces imposées par Casimir III le Grand (1310-1370), un roi réputé aussi pour ses talents d'administrateur, sa promotion de l'éducation et ses qualités de chef militaire. En 1384, la première reine de Pologne, Hedwige (1373-1399), hérita du trône. Malgré son jeune âge, elle se montra un stratège politique et un administrateur local remarquable, gagnant le cœur du peuple et orchestrant, par un mariage, une union politique avec le puissant duc lituanien païen Jogaila – et, par extension, son cousin Vytautas. Après la mort prématurée d'Hedwige, Jogaila – baptisé Ladislas II Jagellon – régnerait avec succès pendant plus de trois décennies encore, brisant le plus célèbrement la puissance de l'ordre Teutonique à Grunwald en 1410. Les royaumes qu'Hedwige avait rassemblés formeraient finalement la République des Deux Nations, un puissant État commun qui domina une grande partie de l'Europe centrale et orientale au cours des siècles suivants. Plusieurs facteurs contribuèrent à une croissance sans précédent de la Pologne de la fin du Moyen Âge. L'amélioration des techniques agricoles stimula la productivité et les exportations, provoquant un afflux massif de richesses. Cela accrut le pouvoir de la noblesse, renforçant l'État aux niveaux local et central. Enfin, une politique de tolérance religieuse renforcée favorisa la stabilité interne à une époque où le reste de l'Europe était déchiré par les conflits religieux. En conséquence, la Pologne-Lituanie devint un acteur majeur de l'Europe centrale et orientale et se tint souvent aux côtés de la Hongrie dans la lutte pour résister à l'expansion ottomane en Europe à la fin du Moyen Âge et au début de l'époque moderne."
+ ],
+ "changelog": [
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Au départ, les Obuchs (d'élite) sont entraînés en 9 secondes. Avec la mise à jour 56005, ils sont entraînés en 12 secondes.",
+    "Au départ, ils ne peuvent pas rechercher Experts de siège. Avec la mise à jour 56005, elle est ajoutée à leur arbre technologique.",
+    "Les Villageois régénèrent 5 points de vie par minute à l'Âge sombre.",
+    "Les mineurs de pierre génèrent 50 d'or pour 100 de pierre récoltée.",
+    "La conversion instantanée de nourriture du Folwark est de 10 % et ne concerne que les nouvelles Fermes."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Avec la mise à jour 73855, les mineurs de pierre génèrent 33 d'or pour 100 de pierre récoltée.",
+    "Avec la mise à jour 78174, la conversion instantanée de nourriture du Folwark est de 8 %.",
+    "Avec la mise à jour 81058, le bonus de régénération des Villageois commence désormais à l'Âge féodal."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Avec la mise à jour 95810, ils perdent l'accès à Guildes."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Avec la mise à jour 125283, Lignes de sang et les améliorations de la lignée de la Cavalerie d'éclairage coûtent -50 % de nourriture."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Avec la mise à jour 153015, la conversion instantanée de nourriture du Folwark est de 10 %.",
+    "À cause d'un bogue présent depuis la mise à jour 153015, seuls les Villageois masculins généraient de l'or en récoltant la pierre ; les Villageoises ne profitaient pas de ce bonus. Cela a été corrigé avec la mise à jour 155976."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Avec la mise à jour 169123, 10 % de la nourriture ajoutée aux Fermes existantes par les améliorations de Ferme est immédiatement récoltée par les Folwarks s'ils sont à portée."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Avec la mise à jour 185872, ils ont accès à l'Arbalétrier monté (lourd) tout en perdant l'accès à l'Archer de cav. lourde (et à l'Archer de cavalerie)."
+   ]
+  }
+ ],
+ "trivia": [
+  "L'icône de la civilisation polonaise s'inspire des armoiries du royaume de Pologne au XIVe siècle.",
+  "L'image de l'interface utilisateur combine un heaume zischägge (porté par le Hussard ailé) et deux nadziaki (l'arme maniée par l'Obuch).",
+  "Les Polonais sont la première civilisation à avoir accès à un bâtiment unique à l'Âge sombre.",
+  "Les Polonais sont la seule civilisation d'Europe de l'Est qui n'a pas accès au Hallebardier.",
+  "Les héros suivants du Scenario Editor ont pour thème les Polonais : Zawisza le Noir, Hedwige et la jeune Hedwige. Jogaila, qui est à l'origine lituanien, est lui aussi lié thématiquement aux Polonais en tant que roi de l'union des deux États, et parce qu'il est jouable comme tel dans la campagne polonaise.",
+  "Les Polonais sont considérés comme proches des Maliens et des Chinois, car ce sont des civilisations « à tout faire », capables de se tourner vers n'importe lequel des trois grands types d'unités militaires (archers, infanterie et cavalerie). Les Chinois ont une meilleure cavalerie, ainsi que de la variété (Chameliers), tandis que les Polonais ont un bien meilleur siège. De plus :",
+  "Les Polonais et les Maliens ont un bonus économique qui améliore la génération d'or de leurs mineurs (les mineurs de pierre polonais qui génèrent de l'or sont comparables au surplus d'or déposé des Maliens), et ont une unité unique d'infanterie avec accès à au moins une technologie unique qui améliore leur cavalerie.",
+  "Les Chinois et les Polonais ont des bonus de civilisation qui profitent directement à leurs Fermes (pour les Polonais, leur Folwark est comparable au bonus d'équipe des Fermes chinois, qui profite aussi aux Polonais en équipe) et des bonus qui concernent leurs Villageois. Les Polonais comme les Chinois sont aussi conçus pour des joueurs plus expérimentés que pour des débutants.",
+  "Les Polonais ressemblent aussi dans une certaine mesure aux Mongols. Leur arbre technologique de la Forge est le même, et leur Cavalerie légère est renforcée (les Mongols ont plus de points de vie et accès aux Lanciers des steppes, tandis que les Polonais ont le Hussard ailé, qui a une attaque plus élevée, des dégâts de piétinement et un bonus d'attaque contre les archers et les unités à poudre). Les deux ont exactement les mêmes Arbalétriers lourds, qui sont éclipsés par les Mangudaï et même par les Archers de cavalerie normaux dans le cas des Mongols. Les deux ont exactement les mêmes Casernes, sauf que les Mongols n'ont pas Ravitaillement, ce qui n'affecte pas le combat à effectifs égaux. L'absence de Hallebardiers les prive d'un moyen rentable de contrer la cavalerie lourde ; les Mongols ont des Chameliers sans Barde plaquée, tandis que les Polonais doivent employer une combinaison d'Obuchs, de Moines, d'unités à distance, de Cavaliers moins chers et de certaines des meilleures cavaleries légères au corps à corps. Ils n'ont pas non plus de tels contres face aux unités d'éléphants (même si les Polonais ont des Moines moyens, alors que ceux des Mongols sont mauvais). Les deux ont une bonne économie pour la nourriture et sont faibles pour la récolte de bois. La plus grande différence est que les Mongols sont davantage axés sur les archers montés et les armes de siège, tandis que les Polonais misent sur l'infanterie et sur la lignée des Chevaliers, moins chère.",
+  "Le bonus de civilisation des Polonais, qui génèrent de l'or à partir des mines de pierre, ressemble à l'un des bonus de civilisation des Incas dans Rise of Nations, où ceux-ci produisent aussi de l'or en même temps que du métal dans les montagnes.",
+  "Comme les Bohémiens, les Polonais ont des taux de victoire très élevés sur les cartes fermées, mais légèrement inférieurs à la moyenne sur les cartes ouvertes. C'est probablement dû au Folwark, qui donne aux Polonais un grand avantage économique, mais risqué, sur les cartes ouvertes, tandis que les mineurs de pierre qui génèrent de l'or en font une bonne civilisation sur les cartes fermées, avec une bonne stratégie de Château posé.",
+  "Les Polonais sont une civilisation d'Arena par accident. Quand l'extension était en développement, les Bohémiens avaient été conçus comme une civilisation d'Arena. Cependant, le Folwark et la génération d'or en minant la pierre à l'abri des murs ont permis aux Polonais de développer leur économie et de préparer leurs défenses, ce qui en fait l'une des meilleures civilisations sur Arena.",
+  "Comme les Chinois, les Polonais ont un taux de victoire nettement plus bas à faible Elo, mais légèrement plus élevé à Elo élevé, probablement parce que les joueurs plus récents n'arrivent peut-être pas à tirer pleinement parti du Folwark.",
+  "Avec The Viking Sagas, l'Archer de cavalerie des Polonais est remplacé par l'Arbalétrier monté. Si l'accès aux Arbalétriers montés reflète surtout la façon dont les armées polonaises médiévales combattaient aux XIIe et XIIIe siècles, avant les invasions mongoles, les Polonais finiraient par abandonner l'usage des arbalétriers montés au profit du tir à l'arc monté, en intégrant des Tatars lipka dans leur armée et en adoptant eux-mêmes le tir à l'arc monté. Cela s'explique par l'inefficacité des premiers face aux nomades des steppes, qui utilisaient des tactiques de fausse retraite lorsqu'ils combattaient dans les plaines ouvertes de Pologne.",
+  "Le fait que leur équivalent d'Age of Empires III ait accès aux Archers de cavalerie reflète les nombreuses réformes militaires menées au sein de la République des Deux Nations pour combattre les tribus nomades des steppes.",
+  "Les Polonais sont l'une des deux civilisations d'Europe de l'Est qui ont accès aux Arbalétriers montés au lieu des Archers de cavalerie, l'autre étant les Bohémiens, qui, comme les Polonais, sont en réalité d'origine centre-européenne.",
+  "Les Polonais sont la seule civilisation dont le thème musical comporte des paroles.",
+  "Le chœur récite les paroles du chant grégorien In paradisum, mais dans une version tronquée. Ce chant est encore chanté aujourd'hui lors du Requiem catholique dans la forme ancienne – la messe tridentine ou messe latine traditionnelle. Les paroles que l'on peut entendre dans le jeu sont en gras :",
+  "Plusieurs éléments de la civilisation polonaise sont intégrés à Age of Empires III. L'une des cartes de Cité d'origine des Allemands peut envoyer 6 de leurs emblématiques Hussards ailés avec la carte « Polish Winged Hussar » (reflétant le partage de l'État polono-lituanien par la Prusse et l'Autriche à la fin du XVIIIe siècle), qui apparaissent aussi comme unité de la Maison Vasa suédo-polonaise dans Age of Empires III: Definitive Edition - Knights of the Mediterranean, avec les mêmes répliques militaires que dans Age of Empires II. L'Uhlan, unité unique des Allemands, est d'origine polonaise. La carte de Cité d'origine « Pulaski's Legion » disponible pour les États-Unis fait référence à un régiment de cavalerie et d'infanterie placé sous le commandement du général d'origine polonaise Casimir Pulaski et du noble hongrois Michael Kovats de Fabriczy. De plus, l'héritage historique du peuple polonais et ses Folwarks uniques sont fournis par la Maison polonaise des Jagellon."
+ ]
+}
