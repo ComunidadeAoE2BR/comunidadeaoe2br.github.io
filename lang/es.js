@@ -549,8 +549,8 @@ window.I18N = {
 "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "El bonus de la civ cuenta en la recolección, el costo y la velocidad de producción (texto oficial de cada civ, bonus de equipo incluido). Tecnologías como Conscription y descuentos que dependen de la partida (Saxons por TC) no cuentan.",
 "{n}% mais rápido": "{n}% más rápido",
 "Bônus dos {civ}": "Bonus de {civ}",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} clanes con {m} o más brasileños que jugaron ranked (1v1 o equipo) en los últimos {d} días, de mayor a menor, y los clanes de la comunidad al final. Haz clic en un clan para ver sus miembros.",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "{n} clanes con {m} o más brasileños que jugaron ranked (1v1 o equipo) en los últimos {d} días, de mayor a menor. Haz clic en un clan para ver sus miembros.",
 "{n} ativos de {t} · média {m}": "{n} activos de {t} · media {m}",
-"time": "equipo"
+"time": "equipo",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} clanes con {m} o más brasileños que jugaron ranked (1v1 o equipo) en los últimos {d} días, de mayor a menor media, y los clanes de la comunidad al final. Haz clic en un clan para ver sus miembros.",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor. Clica num clã pra ver os membros.": "{n} clanes con {m} o más brasileños que jugaron ranked (1v1 o equipo) en los últimos {d} días, de mayor a menor media. Haz clic en un clan para ver sus miembros."
 };

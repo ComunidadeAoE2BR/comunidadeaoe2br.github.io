@@ -521,16 +521,16 @@
         .sort((a, b) => (b.ru - a.ru) || (b.rt - a.rt));
       return { nome, membros: m, todos: todos.length, melhor: m[0], media: m.length ? Math.round(m.reduce((s, x) => s + x.rating, 0) / m.length) : 0 };
     }).filter((c) => c.membros.length >= S.claMinAtivos)
-      .sort((a, b) => b.membros.length - a.membros.length || b.media - a.media);
+      .sort((a, b) => b.media - a.media || b.membros.length - a.membros.length);   // pela média (pedido do Marcio, 08/12)
     // clãs fixos (config): entram no fim se não passaram na regra dos ativos
     for (const [nome, f] of Object.entries(S.clasFixos || {})) {
       const c = clas.find((x) => x.nome === nome);
       if (c) { c.cidade = f.cidade; continue; }
       clas.push({ nome, fixo: true, cidade: f.cidade, lista: f.membros || [], membros: [], todos: (grupos.get(nome) || {}).todos || 0 });
     }
-    const max = clas[0] ? clas[0].membros.length : 1;
+    const max = clas[0] ? clas[0].media : 1;   // barra = média do clã perto da maior média
     const nAtivos = clas.filter((c) => !c.fixo).length;
-    $("#clas-nota").textContent = (clas.length > nAtivos ? t("{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.", { n: nAtivos, m: S.claMinAtivos, d: S.claDiasAtivo }) : t("{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.", { n: nAtivos, m: S.claMinAtivos, d: S.claDiasAtivo }));
+    $("#clas-nota").textContent = (clas.length > nAtivos ? t("{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.", { n: nAtivos, m: S.claMinAtivos, d: S.claDiasAtivo }) : t("{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor. Clica num clã pra ver os membros.", { n: nAtivos, m: S.claMinAtivos, d: S.claDiasAtivo }));
     $("#lista-clas").innerHTML = [...clas.filter((c) => !c.fixo).slice(0, mostrarClas), ...clas.filter((c) => c.fixo)].map((c, i) => c.fixo ? `
       <button class="cla" data-cla="${esc(c.nome)}" style="animation-delay:${Math.min(i, 20) * 30}ms">
         <span class="crista">${brasao(c.nome, 46)}<span class="pos-cla">${i + 1}</span></span>
@@ -544,7 +544,7 @@
         <span class="nome">${esc(c.nome)}</span>
         <span class="info">${c.cidade ? "📍 " + esc(c.cidade) + " · " : ""}${t("{n} ativos de {t} · média {m}", { n: c.membros.length, t: c.todos, m: c.media })}</span>
         <span class="info">⭐ ${esc(c.melhor.name)} (${c.melhor.rating})</span>
-        <span class="barra-cla"><i style="width:${Math.round((c.membros.length / max) * 100)}%"></i></span>
+        <span class="barra-cla"><i style="width:${Math.round((c.media / max) * 100)}%"></i></span>
       </button>`).join("") + (nAtivos > mostrarClas ? `<button class="btn btn-linha" id="mais-clas" type="button">${t("Ver os {n} clãs", { n: nAtivos })}</button>` : "");
     const mais = $("#mais-clas");
     if (mais) mais.onclick = () => { mostrarClas = 999; desenharClas(); };

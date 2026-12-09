@@ -116,10 +116,16 @@ def clas(um):
             return t
         c, n = max(v.items(), key=lambda kv: kv[1])
         return c if n >= 2 and n / sum(v.values()) >= 0.75 else t
+    cfg = (AQUI / "config.js").read_text(encoding="utf-8")
+    bloco = cfg[cfg.index("clasMembros:"):cfg.index("clasFixos:")] if "clasFixos:" in cfg else ""
+    da_lista = {}                                   # listas de membros do config (clã -> ids), valem mais que o jogo
+    for nome, corpo in re.findall(r"^\s{4}(\w+): \[(.*?)^\s{4}\]", bloco, re.M | re.S):
+        for i in re.findall(r"\[(\d+),", corpo):
+            da_lista[int(i)] = nome
     m = {}
     for qual, lista in (("u", um), ("t", time_)):
         for x in lista:
-            c = (x.get("clan") or "").strip() or apelido(tag(x["name"]))
+            c = da_lista.get(x["profileId"]) or (x.get("clan") or "").strip() or apelido(tag(x["name"]))
             if not c:
                 continue
             e = m.setdefault(x["profileId"], {"n": x["name"], "c": c, "u": ["", 0], "t": ["", 0]})

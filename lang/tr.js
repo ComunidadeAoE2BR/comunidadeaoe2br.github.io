@@ -605,8 +605,8 @@ window.I18N = {
 "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "Medeniyet bonusu toplama, maliyet ve üretim hızında sayılır (her medeniyetin resmi metni, takım bonusu dahil). Conscription gibi teknolojiler ve oyuna bağlı indirimler (TC başına Saxons) sayılmaz.",
 "{n}% mais rápido": "%{n} daha hızlı",
 "Bônus dos {civ}": "{civ} bonusu",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "Son {d} günde dereceli (1v1 veya takım) oynayan {m} veya daha fazla Brezilyalısı olan {n} klan, büyükten küçüğe, topluluk klanları en sonda. Üyeleri görmek için bir klana tıkla.",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "Son {d} günde dereceli (1v1 veya takım) oynayan {m} veya daha fazla Brezilyalısı olan {n} klan, büyükten küçüğe. Üyeleri görmek için bir klana tıkla.",
 "{n} ativos de {t} · média {m}": "{t} üyeden {n} aktif · ort. {m}",
-"time": "takım"
+"time": "takım",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "Son {d} günde dereceli (1v1 veya takım) oynayan {m} veya daha fazla Brezilyalısı olan {n} klan, ortalamaya göre, topluluk klanları en sonda. Üyeleri görmek için bir klana tıkla.",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor. Clica num clã pra ver os membros.": "Son {d} günde dereceli (1v1 veya takım) oynayan {m} veya daha fazla Brezilyalısı olan {n} klan, ortalamaya göre. Üyeleri görmek için bir klana tıkla."
 };

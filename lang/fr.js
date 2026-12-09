@@ -589,8 +589,8 @@ window.I18N = {
 "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "Le bonus de la civ compte dans la récolte, le coût et la vitesse de production (texte officiel de chaque civ, bonus d'équipe inclus). Les technos comme Conscription et les réductions qui dépendent de la partie (Saxons par TC) ne comptent pas.",
 "{n}% mais rápido": "{n}% plus rapide",
 "Bônus dos {civ}": "Bonus des {civ}",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} clans avec {m} Brésiliens ou plus ayant joué en classé (1v1 ou équipe) ces {d} derniers jours, du plus grand au plus petit, et les clans de la communauté à la fin. Clique sur un clan pour voir ses membres.",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "{n} clans avec {m} Brésiliens ou plus ayant joué en classé (1v1 ou équipe) ces {d} derniers jours, du plus grand au plus petit. Clique sur un clan pour voir ses membres.",
 "{n} ativos de {t} · média {m}": "{n} actifs sur {t} · moy. {m}",
-"time": "équipe"
+"time": "équipe",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} clans avec {m} Brésiliens ou plus ayant joué en classé (1v1 ou équipe) ces {d} derniers jours, de la meilleure moyenne à la plus faible, et les clans de la communauté à la fin. Clique sur un clan pour voir ses membres.",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor. Clica num clã pra ver os membros.": "{n} clans avec {m} Brésiliens ou plus ayant joué en classé (1v1 ou équipe) ces {d} derniers jours, de la meilleure moyenne à la plus faible. Clique sur un clan pour voir ses membres."
 };

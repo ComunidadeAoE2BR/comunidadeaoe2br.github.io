@@ -603,8 +603,8 @@ window.I18N = {
 "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "Der Zivi-Bonus zählt beim Sammeln, bei Kosten und Produktionstempo (offizieller Text jeder Zivi, Teambonus inklusive). Techs wie Conscription und spielabhängige Rabatte (Saxons pro TC) zählen nicht.",
 "{n}% mais rápido": "{n}% schneller",
 "Bônus dos {civ}": "Bonus der {civ}",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} Clans mit {m} oder mehr Brasilianern, die in den letzten {d} Tagen Ranked (1v1 oder Team) gespielt haben, der größte zuerst, und die Community-Clans am Ende. Klick auf einen Clan, um die Mitglieder zu sehen.",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "{n} Clans mit {m} oder mehr Brasilianern, die in den letzten {d} Tagen Ranked (1v1 oder Team) gespielt haben, der größte zuerst. Klick auf einen Clan, um die Mitglieder zu sehen.",
 "{n} ativos de {t} · média {m}": "{n} aktiv von {t} · Schnitt {m}",
-"time": "Team"
+"time": "Team",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} Clans mit {m} oder mehr Brasilianern, die in den letzten {d} Tagen Ranked (1v1 oder Team) gespielt haben, nach Durchschnitt sortiert, und die Community-Clans am Ende. Klick auf einen Clan, um die Mitglieder zu sehen.",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor. Clica num clã pra ver os membros.": "{n} Clans mit {m} oder mehr Brasilianern, die in den letzten {d} Tagen Ranked (1v1 oder Team) gespielt haben, nach Durchschnitt sortiert. Klick auf einen Clan, um die Mitglieder zu sehen."
 };

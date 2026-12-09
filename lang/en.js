@@ -587,8 +587,8 @@ window.I18N = {
 "O bônus da civ entra na coleta, no custo e na velocidade de produção (texto oficial de cada civ, bônus de time incluído). Tecnologias como Conscription e descontos que dependem do jogo (Saxons por TC) não entram.": "The civ bonus counts in gathering, cost and production speed (each civ's official text, team bonus included). Techs like Conscription and in-game dependent discounts (Saxons per TC) are not counted.",
 "{n}% mais rápido": "{n}% faster",
 "Bônus dos {civ}": "{civ} bonus",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} clans with {m} or more Brazilians who played ranked (1v1 or team) in the last {d} days, largest first, and the community clans at the end. Click a clan to see its members.",
-"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, do maior pro menor. Clica num clã pra ver os membros.": "{n} clans with {m} or more Brazilians who played ranked (1v1 or team) in the last {d} days, largest first. Click a clan to see its members.",
 "{n} ativos de {t} · média {m}": "{n} active of {t} · avg {m}",
-"time": "team"
+"time": "team",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor, e os clãs da comunidade no fim. Clica num clã pra ver os membros.": "{n} clans with {m} or more Brazilians who played ranked (1v1 or team) in the last {d} days, highest average first, and the community clans at the end. Click a clan to see its members.",
+"{n} clãs com {m} ou mais brasileiros que jogaram ranked (1v1 ou time) nos últimos {d} dias, da maior média pra menor. Clica num clã pra ver os membros.": "{n} clans with {m} or more Brazilians who played ranked (1v1 or team) in the last {d} days, highest average first. Click a clan to see its members."
 };
