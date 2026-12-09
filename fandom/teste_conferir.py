@@ -48,6 +48,14 @@ ok(nomes.por_extenso("Ring Archer Armor", pt) is None and nomes.por_extenso("Kni
 ok(nomes.nome_texto("Elite Throwing Axeman", pt) == "Lançador de Machado de Elite", "nome_texto: %r" % nomes.nome_texto("Elite Throwing Axeman", pt))
 ok(pt.get("Dark Age") == "Idade das Trevas", "era: %r" % pt.get("Dark Age"))
 
+# flexão com trema (de) e nome de civ chinês sem o sufixo 人/國
+ok(conferir._acha("Stall", "Rittertum: Ställe arbeiten 40% schneller.", False) is not None, "de: Ställe não aceito")
+ok(conferir._acha("Franken", "die fränkischen Dorfbewohner", False) is not None, "de: fränkischen não aceito")
+ok(conferir._acha("Elite-Axtwerfer", "Die Elite-Verbesserung für Axtwerfer", False) is None, "de: Elite-Axtwerfer frouxo demais")
+ok(conferir._acha("蜀國", "蜀、魏、吳有黑光騎", True) is not None, "zh-tw: 蜀 não aceito")
+ok(conferir._acha("法蘭克人", "法蘭克騎兵", True) is not None, "zh-tw: 法蘭克 não aceito")
+ok(conferir._acha("骑士", "游侠", True) is None, "zh: achou nome que não está")
+
 # CLI: cópia do en em en passa (sai 0)
 r = subprocess.run([sys.executable, os.path.join(AQUI, "conferir.py"), "en"], capture_output=True, text=True, encoding="utf-8")
 ok(r.returncode == 0, "conferir.py en saiu %d: %s" % (r.returncode, r.stdout[-300:]))

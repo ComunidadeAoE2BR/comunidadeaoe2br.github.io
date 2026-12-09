@@ -9,7 +9,7 @@ Sai 0 só se todos passarem. Regras, por arquivo:
 - zh/zh-tw: sem espaço entre caracteres chineses; zh-tw não pode ser cópia do zh.
 Grava fandom/disponivel.json: aprovado entra, reprovado sai (a página só mostra o que está lá).
 """
-import os, sys, io, json, re, glob
+import os, sys, io, json, re, glob, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nomes
 
@@ -18,15 +18,30 @@ FIXAS = ("tipo", "titulo", "url")
 CJK = r"[㐀-鿿豈-﫿]"
 
 
+def _dobra(s):
+    """Minúscula sem acento, um caractere por caractere (as posições batem com o texto original): Ställe -> stalle."""
+    return "".join(unicodedata.normalize("NFD", c.lower())[0] if c.lower() else c for c in s)
+
+
+def _apaga(texto, a, b):
+    return texto[:a] + "\0" * (b - a) + texto[b:]
+
+
 def _acha(oficial, texto, zh):
-    """Procura o nome oficial no texto (sem caixa); devolve o texto com o achado apagado, ou None."""
-    i = texto.casefold().find(oficial.casefold())
-    if i >= 0: return texto[:i] + "\0" * len(oficial) + texto[i + len(oficial):]
-    if zh: return None
-    # flexão: cada palavra com o fim livre (Aldeão -> Aldeões, Château -> Châteaux, Şövalye -> Şövalyeler)
-    partes = [re.escape(w[:max(4, len(w) - 2)] if len(w) > 4 else w) for w in re.split(r"[\s-]+", oficial) if w]
-    m = re.search(r"\w*[\s-]+".join(partes), texto, re.I)
-    if m: return texto[:m.start()] + "\0" * (m.end() - m.start()) + texto[m.end():]
+    """Procura o nome oficial no texto; devolve o texto com o achado apagado, ou None.
+    Aceita: caixa e acento diferentes; flexão no fim de cada palavra (Aldeão -> Aldeões, Stall -> Ställe,
+    Franken -> fränkischen); em chinês, nome de civ sem o sufixo 人/國/国/族 (蜀國 -> 蜀, 法蘭克人 -> 法蘭克)."""
+    t, o = _dobra(texto), _dobra(oficial)
+    i = t.find(o)
+    if i >= 0: return _apaga(texto, i, i + len(o))
+    if zh:
+        if len(o) >= 2 and o[-1] in "人國国族":
+            i = t.find(o[:-1])
+            if i >= 0: return _apaga(texto, i, i + len(o) - 1)
+        return None
+    partes = [re.escape(w[:max(4, len(w) - 2)] if len(w) > 4 else w) for w in re.split(r"[\s-]+", o) if w]
+    m = re.search(r"\w*[\s-]+".join(partes), t)
+    if m: return _apaga(texto, m.start(), m.end())
     return None
 
 
