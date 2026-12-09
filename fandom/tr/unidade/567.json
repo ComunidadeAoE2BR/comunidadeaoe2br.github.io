@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champion",
+ "url": "https://ageofempires.fandom.com/wiki/Champion",
+ "visao": [
+  "Şampiyon, Age of Empires II içinde yer alan bir piyade birimidir; İmparatorluk Çağı'nda Kışla'da Çift El Kılıçlısı'ndan yükseltilebilir. Milis hattının son kademesidir."
+ ],
+ "historia": [
+  "En iyi kılıç ustaları arasında, savaş alanındaki ve turnuvalardaki şöhretleriyle şampiyon statüsüne ulaşan birkaçı vardı. Bu adamlar, o zamanlar çok değer verilen yetenekleri sayesinde savaş liderleri oldular ve toplumsal konumlarında yükseldiler. Lordlar statü için ve seçkin savaşçılar arasındaki sahnelenmiş dövüşler zaman zaman anlaşmazlıkları çözmek için kullanıldığı için şampiyonları hizmetlerinde tutardı. Maaş ödediğiniz ya da vasalınız olarak büyük bir şampiyona sahip olmak, Orta Çağ'da iyi bir avukata sahip olmanın karşılığıydı. Şampiyonlar, aynı zamanda soyluların üyesi de olabilen profesyonel savaşçılardı. Başarılı bir şampiyon turnuva zaferi, savaş onurları ya da evlilik yoluyla soylu bir unvan kazanabilirdi. İngiltere'de John Marshal adlı küçük bir şövalye, turnuvalarda o kadar başarılıydı ki ödüller ve zengin hayranı kadınlarla art arda yaptığı evlilikler sayesinde yüksek rütbeli, büyük servete sahip bir soylu oldu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Şampiyonların standart binalara karşı +3 saldırısı vardır.",
+    "Şampiyonların 0 delici zırhı, 13 saldırısı ve 0,9 hızı vardır; maliyetleri 60 yiyecek, 20 altındır.",
+    "Şampiyon yükseltmesinin araştırma süresi 100 saniyedir."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Şampiyonların şok piyadelerine karşı +6 saldırısı vardır.",
+    "Şampiyonların 1 delici zırhı vardır."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Şampiyonların standart binalara karşı +4 saldırısı vardır.",
+    "Şampiyonların şok piyadelerine karşı +8 saldırısı vardır.",
+    "İnkalar: Şampiyon mevcuttur."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Erzaklar eklendi."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle:",
+    "Şampiyonun araştırma süresi 85 saniyedir.",
+    "Gambesonlar eklendi. Önce Erzakların araştırılmasını gerektirir."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle:",
+    "Erzaklar kaldırıldı.",
+    "Gambesonlar herhangi bir ön koşul gerektirmez.",
+    "Şampiyonların 14 saldırısı, 0,96 hızı vardır; maliyetleri 50 yiyecek, 20 altındır."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "İnkalar: 169123 güncellemesiyle Şampiyon erişimini kaybederler."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Şampiyonların şok piyadelerine karşı +9 saldırısı vardır."
+   ]
+  }
+ ],
+ "trivia": [
+  "Milis hattı, oyunda eşzamanlı üçten fazla aşamaya sahip olan tek birim hattıdır.",
+  "Küçük bir grafik hatası nedeniyle, Definitive Edition'dan önce birimin dönüş açısına bağlı olarak Şampiyon aynı anda iki kılıç tutuyormuş gibi görünebiliyordu.",
+  "Alfa sürümünde Şampiyon, Silahşor'dan ayrı bir hattaydı.",
+  "Japon Şampiyonlar, 1,5'lik yeniden yükleme süresiyle tüm piyade birimleri arasında ikinci en hızlı saldırıya sahiptir; yalnızca 1,425 yeniden yükleme süreli Samuray ve Japon Condottierolar onların önündedir.",
+  "Beta sırasında Malaylar Şampiyonlara erişebiliyordu ancak Plaka Örme Zırh'tan yoksundu, Vietnamlıların ise Şampiyonu yoktu.",
+  "Batı Avrupa ve Akdeniz mimari setlerine sahip tüm medeniyetlerin Şampiyona (ya da Romalılar örneğinde benzer bir karşılığa; onlar Uzun Kılıçlılarını bunun yerine Lejyonerlere yükseltebilir) erişimi vardır.",
+  "Malili Şampiyonlar, medeniyet bonuslarının Milis birim hattına nispeten yüksek delici zırh vermesi nedeniyle sıklıkla “Champskarllar” olarak anılır.",
+  "Sandy Petersen'a göre geliştirme sırasında sanat departmanının Şampiyon çizimini üretmesini bekliyorlardı ve sanatçıların bunu erteledikleri hissine kapıldılar; bu yüzden bir programcıya birimin üzerinde süzülen bir “H” koydurdular. Sanatçılar bunu görünce stüdyoda geç saate kadar kalıp düzelttiler."
+ ]
+}

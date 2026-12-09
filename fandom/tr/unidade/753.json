@@ -1,0 +1,103 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Warrior (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Warrior_(Age_of_Empires_II)",
+ "visao": [
+  "Kartal Savaşçı, Age of Empires II: The Conquerors'ta Kale Çağı'na ulaşıldığında Kışla'da Öncü Kartal'dan geliştirilebilen bir piyade gözcü birimidir. Bölgesel bir birimdir ve yalnızca Aztekler ve Mayalar'da bulunur.",
+  "Kartal Savaşçılar, Yerli Amerikan medeniyetlerinde süvarinin yerini alır. Bu yüzden Aztekler ve Mayalar, The Conquerors'ta oyuna gözcü olarak bir Kartal Savaşçıyla başlar. The Forgotten'dan beri, yeni eklenen öncülü Öncü Kartal'dan geliştirilmeleri gerekir. Sonuç olarak Öncü Kartal, Yerli Amerikanlar için başlangıç gözcü birimi olarak Kartal Savaşçının yerini alır. Tüm Kartal Savaşçıların açılıp kapatılabilen özel bir Otomatik Keşif yeteneği vardır. Kartal Savaşçılar ayrıca Geyik gibi ürkek avlanabilir hayvanlara saldıramaz; bir güncellemeden[Ne zaman?] önce bu yalnızca başlangıçtaki Öncü Kartal için bir kısıtlamaydı.",
+  "Kartal Savaşçılar hızlı hareket eder, geniş bir Görüş Alanına ve artırılmış dönüştürülme direncine sahiptir ve Keşişlere karşı saldırı bonusu vardır. Ayrıca kuşatma silahlarına karşı saldırı bonusları ve küçük bir süvari karşıtı bonusları vardır. Ancak diğer hemen her piyade birimi Kartal Savaşçılara karşı bonus hasar verir. Özünde, Aztekler ve Mayalar'ın süvari eksikliğini telafi etmeye yardımcı olurlar.",
+  "Öncü Kartal ile karşılaştırıldığında Kartal Savaşçının +1 delici zırhı ve biraz daha yüksek can puanı vardır; makul bir fiyata gelen bu geliştirme faydalı ama hayati değildir.",
+  "Kale Çağı'nda, ellerinde bulunan iki medeniyetten Aztekler'in üretimi %15 daha hızlıdır, Maya Kartal Savaşçısı ise standarttır. Yine de iki medeniyet de onları makul ölçüde kullanır; ancak Maya Tüylü Okçuları, bir akın birimi olarak onlara rekabet çıkarır."
+ ],
+ "historia": [
+  "Aztekler savaş becerilerine değer verirdi ve askerler savaştaki üstünlükleri ve rütbe terfileri yoluyla toplumdaki statülerini artırırdı. Üst rütbelerden biri Kartal Savaşçıydı. Bu savaşçılar kartal tüylerinden yapılmış büyük renkli başlıklar ve askeri duruşlarını vurgulayan kostümler giyerdi. Hafif zırhlı ve yüksüz oldukları için hızlı hareket edebilirlerdi. Aztek ordularının hızlı, hafif birlikleriydiler ve düşmanların üzerine çabucak atılırlardı. Ancak çelik zırh giyen ve çelik silah kullanan Avrupalılara karşı savaşta büyük bir dezavantajları olduğu görüldü. En iyi Kartal savaşçıları Elit rütbesine terfi ettirilirdi. Bunlar Kartal Savaşçı oluşumlarının şampiyonlarıydı ve düşmanları etkisiz hale getirme ve esir alma girişimlerine öncülük ederlerdi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Kartal Savaşçı, Yerli Amerikan medeniyetlerinin başlangıç gözcü birimidir ve 20 yiyecek, 50 altına mal olur.",
+    "Kartal Savaşçıların Kale Çağı'ndan önce 4, Kale Çağı'ndan beri 7 yakın dövüş saldırısı, 50 can puanı ve 2 delici zırhı vardır; 35 saniyede üretilir, 1,1 hızla hareket eder ve Kale Çağı'na ulaşınca süvariye karşı +2 saldırı bonusu alır.",
+    "Kartal Savaşçıların dönüştürülme direnci seviyesi 8'dir (bu, dönüştürülme şansını standart %25'ten %3'e düşürür)."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Kartal Savaşçı bir öncül olan Öncü Kartal'a kavuşur ve dolayısıyla başlangıç gözcü birimi statüsünü kaybeder.",
+    "Kartal Savaşçılar Kale Çağı'nda kullanılabilir hale geldiği için her zaman 7 yakın dövüş saldırısına sahiptir.",
+    "Kartal Savaşçıların 55 can puanı, 3 delici zırhı vardır, 32 saniyede üretilir ve her zaman süvariye karşı +3, ayrıca deve birimlerine ve gemilere karşı +1 saldırı bonusu vardır.",
+    "Kartal Savaşçıya geliştirme 300 yiyecek, 200 altına mal olur.",
+    "Kartal Savaşçıların görünümü yenilendi.",
+    "İnkalar:",
+    "Kartal Savaşçı kullanılabilir.",
+    "Ulaklar, Kartal Savaşçılara +%10 hareket hızı verir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Kartal Savaşçıya geliştirme 200 yiyecek, 200 altına mal olur.",
+    "Kartal Savaşçının hızı 1,1'den 1,2'ye çıkarıldı.",
+    "İnkalar: Ulaklar, +%10 hareket hızı yerine +1 yakın dövüş / +2 delici zırh verir."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.7 yamasıyla:",
+    "Kartal Savaşçılar 1,15 hızla hareket eder.",
+    "Kartal Savaşçıların üretim süresi 35 saniyeye geri döndürüldü.",
+    "Kartal Savaşçıların deve birimlerine karşı +2 saldırısı vardır.",
+    "5.8 yamasıyla Balıkçı Gemisi zırh sınıfı gemi zırh sınıfından ayrılır. Kartal Savaşçıların yeni zırh sınıfına karşı bonusu, gemi zırh sınıfına karşı olanla aynıdır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "İnkalar: Ulaklar'ın adı Kumaş Kalkanlar olarak değiştirildi."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle Kartal Savaşçılar standart dönüştürülme direncine (seviye 0) sahiptir, ama dönüştürülmeleri en az +4 saniye sürer."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle Kartal Savaşçılar 25 yiyecek, 50 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle:",
+    "Kartal Savaşçının dönüştürülme süresi değiştiricisi, dönüştürme süresiyle ilgili diğer değişikliklerle uyumlu olarak +3 en az/+1 en çok olarak değiştirildi ve böylece 8 ila 10 saniyelik dönüştürülme süresi aralığını korumaları sağlandı.",
+    "Kartal Savaşçılar 2 seviyelik dönüştürülme direnci kazanır (bu, dönüştürülme şansını standart %38'den %19'a düşürür)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "162286 güncellemesiyle Kartal Savaşçı 20 yiyecek, 50 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle:",
+    "İnkalar: Kartal Savaşçıya erişimlerini kaybeder.",
+    "Balıkçı Gemisi zırh sınıfı gereksiz kılındı ve Kartal Savaşçıların artık ona karşı bonusu yoktur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mevcut bir hata nedeniyle Kartal Savaşçı, Age of Empires II: HD Edition'ın orijinal oyun veri setinde bulunmaz. Orijinal oyunda bu birim olmamasına rağmen, yerine genişleme paketlerindeki Öncü Kartal gelir. İmparatorluk Çağı'nda doğrudan Elit Kartal Savaşçıya geliştirilebilir.",
+  "Bunun nedeni, Age of Empires II: Forgotten Empires geliştirilirken Kartal hattının Kartal Savaşçı → Heavy Eagle Warrior (yeni) → Elit Kartal Savaşçı olmasıdır. Adlandırma Öncü Kartal → Kartal Savaşçı → Elit Kartal Savaşçı olarak değiştirildi ve bu, HD Edition'ın orijinal oyun veri setinde bile görülen, Kartal Savaşçı adı konusunda karışıklığa yol açtı.",
+  "Birimin kalkanı ve Elit geliştirmesinin kalkanı, Codex Mendoza'da (1541) birkaç kez tasvir edilen bir Aztek kalkan tasarımına göre modellenmiştir.",
+  "Tarihsel Kartal Savaşçılar Aztek medeniyetine özgüydü ve Jaguar Savaşçılarla eşit rütbedeydi; ikisi birlikte cuāuh- \"kartal\" ve ocēlō- \"jaguar\"dan gelen cuāuhocēlōtl olarak bilinirdi. Kartal Savaşçılar ve Jaguar Savaşçılar yalnızca kıyafetleri ve dini işlevleri bakımından farklıydı; askeri işlevleri tamamen aynıydı. Kartal Savaşçıların oyundaki karşılıkları, muhtemelen bu medeniyetlere süvarinin genel amaçlı ikameleri sunmak için, tüm Yerli Amerikan Kışlalarından (The Last Chieftains'tan beri Meso-Amerikan Kışlalarından) üretilebilen gözcülere ve piyadelere \"rütbe düşürüldü\".",
+  "Ancak İnkalar'ın mirasçısı olduğu Tiwanaku medeniyetinin Güneş Kapısı'nda, tanrı Wiracocha iki \"kuş-adam\" ile gösterilir: biri Chasqui \"ulakları\", diğeri ise fetheden \"Akbaba Savaşçısı\"nı temsil eder. The Last Chieftains'tan beri İnkalar Kartal Savaşçıya erişemiyor."
+ ]
+}

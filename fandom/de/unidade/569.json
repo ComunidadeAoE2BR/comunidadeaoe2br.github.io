@@ -1,0 +1,85 @@
+{
+ "tipo": "unidade",
+ "titulo": "Paladin",
+ "url": "https://ageofempires.fandom.com/wiki/Paladin",
+ "visao": [
+  "Der Paladin ist eine schwere Kavallerieeinheit in Age of Empires II, die vom Chevalier aus verbessert werden kann und in der Imperialzeit im Stall ausgebildet wird. Wie die meiste andere Kavallerie sind Paladine stark und wendig. Sie gehören zu den stärksten und widerstandsfähigsten Einheiten im Spiel, haben aber hohe Upgrade- und Stückkosten.",
+  "Paladine gehören zu den stärksten und, wenn auch nicht billig, wirksamsten Einheiten, und eine große Gruppe kann jede schlecht vorbereitete Stadt oder Armee mühelos zerstören. Im Einzelkampf können Paladine Hellebardiere töten, verlieren aber bei der Kosteneffizienz mit großem Abstand; und sie verlieren gegen Schwere Kamelreiter sowohl bei der Bevölkerungs- als auch bei der Kosteneffizienz. Paladine sind wegen ihrer hohen Goldkosten anfällig für feindliche Mönche.",
+  "Belagerungswaffen sind in den meisten Situationen unwirksam gegen Paladine, aber bei vorsichtigem Einsatz können Onager großen Schaden anrichten. Werden Paladine jedoch gegen gewöhnliche Infanterie, Bogenschützen, Belagerungseinheiten und ahnungslose Städte eingesetzt, beherrschen sie das Feld. Dennoch sollten Paladine stets mit Vorsicht eingesetzt werden, da Fehler beim Einsatz dieser Einheiten sehr teuer werden können.",
+  "Paladine sind den allgemeinen Chevaliers deutlich überlegen und bieten +40 Trefferpunkte, +2 Nahkampfangriff (bei etwas langsamerem Angriff) und +1 Stichrüstung. Besonders gegen Bogenschützen ist die höhere Haltbarkeit sehr willkommen. Die enormen Upgrade-Kosten (1.300 Nahrung, 750 Gold) bedeuten jedoch, dass die Erforschung des Upgrades eine massive Investition ist und nur erfolgen sollte, wenn der Paladin als Rückgrat der Armee dienen soll.",
+  "Obwohl ihnen Zuchtauswahl fehlt, haben die Franken einige der stärksten Paladine im Spiel, dank ihres Zivilisationsbonus, der ihnen +20 % TP gewährt (man beachte, dass ihnen Zuchtauswahl fehlt, sodass sie am Ende +12 Trefferpunkte haben), was ihnen einen nützlichen Schub bei der Haltbarkeit gibt. Sie haben außerdem den am leichtesten in Massen aufzustellenden und zu verbessernden Paladin, sobald Rittertum erforscht ist, das die Arbeitsgeschwindigkeit der Ställe um 40 % erhöht.",
+  "Die Hunnen haben dank ihres Team-Bonus, der ihre Ställe 20 % schneller arbeiten lässt, die zweitschnellste Ausbildungs- und Upgradezeit, und dieser wirkt von Spielbeginn an, während Rittertum eine Burg und zusätzliche Ressourcen braucht, um wirksam zu sein.",
+  "Obwohl ihnen Pferdehaltung fehlt, haben die Kumanen den schnellsten Paladin im Spiel, da ihr Zivilisationsbonus ihnen +15 % Bewegungsgeschwindigkeit gibt, sodass sie Feinde leicht verfolgen und sich aus Kämpfen lösen können, was auch äußerst nützlich ist, um die feindliche Wirtschaft zu überfallen und zu stören.",
+  "Auch den Teutonen fehlt Pferdehaltung, aber sie haben den für langwierige Nahkämpfe am besten geeigneten Paladin, dank ihres Zivilisationsbonus, der +2 Rüstung gibt, wodurch sie einen weiteren Treffer von Hellebardieren und gegen Einheiten mit niedrigem Angriff wie Husaren überleben. Der Team-Bonus macht sie außerdem widerstandsfähiger gegen Bekehrung.",
+  "Die Litauer haben mit vier gesammelten Reliquien das Potenzial für den höchsten Schadensausstoß ihrer Paladine, da jede gesammelte Reliquie ihren Angriff um eins erhöht. Da ihnen jedoch Schmelzofen fehlt, wären es nur +2 gegenüber normalen Zivilisationen, wobei die ersten beiden Reliquien das Fehlen dieser Technologie ausgleichen. Mit vier gesammelten Reliquien halten sie im Duell mit den Paladinen der Teutonen mit, die +2/0 Rüstung haben, und bewegen sich dabei schneller. Keine Reliquien zu sammeln sollte jedoch nicht als Problem gesehen werden, da die Litauer eine weitere schwere Kavallerieeinheit haben, die im Nahkampf glänzt, während die Paladine mit Bogenschützen fertigwerden können.",
+  "Den Burgundern fehlt ebenfalls Zuchtauswahl, aber da ihr Upgrade 50 % billiger ist, haben sie das schnellste Erscheinen des Paladins. Außerdem steht das Upgrade Chevalier bereits in der Ritterzeit zur Verfügung, was weniger Zeit zum Verbessern bedeutet, da die meisten Spieler es während der Ritterzeit verbessern. Auch das Upgrade Chevalier ist billiger. Und anders als die anderen Zivilisationen mit starken Paladinen können die Burgunder sie im 1-gegen-1 leichter einsetzen. In Teamspielen sind ihre Paladine in der frühen Imperialzeit sehr stark, werden aber schwächer, wenn die Gegner das Upgrade abgeschlossen haben.",
+  "Die folgende Tabelle listet nur die Zivilisationen auf, die bessere als gewöhnliche Paladine haben. Die Ungarn und Spanier haben gewöhnliche Paladine. Die Burgunder, Byzantiner und Kelten haben unterdurchschnittliche Paladine, bei denen kein Attribut besser ist als bei den gewöhnlichen."
+ ],
+ "historia": [
+  "Die ultimativen kämpfenden Ritter waren die Paladine, die Elite der Reiterklasse. Paladine waren Champions für ihre Herren und ihre Ritterorden. Diese Männer gehörten der höchsten Gesellschaftsschicht an und waren Elitekrieger. Sie bildeten oft die persönliche Leibwache eines großen Königs und waren geschworen, sein Leben mit ihrem eigenen zu schützen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Ketzerei eingeführt.",
+    "Zuchtauswahl eingeführt."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Franken: Rittertum eingeführt."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Litauer: Anfangs hatte der Reliquienbonus ein Maximum von +5 Angriff, und sie hatten Zugang zu Schmelzofen. Mit Update 34055 wurde der Reliquienbonus auf maximal +4 verringert.",
+    "Kumanen: Anfangs bewegten sich ihre Paladine 10 % schneller und hatten Zugang zu Pferdehaltung. Mit Update 34055 wurde der Bonus auf 15,76 % schneller erhöht, aber sie verloren den Zugang zu Pferdehaltung.",
+    "Teutonen: Mit Update 36906 erhalten Paladine +2 Nahkampfrüstung.",
+    "Bulgaren: Hatten ursprünglich Zugang zum Paladin. Mit Update 36906 haben sie ihn nicht mehr."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Litauer: Mit Update 51737 geht der Zugang zu Schmelzofen verloren."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Perser: Mit Update 95810 verlieren sie den Zugang zu Paladinen, die durch Savar ersetzt werden."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Upgrade-Kosten des Paladins von 1.300 Nahrung, 750 Gold sind die dritthöchsten Nahrungskosten im Spiel (nur Kriegselefanten und Onager brauchen mehr).",
+  "Der Paladin im Spiel ist von den fiktionalisierten Zwölf Paladinen Karls des Großen inspiriert.",
+  "Der ursprüngliche lateinische Titel palatinus (Palastbeamter) entwickelte sich zum mittelalterlichen Titel Pfalzgraf. Eine zutreffendere und umfassendere Bezeichnung für diese schweren Nahkampfreiter im Spiel wäre Allodialritter / Allodial-Chevalier (ein Ritter / Chevalier, der sein eigenes Land besitzt, statt ein Lehen eines höherrangigen Adligen zu halten; er schuldet also niemandem Abgaben oder Dienste).",
+  "Allodialritter gab es im mittelalterlichen englischen Königreich (einschließlich Wales, das seit 1283 erobert und annektiert wurde), daher ist es historisch ungenau (wenn auch aus Balancesicht verständlich), dass die Briten keine Paladine haben.",
+  "Alle Zivilisationen, die Zugang zum Paladin haben, haben auch Zugang zum Hellebardier.",
+  "Die Franken in Patch 1.0 sind die einzige Ausnahme von dieser Regel. Seitdem gab es keine solche Zivilisation mehr.",
+  "Der Paladin hat eine langsamere Angriffsgeschwindigkeit (1,9) als seine Vorgänger (1,8) aufgrund einer Änderung in einer Alpha-Version von The Age of Kings, als Ritter und Chevaliers eine Angriffsgeschwindigkeit von 2 hatten. Diese wurde geändert, aber die Angriffsgeschwindigkeit der Paladine wurde nicht angepasst.",
+  "Vor der Definitive Edition war die Linie des Ritters eine von vier Einheiten im Spiel ohne angeborenen Angriffsbonus (die anderen waren der Milizsoldat, der Bojar und das Schildkrötenschiff).",
+  "Zu verschiedenen Zeitpunkten war der Paladin die exklusivste nicht regionale Einheit im Spiel.",
+  "Vor The African Kingdoms hielt der Belagerungsonager diesen Titel. Mit deren Veröffentlichung wurde der Paladin zur exklusivsten Einheit im Spiel und löste den Belagerungsonager ab, da er nur für acht verschiedene Zivilisationen verfügbar war.",
+  "Mit Update 36906 holte sich der Paladin den Titel der exklusivsten Einheit im Spiel zurück, bis Lords of the West erschien und das Unentschieden wiederherstellte.",
+  "Nachdem die Sizilianer Zugang zum Belagerungsonager erhielten, gewann der Paladin den Titel zurück. Mit Lords of the West war der Paladin gemeinsam mit dem Schweren Kamelreiter die exklusivste Einheit im Spiel, da er nur für elf Zivilisationen verfügbar war.",
+  "Das änderte sich wieder mit der Veröffentlichung von Dynasties of India, als die neue Zivilisation der Gurjara Zugang zum Schweren Kamelreiter, aber nicht zum Paladin hatte.",
+  "Seit The Mountain Royals ist der Paladin nur für zehn Zivilisationen verfügbar.",
+  "Alle Zivilisationen, die Zugang zum Paladin haben, haben europäische Verbindungen. Daher sind Paladine eine Pseudo-Regionaleinheit für europäische Zivilisationen (da andere Zivilisationen meist andere regionale Einheiten haben).",
+  "Obwohl sie eine zentralasiatische Zivilisation sind, ließen sich die Kumanen im 13. Jahrhundert in Europa nieder, genauer in Ungarn und Bulgarien.",
+  "Obwohl sie ihren Ursprung in Asien haben, kamen die Hunnen, die mitteleuropäische Architektur haben, als Eroberer nach Europa, wo sie ihr Reich gründeten.",
+  "Vor The Mountain Royals waren die Perser die einzige Ausnahme von dieser Regel. Mit der Erweiterung wurde bei den Persern das Paladin-Upgrade durch den Savar ersetzt, ein einzigartiges Upgrade des Chevaliers, weil die Entwickler den Paladin für zu europäisch hielten.",
+  "Vor Update 34055 erreichte der litauische Paladin mit allen fünf Reliquien 23 Angriff und konnte alle Hellebardiere mit drei Treffern töten. Nur Wikinger-Pikeniere überlebten bis zum vierten Treffer.",
+  "Ein voll verbesserter teutonischer Paladin liegt gleichauf mit dem Schweren Kamelreiter der Gurjara bei der dritthöchsten Nahkampfrüstung der Stall-Einheiten, nach der Hei-Guang-Kavallerie der Wei und ihrer verbesserten Version (10), sowie bei der fünfthöchsten Nahkampfrüstung aller Kavallerie (7), hinter dem Elite-Monaspa (8), der Hei-Guang-Kavallerie und ihrer verbesserten Version (10) und dem Elite-Bojaren (11).",
+  "In der Definitive Edition haben die Reittiere des Chevaliers und des Paladins buschige Beine, ein häufiges Merkmal von Arbeits-/Zugpferden. Die stärksten mittelalterlichen Streitrösser, die Destriers, wurden jedoch mit kurzem Haar an den Unterbeinen dargestellt.",
+  "The Last Khans war als Paladin-Erweiterung (oder allgemeiner als Erweiterung mit Fokus auf schwere Kavallerie) geplant[Quelle benötigt].",
+  "Mit Update 36906 wurden die Bulgaren die erste Zivilisation im Spiel, die den Zugang zum Paladin verlor. Sie behielten jedoch ihre Identität als schwere Kavallerie, indem sie im Gegenzug Steigbügel für ihre Linie des Ritters erhielten. Sie haben weiterhin durchgehend den Konnik, der ebenfalls eine schwere Kavallerieeinheit ist.",
+  "Die Tataren waren die einzige in The Last Khans eingeführte Zivilisation, der ursprünglich der Zugang zum Paladin fehlte. Sie glichen dies jedoch mit ihrer einzigartigen Einheit, dem Keshig, aus, der ursprünglich Werte hatte, die dem Paladin Konkurrenz machten, und dem bis Update 34055 30 Trefferpunkte und 1 Nahkampfrüstung fehlten. Mit diesem Update wurde sie zur einzigen Zivilisation der Erweiterung ohne Fokus auf schwere Kavallerie, sondern mit Fokus auf Berittene Bogenschützen.",
+  "Unter den nur drei Zivilisationen mit allen verfügbaren Wirtschaftstechnologien haben zwei (die Burgunder und Byzantiner) Zugang zum Paladin, während die dritte (die Perser) Zugang zum Savar hat.",
+  "Die einzigen Erweiterungen, in denen Zivilisationen mit Zugang zum Paladin eingeführt wurden, waren The Conquerors, The Forgotten, The Last Khans und Lords of the West."
+ ]
+}

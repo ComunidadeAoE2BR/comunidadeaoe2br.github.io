@@ -1,0 +1,100 @@
+{
+ "tipo": "unidade",
+ "titulo": "Kamayuk",
+ "url": "https://ageofempires.fandom.com/wiki/Kamayuk",
+ "visao": [
+  "Kamayuk, Age of Empires II HD: The Forgotten oyununda İnkalar'ın ilk özel birimidir; diğeri Sapancı'dır. Çok uzun bir mızrak taşıyan, süvarilere karşı bir piyade birimidir.",
+  "Kamayuklar, İmparatorluk Çağı'nda Elit Kamayuk'a yükseltilebilir.",
+  "Kamayuklar büyük gruplar halinde en etkilidir; çünkü menzilleri bir olduğundan birbirlerinin arkasından saldırabilirler. Bu sayede saldırmak için birbirlerinin etrafında dolanmaları gerekmediğinden yakın dövüş birimleriyle etkili biçimde çatışabilirler. Menzilleri, surların içinden saldırmalarına izin verir; bu da onları surlu alanlarda savunma veya saldırı yapmada iyi kılar. Bu aynı zamanda düşman koçbaşlarına karşı harika bir savunma olabilecekleri anlamına gelir.",
+  "Hızlı eğitim hızları ve İnkalar için daha ucuz Kaleler, onları kitlesel üretmeyi kolaylaştırır.",
+  "Atlı birimlere karşı iyi bir saldırı bonusları vardır. Tıpkı Mızraklı Askerler gibi Kamayuklar da Harp Fili gibi fil türü birimlere karşı ek saldırı bonusu alır. Mızraklı Askerlerin aksine Kamayuklar, daha yüksek atış hızları ve çok daha yüksek temel saldırıları sayesinde yeterince büyük gruplarda diğer piyadelerle iyi takas yapar. Ayrıca 1 menzilleri, büyük sayılarda düşman piyadelerine şaşırtıcı kayıplar verdirebilecekleri anlamına gelir. Yine de Jaguar Savaşçı veya Töton Şövalyesi gibi özelleşmiş piyadelerle başa çıkabilen Sapancılarla birlikte kullanılmalıdırlar; Kamayuklar ise süvari sürülerini biçerken Şampiyonlar gibi genel piyadelere karşı da makul derecede iyidir. Kamayukları, Kumaş Kalkanlar'dan gelen delici zırhlarına rağmen onlara ağır hasar verebilen okçulardan ve kuşatma silahlarından korumak için Champi Savaşçıları (veya The Last Chieftains öncesi maçlarda Kartal Savaşçılar) da eklenebilir. Tüfekçiler Kamayukları kırıp geçirir ve İnkalar'ın Champi Savaşçıları/Kartal Savaşçılarıyla da başa çıkabilir. Kuşatma Mancınığı ve Ağır Akrep gibi kuşatma birimleri de bir araya toplanma eğilimleri nedeniyle Kamayuklara karşı son derece etkili olacaktır. Son olarak Zırhlı Atlılar, süvarilere karşı saldırılara dirençleri, piyadelere karşı bonus hasarları ve ezme hasarları nedeniyle Kamayuklara hükmedecektir.",
+  "İnka oyuncuları için yaygın bir ikilem Teberli Piyade mi yoksa Kamayuk mu kullanılacağıdır; bu, kaynak durumuna bağlı olacaktır. Harcanacak altın varsa süvari karşıtı birim olarak her zaman Kamayuk seçilmelidir; yeterli altın yoksa oyuncu, daha pahalı ve daha etkili Kamayuk'tan daha ucuz bazı Teberli Piyadeleri karıştırabilir.",
+  "Resmî açıklama birimin okçulara karşı zayıf olduğunu belirtse de, Şampiyonlara göre +1 delici zırhı ve +10 can puanı ile biraz daha fazla hızı vardır; bu da yaya okçuları çok daha az tehdit edici kılar. Karşılaştırma için, Kumaş Kalkanlar'lı Elit Kamayuklar, diğer tüm yükseltmeler eşit olduğunda, (yaya okçulara dirençli sayılan) Obuchlarla aynı hayatta kalma kabiliyetine sahiptir ancak %11,1 daha hızlı hareket eder. Yine de atlı okçular, ikincisinin birinciye karşı saldırı bonusu olmasına rağmen Kamayuklara karşı hâlâ işe yarar."
+ ],
+ "historia": [
+  "Bir İnka ordusunda kamayuq, sapancılar veya okçular gibi daha düşük askerlerden sorumlu bir subaydı. Daha düşük rütbeli Kamayuklar deniz kabuğu borusu çalar ya da davul çalardı ve unvanlarının önünde Choru veya Pachac gibi tanımlayıcılar bulunurdu. En yüksek rütbeli Kamayuklara ise yalnızca Kamayuk denirdi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Kamayukların hareket hızı 0,95'tir ve 0 delici zırhları vardır.",
+    "Kamayuklar 60 yiyecek, 30 altına mal olur.",
+    "Ulaklar, Kamayuklara +%10 hareket hızı verir.",
+    "Elit Kamayuk yükseltmesi 1.000 yiyecek, 600 altına mal olur.",
+    "Elit olmayan Kamayukların 60 can puanı ve 0 yakın dövüş zırhı vardır.",
+    "Elit Kamayukların Memluk zırh sınıfına karşı +1 bonus saldırısı vardır (çıkarım yoluyla)."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Ulaklar artık +%10 hareket hızı yerine +1 yakın dövüş / +2 delici zırh verir.",
+    "Kamayukların görünümü yenilendi.",
+    "Elit Kamayuk yükseltmesi 900 yiyecek, 500 altına mal olur.",
+    "Kundakçılık eklendi.",
+    "(Elit) Kamayukların Deve Birimlerine karşı +4 (+6) saldırısı vardır.",
+    "4.8 yamasıyla Kamayukların hareket hızı 1'dir.",
+    "4.8 yamasıyla Kamayukların Fil Birimlerine karşı +20 bonus saldırısı vardır."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.7 yamasıyla (Elit) Kamayukların deve birimlerine karşı artık +6 (+10) saldırısı vardır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "İz Sürme kaldırıldı; bunun yerine tüm piyadeler Feodal Çağ'dan itibaren +2 Görüş Hattı alır.",
+    "Ulaklar'ın adı Kumaş Kalkanlar olarak değiştirildi."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle elit olmayan Kamayukların 70 can puanı ve 1 yakın dövüş zırhı vardır."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle:",
+    "Kamayukların temel maliyeti 65 yiyecek, 30 altındır.",
+    "Kamayuklar, uygarlık bonusu olarak Kale Çağı'nda ve İmparatorluk Çağı'nda sırasıyla -%25/-%30 yiyecek tutar."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle:",
+    "Kamayukların temel maliyeti 60 yiyecek, 30 altındır.",
+    "Kamayuklar Kale Çağı'nda ve İmparatorluk Çağı'nda sırasıyla -%20/-%25 yiyecek tutar."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle Elit Kamayuklar Memluk zırh sınıfına karşı +1 saldırı bonusunu kaybetti."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle:",
+    "Elit Kamayukların 1 delici zırhı vardır.",
+    "Kamayuklar Kale Çağı'nda ve İmparatorluk Çağı'nda sırasıyla -%15/-%20 yiyecek tutar.",
+    "Kumaş Kalkanlar +1 yakın dövüş / +1 delici zırh verir.",
+    "177723 güncellemesiyle:",
+    "Kamayukların temel maliyeti 70 yiyecek, 30 altındır.",
+    "Kamayuklar Kale Çağı'nda ve İmparatorluk Çağı'nda sırasıyla -%25/-%30 yiyecek tutar."
+   ]
+  }
+ ],
+ "trivia": [
+  "Kamayuklar, Kartal Savaşçılara karşı saldırı bonusu almayan yalnızca beş piyade biriminden biridir; diğerleri Condottiero, Milis, Atından İnmiş Konnik ve diğer Kartallardır.",
+  "Kamayuk, Gbeto, Balta Atar ve Chakram Fırlatıcısı, menzilden yakın dövüş hasarı veren tek piyade birimleridir. Ancak diğerlerinin aksine Kamayuk herhangi bir mermi kullanmaz.",
+  "Kamayuk'un güncelleme öncesi tasarımı Johnny Shumate'in bir çizimine dayanır; bu çizim ise kendisi Osprey yayınlarının Konkistadorlar kitabındaki bir tasvirin yeniden yorumlanmasıdır."
+ ]
+}

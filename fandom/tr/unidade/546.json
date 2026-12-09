@@ -1,0 +1,124 @@
+{
+ "tipo": "unidade",
+ "titulo": "Light Cavalry (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Light_Cavalry_(Age_of_Empires_II)",
+ "visao": [
+  "Hafif Süvari, Age of Empires II içinde yer alan bir hafif süvari birimidir; Kale Çağı'na ulaşıldığında Ahır'da Gözcü Süvari'den yükseltilebilir.",
+  "Dönüştürülmeye dirençli hızlı bir birimdir; Keşişleri ve kuşatma silahlarını yok etmekte üstündür ve okçulara karşı iyidir. Ancak ağır süvari birimleri, develer ya da piyadeler gibi diğer yakın dövüş birimlerine karşı savaş yetenekleri ciddi biçimde sınırlıdır.",
+  "Hafif Süvari yalnızca yiyeceğe mal olur; bu da oyuncunun diğer kaynakları azsa onu uygulanabilir bir alternatif yapar. Gözcü Süvari hattının tamamı aynı Görüş Alanına sahiptir. Her çağ ilerlemesinde Görüş Alanlarına +2 bonus alırlar; bu da İmparatorluk Çağı'nda toplam 10 Görüş Alanı eder. Tüm Hafif Süvariler, açılıp kapatılabilen özel bir Otomatik Keşif yeteneğine sahiptir. Hafif Süvari ayrıca Geyik gibi ürkek avlanabilir hayvanlara saldıramaz; bir güncellemeden önce[Ne zaman?] bu kısıtlama yalnızca başlangıçtaki Gözcü Süvari için geçerliydi.",
+  "Hafif Süvarinin istisnai derecede yüksek Görüş Alanı ve hareket hızı ve sağlam delici dayanıklılığı vardır, ancak savaş becerileri zayıftır. Kuşatma silahı gruplarına, Elit Akıncılara ya da Keşişlere karşı, grupları kovalayıp öldürmek için gereken hıza ve saldırıya sahiptir, ancak yakın dövüş birimleriyle savaştan kaçınılmalıdır.",
+  "Bir yükseltme olarak Hafif Süvari +15 can puanı, +2 saldırı ve +4 Keşişlere karşı saldırıya sahiptir; bu da düşük maliyeti göz önüne alındığında onu çok değerli kılar.",
+  "Kale Çağı'nda Hafif Süvari, ikincisinin çok daha iyi istatistikleri sayesinde genellikle Şövalyenin gölgesinde kalır. Ancak altın daha değerli hale geldikçe, Hafif Süvari düşük maliyeti nedeniyle baskın birimi olarak kullanışlı hale gelir."
+ ],
+ "historia": [
+  "Orta Çağ orduları büyüyüp daha uzak yerlerde sefere çıktıkça keşfin önemi arttı. Birçok medeniyet bu rol için gözcü süvarinin geliştirilmiş hali olan hafif süvariyi geliştirdi. Hafif süvariler daha iyi eğitilmiş ve savaşmak için daha iyi donatılmıştı. Savaşta düşman piyadesini rahatsız etmek ya da ona hücum etmek veya kendi şövalyelerinin hücumunu desteklemek için kullanılabilirlerdi. Hafif süvariler yalnızca kısmi zırh ve bir kalkan giyer, çoğunlukla mızrakla savaşırdı. Doğudan gelen barbar grupları gibi savaşçılar için kapsamlı zırh karşılayamayan medeniyetler sahaya büyük hafif süvari birlikleri sürerdi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Hafif Süvariler Hayvancılıktan iki kez etkilenir (1,1 ∗ 1,1 = 1,21 hareket hızı çarpanı) – doğrudan bir birim olarak ve dolaylı olarak Süvari birim sınıfının bir parçası olarak. Gözcü Süvariler Gözcü birim sınıfının bir parçasıdır ve bu yüzden Hayvancılıktan yalnızca bir kez etkilenir (doğrudan bir birim olarak).",
+    "Hafif Süvarilerin dönüştürülme direnci seviyesi 3'tür (bu, dönüştürülme şansını standart %25'ten %8'e düşürür)."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Hafif Süvarilerin dönüştürülme direnci seviyesi 8'dir (bu, dönüştürülme şansını standart %25'ten %3'e düşürür).",
+    "Hafif Süvariler Keşişlere karşı +10 saldırı bonusu alır.",
+    "Hayvancılık Hafif Süvarileri yalnızca bir kez etkiler (1,1 hareket hızı çarpanı).",
+    "Hüssar yükseltmesi eklendi.",
+    "Nesil eklendi.",
+    "Dalalet eklendi.",
+    "Franklar: Hafif Süvariler standarttır."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Franklar: Şövalyelik eklendi.",
+    "Macarlar: Hafif Süvariler %10 daha ucuzdur.",
+    "Hintliler: Hafif Süvariler standarttır."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Berberiler: Başlangıçta Hafif Süvariler Kale Çağı'ndan itibaren %20 daha ucuzdu. 4.8 yamasıyla bonus, Kale/İmparatorluk Çağı'nda %15/%20 olacak şekilde kademelendirildi.",
+    "Franklar: Hafif Süvariler medeniyet bonusundan yararlanır ve +%20 can puanına sahiptir."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Birmanlar: Başlangıçta Manipur Süvarisi, Hafif Süvarilere Tüm Binalara karşı +6 saldırı veriyordu. 5.3 yamasıyla bonus, iki bina sınıfına (bina ve Standart Binalar) eşit olarak dağıtıldı.",
+    "Macarlar: 5.5 yamasıyla Hafif Süvariler %15 daha ucuzdur."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgarlar: 42848 güncellemesiyle Hafif Süvarilere fayda sağlayan Demirci yükseltmelerinin maliyeti -%50 yiyecektir.",
+    "Bulgarlar (takım bonusu): Başlangıçta Demirciler %50 daha hızlı çalışıyordu. 42848 güncellemesiyle Demirciler %80 daha hızlı çalışır.",
+    "Birmanlar: 37650 güncellemesiyle Manipur Süvarisi, Hafif Süvarilere Standart Binalara karşı +6 saldırı verir ve Tüm Binalara karşı hasar vermez.",
+    "Kumanlar: Başlangıçta Hafif Süvariler %10 daha hızlı hareket ediyordu. 34055 güncellemesiyle bonus, Kale/İmparatorluk Çağı'nda %10/%15 olacak şekilde kademelendirildi ve Kumanlar Hayvancılık erişimini kaybetti.",
+    "Hintliler: 42848 güncellemesiyle Hafif Süvarilerin Kale/İmparatorluk Çağı'nda +1/+2 delici zırhı vardır. Hintliler Plaka Donatmalı Zırh erişimini kaybeder.",
+    "Litvanyalılar: Başlangıçta Hafif Süvariler garnizondaki her Kalıntı için +1 saldırı kazanıyordu ve bu en fazla +5'e kadar çıkıyordu. 34055 güncellemesiyle bu bonus artık Hafif Süvarileri etkilemez. Hüssar yükseltmesi mevcuttur.",
+    "Portekizliler: 42848 güncellemesiyle teknolojiler %30 daha hızlı araştırılır.",
+    "Tatarlar: Başlangıçta İpek Zırh araştırmak Hafif Süvarilere +0 yakın dövüş / +1 delici zırh veriyordu. 42848 güncellemesiyle İpek Zırh araştırmak Hafif Süvarilere +1 yakın dövüş / +1 delici zırh verir.",
+    "Türkler: 42848 güncellemesiyle Hafif Süvarilerin +1 delici zırhı vardır."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilyalılar: Hafif Süvariler %50 bonus hasara direnir."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Kanatlı Hüssar yükseltmesi eklendi.",
+    "Litvanyalılar: Hüssar yükseltmesinin yerini daha güçlü Kanatlı Hüssar yükseltmesi aldı.",
+    "56005 güncellemesiyle Hafif Süvariler standart dönüştürülme direncine (seviye 0) sahiptir, ancak dönüştürülmeleri en az +4 saniye sürer.",
+    "Birmanlar: 56005 güncellemesiyle Manipur Süvarisi, Hafif Süvarilere Okçulara karşı +5 saldırı verirken Standart Binalara karşı saldırı bonusunu kaybeder."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Gurjaralar: Başlangıçta atlı birimlerin +%50 bonus hasarı vardı, bu yüzden Hafif Süvarilerinin Keşişlere karşı ek +5 saldırısı vardı. 66692 güncellemesiyle bonus +%40'a düşürüldü, böylece Hafif Süvarilerinin Keşişlere karşı ek +4 saldırısı vardır. 73855 güncellemesiyle bonus Kale Çağı'nda +%30'a düşürüldü, bu yüzden ek bonus o Çağ'da +3'e düşürüldü.",
+    "Sicilyalılar: 66692 güncellemesiyle Hafif Süvariler %33 bonus hasara direnir.",
+    "Bengalliler: 81058 güncellemesiyle Hafif Süvariler Akıncılara karşı +2 saldırı alır."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "Persler: 95810 güncellemesiyle Hafif Süvariler öldürdükleri her askeri birim için 5 altın alır. 99311 güncellemesiyle bu bonus kaldırıldı.",
+    "99311 güncellemesiyle:",
+    "Hafif Süvarinin dönüştürülme süresi değiştiricisi, dönüştürülme süresiyle ilgili diğer değişikliklere uygun olarak +3 en az/+1 en fazla olarak değiştirildi; böylece 8 ila 10 saniyelik dönüştürülme süresi aralığını korurlar.",
+    "Hafif Süvariler 2 seviyesinde bir dönüştürülme direnci kazanır (bu, dönüştürülme şansını standart %38'den %19'a düşürür)."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Polonyalılar: 125283 güncellemesiyle Kanatlı Hüssar yükseltmesinin maliyeti -%50 yiyecektir."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilyalılar: 153015 güncellemesiyle Hafif Süvariler %40 bonus hasara direnir."
+   ]
+  }
+ ],
+ "trivia": [
+  "Farimba'lı Malili Hafif Süvari, 14 saldırıyla Corvinia Ordusu'lu Elit Macar Huszar ile tüm çöp birimler arasında ikinci en yüksek saldırıda berabere kalır; yalnızca Zorla Askere Alma'lı Malay Çift El Kılıçlısı (16 saldırı) onların önündedir.",
+  "Simgesinde kılıcı sol elinde tutarken görünür, oyunda ise sağ elinde tutar.",
+  "Hafif Süvari, Hüssar ya da Kanatlı Hüssar aracılığıyla iki farklı birime yükselen yalnızca dört birimin ilkidir. İki farklı birime yükselebilen diğer birimler Uzun Kılıçlı, Süvari ve Ateş Gemisi'dir.",
+  "Hafif Süvari, selefinden daha yavaş hareket eden tek birimdir (1,5, Gözcü Süvarinin 1,55'ine karşılık).",
+  "Erken geliştirme sırasında Gözcü Süvarinin yükseltmesi yoktu; bunun yerine Mızraklı Süvari adlı bağımsız bir birim de Ahır'da eğitilebiliyordu. Birimin Bayeux Duvar Halısı'nda tasvir edildiği şekliyle Norman Şövalyelerine benzemesi gerekiyordu. Modeli sonunda alfa sürümünde Hafif Süvariye verildi ve Mızraklı Süvari kesildi, ancak Deve Binicisi'nin sprite'ıyla birlikte oyun dosyalarında kalmaya devam ediyor. Oyuncu E3 1998 senaryosunda birden fazla Mızraklı Süvari ile başlar."
+ ]
+}

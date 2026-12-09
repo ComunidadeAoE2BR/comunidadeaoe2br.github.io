@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Spearman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Spearman_(Age_of_Empires_II)",
+ "visao": [
+  "Der Speerkämpfer ist eine Infanterieeinheit in Age of Empires II, die in der Kaserne (und bei den Sizilianern auch in Donjons) ausgebildet werden kann, sobald die Feudalzeit erreicht ist. Er ist ein guter früher Konter gegen Kavallerie, aber gegen praktisch alles andere schwach. Ohne Aufrüstung ist ein Speerkämpfer eine von nur zwei Militäreinheiten (die andere ist der Plänkler), die gegen einen Dorfbewohner mit Webstuhl glatt verlieren. Da zu ihrer Ausbildung kein Gold nötig ist, gelten Speerkämpfer als Trash-Einheiten.",
+  "Speerkämpfer sind sehr billig und leicht zu massieren, sodass sie gegnerische Kavallerie überwältigen können. Sie sind nützlich, um frühe Angriffe des Berittenen Spähers zu verhindern, haben aber Mühe gegen Kavallerie der Ritterzeit wie Ritter oder Kamelreiter. Spieler nutzen diese Einheit im Allgemeinen, um ihre Basis gegen Kavallerieüberfälle zu verteidigen. Da ihre Werte schwach sind und sie unter der unglücklichen Kombination aus geringer Bewegungsgeschwindigkeit und fehlender Reichweite leiden, sollten sie nicht für Raubzüge verwendet werden."
+ ],
+ "historia": [
+  "Die mittelschwere Infanterie mittelalterlicher Heere bestand oft aus Speerkämpfern mit Halbrüstung, meist einem Helm und einer Rüstung am Oberkörper. Im Verlauf des Mittelalters wurde die Rolle des Speerkämpfers immer wichtiger. Heere lernten, große Formationen von Speerkämpfern als Konter gegen Angriffe schwerer Kavallerie einzusetzen, da Pferde nicht gegen eine starrende Wand aus Speerspitzen anstürmen würden. Speerkämpfer waren am wirksamsten, wenn sie die antike griechische Phalanx nachahmten, einen dichten Block aus Männern, der mehrere Speerspitzen in eine gewählte Richtung strecken konnte. Als die Städte gegen Ende der Epoche an Bedeutung gewannen, stellten sie große Kontingente ausgebildeter Speerkämpfer auf. Diese waren für die Kosten ihrer Ausrüstung und Ausbildung in der Schlacht sehr wirksam. Speerkämpfer wurden ursprünglich in defensiver Haltung eingesetzt, doch die besten Speerkämpferheere, wie die der Schweizer, Schotten und Flamen, lernten zu manövrieren und in die Offensive zu gehen."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Speerkämpfer verursachen keinen Bonusschaden gegen Schiffe.",
+    "Speerkämpfer erhalten den normalen Anti-Infanterie-Bonusschaden.",
+    "Die Verbesserung zum Pikenier dauert 45 Sekunden und kostet 215 Nahrung, 90 Gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Da Kameleinheiten in die Rüstungsklasse Schiff verschoben wurden (aus der Rüstungsklasse Kavallerie), erhalten Speerkämpfer +7 Angriffsbonus gegen diese Klasse. Daher wird ihr Angriffsbonus gegen Kamele von +15 auf +7 gesenkt, und der Angriffsbonus gegen Schiffe von 0 auf +7 erhöht.",
+    "Speerkämpfer erhalten Anti-Speerkämpfer-Angriff von Verteidigungsbauten und Bogenschützen.",
+    "Alle Bogenschützen zu Fuß verursachen +2 Angriffsbonus gegen sie.",
+    "(Schwere) Berittene Bogenschützen und (Elite-)Mangudai verursachen +1 Angriffsbonus gegen sie.",
+    "Türme und Burgen (nur Hauptpfeile) verursachen +2 Angriffsbonus gegen sie.",
+    "Mit dem Patch 1.0b verursachen alle Einheiten des Schießstands zusätzlich +1 Angriffsbonus gegen sie.",
+    "Mit dem Patch 1.0b verursachen (Schwere) Berittene Bogenschützen und (Elite-)Mangudai mit Parthischem Manöver zusätzlich +4 bzw. +2 Angriffsbonus gegen sie."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Speerkämpfer haben +9 Angriff gegen Kamele und Schiffe."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Mit dem Patch 5.7 verursachen Speerkämpfer +12 Schaden gegen Kameleinheiten.",
+    "Mit dem Patch 5.8 wird die Rüstungsklasse Fischkutter von der Rüstungsklasse Schiff getrennt. Speerkämpfer haben gegen die neue Rüstungsklasse denselben Bonus wie gegen die Rüstungsklasse Schiff."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Litauer: Anfangs gewährten Turmschilde +1 Fernkampfrüstung. Mit dem Update 36906 gewähren sie +2 Fernkampfrüstung."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sizilianer: Mit dem Update 81058 können Donjons ebenfalls Speerkämpfer ausbilden.",
+    "Mit dem Update 81058 kostet die Verbesserung zum Pikenier 160 Nahrung, 90 Gold und dauert 35 Sekunden in der Erforschung."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sizilianer: Mit dem Update 153015 können Donjons Speerkämpfer zu Pikenieren aufrüsten."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Mit dem Update 169123 wird die Rüstungsklasse Fischkutter überflüssig, und Speerkämpfer haben dagegen keinen Bonus mehr."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Einheiten der Speerkämpfer-Linie sind zusammen mit der Plänkler-Linie die zweitbilligsten aller Militäreinheiten; sie kosten nur 60 Ressourcen und kein Gold, nur hinter dem Karambitkämpfer (der 40 Ressourcen kostet, aber keine Trash-Einheit ist).",
+  "Die Einheiten der Speerkämpfer-Linie sind die einzigen Trash-Einheiten und zugleich die einzigen gewöhnlichen Infanterieeinheiten, die keine Grund-Fernkampfrüstung haben.",
+  "Speerkämpfer verursachen Bonusschaden gegen die Cheat-Einheit Saboteur (seit The Conquerors), weil sie in derselben Rüstungsklasse wie Schiffe ist.",
+  "Speerkämpfer und Pikeniere verwenden dieselbe Angriffsanimation wie Hopliten, Phalangiten, Zenturionen und Dorfbewohner ab der Bronzezeit in Age of Empires.",
+  "Obwohl die Türken Speerkämpfer nicht zu Pikenieren aufrüsten können, können ihre voll aufgerüsteten Speerkämpfer malische Pikeniere besiegen."
+ ]
+}

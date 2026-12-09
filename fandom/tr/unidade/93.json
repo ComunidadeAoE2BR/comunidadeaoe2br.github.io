@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Spearman (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Spearman_(Age_of_Empires_II)",
+ "visao": [
+  "Mızraklı Adam, Age of Empires II oyununda Feodal Çağ'a ulaşıldığında Kışla'da (ve Sicilyalılar için Donjon'larda da) eğitilebilen bir piyade birimidir. Erken oyunda iyi bir süvari karşıtıdır, ancak neredeyse her şeye karşı zayıftır. Yükseltilmediği takdirde Mızraklı Adam, Dokuma Tezgahı olan bir Köylü'ye karşı doğrudan kaybeden yalnızca iki askerî birimden biridir (diğeri Akıncı'dır). Eğitimleri için altın gerekmediğinden Mızraklı Adamlar değersiz birim sayılır.",
+  "Mızraklı Adamlar çok ucuzdur ve kolayca kitlesel üretilir; bu da düşman süvarilerini bunaltmalarına olanak tanır. Erken Gözcü Süvari hücumlarını önlemede faydalıdırlar, ancak Şövalyeler veya Deve Binicileri gibi Kale Çağı süvarilerine karşı zorlanırlar. Oyuncular bu birimi genellikle üslerini süvari akınlarına karşı savunmak için kullanır. İstatistikleri sönük olduğundan ve düşük hareket hızı ile sıfır menzilin talihsiz birleşiminden muzdarip olduklarından akın için kullanılmamalıdırlar."
+ ],
+ "historia": [
+  "Orta Çağ ordularının orta piyadeleri genellikle yarım zırh, yani çoğunlukla miğfer ve üst gövdede zırh giyen mızraklı askerlerdi. Orta Çağ ilerledikçe mızraklı askerin rolü daha önemli hale geldi. Ordular, atlar sivri mızraklardan oluşan dikenli bir duvara karşı hücum etmeyeceği için ağır süvari saldırılarına karşı koymak üzere büyük mızraklı asker formasyonları kullanmayı öğrendi. Mızraklı askerler, seçilen bir yönde birkaç mızrak ucu uzatabilen yoğun bir adam kutusu olan antik Yunan falanksını taklit ederken en etkiliydi. Dönemin sonlarına doğru kasabaların önemi arttıkça, eğitimli mızraklı askerlerden oluşan büyük birlikler sahaya sürdüler. Bunlar, teçhizat ve eğitim maliyetlerine göre savaşta çok etkiliydi. Mızraklı askerler başlangıçta savunma duruşunda konuşlandırılırdı, ancak İsviçreliler, İskoçlar ve Flamanlar gibi mızraklı asker ordularının en iyileri manevra yapmayı ve taarruza geçmeyi öğrendi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Mızraklı Adamlar gemilere karşı bonus hasar vermez.",
+    "Mızraklı Adamlar standart piyade karşıtı bonus hasar alır.",
+    "Mızraklı Asker yükseltmesi 45 saniye sürer ve 215 yiyecek, 90 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Deve birimleri (süvari zırh sınıfından) gemi zırh sınıfına taşındığı için Mızraklı Adamlar bu sınıfa karşı +7 saldırı bonusu alır. Dolayısıyla develere karşı saldırı bonusları +15'ten +7'ye düşürüldü ve gemilere karşı saldırı bonusları 0'dan +7'ye çıkarıldı.",
+    "Mızraklı Adamlar, savunma yapılarından ve okçulardan Mızraklı Adam karşıtı saldırı alır.",
+    "Tüm yaya okçular onlara karşı +2 saldırı bonusu verir.",
+    "(Ağır) Okçu Süvariler ve (Elit) Mangudai onlara karşı +1 saldırı bonusu verir.",
+    "Kuleler ve Kaleler (yalnızca ana oklar) onlara karşı +2 saldırı bonusu verir.",
+    "1.0b yamasıyla tüm Okçuluk Binası birimleri onlara karşı ek +1 saldırı bonusu verir.",
+    "1.0b yamasıyla Parthialı Taktikleri'ne sahip (Ağır) Okçu Süvariler ve (Elit) Mangudai onlara karşı ek +4 ve +2 saldırı bonusu verir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Mızraklı Adamların develere ve gemilere karşı +9 saldırısı vardır."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.7 yamasıyla Mızraklı Adamlar deve birimlerine karşı +12 hasar verir.",
+    "5.8 yamasıyla Balıkçı Gemisi zırh sınıfı gemi zırh sınıfından ayrıldı. Mızraklı Adamların yeni zırh sınıfına karşı gemi zırh sınıfına karşı sahip oldukları bonusun aynısı vardır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Litvanyalılar: Başlangıçta Kule Kalkanları +1 delici zırh veriyordu. 36906 güncellemesiyle +2 delici zırh verir."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilyalılar: 81058 güncellemesiyle Donjon'lar da Mızraklı Adam eğitebilir.",
+    "81058 güncellemesiyle Mızraklı Asker yükseltmesi 160 yiyecek, 90 altına mal olur ve araştırması 35 saniye sürer."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilyalılar: 153015 güncellemesiyle Donjon'lar Mızraklı Adamları Mızraklı Askerlere yükseltebilir."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle Balıkçı Gemisi zırh sınıfı gereksiz hale getirildi ve Mızraklı Adamların artık buna karşı bonusu yoktur."
+   ]
+  }
+ ],
+ "trivia": [
+  "Mızraklı Adam hattı birimleri, yalnızca 60 kaynağa mal olan ve altın gerektirmeyen, tüm askerî birimler arasında Akıncı hattıyla birlikte en ucuz ikinci birimdir; yalnızca Karambit Savaşçısı'nın (40 kaynağa mal olur ancak değersiz bir birim değildir) gerisindedir.",
+  "Mızraklı Adam hattı birimleri, hiçbir temel delici zırhı olmayan tek değersiz birimler ve aynı zamanda tek yaygın piyade birimleridir.",
+  "Mızraklı Adamlar, hile birimi Sabotajcı'ya karşı (The Conquerors'tan beri) bonus hasar verir, çünkü o gemilerle aynı zırh sınıfındadır.",
+  "Mızraklı Adamlar ve Mızraklı Askerler, Age of Empires'taki Hoplit, Falanks Askeri, Bölük Komutanı ve Tunç Çağı'ndan itibaren Köylüler ile aynı saldırı animasyonunu kullanır.",
+  "Türkler Mızraklı Adamları Mızraklı Askerlere yükseltemese de, tamamen yükseltilmiş Mızraklı Adamları Mali Mızraklı Askerlerini yenebilir."
+ ]
+}

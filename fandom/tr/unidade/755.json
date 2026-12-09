@@ -1,0 +1,65 @@
+{
+ "tipo": "unidade",
+ "titulo": "Tarkan",
+ "url": "https://ageofempires.fandom.com/wiki/Tarkan",
+ "visao": [
+  "Tarkan, Age of Empires II: The Conquerors'ta Hunlar'ın özel birimidir. Yüksek delici zırhı ve yapılara karşı saldırı bonusu olan bir süvari birimidir.",
+  "Tarkanlar, İmparatorluk Çağı'nda Elit Tarkan'a geliştirilebilir.",
+  "Savaşta Tarkanlar, maliyetleri, can puanları, zırhları ve saldırıları göz önüne alındığında en iyi orta süvari olarak sınıflandırılır; Hafif Süvari ile Şövalye arasında bir orta noktadırlar. Tarkanın asıl uzmanlığı yapıları yıkmaktır; Şampiyon, Teberli Piyade veya Paladin gibi yakın dövüş uzmanından çok, hareketli bir şehir yıkıcısıdır. Bu yüzden Tarkanlar, yüksek delici zırhları ve can puanları sayesinde çoğu menzilli birime, Hafif Süvari'ye ve yapılara karşı etkilidir. Tarkanlar piyadeye, ağır süvariye ve Deve Binicisi'ne karşı yetersiz kalır.",
+  "Tarkanlar yapılara/şehirlere/ileri kamplara yönelik hızlı akınlar ve vur-kaçlar için kullanılmalıdır. Savunma yapılarını nispeten kolayca yıkabilirler ve karşı saldırıda okçularla başa çıkabilirler. Tarkanlar ayrıca rakibin toplu halde kuşatma silahları gönderdiği ev savunması senaryolarında da yararlıdır. Bu nedenle vur-kaç saldırılarına yatkınlıkları yüzünden Tarkanlar hem saldırıda hem savunmada akıncı olarak kullanılmalıdır.",
+  "Hunlar'ın Paladin'i olduğundan, Tarkanlar asıl rollerini, yani yapıları yok etmeyi yerine getirmek için kullanılmalıdır. Ancak Paladin'den yalnızca 10 can puanı az olmasına karşılık 1 delici zırhı fazla olduğundan, okçu medeniyetlerine karşı da kullanılabilirler, ama okçuları Paladin kadar hızlı öldürmezler. Buna karşılık Cenevizli Kundaklı Yaycılar, süvariye karşı bonus hasarları yüzünden Tarkanları parçalar."
+ ],
+ "historia": [
+  "Hunların üzengi kullanması, 3. yüzyılda batıya ilerlerken onlara diğer ordulara karşı teknolojik bir avantaj sağladı. Üzengilerine yerleşip mızrakla bir hedefe saldırabiliyorlardı. Mızrak ucunun darbesi, üzengi sayesinde hareket halindeki adam ve atın birleşik gücünü aktarıyordu. Nadir istisnalar (özellikle İskender'in Companion süvarisi) dışında, bundan önce atlılar mızrak veya kargıyı nadiren etkili kullanabilmişti. Binlerce barbar süvarisinin mızrakları bu kadar etkili kullanmasının görülmesi, antik çağın sonunda savaşta köklü bir değişimi zorunlu kıldı. Roma lejyonları, lejyonlarını desteklemek için süvariye daha fazla ağırlık vermek zorunda kaldı ve sonunda barbar atlıları paralı asker olarak tuttu. Hun ve daha sonra Moğol ordularının kahramanları Tarkan olarak bilinirdi. Hun hafif atlılarının en iyileri Elit Tarkan savaşçılarıydı. Sert sürer, sürprizle vurur ve durum avantajlı değilse aynı hızla geri çekilebilirlerdi. Elit Tarkan savaşçılarının hareketliliği onları yıkıcı akıncılar yapıyordu, ama hafif süvari statüleri onları yakın dövüşte ağır zırhlı atlılara karşı dezavantajlı kılıyordu.",
+  "Resmi tarih bölümünün iddia ettiğinin aksine, Hunların üzengi kullandığına dair ne yazılı, ne resimli, ne de arkeolojik bir kanıt yoktur."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Elit olmayan Tarkanların 90 CP'si ve 7 saldırısı vardır.",
+    "Tarkanların 2 delici zırhı vardır (Elit için 3).",
+    "Tarkanların Atış Hızı 2,1'dir.",
+    "Tarkanların hızı 1,35'tir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Elit olmayan Tarkanların 100 CP'si ve 8 saldırısı vardır.",
+    "Yağmacı teknolojisi eklendi. 500 yiyecek, 200 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Yağmacı 300 odun, 200 altına mal olur.",
+    "4.8 yamasıyla Tarkanların 3 delici zırhı vardır (Elit için 4)."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle Tarkanların hızı 1,4'tür."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Tarkanların Atış Hızı 1,9'dur."
+   ]
+  }
+ ],
+ "trivia": [
+  "2,1 Atış Hızıyla Tarkan, 34055 güncellemesinden önce oyundaki en yavaş saldıran yakın dövüş süvarisiydi. Şu anda Konnik'ler 2,4 Atış Hızıyla daha yavaştır (bu, Üzengiler araştırılarak iyileştirilebilir).",
+  "Tarkan, Türkçe tarqān \"zanaatkâr, demirci < vergiden muaf kişi\" sözcüğünden gelir (bkz. Moğolca darqan). Türk, Moğol ve hatta İran bozkır göçebeleri arasında unvan olarak kullanılan Tarkhan/Darqan sözcüğüne benzer.",
+  "Muhtemelen Soğdca tarxant sözcüğünden gelir; bkz. Osetçe tærxon \"tartışma, yargılama\" < Proto-Hint-Avrupa telkʷ- \"konuşmak\".",
+  "Alexander Vovin ise tarxa:n sözcüğünü, \"kuzeyin hükümdarı\" anlamında Yenisey kökenli bir unvan olarak yorumlanan Eski Çince *dar-ɦwa 單于 (> Mandarin chányú) ile ilişkilendirir (bkz. Ket tɨl \"Yenisey nehrinin aşağı kesimi, kuzey\" ve qɨj \"baş, prens\"; Vovin ikinci öğeyi han ile de ilişkilendirir).",
+  "Tarihsel olarak bu unvan Avrupa Hunları arasında kanıtlanmamıştır. Çin kaynakları, Procopius'un \"Beyaz Hunlar\" olarak andığı Eftalitler'in Tarkhan'ı 悒達太汗 Yida Taihan'dan söz eder.",
+  "Unvan Göktürkler ve Bulgar Hanlığı tarafından da kullanıldı. Tüm kaynaklarda \"tarkan\" unvanından önce \"boila-tarkan\" (Yun. βουλίας ταρκάνος) veya \"bori-tarkan\" (Yun. Βοριτα(ρ)κάνωι) gibi başka bir morfem gelir.",
+  "Definitive Edition'dan önce, Kale ve Ahır'da üretilen Tarkanlar birlikte seçilmiyordu; yani birine çift tıklamak diğer yapıda üretilen birimleri seçmiyordu. Definitive Edition'da tüm Tarkanlar çift tıklamayla birlikte seçilebilir.",
+  "Definitive Edition'dan önce saldıran Tarkanlar, halk arasında \"thump\" olarak bilinen bir ses çıkarıyordu; bu ses yeniden düzenlenmiş sürümde çok daha kısıldı. Saldırı sesi 153015 güncellemesinde yeni, daha yüksek bir \"thump\" ile güncellendi.",
+  "Definitive Edition'dan önce, Montezuma kampanyasındaki The Boiling Lake senaryosunda ele geçirilen İspanyol Atları, atları ele geçirip binmeyi öğrenen Aztekler'i temsil etmek üzere Aztekler için Tarkanlara dönüştürülebiliyordu. Bu rol artık Tarkan'dan daha uygun yeni birim olan Xolotl Savaşçısı'na devredilmiştir.",
+  "Elit Tarkan modeli, her iki yanında tüy püskülleri olan bir miğfer kullanır; bu, Göktürkler gibi Maveraünnehir Türklerinin kıyafetinde bir özellikti, ancak The Khazars (Osprey) ve Warriors of Eurasia (Montvert) gibi kitaplar aynı kıyafetin Hunlar tarafından da kullanıldığını gösterir. Oyundaki bu özel model, Attila and the Nomad Hordes ve The Armies of Islam 7th–11th Centuries'teki tasvirlerin bir birleşimi gibi görünmektedir."
+ ]
+}

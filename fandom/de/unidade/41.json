@@ -1,0 +1,61 @@
+{
+ "tipo": "unidade",
+ "titulo": "Huskarl (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Huskarl_(Age_of_Empires_II)",
+ "visao": [
+  "Der Huskarl ist die einzigartige Einheit der Goten in Age of Empires II: The Age of Kings. Er ist eine Infanterieeinheit, die sehr widerstandsfähig gegen Stichangriffe ist.",
+  "Huskarls können in der Imperialzeit zu Elite-Huskarls verbessert werden.",
+  "Huskarls sind Infanterieeinheiten mit ordentlichem Angriff und ordentlicher Geschwindigkeit, aber ihr größtes Plus ist ihre hohe Grund-Stichrüstung. Das macht sie zu einer der besten Überfalleinheiten im Spiel und zum absoluten Albtraum für Bogenschützen (sie verursachen sogar einen hohen Anti-Bogenschützen-Angriff). Dank ihrer Stichrüstung, ihres grundlegenden Bonusangriffs gegen Gebäude und des gotischen Zivilisationsbonus für Infanterie gegen Gebäude können Huskarls eine Burg mit minimalem Aufwand zerstören.",
+  "Wie jede einzigartige Einheit erfordern sie zur Ausbildung eine Burg. Anarchie mildert das, indem sie Kasernen erlaubt, Huskarls auszubilden, aber die Goten brauchen dennoch eine Burg für die Technologie. Das bedeutet, dass ein Gegner eine Gruppe Bogenschützen aufstellen kann, lange bevor ein gotischer Spieler mit Huskarls reagieren kann, und aus diesem Grund bleiben Elite-Plänkler gegen Bogenschützen notwendig, bevor der Spieler eine Burg bauen kann. Selbst wenn Huskarls auf dem Feld sind, können sie ohne ausreichende Zahl Mühe haben, sich einer großen Gruppe von Bogenschützen zu nähern, daher sollte man sie in der Ritterzeit nicht tröpfchenweise in den Feind schicken. Sobald Mobilität und Anarchie erforscht sind, können die Goten sie jedoch so massenhaft ausbilden, dass sie fast jede Bogenschützenarmee mühelos überwältigen.",
+  "Mit 0 Grund-Nahkampfrüstung und relativ wenigen Trefferpunkten werden sie für keinen Nahkampf empfohlen, außer möglicherweise gegen andere schwache Nahkampfeinheiten (darunter Kamelreiter, Leichte Kavallerie, Hellebardiere und Adlerkrieger). Die Goten können Huskarls sehr billig und schnell aufstellen, sodass sie gewöhnliche Nahkampfeinheiten (wie Paladine oder Elitekämpfer) möglicherweise durch schiere Überzahl überwältigen können. Im Allgemeinen ist es aber kosten- und bevölkerungseffizienter, Elitekämpfer und Hellebardiere zu bilden, um Nahkampfeinheiten zu kontern.",
+  "Nahkampfeinheiten mit höherer Rüstung (Bojar, Deutschritter), mit einem Angriffsbonus gegen Huskarls (Jaguarkrieger, Kataphrakt, Samurai) oder einfach mit hohem Schadensausstoß (Shotelkrieger, Leitis, Obuch (letzterer kann durch seine Angriffe auch ihre hohe Stichrüstung verringern), Urumi-Schwertkämpfer) sollte man im Allgemeinen meiden. Kriegselefanten und Elefantenreiter können sie dank ihrer hohen Trefferpunkte, mächtigen Angriffe und ihres Flächenschadens ebenfalls dezimieren, müssen sich aber vor Hellebardieren hüten, die meist Teil der Armeezusammensetzung eines gotischen Spielers sind. Fernkämpfende Nahkampfeinheiten, nämlich Axtwerfer, Gbetos, Mamelucken und Chakramwerfer, sind ebenfalls wirksam gegen Huskarls, da sie weder Bonusschaden erleiden noch ihr Angriff durch die Stichrüstung des Huskarls verringert wird.",
+  "Onager können ebenfalls eine Bedrohung sein, da sie hohen Nahkampfschaden und großen Flächenschaden verursachen. Skorpione sind dagegen nicht wirksam, da sie mittelmäßigen Stichschaden verursachen und leicht ausgeschaltet werden können, wenn sie nicht gut geschützt sind. Orgelkanonen und Hussitenwagen sind wegen ihres geringen Geschossschadens ebenfalls unwirksam. Handkanoniere und Schleuderer können dank ihres Angriffsbonus und ihrer großen Reichweite gegen Huskarls wirksam sein, aber da beide Einheiten selbst riesigen Bonusschaden erleiden (ein Elite-Huskarl tötet sie mit zwei Schlägen), müssen sie in Massen aufgestellt oder von Nahkampfeinheiten geschützt werden, um wirksam zu sein. Kompositbogenschützen ignorieren ebenfalls die Stichrüstung des Huskarls, aber ihre kürzere Reichweite und der Bonusschaden, den sie von Huskarls erleiden, machen den Huskarl dennoch zu einem wirksamen Konter. Chu Ko Nu können in großen Gruppen schwer zu bezwingen sein, da sich ihre Bonusgeschosse selbst gegen die Stichrüstung des Huskarls summieren, sterben aber schnell, wenn die Huskarls die Distanz überbrücken können."
+ ],
+ "historia": [
+  "Unter den germanischen Stämmen, die das Weströmische Reich überrannten und die Dunklen Zeitalter einläuteten, darunter die Goten, hielten sich Stammesführer ein persönliches Gefolge von Kriegern, die als Huskarls bekannt waren. Diese Männer dienten ihren Häuptlingen fanatisch und erhielten dafür einen großen Anteil an jeder Beute, die der Stamm machen konnte. Huskarls trainierten ununterbrochen für die Schlacht und hatten kaum andere Pflichten. Ein Häuptling musste jedoch erfolgreich Beute machen, sonst riskierte er, abgesetzt oder verlassen zu werden. Im Verlauf der Dunklen Zeitalter wurden Huskarls als Vasallen von Herren in das Lehnssystem aufgenommen. Sie blieben die persönliche Kampftruppe eines Herrn oder Königs, wurden aber oft selbst für ihren Unterhalt auf Ländereien verantwortlich, die ihnen ihr Häuptling gab. Dieses System ersetzte einen Großteil der Beuteteilung."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Huskarls und Elite-Huskarls werden in 26 bzw. 16 Sekunden ausgebildet.",
+    "Huskarls und Elite-Huskarls haben 4 bzw. 6 Stichrüstung.",
+    "Huskarls und Elite-Huskarls haben +3 bzw. +4 Angriffsbonus gegen Bogenschützen.",
+    "Huskarls bewegen sich mit einer Geschwindigkeit von 0,9.",
+    "Huskarls haben Grundkosten von 80 Nahrung, 40 Gold."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Sowohl Elite- als auch normale Huskarls werden nun in 16 Sekunden ausgebildet.",
+    "Huskarls und Elite-Huskarls haben 6 bzw. 8 Stichrüstung.",
+    "Huskarls und Elite-Huskarls haben +6 bzw. +10 Angriffsbonus gegen Bogenschützen.",
+    "Huskarls bewegen sich nun mit einer Geschwindigkeit von 1,05."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935:",
+    "Die Grundkosten des Huskarls werden auf 75 Nahrung, 35 Gold gesenkt.",
+    "Huskarls werden in der Burg in 13 Sekunden ausgebildet. Ihre Grundausbildungszeit in der Kaserne bleibt unverändert, sodass die Einheit in beiden Gebäuden dieselbe Ausbildungszeit hat."
+   ]
+  }
+ ],
+ "trivia": [
+  "Im fünften Design-Dokument von Ensemble Studios (datiert auf den 17. Juli 1998) war als einzigartige Einheit der Goten der Berserker geplant, während die Wikinger nur das Langschiff haben sollten. Eigenschaften sind nicht angegeben, aber vermutlich wurde das frühe Konzept des Berserkers in den Berserker und den Huskarl aufgeteilt.",
+  "Die Geschwindigkeit des Huskarls steht sowohl für die Beweglichkeit der Goten als auch für die schnellen, aber ungeordneten Angriffe der germanischen „Barbaren“ im Vergleich zur Infanterie der Römer in Formation.",
+  "Die hohe Stichrüstung ist wahrscheinlich ein Stellvertreter für die Schildmauer, die während der Entwicklung als alternative Haltung der Linie des Milizsoldaten geplant war. Diese hätte die Geschwindigkeit der Infanterie verringert, sie aber widerstandsfähiger gegen Pfeile gemacht.",
+  "Eine einzigartige Technologie mit derselben historischen Inspiration wurde später in The Viking Sagas für die Sachsen eingeführt, deren einzigartige Einheit Hausmacht dieselbe Inspiration hat wie der Huskarl.",
+  "Vor der Definitive Edition konnten in der Burg und in der Kaserne ausgebildete Huskarls nicht gruppiert werden; das heißt, ein Doppelklick auf eine von beiden wählte die im anderen Gebäude ausgebildeten Einheiten nicht mit aus.",
+  "Das Wort Huskarl ist kein gotisches Wort, sondern altnordisch und bedeutet „Hausmann“. Altnordisch karl und altenglisch ceorl (> churl) stammen beide vom urgermanischen *karilaz ab, das jedoch keinen gotischen Nachfahren hatte.",
+  "Dennoch stammen die Goten tatsächlich aus dem eisenzeitlichen Skandinavien. Die Goten sprachen jedoch ostgermanische Dialekte wie ihre vandalischen Verwandten, während die nordischen Verwandten der Goten nordgermanische Dialekte sprachen.",
+  "Das altnordische Wort huskarl wurde auch ins Altenglische entlehnt und ergab später die moderne Form „housecarl“. Housecarls fanden sich bis weit ins 11. Jahrhundert häufig im Gefolge sächsischer und nordischer Kriegsherren. Die Housecarls von Harold Godwinson, dem letzten sächsischen König Englands, kämpften 1066 bei Hastings.",
+  "Im westgotischen Königreich Toledo war das Gegenstück zum Huskarl der Gardingo < Gardingus (belegte latinisierte Form im Lex Visigothorum) < hypothetisch gotisch *𐌲𐌰𐍂𐌳𐌹𐌲𐌲𐍃 *gardiggs (-𐌲𐌲- -gg- wurde [ŋ] ausgesprochen). Gotisch *𐌲𐌰𐍂𐌳𐌹𐌲𐌲𐍃 *gardiggs leitete sich höchstwahrscheinlich von derselben urgermanischen Wurzel *gard(a)- ab, die auch *gardaz > gotisch 𐌲𐌰𐍂𐌳𐍃 gards „Hof, Haushalt > Geschlecht“, altenglisch ġeard > yard usw. ergab;",
+  "Der Gardingo war der einzige Rang germanischen Ursprungs, der im stark romanisierten spätwestgotischen Heer überlebte. Ursprünglich waren Gardingos Leibwächter von Königen, die in deren Palast lebten und keinen eigenen Besitz hatten, aber mit der Zeit erhielten sie das Recht, Land zu besitzen und zu vererben, eigene Truppen aufzustellen (Buccellarii genannt, ein spätrömischer Rang) und wurden Teil des Hochadels (Maiores). Sie waren weiterhin für ihre Treue berühmt, und der Legende nach gelang es ihnen, den Leichnam des letzten Königs Roderich nach der Schlacht am Guadalete fortzutragen.",
+  "Die Huskarl-Einheit im Spiel ist mit einem Spatha-Schwert und einem Schild bewaffnet, die tatsächlich die Hauptwaffen der Goten waren. Die historischen nordisch sprechenden Huskarls bewaffneten sich eher mit Äxten, wie die Warägergarde. Außerdem trägt sie eine germanische Tunika und periskelis-Hosen, einen Spangenhelm, fälschlicherweise einen Muskelpanzer (statt eines passenderen Kettenhemds) und Sandalen, wie auf dem Jubiläums-Avatar zu sehen ist. Die Elite-Version trägt einen Helm und eine Rüstung im langobardischen Lamellenstil sowie Schienen-Armschienen.",
+  "Der Huskarl kann von einer voll verbesserten billigen Kavallerieeinheit, dem Husaren, besiegt werden.",
+  "Der Huskarl wird von allen militärischen Boni, einzigartigen Technologien und dem Team-Bonus der Zivilisation beeinflusst: Er ist 30 %/35 % billiger und erhält in der Ritterzeit bzw. Imperialzeit +2/+3 Angriff gegen Gebäude, kann mit der Technologie Anarchie in der Kaserne ausgebildet werden, und die Ausbildungsgeschwindigkeit wird durch die Technologie Mobilität und die 20 % schneller arbeitende Kaserne dank des Team-Bonus der Goten mehr als verdoppelt."
+ ]
+}

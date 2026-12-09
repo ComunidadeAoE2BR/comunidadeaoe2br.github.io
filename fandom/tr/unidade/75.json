@@ -1,0 +1,129 @@
+{
+ "tipo": "unidade",
+ "titulo": "Man-at-Arms (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Man-at-Arms_(Age_of_Empires_II)",
+ "visao": [
+  "Silahşor, Age of Empires II'de Feodal Çağ'a ulaşıldığında Kışla'da üretilebilen bir piyade birimidir. Feodal Çağ'da çoğu birime karşı güçlü bir avantaja sahiptir ve bu da onu rakibin ekonomisini bozmakta etkili bir birim yapar. Milisi olan tüm medeniyetlerde bulunur. Dolayısıyla bunun yerine Champi Koşucusu'na sahip olan Güney Amerika medeniyetlerinde, yani İnkalar, Mapuçe, Muisca ve Tupi'de bulunmaz.",
+  "Silahşor, askeri birim olarak Milise benzer bir niş doldurur ve ara sıra akıncı olmaya yetecek saldırıya sahiptir. İstatistik olarak, +2 saldırı (%50 artış) sayesinde Köylülere baskın yapma ve üs yıkma konusunda Milisten daha iyidir; ancak pratikte verimli olup olmadıkları büyük ölçüde düşmanın gelişim durumuna bağlıdır. Yine de geliştirme, özellikle Öncü Kartal'a veya yapılara karşı neredeyse her zaman değecek kadar ucuzdur. Yavaş oldukları için özellikle Okçulara karşı zayıftırlar. Ayrıca Gözcü Süvari'ye karşı bir dereceye kadar etkili olsalar da kuşatılmaya açıktırlar ve sayıca az kalırlarsa çok kolay ölürler.",
+  "Silahşorlar ek destek birlikleriyle eşleştirildiklerinde en iyi sonucu verir. İyi bir akın grubu yaklaşık bir düzine Silahşor, düşman Okçularına karşı birkaç Akıncı ve düşman çok sayıda Gözcü Süvari kullanıyorsa (örneğin Franklar'a karşı oynarken) isteğe bağlı olarak birkaç Mızraklı Adam'dan oluşmalıdır. Kale Mazgalları Feodal Çağ'da bulunmadığı için, Kulelere karşı zayıflıkları, kulelerin birimleri hedef alamadığı yapıların diplerine doğru zikzak çizerek aşılabilir. Mümkünse oyuncunun kendi Okçularından birkaçını araya katmak çok daha büyük akın sonuçları verebilir.",
+  "Kale Çağı'na geçilirken Silahşorlar mümkün olan en kısa sürede geliştirilmelidir, çünkü düşmanın büyük ölçüde genişleyen teknoloji ağacı ona birçok etkili karşılık sağlar."
+ ],
+ "historia": [
+  "Silah eğitimi almış ve savaşta bir tür zırh giyen adamlara silahşor denirdi. Tanım gereği tüm şövalyeler silahşordu, ama tüm silahşorlar şövalye değildi. Silahşorlar sınıfı, çavuş denen soylu olmayan profesyonel savaşçıları ve yaver denen eğitimdeki şövalyeleri de kapsıyordu. Feodal lordların orduları iki ayrı gruba ayrılırdı: her sınıftan silahşorlar ve köylü milisi. Eğitimli savaşçılar ordunun asıl savaş gücünü sağlardı. Yaya silahşorlar kılıçla savaşırdı. Bu etkili bir silahtı ve silahşorları Mızraklı Adam, Akıncı ve atıcı birlikler gibi daha düşük toplumsal statüdeki askerlerden ayırt etmeye yardımcı olurdu. Silahşorlar genellikle tepeden tırnağa zırh giyer ve yüksek eğitimliydi. Mızrak uçlarının altına girebilirlerse özellikle Mızraklı Adamlara karşı etkiliydiler. Kale saldırıları gibi bazı koşullarda atından inmiş şövalyelerin yanında savaşırlardı. Yüz Yıl Savaşları sırasında İngilizler çoğunlukla atsız savaşırdı, çünkü Fransız şövalyeleri genellikle onlardan büyük bir farkla fazlaydı. Açık savaş alanında bir silahşor, atlı bir şövalyeye karşı büyük bir dezavantaja sahipti. Şövalyeler, yerel derebeylikte düzeni korumaya ve askerlik hizmetine çağrıldıklarında kendilerine eşlik etmeye yardımcı olması için bir silahşor grubunu hizmetinde tutardı."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Silahşorların Standart Yapılara karşı +1 saldırısı, 0 delici zırhı ve 0,9 hızı vardır ve 60 yiyecek, 20 altına mal olur.",
+    "Uzun Kılıçlı geliştirmesinin maliyeti 200 yiyecek, 65 altındır ve araştırılması 45 saniye sürer.",
+    "Keltler: Silahşorlar %15 daha hızlı hareket eder.",
+    "Gotlar: Silahşorlar Feodal/Kale/İmparatorluk Çağı'nda %10/%15/%25 daha ucuzdur ve Standart Yapılara karşı ekstra +1 saldırıya sahiptir.",
+    "Vikingler: Silahşorların Feodal/Kale/İmparatorluk Çağı'nda +%10/+%15/+%20 CP'si vardır."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Silahşorların 1 delici zırhı vardır.",
+    "Dalalet eklendi.",
+    "Aztekler: Süs Savaşları eklendi.",
+    "Gotlar: 1.0b yamasıyla Silahşorlar %35 daha ucuzdur. Perfüzyon eklendi."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Silahşorların Standart Yapılara karşı +2 saldırısı vardır.",
+    "İnkalar: Silahşor kullanılabilir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Kundakçılık eklendi.",
+    "Vikingler: 4.8 yamasıyla Klan Şefleri Silahşorları etkiler. Silahşorlara Deve Birimlerine karşı +2 saldırı verir."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Vikingler: 5.7 yamasıyla Klan Şefleri, Silahşorlara Deve Birimlerine karşı +4 saldırı verir.",
+    "Malaylar: Zorla Askere Alma, Silahşorların altın maliyetini kaldırır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "İz Sürme ücretsizdir.",
+    "Erzaklar eklendi.",
+    "Bulgarlar: 42848 güncellemesiyle Silahşorlara fayda sağlayan Demirci geliştirmeleri -%50 yiyeceğe mal olur.",
+    "Başlangıçta takım bonusu Demirci'ye %50 çalışma hızı artışı veriyordu. 42848 güncellemesiyle bu %80 çalışma hızı artışına çevrildi.",
+    "Gotlar: 36202 güncellemesiyle maliyet bonusu Feodal/Kale/İmparatorluk Çağı'nda %25/%30/%35'tir ve Standart Yapılara karşı bonus hasar Feodal/Kale/İmparatorluk Çağı'nda +1/+2/+3'tür. Gotlar Kundakçılığa erişimini kaybeder.",
+    "Malaylar: Zorla Askere Alma, Silahşorların altın maliyetini ek yiyecek maliyetine çevirir.",
+    "Portekizliler: 42848 güncellemesiyle Silahşorlara fayda sağlayan teknolojiler medeniyet bonusu olarak %30 daha hızlı araştırılır.",
+    "Tötonlar: 35584 güncellemesiyle Silahşorların Kale/İmparatorluk Çağı'nda +1 yakın dövüş zırhı vardır. 36906 güncellemesiyle İmparatorluk Çağı'nda bir +1 yakın dövüş zırhı daha alırlar (İmparatorluk Çağı'nda toplam +2 yakın dövüş zırhı)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilyalılar: Silahşorlar %50 bonus hasara direnir. 47820 güncellemesiyle İlk Haçlı Seferi, Silahşorların dönüştürülmeye direncini artırır."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "54480 güncellemesiyle Uzun Kılıçlı araştırmasının maliyeti 150 yiyecek, 65 altına düşürüldü.",
+    "Vikingler: 56005 güncellemesiyle Silahşorların +%20 CP'si vardır."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sicilyalılar: 66692 güncellemesiyle Silahşorlar yalnızca %33 bonus hasara direnir.",
+    "Portekizliler: 73855 güncellemesiyle Silahşorlara fayda sağlayan teknolojiler takım bonusu olarak %25 daha hızlı araştırılır.",
+    "81058 güncellemesiyle:",
+    "Uzun Kılıçlı geliştirmesinin araştırılması 40 saniye sürer.",
+    "Gambesonlar eklendi."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle:",
+    "Erzaklar kaldırıldı.",
+    "Silahşorların hızı 0,96'dır ve 50 yiyecek, 20 altına mal olur.",
+    "Keltler: Silahşorlar Feodal/Kale/İmparatorluk Çağı'nda %10/%15/%20 daha hızlı hareket eder.",
+    "Gotlar: Silahşorlar Feodal/Kale/İmparatorluk Çağı'nda %20/%25/%30 daha ucuzdur."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "Sicilyalılar: 153015 güncellemesiyle Silahşorlar %40 bonus hasara direnir."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "İnkalar: 169123 güncellemesiyle Silahşora erişimlerini kaybeder."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "169123 güncellemesiyle Silahşorun hücum piyadesine karşı bonus hasarı +2'den +3'e çıkarıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Last Chieftains'tan önce Silahşor, tüm medeniyetlerde bulunan yalnızca iki geliştirilmiş askeri birim biçiminden biriydi (diğeri Savaş Gemisi).",
+  "Birimin Chronicles karşılığı Maceman'dir.",
+  "Milis hattı, oyunda üçten fazla geliştirmesi olan tek birim hattıdır.",
+  "\"Silahşor\" adı yanlıştır: tarihte silahşor, Yüksek Orta Çağ'dan Rönesans dönemine kadar (soylu ya da soylu olmayan), silah kullanmakta genellikle usta olan ve tam zırhlı ağır süvari olarak hizmet eden bir askerdi. Daha doğru bir terim Kılıç Ustası olurdu.",
+  "Age of Empires III'teki soylu olmayan, ağır zırhlı, atlı Elmetto tarihteki silahşorları daha doğru yansıtır.",
+  "Malaylar, (Zorla Askere Alma araştırıldığında) Milis hattını (Şampiyon hariç) ıskarta birim olarak kullanan tek medeniyettir.",
+  "Alfa sürümünde ıskarta birimlerdir ve yalnızca yiyeceğe mal olurlar."
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "tipo": "unidade",
+ "titulo": "Hand Cannoneer",
+ "url": "https://ageofempires.fandom.com/wiki/Hand_Cannoneer",
+ "visao": [
+  "Tüfekçi, Age of Empires II içinde yer alan bir barut birimidir; İmparatorluk Çağı'na ulaşıldığında ve Kimya araştırıldığında Okçuluk Binası'nda eğitilebilir. Güçlü bir saldırısı vardır, ancak can puanı düşüktür ve uzak mesafede isabeti düşüktür.",
+  "Tüfekçilerin saldırısı güçlüdür, ancak ateş hızları yavaştır ve atışları rastgele yönlere uçar (hedeflerine giden vektöre radyal yakınlık içinde); bu yüzden uzak mesafede isabetleri zayıftır. Piyadelere karşı +10 bonus hasar verirler (Condottiero hariç) ve Mızraklı Adamlara karşı bir +1 daha verirler; isabetleri büyük süvarilere karşı daha az sorun olur, bu da onları yakın mesafede ölümcül yapar. Doğru manevra edilirse Tüfekçiler kuşatma silahlarını da büyük verimlilikle yok edebilir, ancak Ağır Mancınıklar menzilleri nedeniyle yine de onlar için tehdit oluşturabilir.",
+  "Tüfekçiler saldırı bonusları açısından okçu sayılır (ateşli silah kullansalar da); bu yüzden Elit Akıncıların, Ghulamların ve Huskarlların onlara karşı saldırı bonusları vardır ve Huskarlların ayrıca delici hasarlarına karşı yüksek savunma bonusu da vardır. Elbette barut birimleri olduklarından Condottierolar ve Kanatlı Hüssarlar da onlara karşı saldırı bonuslarına sahiptir. Düşük can puanlı yaya birimleri olduklarından Mancınıklara ve Akreplere karşı da savunmasızdırlar ve kulelere ile Kalelere karşı kötü performans gösterirler. Tüfekçilerin yiyecek maliyeti de onlarla çalışmayı tuhaf kılar; bu yüzden onları uygun biçimde kullanmak için Hızlı İmparatorluk stratejisi (kapalı haritalarda) gibi özel durumlar ya da yapılar gerekir.",
+  "Genel olarak Arbaletçilerle karşılaştırıldığında Tüfekçiler yüksek delici zırhı olan hedeflere karşı daha iyidir, Arbaletçiler ise daha düşük delici zırhı olan hedeflere karşı daha iyidir."
+ ],
+ "historia": [
+  "Topların gelişiminin ardından, küçük el işletmeli barut silahları 14. yüzyılda Avrupa'da görülmeye başladı. Bu erken ateşli silahlar, ahşap bir dipçiğe monte edilmiş küçük demir borulardı. İsabetsizdiler ve doldurulmaları yavaştı. 15. yüzyılın başında tüfek daha küçük yapıldı, dipçik göğüse dayanabilecek şekilde yeniden tasarlandı ve yavaş yanan fitili namluya sokmak için bir mekanizma eklendi. Bu silah yalnızca yakın mesafede yaylım ateşiyle etkiliydi. 15. yüzyılın ortasında ilk tanınabilir modern ateşli silah olan arkebüz geliştirildi. Bu, yavaş fitili bir boruyla namluya bağlı barut tavasıyla temas ettirmek için bir çakmaklı mekanizma kullanıyordu. Arkebüzden atılan kurşun ve dökme demir toplar ölümcüldü. Orta Çağ ateşli silahlarının menzili ve ateş hızı en iyi yaylara ve tatar yaylarına kıyasla daha düşüktü. Ancak ateşli silahlar yavaş yavaş gelişti ve yüksek maliyetlerine rağmen giderek daha popüler oldu. Statü sembolleri haline geldiler. Önemli lordlar bir silahlanma yarışına girerek rakiplerinden daha fazla ve daha modern tasarımlı ateşli silahı sahaya sürmeye çalıştılar."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Tüfekçi eğitebilmek için Tüfek araştırılmalıdır.",
+    "Tüfekçilerin isabeti %55'tir.",
+    "Tüfekçilerin piyadelere karşı +8 saldırı bonusu vardır.",
+    "Tüfekçilerin 35 can puanı ve 5,5 mermi hızı vardır.",
+    "Türkler: Tüfekçilerin +%50 can puanı vardır."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Tüfek oyundan kaldırıldı ve Tüfekçiler Kimya araştırılır araştırılmaz kullanılabilir hale geldi.",
+    "Tüfekçilerin isabeti %65'tir.",
+    "Tüfekçilerin piyadelere karşı +10 saldırı bonusu vardır.",
+    "1.0b yamasıyla Tüfekçiler Mızraklı Adamlara karşı +1 saldırı bonusu alır.",
+    "Dalalet eklendi.",
+    "Türkler: Tüfekçilerin +%25 can puanı vardır."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Shatagni, Tüfekçilere +1 menzil verir.",
+    "İtalyanlar: Tüfekçiler %15 daha ucuzdur."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "İtalyanlar: 4.8 yamasıyla Tüfekçiler %20 daha ucuzdur.",
+    "Portekizliler: Tüfekçilerin maliyeti -%15 altındır."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Bulgarlar: Başlangıçta Takım Bonusu Demirciye %50 çalışma hızı artışı veriyordu. 42848 güncellemesiyle bu %80 çalışma hızı artışına çevrildi.",
+    "Koreliler: 42848 güncellemesiyle Okçu zırhı teknolojileri bedavadır.",
+    "Portekizliler: 39284 güncellemesiyle Tüfekçilerin maliyeti -%20 altındır.",
+    "Ayrıca 42848 güncellemesiyle tüm teknolojiler bir medeniyet bonusu olarak %30 daha hızlı araştırılır."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "50292 güncellemesiyle Tüfekçilerin isabeti %75'tir ve saldırı dağılımı 0,5'tir (0,75'ten)."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "51737 güncellemesiyle Tüfekçilerin 40 can puanı ve 7,5 mermi hızı vardır."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Shatagni, Tüfekçilere +2 menzil verir.",
+    "Portekizliler: 73855 güncellemesiyle tüm teknolojiler bir takım bonusu olarak %25 daha hızlı araştırılır."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "İtalyanlar: 141935 güncellemesiyle Tüfekçilere %90 isabet ve %15 delip geçen hasar veren Pirotekni eklendi."
+   ]
+  }
+ ],
+ "trivia": [
+  "Çinliler tüfeği icat eden ilk medeniyet olmasına rağmen Tüfekçilere erişimleri yoktur. Bunun nedeni büyük olasılıkla denge amaçlarıdır. Roketçilik teknolojileri ve The Three Kingdoms'tan beri Alev Mızraklı Süvari ve Roket Arabası gibi bölgesel barut birimlerine erişimleri, erken barut havası verir.",
+  "Into China senaryosunda Jin yapay zekâsı Tüfekçi eğitecek şekilde betiklenmişti; bu, Çinlilerin geliştirme sırasında onlara erişimi olduğunu gösterir. Ayrıca The Final Fortress senaryosunun Definitive Edition sürümünde Ming'in tetikleyiciler aracılığıyla Tüfekçiye erişimi vardır.",
+  "Gotların Tüfekçiye erişimi vardır, oysa medeniyetleri MS 8. yüzyılda gerilemedeydi ve barut silahları Çin'de icat edilmeden çok önce sönmüştü. Bunun nedeni büyük olasılıkla denge amaçlarıdır.",
+  "Alternatif olarak bu, ancak 15. yüzyılda Osmanlı İmparatorluğu tarafından fethedilen Kırım Gotlarının varlığıyla savunulabilir. Ancak Kırım Gotları ile Avrupa Karanlık Çağları'nın Gotları arasındaki bağlantı tartışmalıdır.",
+  "The Forgotten'dan önce ve ayrıca The African Kingdoms'ın 4.8 yaması ile Lords of the West'in çıkışı arasında Franklar, Zincirli Okçu Zırhı'ndan yoksun olduğu için tam yükseltilmiş Tüfekçisi olmayan tek medeniyetti. The Forgotten'da Hintliler de Zincirli Okçu Zırhı'ndan yoksundu, ancak Tüfekçileri Shatagni'den +1 menzil aldı; 4.8 yamasından önce Berberilerde de Zincirli Okçu Zırhı yoktu. Lords of the West'in çıkışıyla Burgonyalıların da Zincirli Okçu Zırhı yoktur, ancak Tüfekçileri medeniyet bonusları sayesinde daha fazla saldırıya sahiptir. Dynasties of India'nın çıkışıyla Gurjaralar Zincirli Okçu Zırhı'ndan yoksun üçüncü Tüfekçi medeniyetidir, ancak yiyecek maliyetini azaltan Kshatriyalar vardır. The Mountain Royals'in çıkışıyla Gürcistanlılar Zincirli Okçu Zırhı'ndan yoksun dördüncü medeniyettir, ancak Tüfekçileri medeniyet bonusları sayesinde tepelerde savaşırken daha az hasar alır.",
+  "Beta sırasında Bulgarların Tüfekçiye erişimi vardı. Tüfekçiler ayrıca Lords of the West genişleme paketinin duyuru fragmanında Sicilya ordusunda görülür; bu da çıkıştan önce bir noktada onlara sahip olduklarını gösterir.",
+  "Orta Doğu mimari seti (Sarazenler, Persler, Berberiler ve Türkler tarafından kullanılır), tüm medeniyetlerinde Tüfekçi bulunan tek settir.",
+  "Tüfekçiler başlangıçta popüler olmayan bir birimdi; çünkü hem Arbaletçiden daha kırılgan ve daha pahalıydılar hem de daha yüksek hasarlarından yararlanamayacak kadar düşük isabetleri vardı. Birim sonraki güncellemelerde (can puanı, isabet ve mermi hızı artırılarak) önemli ölçüde iyileştirildi.",
+  "The Three Kingdoms medeniyetlerinin hiçbirinin, ikisinin başka barut birimlerine erişimi olmasına rağmen, Tüfekçiye erişimi yoktur.",
+  "The Last Chieftains ve The Viking Sagas da aynı şekilde yeni Tüfekçi medeniyetleri getirmedi. Ancak bu durumlarda yeni medeniyetlerin hiçbir türden barut birimine erişimi yoktur (Mapuçelerin barut birimi zırh sınıfına sahip Bombardıman Kulesi'ne erişimi olsa da)."
+ ]
+}

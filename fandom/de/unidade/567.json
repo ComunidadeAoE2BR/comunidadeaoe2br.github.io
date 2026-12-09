@@ -1,0 +1,81 @@
+{
+ "tipo": "unidade",
+ "titulo": "Champion",
+ "url": "https://ageofempires.fandom.com/wiki/Champion",
+ "visao": [
+  "Der Elitekämpfer ist eine Infanterieeinheit in Age of Empires II, die in der Imperialzeit in der Kaserne vom Zweihandschwertkämpfer aus verbessert werden kann. Er ist die letzte Stufe der Linie des Milizsoldaten."
+ ],
+ "historia": [
+  "Unter den besten Schwertkämpfern gab es einige, die durch ihren Ruhm auf dem Schlachtfeld und in Turnieren den Status eines Elitekämpfers erlangten. Solche Männer wurden zu Kriegsführern und stiegen dank ihrer in jener Zeit so hoch geschätzten Fähigkeiten gesellschaftlich auf. Herren hielten Elitekämpfer in ihren Diensten, um ihren Status zu zeigen, und weil inszenierte Kämpfe zwischen Elitekriegern gelegentlich zur Beilegung von Streitigkeiten genutzt wurden. Einen großen Elitekämpfer in seinem Sold oder als Vasallen zu haben, entsprach im Mittelalter dem Besitz eines guten Anwalts. Elitekämpfer waren Berufskrieger, die auch dem Adel angehören konnten. Ein erfolgreicher Elitekämpfer konnte durch Turniersiege, Schlachtenehren oder Heirat einen Adelstitel erlangen. Ein niederer Ritter in England namens John Marshal war in Turnieren so erfolgreich, dass er dank Preisen und aufeinanderfolgender Heiraten mit bewundernden, wohlhabenden Frauen zu einem hochrangigen Adligen von großem Reichtum aufstieg."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Elitekämpfer haben +3 Angriff gegen normale Gebäude.",
+    "Elitekämpfer haben 0 Stichrüstung, 13 Angriff und 0,9 Geschwindigkeit und kosten 60 Nahrung, 20 Gold.",
+    "Die Erforschungszeit des Upgrades zum Elitekämpfer beträgt 100 Sekunden."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Elitekämpfer haben +6 Angriff gegen Stoßinfanterie.",
+    "Elitekämpfer haben 1 Stichrüstung."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Elitekämpfer haben +4 Angriff gegen normale Gebäude.",
+    "Elitekämpfer haben +8 Angriff gegen Stoßinfanterie.",
+    "Inka: Der Elitekämpfer ist verfügbar."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Versorgung eingeführt."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Mit Update 81058:",
+    "Die Erforschungszeit des Elitekämpfers beträgt 85 Sekunden.",
+    "Gambesons wird eingeführt. Es erfordert, dass zuerst Versorgung erforscht wird."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Mit Update 141935:",
+    "Versorgung wird entfernt.",
+    "Gambesons hat keine Voraussetzung.",
+    "Elitekämpfer haben 14 Angriff, 0,96 Geschwindigkeit und kosten 50 Nahrung, 20 Gold."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "Inka: Mit Update 169123 verlieren sie den Zugang zum Elitekämpfer."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "Mit Update 185872 haben Elitekämpfer +9 Angriff gegen Stoßinfanterie."
+   ]
+  }
+ ],
+ "trivia": [
+  "Die Linie des Milizsoldaten ist die einzige Einheitenlinie im Spiel mit mehr als drei aufeinanderfolgenden Stufen.",
+  "Aufgrund eines kleinen Grafikfehlers kann der Elitekämpfer vor der Definitive Edition je nach Drehwinkel der Einheit so aussehen, als hielte er zwei Schwerter gleichzeitig.",
+  "In der Alpha-Version steht der Elitekämpfer in einer eigenen Linie getrennt vom Schwertkämpfer.",
+  "Japanische Elitekämpfer haben mit einer Nachladezeit von 1,5 den zweitschnellsten Angriff aller Infanterieeinheiten, hinter Samurai und japanischen Condottiere mit einer Nachladezeit von 1,425.",
+  "In der Beta hatten die Malaien Zugang zu Elitekämpfern, aber ohne Plattenpanzer, und die Vietnamesen hatten sie nicht.",
+  "Alle Zivilisationen mit dem westeuropäischen und mediterranen Architekturset haben Zugang zu Elitekämpfern (oder einem ähnlichen Äquivalent im Fall der Römer, die stattdessen ihre Langschwertkämpfer zu Legionären verbessern können).",
+  "Malische Elitekämpfer werden oft „Champskarls“ genannt, weil ihr Zivilisationsbonus ihrer Linie des Milizsoldaten relativ hohe Stichrüstung gibt.",
+  "Laut Sandy Petersen warteten sie während der Entwicklung darauf, dass die Grafikabteilung die Grafik des Elitekämpfers fertigstellte, und hatten das Gefühl, dass die Künstler sie aufschoben, also ließen sie einen Programmierer ein schwebendes „H“ über die Einheit setzen. Als die Künstler es sahen, blieben sie bis spät im Studio, um es zu beheben."
+ ]
+}

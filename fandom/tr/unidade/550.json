@@ -1,0 +1,79 @@
+{
+ "tipo": "unidade",
+ "titulo": "Onager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Onager_(Age_of_Empires_II)",
+ "visao": [
+  "Ağır Mancınık, Age of Empires II içinde yer alan bir menzilli kuşatma birimidir; İmparatorluk Çağı'na ulaşıldığında Kuşatma Atölyesi'nde Mancınık'tan yükseltilebilir. Esas olarak büyük düşman gruplarına karşı kullanılır. Yüksek saldırısı ve sıçrama hasarı onu, özellikle okçulara ve yavaş hareket eden birimlere karşı güçlü bir birim yapar. Patlama saldırısı olan bir menzilli birim olarak dost ateşine de neden olur. Ana dezavantajları mermi hızı, asgari menzil ve patlamasına yakalanan dost birimlere zarar verme eğilimidir.",
+  "Ağır Mancınıklar okçulara ve yavaş hareket eden birimlere karşı yıkıcıdır, ancak çoğu yakın dövüş birimine karşı kendilerini savunamaz. Bu nedenle çoğu durumda korunmaları gerekir. Dikkatli olunmazsa oyuncunun yakın dövüş birimleri kendi Ağır Mancınıklarından zarar görebileceği için sıklıkla okçular kullanılır. Ancak okçular Ağır Mancınığın ana zayıflığını, yani süvarileri yeterince kapatmaz. Bu nedenle Ağır Mancınıklar sıklıkla Teberli Piyadeler ya da Keşişlerle de eşleştirilir.",
+  "Ağır Mancınık yükseltmesi 800 yiyecek, 500 altınla oldukça pahalı olsa da +15 saldırı, +10 binalara karşı saldırı, +1 menzil, +2 delici zırh, +0,25 patlama yarıçapı ve +10 can puanı sağlar. The Forgotten'dan beri Ağır Mancınıklar ağaç kesebilir; bu da Kara Orman gibi geniş orman alanlarına sahip haritalarda oyuncunun bir ormanın arkasından saldırmasını sağlayarak onları değerli kılar. Görsel olarak daha kalın, daha güçlendirilmiş görünümüyle ayırt edilir. Genel olarak, birden fazla Mancınık konuşlandırıldığında değerli bir yükseltmedir."
+ ],
+ "historia": [
+  "Ağır mancınık, mancınığın geliştirilmiş hâliydi; daha büyük, daha güçlüydü ve daha ağır bir yükü daha uzağa fırlatıyordu.",
+  "Gerçekte Ağır Mancınık, Mancınıktan çok önce Antik Romalılar tarafından icat edilmişti. Ağır Mancınık, ilk Burulma Yaylı ya da Petraria Arcatinus tipi mancınık olarak kabul edilir; çünkü ondan önceki tüm mancınıklara Ballista ve/veya Akrep denirdi.",
+  "Ağır Mancınık için kullanılan İngilizce onager sözcüğü, “yaban eşeği” anlamına gelen Yunanca onagros kelimesinden türemiştir. Makinenin taşları hayvanın tepme sertliği kadar sert fırlattığı söylendiği için, evcilleştirilemezliğiyle ünlü onager ya da Asya yaban eşeğinin (Equus hemionus) adını almıştır."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Ağır Mancınıkların 50 yakın dövüş saldırısı, 7 delici zırhı vardır ve 0,5 hızla hareket eder.",
+    "Mermiler 2,9 kare/sn hızla hareket eder. Kimya'sız ikincil mermiler 3,0 hızla hareket eder.",
+    "Birincil ve ikincil mermilerin yayı sırasıyla 0,6 ve 0,4'tür.",
+    "Ağır Mancınıklar kuşatma silahlarına karşı saldırı bonusu vermez.",
+    "Ağır Mancınıklar ağaç kesemez.",
+    "İkincil mermiler doğrudan saldırırken asgari hasarı verir; bu yüzden yere saldırı kullanıldığında hasar vermezler."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Ağır Mancınıklar 0,6 hızla hareket eder.",
+    "Ağır Mancınıklar kuşatma silahlarına karşı +12 bonus hasar verir.",
+    "Kimya'sız ve Kimya'lı mermiler sırasıyla 3,5 ve 2,9 kare/sn hızla hareket eder.",
+    "Tüm mermilerin yayı sırasıyla 0,4'tür.",
+    "Ağır Mancınıklar dost birimlere zarar verebilecekse otomatik saldırmaz.",
+    "Koreliler: Shinkichon başlangıçta Ağır Mancınıklara +2 menzil veriyordu. 1.0b yamasıyla etki +1'e düşürüldü.",
+    "Koreliler (takım bonusu): Ağır Mancınıklar +1 menzile sahiptir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Ağır Mancınıklar ağaç kesebilir.",
+    "Tüm mermiler 3,5 kare/sn hızla hareket eder.",
+    "Koreliler (takım bonusu): Ağır Mancınıkların asgari menzili 1 azaltıldı (2'ye düşürüldü)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Koreliler (takım bonusu): Ağır Mancınıkların asgari menzili 2 azaltıldı (1'e düşürüldü)."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sarazenler: Karşı Ağırlıklar eklendi."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Çinliler ve Koreliler: 141935 güncellemesiyle Mancınık hattı erişimini kaybederler."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle ikincil mermiler, yere saldırı kullanıldığında bile normal saldırı moduyla aynı şekilde, tek tek asgari hasar verir."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Ağır Mancınıkların 55 yakın dövüş saldırısı ve 8 delici zırhı vardır."
+   ]
+  }
+ ],
+ "trivia": []
+}

@@ -99,6 +99,7 @@ def _item(en, tr, idioma, onde, tab_en, tab):
     livre = onde.startswith(("historia", "trivia"))   # texto histórico: "Chinese" adjetivo não exige o nome da civ
     for n in nomes.achados(TITULOS.sub(" ", en), tab_en):
         if livre and n in _civs_en(): continue
+        if livre and n[:1].isupper() and re.search(r"(?<!\w)" + re.escape(n[:1].lower() + n[1:]), en): continue   # 'boyars' = classe social, não a unidade
         of = nomes.por_extenso(n, tab)
         if of: esperados.add(of)
     for of in sorted(esperados, key=len, reverse=True):

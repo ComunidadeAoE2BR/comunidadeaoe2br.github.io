@@ -1,0 +1,73 @@
+{
+ "tipo": "unidade",
+ "titulo": "Arbalester",
+ "url": "https://ageofempires.fandom.com/wiki/Arbalester",
+ "visao": [
+  "Arbaletçi (Definitive Edition'dan önce Arbalest olarak adlandırılıyordu), Age of Empires II içinde yer alan bir yaya okçu birimidir; İmparatorluk Çağı'na ulaşıldığında Okçuluk Binası'nda Kundaklı Yaycı'dan yükseltilebilir. Okçu hattının son kademesidir.",
+  "Arbaletçiler büyük gruplar halinde daha iyi çalışır; çünkü rakip birimlere yaylım ateşi açabilirler. Arbaletçiler, mesafeyi kapatamayan hedeflere karşı çok iyidir. Delici zırhları bulunmadığından Teberli Piyadelere ve Ağır Deve Binicilerine karşı son derece iyi sonuç verirler.",
+  "Kundaklı Yaycılardan Arbaletçi yükseltmesi +1 saldırı ve +5 can puanı verir. Bu, Kundaklı Yaycılara göre sağlam bir yükseltmedir, ancak Demirci teknolojileri kadar önemli değildir.",
+  "Çoğu menzilli birimde olduğu gibi, Arbaletçileri tam potansiyelleriyle kullanmak için mikro yönetim önemlidir. Vur-kaç onlarla işe yarar ve özellikle aksi halde zayıf oldukları süvarilere karşı önemlidir.",
+  "Savunmacı oynanırsa Arbaletçiler, surlu bir alanı korumak için değerli bir araç olabilir; çünkü düşman birimlerine surun arkasından güvenli bir mesafeden saldırabilir, hatta yakın dövüş süvarilerinden kendilerini koruyabilirler. Ancak şahmerdanlara neredeyse hiç hasar veremezler.",
+  "Arbaletçilerin en temel karşılığı Elit Akıncıdır. Yüksek delici zırhı ve saldırı bonusu sayesinde Arbaletçiyi kendi oyununda yener. Zincirli Okçu Zırh ile hem maliyet hem nüfus açısından verimlidir; Bizanslılar, Dravidler, Litvanyalılar, Mayalar ve Vietnamlılar gibi medeniyetler ise medeniyet bonusları ya da özel teknolojileri sayesinde bunu daha da ileri taşır.",
+  "Arbaletçiler Elit Kartal Savaşçılara ve Elit Champi Savaşçılarına karşı savunmasızdır; çünkü bunlar çok fazla hasar almadan kırılgan Arbaletçiyle mesafeyi kapatabilir (özellikle Arbaletçilerin onlara yalnızca bir hasar verebildiği İnka Elit Champi Savaşçıları). Coustillierler tehlikelidir; hücum saldırıları Vietnamlı olmayan Arbaletçileri iki vuruşta öldürebilir. Tarkan, Sicilya Süvarisi, Pers Savarı (Zincirli Okçu Zırhı olmayan Arbaletçileri iki vuruşta öldürebilir) ve Elit Savaş Fillerinin (özellikle Birman olanların) tüm süvariler arasında en yüksek delici zırhı vardır; bu da onları çok dayanıklı yapar. Büyük sayılarda konuşlandırılan Shrivamsha Atlıları, menzilli saldırılardan kaçan kalkanları sayesinde onları bunaltabilir. Hüssarlar altın maliyeti olmadığı için onlara karşı maliyet açısından verimli bir cevap olabilir; Birman, Tatar ve Türk Hüssarları, onları geliştiren medeniyet bonusları ve özel teknolojileri sayesinde bu görevde en iyileridir. Özel piyadeler arasında Huskarl ve Ghulam onlara direnir, yeterince hızlıdır ve onlara büyük hasar da verir. Tıpkı Elit Akıncılar gibi, Arbaletçilere net bir karşılık olmaları için son zırh yükseltmesine, yani Plaka Donatmalı Zırh/Plaka Örme Zırh'a sahip olmak gerekir.",
+  "Çoğu kuşatma silahı Arbaletçilere karşı harika çalışır. Şahmerdanlar ve Kuşatma Kuleleri, kendileri saldırmasa bile arkalarındaki birimleri koruyarak çok maliyet verimli bir kalkan sağlayıp mermilerini emer; Kuşatma Filleri bunun istisnasıdır, çünkü şahmerdanlardan daha iyi hasar verirken daha hızlıdırlar. Hussit Yük Arabası bunu bir adım ileri götürür; Arbaletçi arkadan ateş ederse korunan birimlerin aldığı hasarı %50 azaltır.",
+  "Ağır Mancınıklar, Ağır Akrepler, Balistalı Filler ve Elit Organ Topları, menzilli oldukları ve küçük bir çarpışma kutuları olduğu için Arbaletçilerin eğilim gösterdiği şekilde toplanmış birimleri öldürmekte uzmanlaşmıştır. Ancak ikincisi ve sonuncusu yalnızca Kuşatma Mühendisleri ile çalışır; çünkü aksi halde Arbaletçiler onların menzilini aşar. Üçüncüsü ise Kuşatma Mühendisleri ile bile daha kısa menzile sahip olsa da yeterince dayanacak kadar can puanına ve delici zırha sahiptir ve iyi bir hasar çıktısı sunar. Bombardıman Topları, daha düşük hasarları, patlama yarıçapları ve delici zırhları nedeniyle (yakın mesafede Arbaletçilerin onlara büyük hasar vermesi anlamına gelir) Arbaletçilere karşı vasat kalma eğilimindeyken, Obüs daha iyi dayanıklılığı ve hızı ile daha yüksek saldırısı ve daha yüksek patlama yarıçapı sayesinde istisnadır.",
+  "Hızlı İmparatorluk stratejisinde Arbaletçiler Bombardıman Topları ile eşleştirilir; çünkü Arbaletçi, binalar dışında her şeyi öldürür. Bombardıman Topunun ön koşulunun Arbaletçi yükseltmesi olması da buna yardım eder.",
+  "Arbaletçileri Teberli Piyadelerle eşleştirmek özellikle iyi çalışır; çünkü Teberli Piyade, Arbaletçinin zayıflıklarından birini, yani süvarileri kapatabilir. Bu kombinasyon kuşatmaya, Elit Akıncılara ve binalara karşı zayıftır. İdeal olarak bu bileşimi tamamlamak için Bombardıman Topları üretilir, ancak birkaç medeniyette bunlar yoktur. Bir sonraki en iyi seçenekler kuşatmaya ve Elit Akıncılara karşı Hüssarlar/Hafif Süvari, Kaleleri yıkmak için Katapultlar ve normal binalar için Şahmerdanlardır. Ne yazık ki birkaç medeniyetin Hafif Süvarisi yardım edemeyecek kadar zayıftır; bu durumda Şampiyonlar yetmek zorunda kalacaktır.",
+  "Arbaletçiyi süvari birimleriyle eşleştirmek son derece iyi çalışır, ancak birbirinden ayrık yükseltme setleri ve süvari birimlerinin yiyecek ağırlıklı maliyeti nedeniyle genellikle geç oyunda başarılır. Çift altınlı bir bileşim 1v1'de de çok yorucudur. Farklı süvari türleriyle eşleşme farklı çalışır:",
+  "Hafif süvari - Hafif süvari burada süvari karşıtı olmaktan çok bir çöp kalkan rolü oynar. Hafif süvari Elit Akıncıları ve kuşatmayı yok eder ve düşman okçu ateşini kendi üzerine alabilir; Arbaletçiler ise Teberli Piyadelerle, ağır piyadelerle ve deve birimleriyle ilgilenir. Bu bileşimin güçlü yanları maliyet verimliliği ve menzil ile hareket kabiliyetinin birleşimidir. Bu bileşimin zayıf yanları ağır süvari ve binalardır; bunlara Teberli Piyadeler ve kuşatma ile cevap verilebilir.",
+  "Ağır süvari - Bu kombinasyonda Arbaletçi destek birimi olur. Ağır süvari, hafif süvarinin tüm rollerini daha iyi yerine getirir. Keşişlere, Teberli Piyadelere ve deve birimlerine karşı zayıflığı Arbaletçi tarafından kapatılır. Kombinasyonun çok fazla zayıflığı yoktur, çünkü her iki birim de diğer birimin karşılığına karşılık verir. Medeniyetlerin ya ağır süvariye ya da okçulara odaklanması amaçlandığından ve bu kombinasyon altına çok bağımlı olduğundan 1v1'lerde nadiren başarılır, ancak takım oyunlarında norm haline gelir.",
+  "Ağır Deve Binicisi - Ağır Deve Binicileri fiilen hareketli Teberli Piyadelerdir ve bu nedenle hem süvarilere hem kuşatma birimlerine karşılık verebilir. Elit Akıncılara karşı da iyidirler. Bu kombinasyonun zayıf yanları altına ağır bağımlılığı, daha güçlü bir okçu kitlesi ve binalardır.",
+  "Elit Savaş Fili - Karşılıklarının azlığı ve fillerin kaba kuvveti nedeniyle bu bileşimi yok etmek çok zordur. Ağır süvari kombinasyonunda olduğu gibi, Arbaletçi burada destek birimi olur. Kombinasyonun genel olarak hareket kabiliyeti yoktur ve ağır kuşatma silahlarına karşı zorlanabilir. Bunu görmenin bir başka yolu da kombinasyondaki her iki birimin de aynı hız kademesinde olmasıdır.",
+  "Yerli Amerikan medeniyetleri Arbaletçilerini Elit Kartal Savaşçısıyla eşleştirebilir; bu, destek birimi olarak hafif süvariye benzer çalışır ve düşman hafif süvarisini de yok edebilir. Dezavantajı altına mal olmalarıdır (ağır süvariden daha az), ancak bu medeniyetlerin güçlü ekonomik bonusları vardır. Aztek olanı fazladan saldırısıyla daha çok ön saf birimi olarak çalışır, ancak Arbaletçilerinde iki yükseltme eksik olduğundan Arbaletçileri pek kullanmazlar."
+ ],
+ "historia": [
+  "Arbalet, çelikten yapılmış gelişmiş bir tatar yayıydı. Çeliğin daha yüksek çekme dayanımı silaha daha fazla güç veriyordu.",
+  "Arbaletler, orta-geç Orta Çağ'da geliştirilen özellikle ağır ve güçlü bir tür tatar yayıydı; en belirgin özelliği, ahşap yerine çelik kollar nedeniyle daha yüksek çekme ağırlığıydı. Definitive Edition'dan önce bu birimin adı “Arbalest” idi; bu yanlıştı, çünkü kelime kullanıcıyı değil silahı belirtir. O zamandan beri “Arbalester” olarak düzeltildi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Birimin adı Arbalest'tir.",
+    "Arbalestlerin Mızraklı Adamlara karşı özel bir saldırı bonusu yoktur."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Arbalestler Mızraklı Adamlara karşı +2 saldırı bonusu alır. 1.0b yamasıyla bu +3'e çıkarıldı."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Hintliler: Arbalest eğitebilir."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "Hintliler: 5.5 yamasıyla Arbalest teknoloji ağaçlarından kaldırıldı.",
+    "Kmerler: Başlangıçta Arbalest eğitemezdi. 5.8 yamasıyla teknoloji ağaçlarına eklendi."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Arbalest, teknik olarak doğru olan Arbaletçi olarak yeniden adlandırıldı."
+   ]
+  }
+ ],
+ "trivia": [
+  "Odun açısından Okçu hattı birimleri oyundaki en ucuz okçulardır.",
+  "Okçu hattı birimleri, hiçbir temel yakın dövüş zırhı ya da delici zırhı olmayan tek ortak okçu birimleridir.",
+  "Age of Empires II'nin yayın öncesi sürümlerinde Okçular ve Kundaklı Yaycılar iki ayrı hat olarak ayrılmıştı. Okçular ucuz, hızlı ateş eden, isabetsiz ve zayıf çöp birimlerdi ve Okçu'nun kendisi ile Kompozit Okçu'dan oluşuyordu. Kundaklı Yaycılar pahalıydı, odun ve altına mal oluyordu, daha yavaş ateş ediyordu, daha isabetliydi ve yüksek hasar çıktısı veriyordu. Arbalestler Kundaklı Yaycının yükseltmesiydi ve başlangıçta “Gelişmiş Ağır Kundaklı Yaycı” olarak adlandırılıyordu.",
+  "Franklar tarihsel olarak Arbalest kullanmıştır ve kelimenin kendisi Latince arcuballista'nın Orta Çağ Fransızca yazımından gelir. Franklarda bu yükseltmenin bulunmamasının nedeni hem oyun dengesi hem de Fransızcada kelimenin tatar yayları ve arbaletler için net bir ayrım yapılmadan kullanılmasıdır. Birçok Fransız “kundaklı yaycı” aslında arbalet taşırdı; Jean Froissart'ın Chronicle eserindeki Crécy Savaşı tasvirinde de görüldüğü gibi.",
+  "The Last Khans ile gelen dört medeniyetin hiçbirinin Arbaletçiye erişimi yokken, Dawn of the Dukes'teki her iki medeniyetin de vardır.",
+  "Orta Asya mimarisine sahip medeniyetlerin hiçbirinin Arbaletçi yükseltmesine erişimi yoktur. Buna karşılık Doğu Asya, Mezoamerika ve Afrika mimari setine sahip tüm medeniyetlerin Arbaletçiye erişimi vardır.",
+  "Malili Arbaletçi, Kol Zırhı'ndan yoksun olan tek Arbaletçidir.",
+  "5.5 yamasıyla Hintliler Arbaletçi erişimini kaybeden tek medeniyet oldu, 5.8 yamasında ise Kmerler Arbaletçi erişimi kazanan tek medeniyet oldu.",
+  "Çekme ağırlığı, bir tatar yayının performansını etkileyen tek ölçüt değildir; çekme uzunluğu da rol oynar."
+ ]
+}

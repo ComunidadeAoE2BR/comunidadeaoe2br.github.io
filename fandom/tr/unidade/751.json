@@ -1,0 +1,108 @@
+{
+ "tipo": "unidade",
+ "titulo": "Eagle Scout (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Eagle_Scout_(Age_of_Empires_II)",
+ "visao": [
+  "Öncü Kartal, Age of Empires II HD: The Forgotten'da Feodal Çağ'a ulaşıldığında Kışla'da üretilebilen bir piyade gözcü birimidir. Bölgesel bir birimdir ve yalnızca Aztekler ve Mayalar'da bulunur.",
+  "İlk eklendiğinde Kartal Savaşçının eski tasarımını aldı; Kartal Savaşçı ve onun Elit karşılığı ise yeni bir tasarım aldı.",
+  "Kartal hattı, Yerli Amerikan medeniyetlerinde süvarinin yerini alır. Bu yüzden Öncü Kartal (The Conquerors'ta Kartal Savaşçı) onlar için gözcü birimdir. Başlangıçtaki Öncü Kartal, Yerinde Dur birim duruşuyla başlar. Tüm Öncü Kartallar'ın açılıp kapatılabilen özel bir Otomatik Keşif yeteneği vardır. Öncü Kartallar ayrıca Geyik gibi ürkek avlanabilir hayvanlara saldıramaz; bir güncellemeden[Ne zaman?] önce bu yalnızca başlangıçtaki Öncü Kartal için bir kısıtlamaydı.",
+  "Öncü Kartallar hızlı hareket eder, geniş bir Görüş Alanına sahiptir, dönüştürülmeye dirençlidir ve Keşişlere karşı saldırı bonusu vardır. Ayrıca Kuşatma Silahlarına karşı saldırı bonusu ve (Kale Çağı'nda) küçük bir süvari karşıtı bonusları vardır; ancak diğer hemen her piyade birimi Öncü Kartallara karşı bonus hasar verir. Özünde, Aztekler ve Mayalar'ın süvari eksikliğini telafi etmeye yardımcı olurlar.",
+  "The Forgotten'da eklendiğinde Öncü Kartal yalnızca Kale Çağı'nda bulunuyordu. Bu, The African Kingdoms'ta Yerli Amerikan medeniyetlerine Feodal Çağ'da Gözcü Süvari'nin yerini tutan bir birim vermek için değiştirildi.",
+  "Karanlık Çağ'da Öncü Kartallar biraz daha yavaş hareket eder ama (Moğol müttefiki olmayan) Gözcü Süvari ve Develi Gözcü'den daha geniş görüşe sahiptir. İkisi birleştirildiğinde Öncü Kartallar Karanlık Çağ'ın en iyi gözcüleridir. Ayrıca savaş istatistikleri çok iyidir; gerekirse diğer iki gözcüyü ve Köylüleri yenerler. Yerli Amerikan medeniyetlerinin Karanlık Çağ'da ve erken Feodal Çağ'da harika sayılmasının nedenlerinden biri budur.",
+  "Feodal Çağ'da Öncü Kartal, Gözcü Süvari'nin aksine savaş avantajı kazanmaz, ama toplamda +3 Görüş Alanı alır. Gözcü Süvari'den belirgin biçimde daha yavaştır, fakat onlara karşılık vermek çok daha zordur, çünkü ucuz ya da üretimi kolay bir karşı birimleri yoktur. Bunu dizginlemek için Öncü Kartallar çok yavaş üretilir. Bu yüzden bir Kartal akını yapabilmek için oyuncunun en az iki Kışla'ya ihtiyacı olacaktır. Kulağa çok gelse de, Gözcü akını yapan bir oyuncunun zaten inşa edeceği bir Kışla ile bir Ahır'ın (Kmerler ve Kumanlar hariç) maliyetiyle aynıdır.",
+  "Yerli Amerikan medeniyetlerinde Gözcü Süvari yerine Öncü Kartallar bulunduğundan, haritayı keşfetmek bu medeniyetler için farklılaşır; çünkü Öncü Kartallar daha yavaştır ama geniş bir Görüş Alanına sahiptir. Diğer tüm piyade birimlerinde olduğu gibi Yaverler'i araştırmak önemlidir ve İz Sürme Feodal Çağ'da ücretsiz araştırılır, bu da gözcülüğü daha da iyi hale getirir.",
+  "Kartal Savaşçıya geliştirme ucuz olsa da yalnızca küçük bir iyileştirme sunar (+5 CP, +1 delici zırh, +0,05 hız ve tüm atlı birimlere karşı +1 saldırı). Bu yüzden Yaverler veya Zincirli Örme Zırh gibi daha geniş kullanımlı birlik üretimi ve teknoloji araştırmaları lehine ertelenmelidir.",
+  "The Forgotten'da Öncü Kartallar yalnızca Kale Çağı'ndan itibaren üretilebiliyordu; bu yüzden gözcülük yaparken veya savaşa girerken onu kaybetmemek için dikkatli olmak önemliydi.",
+  "Feodal Çağ'da karşı birim eksikliği yüzünden Öncü Kartalın üretimi 50 saniye sürer. Kale Çağı'na ulaşıldığında üretim süresi 35 saniyeye düşer. Öncü Kartal ayrıca +3 temel saldırı güçlendirmesi, Süvariye karşı +2 saldırı bonusu ve Deve Birimlerine ve Gemilere karşı +1 saldırı bonusu alır."
+ ],
+ "historia": [],
+ "changelog": [
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Öncü Kartallar Kale Çağı'nda kullanılabilir hale gelir ve 32 saniyede üretilir.",
+    "Kartal Savaşçıya geliştirme 300 yiyecek, 200 altına mal olur.",
+    "Öncü Kartallar 20 yiyecek, 50 altına mal olur.",
+    "Öncü Kartalların dönüştürülme direnci seviyesi 8'dir (bu, dönüştürülme şansını standart %25'ten %3'e düşürür).",
+    "Öncü Kartallar Kale Çağı'na ulaşıldığında gemilere karşı +1 saldırı kazanır.",
+    "İnkalar:",
+    "Öncü Kartal kullanılabilir.",
+    "Ulaklar, Öncü Kartallara +%10 hareket hızı verir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Öncü Kartallar Feodal Çağ'da kullanılabilir hale gelir ve 60 saniyede üretilir (Kale Çağı'nda hâlâ 32 saniyede üretilir).",
+    "Kartal Savaşçıya geliştirme 200 yiyecek, 200 altına mal olur.",
+    "İnkalar: Ulaklar, +%10 hareket hızı yerine +1 yakın dövüş / +2 delici zırh verir."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.8 yamasıyla:",
+    "Öncü Kartallar Kale Çağı'ndan itibaren 35 saniyede üretilir.",
+    "Balıkçı Gemisi zırh sınıfı gemi zırh sınıfından ayrılır. Öncü Kartalların yeni zırh sınıfına karşı bonusu, gemi zırh sınıfına karşı olanla aynıdır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Öncü Kartalların yalnızca Karanlık Çağ'da -1 Görüş Alanı ve arama yarıçapı vardır."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle Öncü Kartallar standart dönüştürülme direncine (seviye 0) sahiptir, ama dönüştürülmeleri en az +4 saniye sürer."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle Öncü Kartallar 25 yiyecek, 50 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle:",
+    "Öncü Kartalın dönüştürülme süresi değiştiricisi, dönüştürme süresiyle ilgili diğer değişikliklerle uyumlu olarak +3 en az/+1 en çok olarak değiştirildi ve böylece 8 ila 10 saniyelik dönüştürülme süresi aralığını korumaları sağlandı.",
+    "Öncü Kartallar 2 seviyelik dönüştürülme direnci kazanır (bu, dönüştürülme şansını standart %38'den %19'a düşürür)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Öncü Kartallar Feodal Çağ'da 50 saniyede üretilir."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "162286 güncellemesiyle Öncü Kartallar 20 yiyecek, 50 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle:",
+    "İnkalar: Öncü Kartala erişimlerini kaybeder.",
+    "Balıkçı Gemisi zırh sınıfı gereksiz kılındı ve Öncü Kartalların artık ona karşı bonusu yoktur."
+   ]
+  },
+  {
+   "dlc": "The Viking Sagas",
+   "itens": [
+    "185872 güncellemesiyle Öncü Kartalın Feodal Çağ'daki üretim süresi 50 saniyeden 46 saniyeye düşürüldü."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Forgotten'da eklenmiş olmasına rağmen Öncü Kartal, Senaryo Editörü'nde The Conquerors simgesiyle gösterilir.",
+  "Bunun nedeni, The Conquerors'taki özgün Kartal Savaşçı olmasıdır. Adı değiştirildi ve The Forgotten'daki Kartal Savaşçı ile Elit Kartal Savaşçı yeni birim girdileriyle yapıldı.",
+  "Öncü Kartallar, Tam Teknoloji Ağacı seçeneğiyle oynarken ya da oyuncu (Senaryo Editörü aracılığıyla) Yerli Amerikan olmayan bir medeniyetle oynuyorsa Kale Çağı'nda artan saldırıyı kazanmaz.",
+  "Aztek toplumunda Kartal Savaşçılar izci değil, yüksek rütbeli askerlerdi. Keşif görevlerinde fiilen kullanılanlara quimichtin (\"fareler\") denirdi."
+ ]
+}

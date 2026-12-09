@@ -1,0 +1,84 @@
+{
+ "tipo": "unidade",
+ "titulo": "Petard (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Petard_(Age_of_Empires_II)",
+ "visao": [
+  "Patlatıcı, Age of Empires II: The Conquerors'ta Kale'de ve Krepost'ta eğitilebilen bir kuşatma birimidir. Patlatıcılar çoğu kuşatma biriminden daha hızlıdır ve hedefleriyle çarpıştıklarında patlayarak surlara, yapılara ve kuşatma silahlarına karşı yıkıcı miktarda hasar verebilir.",
+  "Patlatıcılar en çok binaları ve bazen düşman kuşatma silahlarını hızla yıkmakta etkilidir. Patlatıcılar, başlıca saldırı yöntemlerinin ima ettiği gibi (yani patlayarak) patlama hasarı verse de bunu çok küçük bir alanda yaparlar; bu alan, Lojistika'lı bir Zırhlı Atlının veya bir Savaş Fili'nin verdiği alanla aynıdır. Menzilli birimler onlar için bir tehlikedir; çünkü hasar almadan Patlatıcıları kolayca öldürebilirler.",
+  "Patlatıcılar için iyi bir kullanım, Kale Çağı'nda oyuncunun Kalelerinin yakınındaki kilit düşman binalarını veya kuşatma birimlerini etkisiz hale getirmektir. Ayrıca surları hızla yarmak için mükemmel bir seçimdir; bir Taş Sur parçasını yıkmak için yalnızca iki Patlatıcı yeter. Ancak özellikle diğer kuşatma birimleriyle karşılaştırıldığında binalara karşı maliyet etkin değildirler. Bazen Sudden Death oyun modunda başlangıç Şehir Merkezi'ni hızla yok etmek için veya Regicide'da Kral'ın yerleştirildiği yeri yıkıp onu öldürebilecek birimlere açık hale getirmek için kullanılırlar.",
+  "Kullanılırken (özellikle Kalelere karşı) onları kademeli bir diziliş halinde hizalamak önemlidir. Bu sayede her yağmur yalnızca bir Patlatıcıya hasar verdiği için ok yağmurlarından daha az hasar alırlar."
+ ],
+ "historia": [
+  "Orta Çağ'da barutun başlıca kullanımı ateşli silahlarda ve toplarda itici güç olarak oldu, ancak sonunda patlayıcı olarak da kullanım buldu. Petard adı verilen patlayıcı yükler, kale kapılarına ve diğer engellere zarar vermek veya onları yıkmak için kullanılabilirdi. Petard sözcüğü Fransızcada yellenme anlamına gelen bir sözcükten gelir. Çok tehlikeli durumlarda zırhlı bir adam petard'ı saldırı noktasına taşır ve fitili ateşlerdi. Fitil arızalanırsa veya yük herhangi bir nedenle erken patlarsa, bombacı \"kendi petard'ıyla havaya uçurulmuş\" olurdu; bu, bir plan veya operasyon ters tepince bugün hâlâ kullanılan bir deyimi açıklar."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Patlatıcılar 80 yiyecek, 20 altına mal olur.",
+    "Aztekler: Patlatıcılar %18 daha hızlı üretilir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Patlatıcılar 65 yiyecek, 20 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Portekizliler: Patlatıcılar -%15 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "Definitive Edition",
+   "itens": [
+    "Aztekler: 37650 güncellemesiyle Patlatıcılar %11 daha hızlı üretilir.",
+    "Portekizliler: 39284 güncellemesiyle Patlatıcılar -%20 altına mal olur. 42848 güncellemesiyle Patlatıcılara fayda sağlayan teknolojiler %30 daha hızlı araştırılır."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilyalılar: İlk Haçlı Seferi eklendi. 47820 güncellemesiyle İlk Haçlı Seferi, Patlatıcıları dönüştürülmeye karşı daha dirençli yapar."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Portekizliler: 73855 güncellemesiyle Patlatıcılara fayda sağlayan teknolojiler, takım bonusu olarak %25 daha hızlı araştırılır.",
+    "Inca: 81058 güncellemesiyle Patlatıcılar Kale/İmparatorluk Çağı'nda -%25/-%30 yiyeceğe mal olur."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle Kuşatma Mühendisleri, Patlatıcının Kaleler ile Surlar ve Kapılar zırh sınıflarına karşı bonus hasarını artırır.",
+    "Inca: 99311 güncellemesiyle Patlatıcılar Kale/İmparatorluk Çağı'nda -%20/-%25 yiyeceğe mal olur."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "Aztekler: 125283 güncellemesiyle Patlatıcılar %15 daha hızlı üretilir."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "Bulgarlar: 162286 güncellemesiyle Patlatıcılar Krepost'ta da eğitilebilir."
+   ]
+  }
+ ],
+ "trivia": [
+  "Patlatıcılar ve Saboteur'lar saldırı ses klipleri kullanmaz.",
+  "Patlatıcı'nın modeli, çıkışından önce Saboteur'ün modeli biçiminde mevcuttu.",
+  "Patlatıcı, hiçbir zırh sınıfı olmayan tek askeri birimdir. Dolayısıyla bonus hasar almaz.",
+  "Bir Patlatıcı bir yapıyı veya birimi havaya uçurmak için kullanıldığında oyuncu istatistiklerinde kaybedilen birim olarak sayılmaz.",
+  "Patlatıcı, eğitilebilen en yüksek bonus hasar veren birimdir.",
+  "Patlatıcı genellikle anakronistiktir: intihar saldırıları Orta Çağ tarihinde duyulmamış olmasa da barutun intihar saldırılarında kullanımı, oyunun kapsadığı zaman diliminin çoğundan sonrasına aittir.",
+  "Anakronizm, barutun ortaya çıkışından önce geçen ve Patlatıcıların rutin olarak kullanılabilir bırakıldığı senaryolarda daha da çarpıcı hale gelir. Bu tür senaryolarda sıkça bulunan bir başka barutlu birim, Return of Rome'dan önce uzun menzilli tek kuşatma gemisi olması nedeniyle Toplu Kalyon'dur. Definitive Edition'da bu birim o zamandan beri uygun olduğu yerlerde çoğu kez Dromon veya Mancınık Kalyon ile değiştirilmiştir.",
+  "Çoğu din (özellikle Hristiyanlık ve özellikle Orta Çağ'da) intiharı kesin biçimde yasaklar ve intihar edenlerin cennete girmesini reddeder; o zamanlar bu evrensel olarak ciddiye alınırdı. Belki kilise savaş zamanında fedakârlık eylemleri için istisnalar yapabilirdi, ancak Avrupa ülkelerinde \"kamikaze\" kullanımı nadir bir olay olurdu. Ancak böyle bir adım, zaten cennet ümidi olmayan ama fedakârlıkla dünyevi bir tövbeye ulaşmayı hayal eden günahkârlar için mümkündü."
+ ]
+}

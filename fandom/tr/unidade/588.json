@@ -1,0 +1,107 @@
+{
+ "tipo": "unidade",
+ "titulo": "Siege Onager (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Siege_Onager_(Age_of_Empires_II)",
+ "visao": [
+  "Kuşatma Mancınığı, Age of Empires II içinde yer alan bir menzilli kuşatma silahıdır; İmparatorluk Çağı'nda Kuşatma Atölyesi'nde Ağır Mancınık'tan yükseltilebilir. Esas olarak büyük düşman gruplarına karşı kullanılır. Yüksek saldırısı ve sıçrama hasarı onu, özellikle yoğun okçu gruplarına ve yavaş hareket eden birimlere karşı güçlü bir birim yapar. Patlama saldırısı olan bir menzilli birim olarak dost ateşine de neden olur. Ana dezavantajları düşük hareket ve mermi hızı, asgari menzil, yüksek maliyet ve patlamasına yakalanan dost birimlere zarar verme eğilimidir.",
+  "Kuşatma Mancınıkları, diğer birimleri öldürmeye gelince tartışmasız en güçlü kuşatma silahıdır. Okçulara ve yavaş hareket eden birimlere karşı yıkıcıdırlar ve diğer kuşatma silahlarını ezmekte üstündürler, ancak çoğu yakın dövüş birimine karşı kendilerini savunamazlar. Bu nedenle çoğu durumda korunmaları gerekir. Kuşatma Mancınıkları sıklıkla Teberli Piyadelerle eşleştirilir; çünkü Teberli Piyadeler yakın dövüş birimleri için bir tampon olabilir ve süvarilere önemli hasar verir. Bu kombinasyon özellikle Bulgarlar, Keltler, Etiyopyalılar, Slavlar ve Tötonlarla öne çıkar; çünkü hepsinin ikisinin de gücüne fayda sağlayan bir medeniyet bonusu ya da özel teknolojisi vardır. Okçular da kullanılabilir, çünkü oyuncunun kendi yakın dövüş birimleri genellikle Kuşatma Mancınıklarından tehlikeye girer; ancak okçular Kuşatma Mancınığının ana zayıflığı olan süvarileri yeterince kapatmaz.",
+  "Kuşatma Mancınığı yükseltmesi +10 can puanı, +20 saldırı, +15 binalara karşı saldırı ve +0,25 patlama yarıçapı getirir. Kuşatma Mancınığı oyundaki en pahalı yükseltmelerden biri olduğundan (ama aynı zamanda en güçlülerden biri), oyuncunun 1v1 oyunda buna değip değmeyeceğini dikkatle tartması gerekir; ancak doğru durumda birkaç iyi atışla oyunun gidişatını kesinlikle değiştirebilir. Ağır Mancınıkla karşılaştırıldığında Kuşatma Mancınığının daha fazla canı, hasarı ve delici zırhı vardır; ama belki daha da önemlisi, daha büyük bir patlama yarıçapına sahiptir; bu da atışlardan kaçınmayı zorlaştırır ve daha fazla hedefe isabet etmesini sağlar.",
+  "Kuşatma Mancınığına yükseltmek, Mancınık hattının ana zayıflıklarından biri olan Bombardıman Topuna karşı sahayı bir ölçüde dengelemeye yardımcı olur. Bunun nedeni, Kuşatma Mancınığının yok edilmesi için Bombardıman Topundan iki saldırı gerekmesi, ancak bir Bombardıman Topunu tek tam atışta öldürebilmesidir; standart Ağır Mancınık için ise durum tam tersidir. Bombardıman Topuna kıyasla çok daha kısa menzil gibi büyük dezavantaj yine de sürer; bu yüzden eşit mikro yönetim becerisi ve sayılar göz önüne alındığında Bombardıman Topları yine de üstte çıkmalıdır. Dikkate alınacak bir başka nokta yatırılan kaynaklardır: İlk Kuşatma Mancınığı yükseltmesi çok pahalı olsa da Bombardıman Topları yalnızca Kimya gerektirir (ki bu diğer menzilli birimler için de kullanışlıdır), ancak Kuşatma Mancınıkları kendileri Bombardıman Toplarından daha ucuzdur; bu yüzden küçük sayılarda Bombardıman Topu daha ucuzdur, ancak üretim sayıları arttıkça fark kapanır ve sonunda Bombardıman Toplarının maliyeti Kuşatma Mancınıklarının maliyetini aşar.",
+  "Kuşatma Mancınıkları ağaç kesebilir; bu da Kara Orman gibi geniş orman alanlarına sahip haritalarda oyuncunun bir ormanın arkasından saldırmasını sağlayarak onları değerli kılar.",
+  "Kuşatma Mancınığı olan medeniyetlerin çoğunda Kuşatma Mühendisleri ve Kuşatma Mancınıkları için bir miktar bonus vardır. Kuşatma Mühendisleri açısından tek istisnalar Malililer, Kumanlar ve Dravidlerdir. Bulgarların da Kuşatma Mancınıkları için bonusları yoktur, ancak Ağır Mancınık ve Kuşatma Mancınığı yükseltmelerini -%50 yiyecekle araştırırlar; bu da onların oyundaki en hızlı ortaya çıkan Kuşatma Mancınıklarına sahip olduğu anlamına gelir.",
+  "Diğer medeniyetlere ve bonuslarına gelince:"
+ ],
+ "historia": [
+  "Kuşatma mancınığı, mancınık silahları hattının en büyük yükseltmesiydi. En uzun menzile sahipti ve en fazla hasarı veriyordu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Kuşatma Mancınıkları 0,5 hızla hareket eder.",
+    "Mermiler 2,9 kare/sn hızla hareket eder. Kimya'sız ikincil mermiler 3,0 hızla hareket eder.",
+    "Birincil ve ikincil mermilerin yayı sırasıyla 0,6 ve 0,4'tür.",
+    "Kuşatma Mancınıkları kuşatma silahlarına karşı saldırı bonusu vermez.",
+    "İkincil mermiler doğrudan saldırırken asgari hasarı verir; bu yüzden yere saldırı kullanıldığında hasar vermezler."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Kuşatma Mancınıkları 0,6 hızla hareket eder.",
+    "Kuşatma Mancınıkları kuşatma silahlarına karşı +12 bonus hasar verir.",
+    "Kimya'sız ve Kimya'lı mermiler sırasıyla 3,5 ve 2,9 kare/sn hızla hareket eder.",
+    "Tüm mermilerin yayı sırasıyla 0,4'tür.",
+    "Kuşatma Mancınıkları dost birimlere zarar verebilecekse otomatik saldırmaz.",
+    "Koreliler:",
+    "Shinkichon başlangıçta Kuşatma Mancınıklarına +2 menzil veriyordu. 1.0b yamasıyla etki +1'e düşürüldü.",
+    "Takım bonusu: Kuşatma Mancınıkları +1 menzile sahiptir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Tüm mermiler 3,5 kare/sn hızla hareket eder.",
+    "Koreliler (takım bonusu): Kuşatma Mancınıklarının asgari menzili 1 azaltıldı (2'ye düşürüldü)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Koreliler (takım bonusu): Kuşatma Mancınıklarının asgari menzili 2 azaltıldı (1'e düşürüldü)."
+   ]
+  },
+  {
+   "dlc": "Lords of the West",
+   "itens": [
+    "Sicilyalılar: Başlangıçta Kuşatma Mancınığı eğitemezdi. 47820 güncellemesiyle Kuşatma Mancınığına erişim kazanırlar."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "Kuşatma Mancınıklarının Ağır Kuşatma zırh sınıfına karşı +75 saldırısı vardır."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "Sarazenler: Karşı Ağırlıklar eklendi."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Kuşatma Mancınığının Ağır kuşatmaya karşı saldırısı +50'ye düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "Koreliler: 141935 güncellemesiyle Mancınık hattı erişimini kaybederler."
+   ]
+  },
+  {
+   "dlc": "The Three Kingdoms",
+   "itens": [
+    "153015 güncellemesiyle ikincil mermiler, yere saldırı kullanıldığında bile normal saldırı moduyla aynı şekilde, tek tek asgari hasar verir."
+   ]
+  }
+ ],
+ "trivia": [
+  "Antik Roma İmparatorluğu'nda Ağır Mancınıklar hafif tahkim edilmiş kasabalara ve devasa ordulara karşı kullanılmak üzere tasarlanmıştı; bunun yükseltmesi ise Ağır Mancınığı metal plakalarla donattı, iki kat boyutta inşa edildi ve şahmerdanların erişemediği duvarları zayıflatmak için orta ve hatta büyük kayalar fırlatabiliyordu.",
+  "Ancak Bizanslıların (Doğu Roma İmparatorluğu) ve Romalıların (Batı Roma İmparatorluğu) hiçbirinin, Roma İmparatorluğu'nun devamı olmalarına rağmen Kuşatma Mancınığına erişimi yoktur.",
+  "Orta Çağ'da Mancınıklar ve Katapultlar, büyük tahkimli surlara karşı daha faydalı oldukları için kuşatmalarda kullanılıyordu.",
+  "Mancınıkları Kuşatma Mancınıklarına yükseltmenin toplam maliyeti 2.250 yiyecek, 1.500 altındır; bu da Mancınıkları yükseltmesi en pahalı birim yapar.",
+  "Kılavuzda Kuşatma Mancınığı için verilen açıklamaya rağmen, Ağır Mancınığa göre ek bir menzili yoktur.",
+  "Definitive Edition'dan önceki oyun içi açıklamaya, yani “küçük bir birim kitlesine saldırmak için kullanılır” ifadesine rağmen birim, düşman ordusunun sayısı arttıkça daha iyi hale gelir.",
+  "The African Kingdoms çıkmadan önce Kuşatma Mancınığı oyundaki en özel birimdi; yani başka hiçbir birim daha az sayıda farklı medeniyetin erişimine açık değildi. Ancak The African Kingdoms'ın gelişiyle bu unvan Paladine kaybedildi. Definitive Edition'ın çıkışıyla Kuşatma Mancınığı, oyundaki en özel birim olarak Paladinle berabere kaldı. 36906 güncellemesiyle bu unvan yine Paladine geçti. Burgonyalıların eklenmesiyle şimdi yine berabere. Sicilyalıların 47820 güncellemesiyle Kuşatma Mancınığına erişim kazanmasıyla Paladin unvanı yeniden kazandı.",
+  "Tesadüfen, The Age of Kings'te Kuşatma Mancınığına erişimi olan dört medeniyet kampanyalarda oynanabilir.",
+  "Rise of the Rajas'taki medeniyetlerin hiçbirinin Kuşatma Mancınığına erişimi yoktur; yani Güneydoğu Asya medeniyetlerinin hiçbiri ona erişemez. Ayrıca Dawn of the Dukes ya da The Three Kingdoms ile eklenen medeniyetlerin hiçbirinin erişimi yoktur.",
+  "Lords of the West'in çıkışında, Lords of the West'teki iki medeniyetin de Kuşatma Mancınığına erişimi yoktu. Ancak Sicilyalıların 47820 güncellemesinden beri erişimi vardır.",
+  "Her iki Afrika medeniyetinin de Kuşatma Mancınığına erişimi vardır.",
+  "Geliştirme sırasında, Sandy Petersen'ın belirttiği gibi Mancınık hattı tüm kaynakları yok etmek için yere saldırabiliyordu. Özellik çoğu kaynak için kaldırıldı, ancak Kara Orman oyunlarını “daha az sıkıcı” yapmak için ağaçlar için kaldırılmadı.",
+  "Mancınık hattının, yalnızca altlarındaki zemine saldırmak yerine ağaçları doğrudan hedef alabilecek şekilde ne zaman değiştirildiği belirsizdir.",
+  "Dravidler, Kuşatma Mancınığı olan ve onlar için bonusu olan ancak Kuşatma Mühendisleri'ne sahip olmayan tek medeniyettir."
+ ]
+}

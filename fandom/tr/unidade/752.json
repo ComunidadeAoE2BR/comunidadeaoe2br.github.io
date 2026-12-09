@@ -1,0 +1,96 @@
+{
+ "tipo": "unidade",
+ "titulo": "Elite Eagle Warrior",
+ "url": "https://ageofempires.fandom.com/wiki/Elite_Eagle_Warrior",
+ "visao": [
+  "Elit Kartal Savaşçı, Age of Empires II: The Conquerors'ta İmparatorluk Çağı'na ulaşıldığında Kışla'da Kartal Savaşçıdan geliştirilebilen bir piyade birimidir. Elit Kartal Savaşçı, Kartal hattının son kademesidir. Bölgesel bir birimdir ve yalnızca Aztekler ve Mayalar'da bulunur.",
+  "Kartal hattı, bu medeniyetlerde süvarinin yerini alır. Tüm Elit Kartal Savaşçıların açılıp kapatılabilen özel bir Otomatik Keşif yeteneği vardır. Elit Kartal Savaşçılar ayrıca Geyik gibi ürkek avlanabilir hayvanlara saldıramaz; bir güncellemeden[Ne zaman?] önce bu yalnızca başlangıçtaki Öncü Kartal için bir kısıtlamaydı.",
+  "Elit Kartal Savaşçılar hızlı hareket eder, geniş bir Görüş Alanına ve dönüştürülme direncine sahiptir; Keşişlere, kuşatma silahlarına ve atlı birimlere karşı saldırı bonusları vardır. Ancak diğer hemen her piyade birimi Elit Kartal Savaşçılara karşı bonus hasar verir. Özünde, Aztekler ve Mayalar'ın süvari eksikliğini telafi etmeye yardımcı olurlar. Elit Kartal Savaşçı Şampiyon ile karşılaştırıldığında, ilkinin saldırı bonusu sayesinde süvariye karşı aynı saldırıya ulaşırlar. Bu yüzden süvariye karşı temel istatistiklere bakınca görünenden daha iyidirler, ama ağır süvariye karşı bir karşılık değillerdir. Öte yandan hafif süvariye karşı kullanılmaları uygulanabilirdir.",
+  "Kartal Savaşçıyla karşılaştırıldığında Elit geliştirme +2 saldırı, Keşişlere ve kuşatmaya karşı +2 ekstra hasar, +5 can puanı, -15 saniye üretim süresi, +1 delici zırh ve +0,15 hareket hızı verir. Geliştirme orta derecede pahalıdır, ama Kartal Savaşçının saldırısının ne kadar düşük olduğu düşünülürse ek saldırı çok önemlidir ve iki medeniyet de birimleri o kadar çok kullanır ki hepsi bunu araştırmak ister.",
+  "Her iki Meso-Amerikan medeniyetinin de, özel teknolojilerinden birinden gelen, Kartal Savaşçılar için ayırt edici bir güçlendirmesi vardır. Bu yüzden iki medeniyet de Elit Kartal Savaşçıları farklı şekillerde kullanabilir.",
+  "Aztek Süs Savaşları teknolojisi +4 saldırı sağlar ve onları daha iyi akıncı yapar; bir düşman Köylüsünü yalnızca üç vuruşta devirirler. Diğer piyadelere karşı zayıf oldukları için bazen Aztekler'in piyade yıkıcısı Jaguar Savaşçı ile veya Kale Çağı'nda Kundaklı Yaycılar kullanıldıysa Arbaletçilerle eşleştirilirler. Aztek Kartal Savaşçıları (ve diğer piyadeler) diğer yakın dövüş birimlerine karşı uzmanlaşmıştır.",
+  "Maya özel teknolojisi Holkanlar, yalnızca Öncü Kartal hattına +40 can puanı sağlar ve onları daha dayanıklı, dolayısıyla açık meydan savaşlarında daha değerli kılar. Tüylü Okçu ile eşleştirmek iyi iş görür, çünkü Tüylü Okçu Kartal Savaşçıyı tehlikeye sokabilecek piyade birimlerine karşı bir karşılıktır. Ayrıca Tüylü Okçu benzer bir hız kademesindedir; bu da iki birimin birlikte çok iyi çalışması demektir. Mayalar'ın en çok yönlü Elit Kartal Savaşçıları vardır ve genellikle en iyisi sayılırlar."
+ ],
+ "historia": [
+  "Aztekler savaş becerilerine değer verirdi ve askerler savaştaki üstünlükleri ve rütbe terfileri yoluyla toplumdaki statülerini artırırdı. Üst rütbelerden biri Kartal Savaşçıydı. Bu savaşçılar kartal tüylerinden yapılmış büyük renkli başlıklar ve askeri duruşlarını vurgulayan kostümler giyerdi. Hafif zırhlı ve yüksüz oldukları için hızlı hareket edebilirlerdi. Aztek ordularının hızlı, hafif birlikleriydiler ve düşmanların üzerine çabucak atılırlardı. Ancak çelik zırh giyen ve çelik silah kullanan Avrupalılara karşı savaşta büyük bir dezavantajları olduğu görüldü. En iyi Kartal savaşçıları Elit rütbesine terfi ettirilirdi. Bunlar Kartal Savaşçı oluşumlarının şampiyonlarıydı ve düşmanları etkisiz hale getirme ve esir alma girişimlerine öncülük ederlerdi."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Elit Kartal Savaşçılar 20 yiyecek, 50 altına mal olur.",
+    "Elit Kartal Savaşçıların dönüştürülme direnci seviyesi 8'dir (bu, dönüştürülme şansını standart %25'ten %3'e düşürür).",
+    "Elit Kartal Savaşçıların gemilere karşı +2 saldırısı vardır."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Elit Kartal Savaşçıların görünümü yenilendi.",
+    "Elit Kartal Savaşçıların deve birimlerine karşı +2 saldırısı vardır.",
+    "İnkalar:",
+    "Elit Kartal Savaşçı kullanılabilir.",
+    "Ulaklar, Elit Kartal Savaşçılara +%10 hareket hızı verir."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "İnkalar: Ulaklar, +%10 hareket hızı yerine +1/+2 zırh verir."
+   ]
+  },
+  {
+   "dlc": "Rise of the Rajas",
+   "itens": [
+    "5.7 yamasıyla Elit Kartal Savaşçıların deve birimlerine karşı +3 saldırısı vardır.",
+    "5.8 yamasıyla Balıkçı Gemisi zırh sınıfı gemi zırh sınıfından ayrılır. Elit Kartal Savaşçıların yeni zırh sınıfına karşı bonusu, gemi zırh sınıfına karşı olanla aynıdır."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "İnkalar: Ulaklar'ın adı Kumaş Kalkanlar olarak değiştirildi."
+   ]
+  },
+  {
+   "dlc": "Dawn of the Dukes",
+   "itens": [
+    "56005 güncellemesiyle Elit Kartal Savaşçılar standart dönüştürülme direncine (seviye 0) sahiptir, ama dönüştürülmeleri en az +4 saniye sürer."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "81058 güncellemesiyle Elit Kartal Savaşçılar 25 yiyecek, 50 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Mountain Royals",
+   "itens": [
+    "99311 güncellemesiyle:",
+    "Elit Kartal Savaşçının dönüştürülme süresi değiştiricisi, dönüştürme süresiyle ilgili diğer değişikliklerle uyumlu olarak +3 en az/+1 en çok olarak değiştirildi ve böylece 8 ila 10 saniyelik dönüştürülme süresi aralığını korumaları sağlandı.",
+    "Elit Kartal Savaşçılar 2 seviyelik dönüştürülme direnci kazanır (bu, dönüştürülme şansını standart %38'den %19'a düşürür)."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Alexander the Great",
+   "itens": [
+    "162286 güncellemesiyle Elit Kartal Savaşçılar 20 yiyecek, 50 altına mal olur."
+   ]
+  },
+  {
+   "dlc": "The Last Chieftains",
+   "itens": [
+    "169123 güncellemesiyle:",
+    "İnkalar: Elit Kartal Savaşçıya erişimlerini kaybeder.",
+    "Balıkçı Gemisi zırh sınıfı gereksiz kılındı ve Elit Kartal Savaşçıların artık ona karşı bonusu yoktur."
+   ]
+  }
+ ],
+ "trivia": [
+  "141935 güncellemesinden önce (Alev Mızraklı Süvari hattı ve daha sonra Jian Kılıç Ustası'nın onlara katılıp zırh sınıfının Hücum Piyadesi olarak yeniden adlandırıldığı zamana kadar) Öncü Kartal hattı, adını taşıyan Kartal Savaşçı zırh sınıfını yalnızca kendi aralarında paylaşıyordu.",
+  "1,3 hızla (Yaverler ile 1,43), Elit Kartal Savaşçılar oyundaki en hızlı hareket eden piyadedir.",
+  "The Forgotten'da Ulaklar Kartal birimlerine +%10 hız veriyordu; bu yüzden tamamen geliştirilmiş İnka Elit Kartal Savaşçıları 1,573 hıza sahipti ve çoğu süvari biriminden hızlıydı.",
+  "Birimin kalkanı ve Elit geliştirmesinin kalkanı, Codex Mendoza'da (1541) birkaç kez tasvir edilen bir Aztek kalkan tasarımına göre modellenmiştir."
+ ]
+}

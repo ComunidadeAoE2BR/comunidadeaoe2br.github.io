@@ -1,0 +1,93 @@
+{
+ "tipo": "unidade",
+ "titulo": "Heavy Scorpion (Age of Empires II)",
+ "url": "https://ageofempires.fandom.com/wiki/Heavy_Scorpion_(Age_of_Empires_II)",
+ "visao": [
+  "Ağır Akrep, Age of Empires II içinde yer alan bir hafif kuşatma silahıdır; İmparatorluk Çağı'na ulaşıldığında Kuşatma Atölyesi'nde Akrep'ten yükseltilebilir. Ağır Akrep, büyük ok benzeri sivri mermiler fırlatır. Mermiler düz bir çizgi üzerindeki birden fazla birime hasar verdiği için düşman birim gruplarına karşı etkilidir. Mancınık hattından farklı olarak dost birimlere hasar vermez. Bu, sıkışık yakın dövüşlü bir savaşta tüm farkı yaratabilir.",
+  "Ağır Akrepler yavaş hareket eder, ateş hızları yavaştır ve asgari menzilleri 2'dir. Bu nedenle piyadeler, okçular ve Keşişler gibi daha yavaş birimlere karşı etkilidir; yavaş hareket eden mermileri en yüksek verimliliği bu hedeflere karşı gösterir. Ağır Akrepler, mermilerinden kaçabilen ve mesafeyi hızla kapatabilen Çivit Baskıncılarına, Elit Kartal Savaşçılara, Huskarllara ve süvarilere karşı kötü performans gösterir. Ağır Akrepler, çoğu kuşatma birimi gibi iyi korunmalıdır; çünkü yavaş hızları onları saldırıya karşı çok savunmasız bırakır. Düşman süvarileriyle başa çıkmak için sıklıkla Teberli Piyadelerle eşleştirilirler. Bu kombinasyon özellikle Bulgarlar, Keltler, Çinliler, Etiyopyalılar, Kmerler, Slavlar ve Tötonlarla öne çıkar; çünkü hepsinin ikisinin de gücüne fayda sağlayan bir medeniyet bonusu ya da özel teknolojisi vardır.",
+  "Ağır Akrep yükseltmesi +20 can puanı, +4 saldırı ve +1 yakın dövüş ve delici zırh sağlar. Yükseltmenin ekonomik maliyeti ve büyük etkisi, Akrepler önemli sayıda kullanıldığında onu zorunlu bir tercih yapar.",
+  "Yüksek sayıda kullanıldığında Ağır Akrepler oldukça yıkıcı olabilir. Orta büyüklükte bir Ağır Akrep grubu, göz açıp kapayıncaya kadar koca piyade ve okçu ordularını yok edebilir, yeterli sayıda olduklarında süvarilere karşı bile iyi dayanabilir. Ancak Ağır Akrepler, Bombardıman Topları gibi daha uzun menzilli saldırılara karşı her zaman savunmasızdır. Doğru manevra edilirse Okçu Süvariler, özellikle de Mangudailar, Ağır Akreplerle verimli biçimde başa çıkabilir. Ağır Mancınıklar da Ağır Akreplere karşı çok etkilidir.",
+  "Tam yükseltilmiş Ağır Akrepler tam yükseltilmiş Arbaletçilerle aynı menzile sahip olduğundan, genellikle daha ucuz ve kitlesel üretimi daha kolay olan Okçuluk Binası birimine yönelmek ihtiyatlı olur. Ancak Kol Zırhı ya da Arbaletçisi olmayan medeniyetler (Keltler, Franklar, Slavlar ve Tötonlar gibi) Ağır Akrepten daha büyük fayda sağlayabilir."
+ ],
+ "historia": [
+  "Ağır akrep, Akrep'in geliştirilmiş bir sürümüydü. Ağır akrep daha ağır bir yaydan ve gövdeden oluşuyordu ve daha büyük mermiler fırlatabiliyordu."
+ ],
+ "changelog": [
+  {
+   "dlc": "The Age of Kings",
+   "itens": [
+    "Ağır Akreplerin 50 can puanı, 5 menzili, 7 Görüş Alanı, 1 asgari menzili, 0 yakın dövüş zırhı, 7 delici zırhı ve 0 saldırı gecikmesi vardır.",
+    "Ağır Akreplerin temel delici saldırısı 16'dır; fillere karşı +8, binalara karşı +4 bonus hasarı vardır ve piyadelere karşı bonus hasarı yoktur.",
+    "Ağır Akrepler Tüyler, Keskin Ok ve Kol Zırhı'ndan yararlanır; üç teknolojinin toplamından genel olarak +3 saldırı, menzil ve Görüş Alanı kazanır.",
+    "Kimya, Ağır Akreplere +2 saldırı verir.",
+    "Ağır Akrepler Balistik'ten yararlanmaz.",
+    "Britonlar: Ağır Akrep inşa edemez."
+   ]
+  },
+  {
+   "dlc": "The Conquerors",
+   "itens": [
+    "Ağır Akreplerin 7 menzili, 9 Görüş Alanı, 2 asgari menzili ve 0,21 saniye saldırı gecikmesi vardır.",
+    "Ağır Akrepler Tüyler, Keskin Ok ya da Kol Zırhı'ndan yararlanmaz.",
+    "Ağır Akrepler delici saldırılarına ek olarak 0 yakın dövüş saldırısı verir.",
+    "Kimya, Ağır Akreplere +1 saldırı verir."
+   ]
+  },
+  {
+   "dlc": "The Forgotten",
+   "itens": [
+    "Britonlar: Ağır Akrep teknoloji ağacına eklendi."
+   ]
+  },
+  {
+   "dlc": "The African Kingdoms",
+   "itens": [
+    "Ağır Akrep mermi boyutu artırıldı: 0,025 → 0,1 kare (delip geçen hasar eksikliğini giderir)."
+   ]
+  },
+  {
+   "dlc": "The Last Khans",
+   "itens": [
+    "Etiyopyalılar: 36906 güncellemesiyle Torsiyon Makineleri'nin Ağır Akrep mermi çarpışma boyutu 0,3'ten 0,5 kareye çıkarıldı. 42848 güncellemesiyle 0,4 kareye düşürüldü."
+   ]
+  },
+  {
+   "dlc": "Dynasties of India",
+   "itens": [
+    "61321 güncellemesiyle Ağır Akreplerin 8 delici zırhı vardır.",
+    "61321 güncellemesiyle Ağır Akrepler, binalara benzer şekilde zırh yok sayan saldırılara dirençlidir."
+   ]
+  },
+  {
+   "dlc": "Return of Rome",
+   "itens": [
+    "Romalılar: Ağır Akrepler Balistik'ten yararlanır.",
+    "87863 güncellemesiyle Ağır Akreplerin 55 can puanı vardır."
+   ]
+  },
+  {
+   "dlc": "Victors and Vanquished",
+   "itens": [
+    "111772 güncellemesiyle Ağır Akreplerin 60 can puanı ve 1 yakın dövüş zırhı vardır.",
+    "125283 güncellemesiyle tüm Ağır Akrepler Balistik'ten yararlanır."
+   ]
+  },
+  {
+   "dlc": "Chronicles: Battle for Greece",
+   "itens": [
+    "141935 güncellemesiyle Ağır Akreplerin temel delici saldırısı 14'tür; fillere karşı +10, piyadelere karşı +2 ve binalara karşı +6 bonus hasarı vardır."
+   ]
+  }
+ ],
+ "trivia": [
+  "The Age of Kings'teki Ağır Akrep, mermisini fırlatırken Kalyon ile de paylaştığı bir “vızz” sesi çıkarır. The Conquerors'ta ve sonrasında, dosya The Conquerors'ın dosyalarında eksik olduğu için bu ses artık oluşmaz ve normal Akrep ile aynı sesi çıkarır.",
+  "The Age of Kings'te Japonlar, Moğollar ve Vikingler, hem Kol Zırhı'na hem Kuşatma Mühendisleri'ne sahip oldukları için en uzun menzilli Ağır Akreplere sahipti.",
+  "Britonlar ve Sarazenlerle birlikte en uzun menzilli Akreplerde berabereydiler.",
+  "Ağır Akrepin Age of Empires II kılavuzunda kitlesel süvarilere ve tahkimatlara karşı etkili olduğu söylenir, ancak oyun sırasında tam tersi performans gösterir; çünkü Akrepler atlı birliklere önemli hasar vermek için çok yavaştır ve binalar, hatırı sayılır gruplar halinde konuşlandırılsalar bile onlardan çok az hasar alır.",
+  "İlginç şekilde Ağır Akreplerin yakın dövüş hasarı değeri 0'dır; bu da Şahmerdanların ve Kuşatma Kulelerinin sırasıyla -3 ve -2 yakın dövüş zırhına sahip olması nedeniyle onlardan fazladan hasar aldığı anlamına gelir. Bunun üzerine, Ağır Akreplerin Şahmerdanlara karşı bir saldırı bonusu da vardır.",
+  "Ağır Akrep, gerçek dünyadaki manuballista'ya (cheiroballista olarak da bilinir) dayanır; bu, mevcut scorpio'nun daha taşınabilir ve daha az kaynak yoğun bir gelişimiydi, daha fazla manevra kabiliyeti için genellikle carroballista olarak bir arabaya monte edilirdi.",
+  "Ağır Akrep yok edildikten sonra mermi yere düşerse, bir hata nedeniyle ağaçları kesebilir.",
+  "Orta Çağ'ın çoğu boyunca Scorpio aslında yalnızca Bizanslılar tarafından kullanılıyordu. Ancak Avrupalılar, Orta Çağ'da hâlâ yaygın biçimde kullanılan tek torsiyon güçlü topçu aracı olan benzer Springald'ı kullandı. Springaldlar, Age of Empires II'nin Akreplerine benzer bir rolle Age of Empires IV'te bir birim olarak yer alır.",
+  "Bizanslılar, Orta Çağ'ın çoğunda (Haçlı Seferleri'ne kadar, o zaman geri dönüş yaptı) Scorpio'yu gerçekten kullanan tek medeniyet olmalarına rağmen Ağır Akrepe erişimleri yoktur."
+ ]
+}
