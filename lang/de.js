@@ -115,8 +115,6 @@ window.I18N = {
 "O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.": "Die Auf- und Abstiege erscheinen 24 Std. nach der ersten Erhebung. Bis dahin ist die Rangliste unten schon live und aktualisiert sich alle 5 Min.",
 "O site tira uma foto do ranking a cada 3 horas pra comparar.": "Die Seite macht alle 3 Stunden ein Foto der Rangliste zum Vergleichen.",
 "lidera o Brasil com {n}": "führt Brasilien an mit {n}",
-"#{n} no mundo": "Nr. {n} weltweit",
-"<b>Marcio_RTS</b> agora: <b>#{p}</b> no Brasil · <b>{r}</b> de rating": "<b>Marcio_RTS</b> jetzt: <b>Nr. {p}</b> in Brasilien · <b>{r}</b> Rating",
 "Ao vivo · atualizado às {h} · nova olhada a cada {n} min": "Live · aktualisiert um {h} · neuer Blick alle {n} Min.",
 "Não consegui carregar o ranking agora ({e}). Tento de novo em {n} min.": "Die Rangliste konnte gerade nicht geladen werden ({e}). Neuer Versuch in {n} Min.",
 "{b} brasileiros em {p} partidas · atualizado às {h}, a cada {n} min": "{b} Brasilianer in {p} Matches · aktualisiert um {h}, alle {n} Min.",

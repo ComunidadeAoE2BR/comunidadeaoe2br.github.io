@@ -112,8 +112,6 @@ window.I18N = {
 "O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.": "The ups and downs show up 24 h after the first snapshot. Until then, the ranking below is already live, updating every 5 min.",
 "O site tira uma foto do ranking a cada 3 horas pra comparar.": "The site takes a snapshot of the ranking every 3 hours to compare.",
 "lidera o Brasil com {n}": "leads Brazil with {n}",
-"#{n} no mundo": "#{n} worldwide",
-"<b>Marcio_RTS</b> agora: <b>#{p}</b> no Brasil · <b>{r}</b> de rating": "<b>Marcio_RTS</b> now: <b>#{p}</b> in Brazil · <b>{r}</b> rating",
 "Ao vivo · atualizado às {h} · nova olhada a cada {n} min": "Live · updated at {h} · refreshing every {n} min",
 "Não consegui carregar o ranking agora ({e}). Tento de novo em {n} min.": "Couldn't load the ranking right now ({e}). Trying again in {n} min.",
 "{b} brasileiros em {p} partidas · atualizado às {h}, a cada {n} min": "{b} Brazilians in {p} matches · updated at {h}, every {n} min",

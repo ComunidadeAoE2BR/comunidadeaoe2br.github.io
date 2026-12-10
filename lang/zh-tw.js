@@ -118,8 +118,6 @@ window.I18N = {
 "O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.": "升降資料會在第一次擷取 24 小時後出現。在那之前，下方排行榜已經即時更新，每 5 分鐘刷新一次。",
 "O site tira uma foto do ranking a cada 3 horas pra comparar.": "網站每 3 小時替排行榜拍一次快照來做比較。",
 "lidera o Brasil com {n}": "以 {n} 領先巴西",
-"#{n} no mundo": "全球第 {n} 名",
-"<b>Marcio_RTS</b> agora: <b>#{p}</b> no Brasil · <b>{r}</b> de rating": "<b>Marcio_RTS</b> 目前：巴西第 <b>#{p}</b> 名 · rating <b>{r}</b>",
 "Ao vivo · atualizado às {h} · nova olhada a cada {n} min": "即時 · {h} 更新 · 每 {n} 分鐘重新檢查",
 "Não consegui carregar o ranking agora ({e}). Tento de novo em {n} min.": "目前無法載入排行榜（{e}）。{n} 分鐘後再試。",
 "{b} brasileiros em {p} partidas · atualizado às {h}, a cada {n} min": "{b} 位巴西玩家在 {p} 場對戰中 · {h} 更新，每 {n} 分鐘一次",

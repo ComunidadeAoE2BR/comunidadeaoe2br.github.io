@@ -117,8 +117,6 @@ window.I18N = {
 "O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.": "Çıkış ve düşüşler ilk veri toplandıktan 24 saat sonra görünür. O zamana kadar aşağıdaki sıralama canlı ve 5 dakikada bir güncellenir.",
 "O site tira uma foto do ranking a cada 3 horas pra comparar.": "Site karşılaştırma için sıralamanın anlık görüntüsünü 3 saatte bir alır.",
 "lidera o Brasil com {n}": "{n} ile Brezilya'ya liderlik ediyor",
-"#{n} no mundo": "Dünyada #{n}",
-"<b>Marcio_RTS</b> agora: <b>#{p}</b> no Brasil · <b>{r}</b> de rating": "<b>Marcio_RTS</b> şu an: Brezilya'da <b>#{p}</b> · <b>{r}</b> rating",
 "Ao vivo · atualizado às {h} · nova olhada a cada {n} min": "Canlı · {h} itibarıyla güncel · her {n} dakikada bir yenilenir",
 "Não consegui carregar o ranking agora ({e}). Tento de novo em {n} min.": "Sıralama şu an yüklenemedi ({e}). {n} dakika sonra tekrar denenecek.",
 "{b} brasileiros em {p} partidas · atualizado às {h}, a cada {n} min": "{p} maçta {b} Brezilyalı · {h} itibarıyla güncel, her {n} dakikada bir",

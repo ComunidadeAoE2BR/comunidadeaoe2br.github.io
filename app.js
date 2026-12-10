@@ -2,7 +2,6 @@
   "use strict";
   const S = window.SITE;
   const API = "https://data.aoe2companion.com/api";
-  const EU = S.meuPerfil;
   const $ = (q) => document.querySelector(q);
   const $$ = (q) => [...document.querySelectorAll(q)];
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -216,7 +215,7 @@
     const streak = p.streak >= 3 ? `<span class="streak-v" title="${t("{n} vitórias seguidas", { n: p.streak })}">${p.streak}${t("V")}</span>` : p.streak <= -3 ? `<span class="streak-d" title="${t("{n} derrotas seguidas", { n: -p.streak })}">${-p.streak}${t("D")}</span>` : "";
     const cla = p.clan ? `<span class="tag-cla" data-cla="${esc(p.clan.trim())}">${esc(p.clan)}</span>` : "";
     const flag = aba === "mundo" ? bandeira(p.country) + " " : "";
-    return `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms">
+    return `<tr style="animation-delay:${Math.min(i, 30) * 18}ms">
       <td class="pos ${cls}">${pos}</td>
       <td class="col-var">${htmlVar(v.pos)}</td>
       <td class="jogador">${avatar(p.profileId, p.name)}${flag}<a href="${perfil(p.profileId)}">${esc(p.name)}</a> ${streak}</td>
@@ -312,12 +311,6 @@
       $("#st-lider").textContent = l ? l.name : "–";
       conta($("#st-rating"), l ? l.rating : 0);
       conta($("#st-total"), br.length);
-      const eu = br.find((p) => p.profileId === EU);
-      if (eu) {
-        let m = "";
-        try { const d = await pegar(`${API}/leaderboards/rm_1v1?search=${encodeURIComponent(eu.name)}`); const x = d.players.find((p) => p.profileId === EU); if (x) m = " · " + t("#{n} no mundo", { n: nf(x.rank) }); } catch {}
-        $("#eu-rank").innerHTML = t("<b>Marcio_RTS</b> agora: <b>#{p}</b> no Brasil · <b>{r}</b> de rating", { p: eu.rankCountry, r: eu.rating }) + m;
-      }
       $("#rank-hora").textContent = t("Ao vivo · atualizado às {h} · nova olhada a cada {n} min", { h: hora(), n: S.atualizarRankingMin });
       await desenharRanking();
       await carregarClasDados();
@@ -601,7 +594,7 @@
     const outros = lista ? lista.filter(([id, n]) => !naTela.has(id) && !nomesNaTela.has(n.trim().toLowerCase())) : [];
     box.innerHTML = `<h3 class="cab-cla">${brasao(c.nome, 64)}<span>${esc(c.nome)} · ${lista ? t("{a} ativos de {n} membros", { a: c.membros.length, n: lista.length }) : t("{a} ativos de {n} no ranking", { a: c.membros.length, n: c.todos })} · ${t("média {m}", { m: c.media })}</span></h3>
       <div class="tabela-wrap"><table class="tabela"><thead><tr><th>BR</th><th>${t("Jogador")}</th><th>Rating</th><th class="hide-sm">${t("Pico")}</th><th class="hide-sm">${t("V / D")}</th><th class="hide-sm">${t("Última")}</th></tr></thead><tbody>
-      ${c.membros.map((e, i) => { const p = e.p; return p ? `<tr class="${p.profileId === EU ? "eu" : ""}" style="animation-delay:${Math.min(i, 30) * 18}ms"><td class="pos">${p.rankCountry}</td>
+      ${c.membros.map((e, i) => { const p = e.p; return p ? `<tr style="animation-delay:${Math.min(i, 30) * 18}ms"><td class="pos">${p.rankCountry}</td>
         <td class="jogador">${avatar(p.profileId, p.name)}<a href="${perfil(p.profileId)}">${esc(p.name)}</a></td>
         <td class="rating">${p.rating}</td><td class="hide-sm">${p.maxRating ?? ""}</td>
         <td class="hide-sm">${p.wins} / ${p.losses}</td><td class="hide-sm">${quando(p.lastMatchTime)}</td></tr>` : `<tr style="animation-delay:${Math.min(i, 30) * 18}ms"><td class="pos">–</td>
