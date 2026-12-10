@@ -119,6 +119,7 @@ window.I18N = {
 "O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.": "升降数据会在首次统计 24 小时后出现。在此期间，下面的排行榜已经是实时的，每 5 分钟更新一次。",
 "O site tira uma foto do ranking a cada 3 horas pra comparar.": "网站每 3 小时给排行榜拍一次快照用于对比。",
 "lidera o Brasil com {n}": "以 {n} 分领跑巴西",
+"#{n} no mundo": "全球第 {n} 名",
 "Ao vivo · atualizado às {h} · nova olhada a cada {n} min": "实时 · 更新于 {h} · 每 {n} 分钟刷新一次",
 "Não consegui carregar o ranking agora ({e}). Tento de novo em {n} min.": "暂时无法加载排行榜（{e}）。{n} 分钟后重试。",
 "{b} brasileiros em {p} partidas · atualizado às {h}, a cada {n} min": "{b} 名巴西玩家，{p} 场对局 · 更新于 {h}，每 {n} 分钟一次",
@@ -761,5 +762,13 @@ window.I18N = {
 "Abrir no YouTube": "在 YouTube 打开",
 "Ao vivo em": "正在直播：",
 "Também em": "也在：",
-"Offline agora ({n})": "当前离线（{n}）"
+"Offline agora ({n})": "当前离线（{n}）",
+"Buscar jogador": "搜索玩家",
+"Buscar jogador pelo nick": "按昵称搜索玩家",
+"#{n} no Brasil": "巴西第 {n} 名",
+"{n} partidas": "{n} 场比赛",
+"Digite pelo menos 2 letras do nick.": "请至少输入昵称的 2 个字符。",
+"Procurando…": "搜索中…",
+"Não achei esse jogador. Confere o nick do jogo.": "未找到该玩家，请核对游戏内昵称。",
+"Vistos por último": "最近查看"
 };

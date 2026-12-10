@@ -112,6 +112,7 @@ window.I18N = {
 "O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.": "The ups and downs show up 24 h after the first snapshot. Until then, the ranking below is already live, updating every 5 min.",
 "O site tira uma foto do ranking a cada 3 horas pra comparar.": "The site takes a snapshot of the ranking every 3 hours to compare.",
 "lidera o Brasil com {n}": "leads Brazil with {n}",
+"#{n} no mundo": "#{n} worldwide",
 "Ao vivo · atualizado às {h} · nova olhada a cada {n} min": "Live · updated at {h} · refreshing every {n} min",
 "Não consegui carregar o ranking agora ({e}). Tento de novo em {n} min.": "Couldn't load the ranking right now ({e}). Trying again in {n} min.",
 "{b} brasileiros em {p} partidas · atualizado às {h}, a cada {n} min": "{b} Brazilians in {p} matches · updated at {h}, every {n} min",
@@ -733,5 +734,13 @@ window.I18N = {
 "Abrir no YouTube": "Open on YouTube",
 "Ao vivo em": "Live on",
 "Também em": "Also on",
-"Offline agora ({n})": "Offline now ({n})"
+"Offline agora ({n})": "Offline now ({n})",
+"Buscar jogador": "Search player",
+"Buscar jogador pelo nick": "Search player by nickname",
+"#{n} no Brasil": "#{n} in Brazil",
+"{n} partidas": "{n} games",
+"Digite pelo menos 2 letras do nick.": "Type at least 2 letters of the nickname.",
+"Procurando…": "Searching…",
+"Não achei esse jogador. Confere o nick do jogo.": "Player not found. Check the in-game nickname.",
+"Vistos por último": "Recently viewed"
 };

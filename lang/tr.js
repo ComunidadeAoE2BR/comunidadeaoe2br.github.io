@@ -117,6 +117,7 @@ window.I18N = {
 "O sobe e desce aparece 24 h depois da primeira coleta. Enquanto isso, o ranking abaixo já está ao vivo, atualizando a cada 5 min.": "Çıkış ve düşüşler ilk veri toplandıktan 24 saat sonra görünür. O zamana kadar aşağıdaki sıralama canlı ve 5 dakikada bir güncellenir.",
 "O site tira uma foto do ranking a cada 3 horas pra comparar.": "Site karşılaştırma için sıralamanın anlık görüntüsünü 3 saatte bir alır.",
 "lidera o Brasil com {n}": "{n} ile Brezilya'ya liderlik ediyor",
+"#{n} no mundo": "Dünyada #{n}",
 "Ao vivo · atualizado às {h} · nova olhada a cada {n} min": "Canlı · {h} itibarıyla güncel · her {n} dakikada bir yenilenir",
 "Não consegui carregar o ranking agora ({e}). Tento de novo em {n} min.": "Sıralama şu an yüklenemedi ({e}). {n} dakika sonra tekrar denenecek.",
 "{b} brasileiros em {p} partidas · atualizado às {h}, a cada {n} min": "{p} maçta {b} Brezilyalı · {h} itibarıyla güncel, her {n} dakikada bir",
@@ -752,5 +753,13 @@ window.I18N = {
 "Abrir no YouTube": "YouTube'da aç",
 "Ao vivo em": "Canlı yayında:",
 "Também em": "Ayrıca:",
-"Offline agora ({n})": "Şu an çevrimdışı ({n})"
+"Offline agora ({n})": "Şu an çevrimdışı ({n})",
+"Buscar jogador": "Oyuncu ara",
+"Buscar jogador pelo nick": "Takma ada göre oyuncu ara",
+"#{n} no Brasil": "Brezilya'da #{n}",
+"{n} partidas": "{n} maç",
+"Digite pelo menos 2 letras do nick.": "Takma adın en az 2 harfini yaz.",
+"Procurando…": "Aranıyor…",
+"Não achei esse jogador. Confere o nick do jogo.": "Oyuncu bulunamadı. Oyundaki takma adı kontrol et.",
+"Vistos por último": "Son bakılanlar"
 };
