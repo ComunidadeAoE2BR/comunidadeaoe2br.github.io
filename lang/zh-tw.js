@@ -89,7 +89,6 @@ window.I18N = {
 "🟢 Chamar o Marcio no WhatsApp": "🟢 用 WhatsApp 聯絡 Marcio",
 "💬 Ver os planos no Discord": "💬 到 Discord 看方案",
 "Os detalhes estão no Discord, no canal": "詳細資訊在 Discord 的頻道",
-"Ranking e partidas via aoe2companion · atualizações de ageofempires.com · lives consultadas na Twitch.": "排行榜與對戰資料來自 aoe2companion · 更新來自 ageofempires.com · 直播資訊來自 Twitch。",
 "Projeto de fãs, feito pela comunidade. Age of Empires é marca da Microsoft; sem vínculo oficial.": "玩家社群的粉絲專案。Age of Empires 為 Microsoft 商標，與官方無關。",
 "__titulo": "AoE2 BR · 巴西 Age of Empires II 社群",
 "__descricao": "AoE2 巴西與全球即時排行榜、正在對戰的巴西玩家、巴西實況主、戰隊、一步一步的 builds，以及 Marcio_RTS 的教練課。",
@@ -752,5 +751,11 @@ window.I18N = {
 "Não consegui abrir esta página.": "無法開啟此頁面。",
 "Tecnologias únicas": "特色科技",
 "Bônus da civilização": "文明加成",
-"Bônus de time": "團隊加成"
+"Bônus de time": "團隊加成",
+"Ranking e partidas via aoe2companion · atualizações de ageofempires.com · lives consultadas na Twitch e no YouTube.": "排行榜與對戰資料來自 aoe2companion · 更新來自 ageofempires.com · 直播資訊來自 Twitch 與 YouTube。",
+"Abrir na Twitch": "在 Twitch 開啟",
+"Abrir no YouTube": "在 YouTube 開啟",
+"Ao vivo em": "正在直播：",
+"Também em": "也在：",
+"Offline agora ({n})": "目前離線（{n}）"
 };

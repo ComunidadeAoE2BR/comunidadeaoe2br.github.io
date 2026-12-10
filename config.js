@@ -87,17 +87,19 @@ window.SITE = {
     CSAJU: { cidade: "Aracaju", membros: [[11864852, "aragas'"], [2276762, "Floki"], [2283579, "dUdUPitBuLL"], [6879043, "Ry4n"], [24920575, "digitallimao"]] },  // Ry4n e digitallimao: sem tag no jogo, dono confirmou 08/12
   },
 
-  // Streamers BR de AoE2 (lista do #cena-br do Discord). [nome, canal da Twitch]
+  // Streamers BR de AoE2 (lista do #cena-br do Discord). [nome, canal da Twitch, canal do YouTube]
+  // YouTube: @handle ou id UC... (tirado das redes que o próprio streamer liga na Twitch, 09/12/2026).
+  // Quem faz live no YouTube aparece por dados/lives-yt.json (coletar_lives_yt.py, a cada ~10 min).
   // Fora a pedido do Marcio (07/12/2026): anikilatv (usa programa de terceiros). Não colocar de volta.
   streamers: [
-    ["Marcio_RTS", "marcio_rts"], ["AnTiDeMoN", "antidemon_aoe"], ["BruH", "bruh_aoe"],
-    ["Dogao", "dogaoaoe"], ["F1Re", "f1reaoe"], ["Faraday", "faradayaoe"], ["FeAge", "feage_"],
-    ["Gabi", "gabiaoe_"], ["GoKu", "gokuaoe"], ["Kenshin", "kenshin_aoe"], ["Martinhs", "martinhsbr"],
-    ["Miguel", "miguelaoe"], ["OnLeKe", "onleke"], ["Paganini", "paganini_aoe2"], ["RiuT", "riut_aoe"],
-    ["St4rk", "st4rk_"], ["The Dodge", "thedodge_aoe"], ["GeneralEnk", "generalenktv"], ["Blink", "blinkaoe"],
-    ["Pituh", "pituhaoe"], ["RodrigoOBOMM", "rodrigoobomm"], ["Jubileu", "jubileuaoe"], ["Seggaty", "seggaty"],
-    ["GomesBRT", "gomesbrt"], ["ggui", "ggui___"], ["Nicolau Mendes", "nicolaumendes"],
-    ["SS_Acheroniano", "ss_acheroniano"], ["Pertubado", "pertubadoaoe"], ["ograndetv", "ograndetv"], ["Onimaru", "teamonimaru"]
+    ["Marcio_RTS", "marcio_rts", "@marcio_rts"], ["AnTiDeMoN", "antidemon_aoe"], ["BruH", "bruh_aoe", "UC0ohO1gLZWjX1DUG6oTSGZw"],
+    ["Dogao", "dogaoaoe", "@dogaoAoE"], ["F1Re", "f1reaoe", "@F1ReAoE"], ["Faraday", "faradayaoe"], ["FeAge", "feage_", "@feageaoe"],
+    ["Gabi", "gabiaoe_", "@GabiAoe"], ["GoKu", "gokuaoe", "@GoKuAoE"], ["Kenshin", "kenshin_aoe"], ["Martinhs", "martinhsbr"],
+    ["Miguel", "miguelaoe"], ["OnLeKe", "onleke", "UCSMuxphGJZImj2J5OnOelUQ"], ["Paganini", "paganini_aoe2", "@PaganiniAOE2"], ["RiuT", "riut_aoe", "@RiuTAoC"],
+    ["St4rk", "st4rk_", "UCoX5HqFM4qEGJYfj0TEOIpg"], ["The Dodge", "thedodge_aoe", "@thedodge_aoe"], ["GeneralEnk", "generalenktv", "@GeneralEnk"], ["Blink", "blinkaoe", "@blinkaoe"],
+    ["Pituh", "pituhaoe"], ["RodrigoOBOMM", "rodrigoobomm"], ["Jubileu", "jubileuaoe", "@jubileuaoe"], ["Seggaty", "seggaty", "@seggaty"],
+    ["GomesBRT", "gomesbrt", "@Gomesbrt"], ["ggui", "ggui___"], ["Nicolau Mendes", "nicolaumendes"],
+    ["SS_Acheroniano", "ss_acheroniano", "@Acheroniano"], ["Pertubado", "pertubadoaoe"], ["ograndetv", "ograndetv"], ["Onimaru", "teamonimaru", "@OnimaruEsports"]
   ],
 
   coach: {

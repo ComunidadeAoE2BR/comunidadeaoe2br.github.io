@@ -74,7 +74,6 @@ window.I18N = {
 "🟢 Chamar o Marcio no WhatsApp": "🟢 Escribir a Marcio por WhatsApp",
 "💬 Ver os planos no Discord": "💬 Ver los planes en Discord",
 "Os detalhes estão no Discord, no canal": "Los detalles están en el Discord, en el canal",
-"Ranking e partidas via aoe2companion · atualizações de ageofempires.com · lives consultadas na Twitch.": "Ranking y partidas vía aoe2companion · actualizaciones de ageofempires.com · directos consultados en Twitch.",
 "Projeto de fãs, feito pela comunidade. Age of Empires é marca da Microsoft; sem vínculo oficial.": "Proyecto de fans, hecho por la comunidad. Age of Empires es marca de Microsoft; sin vínculo oficial.",
 "__titulo": "AoE2 BR · Comunidad brasileña de Age of Empires II",
 "__descricao": "Ranking BR y mundial de AoE2 en vivo, brasileños jugando ahora, streamers BR, clanes, builds paso a paso y coach de Marcio_RTS.",
@@ -673,5 +672,11 @@ window.I18N = {
 "Não consegui abrir esta página.": "No pude abrir esta página.",
 "Tecnologias únicas": "Tecnologías únicas",
 "Bônus da civilização": "Bonificaciones de la civilización",
-"Bônus de time": "Bonificación de equipo"
+"Bônus de time": "Bonificación de equipo",
+"Ranking e partidas via aoe2companion · atualizações de ageofempires.com · lives consultadas na Twitch e no YouTube.": "Ranking y partidas vía aoe2companion · actualizaciones de ageofempires.com · directos consultados en Twitch y YouTube.",
+"Abrir na Twitch": "Abrir en Twitch",
+"Abrir no YouTube": "Abrir en YouTube",
+"Ao vivo em": "En directo en",
+"Também em": "También en",
+"Offline agora ({n})": "Desconectados ahora ({n})"
 };

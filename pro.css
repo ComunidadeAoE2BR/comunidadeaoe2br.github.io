@@ -223,17 +223,35 @@ tr.eu .av { border-color: var(--ac); }
 
 /* ---------- lives ---------- */
 .lives { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
-.live { display: flex; gap: 12px; align-items: center; padding: 12px; border-radius: 14px; background: var(--sup); border: 1px solid var(--linha); text-decoration: none; color: var(--tx) !important; }
+.live { display: flex; gap: 12px; align-items: flex-start; padding: 12px; border-radius: 14px; background: var(--sup); border: 1px solid var(--linha); color: var(--tx); }
 .live:hover { border-color: var(--linha2); background: var(--hv); }
-.live img { width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--vivo); background: #000; flex: none; }
-.live .canal { font-weight: 600; display: block; }
+.live a { text-decoration: none; }
+.live img { width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--vivo); background: #000; flex: none; display: block; }
+.live-tx { min-width: 0; flex: 1; }
+.live .canal { font-weight: 600; display: block; color: var(--tx) !important; }
 .live .titulo { font-size: 12.5px; color: var(--tx2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .badge-on { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .05em; color: #fff; background: var(--vivo); padding: 1px 6px; border-radius: 4px; margin-left: 6px; vertical-align: 1px; }
+/* botões de plataforma: roxo = Twitch, vermelho = YouTube. Cheio = ao vivo ali; contorno = só o canal */
+.pls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; }
+.pls-rot { font-size: 11px; color: var(--tx2); margin-right: 2px; }
+.pls-2 { margin-top: 5px; }
+.pls-2 .pl { font-size: 11px; padding: 2px 8px 2px 6px; }
+.pl { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700; padding: 4px 10px 4px 8px; border-radius: 999px; border: 1px solid currentColor; transition: transform .15s, filter .15s; }
+.pl svg, .mini-pl svg { width: 14px; height: 14px; flex: none; }
+.pl:hover { transform: translateY(-1px); filter: brightness(1.15); }
+.pl-tw { color: #b58cff !important; }
+.pl-yt { color: #ff5a5a !important; }
+.pl.ao.pl-tw { background: #9146ff; border-color: #9146ff; color: #fff !important; }
+.pl.ao.pl-yt { background: #e62117; border-color: #e62117; color: #fff !important; }
+.pl:not(.ao) { opacity: .8; font-weight: 600; }
 .offline { margin-top: 16px; }
 .offline summary { cursor: pointer; font-weight: 600; font-size: 14px; color: var(--tx2); }
-.lives.mini { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 4px; margin-top: 10px; }
-.lives.mini a { display: flex; gap: 8px; align-items: center; font-size: 13.5px; color: var(--tx2) !important; text-decoration: none; padding: 6px; border-radius: 8px; }
-.lives.mini a:hover { background: var(--hv); color: var(--tx) !important; }
+.lives.mini { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 4px; margin-top: 10px; }
+.off-item { display: flex; gap: 8px; align-items: center; font-size: 13.5px; color: var(--tx2); padding: 6px; border-radius: 8px; }
+.off-item:hover { background: var(--hv); color: var(--tx); }
+.off-nome { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mini-pl { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; border: 1px solid currentColor; opacity: .7; text-decoration: none; }
+.mini-pl:hover { opacity: 1; }
 .lives.mini img { width: 24px; height: 24px; border-radius: 50%; filter: grayscale(1); opacity: .75; }
 
 /* ---------- clãs ---------- */
