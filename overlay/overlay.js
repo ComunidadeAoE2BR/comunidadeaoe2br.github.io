@@ -31,7 +31,7 @@
   const FILAS = { rm_1v1: "RANQUEADA 1V1", ew_1v1: "EMPIRE WARS 1V1", rm_team: "RANQUEADA TG", ew_team: "EMPIRE WARS TG", unranked: "PARTIDA SEM RANKING" };
 
   async function pegar(url) {
-    const r = await fetch(url, { cache: "no-store" });
+    const r = await fetch(url, { cache: "no-store", signal: AbortSignal.timeout(10000) });
     if (!r.ok) throw new Error(`${r.status} ${url}`);
     return r.json();
   }
@@ -312,20 +312,31 @@
 
   // cartão grande só quando o JOGO começa (não na tela de carregamento): o vigia_inicio.py vê o replay começar a
   // crescer e avisa a página pelo OBS (evento "partida-comecou"); o cartão entra ?espera=2 segundos depois.
-  // Sem vigia rodando, entra 25 s depois de a partida aparecer na API (o carregamento leva uns 13 a 20 s).
+  // Sem o aviso do vigia, usa a hora de início da API: medido em 8 a 10/12/2026, ela vem uns 30 s depois de o replay
+  // ser criado, com o jogo já rodando. Espera só até início + 8 s (antes eram 25 s fixos: o cartão atrasava).
   const ESPERA = Number(P.get("espera") ?? 2) * 1000;
-  let pendente = null, tReserva = null, inicioJogo = 0, primeira = true;
+  let pendente = null, tReserva = null, tRapido = null, inicioJogo = 0, primeira = true;
   window.addEventListener("partida-comecou", () => {
     inicioJogo = Date.now();
-    if (pendente) { const f = pendente; pendente = null; clearTimeout(tReserva); setTimeout(f, ESPERA); }
+    if (pendente) { const f = pendente; pendente = null; clearTimeout(tReserva); setTimeout(f, ESPERA); return; }
+    // o jogo começa antes de a API saber da partida: pergunta a cada 3 s por até 1 min, em vez de 12 s
+    clearInterval(tRapido); const antes = atual;
+    tRapido = setInterval(() => { if (atual !== antes || Date.now() - inicioJogo > 60000) clearInterval(tRapido); else checar(); }, 3000);
   });
-  function agendar(f) {
+  function agendar(f, started) {
     clearTimeout(tReserva); pendente = null;
     if (Date.now() - inicioJogo < 60000) { setTimeout(f, Math.max(0, inicioJogo + ESPERA - Date.now())); return; }
-    pendente = f; tReserva = setTimeout(() => { if (pendente) { pendente = null; f(); } }, 25000);
+    const falta = Date.parse(started) + 8000 - Date.now();
+    pendente = f; tReserva = setTimeout(() => { if (pendente) { pendente = null; f(); } }, Math.min(25000, Math.max(0, falta) || 0));
   }
 
+  let checando = false;    // uma consulta por vez (a rápida e a normal podem cair juntas)
   async function checar() {
+    if (checando) return;
+    checando = true;
+    try { await consultar(); } catch (e) { /* tenta de novo na próxima */ } finally { checando = false; }
+  }
+  async function consultar() {
     let m;
     try {
       // última partida de cada conta; a que está em andamento ganha, senão a mais recente
@@ -360,7 +371,7 @@
     atual = chave;
     const vai = () => { if (atual === chave) mostrar(m, meu, deles, h2h, aoVivo); };
     // partida que começou com a página já aberta: espera o jogo começar; página aberta no meio da partida: mostra já
-    if (aoVivo && !eraPrimeira && !DEMO) agendar(vai); else vai();
+    if (aoVivo && !eraPrimeira && !DEMO) agendar(vai, m.started); else vai();
   }
 
   checar();
