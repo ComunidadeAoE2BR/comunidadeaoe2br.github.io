@@ -89,17 +89,32 @@
   const fotos = {};
   let indice = null;
 
-  async function carregarBR() {
-    const todos = [];
-    for (let p = 1; p <= 40; p++) {
-      const d = await pegar(`${API}/leaderboards/rm_1v1?country=br&page=${p}`);
-      todos.push(...d.players);
-      if (d.players.length < d.perPage) break;
-    }
-    await carregarContas();
+  // Antes (até 11/12/2026) as ~17 páginas vinham uma depois da outra e a tabela só aparecia no fim: 6 s ou mais.
+  // Agora: a última lista guardada no aparelho aparece na hora, o top 100 entra assim que a 1ª página chega
+  // e o resto vem em paralelo.
+  const GUARDA_BR = "ranking-br-v1";
+  const numerar = (todos) => { const l = semSmurf(todos); l.forEach((p, i) => { p.rankOriginal = p.rankCountry; p.rankCountry = i + 1; }); return l; };
+  function brGuardado() {
+    try {
+      const g = JSON.parse(localStorage.getItem(GUARDA_BR) || "null");
+      if (g && Date.now() - g.t < 12 * 3600000 && g.l.length) return g;
+    } catch {}
+    return null;
+  }
+  function guardarBR() {
+    const campos = ["profileId", "name", "clan", "country", "rating", "rankCountry", "rankOriginal", "wins", "losses", "streak", "lastMatchTime"];
+    try { localStorage.setItem(GUARDA_BR, JSON.stringify({ t: Date.now(), l: br.map((p) => Object.fromEntries(campos.map((c) => [c, p[c]]))) })); } catch {}
+  }
+  async function carregarBR(aoTop) {
+    const url = (p) => `${API}/leaderboards/rm_1v1?country=br&page=${p}`;
+    const [d] = await Promise.all([pegar(url(1)), carregarContas()]);
+    const paginas = Math.min(40, Math.ceil((d.total || 0) / (d.perPage || 100)));
+    if (aoTop && paginas > 1) { br = numerar(d.players.slice()); aoTop(); }
+    const resto = await emLotes(Array.from({ length: Math.max(0, paginas - 1) }, (_, i) => i + 2), 6, async (p) => (await pegar(url(p))).players);
+    const todos = [...d.players, ...resto.flat()];
     await ligarNovas(todos);
-    br = semSmurf(todos);
-    br.forEach((p, i) => { p.rankOriginal = p.rankCountry; p.rankCountry = i + 1; });
+    br = numerar(todos);
+    guardarBR();
   }
 
   // ---------- smurfs: uma conta por jogador ----------
@@ -304,13 +319,27 @@
     return `<span class="gchip" title="${esc(p.name)} ${titulo}"><b class="gbd ${tipo}">${selo}</b>${esc(p.name)}<i>#${p.rankCountry}</i></span>`;
   }
 
+  function mostrarTopo(total) {
+    const l = br[0];
+    $("#st-lider").textContent = l ? l.name : "–";
+    conta($("#st-rating"), l ? l.rating : 0);
+    if (total) conta($("#st-total"), total);
+  }
+  let primeira = true;
   async function atualizarRanking() {
+    // 1ª vez: o que já está guardado no aparelho aparece antes de tudo
+    if (primeira) {
+      primeira = false;
+      const g = brGuardado();
+      if (g) {
+        br = g.l; mostrarTopo(br.length); desenharRanking(); hojeETicker();
+        $("#rank-hora").textContent = t("Atualizando…");
+      }
+    }
     try {
-      await Promise.all([carregarBR(), recarregarMundo()]);
-      const l = br[0];
-      $("#st-lider").textContent = l ? l.name : "–";
-      conta($("#st-rating"), l ? l.rating : 0);
-      conta($("#st-total"), br.length);
+      const cedo = () => { if (br.length && !$("#tab-rank tbody tr td.pos")) { mostrarTopo(); desenharRanking(); $("#rank-hora").textContent = t("Atualizando…"); } };
+      await Promise.all([carregarBR(cedo), recarregarMundo()]);
+      mostrarTopo(br.length);
       $("#rank-hora").textContent = t("Ao vivo · atualizado às {h} · nova olhada a cada {n} min", { h: hora(), n: S.atualizarRankingMin });
       await desenharRanking();
       await carregarClasDados();

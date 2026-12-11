@@ -761,5 +761,6 @@ window.I18N = {
 "Digite pelo menos 2 letras do nick.": "Takma adın en az 2 harfini yaz.",
 "Procurando…": "Aranıyor…",
 "Não achei esse jogador. Confere o nick do jogo.": "Oyuncu bulunamadı. Oyundaki takma adı kontrol et.",
-"Vistos por último": "Son bakılanlar"
+"Vistos por último": "Son bakılanlar",
+"Atualizando…": "Güncelleniyor…"
 };

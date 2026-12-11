@@ -770,5 +770,6 @@ window.I18N = {
 "Digite pelo menos 2 letras do nick.": "请至少输入昵称的 2 个字符。",
 "Procurando…": "搜索中…",
 "Não achei esse jogador. Confere o nick do jogo.": "未找到该玩家，请核对游戏内昵称。",
-"Vistos por último": "最近查看"
+"Vistos por último": "最近查看",
+"Atualizando…": "正在更新…"
 };

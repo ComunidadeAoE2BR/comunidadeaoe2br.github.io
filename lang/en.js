@@ -742,5 +742,6 @@ window.I18N = {
 "Digite pelo menos 2 letras do nick.": "Type at least 2 letters of the nickname.",
 "Procurando…": "Searching…",
 "Não achei esse jogador. Confere o nick do jogo.": "Player not found. Check the in-game nickname.",
-"Vistos por último": "Recently viewed"
+"Vistos por último": "Recently viewed",
+"Atualizando…": "Updating…"
 };

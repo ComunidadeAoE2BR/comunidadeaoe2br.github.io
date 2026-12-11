@@ -743,5 +743,6 @@ window.I18N = {
 "Digite pelo menos 2 letras do nick.": "Tape au moins 2 lettres du pseudo.",
 "Procurando…": "Recherche…",
 "Não achei esse jogador. Confere o nick do jogo.": "Joueur introuvable. Vérifie le pseudo en jeu.",
-"Vistos por último": "Vus récemment"
+"Vistos por último": "Vus récemment",
+"Atualizando…": "Mise à jour…"
 };

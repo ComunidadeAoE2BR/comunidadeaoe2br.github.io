@@ -759,5 +759,6 @@ window.I18N = {
 "Digite pelo menos 2 letras do nick.": "Gib mindestens 2 Buchstaben des Nicknames ein.",
 "Procurando…": "Suche läuft…",
 "Não achei esse jogador. Confere o nick do jogo.": "Spieler nicht gefunden. Prüfe den Nickname im Spiel.",
-"Vistos por último": "Zuletzt angesehen"
+"Vistos por último": "Zuletzt angesehen",
+"Atualizando…": "Wird aktualisiert…"
 };
