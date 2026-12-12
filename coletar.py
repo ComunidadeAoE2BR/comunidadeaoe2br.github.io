@@ -19,6 +19,7 @@ API = "https://data.aoe2companion.com/api/leaderboards/rm_1v1?country=br&page={}
 MUNDO = "https://data.aoe2companion.com/api/leaderboards/rm_1v1?page={}"
 PERFIL = "https://data.aoe2companion.com/api/profiles/{}"
 MAX_PERFIS = 700
+FOTO_PADRAO = "fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb"   # o "?" da Steam
 UA = {"User-Agent": "marcio-rts-site/1.0"}
 AQUI = pathlib.Path(__file__).resolve().parent
 SNAP = AQUI / "dados" / "snap"
@@ -53,9 +54,18 @@ def contas(ids):
         cache = json.loads(arq.read_text(encoding="utf-8")).get("perfis", {})
     except Exception:
         cache = {}
+    # fotos da Steam (avatarhash) num arquivo à parte: o site lê todas de uma vez em vez de pedir uma por uma
+    # (pedir foto por foto fazia a aoe2companion recusar, 429). "" = sem foto ou foto padrão da Steam.
+    arq_fotos = AQUI / "dados" / "fotos.json"
+    try:
+        fotos = json.loads(arq_fotos.read_text(encoding="utf-8"))
+    except Exception:
+        fotos = {}
     hoje = datetime.now(timezone.utc)
     velho = (hoje - timedelta(days=7)).strftime("%Y-%m-%d")
     fila = [i for i in ids if str(i) not in cache] + [i for i in ids if str(i) in cache and cache[str(i)]["t"] < velho]
+    na_fila = set(fila)
+    fila += [i for i in ids if str(i) not in fotos and i not in na_fila]   # perfis consultados antes das fotos (12/12/2026)
     feitos = 0
     for i in fila[:MAX_PERFIS]:
         try:
@@ -64,6 +74,8 @@ def contas(ids):
             print(f"perfil {i}: {e}")
             break                                   # API reclamando: continua na próxima rodada
         cache[str(i)] = {"t": hoje.strftime("%Y-%m-%d"), "l": [x["profileId"] for x in d.get("linkedProfiles") or []]}
+        a = d.get("avatarhash") or ""
+        fotos[str(i)] = "" if a == FOTO_PADRAO else a
         feitos += 1
         time.sleep(0.7)
     # junta os grupos (union-find)
@@ -83,6 +95,7 @@ def contas(ids):
     lista = sorted(sorted(g) for g in grupos.values() if len(g) > 1)
     arq.write_text(json.dumps({"t": hoje.isoformat(timespec="seconds"), "grupos": lista, "perfis": cache},
                               separators=(",", ":")), encoding="utf-8")
+    arq_fotos.write_text(json.dumps(fotos, separators=(",", ":")), encoding="utf-8")
     print(f"contas: {feitos} perfis consultados, {len(fila) - feitos} na fila, {len(lista)} grupos")
 
 

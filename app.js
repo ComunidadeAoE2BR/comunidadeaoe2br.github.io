@@ -67,14 +67,27 @@
     const ini = esc((String(nome).replace(/^[^|]*\|\s*/, "").replace(/[^\p{L}\p{N}]/gu, "").slice(0, 2) || "?").toUpperCase());
     return `<span class="av av-ini" data-pid="${id}" style="background:${CORES_AV[hashNome(String(nome)) % CORES_AV.length]}">${ini}</span>`;
   }
-  let fila = false;
+  // fotos que a coleta (a cada 3 h) já guardou em dados/fotos.json: uma leitura só, sem pedir foto por foto
+  let fotosEm = 0;
+  async function carregarFotosColeta() {
+    if (Date.now() - fotosEm < 3600000) return;
+    fotosEm = Date.now();
+    try { const f = await pegar("dados/fotos.json"); for (const [id, h] of Object.entries(f)) avs[id] = { h, t: Date.now() }; } catch {}
+  }
+  let fila = false, avPausa = 0;   // avPausa: depois de uma recusa, nenhuma foto nova por 5 min
   async function carregarAvatares() {
     if (fila) return; fila = true;
+    await carregarFotosColeta();
+    $$(".av-ini[data-pid]").forEach((el) => { const id = +el.dataset.pid; if (avs[id] && avs[id].h && avs[id].h !== PADRAO) { const nome = el.closest("tr,.jog")?.querySelector("a")?.textContent || ""; el.outerHTML = avatar(id, nome); } });
+    if (Date.now() < avPausa) { fila = false; return; }
     const agora = Date.now();
     const ids = [...new Set($$(".av[data-pid]").map((e) => +e.dataset.pid))].filter((id) => !avs[id] || agora - avs[id].t > 3 * 86400000);
-    await emLotes(ids, 4, async (id) => {
+    // a aoe2companion recusa (429, às vezes sem CORS, e aí o fetch só falha) quando pede foto demais: para a fila na 1ª falha e tenta de novo daqui a 30 min
+    let recusou = false;
+    await emLotes(ids.slice(0, 60), 3, async (id) => {
+      if (recusou) return;
       try { const d = await pegar(`${API}/profiles/${id}`); avs[id] = { h: d.avatarhash || "", t: Date.now() }; }
-      catch { return; }
+      catch { recusou = true; avPausa = Date.now() + 5 * 60000; avs[id] = { h: (avs[id] && avs[id].h) || "", t: Date.now() - 3 * 86400000 + 30 * 60000 }; return; }
       $$(`.av[data-pid="${id}"]`).forEach((el) => { const nome = el.closest("tr,.jog")?.querySelector("a")?.textContent || ""; el.outerHTML = avatar(id, nome); });
     });
     try { localStorage.setItem(AVP, JSON.stringify(avs)); } catch {}
@@ -138,11 +151,12 @@
   // contas do ranking que o robô ainda não conhece (entraram depois da última coleta): pergunta à aoe2companion
   async function ligarNovas(lista) {
     const faltam = lista.filter((p) => !conhecidos.has(p.profileId) && !extras.has(p.profileId)).slice(0, 20);
-    if (!faltam.length) return;
-    await Promise.all(faltam.map(async (p) => {
+    if (!faltam.length || Date.now() < avPausa) return;
+    await emLotes(faltam, 4, async (p) => {
+      if (Date.now() < avPausa) return;
       try { const d = await pegar(`${API}/profiles/${p.profileId}`); extras.set(p.profileId, (d.linkedProfiles || []).map((x) => x.profileId)); }
-      catch {}
-    }));
+      catch { avPausa = Date.now() + 5 * 60000; }   // recusou: para tudo que pede perfil por 5 min
+    });
     aplicarExtras();
   }
   async function carregarContas() {
@@ -451,29 +465,46 @@
   const ytCanal = (yt) => yt.startsWith("@") ? `https://www.youtube.com/${yt}` : `https://www.youtube.com/channel/${yt}`;
   const ICO_TW = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.3 2 3 5.4v13.7h4.7V22h2.6l2.6-2.9h3.8L22 14V2H4.3Zm15.9 11.1-3 3h-4.7l-2.6 2.6v-2.6H6V3.8h14.2v9.3ZM17.2 7h-1.8v5.2h1.8V7Zm-4.8 0h-1.8v5.2h1.8V7Z"/></svg>`;
   const ICO_YT = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>`;
+  // Lives: o último resultado fica guardado no aparelho e aparece na hora; quem está ao vivo entra assim que é
+  // conferido (a decapi leva uns 4 s por canal no navegador, e a lista inteira passava de 30 s).
+  const GUARDA_LIVES = "lives-v1";
+  let livesPrimeira = true;
   async function atualizarLives() {
     if (!visivel() && $("#lista-lives").children.length) return;
+    if (livesPrimeira) {
+      livesPrimeira = false;
+      try { const g = JSON.parse(localStorage.getItem(GUARDA_LIVES) || "null"); if (g && Date.now() - g.t < 30 * 60000) desenharLives(g.res, true); } catch {}
+    }
     const ytVivos = livesYT();
-    const res = await emLotes(S.streamers, 6, async ([nome, c, yt]) => {
+    const parcial = [];
+    const res = await emLotes(S.streamers, 8, async ([nome, c, yt]) => {
       try {
         const up = await texto(`${DEC}/uptime/${c}`);
         const on = !!up && !/offline|not found|error|invalid/i.test(up);
         if (!avTw[c]) { const a = await texto(`${DEC}/avatar/${c}`).catch(() => ""); if (/^https:\/\//.test(a)) avTw[c] = a; }
         let titulo = "", jogo = "";
-        if (on) [titulo, jogo] = await Promise.all([texto(`${DEC}/title/${c}`), texto(`${DEC}/game/${c}`)]);
+        if (on) {
+          [titulo, jogo] = await Promise.all([texto(`${DEC}/title/${c}`), texto(`${DEC}/game/${c}`)]);
+          parcial.push({ nome, c, yt, on, titulo, jogo });
+          if (!$("#lista-lives .live")) desenharLives(parcial, true);   // o 1º ao vivo já aparece
+        }
         return { nome, c, yt, on, titulo, jogo };
       } catch { return { nome, c, yt, on: false }; }
     });
     const ytv = await ytVivos;
     res.forEach((r) => { r.ytLive = ytv[r.c] || null; r.vivo = r.on || !!r.ytLive; });
-    try { localStorage.setItem(AV_KEY, JSON.stringify(avTw)); } catch {}
+    try { localStorage.setItem(AV_KEY, JSON.stringify(avTw)); localStorage.setItem(GUARDA_LIVES, JSON.stringify({ t: Date.now(), res })); } catch {}
+    desenharLives(res);
+  }
+  function desenharLives(res, provisorio) {
+    res.forEach((r) => { if (r.vivo === undefined) r.vivo = !!r.on; });
     const aoe = (r) => /age of empires ii|age of empires 2|aoe ?2/i.test(`${r.jogo || ""} ${r.ytLive?.titulo || ""}`) ? 1 : 0;
     const vivos = res.filter((r) => r.vivo).sort((a, b) => ((b.c === "marcio_rts") - (a.c === "marcio_rts")) || (aoe(b) - aoe(a)));
     const off = res.filter((r) => !r.vivo);
     const img = (c) => esc(avTw[c] || "img/selo.png");
     const btTw = (r, ao) => `<a class="pl pl-tw${ao ? " ao" : ""}" href="https://twitch.tv/${r.c}" target="_blank" rel="noopener" title="${t("Abrir na Twitch")}">${ICO_TW}<span>Twitch</span></a>`;
     const btYt = (r, ao) => `<a class="pl pl-yt${ao ? " ao" : ""}" href="${ao ? `https://www.youtube.com/watch?v=${r.ytLive.video}` : ytCanal(r.yt)}" target="_blank" rel="noopener" title="${t("Abrir no YouTube")}">${ICO_YT}<span>YouTube</span></a>`;
-    $("#lives-hora").innerHTML = `${vivos.length ? `<i class="ponto"></i> ${vivos.length === 1 ? t("1 canal ao vivo agora") : t("{n} canais ao vivo agora", { n: vivos.length })}` : t("Ninguém da lista ao vivo agora")} · ${t("conferido às {h}, a cada {n} min", { h: hora(), n: S.atualizarLivesMin })}`;
+    $("#lives-hora").innerHTML = provisorio ? `${vivos.length ? `<i class="ponto"></i> ` : ""}${t("Atualizando…")}` : `${vivos.length ? `<i class="ponto"></i> ${vivos.length === 1 ? t("1 canal ao vivo agora") : t("{n} canais ao vivo agora", { n: vivos.length })}` : t("Ninguém da lista ao vivo agora")} · ${t("conferido às {h}, a cada {n} min", { h: hora(), n: S.atualizarLivesMin })}`;
     $("#lista-lives").innerHTML = vivos.length ? vivos.map((r, i) => {
       const principal = r.on ? `https://twitch.tv/${r.c}` : `https://www.youtube.com/watch?v=${r.ytLive.video}`;
       const sub = r.on ? `${esc(r.jogo)} · ${esc(r.titulo)}` : esc(r.ytLive.titulo);
@@ -487,6 +518,7 @@
         <span class="pls"><span class="pls-rot">${t("Ao vivo em")}</span>${botoes}</span>${extras ? `<span class="pls pls-2"><span class="pls-rot">${t("Também em")}</span>${extras}</span>` : ""}</div></div>`;
     }).join("")
       : `<div class="vazio">${t("Ninguém da lista ao vivo por enquanto. Cola no Discord pra ser avisado quando alguém abrir live.")}</div>`;
+    if (provisorio && !off.length) return;   // a lista de offline só muda quando a conferência termina
     $("#off-resumo").textContent = t("Offline agora ({n})", { n: off.length });
     $("#lista-off").innerHTML = off.map((r) => `<div class="off-item"><img src="${img(r.c)}" alt="" loading="lazy"><span class="off-nome">${esc(r.nome)}</span>
       <a class="mini-pl pl-tw" href="https://twitch.tv/${r.c}" target="_blank" rel="noopener" title="${t("Abrir na Twitch")}">${ICO_TW}</a>${r.yt ? `<a class="mini-pl pl-yt" href="${ytCanal(r.yt)}" target="_blank" rel="noopener" title="${t("Abrir no YouTube")}">${ICO_YT}</a>` : ""}</div>`).join("");
