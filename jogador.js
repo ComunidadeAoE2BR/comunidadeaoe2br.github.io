@@ -110,6 +110,7 @@
   const apelido = (n) => { const m = String(n || "").match(/\(([^()]+)\)\s*$/); return (m ? m[1] : n || "").trim(); };
   async function carregarContas() {
     const S = window.SITE || {}, sep = new Set((S.contas?.separadas || []).map(Number));
+    if ((S.contas?.ocultar || []).map(Number).includes(ID)) return;   // conta escondida: o perfil dela não mostra as outras
     const c = new Map();
     for (const x of perfil.linkedProfiles || []) c.set(x.profileId, { id: x.profileId, nome: apelido(x.name), jogos: +x.games || 0 });
     // conta acertada à mão no config: vale só a lista de lá (o grupo automático pode trazer gente de fora)

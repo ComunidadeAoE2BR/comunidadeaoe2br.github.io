@@ -30,7 +30,7 @@ window.SITE = {
     },
     separadas: [],
     // nunca aparecem na caixa "Outras contas" do perfil (contas antigas sem vínculo; dono, 14/12/2026)
-    ocultar: [230085, 10501577, 21885925, 22114792, 26179861, 25259753, 25621898],
+    ocultar: [230085, 10501577, 21885925, 22114792, 26179861, 25259753, 25621898, 26367434],
   },
   brasoes: {
     GAX: "img/clas/gax.png",
