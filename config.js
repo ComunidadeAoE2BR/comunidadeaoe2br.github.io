@@ -29,6 +29,8 @@ window.SITE = {
       6879043: [26418200, 8733173, 24062284, 17851958, 22111267, 13428181, 15748577],   // Ry4n é a principal; RapTor (rating maior) e as outras ligadas são smurf (dono, 09/12/2026)
     },
     separadas: [],
+    // nunca aparecem na caixa "Outras contas" do perfil (contas antigas sem vínculo; dono, 14/12/2026)
+    ocultar: [230085, 10501577, 21885925, 22114792, 26179861, 25259753, 25621898],
   },
   brasoes: {
     GAX: "img/clas/gax.png",

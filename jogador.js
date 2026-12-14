@@ -112,16 +112,21 @@
     const S = window.SITE || {}, sep = new Set((S.contas?.separadas || []).map(Number));
     const c = new Map();
     for (const x of perfil.linkedProfiles || []) c.set(x.profileId, { id: x.profileId, nome: apelido(x.name), jogos: +x.games || 0 });
-    try {
+    // conta acertada à mão no config: vale só a lista de lá (o grupo automático pode trazer gente de fora)
+    let mao = null;
+    for (const [prin, outras] of Object.entries(S.contas?.principal || {})) {
+      const ids = [Number(prin), ...outras.map(Number)];
+      if (ids.includes(ID)) mao = ids;
+    }
+    if (mao) { c.clear(); mao.forEach((id) => c.set(id, { id })); }
+    else try {
       const d = await pegar("dados/contas.json");
       const g = (d.grupos || []).find((x) => x.includes(ID));
       if (g && !sep.has(ID)) g.forEach((id) => { if (!c.has(id)) c.set(id, { id }); });
     } catch {}
-    for (const [prin, outras] of Object.entries(S.contas?.principal || {})) {
-      const ids = [Number(prin), ...outras.map(Number)];
-      if (ids.includes(ID)) ids.forEach((id) => { if (!c.has(id)) c.set(id, { id }); });
-    }
-    c.delete(ID); sep.forEach((id) => c.delete(id));
+    const lnk = new Map((perfil.linkedProfiles || []).map((x) => [x.profileId, x]));
+    for (const x of c.values()) { const l = lnk.get(x.id); if (l) Object.assign(x, { nome: apelido(l.name), jogos: +l.games || 0 }); }
+    c.delete(ID); sep.forEach((id) => c.delete(id)); (S.contas?.ocultar || []).forEach((id) => c.delete(Number(id)));
     if (c.size) {
       try {   // rating 1v1 e posição no Brasil: última foto do ranking (a cada 3 h)
         const ind = await pegar("dados/indice.json");
