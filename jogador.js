@@ -103,8 +103,49 @@
       <p class="nota jg-obs">${t("O replay vem do servidor oficial do jogo, num .zip com o .aoe2record dentro: é só descompactar na pasta savegame. Replay muito antigo pode não estar mais lá.")}</p>`;
   }
 
+  // ---------------------------------------------------------------- outras contas do mesmo jogador (smurfs)
+  // Junta: as contas que a aoe2companion liga a este perfil (linkedProfiles), o grupo do site (dados/contas.json, o mesmo
+  // que esconde smurf no ranking) e as correções à mão do config.js. Rating e posição BR vêm da última foto do ranking.
+  let contas = null;
+  const apelido = (n) => { const m = String(n || "").match(/\(([^()]+)\)\s*$/); return (m ? m[1] : n || "").trim(); };
+  async function carregarContas() {
+    const S = window.SITE || {}, sep = new Set((S.contas?.separadas || []).map(Number));
+    const c = new Map();
+    for (const x of perfil.linkedProfiles || []) c.set(x.profileId, { id: x.profileId, nome: apelido(x.name), jogos: +x.games || 0 });
+    try {
+      const d = await pegar("dados/contas.json");
+      const g = (d.grupos || []).find((x) => x.includes(ID));
+      if (g && !sep.has(ID)) g.forEach((id) => { if (!c.has(id)) c.set(id, { id }); });
+    } catch {}
+    for (const [prin, outras] of Object.entries(S.contas?.principal || {})) {
+      const ids = [Number(prin), ...outras.map(Number)];
+      if (ids.includes(ID)) ids.forEach((id) => { if (!c.has(id)) c.set(id, { id }); });
+    }
+    c.delete(ID); sep.forEach((id) => c.delete(id));
+    if (c.size) {
+      try {   // rating 1v1 e posição no Brasil: última foto do ranking (a cada 3 h)
+        const ind = await pegar("dados/indice.json");
+        const f = await pegar(`dados/snap/${ind[ind.length - 1]}.json`);
+        for (const r of f.p) { const x = c.get(r[0]); if (x) Object.assign(x, { nome: x.nome || r[1], rating: r[3], posBR: r[4] }); }
+      } catch {}
+      // conta sem nome ainda (veio só do grupo): pergunta à aoe2companion, poucas por vez
+      const semNome = [...c.values()].filter((x) => !x.nome).slice(0, 8);
+      await Promise.all(semNome.map(async (x) => {
+        try { const d = await pegar(`${API}/profiles/${x.id}`); x.nome = d.name; x.jogos = +d.games || 0;
+          const r = (d.leaderboards || []).find((l) => l.leaderboardId === "rm_1v1"); if (r && !x.rating) x.rating = r.rating; } catch {}
+      }));
+    }
+    contas = [...c.values()].filter((x) => x.nome).sort((a, b) => (b.rating || 0) - (a.rating || 0) || (b.jogos || 0) - (a.jogos || 0));
+    desenhar();
+  }
+  function blocoContas() {
+    if (!contas || !contas.length) return "";
+    return `<div class="jg-contas"><span class="jg-contas-t">${contas.length === 1 ? t("Outra conta deste jogador") : t("Outras contas deste jogador ({n})", { n: contas.length })}</span>
+      <div class="jg-contas-l">${contas.map((x) => `<a class="jg-conta" href="${linkJ(x.id)}"><b>${esc(x.nome)}</b>${x.rating ? `<small>${nf(x.rating)}${x.posBR ? ` · ${t("#{n} no Brasil", { n: nf(x.posBR) })}` : ""}</small>` : x.jogos ? `<small>${t("{n} partidas", { n: nf(x.jogos) })}</small>` : ""}</a>`).join("")}</div></div>`;
+  }
+
   function desenhar() {
-    raiz.innerHTML = `${topo()}${blocoHoje()}<h2 class="jg-h2">${t("Partidas")}</h2>${lista()}`;
+    raiz.innerHTML = `${topo()}${blocoContas()}${blocoHoje()}<h2 class="jg-h2">${t("Partidas")}</h2>${lista()}`;
   }
 
   async function mais() {
@@ -134,6 +175,7 @@
     } catch {
       raiz.innerHTML = `<p class="nota">${t("Não deu pra carregar esse jogador agora. Tenta de novo daqui a pouco.")}</p>`; return;
     }
+    carregarContas();
     await mais();
     // partidas de hoje costumam caber nas primeiras 20; se o dia foi longo, puxa mais uma página
     if (!acabou && partidas.length && hoje(partidas[partidas.length - 1].started)) await mais();

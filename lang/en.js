@@ -743,5 +743,7 @@ window.I18N = {
 "Procurando…": "Searching…",
 "Não achei esse jogador. Confere o nick do jogo.": "Player not found. Check the in-game nickname.",
 "Vistos por último": "Recently viewed",
-"Atualizando…": "Updating…"
+"Atualizando…": "Updating…",
+"Outra conta deste jogador": "Other account of this player",
+"Outras contas deste jogador ({n})": "Other accounts of this player ({n})"
 };

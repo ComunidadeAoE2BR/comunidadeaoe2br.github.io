@@ -765,5 +765,7 @@ window.I18N = {
 "Procurando…": "搜尋中…",
 "Não achei esse jogador. Confere o nick do jogo.": "找不到該玩家，請確認遊戲內暱稱。",
 "Vistos por último": "最近查看",
-"Atualizando…": "正在更新…"
+"Atualizando…": "正在更新…",
+"Outra conta deste jogador": "該玩家的其他帳號",
+"Outras contas deste jogador ({n})": "該玩家的其他帳號（{n}）"
 };

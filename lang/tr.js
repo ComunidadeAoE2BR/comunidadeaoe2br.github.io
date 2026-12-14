@@ -762,5 +762,7 @@ window.I18N = {
 "Procurando…": "Aranıyor…",
 "Não achei esse jogador. Confere o nick do jogo.": "Oyuncu bulunamadı. Oyundaki takma adı kontrol et.",
 "Vistos por último": "Son bakılanlar",
-"Atualizando…": "Güncelleniyor…"
+"Atualizando…": "Güncelleniyor…",
+"Outra conta deste jogador": "Bu oyuncunun diğer hesabı",
+"Outras contas deste jogador ({n})": "Bu oyuncunun diğer hesapları ({n})"
 };
