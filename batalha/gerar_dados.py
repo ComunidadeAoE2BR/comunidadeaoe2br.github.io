@@ -5,8 +5,11 @@
 - Qual melhoria vale pra qual unidade: a cláusula "Upgrades: ..." da descrição oficial da unidade.
 - Bônus de combate das civs: o texto oficial de cada civ, à mão em REGRAS (só o que dá pra simular).
 - Desconto de custo das civs: reaproveita calc/dados.js (mesmas regras da calculadora de aldeões).
-Ressalva: o jogo guarda um bloco de stats por unidade, o da primeira era dela (Scout Cavalry ganha
-+2 de ataque na Feudal e isso não está nos dados).
+Ressalva: o aoe2techtree guarda um bloco de stats por unidade, o da primeira era dela. O que muda ao passar
+de era (Scout Cavalry, Camel Scout, Serjeant, Eagle Scout) está em ERA, e os efeitos especiais (Konnik que
+segue a pé, atropelamento, carga, flechas extras...) em ESP: os dois conferidos em 18/12/2026 no arquivo do
+jogo instalado (empires2_x2_p1.dat, lido com genieutils-py); o que não fica lá vem da ficha da unidade na
+Age of Empires Wiki (marcado com "wiki").
 Rodar: python batalha/gerar_dados.py
 """
 import sys, json, io, os, re
@@ -42,17 +45,35 @@ MELH = {
     437: {"n": "Thumb Ring", "acc": 100, "cad": 0.15},  # Archery Units attack +15% faster; 100% accuracy
     436: {"n": "Parthian Tactics", "am": 1, "ap": 2, "vs": [[27, 2]]},  # +1/+2 armor; +2 vs Spearman-line
     875: {"n": "Gambesons", "ap": 1},            # Militia-line ... +1 pierce armor
+    377: {"n": "Siege Engineers", "rng": 1},     # Ranged Siege Weapons +1 range
 }
 
 def classes(u):
     return {a["Class"] for a in u.get("Armours", [])}
 
+# unidades sem descrição oficial nos dados: melhorias à mão
+MEL_MAO = {
+    1759: [199, 200, 201, 211, 212, 219, 47, 39, 435, 437, 436], 1761: [199, 200, 201, 211, 212, 219, 47, 39, 435, 437, 436],  # Ratha à distância
+    1252: [67, 68, 75, 74, 76, 77, 215], 1253: [67, 68, 75, 74, 76, 77, 215],                    # Konnik a pé: infantaria
+}
+# onde a descrição oficial não bate com o efeito da tecnologia no arquivo do jogo (.dat, conferido em 18/12/2026)
+SEM_CHEMISTRY = {36, 1709, 1704, 1706, 1904, 1907, 1001, 1003}
+MEL_MAIS = {873: [436], 875: [436], 1010: [436], 1012: [436], 2700: [436], 2701: [436], 8: [437], 530: [437],
+            827: [435, 436], 829: [435, 436], 1013: [67, 68, 75, 215], 1015: [67, 68, 75, 215],
+            2569: [39, 435, 436], 2571: [39, 435, 436], 2566: [81, 82, 80, 39, 435], 2568: [81, 82, 80, 39, 435], 1793: [875]}
 def melhorias_da(uid, u):
+    if uid in MEL_MAO: return MEL_MAO[uid]
+    return [m for m in melhorias_texto(uid, u) if not (m == 47 and uid in SEM_CHEMISTRY)] + MEL_MAIS.get(uid, [])
+def melhorias_texto(uid, u):
     """Lê 'Upgrades: attack, armor (Blacksmith); speed, HP, to Cavalier (Stable); ...' da descrição oficial."""
     txt = re.sub(r"\s+", " ", d.description("Unit", uid) or "")
     m = re.search(r"Upgrades?: (.*?)(?:‹|$)", txt)
     if not m: return []
-    cl = classes(u); rng = u.get("Range", 0) > 0; gun = 23 in cl
+    cl = classes(u); rng = u.get("Range", 0) > 0
+    # quem decide a melhoria é a classe, não o alcance: Throwing Axeman, Mameluke e Steppe Lancer batem de longe
+    # com ataque corpo a corpo (Forging) e usam a armadura da classe deles (infantaria ou cavalaria)
+    corpo = not any(a["Class"] == 3 and a["Amount"] > 0 for a in u["Attacks"])
+    armadura = [211, 212, 219] if 15 in cl else [81, 82, 80] if cl & {8, 30, 5} else [74, 76, 77] if 1 in cl else []
     out = []
     for parte in m.group(1).split(";"):
         mm = re.match(r"\s*(.*?)\s*\(([^)]+)\)", parte)
@@ -60,16 +81,12 @@ def melhorias_da(uid, u):
         itens = [x.strip().lower() for x in mm.group(1).split(",")]; pred = mm.group(2).strip()
         for it in itens:
             if pred == "Blacksmith":
-                if it == "attack": out += [199, 200, 201] if rng and not gun else [67, 68, 75]
-                elif it in ("armor", "armour"):
-                    if rng: out += [211, 212, 219]
-                    elif cl & {8, 30, 5}: out += [81, 82, 80]
-                    elif 1 in cl: out += [74, 76, 77]
+                if it == "attack": out += [67, 68, 75] if corpo else [199, 200, 201]
+                elif it in ("armor", "armour", "pierce armor"): out += armadura
                 elif it == "range": pass                      # vem junto do ataque (Fletching etc.)
-                elif it in ("pierce armor",):
-                    out += [211, 212, 219] if rng else ([81, 82, 80] if cl & {8, 30, 5} else [74, 76, 77])
             elif pred == "University":
                 if it == "attack" and rng: out += [47]
+                elif it == "range": out += [377]              # Siege Engineers
             elif pred in ("Stable", "Archery Range", "Castle", "Barracks"):
                 if it == "hp": out += [435]
                 elif it == "speed": out += [39] if cl & {8, 30, 5, 28} else [215]
@@ -90,7 +107,7 @@ LINHA = {
 def pe_arq(uid, u):
     cl = classes(u); return 15 in cl and not cl & {28, 38, 23}
 def montado(uid, u): return bool(classes(u) & {8, 30})
-def cav(uid, u): return 8 in classes(u) and u.get("Range", 0) == 0
+def cav(uid, u): return 8 in classes(u) and not classes(u) & {15, 20, 28}
 def inf(uid, u): return 1 in classes(u)
 def soldado(uid, u): return True
 def ids(*nomes):
@@ -144,12 +161,65 @@ REGRAS = [
     ("Wei", cav, "vs:20", [2, 2, 2, 2]),
     ("Wu", inf, "regen", [0, 10, 15, 30]),
 ]
-FORA = ("Atropelamento (trample), dano em área, carga, elevação, Shield Wall, regeneração em combate dos "
-        "Khitans, conversão de monge e tecnologias únicas não entram.")
+FORA = ("Elevação, conversão de monge, tecnologias únicas, aura de heróis e do Centurion, fogo no chão do Mounted "
+        "Trebuchet e a troca de modo da Ratha, do War Chariot e do Jian Swordsman não entram.")
+
+# ---- o que muda sozinho ao passar de era (tech "Auto upgrade Scout", Castle Age e "Upgrade Eagle in Age3" no .dat)
+SERJ = [3, {"hp": 25, "atk": [[4, 3]], "arm": [[4, 2], [3, 1]]}]
+ERA = {448: [2, {"vel": .35, "atk": [[4, 2]]}], 1755: [2, {"vel": .25, "atk": [[4, 3], [8, 4], [16, 2], [30, 2]]}],
+       1658: SERJ, 1660: SERJ, 751: [3, {"atk": [[4, 3], [8, 2], [16, 1], [30, 1]]}]}
+
+# ---- efeitos especiais por unidade (motor.js explica cada um)
+def area(r, pct, forma="volta", cai=0, amigo=0): return {"r": r, "pct": pct, "forma": forma, "cai": cai, "amigo": amigo}
+def esp(ids_, **k):
+    for i in ids_: ESP.setdefault(i, {}).update(k)
+ESP = {}
+esp([1225, 1254], pe=1252); esp([1227, 1255], pe=1253)                       # caiu do cavalo: segue a pé em 3 s (wiki)
+esp([1800, 1802], ignora=3); esp([1234, 1236], ignora=4)                     # ignora armadura, menos de siege
+esp([73], extra={"n": 2, "atk": [[3, 3]]}); esp([559], extra={"n": 4, "atk": [[3, 3]]})          # Chu Ko Nu
+esp([1231], extra={"n": 2, "atk": [[3, 3]]}); esp([1233, 1260], extra={"n": 3, "atk": [[3, 3]]})  # Kipchak
+esp([1704, 1706], extra={"n": 5, "atk": [[11, 3], [3, 3], [17, 3]]})         # Hussite Wagon
+esp([1001], extra={"n": 4}, leque=1); esp([1003], extra={"n": 5}, leque=1)   # Organ Gun: balas iguais, espalhadas
+esp([1962], extra={"n": 4}, passa={"pct": .5, "alvo": 1})                    # War Chariot no modo de 5 tiros
+esp([1968, 1970], extra={"n": 2}, rng=-4)                                    # Fire Archer contra unidade
+esp([1904], extra={"n": 7}, ignora=4, area=area(1, 1, cai=1, amigo=1)); esp([1907], extra={"n": 9}, ignora=4, area=area(1.25, 1, cai=1, amigo=1))
+for i, r in ((280, 1), (550, 1.25), (588, 1.5), (36, .5), (1709, .7)): esp([i], area=area(r, 1, cai=1, amigo=1))
+esp([1923], area=area(.5, 1, amigo=1)); esp([1911], area=area(.65, 1, amigo=.5))
+esp([279, 542], passa={"pct": .5}); esp([1120, 1122], passa={"pct": .5, "alvo": 1}); esp([1741, 1743], passa={"pct": 1})
+esp([1132, 1134], area=area(.4, .25)); esp([239, 558], area=area(.5, .5))
+esp([1747, 1749], area=area(1, .5, "linha")); esp([2582, 2584], area=area(1, 1, "cone"))
+esp([440], explode=1, area=area(.5, 1)); esp([1263], explode=2, area=area(2, 1, cai=1))          # 2 = explode também ao morrer
+esp([1655], carga={"mais": 20, "t": 40}); esp([1657], carga={"mais": 25, "t": 40})
+esp([1735], carga={"mais": 12, "t": 24, "area": area(.75, .5)}); esp([1737], carga={"mais": 15, "t": 20, "area": area(.75, .5)})
+esp([291, 560], carga={"mais": 1, "t": 30})
+esp([1901], carga={"n": 3, "atk": [[3, 3]], "alc": 4, "t": 30, "puro": 1}); esp([1903], carga={"n": 3, "atk": [[3, 3]], "alc": 5, "t": 30, "puro": 1})
+esp([2705], carga={"n": 1, "atk": [[3, 6], [15, 3]], "alc": 6, "t": 15}); esp([2706], carga={"n": 1, "atk": [[3, 7], [15, 4]], "alc": 6, "t": 12})
+esp([1952], carga={"tiros": 5, "atk": [[3, 1], [27, 4], [1, 1]], "t": 30})
+esp([2569], carga={"mais": 2, "t": 30, "lento": 1}); esp([2571], carga={"mais": 3, "t": 30, "lento": 1})
+esp([1959, 1961], lento=1)                                                   # -15% de velocidade por 10 s (wiki)
+esp([1751], escudo=[5, .25]); esp([1753], escudo=[7, .35]); esp([1908], bloqueia=40); esp([1910], bloqueia=30)
+esp([725, 726], abate={"atk": 1, "hp": 0}); esp([1949, 1951], abate={"atk": 1, "hp": 10})        # até 4 abates (wiki)
+esp([1701, 1703], rasga=1); esp([1920, 1922], sangra=9); esp([2566, 2568], ferido=.15)           # wiki
+esp([2586, 2587], embala=.2); esp([1803, 1805], bando=[38, 283, 569, 1803, 1805]); esp([2562, 2564], vinga=1)  # wiki
+esp([692, 694], regen=40)                                                    # wiki
 
 # ---- unidades e o que cada civ tem
 EXCLUI_CL = {16, 25, 17}            # navios, monges, aríetes
 unidades, civs = {}, {}
+def ficha(uid, u, nome, pred):
+    c = u["Cost"]
+    x = {
+        "n": nome, "b": pred, "hp": u["HP"], "rel": u["ReloadTime"], "del": u.get("AttackDelaySeconds", 0),
+        "rng": u.get("Range", 0), "minr": u.get("MinRange", 0), "vel": u["Speed"], "acc": u.get("AccuracyPercent", 100),
+        "atk": [[a["Class"], a["Amount"]] for a in u["Attacks"] if a["Amount"]],
+        "arm": [[a["Class"], a["Amount"]] for a in u["Armours"]],
+        "area": u.get("BlastWidth", 0) > 0,
+        "f": c.get("Food", 0), "w": c.get("Wood", 0), "g": c.get("Gold", 0), "s": c.get("Stone", 0),
+        "mel": melhorias_da(uid, u),
+    }
+    if uid in ESP: x["esp"] = ESP[uid]
+    if uid in ERA: x["era"] = ERA[uid]
+    return x
 for f in sorted(os.listdir(TREES)):
     t = json.load(io.open(os.path.join(TREES, f), encoding="utf-8"))
     civ = f[:-5].capitalize()
@@ -168,19 +238,13 @@ for f in sorted(os.listdir(TREES)):
         pred = d.display_name("Building", n["building_id"]) or ""
         if uid not in unidades:
             u2 = dict(u, _pred=pred)
-            c = u["Cost"]
-            unidades[uid] = {
-                "n": nome, "b": pred, "hp": u["HP"], "rel": u["ReloadTime"], "del": u.get("AttackDelaySeconds", 0),
-                "rng": u.get("Range", 0), "minr": u.get("MinRange", 0), "vel": u["Speed"], "acc": u.get("AccuracyPercent", 100),
-                "atk": [[a["Class"], a["Amount"]] for a in u["Attacks"] if a["Amount"]],
-                "arm": [[a["Class"], a["Amount"]] for a in u["Armours"]],
-                "area": u.get("BlastWidth", 0) > 0,
-                "f": c.get("Food", 0), "w": c.get("Wood", 0), "g": c.get("Gold", 0), "s": c.get("Stone", 0),
-                "mel": melhorias_da(uid, u),
-                "_u": u2,
-            }
+            unidades[uid] = dict(ficha(uid, u, nome, pred), _u=u2)
         if uid not in [x[0] for x in lst]: lst.append([uid, n.get("age_id") or 1])
     civs[civ] = {"u": lst, "t": tec}
+
+# formas que não se treinam (Konnik a pé): fora de "unidades" pra não virar item nas listas do site
+formas = {uid: ficha(uid, UN[str(uid)], nome, "") for uid, nome in ((1252, "Konnik"), (1253, "Elite Konnik"))}
+assert not set(ESP) - set(unidades), set(ESP) - set(unidades)
 
 # "Sem civ": todas as unidades comuns (sem as únicas, classe 19) na era mais cedo em que aparecem, e todas as melhorias
 gen_u, gen_t = {}, {}
@@ -237,7 +301,7 @@ for lang, cod in LOC.items():
 for tid, m in MELH.items():
     assert m.get("nl", {}).get("en"), ("sem nome em inglês", tid)
 
-saida = {"unidades": unidades, "civs": civs, "melh": MELH, "bonus": bonus, "custo": custo, "fora": FORA,
+saida = {"unidades": unidades, "formas": formas, "civs": civs, "melh": MELH, "bonus": bonus, "custo": custo, "fora": FORA,
          "fonte": "Dados do jogo: aoe2techtree (update 185872)."}
 io.open(os.path.join(R, "dados.js"), "w", encoding="utf-8").write(
     "// gerado por batalha/gerar_dados.py, não editar à mão\nwindow.BATALHA = " + json.dumps(saida, ensure_ascii=False, separators=(",", ":")) + ";\n")

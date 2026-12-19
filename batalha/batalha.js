@@ -36,7 +36,7 @@
   const disponiveis = (civ) => B.civs[civ].u.filter(([, e]) => e <= S.era).map(([u]) => u);
   // melhorias que valem pra esse exército (civ tem, era alcança, alguma unidade usa), na ordem do jogo:
   // Blacksmith (ataque, armaduras), University, Stable, Barracks, Archery Range
-  const ORDEM = [67, 68, 75, 199, 200, 201, 74, 76, 77, 81, 82, 80, 211, 212, 219, 47, 435, 39, 215, 875, 437, 436];
+  const ORDEM = [67, 68, 75, 199, 200, 201, 74, 76, 77, 81, 82, 80, 211, 212, 219, 47, 377, 435, 39, 215, 875, 437, 436];
   function todasDo(ex) {
     const ids = new Set();
     for (const it of ex.itens) for (const id of B.unidades[it.uid].mel) { const e = (B.civs[ex.civ].t || {})[id]; if (e && e <= S.era) ids.add(+id); }
@@ -191,8 +191,9 @@
     const da = M.duelo(a, b), db = M.duelo(b, a);
     const f = (x) => x.toLocaleString("pt-BR", { maximumFractionDigits: 1 });
     const linha = (s, d, o, l) => `<div class="bt-du" style="--cor:${COR[l]}">${icU(s.uid)}<div><b>${esc(s.n)}</b>
-      <span>${t("{d} de dano por golpe no {o}", { d: f(d.dano), o: esc(o.n) })}</span>
-      <span>${t("{g} golpes pra derrubar um ({s} s)", { g: d.golpes, s: f(d.tempo) })}</span>
+      <span>${t("{d} de dano por golpe no {o}", { d: f(d.dano), o: esc(o.n) })}${d.bonus ? ` <em class="bt-bonus">${t("{b} é dano bônus", { b: f(d.bonus) })}</em>` : ""}</span>
+      ${d.carga ? `<span>${t("{d} de dano no primeiro golpe (carga)", { d: f(d.carga) })}</span>` : ""}
+      <span>${d.sacrificio ? t("{g} unidades pra derrubar um (cada uma explode)", { g: d.golpes }) : t("{g} golpes pra derrubar um ({s} s)", { g: d.golpes, s: f(d.tempo) })}${d.duasVidas ? " " + t("contando a cavalo e a pé") : ""}</span>
       <span class="miudo">${t("Vida {hp} · ataque a cada {r} s · alcance {a}", { hp: s.hp, r: f(s.rel), a: f(s.rng) })}</span></div></div>`;
     return `<div class="bt-duelos"><h4>${t("Um contra um")}</h4>${linha(a, da, b, 0)}${linha(b, db, a, 1)}</div>`;
   }
@@ -231,7 +232,8 @@
   }
   const aviso = () => `<details class="bt-aviso"><summary>${t("O que o simulador não mostra")}</summary>
     <p>${t("Os dois exércitos andam um contra o outro em campo plano, sem micro, a 10 tiles de distância. Cada luta acaba em 3 minutos. São 10 lutas com começos um pouco diferentes; a típica é a do meio.")}</p>
-    <p>${t("Entram: stats do jogo, melhorias, bônus de combate das civs e descontos de custo. Não entram: atropelamento (trample), dano em área, carga, elevação, Shield Wall, conversão de monge e tecnologias únicas. Flechas que erram não acertam outra unidade.")}</p>
+    <p>${t("Entram: stats do jogo, melhorias, bônus de combate das civs e descontos de custo. Entram também os efeitos especiais: o Konnik que segue a pé, dano em área, ataque de carga, flechas extras, ataque que ignora armadura e os outros das unidades únicas.")}</p>
+    <p>${t("Não entram: elevação, conversão de monge, tecnologias únicas, heróis e Centurion fortalecendo quem está perto, fogo no chão do Mounted Trebuchet e troca de modo (Ratha, War Chariot, Jian Swordsman). Unidade com alcance mínimo atira mesmo de perto, e flecha que erra não acerta outra unidade.")}</p>
     <p class="miudo">${esc(B.fonte)} ${t("Motor próprio do site.")}</p></details>`;
 
   // ---------------------------------------------------------------- replay no canvas
@@ -250,7 +252,10 @@
     const esc_ = Math.min(W / (x1 - x0), H / (y1 - y0));
     const ox = (W - (x1 - x0) * esc_) / 2, oy = (H - (y1 - y0) * esc_) / 2;
     const px = (x) => ox + (x - x0) * esc_, py = (y) => oy + (y - y0) * esc_;
-    U.forEach((u) => img(u.uid));
+    U.forEach((u) => { img(u.uid); if (u.era) img(u.era.uid); });
+    // Konnik: montado até cair, no chão por 3 s, depois a pé
+    const forma = (u, tt) => u.era && (u.levantou == null || tt < u.levantou) ? u.era : u;
+    const noChao = (u, tt) => u.caiu != null && tt >= u.caiu && (u.levantou == null || tt < u.levantou);
     let f = 0, vel = 1, tocando = true, ultimoT = performance.now();
     const T = run.tiros || [], D = run.danos || [];
     const golpesDe = U.map(() => []); for (const d of D) golpesDe[d[1]].push(d[0]);
@@ -283,19 +288,20 @@
         const morto = u.morreu != null && tt >= u.morreu;
         if (morto && tt >= u.morreu + 0.6) return;
         const [x, y] = pos(i), hp = q[i][2], at = q[i][3];
-        const r = Math.max(5, u.raio * esc_), X = px(x), Y = py(y);
+        const fm = forma(u, tt), r = Math.max(5, fm.raio * esc_), X = px(x), Y = py(y);
         cx.save();
+        const chao = noChao(u, tt); if (chao) cx.globalAlpha = 0.4;
         // morte: some aos poucos e afunda um pouco
         if (morto) { const k = (tt - u.morreu) / 0.6; cx.globalAlpha = 1 - k; cx.translate(X, Y); cx.scale(1 - k * 0.3, 1 - k * 0.3); cx.translate(-X, -Y); }
         cx.fillStyle = COR[u.lado]; cx.beginPath(); cx.arc(X, Y, r + 2, 0, 7); cx.fill();
-        const im = imgs[u.uid];
+        const im = imgs[fm.uid];
         if (im && im.complete && im.naturalWidth) { cx.save(); cx.beginPath(); cx.arc(X, Y, r, 0, 7); cx.clip(); cx.drawImage(im, X - r, Y - r, r * 2, r * 2); cx.restore(); }
         if (morto) { cx.fillStyle = "rgba(120,0,0,.45)"; cx.beginPath(); cx.arc(X, Y, r, 0, 7); cx.fill(); }
         // clarão de quem levou golpe agora
         const g = morto ? -1 : ultimoGolpe(i, tt);
         if (g >= 0 && tt - g < 0.18) { cx.fillStyle = `rgba(255,255,255,${0.55 * (1 - (tt - g) / 0.18)})`; cx.beginPath(); cx.arc(X, Y, r, 0, 7); cx.fill(); }
         if (at && !morto) { cx.strokeStyle = "rgba(255,240,200,.95)"; cx.lineWidth = 2; cx.beginPath(); cx.arc(X, Y, r + 4, 0, 7); cx.stroke(); }
-        if (!morto) {
+        if (!morto && !chao) {
           cx.fillStyle = "rgba(0,0,0,.6)"; cx.fillRect(X - r, Y - r - 6, r * 2, 3);
           cx.fillStyle = hp > 0.5 ? "#7bd88f" : hp > 0.25 ? "#f2c14e" : "#ef5350"; cx.fillRect(X - r, Y - r - 6, r * 2 * hp, 3);
         }

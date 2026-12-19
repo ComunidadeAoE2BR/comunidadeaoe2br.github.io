@@ -76,6 +76,21 @@
   }
 
   // ---------------------------------------------------------------- unidade
+  // classes de armadura do jogo que levam dano bônus
+  const CLASSES = { 1: t("Infantaria"), 5: t("Elefantes"), 8: t("Cavalaria"), 11: t("Construções"), 13: t("Defesas de pedra"), 15: t("Arqueiros"),
+    16: t("Navios"), 17: t("Aríetes"), 19: t("Unidades únicas"), 20: t("Armas de cerco"), 21: t("Construções comuns"), 22: t("Muralhas e portões"),
+    23: t("Unidades de pólvora"), 25: t("Monges"), 26: t("Castelos"), 27: t("Lanceiros"), 28: t("Arqueiros montados"), 29: t("Infantaria de choque"),
+    30: t("Camelos"), 35: "Mamelukes", 37: t("Cerco pesado"), 38: "Skirmishers" };
+  function danoBonus(u) {
+    const l = [], poe = (atk, nota) => { for (const [c, v] of atk || []) if (v > 0 && CLASSES[c]) l.push([c, v, nota]); };
+    poe(u.atk);
+    if (u.era) poe(u.era[1].atk, t("a partir da {e}", { e: era(u.era[0]) }));
+    const e = u.esp || {}, jaTem = (atk) => (atk || []).filter(([c]) => c !== 3 && c !== 4);
+    if (e.carga && e.carga.atk) poe(jaTem(e.carga.atk), t("no ataque de carga"));
+    if (e.extra && e.extra.atk) poe(jaTem(e.extra.atk), t("em cada flecha extra"));
+    const com = l.sort((a, b) => b[1] - a[1]).map(([c, v, nota]) => `<li><b>+${v}</b><span>${t("contra {c}", { c: esc(CLASSES[c]) })}${nota ? `<small>${esc(nota)}</small>` : ""}</span></li>`).join("");
+    return sec(t("Dano bônus"), com ? `<ul class="wk-db">${com}</ul>` : `<p class="miudo">${t("Esta unidade não tem dano bônus contra ninguém.")}</p>`);
+  }
   function stats(u) {
     const at = (c) => (u.atk.find(([k]) => k === c) || [0, 0])[1], ar = (c) => (u.arm.find(([k]) => k === c) || [0, 0])[1];
     const atk = at(4) || at(3);
@@ -91,13 +106,15 @@
     const u = B.unidades[id], n = nome(u.n), tx = await texto("unidade", id);
     document.title = `${n} · AoE2 BR`;
     const quem = CIVS.filter((c) => B.civs[c].u.some(([x]) => x === +id)).sort((a, b) => ordena(nome(a), nome(b)));
-    const e = quem.length ? Math.min(...quem.map((c) => B.civs[c].u.find(([x]) => x === +id)[1])) : 0;
+    const eras = quem.map((c) => B.civs[c].u.find(([x]) => x === +id)[1]), vezes = (x) => eras.filter((y) => y === x).length;
+    const e = eras.length ? eras.reduce((m, x) => (vezes(x) > vezes(m) ? x : m)) : 0;      // a era da maioria (Armenians têm Pikeman já na Feudal)
     const b = tx ? blocosTexto(tx.d, tx.ingles) : null;
     raiz.innerHTML = `<div class="wk-topo"><img class="wk-ic wk-ic-u" src="calc/img/u/${id}.webp" alt="">
       <div class="wk-nome"><p class="olho">${esc(nome(u.b))}${e ? " · " + esc(era(e)) : ""}${unica(id) ? " · " + t("Unidade única") : ""}</p><h1>${esc(n)}</h1>
       <a class="wk-voltar" href="unidades.html">← ${t("Todas as unidades")}</a></div>
       <a class="btn btn-ouro" href="batalha.html?u=${id}${quem.length === 1 ? "&c=" + quem[0].toLowerCase() : ""}">${t("Testar no simulador")}</a></div>
       ${stats(u)}
+      ${danoBonus(u)}
       ${sec(t("Quem tem ({n} de {t})", { n: quem.length, t: CIVS.length }), `<div class="wk-civs">${quem.map((c) =>
         `<a href="civ.html?c=${c.toLowerCase()}" title="${esc(nome(c))}"><img src="${icCiv(c)}" alt="${esc(nome(c))}" loading="lazy"><span>${esc(nome(c))}</span></a>`).join("")}</div>`)}
       ${b ? b.aviso + b.visao + b.historia + b.changelog + b.trivia + b.licenca : `<p class="vazio">${t("Ainda não tem texto da wiki pra esta página.")}</p>`}`;
