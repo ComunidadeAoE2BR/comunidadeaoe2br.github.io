@@ -884,8 +884,6 @@
  "{d} de dano no primeiro golpe (carga)": "{d} de daño en el primer golpe (carga)",
  "{g} unidades pra derrubar um (cada uma explode)": "{g} unidades para derribar a uno (cada una explota)",
  "contando a cavalo e a pé": "contando a caballo y a pie",
- "Entram: stats do jogo, melhorias, bônus de combate das civs e descontos de custo. Entram também os efeitos especiais: o Konnik que segue a pé, dano em área, ataque de carga, flechas extras, ataque que ignora armadura e os outros das unidades únicas.": "Incluye: stats del juego, mejoras, bonificaciones de combate de las civs y descuentos de coste. También los efectos especiales: el Konnik que sigue a pie, daño en área, ataque de carga, flechas extra, ataque que ignora armadura y los demás de las unidades únicas.",
- "Não entram: elevação, conversão de monge, tecnologias únicas, heróis e Centurion fortalecendo quem está perto, fogo no chão do Mounted Trebuchet e troca de modo (Ratha, War Chariot, Jian Swordsman). Unidade com alcance mínimo atira mesmo de perto, e flecha que erra não acerta outra unidade.": "No incluye: elevación, conversión de monjes, tecnologías únicas, héroes y Centurion que potencian a los cercanos, el fuego en el suelo del Mounted Trebuchet ni el cambio de modo (Ratha, War Chariot, Jian Swordsman). Las unidades con alcance mínimo disparan también de cerca, y la flecha que falla no golpea a otra unidad.",
  "Infantaria": "Infantería",
  "Elefantes": "Elefantes",
  "Cavalaria": "Caballería",
@@ -958,5 +956,16 @@
  "Buscar no site": "Buscar en el sitio",
  "Buscar unidade, civilização, build ou página": "Buscar unidad, civilización, build o página",
  "Não achei nada com esse nome.": "No encontré nada con ese nombre.",
- "Procurar o jogador “{n}”": "Buscar al jugador «{n}»"
+ "Procurar o jogador “{n}”": "Buscar al jugador «{n}»",
+ "Entram: stats do jogo, melhorias, tecnologias únicas, bônus de combate das civs e descontos de custo. Entram também os efeitos especiais: o Konnik que segue a pé, dano em área, ataque de carga, flechas extras, ataque que ignora armadura, bônus de grupo (Monaspa, Shield Wall, Centurion, heróis) e os outros das unidades únicas. O bônus de grupo cai quando a tropa vai morrendo.": "Incluye: stats del juego, mejoras, tecnologías únicas, bonificaciones de combate de las civs y descuentos de coste. También los efectos especiales: el Konnik que sigue a pie, daño en área, ataque de carga, flechas extra, ataque que ignora armadura, bonificaciones de grupo (Monaspa, Shield Wall, Centurion, héroes) y los demás de las unidades únicas. La bonificación de grupo baja a medida que muere la tropa.",
+ "Ninguém micra: os dois lados atacam direto, e quem atira fica parado atirando, sem hit and run. Não entram: elevação, conversão de monge, fogo no chão do Mounted Trebuchet e troca de modo (Ratha, War Chariot, Jian Swordsman). Unidade com alcance mínimo atira mesmo de perto, e flecha que erra não acerta outra unidade.": "Nadie microgestiona: los dos bandos atacan de frente y quien dispara se queda quieto, sin hit and run. No incluye: elevación, conversión de monjes, el fuego en el suelo del Mounted Trebuchet ni el cambio de modo (Ratha, War Chariot, Jian Swordsman). Las unidades con alcance mínimo disparan también de cerca, y la flecha que falla no golpea a otra unidad.",
+ "4 relíquias (+4 de ataque)": "4 reliquias (+4 de ataque)",
+ "★ só essa civilização tem": "★ solo la tiene esta civilización",
+ "+{n} de ataque": "+{n} de ataque",
+ "+{n} de armadura": "+{n} de armadura",
+ "+{n}% de vida": "+{n}% de vida",
+ "ataca {n}% mais rápido": "ataca un {n}% más rápido",
+ "anda {n}% mais rápido": "se mueve un {n}% más rápido",
+ "cura {n} de vida por minuto": "cura {n} de vida por minuto",
+ "Bônus do grupo no começo da luta": "Bonificación de grupo al empezar la pelea"
 }

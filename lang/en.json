@@ -884,8 +884,6 @@
  "{d} de dano no primeiro golpe (carga)": "{d} damage on the first hit (charge)",
  "{g} unidades pra derrubar um (cada uma explode)": "{g} units to take one down (each one explodes)",
  "contando a cavalo e a pé": "counting mounted and on foot",
- "Entram: stats do jogo, melhorias, bônus de combate das civs e descontos de custo. Entram também os efeitos especiais: o Konnik que segue a pé, dano em área, ataque de carga, flechas extras, ataque que ignora armadura e os outros das unidades únicas.": "Included: game stats, upgrades, civ combat bonuses and cost discounts. Special effects are in too: the Konnik fighting on foot, area damage, charge attacks, extra arrows, armor-ignoring attacks and the other unique unit abilities.",
- "Não entram: elevação, conversão de monge, tecnologias únicas, heróis e Centurion fortalecendo quem está perto, fogo no chão do Mounted Trebuchet e troca de modo (Ratha, War Chariot, Jian Swordsman). Unidade com alcance mínimo atira mesmo de perto, e flecha que erra não acerta outra unidade.": "Not included: elevation, Monk conversion, unique technologies, heroes and the Centurion boosting nearby units, the Mounted Trebuchet's ground fire and mode switching (Ratha, War Chariot, Jian Swordsman). Units with minimum range still shoot up close, and arrows that miss don't hit another unit.",
  "Infantaria": "Infantry",
  "Elefantes": "Elephants",
  "Cavalaria": "Cavalry",
@@ -958,5 +956,16 @@
  "Buscar no site": "Search the site",
  "Buscar unidade, civilização, build ou página": "Search for a unit, civilization, build or page",
  "Não achei nada com esse nome.": "Nothing found with that name.",
- "Procurar o jogador “{n}”": "Look for the player “{n}”"
+ "Procurar o jogador “{n}”": "Look for the player “{n}”",
+ "Entram: stats do jogo, melhorias, tecnologias únicas, bônus de combate das civs e descontos de custo. Entram também os efeitos especiais: o Konnik que segue a pé, dano em área, ataque de carga, flechas extras, ataque que ignora armadura, bônus de grupo (Monaspa, Shield Wall, Centurion, heróis) e os outros das unidades únicas. O bônus de grupo cai quando a tropa vai morrendo.": "Included: game stats, upgrades, unique technologies, civ combat bonuses and cost discounts. Special effects are in too: the Konnik fighting on foot, area damage, charge attacks, extra arrows, armor-ignoring attacks, group bonuses (Monaspa, Shield Wall, Centurion, heroes) and the other unique unit abilities. The group bonus drops as the army dies.",
+ "Ninguém micra: os dois lados atacam direto, e quem atira fica parado atirando, sem hit and run. Não entram: elevação, conversão de monge, fogo no chão do Mounted Trebuchet e troca de modo (Ratha, War Chariot, Jian Swordsman). Unidade com alcance mínimo atira mesmo de perto, e flecha que erra não acerta outra unidade.": "Nobody micros: both sides attack head-on, and ranged units stand still while shooting, with no hit and run. Not included: elevation, Monk conversion, the Mounted Trebuchet's ground fire and mode switching (Ratha, War Chariot, Jian Swordsman). Units with minimum range still shoot up close, and arrows that miss don't hit another unit.",
+ "4 relíquias (+4 de ataque)": "4 relics (+4 attack)",
+ "★ só essa civilização tem": "★ only this civilization has it",
+ "+{n} de ataque": "+{n} attack",
+ "+{n} de armadura": "+{n} armor",
+ "+{n}% de vida": "+{n}% HP",
+ "ataca {n}% mais rápido": "attacks {n}% faster",
+ "anda {n}% mais rápido": "moves {n}% faster",
+ "cura {n} de vida por minuto": "heals {n} HP per minute",
+ "Bônus do grupo no começo da luta": "Group bonus at the start of the fight"
 }

@@ -36,17 +36,20 @@
   const disponiveis = (civ) => B.civs[civ].u.filter(([, e]) => e <= S.era).map(([u]) => u);
   // melhorias que valem pra esse exército (civ tem, era alcança, alguma unidade usa), na ordem do jogo:
   // Blacksmith (ataque, armaduras), University, Stable, Barracks, Archery Range
-  const ORDEM = [67, 68, 75, 199, 200, 201, 74, 76, 77, 81, 82, 80, 211, 212, 219, 47, 377, 435, 39, 215, 875, 437, 436];
+  const ORDEM = [67, 68, 75, 199, 200, 201, 74, 76, 77, 81, 82, 80, 211, 212, 219, 47, 377, 435, 39, 215, 875, 437, 436, 1452, 22, 213, 249];
   function todasDo(ex) {
     const ids = new Set();
     for (const it of ex.itens) for (const id of B.unidades[it.uid].mel) { const e = (B.civs[ex.civ].t || {})[id]; if (e && e <= S.era) ids.add(+id); }
-    return ORDEM.filter((id) => ids.has(id));
+    const un = Object.keys(B.ut).map(Number).filter((id) => { const x = B.ut[id]; return x.c === ex.civ && x.e <= S.era && ex.itens.some((it) => x.q[it.uid]); });
+    return [...ORDEM.filter((id) => ids.has(id)), ...un];
   }
-  // na lista aparecem só as da era escolhida; as das eras anteriores entram sempre
+  // na lista aparecem só as da era escolhida e as tecnologias únicas; as outras das eras anteriores entram sempre.
+  // as opcionais (relíquias dos Lithuanians) começam desligadas: ficam em ex.sim
+  const ligada = (ex, id) => (B.ut[id] || {}).pd ? (ex.sim || []).includes(id) : !ex.off.includes(id);
   const eraDa = (ex, id) => (B.civs[ex.civ].t || {})[id];
-  const melhoriasDo = (ex) => todasDo(ex).filter((id) => eraDa(ex, id) === S.era);
-  const ligadas = (ex) => new Set(todasDo(ex).filter((id) => eraDa(ex, id) < S.era || !ex.off.includes(id)));
-  const nomeMel = (id) => (B.melh[id].nl || {})[window.LANG || "pt"] || B.melh[id].n;
+  const melhoriasDo = (ex) => todasDo(ex).filter((id) => B.ut[id] || eraDa(ex, id) === S.era);
+  const ligadas = (ex) => new Set(todasDo(ex).filter((id) => (!B.ut[id] && eraDa(ex, id) < S.era) || ligada(ex, id)));
+  const nomeMel = (id) => { const m = B.melh[id] || B.ut[id]; return id === 702 ? t("4 relíquias (+4 de ataque)") : (m.nl || {})[window.LANG || "pt"] || m.n; };
   function exercito(ex) { const on = ligadas(ex); return ex.itens.map((it) => ({ s: M.stats(it.uid, ex.civ, S.era, on), n: it.n })); }
   function custo(ex) { const c = { f: 0, w: 0, g: 0, s: 0 }; for (const { s, n } of exercito(ex)) for (const k in c) c[k] += s.custo[k] * n; return c; }
   const total = (c) => c.f + c.w + c.g + c.s;
@@ -68,7 +71,7 @@
 
   // ---------------------------------------------------------------- desenho da tela
   function cartaExercito(ex, lado) {
-    const mel = melhoriasDo(ex), on = mel.filter((id) => !ex.off.includes(id)).length;
+    const mel = melhoriasDo(ex), on = mel.filter((id) => ligada(ex, id)).length;
     const c = custo(ex);
     return `<div class="bt-ex" data-lado="${lado}" style="--cor:${COR[lado]}">
       <h3><span class="bt-ponto"></span>${NOME_LADO[lado]}</h3>
@@ -86,7 +89,8 @@
         <button class="btn btn-linha" type="button" data-acao="igualar" title="${t("Põe a quantidade que deixa o custo mais perto do outro exército")}">⚖ ${t("Igualar custo")}</button></div>
       <div class="bt-custo"><span>${t("Custo do exército")}</span>${custoHtml(c)}</div>
       <details class="bt-mel"><summary>${t("Melhorias")} <b>${on} ${t("de")} ${mel.length}</b></summary>
-        <div class="bt-mel-lista">${mel.map((id) => `<label class="${ex.off.includes(id) ? "" : "on"}"><input type="checkbox" data-acao="mel" data-id="${id}" ${ex.off.includes(id) ? "" : "checked"}>${esc(nomeMel(id))}</label>`).join("") || `<small>${t("Nenhuma melhoria nessa era.")}</small>`}</div>
+        <div class="bt-mel-lista">${mel.map((id) => `<label class="${ligada(ex, id) ? "on" : ""}"><input type="checkbox" data-acao="mel" data-id="${id}" ${ligada(ex, id) ? "checked" : ""}>${B.ut[id] ? "★ " : ""}${esc(nomeMel(id))}</label>`).join("") || `<small>${t("Nenhuma melhoria nessa era.")}</small>`}</div>
+        ${mel.some((id) => B.ut[id]) ? `<small class="bt-mel-nota">${t("★ só essa civilização tem")}</small>` : ""}
         ${S.era > 1 && todasDo(ex).length > mel.length ? `<small class="bt-mel-nota">${t("As melhorias das eras anteriores já entram.")}</small>` : ""}
       </details>
     </div>`;
@@ -149,7 +153,7 @@
     const ex = S.ex[+card.dataset.lado];
     if (el.dataset.acao === "civ") ex.civ = el.value;
     if (el.dataset.acao === "qtd") ex.itens[+el.dataset.k].n = Math.max(1, Math.min(60, Math.round(+el.value || 1)));
-    if (el.dataset.acao === "mel") { const id = +el.dataset.id; ex.off = el.checked ? ex.off.filter((x) => x !== id) : [...ex.off, id]; }
+    if (el.dataset.acao === "mel") { const id = +el.dataset.id; if ((B.ut[id] || {}).pd) ex.sim = el.checked ? [id] : []; else ex.off = el.checked ? ex.off.filter((x) => x !== id) : [...ex.off, id]; }
     desenhar();
   });
   // igualar: muda a quantidade da 1ª unidade deste lado pra chegar mais perto do custo do outro
@@ -187,15 +191,22 @@
       <tr><td>${t("Duração da luta (com a aproximação)")}</td><td colspan="2">${run.tempo} s</td></tr></tbody></table>`;
   }
   function duelos() {
-    const a = exercito(S.ex[0])[0].s, b = exercito(S.ex[1])[0].s;
-    const da = M.duelo(a, b), db = M.duelo(b, a);
+    const A = exercito(S.ex[0]), C = exercito(S.ex[1]), a = A[0].s, b = C[0].s, ga = M.grupo(A, a), gb = M.grupo(C, b);
+    const da = M.duelo(a, b, ga, gb), db = M.duelo(b, a, gb, ga);
     const f = (x) => x.toLocaleString("pt-BR", { maximumFractionDigits: 1 });
-    const linha = (s, d, o, l) => `<div class="bt-du" style="--cor:${COR[l]}">${icU(s.uid)}<div><b>${esc(s.n)}</b>
+    // o que o grupo está dando (Monaspa, Shield Wall, Centurion...), contado com todo mundo vivo
+    const doGrupo = (g, n) => {
+      const l = [g.mais && t("+{n} de ataque", { n: g.mais }), g.am && t("+{n} de armadura", { n: g.am }), g.hp && t("+{n}% de vida", { n: f(g.hp * 100) }),
+        g.cad && t("ataca {n}% mais rápido", { n: Math.round((1 / (1 - g.cad) - 1) * 100) }), g.vel && t("anda {n}% mais rápido", { n: Math.round(g.vel * 100) }), g.cura && t("cura {n} de vida por minuto", { n: g.cura })].filter(Boolean);
+      return l.length ? `<span class="bt-grupo-bonus">${t("Bônus do grupo no começo da luta")}: <b>${l.join(" · ")}</b></span>` : "";
+    };
+    const linha = (s, d, o, l, g) => `<div class="bt-du" style="--cor:${COR[l]}">${icU(s.uid)}<div><b>${esc(s.n)}</b>
+      ${doGrupo(g)}
       <span>${t("{d} de dano por golpe no {o}", { d: f(d.dano), o: esc(o.n) })}${d.bonus ? ` <em class="bt-bonus">${t("{b} é dano bônus", { b: f(d.bonus) })}</em>` : ""}</span>
       ${d.carga ? `<span>${t("{d} de dano no primeiro golpe (carga)", { d: f(d.carga) })}</span>` : ""}
       <span>${d.sacrificio ? t("{g} unidades pra derrubar um (cada uma explode)", { g: d.golpes }) : t("{g} golpes pra derrubar um ({s} s)", { g: d.golpes, s: f(d.tempo) })}${d.duasVidas ? " " + t("contando a cavalo e a pé") : ""}</span>
-      <span class="miudo">${t("Vida {hp} · ataque a cada {r} s · alcance {a}", { hp: s.hp, r: f(s.rel), a: f(s.rng) })}</span></div></div>`;
-    return `<div class="bt-duelos"><h4>${t("Um contra um")}</h4>${linha(a, da, b, 0)}${linha(b, db, a, 1)}</div>`;
+      <span class="miudo">${t("Vida {hp} · ataque a cada {r} s · alcance {a}", { hp: Math.round(s.hp * (1 + g.hp)), r: f(s.rel * (1 - g.cad)), a: f(s.rng) })}</span></div></div>`;
+    return `<div class="bt-duelos"><h4>${t("Um contra um")}</h4>${linha(a, da, b, 0, ga)}${linha(b, db, a, 1, gb)}</div>`;
   }
   const lutarAgora = () => M.simular(S.ex.map(exercito));
 
@@ -232,8 +243,8 @@
   }
   const aviso = () => `<details class="bt-aviso"><summary>${t("O que o simulador não mostra")}</summary>
     <p>${t("Os dois exércitos andam um contra o outro em campo plano, sem micro, a 10 tiles de distância. Cada luta acaba em 3 minutos. São 10 lutas com começos um pouco diferentes; a típica é a do meio.")}</p>
-    <p>${t("Entram: stats do jogo, melhorias, bônus de combate das civs e descontos de custo. Entram também os efeitos especiais: o Konnik que segue a pé, dano em área, ataque de carga, flechas extras, ataque que ignora armadura e os outros das unidades únicas.")}</p>
-    <p>${t("Não entram: elevação, conversão de monge, tecnologias únicas, heróis e Centurion fortalecendo quem está perto, fogo no chão do Mounted Trebuchet e troca de modo (Ratha, War Chariot, Jian Swordsman). Unidade com alcance mínimo atira mesmo de perto, e flecha que erra não acerta outra unidade.")}</p>
+    <p>${t("Entram: stats do jogo, melhorias, tecnologias únicas, bônus de combate das civs e descontos de custo. Entram também os efeitos especiais: o Konnik que segue a pé, dano em área, ataque de carga, flechas extras, ataque que ignora armadura, bônus de grupo (Monaspa, Shield Wall, Centurion, heróis) e os outros das unidades únicas. O bônus de grupo cai quando a tropa vai morrendo.")}</p>
+    <p>${t("Ninguém micra: os dois lados atacam direto, e quem atira fica parado atirando, sem hit and run. Não entram: elevação, conversão de monge, fogo no chão do Mounted Trebuchet e troca de modo (Ratha, War Chariot, Jian Swordsman). Unidade com alcance mínimo atira mesmo de perto, e flecha que erra não acerta outra unidade.")}</p>
     <p class="miudo">${esc(B.fonte)} ${t("Motor próprio do site.")}</p></details>`;
 
   // ---------------------------------------------------------------- replay no canvas

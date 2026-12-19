@@ -767,8 +767,6 @@ window.I18N = {
 "{d} de dano no primeiro golpe (carga)": "首次攻擊造成 {d} 傷害（衝鋒）",
 "{g} unidades pra derrubar um (cada uma explode)": "擊倒一個需要 {g} 個單位（每個都會自爆）",
 "contando a cavalo e a pé": "含騎馬與下馬兩種形態",
-"Entram: stats do jogo, melhorias, bônus de combate das civs e descontos de custo. Entram também os efeitos especiais: o Konnik que segue a pé, dano em área, ataque de carga, flechas extras, ataque que ignora armadura e os outros das unidades únicas.": "已計入：遊戲數值、升級、文明戰鬥加成和造價折扣。特殊效果也已計入：Konnik 下馬繼續作戰、範圍傷害、衝鋒攻擊、額外箭矢、無視護甲的攻擊以及特色單位的其他能力。",
-"Não entram: elevação, conversão de monge, tecnologias únicas, heróis e Centurion fortalecendo quem está perto, fogo no chão do Mounted Trebuchet e troca de modo (Ratha, War Chariot, Jian Swordsman). Unidade com alcance mínimo atira mesmo de perto, e flecha que erra não acerta outra unidade.": "未計入：高低地形、僧侶招降、特色科技、英雄和 Centurion 對附近單位的強化、Mounted Trebuchet 的地面火焰以及模式切換（Ratha、War Chariot、Jian Swordsman）。有最小射程的單位近距離也會射擊，射偏的箭不會命中其他單位。",
 "Infantaria": "步兵",
 "Elefantes": "戰象",
 "Cavalaria": "騎兵",
@@ -841,5 +839,16 @@ window.I18N = {
 "Buscar no site": "搜尋本站",
 "Buscar unidade, civilização, build ou página": "搜尋單位、文明、build 或頁面",
 "Não achei nada com esse nome.": "沒有找到相關內容。",
-"Procurar o jogador “{n}”": "尋找玩家「{n}」"
+"Procurar o jogador “{n}”": "尋找玩家「{n}」",
+"Entram: stats do jogo, melhorias, tecnologias únicas, bônus de combate das civs e descontos de custo. Entram também os efeitos especiais: o Konnik que segue a pé, dano em área, ataque de carga, flechas extras, ataque que ignora armadura, bônus de grupo (Monaspa, Shield Wall, Centurion, heróis) e os outros das unidades únicas. O bônus de grupo cai quando a tropa vai morrendo.": "已計入：遊戲數值、升級、特色科技、文明戰鬥加成和造價折扣。特殊效果也已計入：Konnik 下馬繼續作戰、範圍傷害、衝鋒攻擊、額外箭矢、無視護甲的攻擊、群體加成（Monaspa、Shield Wall、Centurion、英雄）以及特色單位的其他能力。部隊減員時群體加成會降低。",
+"Ninguém micra: os dois lados atacam direto, e quem atira fica parado atirando, sem hit and run. Não entram: elevação, conversão de monge, fogo no chão do Mounted Trebuchet e troca de modo (Ratha, War Chariot, Jian Swordsman). Unidade com alcance mínimo atira mesmo de perto, e flecha que erra não acerta outra unidade.": "雙方都不微操：直接進攻，遠程單位站著射擊，不打帶跑。未計入：高低地形、僧侶招降、Mounted Trebuchet 的地面火焰以及模式切換（Ratha、War Chariot、Jian Swordsman）。有最小射程的單位近距離也會射擊，射偏的箭不會命中其他單位。",
+"4 relíquias (+4 de ataque)": "4 個聖物（+4 攻擊）",
+"★ só essa civilização tem": "★ 僅該文明擁有",
+"+{n} de ataque": "+{n} 攻擊",
+"+{n} de armadura": "+{n} 護甲",
+"+{n}% de vida": "+{n}% 生命值",
+"ataca {n}% mais rápido": "攻擊速度快 {n}%",
+"anda {n}% mais rápido": "移動速度快 {n}%",
+"cura {n} de vida por minuto": "每分鐘恢復 {n} 點生命值",
+"Bônus do grupo no começo da luta": "戰鬥開始時的群體加成"
 };

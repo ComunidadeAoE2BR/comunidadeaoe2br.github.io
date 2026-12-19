@@ -884,8 +884,6 @@
  "{d} de dano no primeiro golpe (carga)": "İlk vuruşta {d} hasar (hücum)",
  "{g} unidades pra derrubar um (cada uma explode)": "Birini devirmek için {g} birim (her biri patlar)",
  "contando a cavalo e a pé": "atlı ve yaya hâli dahil",
- "Entram: stats do jogo, melhorias, bônus de combate das civs e descontos de custo. Entram também os efeitos especiais: o Konnik que segue a pé, dano em área, ataque de carga, flechas extras, ataque que ignora armadura e os outros das unidades únicas.": "Dahil olanlar: oyun değerleri, geliştirmeler, medeniyetlerin savaş bonusları ve maliyet indirimleri. Özel etkiler de var: yaya devam eden Konnik, alan hasarı, hücum saldırısı, ekstra oklar, zırhı yok sayan saldırı ve özel birimlerin diğer yetenekleri.",
- "Não entram: elevação, conversão de monge, tecnologias únicas, heróis e Centurion fortalecendo quem está perto, fogo no chão do Mounted Trebuchet e troca de modo (Ratha, War Chariot, Jian Swordsman). Unidade com alcance mínimo atira mesmo de perto, e flecha que erra não acerta outra unidade.": "Dahil olmayanlar: yükseklik, keşişlerin döndürmesi, özel teknolojiler, yakındakileri güçlendiren kahramanlar ve Centurion, Mounted Trebuchet'in yerdeki ateşi ve mod değişimi (Ratha, War Chariot, Jian Swordsman). Asgari menzili olan birimler yakından da ateş eder; ıskalayan ok başka birime değmez.",
  "Infantaria": "Piyade",
  "Elefantes": "Filler",
  "Cavalaria": "Süvari",
@@ -958,5 +956,16 @@
  "Buscar no site": "Sitede ara",
  "Buscar unidade, civilização, build ou página": "Birim, medeniyet, build veya sayfa ara",
  "Não achei nada com esse nome.": "Bu adla bir şey bulunamadı.",
- "Procurar o jogador “{n}”": "“{n}” adlı oyuncuyu ara"
+ "Procurar o jogador “{n}”": "“{n}” adlı oyuncuyu ara",
+ "Entram: stats do jogo, melhorias, tecnologias únicas, bônus de combate das civs e descontos de custo. Entram também os efeitos especiais: o Konnik que segue a pé, dano em área, ataque de carga, flechas extras, ataque que ignora armadura, bônus de grupo (Monaspa, Shield Wall, Centurion, heróis) e os outros das unidades únicas. O bônus de grupo cai quando a tropa vai morrendo.": "Dahil olanlar: oyun değerleri, geliştirmeler, özel teknolojiler, medeniyetlerin savaş bonusları ve maliyet indirimleri. Özel etkiler de var: yaya devam eden Konnik, alan hasarı, hücum saldırısı, ekstra oklar, zırhı yok sayan saldırı, grup bonusları (Monaspa, Shield Wall, Centurion, kahramanlar) ve özel birimlerin diğer yetenekleri. Grup bonusu, ordu öldükçe azalır.",
+ "Ninguém micra: os dois lados atacam direto, e quem atira fica parado atirando, sem hit and run. Não entram: elevação, conversão de monge, fogo no chão do Mounted Trebuchet e troca de modo (Ratha, War Chariot, Jian Swordsman). Unidade com alcance mínimo atira mesmo de perto, e flecha que erra não acerta outra unidade.": "Kimse mikro yapmaz: iki taraf da doğrudan saldırır, menzilliler vur-kaç yapmadan yerinde durup ateş eder. Dahil olmayanlar: yükseklik, keşişlerin döndürmesi, Mounted Trebuchet'in yerdeki ateşi ve mod değişimi (Ratha, War Chariot, Jian Swordsman). Asgari menzili olan birimler yakından da ateş eder; ıskalayan ok başka birime değmez.",
+ "4 relíquias (+4 de ataque)": "4 kutsal emanet (+4 saldırı)",
+ "★ só essa civilização tem": "★ yalnızca bu medeniyette var",
+ "+{n} de ataque": "+{n} saldırı",
+ "+{n} de armadura": "+{n} zırh",
+ "+{n}% de vida": "+%{n} can",
+ "ataca {n}% mais rápido": "%{n} daha hızlı saldırır",
+ "anda {n}% mais rápido": "%{n} daha hızlı hareket eder",
+ "cura {n} de vida por minuto": "dakikada {n} can iyileştirir",
+ "Bônus do grupo no começo da luta": "Savaşın başındaki grup bonusu"
 }

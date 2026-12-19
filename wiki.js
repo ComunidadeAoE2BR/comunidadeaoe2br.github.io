@@ -131,11 +131,11 @@
     4: [567, 359, 492, 6, 474, 5, 441, 569, 330, 752, 1372, 1134, 588, 542] };
   const preco = (u) => u.f + u.w + u.g + u.s;
   function lutas(id, civ, e) {
-    const M = window.MOTOR, on = (c, x) => new Set(x.mel.filter((m) => { const z = (B.civs[c].t || {})[m]; return z && z <= e; }).map(Number));
-    const u = U[id], A = M.stats(id, civ, e, on(civ, u)), out = [];
+    const M = window.MOTOR;
+    const u = U[id], A = M.stats(id, civ, e, M.todas(id, civ, e)), out = [];
     for (const r of RIVAIS[e]) {
       if (r === +id) continue;
-      const v = U[r], D = M.stats(r, "_", e, on("_", v)), verba = Math.max(1200, 5 * preco(u), 5 * preco(v));
+      const v = U[r], D = M.stats(r, "_", e, M.todas(r, "_", e)), verba = Math.max(1200, 5 * preco(u), 5 * preco(v));
       const n = (x) => Math.min(30, Math.max(1, Math.round(verba / preco(x))));
       let s = 0; for (const semente of [11, 12, 13]) { const z = M.lutar([[{ s: A, n: n(u) }], [{ s: D, n: n(v) }]], semente, {}).res; s += z[0].hp / z[0].hpMax - z[1].hp / z[1].hpMax; }
       out.push([r, s / 3]);
