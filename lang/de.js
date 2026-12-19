@@ -826,5 +826,15 @@ window.I18N = {
 "Armadura de perfuração": "Durchschlagsrüstung",
 "Campo de visão": "Sichtweite",
 "Valores base, sem melhorias nem bônus de civ (dados do jogo).": "Grundwerte ohne Verbesserungen und Zivilisationsboni (Spieldaten).",
-"mais {n} unidades": "{n} weitere Einheiten"
+"mais {n} unidades": "{n} weitere Einheiten",
+"Simulador de batalha": "Kampfsimulator",
+"Calculadora de aldeões": "Dorfbewohner-Rechner",
+"Overlay pra live": "Stream-Overlay",
+"Passo a passo": "Schritt für Schritt",
+"Página do site": "Seite der Website",
+"Páginas": "Seiten",
+"Buscar no site": "Website durchsuchen",
+"Buscar unidade, civilização, build ou página": "Einheit, Zivilisation, Build oder Seite suchen",
+"Não achei nada com esse nome.": "Nichts mit diesem Namen gefunden.",
+"Procurar o jogador “{n}”": "Spieler „{n}“ suchen"
 };

@@ -809,5 +809,15 @@ window.I18N = {
 "Armadura de perfuração": "Armure perforante",
 "Campo de visão": "Champ de vision",
 "Valores base, sem melhorias nem bônus de civ (dados do jogo).": "Valeurs de base, sans améliorations ni bonus de civ (données du jeu).",
-"mais {n} unidades": "{n} autres unités"
+"mais {n} unidades": "{n} autres unités",
+"Simulador de batalha": "Simulateur de bataille",
+"Calculadora de aldeões": "Calculateur de villageois",
+"Overlay pra live": "Overlay pour stream",
+"Passo a passo": "Pas à pas",
+"Página do site": "Page du site",
+"Páginas": "Pages",
+"Buscar no site": "Rechercher",
+"Buscar unidade, civilização, build ou página": "Rechercher une unité, une civilisation, un build ou une page",
+"Não achei nada com esse nome.": "Rien trouvé avec ce nom.",
+"Procurar o jogador “{n}”": "Chercher le joueur « {n} »"
 };

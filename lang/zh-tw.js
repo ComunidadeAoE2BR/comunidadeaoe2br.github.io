@@ -831,5 +831,15 @@ window.I18N = {
 "Armadura de perfuração": "穿刺護甲",
 "Campo de visão": "視野",
 "Valores base, sem melhorias nem bônus de civ (dados do jogo).": "基礎數值，不含升級和文明加成（遊戲資料）。",
-"mais {n} unidades": "另有 {n} 個單位"
+"mais {n} unidades": "另有 {n} 個單位",
+"Simulador de batalha": "戰鬥模擬器",
+"Calculadora de aldeões": "村民計算器",
+"Overlay pra live": "直播疊加層",
+"Passo a passo": "分步教學",
+"Página do site": "站內頁面",
+"Páginas": "頁面",
+"Buscar no site": "搜尋本站",
+"Buscar unidade, civilização, build ou página": "搜尋單位、文明、build 或頁面",
+"Não achei nada com esse nome.": "沒有找到相關內容。",
+"Procurar o jogador “{n}”": "尋找玩家「{n}」"
 };

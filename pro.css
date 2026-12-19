@@ -928,6 +928,28 @@ body[data-modelo="b"] .bt-res-grade { grid-template-columns: minmax(0, 1fr) minm
   .bj-tecla { display: none; }
 }
 
+/* busca geral: ícone quadrado */
+.bj-quad { border-radius: 9px; object-fit: contain; }
+.bj-emoji { font-size: 18px; }
+.bj-nick { display: block; width: 100%; margin-top: 4px; padding: 11px 12px; border: 0; border-top: 1px solid var(--linha); background: none; text-align: left; font: 600 13px Inter, system-ui, sans-serif; color: var(--ac); cursor: pointer; }
+.bj-nick:hover { text-decoration: underline; }
+/* duas buscas lado a lado no topo */
+@media (min-width: 1061px) {
+  .topo-dir { gap: 12px; }
+  .bj, .bj:focus-within { width: 172px; }
+}
+@media (max-width: 1060px) {
+  .topo-dir { gap: 10px; }
+  .bj-lista { width: min(380px, calc(100vw - 28px)); }
+  .bj-jog .bj-lista { left: auto; right: 0; }
+}
+@media (max-width: 720px) {   /* celular: idioma e tema em cima, as duas buscas numa linha só delas */
+  .topo-dir #idioma, .topo-dir .tema-bt { order: 0; }
+  .topo-dir::after { content: ""; order: 1; flex: 0 0 100%; height: 0; margin-top: -10px; }
+  .topo-dir .bj { order: 2; flex: 1 1 0; }
+  .topo-dir .bj .bj-campo { padding: 0 8px 0 32px; }
+}
+
 /* outras contas do mesmo jogador (perfil) */
 .jg-contas { margin-top: 12px; padding: 14px 18px; border-radius: 16px; background: var(--sup); border: 1px solid var(--linha); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 .jg-contas-t { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tx3); }
