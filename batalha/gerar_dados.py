@@ -206,7 +206,9 @@ esp([692, 694], regen=40)                                                    # w
 # ---- unidades e o que cada civ tem
 EXCLUI_CL = {16, 25, 17}            # navios, monges, aríetes
 unidades, civs = {}, {}
-def ficha(uid, u, nome, pred):
+onde = {}                            # prédio de cada uma nas civs: vale o da maioria (Monk sai da Fortified Church só em uma)
+outras = {}                          # navios, monges, aríetes, Trebuchet, comércio: só na wiki (unidade.html), fora do simulador
+def ficha(uid, u, nome, pred, mel=True):
     c = u["Cost"]
     x = {
         "n": nome, "b": pred, "hp": u["HP"], "rel": u["ReloadTime"], "del": u.get("AttackDelaySeconds", 0),
@@ -215,7 +217,7 @@ def ficha(uid, u, nome, pred):
         "arm": [[a["Class"], a["Amount"]] for a in u["Armours"]],
         "area": u.get("BlastWidth", 0) > 0,
         "f": c.get("Food", 0), "w": c.get("Wood", 0), "g": c.get("Gold", 0), "s": c.get("Stone", 0),
-        "mel": melhorias_da(uid, u),
+        "mel": melhorias_da(uid, u) if mel else [], "trem": u.get("TrainTime", 0), "vis": u.get("LineOfSight", 0),
     }
     if uid in ESP: x["esp"] = ESP[uid]
     if uid in ERA: x["era"] = ERA[uid]
@@ -223,13 +225,21 @@ def ficha(uid, u, nome, pred):
 for f in sorted(os.listdir(TREES)):
     t = json.load(io.open(os.path.join(TREES, f), encoding="utf-8"))
     civ = f[:-5].capitalize()
-    lst, tec = [], {}
+    lst, tec, lout = [], {}, []
     for n in t["units_techs"]:
         if n["node_status"] == "NotAvailable": continue
         if n["id"].startswith("Tech_") and n["node_id"] in MELH:
             tec[n["node_id"]] = n["age_id"] or 1
         if not n["id"].startswith("Unit_"): continue
         uid = n["node_id"]; u = UN.get(str(uid))
+        if uid == 331: u = dict(UN["42"], Cost=u["Cost"], TrainTime=u["TrainTime"], Speed=u["Speed"])     # Trebuchet: números dele montado, velocidade desmontado
+        fora = u and u.get("HP") and (not u.get("Attacks") or classes(u) & EXCLUI_CL or u.get("Range", 0) > 12 or uid in (118, 13, 331))
+        if fora and uid != 118 and d.display_name("Unit", uid):
+            nome = "Trebuchet" if uid == 331 else d.display_name("Unit", uid)
+            if uid not in outras:
+                outras[uid] = ficha(uid, dict(u, Attacks=u.get("Attacks") or []), nome, d.display_name("Building", n["building_id"]) or "", False)
+            lout.append([uid, n.get("age_id") or 1])
+            onde.setdefault(uid, []).append(d.display_name("Building", n["building_id"]) or "")
         if not u or not u.get("Attacks") or not u.get("HP"): continue
         cl = classes(u)
         if cl & EXCLUI_CL or u.get("Range", 0) > 12 or uid in (118, 13): continue   # trebuchet etc.
@@ -240,7 +250,9 @@ for f in sorted(os.listdir(TREES)):
             u2 = dict(u, _pred=pred)
             unidades[uid] = dict(ficha(uid, u, nome, pred), _u=u2)
         if uid not in [x[0] for x in lst]: lst.append([uid, n.get("age_id") or 1])
-    civs[civ] = {"u": lst, "t": tec}
+    civs[civ] = {"u": lst, "t": tec, "o": lout}
+
+for uid, x in outras.items(): x["b"] = max(onde[uid], key=onde[uid].count)
 
 # formas que não se treinam (Konnik a pé): fora de "unidades" pra não virar item nas listas do site
 formas = {uid: ficha(uid, UN[str(uid)], nome, "") for uid, nome in ((1252, "Konnik"), (1253, "Elite Konnik"))}
@@ -301,7 +313,7 @@ for lang, cod in LOC.items():
 for tid, m in MELH.items():
     assert m.get("nl", {}).get("en"), ("sem nome em inglês", tid)
 
-saida = {"unidades": unidades, "formas": formas, "civs": civs, "melh": MELH, "bonus": bonus, "custo": custo, "fora": FORA,
+saida = {"unidades": unidades, "formas": formas, "outras": outras, "civs": civs, "melh": MELH, "bonus": bonus, "custo": custo, "fora": FORA,
          "fonte": "Dados do jogo: aoe2techtree (update 185872)."}
 io.open(os.path.join(R, "dados.js"), "w", encoding="utf-8").write(
     "// gerado por batalha/gerar_dados.py, não editar à mão\nwindow.BATALHA = " + json.dumps(saida, ensure_ascii=False, separators=(",", ":")) + ";\n")

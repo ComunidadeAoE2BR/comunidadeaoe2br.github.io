@@ -870,13 +870,6 @@ body[data-modelo="b"] .bt-res-grade { grid-template-columns: minmax(0, 1fr) minm
 .wk-u:hover { border-color: var(--ac); }
 .wk-u img { width: 36px; height: 36px; border-radius: 8px; flex: none; }
 .wk-uu { border-color: var(--ac); background: var(--ac-suave); }
-.wk-sts { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-top: 16px; }
-.wk-st { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-radius: 14px; background: var(--sup2); border: 1px solid var(--linha); }
-.wk-st span { font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--tx3); }
-.wk-st b { font-size: 22px; line-height: 1.1; display: flex; gap: 8px; flex-wrap: wrap; }
-.wk-r { display: inline-flex; align-items: center; gap: 3px; font-size: 17px; }
-.wk-r img { width: 20px; height: 20px; }
-.wk-sts + .miudo { margin: 8px 0 0; }
 .wk-civs { display: flex; flex-wrap: wrap; gap: 8px; }
 .wk-civs a { display: flex; align-items: center; gap: 8px; padding: 5px 12px 5px 5px; border-radius: 999px; background: var(--sup); border: 1px solid var(--linha); color: var(--tx); text-decoration: none; font-size: 13px; }
 .bloco .wk-civs a { color: var(--tx); }
@@ -944,10 +937,62 @@ body[data-modelo="b"] .bt-res-grade { grid-template-columns: minmax(0, 1fr) minm
 .jg-conta b { font-size: 14px; font-weight: 650; }
 .jg-conta small { font-size: 12px; color: var(--tx3); font-variant-numeric: tabular-nums; }
 
-/* dano bônus (página da unidade e 1 contra 1 do simulador) */
-.wk-db { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.wk-db li { display: flex; align-items: center; gap: 9px; padding: 8px 14px; border-radius: 12px; background: var(--sup2); border: 1px solid var(--linha2); }
-.wk-db b { font-size: 18px; color: var(--ac); font-variant-numeric: tabular-nums; }
-.wk-db span { font-size: 14px; line-height: 1.25; }
-.wk-db small { display: block; font-size: 12px; color: var(--tx3); }
+/* dano bônus no 1 contra 1 do simulador */
 .bt-bonus { font-style: normal; color: var(--ac); white-space: nowrap; }
+
+/* página da unidade: ficha no modelo da wiki + tabelas de bônus, classe e lutas */
+.wk-tipos { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.wk-tipos span { padding: 3px 12px; border-radius: 999px; border: 1px solid var(--linha2); background: var(--sup2); font-size: 13px; font-weight: 600; color: var(--tx2); }
+.wk-tipos .wk-tipo1 { background: var(--ac); border-color: var(--ac); color: var(--ac-tx); font-size: 14px; font-weight: 750; }
+.wk-corpo { display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 20px; align-items: start; margin-top: 18px; }
+.wk-ficha { border-radius: 16px; border: 1px solid var(--linha2); background: var(--sup); overflow: hidden; }
+.wk-ficha table { width: 100%; border-collapse: collapse; }
+.wk-ficha th, .wk-ficha td { padding: 8px 12px; text-align: left; vertical-align: top; font-size: 14px; line-height: 1.35; border-top: 1px solid var(--linha); }
+.wk-ficha th { width: 50%; font-weight: 650; color: var(--tx2); background: var(--sup2); }
+.wk-ficha td { font-weight: 600; font-variant-numeric: tabular-nums; }
+.wk-ficha th img { width: 20px; height: 20px; margin-right: 8px; vertical-align: -5px; object-fit: contain; }
+.wk-ficha .wk-ftit { width: auto; padding: 9px 12px; text-align: center; font-size: 14.5px; font-weight: 750; background: var(--ac); color: var(--ac-tx); border: 0; }
+.wk-ficha .miudo { margin: 0; padding: 10px 12px; border-top: 1px solid var(--linha); }
+.wk-fb b { color: var(--up); }
+.wk-fciv { display: flex; align-items: center; gap: 6px; }
+.wk-fciv img { width: 22px; height: 22px; object-fit: contain; }
+.wk-lado { display: grid; gap: 16px; min-width: 0; }
+.wk-cart { padding: 16px 18px; border-radius: 16px; border: 1px solid var(--linha2); background: var(--sup); min-width: 0; }
+.wk-bom { border-top: 3px solid var(--up); }
+.wk-ruim { border-top: 3px solid var(--dn); }
+.wk-cart h2 { margin: 0 0 2px; font-size: 20px; font-weight: 750; }
+.wk-cart .wk-sub { margin: 0 0 12px; font-size: 13.5px; line-height: 1.45; color: var(--tx2); }
+.wk-tab { width: 100%; border-collapse: collapse; }
+.wk-tab th { padding: 0 12px 6px 0; text-align: left; font-size: 12px; font-weight: 650; color: var(--tx3); }
+.wk-tab td { padding: 10px 12px 10px 0; border-top: 1px solid var(--linha); vertical-align: middle; font-size: 15px; }
+.wk-tab td:last-child { padding-right: 0; }
+.wk-tab small { display: block; font-size: 12px; color: var(--tx3); }
+.wk-mais-dano { font-size: 22px; color: var(--up); font-variant-numeric: tabular-nums; }
+.wk-minis { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.bloco a.wk-mini, .wk-mini { display: inline-flex; align-items: center; gap: 7px; padding: 3px 10px 3px 3px; border-radius: 9px; background: var(--sup2); border: 1px solid var(--linha); color: var(--tx); text-decoration: none; font-size: 13px; line-height: 1.2; }
+.wk-mini:hover { border-color: var(--ac); }
+.wk-mini img { width: 28px; height: 28px; border-radius: 6px; flex: none; }
+.wk-mini b { color: var(--dn); font-variant-numeric: tabular-nums; }
+.wk-mini em { padding: 1px 7px; border-radius: 999px; background: var(--ac-suave); color: var(--ac); font-size: 11px; font-style: normal; font-weight: 700; }
+.wk-mais { font-size: 12.5px; color: var(--tx3); }
+.wk-vs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.wk-vs > div { padding: 12px; border-radius: 12px; min-width: 0; }
+.wk-mata { background: var(--up-suave); }
+.wk-morre { background: var(--dn-suave); }
+.wk-vs h3 { margin: 0 0 8px; font-size: 16px; font-weight: 750; }
+.wk-mata h3 { color: var(--up); }
+.wk-morre h3 { color: var(--dn); }
+.wk-vs ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.wk-vs li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 8px; }
+.wk-sobra { font-size: 12px; color: var(--tx2); }
+.wk-igual { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 14px; }
+@media (max-width: 1000px) { .wk-corpo { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 720px) {
+  .wk-vs { grid-template-columns: 1fr; }
+  .wk-cart { padding: 14px; }
+  .wk-tab, .wk-tab tbody, .wk-tab tr, .wk-tab td { display: block; }
+  .wk-tab thead { display: none; }
+  .wk-tab tr { padding: 10px 0; border-top: 1px solid var(--linha); }
+  .wk-tab td { padding: 0 0 6px; border: 0; }
+  .wk-bom .wk-tab td:nth-child(1), .wk-bom .wk-tab td:nth-child(2) { display: inline-block; margin-right: 10px; vertical-align: middle; }
+}
