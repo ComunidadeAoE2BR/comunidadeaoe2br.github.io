@@ -926,7 +926,6 @@
  "sobra {p}% da vida": "剩余 {p}% 生命",
  "Nenhuma das comuns dessa era.": "该时代的常见单位中没有。",
  "Quem ela mata e pra quem ela morre": "它克制谁，被谁克制",
- "Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto e sem micro.": "在本站模拟器中与{e}常见单位对战：双方花费相同、全部升级、开阔地形、无微操。",
  "Ela mata": "克制",
  "Ela morre pra": "被克制",
  "Luta parelha": "势均力敌",
@@ -967,5 +966,9 @@
  "ataca {n}% mais rápido": "攻击速度快 {n}%",
  "anda {n}% mais rápido": "移动速度快 {n}%",
  "cura {n} de vida por minuto": "每分钟恢复 {n} 点生命值",
- "Bônus do grupo no começo da luta": "战斗开始时的群体加成"
+ "Bônus do grupo no começo da luta": "战斗开始时的群体加成",
+ "Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto. Quem atira e é mais rápido faz hit and run; o resto luta sem micro.": "在本站模拟器中与{e}常见单位对战：双方花费相同、全部升级、开阔地形。速度更快的远程单位会打了就跑，其余单位无微操。",
+ "com hit and run": "打了就跑",
+ "com o bônus da civ": "含文明加成",
+ "Sozinha, com o mesmo gasto, nenhuma das comuns. Onde ela se sai melhor:": "单独作战且花费相同时，无法击败任何常见单位。表现最好的对战："
 }

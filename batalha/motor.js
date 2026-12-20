@@ -24,7 +24,7 @@
   const RAIO = { 1001: 0.4, 1003: 0.4, 1704: 0.45, 1706: 0.45, 827: 0.45, 829: 0.45, 1123: 0.15, 1125: 0.15 };
   function stats(uid, civ, era, ligadas) {
     const u = ficha(uid), cl = CL(u), i = era - 1, esp = { ...u.esp };
-    const s = { uid: +uid, n: u.n, hp: u.hp, rel: u.rel, del: u.del, rng: u.rng, minr: u.minr, vel: u.vel, acc: u.acc,
+    const s = { uid: +uid, n: u.n, hp: u.hp, rel: u.rel, del: u.del, rng: u.rng, minr: u.minr, vel: u.vel, acc: u.acc, disp: u.disp || 0.33, cheio: !!u.cheio,
       atk: new Map(u.atk.map(([c, a]) => [c, a])), arm: new Map(u.arm.map(([c, a]) => [c, a])),
       bd: 0, rbd: 0, regen: 0, cl, area: u.area, melee: !(u.rng > 0), esp, siege: cl.has(20) };
     s.proj = u.rng > 1;                                            // Steppe Lancer e Kamayuk (alcance 1) batem de lança, não é projétil
@@ -318,10 +318,13 @@
         // balas em leque: cada uma acerta alguém perto do alvo (o próprio ou um vizinho)
         if (leve) { const v = inimigosDe(u).filter((x) => x === e || longe(x, e.x, e.y) < 0.6); alvo = v[Math.floor(r() * v.length)] || e; }
         const voo = g.proj ? dist / 7 : 0;
-        if (pega) golpes.push({ ...g, s: u.s, x: u.x, y: u.y, t: t + u.s.del + voo, de: u.id, para: alvo.id });
+        // tiro errado cai perto do alvo: no jogo o desvio máximo é ~0,3 × dispersão × distância
+        let fora = null;
+        if (!pega) { const ang = r() * 2 * Math.PI, q = Math.sqrt(r()) * u.s.disp * 0.3 * dist; fora = [Math.cos(ang) * q, Math.sin(ang) * q]; }
+        golpes.push({ ...g, s: u.s, x: u.x, y: u.y, t: t + u.s.del + voo, de: u.id, para: alvo.id, fora });
         if (opt.quadros && g.proj) {
           // a flecha sai depois do atraso do disparo; a que erra cai perto do alvo
-          const ex = pega ? alvo.x : alvo.x + (r() - 0.5) * 1.6, ey = pega ? alvo.y : alvo.y + (r() - 0.5) * 1.6;
+          const ex = alvo.x + (fora ? fora[0] : 0), ey = alvo.y + (fora ? fora[1] : 0);
           tiros.push([R2(t + u.s.del), R2(t + u.s.del + voo), R2(u.x), R2(u.y), R2(ex), R2(ey)]);
         }
       }
@@ -342,6 +345,14 @@
         golpes.splice(k, 1);
         const alvo = us[g.para], de = us[g.de];
         if (!g.proj && (!de.vivo || de.s !== g.s)) continue;              // morreu (ou caiu do cavalo) antes de bater
+        if (g.fora) {       // errou: pega quem estiver onde caiu (metade do dano; cheio no próprio alvo, no Arambai e no Fire Archer)
+          const px = alvo.x + g.fora[0], py = alvo.y + g.fora[1], dono = de.s === g.s ? de : { s: g.s, x: g.x, y: g.y, lado: de.lado, id: de.id, vivo: false };
+          if (g.area && g.area.forma === "volta") { emArea(dono, { x: px, y: py }, g.area, g.op, null); continue; }
+          let m = null, md = 0.1;
+          for (const x of us) if (x.vivo && x.lado !== de.lado) { const l = Math.hypot(x.x - px, x.y - py) - x.s.raio; if (l < md) { md = l; m = x; } }
+          if (m) acerta(dono, m, Math.max(1, contas(g.s, m.s, { ...g.op, arm: m.arm, am: m.g.am }).total * (m === alvo || g.s.cheio ? 1 : 0.5)), true);
+          continue;
+        }
         if (!alvo.vivo) continue;
         const q = { s: g.s, x: g.x, y: g.y, lado: de.lado, id: de.id }, op = g.op;
         if (g.s.esp.ferido) op.mais = (op.mais || 0) + Math.floor((1 - alvo.hp / alvo.max) / g.s.esp.ferido);
@@ -378,6 +389,14 @@
         const e = u.alvo; if (!e) continue;
         const dx = e.x - u.x, dy = e.y - u.y, dist = Math.hypot(dx, dy) || 0.001;
         const alcance = u.s.raio + e.s.raio + (u.s.melee ? 0.25 : u.s.rng);
+        // hit and run (só quando pedem, opt.micro[lado]): atirou, recua do corpo a corpo até poder atirar de novo
+        if (opt.micro && opt.micro[u.lado] && u.s.proj && !u.s.siege && u.atirou != null && u.cd > 0) {
+          if (t < u.atirou + u.s.del + 0.1) continue;                       // parado até o tiro sair
+          let fx = 0, fy = 0;
+          for (const x of inimigos) if (x.vivo && x.s.melee) { const ax = u.x - x.x, ay = u.y - x.y, q = Math.hypot(ax, ay) || 0.01; if (q < u.s.rng + 1.5) { fx += ax / q ** 3; fy += ay / q ** 3; } }
+          const f = Math.hypot(fx, fy);
+          if (f) { const p = u.s.vel * (1 + u.g.vel) * (t < u.lentoAte ? 0.85 : 1) * dt; u.x += fx / f * p; u.y += fy / f * p; continue; }
+        }
         u.perto = dist <= alcance;
         if (u.perto) {
           if (u.cd <= 0) bate(u, e, dist, false);

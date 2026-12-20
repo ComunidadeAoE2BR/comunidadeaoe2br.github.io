@@ -787,7 +787,6 @@ window.I18N = {
 "sobra {p}% da vida": "{p}% de vie restante",
 "Nenhuma das comuns dessa era.": "Aucune des unités courantes de cet âge.",
 "Quem ela mata e pra quem ela morre": "Qui elle bat et qui la bat",
-"Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto e sem micro.": "Combats dans notre simulateur contre les unités courantes ({e}) : même dépense des deux côtés, toutes les améliorations, terrain ouvert, sans micro.",
 "Ela mata": "Elle bat",
 "Ela morre pra": "Elle perd contre",
 "Luta parelha": "Combat équilibré",
@@ -828,5 +827,9 @@ window.I18N = {
 "ataca {n}% mais rápido": "attaque {n} % plus vite",
 "anda {n}% mais rápido": "se déplace {n} % plus vite",
 "cura {n} de vida por minuto": "soigne {n} PV par minute",
-"Bônus do grupo no começo da luta": "Bonus de groupe au début du combat"
+"Bônus do grupo no começo da luta": "Bonus de groupe au début du combat",
+"Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto. Quem atira e é mais rápido faz hit and run; o resto luta sem micro.": "Combats dans notre simulateur contre les unités courantes ({e}) : même dépense des deux côtés, toutes les améliorations, terrain ouvert. Les unités à distance plus rapides font du hit and run ; les autres se battent sans micro.",
+"com hit and run": "avec hit and run",
+"com o bônus da civ": "avec le bonus de la civ",
+"Sozinha, com o mesmo gasto, nenhuma das comuns. Onde ela se sai melhor:": "Seule, à dépense égale, aucune des unités courantes. Ses meilleurs combats :"
 };

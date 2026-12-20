@@ -926,7 +926,6 @@
  "sobra {p}% da vida": "queda {p}% de vida",
  "Nenhuma das comuns dessa era.": "Ninguna de las comunes de esta edad.",
  "Quem ela mata e pra quem ela morre": "A quién mata y quién la mata",
- "Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto e sem micro.": "Peleas en nuestro simulador contra las unidades comunes de la {e}: mismo gasto en ambos lados, todas las mejoras, campo abierto y sin micro.",
  "Ela mata": "Mata a",
  "Ela morre pra": "Muere ante",
  "Luta parelha": "Pelea pareja",
@@ -967,5 +966,9 @@
  "ataca {n}% mais rápido": "ataca un {n}% más rápido",
  "anda {n}% mais rápido": "se mueve un {n}% más rápido",
  "cura {n} de vida por minuto": "cura {n} de vida por minuto",
- "Bônus do grupo no começo da luta": "Bonificación de grupo al empezar la pelea"
+ "Bônus do grupo no começo da luta": "Bonificación de grupo al empezar la pelea",
+ "Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto. Quem atira e é mais rápido faz hit and run; o resto luta sem micro.": "Peleas en nuestro simulador contra las unidades comunes de la {e}: mismo gasto en ambos lados, todas las mejoras, campo abierto. Las unidades a distancia más rápidas hacen hit and run; el resto pelea sin micro.",
+ "com hit and run": "con hit and run",
+ "com o bônus da civ": "con la bonificación de la civ",
+ "Sozinha, com o mesmo gasto, nenhuma das comuns. Onde ela se sai melhor:": "Sola, con el mismo gasto, ninguna de las comunes. Donde le va mejor:"
 }

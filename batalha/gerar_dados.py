@@ -272,6 +272,10 @@ ERA = {448: [2, {"vel": .35, "atk": [[4, 2]]}], 1755: [2, {"vel": .25, "atk": [[
 def esp(ids_, **k):
     for i in ids_: ESP.setdefault(i, {}).update(k)
 ESP = {}
+# tiro errado (do .dat): dispersão diferente do padrão 0,33, e quem dá dano cheio em quem o tiro errado acerta (smart_mode 2)
+DISP = {**{i: .5 for i in (5, 1126, 1128, 1952, 2569, 2571)}, **{i: .75 for i in (46, 557, 771, 773, 866, 868, 1007, 1009)},
+        **{i: .1 for i in (1704, 1706)}, 1001: .6, 1003: .6, 1911: .3}
+CHEIO = {1001, 1003, 1126, 1128, 1968, 1970}
 esp([1225, 1254], pe=1252); esp([1227, 1255], pe=1253)                       # caiu do cavalo: segue a pé em 3 s (wiki)
 esp([1800, 1802], ignora=3); esp([1234, 1236], ignora=4)                     # ignora armadura, menos de siege
 esp([73], extra={"n": 2, "atk": [[3, 3]]}); esp([559], extra={"n": 4, "atk": [[3, 3]]})          # Chu Ko Nu
@@ -320,6 +324,8 @@ def ficha(uid, u, nome, pred, mel=True):
         "f": c.get("Food", 0), "w": c.get("Wood", 0), "g": c.get("Gold", 0), "s": c.get("Stone", 0),
         "mel": melhorias_da(uid, u) if mel else [], "trem": u.get("TrainTime", 0), "vis": u.get("LineOfSight", 0),
     }
+    if uid in DISP: x["disp"] = DISP[uid]
+    if uid in CHEIO: x["cheio"] = 1
     if uid in ESP: x["esp"] = ESP[uid]
     if uid in ERA: x["era"] = ERA[uid]
     return x

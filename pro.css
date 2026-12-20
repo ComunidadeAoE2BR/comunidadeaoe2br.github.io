@@ -977,7 +977,7 @@ body[data-modelo="b"] .bt-res-grade { grid-template-columns: minmax(0, 1fr) minm
 .wk-ficha td { font-weight: 600; font-variant-numeric: tabular-nums; }
 .wk-ficha th img { width: 20px; height: 20px; margin-right: 8px; vertical-align: -5px; object-fit: contain; }
 .wk-ficha .wk-ftit { width: auto; padding: 9px 12px; text-align: center; font-size: 14.5px; font-weight: 750; background: var(--ac); color: var(--ac-tx); border: 0; }
-.wk-ficha .miudo { margin: 0; padding: 10px 12px; border-top: 1px solid var(--linha); }
+.wk-ficha p.miudo { margin: 0; padding: 10px 12px; border-top: 1px solid var(--linha); }
 .wk-fb b { color: var(--up); }
 .wk-fciv { display: flex; align-items: center; gap: 6px; }
 .wk-fciv img { width: 22px; height: 22px; object-fit: contain; }
@@ -1010,6 +1010,8 @@ body[data-modelo="b"] .bt-res-grade { grid-template-columns: minmax(0, 1fr) minm
 .wk-vs ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .wk-vs li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 8px; }
 .wk-sobra { font-size: 12px; color: var(--tx2); }
+.wk-hr { font-style: normal; color: var(--tx3, var(--tx2)); opacity: .85; }
+.wk-hr::after { content: " ·"; }
 .wk-igual { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 14px; }
 @media (max-width: 1000px) { .wk-corpo { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 720px) {

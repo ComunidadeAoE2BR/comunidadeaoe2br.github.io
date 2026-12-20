@@ -809,7 +809,6 @@ window.I18N = {
 "sobra {p}% da vida": "剩餘 {p}% 生命",
 "Nenhuma das comuns dessa era.": "該時代的常見單位中沒有。",
 "Quem ela mata e pra quem ela morre": "它剋制誰，被誰剋制",
-"Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto e sem micro.": "在本站模擬器中與{e}常見單位對戰：雙方花費相同、全部升級、開闊地形、無微操。",
 "Ela mata": "剋制",
 "Ela morre pra": "被剋制",
 "Luta parelha": "勢均力敵",
@@ -850,5 +849,9 @@ window.I18N = {
 "ataca {n}% mais rápido": "攻擊速度快 {n}%",
 "anda {n}% mais rápido": "移動速度快 {n}%",
 "cura {n} de vida por minuto": "每分鐘恢復 {n} 點生命值",
-"Bônus do grupo no começo da luta": "戰鬥開始時的群體加成"
+"Bônus do grupo no começo da luta": "戰鬥開始時的群體加成",
+"Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto. Quem atira e é mais rápido faz hit and run; o resto luta sem micro.": "在本站模擬器中與{e}常見單位對戰：雙方花費相同、全部升級、開闊地形。速度更快的遠程單位會打了就跑，其餘單位無微操。",
+"com hit and run": "打了就跑",
+"com o bônus da civ": "含文明加成",
+"Sozinha, com o mesmo gasto, nenhuma das comuns. Onde ela se sai melhor:": "單獨作戰且花費相同時，無法擊敗任何常見單位。表現最好的對戰："
 };

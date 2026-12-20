@@ -135,20 +135,22 @@
     const u = U[id], A = M.stats(id, civ, e, M.todas(id, civ, e)), out = [];
     for (const r of RIVAIS[e]) {
       if (r === +id) continue;
-      const v = U[r], D = M.stats(r, "_", e, M.todas(r, "_", e)), verba = Math.max(1200, 5 * preco(u), 5 * preco(v));
-      const n = (x) => Math.min(30, Math.max(1, Math.round(verba / preco(x))));
-      let s = 0; for (const semente of [11, 12, 13]) { const z = M.lutar([[{ s: A, n: n(u) }], [{ s: D, n: n(v) }]], semente, {}).res; s += z[0].hp / z[0].hpMax - z[1].hp / z[1].hpMax; }
-      out.push([r, s / 3]);
+      const v = U[r], D = M.stats(r, "_", e, M.todas(r, "_", e)), pu = preco(A.custo), pv = preco(D.custo);      // preço já com o desconto da civ
+      const verba = Math.min(Math.max(1200, 5 * pu, 5 * pv), 30 * pu, 30 * pv), n = (x) => Math.max(1, Math.round(verba / x));
+      // quem atira e anda mais rápido que o corpo a corpo faz hit and run
+      const foge = (x, y) => x.proj && !x.siege && y.melee && !y.siege && x.vel > y.vel, micro = [foge(A, D), foge(D, A)];
+      let s = 0; for (const semente of [11, 12, 13]) { const z = M.lutar([[{ s: A, n: n(pu) }], [{ s: D, n: n(pv) }]], semente, { micro }).res; s += z[0].hp / z[0].hpMax - z[1].hp / z[1].hpMax; }
+      out.push([r, s / 3, micro[0] || micro[1]]);
     }
     return out.sort((a, b) => b[1] - a[1]);
   }
   function tabelaLutas(id, civ, e) {
     const u = U[id], l = lutas(id, civ, e), tem = (x, y) => bonusDe(x).some(([c, v]) => y.arm.some(([k, a]) => k === c && v > a));
-    const li = (r, s, bom) => `<li>${mini(r, (bom ? tem(u, U[r]) : tem(U[r], u)) ? `<em>${t("bônus")}</em>` : "")}<span class="wk-sobra">${t("sobra {p}% da vida", { p: Math.max(1, Math.round(Math.abs(s) * 100)) })}</span></li>`;
+    const li = (r, s, hr, bom) => `<li>${mini(r, (bom ? tem(u, U[r]) : tem(U[r], u)) ? `<em>${t("bônus")}</em>` : "")}<span class="wk-sobra">${hr ? `<em class="wk-hr">${t("com hit and run")}</em> ` : ""}${t("sobra {p}% da vida", { p: Math.max(1, Math.round(Math.abs(s) * 100)) })}</span></li>`;
     const bloco = (tit, itens, cls) => `<div class="${cls}"><h3>${tit}</h3>${itens ? `<ul>${itens}</ul>` : `<p class="miudo">${t("Nenhuma das comuns dessa era.")}</p>`}</div>`;
     const g = l.filter(([, s]) => s > 0.1), p = l.filter(([, s]) => s < -0.1).reverse(), m = l.filter(([, s]) => Math.abs(s) <= 0.1);
-    return cartao(t("Quem ela mata e pra quem ela morre"), t("Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto e sem micro.", { e: esc(era(e)) }),
-      `<div class="wk-vs">${bloco(t("Ela mata"), g.map(([r, s]) => li(r, s, true)).join(""), "wk-mata")}${bloco(t("Ela morre pra"), p.map(([r, s]) => li(r, s, false)).join(""), "wk-morre")}</div>
+    return cartao(t("Quem ela mata e pra quem ela morre"), t("Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto. Quem atira e é mais rápido faz hit and run; o resto luta sem micro.", { e: esc(era(e)) }),
+      `<div class="wk-vs">${g.length ? bloco(t("Ela mata"), g.map(([r, s, hr]) => li(r, s, hr, true)).join(""), "wk-mata") : `<div class="wk-mata"><h3>${t("Ela mata")}</h3><p class="miudo">${t("Sozinha, com o mesmo gasto, nenhuma das comuns. Onde ela se sai melhor:")}</p><div class="wk-minis">${l.slice(0, 3).map(([r]) => mini(r)).join("")}</div></div>`}${bloco(t("Ela morre pra"), p.map(([r, s, hr]) => li(r, s, hr, false)).join(""), "wk-morre")}</div>
       ${m.length ? `<div class="wk-igual"><b>${t("Luta parelha")}</b><div class="wk-minis">${m.map(([r]) => mini(r)).join("")}</div></div>` : ""}`);
   }
 
@@ -161,14 +163,17 @@
     const civs = quem.length > 3 ? `<a href="#quem-tem">${t("{n} de {t} civilizações", { n: quem.length, t: CIVS.length })}</a>`
       : quem.map((c) => `<a class="wk-fciv" href="civ.html?c=${c.toLowerCase()}"><img src="${icCiv(c)}" alt="">${esc(nome(c))}</a>`).join("");
     const bl = (tit, linhas) => `<tbody><tr><th class="wk-ftit" colspan="2">${tit}</th></tr>${linhas}</tbody>`;
+    // preço com o desconto da civ, quando a unidade é de uma só
+    const cc = quem.length === 1 && e && B.unidades[id] ? window.MOTOR.stats(id, quem[0], e, new Set()).custo : u;
+    const pr = (k) => !u[k] ? "" : cc[k] === u[k] ? u[k] : `<s>${u[k]}</s> <b>${cc[k]}</b> <span class="miudo">${t("com o bônus da civ")}</span>`;
     const predio = u.b ? u.b.toLowerCase().replace(/ /g, "-") : "";
     return `<aside class="wk-ficha"><table>
       ${bl(t("Informações da unidade"), l(t("Tipo"), cl.length ? `<b>${esc(CLASSES[cl[0]])}</b>` : "") + l(t("Civilização"), civs) + l(t("Idade"), e ? esc(era(e)) : ""))}
       ${bl(t("Treinamento"), l(t("Treinada em"), u.b ? esc(nome(u.b)) : "", predio && "b/" + predio)
-        + l(t("Comida"), u.f || "", "r/food") + l(t("Madeira"), u.w || "", "r/wood") + l(t("Ouro"), u.g || "", "r/gold") + l(t("Pedra"), u.s || "", "r/stone")
+        + l(t("Comida"), pr("f"), "r/food") + l(t("Madeira"), pr("w"), "r/wood") + l(t("Ouro"), pr("g"), "r/gold") + l(t("Pedra"), pr("s"), "r/stone")
         + l(t("Tempo de treino"), u.trem ? t("{n} segundos", { n: num(u.trem) }) : ""))}
       ${bl(t("Estatísticas"), l(t("Vida"), num(u.hp), "s/vida") + l(t("Ataque corpo a corpo"), at(4) || "", "s/atk") + l(t("Ataque de perfuração"), at(3) || "", "s/perf")
-        + l(t("Dano bônus"), b.map(([c, v]) => `<div class="wk-fb"><b>+${v}</b> ${esc(CLASSES[c])}</div>`).join(""))
+        + l(t("Dano bônus"), b.map(([c, v, nota]) => `<div class="wk-fb"><b>+${v}</b> ${esc(CLASSES[c])}${nota ? ` <span class="miudo">${nota}</span>` : ""}</div>`).join(""))
         + l(t("Recarga"), u.atk.length ? t("{n} segundos", { n: num(u.rel) }) : "", "s/rec")
         + l(t("Alcance"), u.rng ? (u.minr ? num(u.minr) + "–" : "") + num(u.rng) : "", "s/alc")
         + l(t("Precisão"), u.rng && u.acc && u.atk.length ? u.acc + "%" : "")

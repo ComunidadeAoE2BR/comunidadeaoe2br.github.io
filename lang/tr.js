@@ -806,7 +806,6 @@ window.I18N = {
 "sobra {p}% da vida": "canın %{p} kadarı kalır",
 "Nenhuma das comuns dessa era.": "Bu çağın yaygın birimlerinden hiçbiri.",
 "Quem ela mata e pra quem ela morre": "Kimi yener, kime yenilir",
-"Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto e sem micro.": "Simülatörümüzde {e} yaygın birimlerine karşı dövüşler: iki tarafta eşit harcama, tüm geliştirmeler, açık alan, mikro yok.",
 "Ela mata": "Yener",
 "Ela morre pra": "Yenilir",
 "Luta parelha": "Başa baş",
@@ -847,5 +846,9 @@ window.I18N = {
 "ataca {n}% mais rápido": "%{n} daha hızlı saldırır",
 "anda {n}% mais rápido": "%{n} daha hızlı hareket eder",
 "cura {n} de vida por minuto": "dakikada {n} can iyileştirir",
-"Bônus do grupo no começo da luta": "Savaşın başındaki grup bonusu"
+"Bônus do grupo no começo da luta": "Savaşın başındaki grup bonusu",
+"Luta no nosso simulador contra as unidades comuns da {e}: mesmo gasto dos dois lados, todas as melhorias, campo aberto. Quem atira e é mais rápido faz hit and run; o resto luta sem micro.": "Simülatörümüzde {e} yaygın birimlerine karşı dövüşler: iki tarafta eşit harcama, tüm geliştirmeler, açık alan. Daha hızlı menzilli birimler vur-kaç yapar; diğerleri mikrosuz dövüşür.",
+"com hit and run": "vur-kaç ile",
+"com o bônus da civ": "medeniyet bonusuyla",
+"Sozinha, com o mesmo gasto, nenhuma das comuns. Onde ela se sai melhor:": "Tek başına, eşit harcamayla yaygın birimlerin hiçbirini. En iyi olduğu dövüşler:"
 };
