@@ -2,8 +2,8 @@
   "use strict";
   // ---------- parâmetros (?nome=valor na URL) ----------
   const P = new URLSearchParams(location.search);
-  // contas acompanhadas: GAX | Marcio_RTS (26479408) e Prof. Marcio (26400530); mostra a que estiver jogando
-  const CONTAS = String(P.get("id") || "26479408,26400530").split(",").map(Number).filter(Boolean);
+  // contas acompanhadas: GAX | Subzeroaoe (230085) e Prof. Marcio (26400530); mostra a que estiver jogando
+  const CONTAS = String(P.get("id") || "230085,26400530").split(",").map(Number).filter(Boolean);
   let EU = CONTAS[0];
   const CARTAO_S = P.get("cartao") ?? "15";               // segundos do cartão grande; "sempre" ou "0"
   const BARRA = P.get("barra") || "topo";                 // topo | relogio | direita | nao
