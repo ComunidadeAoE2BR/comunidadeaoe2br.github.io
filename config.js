@@ -64,8 +64,8 @@ window.SITE = {
     FeSG: [
       [2861438, "Fs.FASTTURTLE"], [1629889, "Fs.Alive"], [1612939, "Fs.General Enk"], [284552, "Fs.Jubileu"],
       [10952501, "Fs.Kawan"], [3095989, "Fs.Beringela"], [2609872, "Fs.Floripa"], [6008539, "Fs.guischmitt"],
-      [22248711, "Fs.Blink"], [910031, "Fs.SaNgar"], [12465063, "Fs.MK"], [417910, "Fs.mano do age"],
-      [1692250, "Fs.Petry"], [1636695, "Fs.ShaDoWn"], [6326360, "Fs.Reap3r"], [4218368, "Fs.Eduardo R."],
+      [22248711, "Fs.Blink"], [910031, "Fs.SaNgar"], [16993859, "Fs.MK"], [417910, "Fs.mano do age"],
+      [1692250, "Fs.Petry"], [1636695, "Fs.ShaDoWn"], [2847988, "Fs.Reap3r"], [4218368, "Fs.Eduardo R."],
       [14450594, "Fs.JonyBravo"], [6170464, "Fs.TchachaBr"], [1596766, "Fs.ChuracoRS"], [1363742, "Fs.Marques"],
       [5765011, "Fs.Khronos_wR"], [10833849, "Fs.Carniça"], [12241418, "Fs.katega"], [1881852, "Fs.Nx Imperial"],
       [9509227, "Fs.Black_"], [811733, "Fs.Gobbo"], [2460005, "Fs.Costinha"], [2294644, "Fs.Nicolau Mendes"],
@@ -101,7 +101,10 @@ window.SITE = {
     ["St4rk", "st4rk_", "UCoX5HqFM4qEGJYfj0TEOIpg"], ["The Dodge", "thedodge_aoe", "@thedodge_aoe"], ["GeneralEnk", "generalenktv", "@GeneralEnk"], ["Blink", "blinkaoe", "@blinkaoe"],
     ["Pituh", "pituhaoe"], ["RodrigoOBOMM", "rodrigoobomm"], ["Jubileu", "jubileuaoe", "@jubileuaoe"], ["Seggaty", "seggaty", "@seggaty"],
     ["GomesBRT", "gomesbrt", "@Gomesbrt"], ["ggui", "ggui___"], ["Nicolau Mendes", "nicolaumendes"],
-    ["SS_Acheroniano", "ss_acheroniano", "@Acheroniano"], ["Pertubado", "pertubadoaoe"], ["ograndetv", "ograndetv"], ["Onimaru", "teamonimaru", "@OnimaruEsports"]
+    ["SS_Acheroniano", "ss_acheroniano", "@Acheroniano"], ["Pertubado", "pertubadoaoe"], ["ograndetv", "ograndetv"], ["Onimaru", "teamonimaru", "@OnimaruEsports"],
+    // entraram em 26/12/2026 (pedido do dono: todos os brasileiros que fazem live de AoE2)
+    ["Tomahawk", "tomahawk_aoe", "@Tomahawkaoe"], ["Forkxx", "forkxx", "@Forkxx"], ["Ry4n", "ry4naoe"], ["Alive", "aliveaoe"],
+    ["ocaduww", "ocaduww"], ["Piccolo Sayajin", "piccolo_sayajin"], ["Brazil Biquini", "brazilbiquini"]
   ],
 
   coach: {
