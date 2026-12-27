@@ -135,7 +135,7 @@
         for (const r of f.p) { const x = c.get(r[0]); if (x) Object.assign(x, { nome: x.nome || r[1], rating: r[3], posBR: r[4] }); }
       } catch {}
       // conta sem nome ainda (veio só do grupo): pergunta à aoe2companion, poucas por vez
-      const semNome = [...c.values()].filter((x) => !x.nome).slice(0, 8);
+      const semNome = [...c.values()].filter((x) => !x.nome).slice(0, 14);
       await Promise.all(semNome.map(async (x) => {
         try { const d = await pegar(`${API}/profiles/${x.id}`); x.nome = d.name; x.jogos = +d.games || 0;
           const r = (d.leaderboards || []).find((l) => l.leaderboardId === "rm_1v1"); if (r && !x.rating) x.rating = r.rating; } catch {}
