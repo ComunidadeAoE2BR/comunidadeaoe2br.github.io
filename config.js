@@ -6,7 +6,7 @@ window.SITE = {
   // WhatsApp do coach: só números, com 55 + DDD (ex.: "5511999999999"). Vazio = botão some.
   whatsapp: "5511980444059",   // número do coach (dono passou em 07/12/2026); aparece no botão do site
   whatsappMsg: "Oi Marcio! Vim pelo site da comunidade e quero saber dos planos de coach de AoE2.",
-  meuPerfil: 26479408,      // conta principal: GAX | Marcio_RTS (dono, 28/12/2026)
+  meuPerfil: 230085,      // conta principal: GAX | Subzero (dono, 28/12/2026 à noite)
   meuClan: "GAX",
 
   atualizarRankingMin: 5,   // ranking ao vivo
@@ -25,12 +25,12 @@ window.SITE = {
   //   separadas: [ids]                                        -> contas que nunca devem ser escondidas
   contas: {
     principal: {
-      26479408: [26367434, 26400530, 230085, 25621898, 25259753, 25446559, 25812373, 10501577, 26179861, 21885925, 22114792],   // GAX | Marcio_RTS é a principal; as outras não aparecem no ranking (dono, 28/12/2026)
+      230085: [26479408, 26400530, 26367434, 25621898, 25259753, 25446559, 25812373, 10501577, 26179861, 21885925, 22114792],   // GAX | Subzero é a principal; as outras não aparecem no ranking (dono, 28/12/2026 à noite)
       6879043: [26418200, 8733173, 24062284, 17851958, 22111267, 13428181, 15748577],   // Ry4n é a principal; RapTor (rating maior) e as outras ligadas são smurf (dono, 09/12/2026)
     },
     separadas: [],
-    // nunca aparecem na caixa "Outras contas" do perfil: contas antigas do dono (28/12/2026: nada das antigas no site)
-    ocultar: [230085, 10501577, 21885925, 22114792, 26179861, 25259753, 25446559, 25812373, 25621898, 26367434],
+    // nunca aparecem na caixa "Outras contas" do perfil: contas antigas do dono (28/12/2026)
+    ocultar: [10501577, 21885925, 22114792, 26179861, 25259753, 25446559, 25812373, 25621898, 26367434],
   },
   brasoes: {
     GAX: "img/clas/gax.png",
