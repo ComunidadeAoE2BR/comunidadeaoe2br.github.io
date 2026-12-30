@@ -24,6 +24,16 @@
     if (!r.ok) throw new Error(r.status);
     return r.json();
   }
+  // A aoe2companion recusa (429) quem pede muito em pouco tempo, e a página inicial pede bastante: espera e tenta de novo.
+  async function insistir(url, esperas = [1500, 4000]) {
+    for (let i = 0; ; i++) {
+      try { return await pegar(url); }
+      catch (e) { if (i >= esperas.length || e.message === "404") throw e; await new Promise((ok) => setTimeout(ok, esperas[i])); }
+    }
+  }
+  // última foto do ranking (dados do próprio site): linhas [id, nome, clã, rating, posição BR, ...]
+  let foto = null;
+  const ultimaFoto = () => foto || (foto = pegar("dados/indice.json").then((ind) => pegar(`dados/snap/${ind[ind.length - 1]}.json`)).catch((e) => { foto = null; throw e; }));
 
   let perfil = null, partidas = [], pagina = 0, acabou = false, filtro = "todas", carregando = false;
   const eu = (m) => m.teams.flatMap((x) => x.players).find((p) => p.profileId === ID);
@@ -130,18 +140,18 @@
     c.delete(ID); sep.forEach((id) => c.delete(id)); (S.contas?.ocultar || []).forEach((id) => c.delete(Number(id)));
     if (c.size) {
       try {   // rating 1v1 e posição no Brasil: última foto do ranking (a cada 3 h)
-        const ind = await pegar("dados/indice.json");
-        const f = await pegar(`dados/snap/${ind[ind.length - 1]}.json`);
+        const f = await ultimaFoto();
         for (const r of f.p) { const x = c.get(r[0]); if (x) Object.assign(x, { nome: x.nome || r[1], rating: r[3], posBR: r[4] }); }
       } catch {}
       // conta sem nome ainda (veio só do grupo): pergunta à aoe2companion, poucas por vez
       const semNome = [...c.values()].filter((x) => !x.nome).slice(0, 14);
       await Promise.all(semNome.map(async (x) => {
-        try { const d = await pegar(`${API}/profiles/${x.id}`); x.nome = d.name; x.jogos = +d.games || 0;
+        try { const d = await insistir(`${API}/profiles/${x.id}`, [2000]); x.nome = d.name; x.jogos = +d.games || 0;
           const r = (d.leaderboards || []).find((l) => l.leaderboardId === "rm_1v1"); if (r && !x.rating) x.rating = r.rating; } catch {}
       }));
     }
-    contas = [...c.values()].filter((x) => x.nome).sort((a, b) => (b.rating || 0) - (a.rating || 0) || (b.jogos || 0) - (a.jogos || 0));
+    // sem nome (a aoe2companion não respondeu): mostra pelo número, em vez de sumir com a conta
+    contas = [...c.values()].map((x) => (x.nome ? x : { ...x, nome: `#${x.id}` })).sort((a, b) => (b.rating || 0) - (a.rating || 0) || (b.jogos || 0) - (a.jogos || 0));
     desenhar();
   }
   function blocoContas() {
@@ -158,7 +168,7 @@
     if (carregando || acabou) return;
     carregando = true;
     try {
-      const d = await pegar(`${API}/matches?profile_ids=${ID}&page=${pagina + 1}`);
+      const d = await insistir(`${API}/matches?profile_ids=${ID}&page=${pagina + 1}`);
       pagina++;
       const novos = (d.matches || []).filter((m) => !partidas.some((x) => x.matchId === m.matchId));
       partidas.push(...novos);
@@ -176,7 +186,11 @@
   async function iniciar() {
     if (!ID) { raiz.innerHTML = `<p class="nota">${t("Jogador não informado. Abra o perfil clicando no nome de alguém no ranking.")}</p>`; return; }
     try {
-      perfil = await pegar(`${API}/profiles/${ID}`);
+      try { perfil = await insistir(`${API}/profiles/${ID}`); }
+      catch (e) {   // continua recusando: monta a ficha com a última foto do ranking, e as smurfs vêm do dados/contas.json
+        const r = (await ultimaFoto()).p.find((x) => x[0] === ID); if (!r) throw e;
+        perfil = { profileId: ID, name: r[1], country: "br", leaderboards: [], linkedProfiles: [] };
+      }
       document.title = `${perfil.name} · AoE2 BR`;
     } catch {
       raiz.innerHTML = `<p class="nota">${t("Não deu pra carregar esse jogador agora. Tenta de novo daqui a pouco.")}</p>`; return;
