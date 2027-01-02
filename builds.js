@@ -1,4 +1,4 @@
-// Builds passo a passo (todas grátis). Dark Age base: Liereyy e Hera; o resto: builds do servidor do Marcio_RTS.
+// Builds passo a passo (todas grátis). Dark Age base: Liereyy e Hera; o resto: builds do servidor do Subzero.
 // Cada passo: e = era (dark|feudal|castle|imperial), q = quem/quando, t = o que fazer, ic = ícone,
 // d = aldeões que entram (+) ou saem (-) de cada recurso (comida|madeira|ouro|pedra), v = aldeões depois do passo.
 // Mudou? Rode: python gerar_pdfs.py
@@ -124,7 +124,7 @@ window.BUILDS = [
   "icone": "🐎",
   "pop": "20 pop",
   "resumo": "Cavalaria rápida na Feudal pra matar aldeão e ver o que ele faz.",
-  "credito": "Hera (Dark Age e luta); Feudal do servidor do Marcio_RTS",
+  "credito": "Hera (Dark Age e luta); Feudal do servidor do Subzero",
   "passos": [
    {
     "e": "dark",
@@ -271,7 +271,7 @@ window.BUILDS = [
   "icone": "🏹",
   "pop": "21 pop",
   "resumo": "Archers na Feudal com uns 11 no ouro, protegido por muro.",
-  "credito": "servidor do Marcio_RTS",
+  "credito": "servidor do Subzero",
   "passos": [
    {
     "e": "dark",
@@ -681,7 +681,7 @@ window.BUILDS = [
   "icone": "🏗️",
   "pop": "200 pop",
   "resumo": "Da Castle Age com 3 TCs até a Imperial, sem parar de fazer aldeão.",
-  "credito": "servidor do Marcio_RTS",
+  "credito": "servidor do Subzero",
   "passos": [
    {
     "e": "castle",
@@ -738,7 +738,7 @@ window.BUILDS = [
   "icone": "🛡️",
   "pop": "resposta",
   "resumo": "Quando ele vem de Militia na sua base.",
-  "credito": "servidor do Marcio_RTS",
+  "credito": "servidor do Subzero",
   "passos": [
    {
     "e": "dark",
@@ -902,12 +902,12 @@ window.BUILDS = [
  },
  {
   "id": "drush",
-  "cat": "Do Marcio",
-  "nome": "Drush do Marcio",
+  "cat": "Do Subzero",
+  "nome": "Drush do Subzero",
   "icone": "🗡️",
   "pop": "27 pop",
   "resumo": "3 Militia na Dark Age e Feudal com 23 aldeões. Não perde o drush.",
-  "credito": "Marcio_RTS",
+  "credito": "Subzero",
   "passos": [
    {
     "e": "dark",
@@ -991,12 +991,12 @@ window.BUILDS = [
  },
  {
   "id": "scouts-marcio-galinha",
-  "cat": "Do Marcio",
-  "nome": "Scouts do Marcio (galinha)",
+  "cat": "Do Subzero",
+  "nome": "Scouts do Subzero (galinha)",
   "icone": "🐔",
   "pop": "19 pop",
   "resumo": "Scouts com 18 aldeões em mapa com galinha.",
-  "credito": "Marcio_RTS",
+  "credito": "Subzero",
   "passos": [
    {
     "e": "dark",
@@ -1090,12 +1090,12 @@ window.BUILDS = [
  },
  {
   "id": "scouts-marcio-cervo",
-  "cat": "Do Marcio",
-  "nome": "Scouts do Marcio (cervo)",
+  "cat": "Do Subzero",
+  "nome": "Scouts do Subzero (cervo)",
   "icone": "🦌",
   "pop": "19 pop",
   "resumo": "Scouts com 18 aldeões em mapa com cervo.",
-  "credito": "Marcio_RTS",
+  "credito": "Subzero",
   "passos": [
    {
     "e": "dark",
@@ -1188,7 +1188,7 @@ window.BUILDS = [
   "icone": "⛵",
   "pop": "Docks cedo",
   "resumo": "Ganha a água antes de pensar em terra.",
-  "credito": "servidor do Marcio_RTS",
+  "credito": "servidor do Subzero",
   "passos": [
    {
     "e": "dark",
@@ -1238,7 +1238,7 @@ window.BUILDS = [
   "icone": "🐘",
   "pop": "22 pop",
   "resumo": "Khmer não precisa de Barracks pra fazer Stable. Arena.",
-  "credito": "servidor do Marcio_RTS (bônus conferido no jogo)",
+  "credito": "servidor do Subzero (bônus conferido no jogo)",
   "passos": [
    {
     "e": "dark",
@@ -1288,7 +1288,7 @@ window.BUILDS = [
   "icone": "🏰",
   "pop": "Arena",
   "resumo": "Melhorias de eco uma era antes: Double-Bit Axe e Horse Collar na Dark Age.",
-  "credito": "servidor do Marcio_RTS (bônus conferido no jogo)",
+  "credito": "servidor do Subzero (bônus conferido no jogo)",
   "passos": [
    {
     "e": "dark",
@@ -1349,7 +1349,7 @@ window.BUILDS = [
   "icone": "🐎",
   "pop": "20 pop",
   "resumo": "Relíquia dá ataque aos Knights. Castle com Monastery na hora.",
-  "credito": "servidor do Marcio_RTS (bônus conferido no jogo)",
+  "credito": "servidor do Subzero (bônus conferido no jogo)",
   "passos": [
    {
     "e": "dark",
@@ -1400,7 +1400,7 @@ window.BUILDS = [
   "icone": "🐘",
   "pop": "19 pop",
   "resumo": "Avançam de era 66% mais rápido: parar na Feudal compensa. Arena.",
-  "credito": "servidor do Marcio_RTS (bônus conferido no jogo)",
+  "credito": "servidor do Subzero (bônus conferido no jogo)",
   "passos": [
    {
     "e": "dark",
@@ -1451,7 +1451,7 @@ window.BUILDS = [
   "icone": "⛵",
   "pop": "Docks cedo",
   "resumo": "Melhorias de Dock 25% mais baratas: ganha a água.",
-  "credito": "servidor do Marcio_RTS (bônus conferido no jogo)",
+  "credito": "servidor do Subzero (bônus conferido no jogo)",
   "passos": [
    {
     "e": "dark",

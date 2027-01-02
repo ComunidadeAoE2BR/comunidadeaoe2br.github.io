@@ -121,7 +121,7 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const nf = (n) => Number(n).toLocaleString(L);
   const simples = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
-  const semCla = (s) => simples(s).replace(/^[^|]*\|\s*/, "");   // "GAX | Marcio_RTS" também vale como "marcio_rts"
+  const semCla = (s) => simples(s).replace(/^[^|]*\|\s*/, "");   // "GAX | Subzero" também vale como "marcio_rts"
   const LUPA = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>';
 
   const box = document.createElement("form");

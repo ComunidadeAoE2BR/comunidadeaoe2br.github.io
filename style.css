@@ -366,7 +366,7 @@ tr.eu .av { border-color: var(--vinho); box-shadow: 0 0 0 2px var(--ouro); }
 .logo-cla { border-radius: 10px; object-fit: contain; background: #0c0b0a; box-shadow: 0 0 0 2px var(--ouro-escuro), 0 3px 8px rgba(0,0,0,.4); }
 
 /* =====================================================================
-   VIVO (07/12/2026): letras com brilho, logos com moldura, selo do Marcio
+   VIVO (07/12/2026): letras com brilho, logos com moldura, selo do Subzero
    ===================================================================== */
 /* títulos das seções: tinta vinho com um reflexo dourado passando */
 .bloco h2 {
@@ -384,7 +384,7 @@ tr.eu .av { border-color: var(--vinho); box-shadow: 0 0 0 2px var(--ouro); }
   transition: width 1s .2s ease-out; }
 .bloco.visivel h2::after, .bloco:not(.revela) h2::after { width: 100%; }
 
-/* marca d'água do selo do Marcio no canto de cada bloco */
+/* marca d'água do selo do Subzero no canto de cada bloco */
 .bloco { position: relative; }
 .bloco::before { content: ""; position: absolute; right: 14px; top: 12px; width: 86px; height: 86px; pointer-events: none;
   background: url("img/selo.png") center / contain no-repeat; opacity: .08; filter: sepia(1) saturate(.6); }

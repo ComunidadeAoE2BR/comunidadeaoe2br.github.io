@@ -36,7 +36,7 @@
     return r.json();
   }
 
-  // nome sem a tag do clã ("GAX | Marcio_RTS" -> "Marcio_RTS")
+  // nome sem a tag do clã ("GAX | Subzero" -> "Subzero")
   function separarCla(nome, cla) {
     const m = String(nome).match(/^\s*\[?([^\]|]{1,8})\]?\s*\|\s*(.+)$/);
     if (m) return { nome: m[2].trim(), cla: cla || m[1].trim() };

@@ -73,7 +73,7 @@ footer b {{ font-family: Cinzel, serif; color: #6e1a2e; }}
 <p class="resumo">{e(b['resumo'])} <span class="leg">Pop = aldeões + o Scout.</span></p>
 <ol>{''.join(passos)}</ol>
 {f'<div class="dicas"><h3>Dicas</h3><ul>{dicas}</ul></div>' if dicas else ''}
-<footer><span>Referência: <b>{e(b['credito'])}</b></span><span>Comunidade: <b>discord.gg/vmSQ2nBjBh</b> · por <b>MARCIO_RTS</b></span></footer>
+<footer><span>Referência: <b>{e(b['credito'])}</b></span><span>Comunidade: <b>discord.gg/vmSQ2nBjBh</b> · por <b>SUBZERO</b></span></footer>
 </div><script>
 const f=document.querySelector('.folha'), r=document.documentElement; let t=12.5;
 const cabe=()=>{{const d=document.querySelector('.dicas')||document.querySelector('ol');return d.getBoundingClientRect().bottom<=f.getBoundingClientRect().bottom-18*3.78;}};

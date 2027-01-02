@@ -2,10 +2,10 @@
 window.SITE = {
   discord: "https://discord.gg/vmSQ2nBjBh",
   twitch: "https://twitch.tv/marcio_rts",
-  youtube: "https://www.youtube.com/@marcio_rts",
+  youtube: "https://www.youtube.com/@subzeroaoe",
   // WhatsApp do coach: só números, com 55 + DDD (ex.: "5511999999999"). Vazio = botão some.
   whatsapp: "5511980444059",   // número do coach (dono passou em 07/12/2026); aparece no botão do site
-  whatsappMsg: "Oi Marcio! Vim pelo site da comunidade e quero saber dos planos de coach de AoE2.",
+  whatsappMsg: "Oi Subzero! Vim pelo site da comunidade e quero saber dos planos de coach de AoE2.",
   meuPerfil: 230085,      // conta principal: GAX | Subzero (dono, 28/12/2026 à noite)
   meuClan: "GAX",
 
@@ -94,7 +94,7 @@ window.SITE = {
   // Quem faz live no YouTube aparece por dados/lives-yt.json (coletar_lives_yt.py, a cada ~10 min).
   // Fora a pedido do Marcio (07/12/2026): anikilatv (usa programa de terceiros). Não colocar de volta.
   streamers: [
-    ["Marcio_RTS", "marcio_rts", "@marcio_rts"], ["AnTiDeMoN", "antidemon_aoe"], ["BruH", "bruh_aoe", "UC0ohO1gLZWjX1DUG6oTSGZw"],
+    ["Subzero", "marcio_rts", "@subzeroaoe"], ["AnTiDeMoN", "antidemon_aoe"], ["BruH", "bruh_aoe", "UC0ohO1gLZWjX1DUG6oTSGZw"],
     ["Dogao", "dogaoaoe", "@dogaoAoE"], ["F1Re", "f1reaoe", "@F1ReAoE"], ["Faraday", "faradayaoe"], ["FeAge", "feage_", "@feageaoe"],
     ["Gabi", "gabiaoe_", "@GabiAoe"], ["GoKu", "gokuaoe", "@GoKuAoE"], ["Kenshin", "kenshin_aoe"], ["Martinhs", "martinhsbr"],
     ["Miguel", "miguelaoe"], ["OnLeKe", "onleke", "UCSMuxphGJZImj2J5OnOelUQ"], ["Paganini", "paganini_aoe2", "@PaganiniAOE2"], ["RiuT", "riut_aoe", "@RiuTAoC"],
@@ -108,7 +108,7 @@ window.SITE = {
   ],
 
   coach: {
-    canal: "coach-do-marcio",
+    canal: "coach-do-subzero",
     precos: [
       { nome: "Aula experimental", valor: "R$ 20" },
       { nome: "Aula avulsa", valor: "R$ 50/h" },

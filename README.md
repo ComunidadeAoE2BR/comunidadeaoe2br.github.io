@@ -1,6 +1,6 @@
 # AoE2 BR · Comunidade brasileira de Age of Empires II
 
-Site da comunidade feito pelo **Marcio_RTS**: ranking BR e mundial ao vivo, brasileiros jogando agora,
+Site da comunidade feito pelo **Subzero**: ranking BR e mundial ao vivo, brasileiros jogando agora,
 streamers BR ao vivo, clãs ativos, builds passo a passo em PDF e notas de atualização. Instala como app
 (celular e computador).
 
